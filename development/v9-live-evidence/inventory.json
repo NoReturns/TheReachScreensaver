@@ -1,0 +1,935 @@
+{
+  "version": 9,
+  "checksum": "8f7e34c137bd6d935894087b603b2a6d4d9a19f4ae0219e48941f20bb46238e0",
+  "roundTripLegs": 222,
+  "stops": [
+    {
+      "id": "earth",
+      "profile": "planet"
+    },
+    {
+      "id": "iss",
+      "profile": "probe"
+    },
+    {
+      "id": "moon",
+      "profile": "moon"
+    },
+    {
+      "id": "hubble",
+      "profile": "probe"
+    },
+    {
+      "id": "jwst",
+      "profile": "probe"
+    },
+    {
+      "id": "mars",
+      "profile": "planet"
+    },
+    {
+      "id": "sun",
+      "profile": "sun"
+    },
+    {
+      "id": "parker",
+      "profile": "probe"
+    },
+    {
+      "id": "mercury",
+      "profile": "planet"
+    },
+    {
+      "id": "venus",
+      "profile": "planet"
+    },
+    {
+      "id": "phobos",
+      "profile": "moon"
+    },
+    {
+      "id": "deimos",
+      "profile": "moon"
+    },
+    {
+      "id": "vesta",
+      "profile": "small"
+    },
+    {
+      "id": "ceres",
+      "profile": "planet"
+    },
+    {
+      "id": "jupiter",
+      "profile": "planet"
+    },
+    {
+      "id": "juno",
+      "profile": "probe"
+    },
+    {
+      "id": "io",
+      "profile": "moon"
+    },
+    {
+      "id": "europa",
+      "profile": "moon"
+    },
+    {
+      "id": "ganymede",
+      "profile": "moon"
+    },
+    {
+      "id": "callisto",
+      "profile": "moon"
+    },
+    {
+      "id": "saturn",
+      "profile": "planet"
+    },
+    {
+      "id": "mimas",
+      "profile": "moon"
+    },
+    {
+      "id": "enceladus",
+      "profile": "moon"
+    },
+    {
+      "id": "tethys",
+      "profile": "moon"
+    },
+    {
+      "id": "dione",
+      "profile": "moon"
+    },
+    {
+      "id": "rhea",
+      "profile": "moon"
+    },
+    {
+      "id": "titan",
+      "profile": "moon"
+    },
+    {
+      "id": "iapetus",
+      "profile": "moon"
+    },
+    {
+      "id": "halley",
+      "profile": "small"
+    },
+    {
+      "id": "uranus",
+      "profile": "planet"
+    },
+    {
+      "id": "miranda",
+      "profile": "moon"
+    },
+    {
+      "id": "ariel",
+      "profile": "moon"
+    },
+    {
+      "id": "umbriel",
+      "profile": "moon"
+    },
+    {
+      "id": "titania",
+      "profile": "moon"
+    },
+    {
+      "id": "oberon",
+      "profile": "moon"
+    },
+    {
+      "id": "neptune",
+      "profile": "planet"
+    },
+    {
+      "id": "triton",
+      "profile": "moon"
+    },
+    {
+      "id": "pluto",
+      "profile": "planet"
+    },
+    {
+      "id": "charon",
+      "profile": "moon"
+    },
+    {
+      "id": "haumea",
+      "profile": "planet"
+    },
+    {
+      "id": "makemake",
+      "profile": "planet"
+    },
+    {
+      "id": "newhorizons",
+      "profile": "probe"
+    },
+    {
+      "id": "eris",
+      "profile": "planet"
+    },
+    {
+      "id": "pioneer11",
+      "profile": "probe"
+    },
+    {
+      "id": "pioneer10",
+      "profile": "probe"
+    },
+    {
+      "id": "voyager2",
+      "profile": "probe"
+    },
+    {
+      "id": "voyager1",
+      "profile": "probe"
+    },
+    {
+      "id": "star:c64548",
+      "profile": "star",
+      "label": "Proxima Centauri",
+      "ref": {
+        "kind": "star",
+        "starId": "c64548"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 6.95,
+        "surfaceMotion": 1,
+        "coronaMotion": 0.35,
+        "colorWarmth": 0.85
+      }
+    },
+    {
+      "id": "alpha-centauri-ab",
+      "profile": "star",
+      "label": "Alpha Centauri A/B",
+      "ref": {
+        "kind": "body",
+        "systemId": "c65262",
+        "bodyId": "alpha-centauri-ab-bary"
+      },
+      "binaryOverview": true
+    },
+    {
+      "id": "star:c80155",
+      "profile": "star",
+      "label": "Barnard's Star",
+      "ref": {
+        "kind": "star",
+        "starId": "c80155"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c108500",
+      "profile": "star",
+      "label": "Wolf 359",
+      "ref": {
+        "kind": "star",
+        "starId": "c108500"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c49269",
+      "profile": "star",
+      "label": "Lalande 21185",
+      "ref": {
+        "kind": "star",
+        "starId": "c49269"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c29786",
+      "profile": "star",
+      "label": "Sirius A",
+      "ref": {
+        "kind": "star",
+        "starId": "c29786"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c109365",
+      "profile": "star",
+      "label": "Ross 248",
+      "ref": {
+        "kind": "star",
+        "starId": "c109365"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c15247",
+      "profile": "star",
+      "label": "Epsilon Eridani",
+      "ref": {
+        "kind": "star",
+        "starId": "c15247"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c7458",
+      "profile": "star",
+      "label": "Tau Ceti",
+      "ref": {
+        "kind": "star",
+        "starId": "c7458"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c83130",
+      "profile": "star",
+      "label": "Vega",
+      "ref": {
+        "kind": "star",
+        "starId": "c83130"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c19796",
+      "profile": "star",
+      "label": "Aldebaran",
+      "ref": {
+        "kind": "star",
+        "starId": "c19796"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c10818",
+      "profile": "star",
+      "label": "Polaris",
+      "ref": {
+        "kind": "star",
+        "starId": "c10818"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "l-pleiades",
+      "profile": "landmark",
+      "label": "Pleiades (M45)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-pleiades"
+      }
+    },
+    {
+      "id": "star:c25822",
+      "profile": "star",
+      "label": "Betelgeuse",
+      "ref": {
+        "kind": "star",
+        "starId": "c25822"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "star:c73646",
+      "profile": "star",
+      "label": "Antares",
+      "ref": {
+        "kind": "star",
+        "starId": "c73646"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "l-helix",
+      "profile": "landmark",
+      "label": "Helix Nebula (NGC 7293)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-helix"
+      }
+    },
+    {
+      "id": "l-vela",
+      "profile": "star",
+      "label": "Vela Pulsar",
+      "ref": {
+        "kind": "body",
+        "systemId": "l27",
+        "bodyId": "l-vela"
+      }
+    },
+    {
+      "id": "l-m27",
+      "profile": "landmark",
+      "label": "Dumbbell Nebula (M27)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-m27"
+      }
+    },
+    {
+      "id": "star:c22577",
+      "profile": "star",
+      "label": "Rigel",
+      "ref": {
+        "kind": "star",
+        "starId": "c22577"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "l-m42",
+      "profile": "landmark",
+      "label": "Orion Nebula (M42)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-m42"
+      }
+    },
+    {
+      "id": "star:c92866",
+      "profile": "star",
+      "label": "Deneb",
+      "ref": {
+        "kind": "star",
+        "starId": "c92866"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "l-lich",
+      "profile": "star",
+      "label": "Lich (PSR B1257+12)",
+      "ref": {
+        "kind": "body",
+        "systemId": "l29",
+        "bodyId": "l-lich"
+      }
+    },
+    {
+      "id": "l-m57",
+      "profile": "landmark",
+      "label": "Ring Nebula (M57)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-m57"
+      }
+    },
+    {
+      "id": "a0620",
+      "profile": "star",
+      "label": "A0620-00",
+      "ref": {
+        "kind": "body",
+        "systemId": "b4",
+        "bodyId": "a0620"
+      }
+    },
+    {
+      "id": "l-m8",
+      "profile": "landmark",
+      "label": "Lagoon Nebula (M8)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-m8"
+      }
+    },
+    {
+      "id": "l-m16",
+      "profile": "landmark",
+      "label": "Eagle Nebula (M16)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-m16"
+      }
+    },
+    {
+      "id": "l-m1",
+      "profile": "landmark",
+      "label": "Crab Nebula (M1)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-m1"
+      }
+    },
+    {
+      "id": "l-crabpsr",
+      "profile": "star",
+      "label": "Crab Pulsar",
+      "ref": {
+        "kind": "body",
+        "systemId": "l26",
+        "bodyId": "l-crabpsr"
+      }
+    },
+    {
+      "id": "cygx1",
+      "profile": "star",
+      "label": "Cygnus X-1",
+      "ref": {
+        "kind": "body",
+        "systemId": "c89466",
+        "bodyId": "cygx1"
+      }
+    },
+    {
+      "id": "star:l3",
+      "profile": "star",
+      "label": "Eta Carinae",
+      "ref": {
+        "kind": "star",
+        "starId": "l3"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "v404",
+      "profile": "star",
+      "label": "V404 Cygni",
+      "ref": {
+        "kind": "body",
+        "systemId": "b3",
+        "bodyId": "v404"
+      }
+    },
+    {
+      "id": "l-carina",
+      "profile": "landmark",
+      "label": "Carina Nebula (NGC 3372)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-carina"
+      }
+    },
+    {
+      "id": "l-casa",
+      "profile": "landmark",
+      "label": "Cassiopeia A",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-casa"
+      }
+    },
+    {
+      "id": "l-omegacen",
+      "profile": "landmark",
+      "label": "Omega Centauri",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-omegacen"
+      }
+    },
+    {
+      "id": "sgra",
+      "profile": "star",
+      "label": "Sagittarius A*",
+      "ref": {
+        "kind": "body",
+        "systemId": "b0",
+        "bodyId": "sgra"
+      }
+    },
+    {
+      "id": "star:l15",
+      "profile": "star",
+      "label": "R136a1",
+      "ref": {
+        "kind": "star",
+        "starId": "l15"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "l-30dor",
+      "profile": "landmark",
+      "label": "Tarantula Nebula (30 Doradus)",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-30dor"
+      }
+    },
+    {
+      "id": "l-sn1987a",
+      "profile": "landmark",
+      "label": "SN 1987A",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-sn1987a"
+      }
+    },
+    {
+      "id": "star:l17",
+      "profile": "star",
+      "label": "WOH G64",
+      "ref": {
+        "kind": "star",
+        "starId": "l17"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "galaxy:g3",
+      "profile": "galaxy",
+      "label": "Large Magellanic Cloud",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g3"
+      }
+    },
+    {
+      "id": "lmcx1",
+      "profile": "star",
+      "label": "LMC X-1",
+      "ref": {
+        "kind": "body",
+        "systemId": "lmcx1",
+        "bodyId": "lmcx1"
+      },
+      "hostGalaxyId": "g3",
+      "blackHolePresentation": {
+        "observationDistanceRadii": 182,
+        "inclinationDeg": 55
+      }
+    },
+    {
+      "id": "lmcx3",
+      "profile": "star",
+      "label": "LMC X-3",
+      "ref": {
+        "kind": "body",
+        "systemId": "lmcx3",
+        "bodyId": "lmcx3"
+      },
+      "hostGalaxyId": "g3",
+      "blackHolePresentation": {
+        "observationDistanceRadii": 168,
+        "inclinationDeg": 65
+      }
+    },
+    {
+      "id": "galaxy:g4",
+      "profile": "galaxy",
+      "label": "Small Magellanic Cloud",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g4"
+      }
+    },
+    {
+      "id": "l-ngc346",
+      "profile": "landmark",
+      "label": "NGC 346",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-ngc346"
+      }
+    },
+    {
+      "id": "galaxy:g5",
+      "profile": "galaxy",
+      "label": "M32",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g5"
+      }
+    },
+    {
+      "id": "galaxy:g1",
+      "profile": "galaxy",
+      "label": "Andromeda (M31)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g1"
+      }
+    },
+    {
+      "id": "l-g1",
+      "profile": "landmark",
+      "label": "Mayall II / G1",
+      "hostGalaxyId": "g1",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-g1"
+      }
+    },
+    {
+      "id": "l-ngc206",
+      "profile": "landmark",
+      "label": "NGC 206",
+      "hostGalaxyId": "g1",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-ngc206"
+      }
+    },
+    {
+      "id": "star:l23",
+      "profile": "star",
+      "label": "Hubble's V1 Cepheid",
+      "ref": {
+        "kind": "star",
+        "starId": "l23"
+      },
+      "starPresentation": {
+        "observationDistanceRadii": 7.217963649513924,
+        "surfaceMotion": 0.6,
+        "coronaMotion": 0.2,
+        "colorWarmth": 0
+      }
+    },
+    {
+      "id": "m31star",
+      "profile": "star",
+      "label": "M31*",
+      "ref": {
+        "kind": "body",
+        "systemId": "m31star",
+        "bodyId": "m31star"
+      },
+      "hostGalaxyId": "g1",
+      "blackHolePresentation": {
+        "observationDistanceRadii": 96,
+        "inclinationDeg": 50
+      }
+    },
+    {
+      "id": "galaxy:g6",
+      "profile": "galaxy",
+      "label": "M110",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g6"
+      }
+    },
+    {
+      "id": "galaxy:g2",
+      "profile": "galaxy",
+      "label": "Triangulum (M33)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g2"
+      }
+    },
+    {
+      "id": "l-ngc604",
+      "profile": "landmark",
+      "label": "NGC 604",
+      "ref": {
+        "kind": "landmark",
+        "landmarkId": "l-ngc604"
+      }
+    },
+    {
+      "id": "galaxy:g16",
+      "profile": "galaxy",
+      "label": "NGC 300",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g16"
+      }
+    },
+    {
+      "id": "galaxy:g14",
+      "profile": "galaxy",
+      "label": "Sculptor Galaxy (NGC 253)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g14"
+      }
+    },
+    {
+      "id": "galaxy:g20",
+      "profile": "galaxy",
+      "label": "Cigar Galaxy (M82)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g20"
+      }
+    },
+    {
+      "id": "galaxy:g19",
+      "profile": "galaxy",
+      "label": "Bode's Galaxy (M81)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g19"
+      }
+    },
+    {
+      "id": "galaxy:g17",
+      "profile": "galaxy",
+      "label": "Centaurus A",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g17"
+      }
+    },
+    {
+      "id": "cenastar",
+      "profile": "star",
+      "label": "Centaurus A*",
+      "ref": {
+        "kind": "body",
+        "systemId": "cenastar",
+        "bodyId": "cenastar"
+      },
+      "hostGalaxyId": "g17",
+      "blackHolePresentation": {
+        "observationDistanceRadii": 144,
+        "inclinationDeg": 65
+      }
+    },
+    {
+      "id": "galaxy:g22",
+      "profile": "galaxy",
+      "label": "Pinwheel Galaxy (M101)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g22"
+      }
+    },
+    {
+      "id": "galaxy:g36",
+      "profile": "galaxy",
+      "label": "M106",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g36"
+      }
+    },
+    {
+      "id": "galaxy:g23",
+      "profile": "galaxy",
+      "label": "Whirlpool Galaxy (M51)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g23"
+      }
+    },
+    {
+      "id": "galaxy:g24",
+      "profile": "galaxy",
+      "label": "Sombrero Galaxy (M104)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g24"
+      }
+    },
+    {
+      "id": "galaxy:g25",
+      "profile": "galaxy",
+      "label": "Virgo A (M87)",
+      "ref": {
+        "kind": "galaxy",
+        "galaxyId": "g25"
+      }
+    },
+    {
+      "id": "m87star",
+      "profile": "star",
+      "label": "M87*",
+      "ref": {
+        "kind": "body",
+        "systemId": "b1",
+        "bodyId": "m87star"
+      },
+      "hostGalaxyId": "g25",
+      "blackHolePresentation": {
+        "observationDistanceRadii": 128,
+        "inclinationDeg": 25
+      }
+    }
+  ]
+}

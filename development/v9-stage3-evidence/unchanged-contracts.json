@@ -1,0 +1,15 @@
+{
+  "src/reach/ReachDestinations.ts": true,
+  "src/reach/JourneyState.ts": true,
+  "src/reach/ReachGalaxyEncounter.ts": true,
+  "src/reach/ReachTiming.ts": true,
+  "src/main.ts": true,
+  "src/ui/UI.ts": true,
+  "src/galaxy/galaxies.ts": true,
+  "src/galaxy/GalaxyModel.ts": true,
+  "src/render/GalaxyCloud.ts": true,
+  "scripts/test-reach-v9-stage1.mjs": true,
+  "scripts/test-reach-v9-stage2.mjs": true,
+  "vite.config.ts": true,
+  "production_route_presentation_block": true
+}

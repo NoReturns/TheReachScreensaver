@@ -1,0 +1,35 @@
+# R28 owner visual review
+
+Start with the seam and galaxy crop pairs (02 and 04). View at 100% zoom. The 01 and 03 PNGs are the untouched native captures. All PNGs in this package are byte-identical copies of retained evidence.
+
+Coordinates are inclusive on the normalized 8320x2160 physical desktop, with y increasing downward. DISPLAY1 is left, DISPLAY3 is primary. Control is the unmodified R20 2x cylindrical path used in R28. Candidate is the R28 shared-S3 cylindrical path.
+
+The independent reference was rendered with an 8-degree perspective camera at 324x324, matching sector angular density. The complete render and standalone native-scale reference PNG were not retained. The existing R22 review sheets show the saved 33x33 center patch in the right panel, with pre-existing display mapping and 6x nearest-neighbor enlargement. The exact patch bytes are included separately. The source patch is centered on the deflected direction associated with the listed physical pixel.
+
+| File | Yaw (degrees) | Rendering mode | Physical coordinates | PNG dimensions | Original evidence path |
+| --- | ---: | --- | --- | --- | --- |
+| [01_seam_+6.815_left_control.png](01_seam_+6.815_left_control.png) | +6.815 | control | x0..3839, y0..2159 | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-00-____DISPLAY1-control.png` |
+| [01_seam_+6.815_primary_control.png](01_seam_+6.815_primary_control.png) | +6.815 | control | x3840..6399, y720..2159 | 2560x1440 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-00-____DISPLAY3-control.png` |
+| [01_seam_+6.815_left_candidate.png](01_seam_+6.815_left_candidate.png) | +6.815 | candidate | x0..3839, y0..2159 | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-00-____DISPLAY1-candidate.png` |
+| [01_seam_+6.815_primary_candidate.png](01_seam_+6.815_primary_candidate.png) | +6.815 | candidate | x3840..6399, y720..2159 | 2560x1440 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-00-____DISPLAY3-candidate.png` |
+| [02_seam_+6.815_native_crop_pair.png](02_seam_+6.815_native_crop_pair.png) | +6.815 | Control then candidate | Each panel x3776..3903, y930..1129. Join between columns 63 and 64 of each panel. | 256x224 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\analysis\seam-native.png` |
+| [03_galaxy_-12_left_control.png](03_galaxy_-12_left_control.png) | -12 | control | x0..3839, y0..2159. Anchor (3081,1019). | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-01-____DISPLAY1-control.png` |
+| [03_galaxy_-12_left_candidate.png](03_galaxy_-12_left_candidate.png) | -12 | candidate | x0..3839, y0..2159. Anchor (3081,1019). | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-01-____DISPLAY1-candidate.png` |
+| [04_galaxy_-12_native_crop_pair.png](04_galaxy_-12_native_crop_pair.png) | -12 | Control then candidate | Each panel x3033..3128, y939..1098. Anchor (3081,1019). | 192x184 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\analysis\interior--12.png` |
+| [05_galaxy_-12_reference_sheet.png](05_galaxy_-12_reference_sheet.png) | -12 | R22 cube and sector lens crops plus independent perspective source patch | Linked to left anchor (3081,1019). The right panel is in source-camera pixels. | 650x370 | `C:\Storage\Screensaver\development\r22-review\source-diagnostic-yaw--12.png` |
+| [03_galaxy_-6_left_control.png](03_galaxy_-6_left_control.png) | -6 | control | x0..3839, y0..2159. Anchor (3322,1023). | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-02-____DISPLAY1-control.png` |
+| [03_galaxy_-6_left_candidate.png](03_galaxy_-6_left_candidate.png) | -6 | candidate | x0..3839, y0..2159. Anchor (3322,1023). | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-02-____DISPLAY1-candidate.png` |
+| [04_galaxy_-6_native_crop_pair.png](04_galaxy_-6_native_crop_pair.png) | -6 | Control then candidate | Each panel x3274..3369, y943..1102. Anchor (3322,1023). | 192x184 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\analysis\interior--6.png` |
+| [05_galaxy_-6_reference_sheet.png](05_galaxy_-6_reference_sheet.png) | -6 | R22 cube and sector lens crops plus independent perspective source patch | Linked to left anchor (3322,1023). The right panel is in source-camera pixels. | 650x370 | `C:\Storage\Screensaver\development\r22-review\source-diagnostic-yaw--6.png` |
+| [03_galaxy_0_left_control.png](03_galaxy_0_left_control.png) | 0 | control | x0..3839, y0..2159. Anchor (3566,1016). | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-03-____DISPLAY1-control.png` |
+| [03_galaxy_0_left_candidate.png](03_galaxy_0_left_candidate.png) | 0 | candidate | x0..3839, y0..2159. Anchor (3566,1016). | 3840x2160 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\captures\r28-03-____DISPLAY1-candidate.png` |
+| [04_galaxy_0_native_crop_pair.png](04_galaxy_0_native_crop_pair.png) | 0 | Control then candidate | Each panel x3518..3613, y936..1095. Anchor (3566,1016). | 192x184 | `C:\Storage\Screensaver\development\r28-runs\run-03acd813ad7840a18dd447c323c37ad2\analysis\interior-0.png` |
+| [05_galaxy_0_reference_sheet.png](05_galaxy_0_reference_sheet.png) | 0 | R22 cube and sector lens crops plus independent perspective source patch | Linked to left anchor (3566,1016). The right panel is in source-camera pixels. | 650x370 | `C:\Storage\Screensaver\development\r22-review\source-diagnostic-yaw-+0.png` |
+
+The three reference payloads below are unchanged decoded bytes from the indicated retained JSON fields. Format is 33x33 RGBA16F, little-endian, bottom row first. They are supplied as raw readbacks.
+
+| File | Yaw (degrees) | Left physical anchor | Original JSON and field |
+| --- | ---: | --- | --- |
+| [06_galaxy_-12_reference_33x33.rgba16f](06_galaxy_-12_reference_33x33.rgba16f) | -12 | (3081,1019) | `C:\Storage\Screensaver\development\r22-runs\run-723f52c451cc4f80b0b3719bb536c5ee\metrics\forensics-86431325c4614a918cd89bfb72ab7f48.json` / `records[1].r22.reference324.patchBase64` |
+| [06_galaxy_-6_reference_33x33.rgba16f](06_galaxy_-6_reference_33x33.rgba16f) | -6 | (3322,1023) | `C:\Storage\Screensaver\development\r22-runs\run-1a7ed6e06ded4ab087f5b24361a203fc\metrics\forensics-73fdd8d5ecec4f8389e6824f3834c1c2.json` / `records[1].r22.reference324.patchBase64` |
+| [06_galaxy_0_reference_33x33.rgba16f](06_galaxy_0_reference_33x33.rgba16f) | 0 | (3566,1016) | `C:\Storage\Screensaver\development\r22-runs\run-8f1c091bcab94820b3d1a4949d72bd52\metrics\forensics-aa57223c5ab740dc9da450faf2d1b718.json` / `records[1].r22.reference324.patchBase64` |

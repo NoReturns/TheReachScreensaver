@@ -1,0 +1,18 @@
+PASS stellar catalogue identities, physical radii, and outbound distance order
+PASS near-Earth production timing only; other probes and test/preview unchanged
+PASS five photographic arcs both directions, framing, easing, and mid-arc restore
+PASS 86 destinations, reversed return, 170 legs, round-trip and odometer accounting
+PASS Ceres and Pluto approach leg distances use AU
+PASS production binary system, nine resumable shots in both directions
+PASS every production star approach in both directions, 240-900s cruise, reload and framing
+PASS atomic WOH G64 and Earth reversal survives reload
+PASS old Voyager 1 to Earth leg finishes without a false v4 round trip
+PASS v1/v2 nonadjacent legs, persisted transition markers, and history against the current route
+PASS old v4 outbound leg keeps endpoint, duration, odometer, and roll across migration
+PASS old v4 inbound order finishes, counts trip, then adopts new route
+PASS v5 outbound extension, inbound migration, odometer, and v8 adoption at Earth
+PASS v6 departure, cruise, outbound, turnaround, inbound, odometer, and v8 adoption
+PASS 90 V8 phase restarts, 8 new offline images, and Sagittarius A* observation and continuation
+PASS four V7 leg migrations and reloads, exact pinned return order, and V8 adoption at Earth
+PASS primary-only Alpha and seven new-stop panorama publication across three displays
+PASS v4 reload idempotency and rejected-save protection

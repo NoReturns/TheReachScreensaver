@@ -1,0 +1,24 @@
+[
+  {
+    "title": "File:Stellar sculptors in NGC 346 (heic2502a).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Stellar_sculptors_in_NGC_346_(heic2502a).jpg",
+    "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://esahubble.org/images/heic2502a\">Stellar sculptors in NGC 346</a>",
+    "artist": "ESA/Hubble &amp; NASA, A. Nota, P. Massey, E. Sabbi, C. Murray, M. Zamani (ESA/Hubble)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attributionRequired": "true",
+    "metadataQuery": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata&titles=File%3AStellar%20sculptors%20in%20NGC%20346%20%28heic2502a%29.jpg",
+    "retrieved": "2026-11-16"
+  },
+  {
+    "title": "File:NGC 604.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:NGC_604.jpg",
+    "credit": "NGC 3132 credited to STScI(Hubblesite.org)",
+    "artist": "<p>NASA.\n</p>\n<a href=\"https://en.wikipedia.org/wiki/de:User:Olorin31k\" class=\"extiw\" title=\"w:de:User:Olorin31k\">Olorin31k</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a>",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "attributionRequired": "false",
+    "metadataQuery": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata&titles=File%3ANGC%20604.jpg",
+    "retrieved": "2026-11-16"
+  }
+]

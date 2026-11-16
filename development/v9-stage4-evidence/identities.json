@@ -1,0 +1,292 @@
+[
+  {
+    "id": "lmcx1",
+    "label": "LMC X-1",
+    "ref": {
+      "kind": "body",
+      "systemId": "lmcx1",
+      "bodyId": "lmcx1"
+    },
+    "host": "g3",
+    "positionPc": [
+      1562.0573096044955,
+      -50763.410603213975,
+      2887.857861450563
+    ],
+    "model": {
+      "bodies": [
+        {
+          "id": "lmcx1-bary",
+          "parent": null,
+          "type": "barycenter",
+          "radiusKm": 0,
+          "appearance": {
+            "kind": "none",
+            "seed": 0
+          }
+        },
+        {
+          "id": "lmcx1-star",
+          "parent": "lmcx1-bary",
+          "type": "star",
+          "radiusKm": 11826900,
+          "appearance": {
+            "kind": "star",
+            "temperature": 33000,
+            "seed": 10093
+          }
+        },
+        {
+          "id": "lmcx1",
+          "parent": "lmcx1-bary",
+          "type": "blackhole",
+          "radiusKm": 32.19043795737833,
+          "appearance": {
+            "kind": "blackhole",
+            "seed": 38,
+            "disk": {
+              "inner": 3,
+              "outer": 26,
+              "temperature": 28000,
+              "brightness": 1.4
+            },
+            "diskAbsMag": -4
+          }
+        }
+      ],
+      "presentation": {
+        "observationDistanceRadii": 182,
+        "inclinationDeg": 55
+      }
+    }
+  },
+  {
+    "id": "lmcx3",
+    "label": "LMC X-3",
+    "ref": {
+      "kind": "body",
+      "systemId": "lmcx3",
+      "bodyId": "lmcx3"
+    },
+    "host": "g3",
+    "positionPc": [
+      2032.4612082249375,
+      -50600.93084403447,
+      -2104.913188549882
+    ],
+    "model": {
+      "bodies": [
+        {
+          "id": "lmcx3-bary",
+          "parent": null,
+          "type": "barycenter",
+          "radiusKm": 0,
+          "appearance": {
+            "kind": "none",
+            "seed": 0
+          }
+        },
+        {
+          "id": "lmcx3-star",
+          "parent": "lmcx3-bary",
+          "type": "star",
+          "radiusKm": 2991510,
+          "appearance": {
+            "kind": "star",
+            "temperature": 18000,
+            "seed": 4508
+          }
+        },
+        {
+          "id": "lmcx3",
+          "parent": "lmcx3-bary",
+          "type": "blackhole",
+          "radiusKm": 20.613693297477134,
+          "appearance": {
+            "kind": "blackhole",
+            "seed": 38,
+            "disk": {
+              "inner": 3,
+              "outer": 24,
+              "temperature": 20000,
+              "brightness": 1
+            },
+            "diskAbsMag": -2
+          }
+        }
+      ],
+      "presentation": {
+        "observationDistanceRadii": 168,
+        "inclinationDeg": 65
+      }
+    }
+  },
+  {
+    "id": "l-g1",
+    "label": "Mayall II / G1",
+    "ref": {
+      "kind": "landmark",
+      "landmarkId": "l-g1"
+    },
+    "host": "g1",
+    "positionPc": [
+      580534.7246416883,
+      406038.0035856132,
+      -288682.4780436262
+    ],
+    "model": {
+      "kind": "cluster",
+      "radiusPc": 15,
+      "color": [
+        1,
+        0.9,
+        0.7
+      ],
+      "positionMode": "explicit distance"
+    }
+  },
+  {
+    "id": "l-ngc206",
+    "label": "NGC 206",
+    "ref": {
+      "kind": "landmark",
+      "landmarkId": "l-ngc206"
+    },
+    "host": "g1",
+    "positionPc": [
+      613083.4028927189,
+      448516.7768003741,
+      -313484.61820276605
+    ],
+    "model": {
+      "kind": "cluster",
+      "radiusPc": 500,
+      "color": [
+        0.75,
+        0.85,
+        1
+      ],
+      "positionMode": "host-plane intersection"
+    }
+  },
+  {
+    "id": "m31star",
+    "label": "M31*",
+    "ref": {
+      "kind": "body",
+      "systemId": "m31star",
+      "bodyId": "m31star"
+    },
+    "host": "g1",
+    "positionPc": [
+      576099.4375,
+      428792.0625,
+      -304379.375
+    ],
+    "model": {
+      "bodies": [
+        {
+          "id": "m31star",
+          "parent": null,
+          "type": "blackhole",
+          "radiusKm": 413455166.42504275,
+          "appearance": {
+            "kind": "blackhole",
+            "seed": 52,
+            "disk": {
+              "inner": 3,
+              "outer": 12,
+              "temperature": 5000,
+              "brightness": 0.12
+            },
+            "diskAbsMag": 2
+          }
+        }
+      ],
+      "presentation": {
+        "observationDistanceRadii": 96,
+        "inclinationDeg": 50
+      }
+    }
+  },
+  {
+    "id": "cenastar",
+    "label": "Centaurus A*",
+    "ref": {
+      "kind": "body",
+      "systemId": "cenastar",
+      "bodyId": "cenastar"
+    },
+    "host": "g17",
+    "positionPc": [
+      -2587356.75,
+      -1975975.625,
+      1959873.875
+    ],
+    "model": {
+      "bodies": [
+        {
+          "id": "cenastar",
+          "parent": null,
+          "type": "blackhole",
+          "radiusKm": 162428815.38126677,
+          "appearance": {
+            "kind": "blackhole",
+            "seed": 59,
+            "disk": {
+              "inner": 3,
+              "outer": 18,
+              "temperature": 8000,
+              "brightness": 1.1
+            },
+            "diskAbsMag": -9
+          }
+        }
+      ],
+      "presentation": {
+        "observationDistanceRadii": 144,
+        "inclinationDeg": 65
+      }
+    }
+  },
+  {
+    "id": "m87star",
+    "label": "M87*",
+    "ref": {
+      "kind": "body",
+      "systemId": "b1",
+      "bodyId": "m87star"
+    },
+    "host": "g25",
+    "positionPc": [
+      -15873323,
+      4083116.5,
+      570779.125
+    ],
+    "model": {
+      "bodies": [
+        {
+          "id": "m87star",
+          "parent": null,
+          "type": "blackhole",
+          "radiusKm": 19196132726.876987,
+          "appearance": {
+            "kind": "blackhole",
+            "seed": 52,
+            "disk": {
+              "inner": 3,
+              "outer": 16,
+              "temperature": 7500,
+              "brightness": 0.9
+            },
+            "diskAbsMag": -8
+          }
+        }
+      ],
+      "presentation": {
+        "observationDistanceRadii": 128,
+        "inclinationDeg": 25
+      }
+    }
+  }
+]

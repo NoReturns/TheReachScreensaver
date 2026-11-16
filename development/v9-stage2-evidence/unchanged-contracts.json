@@ -1,0 +1,6 @@
+{
+  "historical_V1_V8_inventory_source": true,
+  "production_presentation_and_route": true,
+  "stage1_candidates": true,
+  "production_route_and_preview_gates": true
+}

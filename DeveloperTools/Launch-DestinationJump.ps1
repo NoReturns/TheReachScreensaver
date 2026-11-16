@@ -7,7 +7,7 @@ Add-Type -AssemblyName System.Drawing
 try {
     $hostRepo = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
     $universeRepo = Join-Path (Split-Path $hostRepo -Parent) 'Universe'
-    $itineraryScript = Join-Path $universeRepo 'scripts\print-reach-itinerary.mjs'
+    $itineraryScript = Join-Path $PSScriptRoot 'list-destination-jumps.mjs'
     if (-not (Test-Path -LiteralPath $itineraryScript)) {
         throw "Universe itinerary source is missing: $itineraryScript"
     }
@@ -19,6 +19,7 @@ try {
     } finally { Pop-Location }
     $itinerary = $itineraryJson | ConvertFrom-Json
     $stops = @($itinerary.stops)
+    $targets = @($stops) + @($itinerary.development)
     if ($stops.Count -lt 2) { throw 'The production itinerary has fewer than two stops.' }
 } catch {
     [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'Destination Jump Testing') | Out-Null
@@ -26,7 +27,7 @@ try {
 }
 
 if ($ValidateOnly) {
-    Write-Output "Loaded $($stops.Count) itinerary stops, version $($itinerary.version)."
+    Write-Output "Loaded $($stops.Count) V8 production stops and $($itinerary.development.Count) V9 development selections, version $($itinerary.version)."
     return
 }
 
@@ -53,14 +54,15 @@ $fromBox = [System.Windows.Forms.ComboBox]::new()
 $toBox = [System.Windows.Forms.ComboBox]::new()
 foreach ($box in @($fromBox, $toBox)) {
     $box.DropDownStyle = 'DropDownList'
+    $box.DropDownWidth = 650
+    $box.DropDownWidth = 600
     $box.SetBounds(178, $(if ($box -eq $fromBox) { 18 } else { 68 }), 360, 29)
-    foreach ($stop in $stops) {
+    foreach ($stop in $(if ($box -eq $fromBox) { $stops } else { $targets })) {
         $suffix = if ($box -eq $fromBox -and -not $stop.fromSupported) { ' (unsupported FROM)' } else { '' }
-        [void]$box.Items.Add(('{0:D2}  {1}{2}' -f [int]$stop.index, $stop.name, $suffix))
+        [void]$box.Items.Add(('{0}  {1}{2}' -f $stop.content, $stop.name, $suffix))
     }
     $form.Controls.Add($box)
 }
-[void]$toBox.Items.Add('DEV  Sagittarius A*')
 $fromBox.SelectedIndex = 0
 $toBox.SelectedIndex = 1
 
@@ -93,12 +95,8 @@ function Add-QueueButton($text, $top, $action) {
     return $button
 }
 $addQueueButton = Add-QueueButton 'Add' 162 {
-    if ($toBox.SelectedIndex -lt $stops.Count) {
-        $stop = $stops[$toBox.SelectedIndex]
-        [void]$queue.Add([pscustomobject]@{ Token = [string]$stop.index; Name = $stop.name })
-    } else {
-        [void]$queue.Add([pscustomobject]@{ Token = 'sgra'; Name = 'Sagittarius A*' })
-    }
+    $stop = $targets[$toBox.SelectedIndex]
+    [void]$queue.Add([pscustomobject]@{ Token = $stop.token; Id = $stop.id; Name = "$($stop.content)  $($stop.name)" })
     Refresh-Queue
 }
 $removeQueueButton = Add-QueueButton 'Remove' 196 {
@@ -126,11 +124,17 @@ $launchQueue.SetBounds(330, 350, 140, 34)
 $form.Controls.Add($launchQueue)
 
 $status = [System.Windows.Forms.Label]::new()
-$status.Text = 'Local developer build only. Fullscreen exits on input.'
+$status.Text = 'V8 production entries / V9 development previews. Isolated local build. V9 tests return to FROM after observation; fullscreen exits on input.'
 $status.SetBounds(20, 405, 520, 45)
 $form.Controls.Add($status)
 
 function Start-DestinationTest($isQueue) {
+    $testExecutable = Join-Path $hostRepo 'artifacts\destination-jump\host\TheReachScreensaver.exe'
+    if (@(Get-Process -Name TheReachScreensaver -ErrorAction SilentlyContinue |
+        Where-Object { $_.Path -eq $testExecutable }).Count -gt 0) {
+        $status.Text = 'Exit the current test before starting another destination.'
+        return
+    }
     $launch.Enabled = $false
     $launchQueue.Enabled = $false
     try {
@@ -140,24 +144,33 @@ function Start-DestinationTest($isQueue) {
         }
         if ($isQueue) {
             if ($queue.Count -eq 0) { throw 'Add at least one destination to the queue.' }
-            $previousToken = [string]$from.index
+            $previousId = $from.id
             for ($i = 0; $i -lt $queue.Count; $i++) {
-                if ($queue[$i].Token -eq $previousToken) {
+                if ($queue[$i].Id -eq $previousId) {
                     throw "Queue destination $($i + 1) repeats the previous stop."
                 }
-                $previousToken = $queue[$i].Token
+                $previousId = $queue[$i].Id
+            }
+            $tokens = @($queue | ForEach-Object { $_.Token })
+            if (($tokens -match '^v9-stage').Count -gt 0 -and $tokens[-1] -ne [string]$from.index) {
+                $tokens += [string]$from.index
             }
             $routeArgs = '--reach-dev-queue {0} {1} {2} /s' -f [int]$from.index,
-                (($queue | ForEach-Object { $_.Token }) -join ','), [int]$duration.Value
+                ($tokens -join ','), [int]$duration.Value
         } else {
-            if ($toBox.SelectedIndex -ge $stops.Count) { throw 'Add Sagittarius A* to the queue and select Start journey.' }
-            $to = $stops[$toBox.SelectedIndex]
-            if ($from.index -eq $to.index) { throw 'FROM and TO must be different itinerary stops.' }
-            $routeArgs = '--reach-dev-route {0} {1} {2} /s' -f [int]$from.index,
-                [int]$to.index, [int]$duration.Value
+            $to = $targets[$toBox.SelectedIndex]
+            if ($to.token -eq [string]$from.index) { throw 'FROM and TO must be different itinerary stops.' }
+            if ($to.content -like 'V9*') {
+                $routeArgs = '--reach-dev-queue {0} {1},{0} {2} /s' -f [int]$from.index,
+                    $to.token, [int]$duration.Value
+            } else {
+                $routeArgs = '--reach-dev-route {0} {1} {2} /s' -f [int]$from.index,
+                    [int]$to.index, [int]$duration.Value
+            }
         }
 
-        $devDist = Join-Path $universeRepo 'dist\destination-test'
+        $devDist = Join-Path $hostRepo 'artifacts\destination-jump\web'
+        $devHost = Join-Path $hostRepo 'artifacts\destination-jump\host'
         $status.Text = 'Building isolated developer web bundle...'
         [System.Windows.Forms.Application]::DoEvents()
         $previousDevFlag = [Environment]::GetEnvironmentVariable('VITE_REACH_DEV_TEST', 'Process')
@@ -182,19 +195,17 @@ function Start-DestinationTest($isQueue) {
         Push-Location $hostRepo
         try {
             $ErrorActionPreference = 'Continue'
-            $hostOutput = (& dotnet build .\TheReachScreensaver.csproj -c Debug --no-restore -v:q 2>&1 | Out-String)
+            $hostOutput = (& dotnet build .\TheReachScreensaver.csproj -c Debug --no-restore -o $devHost -v:q 2>&1 | Out-String)
             if ($LASTEXITCODE -ne 0) { throw "Screensaver build failed: $hostOutput" }
         } finally {
             $ErrorActionPreference = $previousErrorPreference
             Pop-Location
         }
-        $debugDir = Join-Path $hostRepo 'bin\Debug\net10.0-windows'
+        $debugDir = $devHost
         $exe = Join-Path $debugDir 'TheReachScreensaver.exe'
-        $scr = Join-Path $debugDir 'TheReachScreensaver.scr'
         if (-not (Test-Path -LiteralPath $exe)) { throw "Debug screensaver executable is missing: $exe" }
-        Copy-Item -LiteralPath $exe -Destination $scr -Force
 
-        $start = [Diagnostics.ProcessStartInfo]::new($scr)
+        $start = [Diagnostics.ProcessStartInfo]::new($exe)
         $start.UseShellExecute = $false
         $start.WorkingDirectory = $debugDir
         $start.Arguments = $routeArgs
@@ -229,7 +240,13 @@ if ($UiSelfTest) {
         if ($queue.Count -ne 1) { throw 'Remove did not update the queue.' }
         $clearQueueButton.PerformClick()
         if ($queue.Count -ne 0 -or $queueBox.Items.Count -ne 0) { throw 'Clear did not empty the queue.' }
-        Write-Output 'PASS destination queue UI Add, Remove, Up, Down, Clear'
+        foreach ($target in $itinerary.development) {
+            $toBox.SelectedIndex = $stops.Count + [array]::IndexOf(@($itinerary.development), $target)
+            $addQueueButton.PerformClick()
+            if ($queue[$queue.Count - 1].Token -ne $target.token) { throw 'V9 selection identity mismatch.' }
+        }
+        $clearQueueButton.PerformClick()
+        Write-Output 'PASS V9 canonical selections and destination queue UI Add, Remove, Up, Down, Clear'
     } finally { $form.Close() }
     return
 }

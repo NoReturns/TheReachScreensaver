@@ -1,0 +1,31 @@
+node.exe : src\reach\ReachCountdownOverlay.ts (64:8) [EMPTY_IMPORT_META] `import.meta` may not be a valid
+syntax with the `cjs` output format.
+PASS fresh Earth opening without save data
+PASS planet observation save, restore, remaining duration, and continuity through the next phase
+PASS departure save, restore, remaining duration, and continuity through the next phase
+PASS interplanetary cruise save, restore, remaining duration, and continuity through the next phase
+PASS moving moon flyby save, restore, remaining duration, and continuity through the next phase
+PASS Pioneer observation save, restore, remaining duration, and continuity through the next phase
+PASS Voyager observation save, restore, remaining duration, and continuity through the next phase
+PASS iss observation save, restore, remaining duration, and continuity through the next phase
+PASS hubble observation save, restore, remaining duration, and continuity through the next phase
+PASS jwst observation save, restore, remaining duration, and continuity through the next phase
+PASS juno observation save, restore, remaining duration, and continuity through the next phase
+PASS newhorizons observation save, restore, remaining duration, and continuity through the next phase
+PASS parker observation save, restore, remaining duration, and continuity through the next phase
+PASS corrupt, incompatible, removed-body, invalid-quaternion, index, and checkpoint-preservation guards
+PASS production bounds, test durations, and non-finite random input for all 47 stops
+PASS eight spacecraft resolve to catalogue positions, parents, appearances, and local GLBs
+PASS all 47 test-mode arrivals and travel legs
+PASS geometric Solar System separation and adaptive km/AU/LY display
+PASS mid-flight progress, pause, restart, exactly-once arrival, and leg validation
+PASS six anchors, auto rotation, display gating, formatting, and DOM update throttle
+PASS 1-4 display panorama fixtures, negative and stacked coordinates, and primary-only frame publication
+PASS production timing draws once per new phase and never rerolls on resume
+PASS test-to-production switch preserves active flight and applies to the next flyby
+PASS production-to-test switch retains observation, then uses 30-second travel and 8-second flyby
+PASS legacy v1 cruise retains its duration and adopts the selected profile afterward
+PASS v1 route migration preserves active departure, cruise, index, odometer, and round trips
+PASS v1 and v2 observation, departure, flyby, and cruise migration
+PASS old nonadjacent legs, transitional reloads, countdown, odometer, and v3 successor
+PASS direct preview routes approach, observe, stop, and cannot restore as production saves

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "galaxy:g3",
+    "label": "Large Magellanic Cloud",
+    "index": 3,
+    "type": "Irr",
+    "radiusPc": 4950,
+    "centerPc": [
+      2738.072265625,
+      -49835.53515625,
+      2987.019775390625
+    ],
+    "distancePc": 49999.99891180188
+  },
+  {
+    "id": "galaxy:g4",
+    "label": "Small Magellanic Cloud",
+    "index": 4,
+    "type": "Irr",
+    "radiusPc": 2900,
+    "centerPc": [
+      17533.818359375,
+      -55106.0625,
+      19413.578125
+    ],
+    "distancePc": 60999.99939449951
+  },
+  {
+    "id": "galaxy:g5",
+    "label": "M32",
+    "index": 5,
+    "type": "E",
+    "radiusPc": 1250,
+    "centerPc": [
+      564807.5,
+      413874.03125,
+      -295467.03125
+    ],
+    "distancePc": 759999.9949704371
+  },
+  {
+    "id": "galaxy:g1",
+    "label": "Andromeda (M31)",
+    "index": 1,
+    "type": "S",
+    "radiusPc": 23000,
+    "centerPc": [
+      576099.4375,
+      428792.0625,
+      -304379.375
+    ],
+    "distancePc": 779999.9991514173
+  },
+  {
+    "id": "galaxy:g6",
+    "label": "M110",
+    "index": 6,
+    "type": "E",
+    "radiusPc": 2600,
+    "centerPc": [
+      602911.0625,
+      457644.53125,
+      -315372.375
+    ],
+    "distancePc": 820000.0007201536
+  },
+  {
+    "id": "galaxy:g2",
+    "label": "Triangulum (M33)",
+    "index": 2,
+    "type": "S",
+    "radiusPc": 9000,
+    "centerPc": [
+      662835.75,
+      278569.84375,
+      -434335.84375
+    ],
+    "distancePc": 840000.0086255871
+  },
+  {
+    "id": "galaxy:g16",
+    "label": "NGC 300",
+    "index": 16,
+    "type": "S",
+    "radiusPc": 10000,
+    "centerPc": [
+      1460725.875,
+      -1207528.75,
+      134737.734375
+    ],
+    "distancePc": 1900000.0055356806
+  },
+  {
+    "id": "galaxy:g14",
+    "label": "Sculptor Galaxy (NGC 253)",
+    "index": 14,
+    "type": "SB",
+    "radiusPc": 13500,
+    "centerPc": [
+      3096728.25,
+      -1631031.25,
+      -3399.180908203125
+    ],
+    "distancePc": 3500000.049607924
+  },
+  {
+    "id": "galaxy:g20",
+    "label": "Cigar Galaxy (M82)",
+    "index": 20,
+    "type": "Irr",
+    "radiusPc": 5500,
+    "centerPc": [
+      -1041469,
+      2762112.75,
+      -1880445.5
+    ],
+    "distancePc": 3499999.971449116
+  },
+  {
+    "id": "galaxy:g19",
+    "label": "Bode's Galaxy (M81)",
+    "index": 19,
+    "type": "S",
+    "radiusPc": 13500,
+    "centerPc": [
+      -1101286.625,
+      2820512.75,
+      -1947273.75
+    ],
+    "distancePc": 3599999.925104932
+  },
+  {
+    "id": "galaxy:g17",
+    "label": "Centaurus A",
+    "index": 17,
+    "type": "S0",
+    "radiusPc": 12500,
+    "centerPc": [
+      -2587356.75,
+      -1975975.625,
+      1959873.875
+    ],
+    "distancePc": 3800000.030035818
+  },
+  {
+    "id": "galaxy:g22",
+    "label": "Pinwheel Galaxy (M101)",
+    "index": 22,
+    "type": "S",
+    "radiusPc": 26000,
+    "centerPc": [
+      -3204040.5,
+      5531201,
+      -316128.59375
+    ],
+    "distancePc": 6399999.790299028
+  },
+  {
+    "id": "galaxy:g36",
+    "label": "M106",
+    "index": 36,
+    "type": "SB",
+    "radiusPc": 20000,
+    "centerPc": [
+      -4865682,
+      5015547.5,
+      -1734767.75
+    ],
+    "distancePc": 7199999.805300019
+  },
+  {
+    "id": "galaxy:g23",
+    "label": "Whirlpool Galaxy (M51)",
+    "index": 23,
+    "type": "S",
+    "radiusPc": 11500,
+    "centerPc": [
+      -5400087.5,
+      6677341,
+      -460625.96875
+    ],
+    "distancePc": 8600000.239594422
+  },
+  {
+    "id": "galaxy:g24",
+    "label": "Sombrero Galaxy (M104)",
+    "index": 24,
+    "type": "S0",
+    "radiusPc": 14500,
+    "centerPc": [
+      -9260349,
+      -1125145.5,
+      2267154
+    ],
+    "distancePc": 9600000.16967121
+  },
+  {
+    "id": "galaxy:g25",
+    "label": "Virgo A (M87)",
+    "index": 25,
+    "type": "E",
+    "radiusPc": 20000,
+    "centerPc": [
+      -15873323,
+      4083116.5,
+      570779.125
+    ],
+    "distancePc": 16400000.372696245
+  }
+]

@@ -73,3 +73,17 @@ The WebView2 Evergreen Runtime is a separately installed prerequisite.
 Additional catalogue, model, and imagery sources are listed in
 licenses/Universe-NOTICE.md. NASA media guidance:
 https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+V9 photographic encounters (existing local assets)
+NGC 346: ESA/Hubble & NASA, A. Nota, P. Massey, E. Sabbi, C. Murray,
+M. Zamani (ESA/Hubble). https://esahubble.org/images/heic2502a/
+NGC 604: Hui Yang (University of Illinois) and NASA/ESA.
+https://esahubble.org/images/opo9627c/
+Both: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Terms: https://esahubble.org/copyright/
+Cropped, resized, JPEG-encoded; NGC 604 also rotated with an existing credit
+overlay. Image-derived 3D clouds are visual approximations. Not MIT assets.
+No NASA/ESA or contributor endorsement is implied.
+
+Basis Universal transcoder and Draco decoder: Apache-2.0.
+Full terms: licenses/Basis-LICENSE.txt and licenses/Draco-LICENSE.txt.

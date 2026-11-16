@@ -1,0 +1,15 @@
+PASS lmcx1: identity/host, approach/observe/depart, lens/anchor, odometer and four fresh reconstructions
+PASS lmcx3: identity/host, approach/observe/depart, lens/anchor, odometer and four fresh reconstructions
+PASS l-g1: identity/host, approach/observe/depart, lens/anchor, odometer and four fresh reconstructions
+PASS l-ngc206: identity/host, approach/observe/depart, lens/anchor, odometer and four fresh reconstructions
+PASS m31star: identity/host, approach/observe/depart, lens/anchor, odometer and four fresh reconstructions
+PASS cenastar: identity/host, approach/observe/depart, lens/anchor, odometer and four fresh reconstructions
+PASS m87star: identity/host, approach/observe/depart, lens/anchor, odometer and four fresh reconstructions
+PASS lmcx1 <-> galaxy:g3: both frame transitions, parent allocation, return anchor, leg=46324539311914456 km
+PASS lmcx3 <-> galaxy:g3: both frame transitions, parent allocation, return anchor, leg=160371814192467900 km
+PASS l-g1 <-> galaxy:g1: both frame transitions, parent allocation, return anchor, leg=863892150678897500 km
+PASS l-ngc206 <-> galaxy:g1: both frame transitions, parent allocation, return anchor, leg=1323539968684131600 km
+PASS m31star <-> galaxy:g1: both frame transitions, parent allocation, return anchor, leg=0 km
+PASS cenastar <-> galaxy:g17: both frame transitions, parent allocation, return anchor, leg=0 km
+PASS m87star <-> galaxy:g25: both frame transitions, parent allocation, return anchor, leg=0 km
+PASS seven unique targets, 28 fresh reconstructions, seven parent round trips, invalid references/presentations and production isolation

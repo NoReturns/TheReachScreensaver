@@ -1,0 +1,72 @@
+[
+  {
+    "path": "src/reach/JourneyState.ts",
+    "unchanged": true,
+    "sha256": "F602FB0A6B3A63A5299CC5BA4E3443769B80F1324B35F0A631BC6C3192F736D6"
+  },
+  {
+    "path": "src/reach/ReachGalaxyEncounter.ts",
+    "unchanged": true,
+    "sha256": "9F17A6DBDDE46BFD3D6450A37944839A063851BC1CAF5658900A0D2489484A00"
+  },
+  {
+    "path": "src/reach/ReachTiming.ts",
+    "unchanged": true,
+    "sha256": "D8CC5D178FFC4AC608835680D6C0C2E890063A028F44B40BD52FFBE74ECC6017"
+  },
+  {
+    "path": "src/main.ts",
+    "unchanged": true,
+    "sha256": "23C11C6C3BEADC74D5F500B4681F2BE50B29B639F32544F3DD37FF1E707188CD"
+  },
+  {
+    "path": "src/ui/UI.ts",
+    "unchanged": true,
+    "sha256": "265EE198314BACAE70867ED8EFC0239294FF01892FA6130D89FB4674A993355D"
+  },
+  {
+    "path": "src/galaxy/galaxies.ts",
+    "unchanged": true,
+    "sha256": "FEC25B2FA42249F9E4A1494996615BFBCF4326B114166D76712C63DF45EAF1DF"
+  },
+  {
+    "path": "src/galaxy/GalaxyModel.ts",
+    "unchanged": true,
+    "sha256": "58F086E40E4C67705C1467A829CDF4126048490D16B5E23842883520422F4979"
+  },
+  {
+    "path": "src/data/landmarks.ts",
+    "unchanged": true,
+    "sha256": "AAF2A0EAE4A9440C77E4B7D02D383A5308E09E5F504517FCE3AE8D5468A0F4B7"
+  },
+  {
+    "path": "src/data/blackholes.ts",
+    "unchanged": true,
+    "sha256": "1F240985503204497E9DCF5B6B95761C48CC26B919005B94E84D2E3B8393095C"
+  },
+  {
+    "path": "src/render/BlackHolePass.ts",
+    "unchanged": true,
+    "sha256": "0136AA7D8C536A23E9F3C89A4DF4DABCF479B3F248E79A83D263909C0979DA19"
+  },
+  {
+    "path": "src/render/shaders/blackhole.frag",
+    "unchanged": true,
+    "sha256": "8670FD6AFDA95EEDC4EA976F8EEB25F21D82B4555DE97AF3055EFD06892B6EB9"
+  },
+  {
+    "path": "src/render/LandmarkSprites.ts",
+    "unchanged": true,
+    "sha256": "BC2303494EBAD2D7B51EB3A3182EF269327CF0400D4AFF184E013BBAD8A8D4CA"
+  },
+  {
+    "path": "src/render/shaders/landmark.frag",
+    "unchanged": true,
+    "sha256": "26A2EAB00D009A6D5E10669EB376036609EF22BD8B2F224F5E548DB21CFB354A"
+  },
+  {
+    "path": "vite.config.ts",
+    "unchanged": true,
+    "sha256": "657B16854A2A46291A82D93B3CC2FAA1CE06EF2B0D39B73CB8FEA99A5DD0E75F"
+  }
+]

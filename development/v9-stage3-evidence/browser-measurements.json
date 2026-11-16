@@ -1,0 +1,1092 @@
+[
+  {
+    "id": "galaxy:g3",
+    "label": "Large Magellanic Cloud",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 0,
+        "points": 260000,
+        "visible": true
+      },
+      {
+        "index": 3,
+        "points": 69700,
+        "visible": true
+      },
+      {
+        "index": 4,
+        "points": 57400,
+        "visible": true
+      }
+    ],
+    "radiusPc": 4950,
+    "type": "Irr",
+    "distanceRadii": 5.731352958254025,
+    "angularRadiusDeg": 9.996902987900551,
+    "beforeClouds": [
+      0,
+      3,
+      13
+    ],
+    "phases": [
+      "earth:observe",
+      "earth:departure",
+      "galaxy:g3:cruise",
+      "galaxy:g3:observe"
+    ],
+    "advanceCpuMs": 5.799999997019768,
+    "transitionRaf": {
+      "frames": 180,
+      "meanMs": 5.553333333349888,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.699999999998909,
+      "maxMs": 11.100000000000364,
+      "fps": 180.0720288109878
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360112,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.699999999998909,
+      "maxMs": 6.199999999998909,
+      "fps": 179.99601116872753
+    },
+    "render": {
+      "frame": 36825,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 40,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 153369261,
+      "totalBytes": 193404837,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g4",
+    "label": "Small Magellanic Cloud",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 0,
+        "points": 260000,
+        "visible": true
+      },
+      {
+        "index": 3,
+        "points": 69700,
+        "visible": true
+      },
+      {
+        "index": 4,
+        "points": 57400,
+        "visible": true
+      }
+    ],
+    "radiusPc": 2900,
+    "type": "Irr",
+    "distanceRadii": 5.731352958254015,
+    "angularRadiusDeg": 9.996902987900569,
+    "beforeClouds": [
+      0,
+      3,
+      4
+    ],
+    "phases": [
+      "galaxy:g3:observe",
+      "galaxy:g3:departure",
+      "galaxy:g4:cruise",
+      "galaxy:g4:observe"
+    ],
+    "advanceCpuMs": 7.4000000059604645,
+    "transitionRaf": {
+      "frames": 181,
+      "meanMs": 5.504972375682375,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 5.69999999999709,
+      "fps": 181.65395423551854
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360106,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 6.099999999998545,
+      "fps": 179.9960111687277
+    },
+    "render": {
+      "frame": 113145,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 40,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 154127724,
+      "totalBytes": 188162208,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g5",
+    "label": "M32",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 5,
+        "points": 47500,
+        "visible": true
+      },
+      {
+        "index": 1,
+        "points": 160000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 1250,
+    "type": "E",
+    "distanceRadii": 6.775782597294219,
+    "angularRadiusDeg": 8.455964855773573,
+    "beforeClouds": [
+      0,
+      3,
+      4
+    ],
+    "phases": [
+      "galaxy:g4:observe",
+      "galaxy:g4:departure",
+      "galaxy:g5:cruise",
+      "galaxy:g5:observe"
+    ],
+    "advanceCpuMs": 6.700000002980232,
+    "transitionRaf": {
+      "frames": 176,
+      "meanMs": 5.6767045454460625,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 38.900000000001455,
+      "fps": 176.15854268868281
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360127,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 6.100000000005821,
+      "fps": 179.99601116872705
+    },
+    "render": {
+      "frame": 121320,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 39,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 149026088,
+      "totalBytes": 183133428,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g1",
+    "label": "Andromeda (M31)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 1,
+        "points": 160000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 23000,
+    "type": "S",
+    "distanceRadii": 5.202972033607533,
+    "angularRadiusDeg": 11.012125212857566,
+    "beforeClouds": [
+      5,
+      1
+    ],
+    "phases": [
+      "galaxy:g5:observe",
+      "galaxy:g5:departure",
+      "galaxy:g1:cruise",
+      "galaxy:g1:observe"
+    ],
+    "advanceCpuMs": 6.0999999940395355,
+    "transitionRaf": {
+      "frames": 181,
+      "meanMs": 5.518232044223593,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.700000000004366,
+      "maxMs": 5.899999999994179,
+      "fps": 181.2174609523327
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555124653739616,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.80000000000291,
+      "fps": 180.01396230178506
+    },
+    "render": {
+      "frame": 129675,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 149631067,
+      "totalBytes": 181803707,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g6",
+    "label": "M110",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 1,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 6,
+        "points": 55600,
+        "visible": true
+      }
+    ],
+    "radiusPc": 2600,
+    "type": "E",
+    "distanceRadii": 6.775782597294208,
+    "angularRadiusDeg": 8.455964855773596,
+    "beforeClouds": [
+      1
+    ],
+    "phases": [
+      "galaxy:g1:observe",
+      "galaxy:g1:departure",
+      "galaxy:g6:cruise",
+      "galaxy:g6:observe"
+    ],
+    "advanceCpuMs": 6.5,
+    "transitionRaf": {
+      "frames": 181,
+      "meanMs": 5.498895027624325,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 11.099999999998545,
+      "fps": 181.85471717070178
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555955678670352,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 5.900000000001455,
+      "fps": 179.98703694470785
+    },
+    "render": {
+      "frame": 171255,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 39,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 146747484,
+      "totalBytes": 183360440,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g2",
+    "label": "Triangulum (M33)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 1,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 2,
+        "points": 94000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 9000,
+    "type": "S",
+    "distanceRadii": 5.202972033607547,
+    "angularRadiusDeg": 11.01212521285753,
+    "beforeClouds": [
+      1,
+      6
+    ],
+    "phases": [
+      "galaxy:g6:observe",
+      "galaxy:g6:departure",
+      "galaxy:g2:cruise",
+      "galaxy:g2:observe"
+    ],
+    "advanceCpuMs": 6.600000001490116,
+    "transitionRaf": {
+      "frames": 179,
+      "meanMs": 5.584916201125676,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 22.30000000000291,
+      "fps": 179.0537161145665
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360087,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 5.7000000000116415,
+      "fps": 179.99601116872833
+    },
+    "render": {
+      "frame": 179490,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 39,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 153452363,
+      "totalBytes": 185730499,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g16",
+    "label": "NGC 300",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 16,
+        "points": 100000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 10000,
+    "type": "S",
+    "distanceRadii": 5.2029720336075584,
+    "angularRadiusDeg": 11.012125212857502,
+    "beforeClouds": [
+      1,
+      2
+    ],
+    "phases": [
+      "galaxy:g2:observe",
+      "galaxy:g2:departure",
+      "galaxy:g16:cruise",
+      "galaxy:g16:observe"
+    ],
+    "advanceCpuMs": 6.399999998509884,
+    "transitionRaf": {
+      "frames": 179,
+      "meanMs": 5.575977653631317,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 16.70000000001164,
+      "fps": 179.34074742009716
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555401662049862,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 5.7000000000116415,
+      "fps": 180.0049862877088
+    },
+    "render": {
+      "frame": 187800,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 152435001,
+      "totalBytes": 186975313,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g14",
+    "label": "Sculptor Galaxy (NGC 253)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 14,
+        "points": 121000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 13500,
+    "type": "SB",
+    "distanceRadii": 5.202972033607554,
+    "angularRadiusDeg": 11.012125212857532,
+    "beforeClouds": [
+      16
+    ],
+    "phases": [
+      "galaxy:g16:observe",
+      "galaxy:g16:departure",
+      "galaxy:g14:cruise",
+      "galaxy:g14:observe"
+    ],
+    "advanceCpuMs": 6.399999998509884,
+    "transitionRaf": {
+      "frames": 178,
+      "meanMs": 5.601123595530716,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 22.19999999999709,
+      "fps": 178.53560681966138
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555955678670352,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.7000000000116415,
+      "fps": 179.98703694470785
+    },
+    "render": {
+      "frame": 196125,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 161672828,
+      "totalBytes": 190361996,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g20",
+    "label": "Cigar Galaxy (M82)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 20,
+        "points": 73000,
+        "visible": true
+      },
+      {
+        "index": 19,
+        "points": 121000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 5500,
+    "type": "Irr",
+    "distanceRadii": 5.731352958254004,
+    "angularRadiusDeg": 9.996902987900413,
+    "beforeClouds": [
+      14
+    ],
+    "phases": [
+      "galaxy:g14:observe",
+      "galaxy:g14:departure",
+      "galaxy:g20:cruise",
+      "galaxy:g20:observe"
+    ],
+    "advanceCpuMs": 6.800000004470348,
+    "transitionRaf": {
+      "frames": 175,
+      "meanMs": 5.683999999991502,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 38.80000000000291,
+      "fps": 175.93244194255718
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360087,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.80000000000291,
+      "fps": 179.99601116872833
+    },
+    "render": {
+      "frame": 275085,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 39,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 151890288,
+      "totalBytes": 182756400,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g19",
+    "label": "Bode's Galaxy (M81)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 20,
+        "points": 73000,
+        "visible": true
+      },
+      {
+        "index": 19,
+        "points": 121000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 13500,
+    "type": "S",
+    "distanceRadii": 5.202972033607551,
+    "angularRadiusDeg": 11.012125212857507,
+    "beforeClouds": [
+      20,
+      19
+    ],
+    "phases": [
+      "galaxy:g20:observe",
+      "galaxy:g20:departure",
+      "galaxy:g19:cruise",
+      "galaxy:g19:observe"
+    ],
+    "advanceCpuMs": 6.399999998509884,
+    "transitionRaf": {
+      "frames": 181,
+      "meanMs": 5.51436464088401,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 5.7000000000116415,
+      "fps": 181.34455465384124
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360087,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.7000000000116415,
+      "fps": 179.99601116872833
+    },
+    "render": {
+      "frame": 283395,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 39,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 149700157,
+      "totalBytes": 182757937,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g17",
+    "label": "Centaurus A",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 17,
+        "points": 115000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 12500,
+    "type": "S0",
+    "distanceRadii": 5.2029720336075505,
+    "angularRadiusDeg": 11.012125212857537,
+    "beforeClouds": [
+      20,
+      19
+    ],
+    "phases": [
+      "galaxy:g19:observe",
+      "galaxy:g19:departure",
+      "galaxy:g17:cruise",
+      "galaxy:g17:observe"
+    ],
+    "advanceCpuMs": 6.200000002980232,
+    "transitionRaf": {
+      "frames": 179,
+      "meanMs": 5.577653631284884,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 16.80000000000291,
+      "fps": 179.28685897436003
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360127,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.7000000000116415,
+      "fps": 179.99601116872705
+    },
+    "render": {
+      "frame": 291675,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 160787780,
+      "totalBytes": 185976556,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g22",
+    "label": "Pinwheel Galaxy (M101)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 22,
+        "points": 160000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 26000,
+    "type": "S",
+    "distanceRadii": 5.2029720336075345,
+    "angularRadiusDeg": 11.01212521285752,
+    "beforeClouds": [
+      17
+    ],
+    "phases": [
+      "galaxy:g17:observe",
+      "galaxy:g17:departure",
+      "galaxy:g22:cruise",
+      "galaxy:g22:observe"
+    ],
+    "advanceCpuMs": 6,
+    "transitionRaf": {
+      "frames": 177,
+      "meanMs": 5.631073446327667,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 27.89999999999418,
+      "fps": 177.58603391190982
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360127,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.7000000000116415,
+      "fps": 179.99601116872705
+    },
+    "render": {
+      "frame": 299880,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 151018857,
+      "totalBytes": 185288245,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g36",
+    "label": "M106",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 36,
+        "points": 160000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 20000,
+    "type": "SB",
+    "distanceRadii": 5.20297203360752,
+    "angularRadiusDeg": 11.012125212857562,
+    "beforeClouds": [
+      22
+    ],
+    "phases": [
+      "galaxy:g22:observe",
+      "galaxy:g22:departure",
+      "galaxy:g36:cruise",
+      "galaxy:g36:observe"
+    ],
+    "advanceCpuMs": 6.300000004470348,
+    "transitionRaf": {
+      "frames": 177,
+      "meanMs": 5.627683615810774,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 27.79999999998836,
+      "fps": 177.69300271083756
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555401662049862,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.80000000000291,
+      "fps": 180.0049862877088
+    },
+    "render": {
+      "frame": 340035,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 155186302,
+      "totalBytes": 186547026,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g23",
+    "label": "Whirlpool Galaxy (M51)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 23,
+        "points": 109000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 11500,
+    "type": "S",
+    "distanceRadii": 5.202972033607521,
+    "angularRadiusDeg": 11.012125212857503,
+    "beforeClouds": [
+      36
+    ],
+    "phases": [
+      "galaxy:g36:observe",
+      "galaxy:g36:departure",
+      "galaxy:g23:cruise",
+      "galaxy:g23:observe"
+    ],
+    "advanceCpuMs": 5.799999997019768,
+    "transitionRaf": {
+      "frames": 180,
+      "meanMs": 5.553888888905446,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 16.59999999999127,
+      "fps": 180.05401620432468
+    },
+    "steadyRaf": {
+      "frames": 360,
+      "meanMs": 5.571111111111128,
+      "p50Ms": 5.599999999991269,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 11.10000000000582,
+      "fps": 179.4974072596724
+    },
+    "render": {
+      "frame": 348300,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 162813935,
+      "totalBytes": 189599095,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g24",
+    "label": "Sombrero Galaxy (M104)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 24,
+        "points": 127000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 14500,
+    "type": "S0",
+    "distanceRadii": 5.202972033607564,
+    "angularRadiusDeg": 11.012125212857475,
+    "beforeClouds": [
+      23
+    ],
+    "phases": [
+      "galaxy:g23:observe",
+      "galaxy:g23:departure",
+      "galaxy:g24:cruise",
+      "galaxy:g24:observe"
+    ],
+    "advanceCpuMs": 6.699999995529652,
+    "transitionRaf": {
+      "frames": 179,
+      "meanMs": 5.5731843575668085,
+      "p50Ms": 5.599999999976717,
+      "p95Ms": 5.699999999982538,
+      "maxMs": 16.70000000001164,
+      "fps": 179.43063351964713
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360127,
+      "p50Ms": 5.599999999976717,
+      "p95Ms": 5.699999999982538,
+      "maxMs": 5.7000000000116415,
+      "fps": 179.99601116872705
+    },
+    "render": {
+      "frame": 356565,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 38,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 152805886,
+      "totalBytes": 184195354,
+      "limitBytes": 4395630592
+    }
+  },
+  {
+    "id": "galaxy:g25",
+    "label": "Virgo A (M87)",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "targetCloudVisible": true,
+    "clouds": [
+      {
+        "index": 25,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 21589,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 21603,
+        "points": 160000,
+        "visible": true
+      }
+    ],
+    "radiusPc": 20000,
+    "type": "E",
+    "distanceRadii": 6.775782597294157,
+    "angularRadiusDeg": 8.455964855773592,
+    "beforeClouds": [
+      24
+    ],
+    "phases": [
+      "galaxy:g24:observe",
+      "galaxy:g24:departure",
+      "galaxy:g25:cruise",
+      "galaxy:g25:observe"
+    ],
+    "advanceCpuMs": 5.899999998509884,
+    "transitionRaf": {
+      "frames": 173,
+      "meanMs": 5.77341040462421,
+      "p50Ms": 5.599999999976717,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 50,
+      "fps": 173.2078494193052
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360127,
+      "p50Ms": 5.599999999976717,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 6,
+      "fps": 179.99601116872705
+    },
+    "render": {
+      "frame": 364785,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 40,
+      "textures": 15
+    },
+    "jsHeap": {
+      "usedBytes": 162032900,
+      "totalBytes": 197373164,
+      "limitBytes": 4395630592
+    }
+  }
+]

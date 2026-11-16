@@ -1,0 +1,10 @@
+V8 ordered IDs SHA-256: 610c3064f5faac9f788a1dc44234a84dca961559da9caec4a1fcd921242facfd
+PASS stable identities, encounter types, V8 list/order and no production V9 registration
+l-ngc346: host=Küçük Macellan Bulutu, distancePc=59570.81623105358, system=null
+l-m31v1: host=Andromeda (M31), distancePc=795329.4045250481, system=l23
+l-ngc604: host=Üçgen (M33), distancePc=836214.8959811453, system=null
+PASS finite host-relative positions, sightlines, outbound distance order and stellar frame
+PASS l-ngc346 approach, observation, departure/progression, odometer and three fresh reconstructions
+PASS star:l23 approach, observation, departure/progression, odometer and three fresh reconstructions
+PASS l-ngc604 approach, observation, departure/progression, odometer and three fresh reconstructions
+PASS no unrelated-body fallback, final departure, offline asset identities; 9 reconstruction cases total

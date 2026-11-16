@@ -10,8 +10,8 @@ internal static class JourneyResetSelfTest
     private const string Host = "reach.example";
     private const string Url = "https://reach.example/index.html?reach=1";
     private const string PopulatedCheckpoint = """
-        {"schema":1,"itinerary":{"id":"solar-system-41","version":1},"destinationId":"mars",
-        "routeIndex":2,"phase":{"kind":"observe","elapsed":8,"duration":30},
+        {"schema":1,"itinerary":{"id":"solar-system-41","version":9},"destinationId":"mars",
+        "routeIndex":5,"direction":"outbound","cycleItineraryVersion":9,"phase":{"kind":"observe","elapsed":8,"duration":30},
         "simulation":{"jd":2460000,"rate":1},"frame":{"starId":"c0"},
         "odometer":{"completedKm":123456789,"roundTrips":3,"leg":null},
         "camera":{"position":[1000000,2000000,3000000],"orientation":[0,0,0,1],
@@ -96,20 +96,20 @@ internal static class JourneyResetSelfTest
                 schema = 1,
                 itinerary = new { id = "solar-system-41", version },
                 destinationId,
+                direction = "outbound",
+                cycleItineraryVersion = version,
                 routeIndex = 0,
                 phase = new { kind = "observe" },
                 odometer = new { completedKm, roundTrips = 0, leg = (object?)null }
             });
 
-        Check(JourneyReset.IsFreshCheckpoint(Probe(Fresh(4))), "fresh V4 checkpoint accepted");
-        Check(JourneyReset.IsFreshCheckpoint(Probe(Fresh(5))), "fresh V5 checkpoint accepted");
-        Check(JourneyReset.IsFreshCheckpoint(Probe(Fresh(6))), "fresh V6 checkpoint accepted");
-        Check(JourneyReset.IsFreshCheckpoint(Probe(Fresh(7))), "fresh V7 checkpoint accepted");
-        Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(8))), "unsupported V8 checkpoint rejected");
-        Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(6, destinationId: "mars"))),
-            "non-Earth V6 checkpoint rejected");
-        Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(6, completedKm: 1))),
-            "nonzero V6 odometer rejected");
+        foreach (var version in new[] { 4, 5, 6, 7, 8, 10 })
+            Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(version))), $"non-V9 checkpoint {version} rejected");
+        Check(JourneyReset.IsFreshCheckpoint(Probe(Fresh(9))), "fresh V9 checkpoint accepted");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(9, destinationId: "mars"))),
+            "non-Earth V9 checkpoint rejected");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(9, completedKm: 1))),
+            "nonzero V9 odometer rejected");
         Check(!JourneyReset.IsFreshCheckpoint(Probe(null)), "missing checkpoint rejected");
         Check(!JourneyReset.IsFreshCheckpoint(Probe("invalid")), "invalid checkpoint rejected");
     }
@@ -134,7 +134,7 @@ internal static class JourneyResetSelfTest
         var settingsHash = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(settings)));
         var assetHash = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(asset)));
 
-        var marker = Path.Combine(root, "pending-journey-reset.txt");
+        var marker = Path.Combine(root, "pending-journey-reset-v9.txt");
         Check(JourneyReset.PendingToken(root) is null && !File.Exists(marker), "cancelled reset leaves no marker");
         var heldName = "Local\\ReachJourneyResetFixtureHeld-" + Guid.NewGuid().ToString("N");
         using (var held = new Mutex(false, heldName))
@@ -167,7 +167,7 @@ internal static class JourneyResetSelfTest
 
         var seed = await NewView(form, environment, site);
         await Navigate(seed.CoreWebView2, "https://reach.example/index.html");
-        var setupScript = "localStorage.setItem('" + JourneyReset.CheckpointKey + "', "
+        var setupScript = "localStorage.setItem('the-reach:journey:v1','retained V8 fixture history'); localStorage.setItem('" + JourneyReset.CheckpointKey + "', "
             + JsonSerializer.Serialize(PopulatedCheckpoint) + "); "
             + "localStorage.setItem('reach:test:preference', 'keep'); "
             + "localStorage.setItem('the-reach:journey:pilot-proxima:v4', 'pilot-keep'); true";
@@ -178,7 +178,8 @@ internal static class JourneyResetSelfTest
         await Navigate(oldVoyage.CoreWebView2, Url);
         await WaitForReady(oldVoyage.CoreWebView2);
         var old = await ReadCheckpoint(oldVoyage.CoreWebView2);
-        Check(old.GetProperty("itinerary").GetProperty("version").GetInt32() == 7
+        Check(old.GetProperty("itinerary").GetProperty("version").GetInt32() == 9
+            && old.GetProperty("cycleItineraryVersion").GetInt32() == 9
             && old.GetProperty("destinationId").GetString() == "mars"
             && old.GetProperty("odometer").GetProperty("completedKm").GetDouble() == 123456789
             && old.GetProperty("odometer").GetProperty("roundTrips").GetInt32() == 3,
@@ -204,15 +205,16 @@ internal static class JourneyResetSelfTest
         }
         Check(fresh, "reset starts a fresh Earth voyage with zero odometer and round trips");
         var freshCheckpoint = await ReadCheckpoint(resetVoyage.CoreWebView2);
-        Check(freshCheckpoint.GetProperty("itinerary").GetProperty("version").GetInt32() == 7,
-            "reset confirms a fresh V7 itinerary");
+        Check(freshCheckpoint.GetProperty("itinerary").GetProperty("version").GetInt32() == 9
+            && freshCheckpoint.GetProperty("cycleItineraryVersion").GetInt32() == 9,
+            "reset confirms a fresh V9 itinerary");
         Check(JourneyReset.PendingToken(root) == token, "marker remains until fresh checkpoint confirmation");
         Check(JourneyReset.Complete(token!, root) && JourneyReset.PendingToken(root) is null,
             "marker cleared only after fresh checkpoint");
         var otherKeys = await resetVoyage.CoreWebView2.ExecuteScriptAsync(
             "JSON.stringify([localStorage.getItem('reach:test:preference'), "
-            + "localStorage.getItem('the-reach:journey:pilot-proxima:v4')])");
-        Check(JsonSerializer.Deserialize<string>(otherKeys) == "[\"keep\",\"pilot-keep\"]",
+            + "localStorage.getItem('the-reach:journey:pilot-proxima:v4'), localStorage.getItem('the-reach:journey:v1')])");
+        Check(JsonSerializer.Deserialize<string>(otherKeys) == "[\"keep\",\"pilot-keep\",\"retained V8 fixture history\"]",
             "unrelated localStorage keys remain unchanged");
         RemoveView(form, resetVoyage);
 
@@ -226,6 +228,42 @@ internal static class JourneyResetSelfTest
             && afterRestart.GetProperty("odometer").GetProperty("roundTrips").GetInt32() == 0,
             "fresh voyage persists through restart without stale restoration");
         RemoveView(form, restarted);
+
+        // Optional bounded production encounter review, confined to this temporary profile.
+        var smokePath = Environment.GetEnvironmentVariable("REACH_V9_SMOKE_FIXTURES");
+        if (!string.IsNullOrWhiteSpace(smokePath))
+        {
+            using var smokes = JsonDocument.Parse(File.ReadAllText(smokePath));
+            var captures = Environment.GetEnvironmentVariable("REACH_V9_SMOKE_OUTPUT")
+                ?? Path.Combine(root, "captures");
+            Directory.CreateDirectory(captures);
+            foreach (var sample in smokes.RootElement.EnumerateArray())
+            {
+                var name = sample.GetProperty("name").GetString()!;
+                if (name.Any(c => !char.IsAsciiLetterOrDigit(c) && c != '-'))
+                    throw new InvalidDataException("Invalid fixture capture name.");
+                var seedView = await NewView(form, environment, site);
+                await Navigate(seedView.CoreWebView2, "https://reach.example/index.html");
+                await seedView.CoreWebView2.ExecuteScriptAsync("localStorage.setItem('" + JourneyReset.CheckpointKey
+                    + "', " + JsonSerializer.Serialize(sample.GetProperty("state").GetRawText()) + ")");
+                RemoveView(form, seedView);
+                var view = await NewView(form, environment, dist);
+                await Navigate(view.CoreWebView2, Url);
+                await WaitForReady(view.CoreWebView2);
+                await Task.Delay(sample.GetProperty("dwellMs").GetInt32());
+                var actual = await ReadCheckpoint(view.CoreWebView2);
+                var card = await view.CoreWebView2.ExecuteScriptAsync("document.getElementById('info-name')?.textContent");
+                using (var capture = File.Create(Path.Combine(captures, name + ".png")))
+                    await view.CoreWebView2.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png, capture);
+                File.WriteAllText(Path.Combine(captures, name + ".json"), JsonSerializer.Serialize(new
+                    { checkpoint = actual, card, url = view.CoreWebView2.Source }));
+                Check(actual.GetProperty("itinerary").GetProperty("version").GetInt32() == 9,
+                    name + " production V9, normal-speed dwell and native render");
+                var legacy = await view.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v1')");
+                Check(JsonSerializer.Deserialize<string>(legacy) == "retained V8 fixture history", name + " V8 key unchanged");
+                RemoveView(form, view);
+            }
+        }
 
         Check(settingsHash == Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(settings)))
             && assetHash == Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(asset))),

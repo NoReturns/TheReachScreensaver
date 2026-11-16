@@ -1,0 +1,7 @@
+PASS catalogue IDs, isolated Stage 2 route, Stage 1 identities, and unchanged V8 order/version
+PASS galaxy:g4: Irr, radius=2900 pc, centre=60999.99939449951 pc, observation=5.7313529582540275 radii; travel/approach/observe/departure restarts
+PASS galaxy:g1: S, radius=23000 pc, centre=779999.9991514173 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g25: E, radius=20000 pc, centre=16400000.372696245 pc, observation=6.775782597294192 radii; travel/approach/observe/departure restarts
+PASS 12 independent reconstructions, exactly-once odometer, final departure, invalid IDs, initial galaxy and invalid FOV
+PASS mismatched galaxy route identity rejected explicitly
+PASS active galaxy cloud priority in crowded fields, bounded slots and unchanged non-galaxy allocation order

@@ -1,0 +1,628 @@
+[
+  {
+    "id": "lmcx1",
+    "label": "LMC X-1",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "hostCloudVisible": true,
+    "hostGalaxyId": "g3",
+    "clouds": [
+      {
+        "index": 0,
+        "points": 260000,
+        "visible": true
+      },
+      {
+        "index": 3,
+        "points": 69700,
+        "visible": true
+      },
+      {
+        "index": 4,
+        "points": 57400,
+        "visible": true
+      }
+    ],
+    "targetKind": "blackhole",
+    "bodyRadiusKm": 32.19043795737833,
+    "distanceRadii": 181.99999999994364,
+    "lens": {
+      "enabled": true,
+      "diskInner": 3,
+      "diskOuter": 26,
+      "diskBrightness": 1.4,
+      "diskTemperature": 28000,
+      "quality": 1
+    },
+    "targetRadiusProxyDeg": 0.31481355937566674,
+    "beforeClouds": [
+      0,
+      3,
+      13
+    ],
+    "phases": [
+      "earth:observe",
+      "earth:departure",
+      "lmcx1:cruise",
+      "lmcx1:observe"
+    ],
+    "advanceCpuMs": 7.399999998509884,
+    "transitionRaf": {
+      "frames": 158,
+      "meanMs": 6.324683544332091,
+      "p50Ms": 5.599999999999909,
+      "p95Ms": 5.699999999999818,
+      "maxMs": 94.39999999999986,
+      "fps": 158.11067747352465
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.55595567867036,
+      "p50Ms": 5.599999999999909,
+      "p95Ms": 5.699999999999818,
+      "maxMs": 6,
+      "fps": 179.9870369447076
+    },
+    "render": {
+      "frame": 8379,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 18,
+      "textures": 14
+    },
+    "jsHeap": {
+      "usedBytes": 408116814,
+      "totalBytes": 478173886,
+      "limitBytes": 4395630592
+    },
+    "frameStars": [
+      {
+        "id": "lmcx1-star",
+        "radiusKm": 11826900,
+        "distanceKm": 25389876.524169173,
+        "projected": {
+          "x": -1.3784238187079847,
+          "y": -0.12535154115580316,
+          "z": 1.0000000001175677
+        },
+        "angularRadiusDeg": 27.76276259091997
+      }
+    ]
+  },
+  {
+    "id": "lmcx3",
+    "label": "LMC X-3",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "hostCloudVisible": true,
+    "hostGalaxyId": "g3",
+    "clouds": [
+      {
+        "index": 0,
+        "points": 260000,
+        "visible": true
+      },
+      {
+        "index": 3,
+        "points": 69700,
+        "visible": true
+      },
+      {
+        "index": 4,
+        "points": 57400,
+        "visible": true
+      }
+    ],
+    "targetKind": "blackhole",
+    "bodyRadiusKm": 20.613693297477134,
+    "distanceRadii": 168.00000000008646,
+    "lens": {
+      "enabled": true,
+      "diskInner": 3,
+      "diskOuter": 24,
+      "diskBrightness": 1,
+      "diskTemperature": 20000,
+      "quality": 1
+    },
+    "targetRadiusProxyDeg": 0.3410483205835554,
+    "beforeClouds": [
+      0,
+      3,
+      4
+    ],
+    "phases": [
+      "lmcx1:observe",
+      "lmcx1:departure",
+      "lmcx3:cruise",
+      "lmcx3:observe"
+    ],
+    "advanceCpuMs": 1.5,
+    "transitionRaf": {
+      "frames": 179,
+      "meanMs": 5.5608938547652516,
+      "p50Ms": 5.599999999999454,
+      "p95Ms": 5.699999999999818,
+      "maxMs": 11.099999999999454,
+      "fps": 179.82720514312248
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360112,
+      "p50Ms": 5.599999999999454,
+      "p95Ms": 5.699999999999818,
+      "maxMs": 6.100000000000364,
+      "fps": 179.99601116872753
+    },
+    "render": {
+      "frame": 17291,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 18,
+      "textures": 14
+    },
+    "jsHeap": {
+      "usedBytes": 431045780,
+      "totalBytes": 478188520,
+      "limitBytes": 4395630592
+    },
+    "frameStars": [
+      {
+        "id": "lmcx3-star",
+        "radiusKm": 2991510,
+        "distanceKm": 9178703.54895335,
+        "projected": {
+          "x": 1.3427759890392033,
+          "y": -0.1204692055598934,
+          "z": 1.0000000003071565
+        },
+        "angularRadiusDeg": 19.021235985047397
+      }
+    ]
+  },
+  {
+    "id": "l-g1",
+    "label": "Mayall II / G1",
+    "observationElapsed": 5.09999999999971,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "hostCloudVisible": true,
+    "hostGalaxyId": "g1",
+    "clouds": [
+      {
+        "index": 1,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 5,
+        "points": 47500,
+        "visible": true
+      }
+    ],
+    "targetKind": "cluster",
+    "landmarkRadiusPc": 15,
+    "distanceRadii": null,
+    "lens": {
+      "enabled": false,
+      "diskInner": 3,
+      "diskOuter": 24,
+      "diskBrightness": 1,
+      "diskTemperature": 20000,
+      "quality": 1
+    },
+    "targetRadiusProxyDeg": 10.565572385784298,
+    "beforeClouds": [
+      0,
+      3,
+      4
+    ],
+    "phases": [
+      "lmcx3:observe",
+      "lmcx3:departure",
+      "l-g1:cruise",
+      "l-g1:observe"
+    ],
+    "advanceCpuMs": 17.100000001490116,
+    "transitionRaf": {
+      "frames": 175,
+      "meanMs": 5.697142857134344,
+      "p50Ms": 5.599999999999454,
+      "p95Ms": 5.699999999998909,
+      "maxMs": 33.30000000000018,
+      "fps": 175.52657973947993
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360112,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.699999999998909,
+      "maxMs": 5.700000000000728,
+      "fps": 179.99601116872753
+    },
+    "render": {
+      "frame": 25523,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 20,
+      "textures": 14
+    },
+    "jsHeap": {
+      "usedBytes": 423428846,
+      "totalBytes": 488320362,
+      "limitBytes": 4395630592
+    },
+    "frameStars": [
+      {
+        "id": "sun",
+        "radiusKm": 695700,
+        "distanceKm": 23603127418532045000,
+        "projected": {
+          "x": 0.004301060297414936,
+          "y": -0.10945574635290886,
+          "z": 1.0000000000000007
+        },
+        "angularRadiusDeg": 1.6887878076680078e-12
+      }
+    ]
+  },
+  {
+    "id": "l-ngc206",
+    "label": "NGC 206",
+    "observationElapsed": 5.09999999999971,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "hostCloudVisible": true,
+    "hostGalaxyId": "g1",
+    "clouds": [
+      {
+        "index": 1,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 6,
+        "points": 55600,
+        "visible": true
+      }
+    ],
+    "targetKind": "cluster",
+    "landmarkRadiusPc": 500,
+    "distanceRadii": null,
+    "lens": {
+      "enabled": false,
+      "diskInner": 3,
+      "diskOuter": 24,
+      "diskBrightness": 1,
+      "diskTemperature": 20000,
+      "quality": 1
+    },
+    "targetRadiusProxyDeg": 10.565572385786606,
+    "beforeClouds": [
+      1,
+      5
+    ],
+    "phases": [
+      "l-g1:observe",
+      "l-g1:departure",
+      "l-ngc206:cruise",
+      "l-ngc206:observe"
+    ],
+    "advanceCpuMs": 26.299999997019768,
+    "transitionRaf": {
+      "frames": 180,
+      "meanMs": 5.551666666683215,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 38.89999999999418,
+      "fps": 180.1260882612463
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555955678670372,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 5.700000000004366,
+      "fps": 179.9870369447072
+    },
+    "render": {
+      "frame": 147083,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 20,
+      "textures": 14
+    },
+    "jsHeap": {
+      "usedBytes": 162691879,
+      "totalBytes": 233856679,
+      "limitBytes": 4395630592
+    },
+    "frameStars": [
+      {
+        "id": "sun",
+        "radiusKm": 695700,
+        "distanceKm": 25277587937672210000,
+        "projected": {
+          "x": 0.16849243789288973,
+          "y": 0.04283980981702231,
+          "z": 1.0000000000000007
+        },
+        "angularRadiusDeg": 1.5769176198906782e-12
+      }
+    ]
+  },
+  {
+    "id": "m31star",
+    "label": "M31*",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "hostCloudVisible": true,
+    "hostGalaxyId": "g1",
+    "clouds": [
+      {
+        "index": 1,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 6,
+        "points": 55600,
+        "visible": true
+      },
+      {
+        "index": 5,
+        "points": 47500,
+        "visible": true
+      }
+    ],
+    "targetKind": "blackhole",
+    "bodyRadiusKm": 413455166.42504275,
+    "distanceRadii": 95.99999999999997,
+    "lens": {
+      "enabled": true,
+      "diskInner": 3,
+      "diskOuter": 12,
+      "diskBrightness": 0.12,
+      "diskTemperature": 5000,
+      "quality": 1
+    },
+    "targetRadiusProxyDeg": 0.5968418305070176,
+    "beforeClouds": [
+      1,
+      6
+    ],
+    "phases": [
+      "l-ngc206:observe",
+      "l-ngc206:departure",
+      "m31star:cruise",
+      "m31star:observe"
+    ],
+    "advanceCpuMs": 18.599999994039536,
+    "transitionRaf": {
+      "frames": 171,
+      "meanMs": 5.828070175464756,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 61.10000000000582,
+      "fps": 171.58338350314315
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555678670360106,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 6.30000000000291,
+      "fps": 179.9960111687277
+    },
+    "render": {
+      "frame": 155835,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 16,
+      "textures": 14
+    },
+    "jsHeap": {
+      "usedBytes": 181477777,
+      "totalBytes": 237645745,
+      "limitBytes": 4395630592
+    },
+    "frameStars": []
+  },
+  {
+    "id": "cenastar",
+    "label": "Centaurus A*",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "hostCloudVisible": true,
+    "hostGalaxyId": "g17",
+    "clouds": [
+      {
+        "index": 17,
+        "points": 115000,
+        "visible": true
+      }
+    ],
+    "targetKind": "blackhole",
+    "bodyRadiusKm": 162428815.38126677,
+    "distanceRadii": 143.99999999999974,
+    "lens": {
+      "enabled": true,
+      "diskInner": 3,
+      "diskOuter": 18,
+      "diskBrightness": 1.1,
+      "diskTemperature": 8000,
+      "quality": 1
+    },
+    "targetRadiusProxyDeg": 0.39789055583924815,
+    "beforeClouds": [
+      1,
+      6,
+      5
+    ],
+    "phases": [
+      "m31star:observe",
+      "m31star:departure",
+      "cenastar:cruise",
+      "cenastar:observe"
+    ],
+    "advanceCpuMs": 0.8999999985098839,
+    "transitionRaf": {
+      "frames": 166,
+      "meanMs": 5.99337349399384,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 83.39999999999418,
+      "fps": 166.85093979244468
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.556232686980618,
+      "p50Ms": 5.599999999998545,
+      "p95Ms": 5.69999999999709,
+      "maxMs": 5.900000000001455,
+      "fps": 179.97806361551474
+    },
+    "render": {
+      "frame": 164507,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 14,
+      "textures": 14
+    },
+    "jsHeap": {
+      "usedBytes": 186035437,
+      "totalBytes": 246394637,
+      "limitBytes": 4395630592
+    },
+    "frameStars": []
+  },
+  {
+    "id": "m87star",
+    "label": "M87*",
+    "observationElapsed": 5.0000000000000515,
+    "viewport": [
+      1280,
+      720
+    ],
+    "phase": "observe",
+    "hostCloudVisible": true,
+    "hostGalaxyId": "g25",
+    "clouds": [
+      {
+        "index": 25,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 21589,
+        "points": 160000,
+        "visible": true
+      },
+      {
+        "index": 21603,
+        "points": 160000,
+        "visible": true
+      }
+    ],
+    "targetKind": "blackhole",
+    "bodyRadiusKm": 19196132726.876987,
+    "distanceRadii": 128.00000000000023,
+    "lens": {
+      "enabled": true,
+      "diskInner": 3,
+      "diskOuter": 16,
+      "diskBrightness": 0.9,
+      "diskTemperature": 7500,
+      "quality": 1
+    },
+    "targetRadiusProxyDeg": 0.44762783103047066,
+    "beforeClouds": [
+      17
+    ],
+    "phases": [
+      "cenastar:observe",
+      "cenastar:departure",
+      "m87star:cruise",
+      "m87star:observe"
+    ],
+    "advanceCpuMs": 0.8999999985098839,
+    "transitionRaf": {
+      "frames": 160,
+      "meanMs": 6.235000000027867,
+      "p50Ms": 5.599999999976717,
+      "p95Ms": 5.699999999982538,
+      "maxMs": 116.60000000000582,
+      "fps": 160.38492381644437
+    },
+    "steadyRaf": {
+      "frames": 361,
+      "meanMs": 5.555955678670393,
+      "p50Ms": 5.599999999976717,
+      "p95Ms": 5.600000000005821,
+      "maxMs": 5.7000000000116415,
+      "fps": 179.98703694470652
+    },
+    "render": {
+      "frame": 545675,
+      "calls": 1,
+      "triangles": 1,
+      "points": 0,
+      "lines": 0
+    },
+    "gpuObjectCounts": {
+      "geometries": 16,
+      "textures": 14
+    },
+    "jsHeap": {
+      "usedBytes": 183970450,
+      "totalBytes": 244453482,
+      "limitBytes": 4395630592
+    },
+    "frameStars": []
+  }
+]

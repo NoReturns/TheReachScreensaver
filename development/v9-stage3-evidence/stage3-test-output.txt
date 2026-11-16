@@ -1,0 +1,20 @@
+PASS catalogue IDs, isolated Stage 3 route, Stage 1 identities, and unchanged V8 order/version
+PASS galaxy:g3: Irr, radius=4950 pc, centre=49999.99891180188 pc, observation=5.731352958254028 radii; travel/approach/observe/departure restarts
+PASS galaxy:g4: Irr, radius=2900 pc, centre=60999.99939449951 pc, observation=5.7313529582540275 radii; travel/approach/observe/departure restarts
+PASS galaxy:g5: E, radius=1250 pc, centre=759999.9949704371 pc, observation=6.775782597294192 radii; travel/approach/observe/departure restarts
+PASS galaxy:g1: S, radius=23000 pc, centre=779999.9991514173 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g6: E, radius=2600 pc, centre=820000.0007201536 pc, observation=6.775782597294192 radii; travel/approach/observe/departure restarts
+PASS galaxy:g2: S, radius=9000 pc, centre=840000.0086255871 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g16: S, radius=10000 pc, centre=1900000.0055356806 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g14: SB, radius=13500 pc, centre=3500000.049607924 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g20: Irr, radius=5500 pc, centre=3499999.971449116 pc, observation=5.731352958254028 radii; travel/approach/observe/departure restarts
+PASS galaxy:g19: S, radius=13500 pc, centre=3599999.925104932 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g17: S0, radius=12500 pc, centre=3800000.030035818 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g22: S, radius=26000 pc, centre=6399999.790299028 pc, observation=5.202972033607543 radii; travel/approach/observe/departure restarts
+PASS galaxy:g36: SB, radius=20000 pc, centre=7199999.805300019 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g23: S, radius=11500 pc, centre=8600000.239594422 pc, observation=5.202972033607544 radii; travel/approach/observe/departure restarts
+PASS galaxy:g24: S0, radius=14500 pc, centre=9600000.16967121 pc, observation=5.202972033607543 radii; travel/approach/observe/departure restarts
+PASS galaxy:g25: E, radius=20000 pc, centre=16400000.372696245 pc, observation=6.775782597294192 radii; travel/approach/observe/departure restarts
+PASS 64 independent reconstructions, exactly-once odometer, final departure, invalid IDs, initial galaxy and invalid FOV
+PASS mismatched galaxy route identity rejected explicitly
+PASS active galaxy cloud priority in crowded fields, bounded slots and unchanged non-galaxy allocation order

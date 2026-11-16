@@ -1,0 +1,3 @@
+PASS Tarantula resolution, coordinates, FOV, camera, card, approach/observation/departure restore, and return odometer
+PASS WOH G64 to Tarantula round trip repeats; seven checkpoint restores, frames, camera targets, card, and odometer
+PASS continuous Orion, Crab, Tarantula approach, observation, departure, and repeat

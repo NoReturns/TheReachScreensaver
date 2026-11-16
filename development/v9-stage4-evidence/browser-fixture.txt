@@ -1,0 +1,70 @@
+      app.time.paused = true;
+      const fixturePanel = document.createElement('pre');
+      fixturePanel.id = 'stage4-status';
+      fixturePanel.hidden = true;
+      fixturePanel.style.cssText = 'position:fixed;left:8px;top:40px;z-index:9999;color:white;background:#000e;font:11px monospace;max-height:600px;overflow:auto';
+      fixturePanel.textContent = 'STAGE 4 DEVELOPMENT FIXTURE: F8 advances one normal encounter; F9 toggles diagnostics';
+      document.body.append(fixturePanel);
+      let fixtureIndex = 0;
+      let fixtureBusy = false;
+      const fixtureNeutral = {flush:()=>({dx:0,dy:0,wheel:0,pinch:0,panX:0,panY:0}),down:()=>false};
+      const summarizeIntervals = (items) => {
+        const sorted = [...items].sort((a,b)=>a-b);
+        const mean = items.reduce((a,b)=>a+b,0)/Math.max(1,items.length);
+        return {frames:items.length,meanMs:mean,p50Ms:sorted[Math.floor(sorted.length*.5)],
+          p95Ms:sorted[Math.min(sorted.length-1,Math.floor(sorted.length*.95))],maxMs:Math.max(...items),fps:1000/mean};
+      };
+      window.addEventListener('keydown', (event) => {
+        if (event.code !== 'F8' && event.code !== 'F9') return;
+        event.preventDefault(); event.stopImmediatePropagation();
+        if (event.code === 'F9') {fixturePanel.hidden=!fixturePanel.hidden;return;}
+        if (fixtureBusy || !app.reach || fixtureIndex >= REACH_ROUTE.stops.length-1) return;
+        fixtureBusy = true; fixturePanel.hidden = true; fixturePanel.dataset.ready = 'false';
+        const next = REACH_ROUTE.stops[++fixtureIndex];
+        const beforeClouds = [...app.clouds.keys()];
+        const started = performance.now(); const phases = [];
+        app.time.paused = false;
+        for (let n=0;n<2000;n++) {
+          const state=app.reach.capture();
+          const tag=state.destinationId+':'+state.phase.kind;
+          if (phases.at(-1)!==tag) phases.push(tag);
+          if (state.destinationId===next.id && state.phase.kind==='observe' && state.phase.elapsed>=5) break;
+          app.time.advance(.1); app.universe.update(app.time.jd,app.time.t);
+          if (!app.reach.directing) app.camera.update(.1,fixtureNeutral,app.engine.width,app.engine.height,app.engine.localVerticalFovRad);
+          app.reach.update(.1,false);
+        }
+        app.time.paused = true;
+        const reached=app.reach.capture();
+        if (reached.destinationId!==next.id || reached.phase.kind!=='observe') throw new Error('Stage 4 fixture did not reach '+next.id);
+        const advanceCpuMs=performance.now()-started;
+        const transition=[],steady=[]; const sampleStart=performance.now(); let previous=sampleStart;
+        const sample = (now) => {
+          const elapsed=now-sampleStart;
+          (elapsed<1000?transition:steady).push(now-previous); previous=now;
+          if (elapsed<3000) {requestAnimationFrame(sample);return;}
+          const index=Number(next.hostGalaxyId.slice(1));
+          const g=app.universe.galaxies, model=g.model(index);
+          const cloud=app.clouds.get(index);
+          const info=app.engine.renderer.info;
+          const memory=performance.memory;
+          const body=next.ref.kind==='body'?app.universe.get(next.ref.bodyId):null;
+          const marker=next.ref.kind==='landmark'?app.universe.landmark(next.ref.landmarkId):null;
+          const lens=app.engine.blackHole;
+          const frameStars=app.universe.current.bodies.filter(b=>b.data.type==='star').map(b=>{
+            const r=b.position.clone().sub(app.camera.position);
+            const projected=app.projectScenePoint(r.clone());
+            return {id:b.id,radiusKm:b.radius,distanceKm:r.length(),projected,angularRadiusDeg:Math.asin(Math.min(1,b.radius/r.length()))*180/Math.PI};
+          });
+          const result={id:next.id,label:next.label,observationElapsed:reached.phase.elapsed,
+            viewport:[app.engine.width,app.engine.height],phase:reached.phase.kind,
+            hostCloudVisible:!!cloud?.points.visible,hostGalaxyId:next.hostGalaxyId,clouds:[...app.clouds].map(([i,c])=>({index:i,points:c.points.geometry.getAttribute('position').count,visible:c.points.visible})),
+            targetKind:body?.data.type??marker?.def.kind, bodyRadiusKm:body?.radius, landmarkRadiusPc:marker?.def.radiusPc, distanceRadii:body?app.camera.position.distanceTo(body.position)/body.radius:null, frameStars, lens:{enabled:lens.enabled,diskInner:lens.uniforms.uDiskInner.value,diskOuter:lens.uniforms.uDiskOuter.value,diskBrightness:lens.uniforms.uDiskBright.value,diskTemperature:lens.uniforms.uDiskTemp.value,quality:lens.quality},
+            targetRadiusProxyDeg:body?Math.asin(body.radius/app.camera.position.distanceTo(body.position))*180/Math.PI:app.landmarkSprites.angularRadius(app.universe.landmarks.indexOf(marker))*180/Math.PI,
+            beforeClouds,phases,advanceCpuMs,transitionRaf:summarizeIntervals(transition),steadyRaf:summarizeIntervals(steady),
+            render:{...info.render},gpuObjectCounts:{...info.memory},
+            jsHeap:memory?{usedBytes:memory.usedJSHeapSize,totalBytes:memory.totalJSHeapSize,limitBytes:memory.jsHeapSizeLimit}:null};
+          fixturePanel.textContent=JSON.stringify(result,null,2);
+          fixturePanel.dataset.target=next.id; fixturePanel.dataset.ready='true'; fixtureBusy=false;
+        };
+        requestAnimationFrame(sample);
+      },true);

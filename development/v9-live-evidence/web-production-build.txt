@@ -1,0 +1,38 @@
+
+> youreyesinthespace@0.1.0 build
+> tsc --noEmit && vite build --outDir C:\Storage\Screensaver\artifacts\v9-live\stage\dist
+
+vite v8.3.1 building client environment for production...
+transforming...
+✓ 153 modules transformed.
+
+(!) outDir C:\Storage\Screensaver\artifacts\v9-live\stage\dist is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+rendering chunks...
+computing gzip size...
+../Screensaver/artifacts/v9-live/stage/dist/index.html                                20.29 kB │ gzip:   6.01 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/basis_transcoder-o4Hde_L7.js       57.52 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/draco_wasm_wrapper-fZCQGLGb.js     58.45 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/draco_wasm_wrapper-DxJM36Ib.js     58.76 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/draco_decoder-Z1_iN-Ht.wasm       192.42 kB │ gzip:  64.11 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/draco_decoder-C32yEggz.wasm       285.74 kB │ gzip:  89.66 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/basis_transcoder-VXdx5NbI.wasm    527.33 kB │ gzip: 248.94 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/draco_decoder-fzg4nYZr.js         719.41 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/index-CtG7g_ls.css                 24.40 kB │ gzip:   5.71 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/ui-_q2-UkIg.js                     37.11 kB │ gzip:  14.91 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/ui-B8U5Nh9N.js                     38.33 kB │ gzip:  15.49 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/ui-_0A62Nkx.js                     39.68 kB │ gzip:  15.46 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/ui-SmuCF_Od.js                     40.04 kB │ gzip:  15.67 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/data-snFJgX6j.js                  206.12 kB │ gzip:  76.51 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/data-SwDUTrU3.js                  218.23 kB │ gzip:  81.37 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/data-NkJwjyqL.js                  220.25 kB │ gzip:  79.72 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/data-CgZlSIqx.js                  225.99 kB │ gzip:  81.73 kB
+../Screensaver/artifacts/v9-live/stage/dist/assets/index-Bw1TSF23.js               1,344.38 kB │ gzip: 391.18 kB
+
+✓ built in 497ms
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

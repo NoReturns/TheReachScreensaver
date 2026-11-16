@@ -1,0 +1,28 @@
+{
+  "localSha256": "0487bc8bbfece099ef701315c07a589e5925a4f57c25a557dd3ea5d6e3434259",
+  "officialReference": "https://cdn.esahubble.org/archives/images/screen/opo9627c.jpg",
+  "referenceSha256": "27466efc7402170a8668c12ab47fcf6d2104f5e0a5dafe3b7877254c612fb396",
+  "ratioMatches": 613,
+  "geometricInliers": 607,
+  "homography": [
+    [
+      0.00013428248301386504,
+      -0.512937131185406,
+      612.1137929487835
+    ],
+    [
+      0.5135993672637353,
+      0.0001124078249147486,
+      -107.61339814027916
+    ],
+    [
+      1.1920476509997333e-06,
+      -1.6719320820220866e-08,
+      1.0
+    ]
+  ],
+  "grayscaleCorrelationExcludingBottomCredit": 0.9847967469360872,
+  "referencePage": "https://esahubble.org/images/opo9627c/",
+  "credit": "Hui Yang (University of Illinois) and NASA/ESA",
+  "license": "CC BY 4.0 (ESA/Hubble usage terms)"
+}
