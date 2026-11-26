@@ -1,0 +1,81 @@
+﻿{
+    "PID":  25028,
+    "Argument":  "/s",
+    "Overrides":  [
+
+                  ],
+    "FirstCheckpoint":  {
+                            "keyVersion":  11,
+                            "sha256":  "4c517ab4c5b9ca6e71a83ba995544df691668412bd452af0b1d4610626291faf",
+                            "sequence":  29547,
+                            "itinerary":  {
+                                              "id":  "solar-system-41",
+                                              "version":  11
+                                          },
+                            "destination":  "earth",
+                            "phase":  "observe",
+                            "elapsed":  0,
+                            "odometer":  0,
+                            "roundTrips":  0
+                        },
+    "CruiseBeforeEscape":  {
+                               "keyVersion":  11,
+                               "sha256":  "49c306eacb9f30761a2f12c6a1e21a10f8cbc378dfd0976af987a3a365d40de3",
+                               "sequence":  29552,
+                               "itinerary":  {
+                                                 "id":  "solar-system-41",
+                                                 "version":  11
+                                             },
+                               "destination":  "iss",
+                               "phase":  "cruise",
+                               "elapsed":  30.00090000000011,
+                               "odometer":  0,
+                               "roundTrips":  0
+                           },
+    "CheckpointAfterEscape":  {
+                                  "keyVersion":  11,
+                                  "sha256":  "62f19d47540672dd7d98e2a1e3ff6a4b434674ffdf3a959c71fef26e0451660a",
+                                  "sequence":  29554,
+                                  "itinerary":  {
+                                                    "id":  "solar-system-41",
+                                                    "version":  11
+                                                },
+                                  "destination":  "iss",
+                                  "phase":  "cruise",
+                                  "elapsed":  34.63450000000014,
+                                  "odometer":  0,
+                                  "roundTrips":  0
+                              },
+    "Displays":  [
+                     {
+                         "Display":  "\\\\.\\DISPLAY1",
+                         "Canvas":  "3840x2160",
+                         "Scale":  1.5,
+                         "Primary":  false,
+                         "Sequence":  107,
+                         "Session":  "dde4569346c24a11958a3c488ec01d88",
+                         "DeveloperProjection":  null
+                     },
+                     {
+                         "Display":  "\\\\.\\DISPLAY2",
+                         "Canvas":  "1920x1080",
+                         "Scale":  1,
+                         "Primary":  false,
+                         "Sequence":  107,
+                         "Session":  "dde4569346c24a11958a3c488ec01d88",
+                         "DeveloperProjection":  null
+                     },
+                     {
+                         "Display":  "\\\\.\\DISPLAY3",
+                         "Canvas":  "2560x1440",
+                         "Scale":  1,
+                         "Primary":  true,
+                         "Sequence":  107,
+                         "Session":  "dde4569346c24a11958a3c488ec01d88",
+                         "DeveloperProjection":  null
+                     }
+                 ],
+    "EscapeVirtualKey":  "0x1B",
+    "ClosedWindows":  3,
+    "ExitCode":  0
+}

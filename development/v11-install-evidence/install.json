@@ -1,0 +1,151 @@
+﻿{
+    "Stage":  "C:\\Storage\\Screensaver\\artifacts\\v11-integration\\stage-final-v2",
+    "Installed":  "C:\\Users\\chaos\\AppData\\Local\\Programs\\TheReachScreensaver",
+    "ManifestEntries":  100,
+    "ManifestSHA256":  "A03927EBB502CCAE82DDB0842CCB2F395D99A2688D7B509FEEA1F1A33E3EED4B",
+    "InstalledBinarySHA256":  "D0FDF8CCBB967FE6149FDAF27C73F36AAF3E555286763B429CDDFEE15A7AFA91",
+    "Backup":  "C:\\Users\\chaos\\AppData\\Local\\TheReachScreensaver\\DeploymentBackups\\pre-inno-v1.0.0-20261126T182650Z-c46249d465104e85a628e34576202030",
+    "MovedOriginal":  "C:\\Users\\chaos\\AppData\\Local\\TheReachScreensaver\\DeploymentBackups\\pre-inno-v1.0.0-20261126T182650Z-c46249d465104e85a628e34576202030.original",
+    "RollbackManifest":  "C:\\Users\\chaos\\AppData\\Local\\TheReachScreensaver\\DeploymentBackups\\pre-inno-v1.0.0-20261126T182650Z-c46249d465104e85a628e34576202030.manifest.json",
+    "RollbackFiles":  101,
+    "RollbackBinarySHA256":  "929244ECD9EB701DD63B07381C6FD8159D4EEB73AB695479334983EAF6A2CDD5",
+    "WindowsBefore":  [
+                          {
+                              "Name":  "SCRNSAVE.EXE",
+                              "Exists":  true,
+                              "Kind":  "String",
+                              "Value":  "C:\\Users\\chaos\\AppData\\Local\\Programs\\THEREA~1\\THEREA~1.SCR"
+                          },
+                          {
+                              "Name":  "ScreenSaveActive",
+                              "Exists":  true,
+                              "Kind":  "String",
+                              "Value":  "1"
+                          },
+                          {
+                              "Name":  "ScreenSaveTimeOut",
+                              "Exists":  true,
+                              "Kind":  "String",
+                              "Value":  "300"
+                          },
+                          {
+                              "Name":  "ScreenSaverIsSecure",
+                              "Exists":  true,
+                              "Kind":  "String",
+                              "Value":  "0"
+                          }
+                      ],
+    "WindowsAfter":  [
+                         {
+                             "Name":  "SCRNSAVE.EXE",
+                             "Exists":  true,
+                             "Kind":  "String",
+                             "Value":  "C:\\Users\\chaos\\AppData\\Local\\Programs\\THEREA~1\\THEREA~1.SCR"
+                         },
+                         {
+                             "Name":  "ScreenSaveActive",
+                             "Exists":  true,
+                             "Kind":  "String",
+                             "Value":  "1"
+                         },
+                         {
+                             "Name":  "ScreenSaveTimeOut",
+                             "Exists":  true,
+                             "Kind":  "String",
+                             "Value":  "300"
+                         },
+                         {
+                             "Name":  "ScreenSaverIsSecure",
+                             "Exists":  true,
+                             "Kind":  "String",
+                             "Value":  "0"
+                         }
+                     ],
+    "OwnerBefore":  [
+                        {
+                            "Name":  "settings.json",
+                            "Exists":  true,
+                            "Hash":  "6B90E4500944D1A892427F3210042E95AF04FF19A5461F9B1313C696AA4F34E0"
+                        },
+                        {
+                            "Name":  "reach.ini",
+                            "Exists":  true,
+                            "Hash":  "9362CF56019B7D313072261C5D884C826A1BF23E80CF8EA22DAB07695586055D"
+                        },
+                        {
+                            "Name":  "state.json",
+                            "Exists":  true,
+                            "Hash":  "BED51965929C3B87C745E2D35537E3C400A6B45227008497B398F7A42FEBC9BE"
+                        },
+                        {
+                            "Name":  "pending-journey-reset-v9.txt",
+                            "Exists":  false,
+                            "Hash":  {
+
+                                     }
+                        },
+                        {
+                            "Name":  "pending-journey-reset-v10.txt",
+                            "Exists":  false,
+                            "Hash":  {
+
+                                     }
+                        },
+                        {
+                            "Name":  "pending-journey-reset-v11.txt",
+                            "Exists":  false,
+                            "Hash":  {
+
+                                     }
+                        },
+                        {
+                            "Name":  "Installation/previous-screensaver.json",
+                            "Exists":  true,
+                            "Hash":  "9AB4285B26901FB658C943BFD9F6CE26F9569023D61FFE3147F6636F93C9FF99"
+                        }
+                    ],
+    "OwnerAfter":  [
+                       {
+                           "Name":  "settings.json",
+                           "Exists":  true,
+                           "Hash":  "6B90E4500944D1A892427F3210042E95AF04FF19A5461F9B1313C696AA4F34E0"
+                       },
+                       {
+                           "Name":  "reach.ini",
+                           "Exists":  true,
+                           "Hash":  "9362CF56019B7D313072261C5D884C826A1BF23E80CF8EA22DAB07695586055D"
+                       },
+                       {
+                           "Name":  "state.json",
+                           "Exists":  true,
+                           "Hash":  "BED51965929C3B87C745E2D35537E3C400A6B45227008497B398F7A42FEBC9BE"
+                       },
+                       {
+                           "Name":  "pending-journey-reset-v9.txt",
+                           "Exists":  false,
+                           "Hash":  {
+
+                                    }
+                       },
+                       {
+                           "Name":  "pending-journey-reset-v10.txt",
+                           "Exists":  false,
+                           "Hash":  {
+
+                                    }
+                       },
+                       {
+                           "Name":  "pending-journey-reset-v11.txt",
+                           "Exists":  false,
+                           "Hash":  {
+
+                                    }
+                       },
+                       {
+                           "Name":  "Installation/previous-screensaver.json",
+                           "Exists":  true,
+                           "Hash":  "9AB4285B26901FB658C943BFD9F6CE26F9569023D61FFE3147F6636F93C9FF99"
+                       }
+                   ],
+    "PrelaunchJourneyByteIdentical":  true
+}

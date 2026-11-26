@@ -1,0 +1,224 @@
+{
+  "name": "v838",
+  "intervalMs": 2512.9452999999994,
+  "sequenceHz": [
+    29.845456644042358,
+    29.845456644042358,
+    29.845456644042358
+  ],
+  "rows": [
+    {
+      "view": {
+        "primary": false,
+        "sequence": 355,
+        "countdown": false,
+        "viewport": [
+          1920,
+          1080
+        ],
+        "viewOffset": {
+          "enabled": true,
+          "fullWidth": 8320,
+          "fullHeight": 2160,
+          "offsetX": 5696,
+          "offsetY": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "compositionShiftX": 704,
+        "projection": [
+          2.4125702855732536,
+          0,
+          0,
+          0,
+          0,
+          4.289013841019117,
+          0,
+          0,
+          2.599999999999999,
+          -0.9999999999999998,
+          -1.0000000000000004,
+          -1,
+          0,
+          0,
+          -0.0020000000000000005,
+          0
+        ],
+        "canvas": [
+          1920,
+          1080
+        ],
+        "contract": {
+          "schema": 1,
+          "sessionId": "c7ad3d4ccfdc436e8a91b6a2b3354592",
+          "isPrimaryDisplay": false,
+          "monitorBounds": {
+            "x": 2560,
+            "y": 360,
+            "width": 1920,
+            "height": 1080
+          },
+          "virtualDesktopBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 8320,
+            "height": 2160
+          },
+          "viewportOffsetX": 6400,
+          "viewportOffsetY": 1080,
+          "viewportWidth": 1920,
+          "viewportHeight": 1080,
+          "totalPanoramaWidth": 8320,
+          "totalPanoramaHeight": 2160,
+          "devicePixelRatio": 1
+        },
+        "developerProjection": null
+      },
+      "status": "",
+      "info": "\n        \n          \n            \n            \n            \n          \n          \n            ⌄\n            ✕\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+      "journeyKeys": []
+    },
+    {
+      "view": {
+        "primary": false,
+        "sequence": 355,
+        "countdown": false,
+        "viewport": [
+          2560,
+          1440
+        ],
+        "viewOffset": {
+          "enabled": true,
+          "fullWidth": 8320,
+          "fullHeight": 2160,
+          "offsetX": -704,
+          "offsetY": 0,
+          "width": 3840,
+          "height": 2160
+        },
+        "compositionShiftX": 704,
+        "projection": [
+          1.2062851427866268,
+          0,
+          0,
+          0,
+          0,
+          2.1445069205095586,
+          0,
+          0,
+          -1.533333333333333,
+          0,
+          -1.0000000000000004,
+          -1,
+          0,
+          0,
+          -0.0020000000000000005,
+          0
+        ],
+        "canvas": [
+          3840,
+          2160
+        ],
+        "contract": {
+          "schema": 1,
+          "sessionId": "c7ad3d4ccfdc436e8a91b6a2b3354592",
+          "isPrimaryDisplay": false,
+          "monitorBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 3840,
+            "height": 2160
+          },
+          "virtualDesktopBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 8320,
+            "height": 2160
+          },
+          "viewportOffsetX": 0,
+          "viewportOffsetY": 0,
+          "viewportWidth": 3840,
+          "viewportHeight": 2160,
+          "totalPanoramaWidth": 8320,
+          "totalPanoramaHeight": 2160,
+          "devicePixelRatio": 1.5
+        },
+        "developerProjection": null
+      },
+      "status": "",
+      "info": "\n        \n          \n            \n            \n            \n          \n          \n            ⌄\n            ✕\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+      "journeyKeys": []
+    },
+    {
+      "view": {
+        "primary": true,
+        "sequence": 355,
+        "countdown": true,
+        "viewport": [
+          2560,
+          1440
+        ],
+        "viewOffset": {
+          "enabled": true,
+          "fullWidth": 8320,
+          "fullHeight": 2160,
+          "offsetX": 3136,
+          "offsetY": 720,
+          "width": 2560,
+          "height": 1440
+        },
+        "compositionShiftX": 704,
+        "projection": [
+          1.80942771417994,
+          0,
+          0,
+          0,
+          0,
+          3.216760380764338,
+          0,
+          0,
+          0.20000000000000007,
+          -0.5000000000000001,
+          -1.0000000000000004,
+          -1,
+          0,
+          0,
+          -0.0020000000000000005,
+          0
+        ],
+        "canvas": [
+          2560,
+          1440
+        ],
+        "contract": {
+          "schema": 1,
+          "sessionId": "c7ad3d4ccfdc436e8a91b6a2b3354592",
+          "isPrimaryDisplay": true,
+          "monitorBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 2560,
+            "height": 1440
+          },
+          "virtualDesktopBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 8320,
+            "height": 2160
+          },
+          "viewportOffsetX": 3840,
+          "viewportOffsetY": 720,
+          "viewportWidth": 2560,
+          "viewportHeight": 1440,
+          "totalPanoramaWidth": 8320,
+          "totalPanoramaHeight": 2160,
+          "devicePixelRatio": 1
+        },
+        "developerProjection": null
+      },
+      "status": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nDistance from Earth\nAbout 20,000 light-years\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.\n\nQUEUE 1/2 V838 Monocerotis Light Echo | observe\nDEPART: V838 MONOCEROTIS LIGHT ECHO 00:16\nDistance Travelled: 19,994 LY\nApprox Speed: 0 km/s",
+      "info": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nDistance from Earth\nAbout 20,000 light-years\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+      "journeyKeys": []
+    }
+  ]
+}

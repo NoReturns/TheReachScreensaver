@@ -1,0 +1,92 @@
+      const samples = [];
+      const renderer = app.engine.renderer;
+      const gl = renderer.getContext();
+      const adapter = gl.getExtension('WEBGL_debug_renderer_info');
+      const effectView = app.developerEncounterView;
+      let baselineSlot = -1;
+      app.time.paused = true;
+      window.stageReview = {
+        setBaseline(baseline) {
+          if (baseline) effectView?.dispose();
+          app.developerEncounterView = baseline ? null : effectView;
+        },
+        skipBaselineFrame(now) {
+          if (app.developerEncounterView || app.panorama?.isPrimaryDisplay === false) return false;
+          const slot = Math.floor(now * 30 / 1000);
+          if (slot === baselineSlot) return true;
+          baselineSlot = slot;
+          return false;
+        },
+        returned(now, renderMs) {
+          samples.push([now, renderMs]);
+          if (samples.length > 300) samples.shift();
+        },
+        seek(checkpoint, baseline = false, play = false) {
+          this.setBaseline(baseline);
+          const state = structuredClone(checkpoint);
+          app.time.jd = state.simulation.jd;
+          app.time.setRate(state.simulation.rate);
+          app.time.paused = !play;
+          if (state.frame.starId !== app.universe.current.starId)
+            app.universe.switchTo(state.frame.starId, app.time.jd, app.time.t);
+          app.universe.update(app.time.jd, app.time.t);
+          app.reach.restore(state);
+          samples.length = 0;
+        },
+        pause() { app.time.paused = true; },
+        clear() { samples.length = 0; },
+        watchLayer() {
+          const object = effectView?.points;
+          if (!object) throw new Error('No resident encounter layer');
+          const released = { geometry: false, material: false };
+          object.geometry.addEventListener('dispose', () => { released.geometry = true; });
+          object.material.addEventListener('dispose', () => { released.material = true; });
+          this.layerReleased = () => ({ ...released, detached: object.parent === null });
+          let hash = 2166136261;
+          for (const name of ['position', 'color', 'sampleParams']) {
+            const data = object.geometry.getAttribute(name).array;
+            for (const word of new Uint32Array(data.buffer, data.byteOffset, data.length))
+              hash = Math.imul(hash ^ word, 16777619);
+          }
+          return hash >>> 0;
+        },
+        hoagRingBounds() {
+          const object = effectView.points;
+          const source = object.geometry.getAttribute('position');
+          const uniforms = object.material.uniforms;
+          const p = new Vector3();
+          const bounds = [Infinity, Infinity, -Infinity, -Infinity];
+          let inside = 0;
+          // The ring follows the first 5,500 nucleus samples in this treatment.
+          for (let i = 5500; i < source.count; i++) {
+            p.fromBufferAttribute(source, i).applyMatrix3(uniforms.basis.value).add(uniforms.center.value)
+              .normalize().multiplyScalar(uniforms.skyRadius.value).project(app.engine.camera);
+            bounds[0] = Math.min(bounds[0], p.x);
+            bounds[1] = Math.min(bounds[1], p.y);
+            bounds[2] = Math.max(bounds[2], p.x);
+            bounds[3] = Math.max(bounds[3], p.y);
+            if (Math.max(Math.abs(p.x), Math.abs(p.y)) <= 1) inside++;
+          }
+          return { bounds, fraction: inside / (source.count - 5500) };
+        },
+        read() {
+          const follower = app.panorama?.isPrimaryDisplay === false;
+          const shared = follower ? app.panoramaSync.latest : null;
+          return {
+            samples: [...samples],
+            phase: follower ? shared?.phase : app.reach.capture().phase.kind,
+            target: follower ? shared?.targetId : app.reach.cameraTargetId,
+            progress: follower ? shared?.encounterProgress : app.reach.encounterProgress,
+            position: app.camera.position.toArray(), orientation: app.camera.quaternion.toArray(),
+            sequence: window.__reachPanoramaStatus?.().sequence,
+            viewport: [renderer.domElement.width, renderer.domElement.height],
+            points: app.developerEncounterView?.residentPoints ?? 0,
+            memory: { ...renderer.info.memory },
+            adapter: adapter ? gl.getParameter(adapter.UNMASKED_RENDERER_WEBGL) : null,
+            lost: gl.isContextLost(),
+            journeyKeys: Object.keys(localStorage).filter(key => key.startsWith('the-reach:journey:')),
+            externalResources: performance.getEntriesByType('resource')
+              .map(entry => entry.name).filter(name => /^https?:/.test(name) && !name.startsWith(location.origin)),
+          };
+        },
+      };

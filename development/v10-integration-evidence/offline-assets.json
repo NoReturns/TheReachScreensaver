@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://reach.example/nebulae/ngc1850.jpg",
+    "status": 200,
+    "bytes": 129564,
+    "sha256": "6e196ae4eec9777cbf9985a71df12b0e60d8cc8929f539ab07a5cdd3f2a44554"
+  },
+  {
+    "url": "https://reach.example/reach-encounters/m64.png",
+    "status": 200,
+    "bytes": 1466369,
+    "sha256": "eeb688224e2cc066416462a2d31435ef6d0010b445abbf16d9e0f3164f575723"
+  },
+  {
+    "url": "https://reach.example/reach-encounters/cartwheel.png",
+    "status": 200,
+    "bytes": 1780534,
+    "sha256": "30b012b0ab9774d7f29ce2bbec8625052eb5e9ac967c2b91f67f9393d9add9dd"
+  },
+  {
+    "url": "https://reach.example/reach-encounters/quintet.png",
+    "status": 200,
+    "bytes": 1402942,
+    "sha256": "6b2864951f38bdde5151d4b4d01d05f0c4cc2d72fa3e49cc9c08c287c613b8d6"
+  },
+  {
+    "url": "https://reach.example/reach-encounters/horseshoe.png",
+    "status": 200,
+    "bytes": 983237,
+    "sha256": "d2460e4ec0b1d2b8ffcb90d8f8d093ba5e43308e3951cecd6e0c72077ae9b9f2"
+  }
+]

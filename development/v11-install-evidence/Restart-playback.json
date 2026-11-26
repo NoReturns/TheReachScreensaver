@@ -1,0 +1,74 @@
+{
+  "PID": 23444,
+  "Argument": "/s",
+  "Overrides": [],
+  "FirstCheckpoint": {
+    "keyVersion": 11,
+    "sha256": "62f19d47540672dd7d98e2a1e3ff6a4b434674ffdf3a959c71fef26e0451660a",
+    "sequence": 29554,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destination": "iss",
+    "phase": "cruise",
+    "elapsed": 34.63450000000014,
+    "odometer": 0,
+    "roundTrips": 0
+  },
+  "CheckpointAfterEscape": {
+    "keyVersion": 11,
+    "sha256": "568f9e6ed96e84b954eacc0c921700c3b192e165b9036f756abffc31509667ea",
+    "sequence": 29559,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destination": "iss",
+    "phase": "cruise",
+    "elapsed": 88.23029999999913,
+    "odometer": 0,
+    "roundTrips": 0
+  },
+  "Displays": [
+    {
+      "Display": "\\\\.\\DISPLAY1",
+      "Timestamp": "2026-11-26T13:30:44.597",
+      "Canvas": [
+        3840,
+        2160
+      ],
+      "Sequence": 110,
+      "Primary": false,
+      "Session": "3e1f8ce77b054529a2f556fe593d4302",
+      "DeveloperProjection": null
+    },
+    {
+      "Display": "\\\\.\\DISPLAY3",
+      "Timestamp": "2026-11-26T13:30:44.611",
+      "Canvas": [
+        2560,
+        1440
+      ],
+      "Sequence": 111,
+      "Primary": true,
+      "Session": "3e1f8ce77b054529a2f556fe593d4302",
+      "DeveloperProjection": null
+    },
+    {
+      "Display": "\\\\.\\DISPLAY2",
+      "Timestamp": "2026-11-26T13:30:45.469",
+      "Canvas": [
+        1920,
+        1080
+      ],
+      "Sequence": 137,
+      "Primary": false,
+      "Session": "3e1f8ce77b054529a2f556fe593d4302",
+      "DeveloperProjection": null
+    }
+  ],
+  "AlignedSequenceSpread": 0.8400000000000034,
+  "EscapeVirtualKey": "0x1B",
+  "ClosedWindows": 3
+}

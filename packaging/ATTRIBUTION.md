@@ -15,11 +15,19 @@ repository at `VisualAssets/reach-assets.manifest.json` and
 unresolved redistribution terms as cleared for public redistribution. The
 public loader excludes both Ceres and both Mercury records from its download offer.
 
-V9 packages must retain the full NGC 346 and NGC 604 credits, CC BY 4.0
+Packages must retain the full NGC 346 and NGC 604 credits, CC BY 4.0
 links and modification notices in CREDITS.txt and licenses/Universe-NOTICE.md.
 The NGC 604 local photograph was matched to ESA/Hubble opo9627c; use Hui Yang
 (University of Illinois) and NASA/ESA, not the conflicting Commons NGC 3132
 credit. See development/REACH-V9-LIVE-INTEGRATION-RESULTS.md for verification.
+
+The production package includes NGC 1850, M64, the Cartwheel Galaxy, Stephan's Quintet
+and the Cosmic Horseshoe. Keep their full credits, CC BY 4.0 links and derivative
+notes in licenses/Universe-NOTICE.md and retain the image records in
+dist/reach-encounters/provenance.json.
+
+The sixteen V11 spatial encounter treatments use original deterministic
+geometry. Their observational references are listed in the V11 review reports.
 
 The offline Basis Universal and Draco decoders bundled by three.js retain
 Apache-2.0. Include licenses/Basis-LICENSE.txt and licenses/Draco-LICENSE.txt

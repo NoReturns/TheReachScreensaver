@@ -1,0 +1,67 @@
+      const reviewSamples = [];
+      const reviewGl = app.engine.renderer.getContext();
+      const reviewAdapter = reviewGl.getExtension('WEBGL_debug_renderer_info');
+      let previousSlot = -1;
+      app.time.paused = true;
+      window.stageReview = {
+        accept(now) {
+          const slot = Math.floor(now * 30 / 1000);
+          if (slot === previousSlot) return false;
+          previousSlot = slot;
+          return true;
+        },
+        returned(now, renderMs) {
+          reviewSamples.push({ now, renderMs });
+          if (reviewSamples.length > 900) reviewSamples.shift();
+        },
+        beginApproach(checkpoint) {
+          if (app.panorama?.isPrimaryDisplay === false) throw new Error('Only primary can load a fixture');
+          const state = structuredClone(checkpoint);
+          app.time.setRate(state.simulation.rate);
+          app.time.jd = state.simulation.jd;
+          app.time.paused = false;
+          if (state.frame.starId !== app.universe.current.starId)
+            app.universe.switchTo(state.frame.starId, app.time.jd, app.time.t);
+          app.universe.update(app.time.jd, app.time.t);
+          if (state.phase.kind !== 'cruise') throw new Error('Expected a cruise checkpoint');
+          // The numerical fixture uses a fixed 60-degree FOV. Recompute the normal
+          // standoff for this primary viewport before playing the real approach.
+          const stop = REACH_ROUTE.stops[state.routeIndex];
+          const model = app.universe.galaxies.model(Number(stop.ref.galaxyId.slice(1)));
+          state.camera.flight.endDistance = reviewVantage(model,
+            new Vector3().fromArray(state.camera.flight.startOffset),
+            app.engine.localVerticalFovRad, stop.galaxyPresentation).distanceKm;
+          state.phase.duration *= 2;
+          state.camera.flight.duration = state.phase.duration;
+          app.reach.restore(state);
+        },
+        holdObservation() {
+          const state = app.reach.capture();
+          if (state.phase.kind !== 'observe') throw new Error('Expected an observation');
+          app.time.paused = true;
+          state.phase.duration = 120;
+          state.phase.elapsed = 5;
+          app.reach.restore(state);
+        },
+        clearSamples() { reviewSamples.length = 0; },
+        sample() {
+          const view = window.__reachPanoramaStatus?.() ?? null;
+          const renderer = app.engine.renderer;
+          return {
+            samples: reviewSamples.slice(),
+            viewport: [renderer.domElement.width, renderer.domElement.height],
+            adapter: reviewAdapter ? reviewGl.getParameter(reviewAdapter.UNMASKED_RENDERER_WEBGL) : null,
+            contextLost: reviewGl.isContextLost(),
+            view, position: app.camera.position.toArray(), orientation: app.camera.quaternion.toArray(),
+            cloudPoints: [...app.clouds].map(([index, cloud]) => [index,
+              cloud.points.geometry.getAttribute('position').count, cloud.points.visible]),
+            jsHeapBytes: performance.memory?.usedJSHeapSize ?? null,
+            gpuObjects: { ...renderer.info.memory },
+            storageKeys: Object.keys(localStorage),
+            destination: app.panorama?.isPrimaryDisplay === false ? app.panoramaSync.latest?.destinationId
+              : app.reach.capture().destinationId,
+            phase: app.panorama?.isPrimaryDisplay === false ? app.panoramaSync.latest?.phase
+              : app.reach.capture().phase.kind,
+          };
+        },
+      };

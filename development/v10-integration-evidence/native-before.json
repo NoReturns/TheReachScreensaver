@@ -1,0 +1,312 @@
+{
+  "initial": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 9
+    },
+    "destinationId": "earth",
+    "routeIndex": 0,
+    "direction": "outbound",
+    "cycleItineraryVersion": 9,
+    "phase": {
+      "kind": "observe",
+      "elapsed": 0,
+      "duration": 111.38228167985753
+    },
+    "simulation": {
+      "jd": 2461369.1623260994,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 0,
+      "roundTrips": 0,
+      "leg": null
+    },
+    "camera": {
+      "position": [
+        69316726.36569376,
+        -1752.7561194843556,
+        -130391641.99922732
+      ],
+      "orientation": [
+        -0.11829186332372602,
+        -0.26459392553031874,
+        -0.03272213818365569,
+        0.9565178259272259
+      ],
+      "referenceId": "earth",
+      "targetId": "earth",
+      "autoOrbit": 0.012,
+      "flight": null,
+      "rollQuarterTurns": 0
+    }
+  },
+  "results": [
+    {
+      "id": "l-lich",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 212,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5184,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.0666666666666673,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "0168613b98e6456785f580dccc1cc7f3",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "info": "",
+          "hidden": true,
+          "opacity": 1,
+          "dpr": 1,
+          "width": 1920,
+          "height": 1080,
+          "cardSize": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "margins": [
+            0,
+            1920,
+            0,
+            1080
+          ]
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 213,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -1216,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.7999999999999996,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "0168613b98e6456785f580dccc1cc7f3",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "info": "",
+          "hidden": true,
+          "opacity": 1,
+          "dpr": 1.5,
+          "width": 2560,
+          "height": 1440,
+          "cardSize": [
+            0,
+            0
+          ],
+          "scale": 1,
+          "margins": [
+            0,
+            2560,
+            0,
+            1440
+          ]
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 213,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 2624,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              -0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "0168613b98e6456785f580dccc1cc7f3",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "info": "PSR B1257+12 (Lich)",
+          "hidden": false,
+          "countdown": "DEPART: LICH (PSR B1257+12) 01:22",
+          "side": "left",
+          "opacity": 1,
+          "dpr": 1,
+          "width": 2560,
+          "height": 1440,
+          "cardSize": [
+            139.6057891845703,
+            1328.67626953125
+          ],
+          "scale": 0.3490144546649146,
+          "margins": [
+            16,
+            2404.3942108154297,
+            55.661865234375,
+            55.661865234375
+          ]
+        }
+      ]
+    }
+  ]
+}

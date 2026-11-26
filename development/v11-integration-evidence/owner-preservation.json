@@ -1,0 +1,10 @@
+﻿{
+    "ActiveFlag":  "1",
+    "IdleSeconds":  "300",
+    "ResumeSecurity":  "0",
+    "SelectedInstalledV10":  true,
+    "OwnerSettingsAndResetMarkersUnchanged":  true,
+    "OwnerV10CheckpointUnchanged":  true,
+    "OwnerV11KeyAbsent":  true,
+    "LocalV10CopySha256":  "2C3ADB80CD1E2BF3E0FC2526169DDC064C7891F9FB8740C14C06B3252E8BD076"
+}

@@ -1,0 +1,470 @@
+[
+  {
+    "layout": "single",
+    "name": "m106",
+    "views": [
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": false,
+          "textures": 15
+        },
+        "departed": null
+      }
+    ]
+  },
+  {
+    "layout": "single",
+    "name": "cartwheel",
+    "views": [
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 16
+        },
+        "departed": {
+          "resident": false,
+          "textures": 15
+        }
+      }
+    ]
+  },
+  {
+    "layout": "single",
+    "name": "quintet",
+    "views": [
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 16
+        },
+        "departed": {
+          "resident": false,
+          "textures": 15
+        }
+      }
+    ]
+  },
+  {
+    "layout": "single",
+    "name": "horseshoe",
+    "views": [
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 16
+        },
+        "departed": {
+          "resident": false,
+          "textures": 15
+        }
+      }
+    ]
+  },
+  {
+    "layout": "single",
+    "name": "quintet-repeat",
+    "views": [
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 70,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 16
+        },
+        "departed": {
+          "resident": false,
+          "textures": 15
+        }
+      }
+    ]
+  },
+  {
+    "layout": "single",
+    "name": "horseshoe-repeat",
+    "views": [
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 69,
+        "fps": 30.001,
+        "observe": {
+          "resident": true,
+          "textures": 16
+        },
+        "departed": {
+          "resident": false,
+          "textures": 15
+        }
+      }
+    ]
+  },
+  {
+    "layout": "panorama",
+    "name": "m106",
+    "views": [
+      {
+        "canvas": [
+          3840,
+          2160
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 30,
+        "observe": {
+          "resident": false,
+          "textures": 14
+        },
+        "departed": null
+      },
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": false,
+          "textures": 14
+        },
+        "departed": null
+      },
+      {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 30,
+        "observe": {
+          "resident": false,
+          "textures": 14
+        },
+        "departed": null
+      }
+    ]
+  },
+  {
+    "layout": "panorama",
+    "name": "cartwheel",
+    "views": [
+      {
+        "canvas": [
+          3840,
+          2160
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 30,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      }
+    ]
+  },
+  {
+    "layout": "panorama",
+    "name": "quintet",
+    "views": [
+      {
+        "canvas": [
+          3840,
+          2160
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.998,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      }
+    ]
+  },
+  {
+    "layout": "panorama",
+    "name": "horseshoe",
+    "views": [
+      {
+        "canvas": [
+          3840,
+          2160
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 106,
+        "fps": 29.998,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 105,
+        "fps": 29.998,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 106,
+        "fps": 29.999,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      }
+    ]
+  },
+  {
+    "layout": "panorama",
+    "name": "quintet-repeat",
+    "views": [
+      {
+        "canvas": [
+          3840,
+          2160
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 69,
+        "fps": 30,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 69,
+        "fps": 30,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 69,
+        "fps": 30,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      }
+    ]
+  },
+  {
+    "layout": "panorama",
+    "name": "horseshoe-repeat",
+    "views": [
+      {
+        "canvas": [
+          3840,
+          2160
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 69,
+        "fps": 30,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          2560,
+          1440
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 69,
+        "fps": 30,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      },
+      {
+        "canvas": [
+          1920,
+          1080
+        ],
+        "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 69,
+        "fps": 30,
+        "observe": {
+          "resident": true,
+          "textures": 15
+        },
+        "departed": {
+          "resident": false,
+          "textures": 14
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,392 @@
+{
+  "cases": [
+    {
+      "layoutName": "single",
+      "name": "sgr-stream",
+      "id": "l-sgr-stream",
+      "points": [
+        23000,
+        23000,
+        23000
+      ],
+      "observation": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 90,
+          "fps": 29.999662925135674,
+          "intervalP95Ms": 33.400000000000546,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 1.300000000745058,
+          "points": 23000,
+          "geometries": 43,
+          "textures": 14,
+          "externalResources": []
+        }
+      ],
+      "cold": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 72,
+          "fps": 29.99957747073986,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 55.600000000000364,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 6.099999999627471,
+          "points": 23000,
+          "geometries": 43,
+          "textures": 14,
+          "externalResources": []
+        }
+      ],
+      "baseline": null,
+      "departedPoints": [
+        0
+      ],
+      "departedMemory": [
+        {
+          "geometries": 39,
+          "textures": 14
+        }
+      ]
+    },
+    {
+      "layoutName": "single",
+      "name": "ngc4650a",
+      "id": "l-ngc4650a",
+      "points": [
+        21000,
+        21000,
+        21000
+      ],
+      "observation": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 91,
+          "fps": 29.9990000333322,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.30000000074505806,
+          "renderReturnMaxMs": 0.5,
+          "points": 21000,
+          "geometries": 40,
+          "textures": 14,
+          "externalResources": []
+        }
+      ],
+      "cold": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 73,
+          "fps": 29.997500208315966,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.40000000037252903,
+          "renderReturnMaxMs": 2.200000001117587,
+          "points": 21000,
+          "geometries": 40,
+          "textures": 14,
+          "externalResources": []
+        }
+      ],
+      "baseline": null,
+      "departedPoints": [
+        0
+      ],
+      "departedMemory": [
+        {
+          "geometries": 39,
+          "textures": 14
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "sgr-stream",
+      "id": "l-sgr-stream",
+      "points": [
+        23000,
+        23000,
+        23000
+      ],
+      "observation": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            3840,
+            2160
+          ],
+          "frames": 90,
+          "fps": 29.998651745988944,
+          "intervalP95Ms": 33.400000000000546,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.599999999627471,
+          "renderReturnMaxMs": 4.099999999627471,
+          "points": 23000,
+          "geometries": 44,
+          "textures": 15,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 90,
+          "fps": 29.998651745988948,
+          "intervalP95Ms": 33.400000000000546,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 2,
+          "points": 23000,
+          "geometries": 37,
+          "textures": 14,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "frames": 90,
+          "fps": 29.998651745988944,
+          "intervalP95Ms": 33.400000000000546,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 3.900000000372529,
+          "points": 23000,
+          "geometries": 45,
+          "textures": 15,
+          "externalResources": []
+        }
+      ],
+      "cold": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            3840,
+            2160
+          ],
+          "frames": 177,
+          "fps": 29.829497305176098,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 66.69999999999982,
+          "renderReturnP95Ms": 0.599999999627471,
+          "renderReturnMaxMs": 10.199999999254942,
+          "points": 23000,
+          "geometries": 44,
+          "textures": 15,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 72,
+          "fps": 29.99957747073986,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 61.19999999999982,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 10,
+          "points": 23000,
+          "geometries": 37,
+          "textures": 14,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "frames": 177,
+          "fps": 29.829497305176098,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 61.100000000000364,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 7,
+          "points": 23000,
+          "geometries": 45,
+          "textures": 15,
+          "externalResources": []
+        }
+      ],
+      "baseline": null,
+      "departedPoints": [
+        0,
+        0,
+        0
+      ],
+      "departedMemory": [
+        {
+          "geometries": 40,
+          "textures": 15
+        },
+        {
+          "geometries": 33,
+          "textures": 14
+        },
+        {
+          "geometries": 41,
+          "textures": 15
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "ngc4650a",
+      "id": "l-ngc4650a",
+      "points": [
+        21000,
+        21000,
+        21000
+      ],
+      "observation": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            3840,
+            2160
+          ],
+          "frames": 90,
+          "fps": 29.999662925135684,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.40000000037252903,
+          "renderReturnMaxMs": 0.5,
+          "points": 21000,
+          "geometries": 41,
+          "textures": 15,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 90,
+          "fps": 29.999662925135667,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 33.400000000001455,
+          "renderReturnP95Ms": 0.40000000037252903,
+          "renderReturnMaxMs": 0.5,
+          "points": 21000,
+          "geometries": 34,
+          "textures": 14,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "frames": 90,
+          "fps": 29.999662925135684,
+          "intervalP95Ms": 33.399999999999636,
+          "intervalMaxMs": 33.400000000001455,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 0.6000000014901161,
+          "points": 21000,
+          "geometries": 42,
+          "textures": 15,
+          "externalResources": []
+        }
+      ],
+      "cold": [
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            3840,
+            2160
+          ],
+          "frames": 178,
+          "fps": 29.999491534041795,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.40000000037252903,
+          "renderReturnMaxMs": 2.400000000372529,
+          "points": 21000,
+          "geometries": 41,
+          "textures": 15,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            2560,
+            1440
+          ],
+          "frames": 73,
+          "fps": 29.998750052081135,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 33.400000000001455,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 2.300000000745058,
+          "points": 21000,
+          "geometries": 34,
+          "textures": 14,
+          "externalResources": []
+        },
+        {
+          "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "viewport": [
+            1920,
+            1080
+          ],
+          "frames": 178,
+          "fps": 29.999491534041795,
+          "intervalP95Ms": 33.400000000001455,
+          "intervalMaxMs": 33.5,
+          "renderReturnP95Ms": 0.5,
+          "renderReturnMaxMs": 2.800000000745058,
+          "points": 21000,
+          "geometries": 42,
+          "textures": 15,
+          "externalResources": []
+        }
+      ],
+      "baseline": null,
+      "departedPoints": [
+        0,
+        0,
+        0
+      ],
+      "departedMemory": [
+        {
+          "geometries": 40,
+          "textures": 15
+        },
+        {
+          "geometries": 33,
+          "textures": 14
+        },
+        {
+          "geometries": 41,
+          "textures": 15
+        }
+      ]
+    }
+  ]
+}

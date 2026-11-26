@@ -83,7 +83,7 @@ internal static class Program
                 return 1;
             var queue = args[2].Split(',');
             if (queue.Length == 0 || queue.Any(token => token != "sgra"
-                && !System.Text.RegularExpressions.Regex.IsMatch(token, @"^v9-stage[1-4]:[a-zA-Z0-9:-]+$")
+                && !System.Text.RegularExpressions.Regex.IsMatch(token, @"^(v9-stage[1-4]|v10-stage[1-3]|v11-stage[1-3]):[a-zA-Z0-9:-]+$")
                 && (!int.TryParse(token, NumberStyles.None, CultureInfo.InvariantCulture, out var index) || index < 0)))
                 return 1;
             Log.Initialize(new JourneyStateStore().RootDirectory);

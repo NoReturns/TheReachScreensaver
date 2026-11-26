@@ -1,0 +1,10 @@
+{
+  "version": 11,
+  "destinations": 129,
+  "roundTripLegs": 256,
+  "earth": "earth",
+  "turnaround": "m87star",
+  "orderedIdSha256": "362f37531b721c488ef4a044036ac7dec37c9d2e3e1200ad9b90a0e6e21883ca",
+  "developerSelections": 52,
+  "jumpHoagToken": 127
+}

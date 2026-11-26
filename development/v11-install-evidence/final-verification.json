@@ -1,0 +1,23 @@
+﻿{
+    "InstalledManifestEntriesVerified":  100,
+    "RollbackCopiesVerified":  2,
+    "RollbackFilesPerCopy":  101,
+    "ProductionJourneyUnchangedByDestinationJump":  true,
+    "V10CheckpointByteIdentical":  true,
+    "V9CheckpointByteIdentical":  true,
+    "ReachSettingsAndWindowsValuesUnchanged":  true,
+    "V11Journey":  {
+                       "keyVersion":  11,
+                       "sha256":  "568f9e6ed96e84b954eacc0c921700c3b192e165b9036f756abffc31509667ea",
+                       "sequence":  29559,
+                       "itinerary":  {
+                                         "id":  "solar-system-41",
+                                         "version":  11
+                                     },
+                       "destination":  "iss",
+                       "phase":  "cruise",
+                       "elapsed":  88.23029999999913,
+                       "odometer":  0,
+                       "roundTrips":  0
+                   }
+}

@@ -1,0 +1,1064 @@
+{
+  "cases": [
+    {
+      "layoutName": "panorama",
+      "name": "m82",
+      "id": "galaxy:g20",
+      "direction": "outbound",
+      "points": 20820,
+      "hashes": [
+        2754175170,
+        2754175170,
+        2754175170
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "m82",
+      "id": "galaxy:g20",
+      "direction": "inbound",
+      "points": 20820,
+      "hashes": [
+        2754175170,
+        2754175170,
+        2754175170
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "sn1987a",
+      "id": "l-sn1987a",
+      "direction": "outbound",
+      "points": 9658,
+      "hashes": [
+        699675047,
+        699675047,
+        699675047
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "sn1987a",
+      "id": "l-sn1987a",
+      "direction": "inbound",
+      "points": 9658,
+      "hashes": [
+        699675047,
+        699675047,
+        699675047
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "markarian",
+      "id": "l-markarian-chain",
+      "direction": "outbound",
+      "points": 19250,
+      "hashes": [
+        4057384689,
+        4057384689,
+        4057384689
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "markarian",
+      "id": "l-markarian-chain",
+      "direction": "inbound",
+      "points": 19250,
+      "hashes": [
+        4057384689,
+        4057384689,
+        4057384689
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "v838",
+      "id": "l-v838-echo",
+      "direction": "outbound",
+      "points": 19165,
+      "hashes": [
+        4063345566,
+        4063345566,
+        4063345566
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "v838",
+      "id": "l-v838-echo",
+      "direction": "inbound",
+      "points": 19165,
+      "hashes": [
+        4063345566,
+        4063345566,
+        4063345566
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "sgr-stream",
+      "id": "l-sgr-stream",
+      "direction": "outbound",
+      "points": 23000,
+      "hashes": [
+        3040063476,
+        3040063476,
+        3040063476
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "sgr-stream",
+      "id": "l-sgr-stream",
+      "direction": "inbound",
+      "points": 23000,
+      "hashes": [
+        3040063476,
+        3040063476,
+        3040063476
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "ngc4650a",
+      "id": "l-ngc4650a",
+      "direction": "outbound",
+      "points": 21000,
+      "hashes": [
+        3443737946,
+        3443737946,
+        3443737946
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "ngc4650a",
+      "id": "l-ngc4650a",
+      "direction": "inbound",
+      "points": 21000,
+      "hashes": [
+        3443737946,
+        3443737946,
+        3443737946
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "halley",
+      "id": "halley",
+      "direction": "outbound",
+      "points": 18680,
+      "hashes": [
+        3045826482,
+        3045826482,
+        3045826482
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "halley",
+      "id": "halley",
+      "direction": "inbound",
+      "points": 18680,
+      "hashes": [
+        3045826482,
+        3045826482,
+        3045826482
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "eta",
+      "id": "star:l3",
+      "direction": "outbound",
+      "points": 18680,
+      "hashes": [
+        1595896629,
+        1595896629,
+        1595896629
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "eta",
+      "id": "star:l3",
+      "direction": "inbound",
+      "points": 18680,
+      "hashes": [
+        1595896629,
+        1595896629,
+        1595896629
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "virgo",
+      "id": "galaxy:g25",
+      "direction": "outbound",
+      "points": 20300,
+      "hashes": [
+        1170542744,
+        1170542744,
+        1170542744
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "virgo",
+      "id": "galaxy:g25",
+      "direction": "inbound",
+      "points": 20300,
+      "hashes": [
+        1170542744,
+        1170542744,
+        1170542744
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "centaurus",
+      "id": "galaxy:g17",
+      "direction": "outbound",
+      "points": 24600,
+      "hashes": [
+        4151615161,
+        4151615161,
+        4151615161
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "centaurus",
+      "id": "galaxy:g17",
+      "direction": "inbound",
+      "points": 24600,
+      "hashes": [
+        4151615161,
+        4151615161,
+        4151615161
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "fornax",
+      "id": "galaxy:g51",
+      "direction": "outbound",
+      "points": 22900,
+      "hashes": [
+        724730796,
+        724730796,
+        724730796
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "fornax",
+      "id": "galaxy:g51",
+      "direction": "inbound",
+      "points": 22900,
+      "hashes": [
+        724730796,
+        724730796,
+        724730796
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "antennae",
+      "id": "galaxy:g54",
+      "direction": "outbound",
+      "points": 21800,
+      "hashes": [
+        754181274,
+        754181274,
+        754181274
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "antennae",
+      "id": "galaxy:g54",
+      "direction": "inbound",
+      "points": 21800,
+      "hashes": [
+        754181274,
+        754181274,
+        754181274
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "tadpole",
+      "id": "l-tadpole",
+      "direction": "outbound",
+      "points": 20500,
+      "hashes": [
+        139137645,
+        139137645,
+        139137645
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "tadpole",
+      "id": "l-tadpole",
+      "direction": "inbound",
+      "points": 20500,
+      "hashes": [
+        139137645,
+        139137645,
+        139137645
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "m33x7",
+      "id": "m33x7",
+      "direction": "outbound",
+      "points": 22100,
+      "hashes": [
+        3564955081,
+        3564955081,
+        3564955081
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "m33x7",
+      "id": "m33x7",
+      "direction": "inbound",
+      "points": 22100,
+      "hashes": [
+        3564955081,
+        3564955081,
+        3564955081
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "ngc602",
+      "id": "l-ngc602",
+      "direction": "outbound",
+      "points": 19140,
+      "hashes": [
+        1150141562,
+        1150141562,
+        1150141562
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "ngc602",
+      "id": "l-ngc602",
+      "direction": "inbound",
+      "points": 19140,
+      "hashes": [
+        1150141562,
+        1150141562,
+        1150141562
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "hoag",
+      "id": "l-hoag",
+      "direction": "outbound",
+      "points": 20200,
+      "hashes": [
+        2566390722,
+        2566390722,
+        2566390722
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ]
+    },
+    {
+      "layoutName": "panorama",
+      "name": "hoag",
+      "id": "l-hoag",
+      "direction": "inbound",
+      "points": 20200,
+      "hashes": [
+        2566390722,
+        2566390722,
+        2566390722
+      ],
+      "released": [
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        },
+        {
+          "geometry": true,
+          "material": true,
+          "detached": true
+        }
+      ],
+      "ring": {
+        "outbound": {
+          "0.12": {
+            "bounds": [
+              -0.7497439325004043,
+              -0.30260670158639824,
+              0.7421316214887645,
+              1.8892946730685134
+            ],
+            "fraction": 0.683469387755102
+          },
+          "0.48": {
+            "bounds": [
+              -0.7451417562623135,
+              -0.5339350529897032,
+              0.8677344576611841,
+              2.1192594394866053
+            ],
+            "fraction": 0.6490476190476191
+          },
+          "0.7": {
+            "bounds": [
+              -0.49095576809951114,
+              -0.7730545066377742,
+              0.7044845618745129,
+              1.1879441849445829
+            ],
+            "fraction": 0.9685714285714285
+          },
+          "0.78": {
+            "bounds": [
+              -0.3868443585349674,
+              -0.8228177120631597,
+              0.6339519178931116,
+              0.8727162444915306
+            ],
+            "fraction": 1
+          },
+          "0.83": {
+            "bounds": [
+              -0.3568736988689454,
+              -0.7976791649099723,
+              0.6331457365578358,
+              0.8522428252340222
+            ],
+            "fraction": 1
+          },
+          "0.9": {
+            "bounds": [
+              -0.3257173363800074,
+              -0.7663293622385072,
+              0.6340103963383174,
+              0.840034217131033
+            ],
+            "fraction": 1
+          },
+          "0.96": {
+            "bounds": [
+              -0.3070580345778227,
+              -0.7484167191263725,
+              0.6351776349984097,
+              0.834499628137602
+            ],
+            "fraction": 1
+          }
+        },
+        "inbound": {
+          "0.12": {
+            "bounds": [
+              -0.5911442884871498,
+              -0.29019232654210947,
+              0.9671678199356608,
+              1.8605828863777076
+            ],
+            "fraction": 0.683469387755102
+          },
+          "0.48": {
+            "bounds": [
+              -0.6318783689459814,
+              -0.5319005126764818,
+              1.000850339009723,
+              2.100628811895409
+            ],
+            "fraction": 0.6485714285714286
+          },
+          "0.7": {
+            "bounds": [
+              -0.4119455636671853,
+              -0.7736149357415184,
+              0.774662218525967,
+              1.1989850180202886
+            ],
+            "fraction": 0.9672789115646259
+          },
+          "0.78": {
+            "bounds": [
+              -0.32280302564359237,
+              -0.8235160892524702,
+              0.6850063296744389,
+              0.8910745631654302
+            ],
+            "fraction": 1
+          },
+          "0.83": {
+            "bounds": [
+              -0.30860994915555345,
+              -0.7984087399283153,
+              0.6692793803109861,
+              0.8752084532977262
+            ],
+            "fraction": 1
+          },
+          "0.9": {
+            "bounds": [
+              -0.2941554090923374,
+              -0.7670277562183699,
+              0.6542620927514627,
+              0.8672803022197427
+            ],
+            "fraction": 1
+          },
+          "0.96": {
+            "bounds": [
+              -0.28518879883359477,
+              -0.7490685278983662,
+              0.6465023471360811,
+              0.8624914618929248
+            ],
+            "fraction": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "name": "markarian",
+  "intervalMs": 2509.903199999999,
+  "sequenceHz": [
+    30.280052234683804,
+    30.280052234683804,
+    29.881630494753757
+  ],
+  "rows": [
+    {
+      "view": {
+        "primary": false,
+        "sequence": 357,
+        "countdown": false,
+        "viewport": [
+          1920,
+          1080
+        ],
+        "viewOffset": {
+          "enabled": true,
+          "fullWidth": 8320,
+          "fullHeight": 2160,
+          "offsetX": 5440,
+          "offsetY": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "compositionShiftX": 960,
+        "projection": [
+          2.4125702855732536,
+          0,
+          0,
+          0,
+          0,
+          4.289013841019117,
+          0,
+          0,
+          2.3333333333333335,
+          -0.9999999999999998,
+          -1.0000000000000004,
+          -1,
+          0,
+          0,
+          -0.0020000000000000005,
+          0
+        ],
+        "canvas": [
+          1920,
+          1080
+        ],
+        "contract": {
+          "schema": 1,
+          "sessionId": "48bf7dc338444757afdd20b1da26abea",
+          "isPrimaryDisplay": false,
+          "monitorBounds": {
+            "x": 2560,
+            "y": 360,
+            "width": 1920,
+            "height": 1080
+          },
+          "virtualDesktopBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 8320,
+            "height": 2160
+          },
+          "viewportOffsetX": 6400,
+          "viewportOffsetY": 1080,
+          "viewportWidth": 1920,
+          "viewportHeight": 1080,
+          "totalPanoramaWidth": 8320,
+          "totalPanoramaHeight": 2160,
+          "devicePixelRatio": 1
+        },
+        "developerProjection": null
+      },
+      "status": "",
+      "info": "\n        \n          \n            \n            \n            \n          \n          \n            ⌄\n            ✕\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+      "journeyKeys": []
+    },
+    {
+      "view": {
+        "primary": false,
+        "sequence": 357,
+        "countdown": false,
+        "viewport": [
+          2560,
+          1440
+        ],
+        "viewOffset": {
+          "enabled": true,
+          "fullWidth": 8320,
+          "fullHeight": 2160,
+          "offsetX": -960,
+          "offsetY": 0,
+          "width": 3840,
+          "height": 2160
+        },
+        "compositionShiftX": 960,
+        "projection": [
+          1.2062851427866268,
+          0,
+          0,
+          0,
+          0,
+          2.1445069205095586,
+          0,
+          0,
+          -1.6666666666666663,
+          0,
+          -1.0000000000000004,
+          -1,
+          0,
+          0,
+          -0.0020000000000000005,
+          0
+        ],
+        "canvas": [
+          3840,
+          2160
+        ],
+        "contract": {
+          "schema": 1,
+          "sessionId": "48bf7dc338444757afdd20b1da26abea",
+          "isPrimaryDisplay": false,
+          "monitorBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 3840,
+            "height": 2160
+          },
+          "virtualDesktopBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 8320,
+            "height": 2160
+          },
+          "viewportOffsetX": 0,
+          "viewportOffsetY": 0,
+          "viewportWidth": 3840,
+          "viewportHeight": 2160,
+          "totalPanoramaWidth": 8320,
+          "totalPanoramaHeight": 2160,
+          "devicePixelRatio": 1.5
+        },
+        "developerProjection": null
+      },
+      "status": "",
+      "info": "\n        \n          \n            \n            \n            \n          \n          \n            ⌄\n            ✕\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+      "journeyKeys": []
+    },
+    {
+      "view": {
+        "primary": true,
+        "sequence": 357,
+        "countdown": true,
+        "viewport": [
+          2560,
+          1440
+        ],
+        "viewOffset": {
+          "enabled": true,
+          "fullWidth": 8320,
+          "fullHeight": 2160,
+          "offsetX": 2880,
+          "offsetY": 720,
+          "width": 2560,
+          "height": 1440
+        },
+        "compositionShiftX": 960,
+        "projection": [
+          1.80942771417994,
+          0,
+          0,
+          0,
+          0,
+          3.216760380764338,
+          0,
+          0,
+          -1.9617854586693714e-16,
+          -0.5000000000000001,
+          -1.0000000000000004,
+          -1,
+          0,
+          0,
+          -0.0020000000000000005,
+          0
+        ],
+        "canvas": [
+          2560,
+          1440
+        ],
+        "contract": {
+          "schema": 1,
+          "sessionId": "48bf7dc338444757afdd20b1da26abea",
+          "isPrimaryDisplay": true,
+          "monitorBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 2560,
+            "height": 1440
+          },
+          "virtualDesktopBounds": {
+            "x": -3840,
+            "y": -720,
+            "width": 8320,
+            "height": 2160
+          },
+          "viewportOffsetX": 3840,
+          "viewportOffsetY": 720,
+          "viewportWidth": 2560,
+          "viewportHeight": 1440,
+          "totalPanoramaWidth": 8320,
+          "totalPanoramaHeight": 2160,
+          "devicePixelRatio": 1
+        },
+        "developerProjection": null
+      },
+      "status": "GALAXY FIELD\nMarkarian's Chain\nIllustrative encounter\nDistance from Earth\nAbout 53 million light-years\n\nA lateral camera move separates the near and far galaxies. The model adjusts member scale, spacing and depth for visibility.\n\nQUEUE 1/2 Markarian's Chain | observe\nDEPART: MARKARIAN'S CHAIN 00:17\nDistance Travelled: 52.838 million LY\nApprox Speed: 0 km/s",
+      "info": "GALAXY FIELD\nMarkarian's Chain\nIllustrative encounter\nDistance from Earth\nAbout 53 million light-years\n\nA lateral camera move separates the near and far galaxies. The model adjusts member scale, spacing and depth for visibility.",
+      "journeyKeys": []
+    }
+  ]
+}

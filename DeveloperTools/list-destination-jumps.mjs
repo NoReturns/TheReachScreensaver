@@ -15,7 +15,7 @@ const bundle = await rolldown({
     },
     load(id) {
       if (id === '\0destination-list') return `
-        export { REACH_V8_ROUTE as REACH_PRODUCTION_ROUTE, reachPreviewRoute } from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
+        export { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute } from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
         export { destinationRef } from ${JSON.stringify(resolve(universe, 'src/reach/ReachDestinations.ts').replaceAll('\\', '/'))};`;
       if (id.endsWith('?raw')) return `export default ${JSON.stringify(readFileSync(id.slice(0, -4), 'utf8'))};`;
     },
@@ -26,19 +26,22 @@ await bundle.close();
 const module = { exports: {} };
 new Function('require', 'module', 'exports', output.output[0].code)(
   (id) => id === 'three' ? THREE : { _: (text) => text, fixed: String, fmtNum: String }, module, module.exports);
-const { REACH_PRODUCTION_ROUTE, reachPreviewRoute, destinationRef } = module.exports;
-const stops = REACH_PRODUCTION_ROUTE.stops.map((stop, index) => ({
-  index, id: stop.id, token: String(index), content: 'V8 production',
+const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute, destinationRef } = module.exports;
+const indices = new Map(REACH_DESTINATION_JUMP_STOPS.map((stop, index) => [stop.id, index]));
+const stops = REACH_PRODUCTION_ROUTE.stops.map(stop => ({
+  index: indices.get(stop.id), id: stop.id, token: String(indices.get(stop.id)), content: `V${REACH_PRODUCTION_ROUTE.version} production`,
   name: stop.label ?? stop.id.replace(/(^|[-:])([a-z])/g,
     (_, separator, letter) => `${separator === ':' ? ' ' : separator}${letter.toUpperCase()}`),
   fromSupported: destinationRef(stop).kind !== 'landmark',
 }));
-const development = [1, 2, 3, 4].flatMap(stage => {
-  const preview = `v9-stage${stage}`;
+const stages = [...[1, 2, 3, 4].map(stage => [`v9-stage${stage}`, `V9 stage ${stage} DEV`]),
+  ['v10-stage1', 'V10 stage 1 DEV'], ['v10-stage2', 'V10 stage 2 DEV'], ['v10-stage3', 'V10 stage 3 DEV'],
+  ...[1, 2, 3].map(stage => [`v11-stage${stage}`, `V11 stage ${stage} DEV`])];
+const development = stages.flatMap(([preview, content]) => {
   const route = reachPreviewRoute(preview);
   if (!route || route.stops.length < 2) throw new Error(`Missing ${preview} definitions`);
-  return route.stops.slice(1).map(stop => ({
-    id: stop.id, name: stop.label ?? stop.id, content: `V9 stage ${stage} DEV`,
+  return route.stops.slice(1).filter(stop => !preview.startsWith('v11-') || stop.developerEncounter).map(stop => ({
+    id: stop.id, name: stop.label ?? stop.id, content,
     token: `${preview}:${stop.id}`,
   }));
 });

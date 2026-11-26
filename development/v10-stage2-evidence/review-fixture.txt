@@ -1,0 +1,92 @@
+      const samples = [];
+      const gl = app.engine.renderer.getContext();
+      const adapter = gl.getExtension('WEBGL_debug_renderer_info');
+      let lastSlot = -1;
+      app.time.paused = true;
+      window.stageReview = {
+        accept(now) {
+          const slot = Math.floor(now * 30 / 1000);
+          if (slot === lastSlot) return false;
+          lastSlot = slot;
+          return true;
+        },
+        returned(now, renderMs) {
+          samples.push({ now, renderMs,
+            opacity: app.encounterImage?.opacity ?? 0,
+            resident: app.encounterImage?.resident ?? false,
+            textures: app.engine.renderer.info.memory.textures,
+          });
+          if (samples.length > 900) samples.shift();
+        },
+        approach(checkpoint) {
+          const state = structuredClone(checkpoint);
+          if (state.phase.kind !== 'cruise') throw new Error('Expected a cruise checkpoint');
+          app.time.setRate(state.simulation.rate);
+          app.time.jd = state.simulation.jd;
+          if (state.frame.starId !== app.universe.current.starId)
+            app.universe.switchTo(state.frame.starId, app.time.jd, app.time.t);
+          app.universe.update(app.time.jd, app.time.t);
+          const stop = REACH_ROUTE.stops[state.routeIndex];
+          const flight = state.camera.flight;
+          // Use the normal app's observation framing. Numerical fixtures use
+          // a wider fixed FOV and only supply the route and phase state here.
+          const incoming = new Vector3().fromArray(flight.startOffset).normalize();
+          const shot = app.reach.pointVantage(stop, incoming);
+          if (shot) {
+            flight.endDistance = shot.distanceKm;
+            flight.endDirection = shot.direction.toArray();
+            flight.up = shot.up?.toArray() ?? null;
+          } else {
+            flight.endDistance = app.reach.pointRadius(stop)
+              / (0.4 * Math.tan(app.reach.verticalFovRad / 2));
+          }
+          state.phase.duration *= 2;
+          flight.duration = state.phase.duration;
+          app.reach.restore(state);
+          app.time.paused = false;
+        },
+        hold() {
+          const state = app.reach.capture();
+          if (state.phase.kind !== 'observe') throw new Error('Expected observation');
+          state.phase.duration = 30;
+          state.phase.elapsed = 5;
+          app.reach.restore(state);
+          app.time.paused = true;
+        },
+        depart() {
+          const state = app.reach.capture();
+          if (state.phase.kind !== 'observe') throw new Error('Expected observation before departure');
+          state.phase.elapsed = state.phase.duration - 0.05;
+          app.reach.restore(state);
+          app.time.paused = false;
+        },
+        pause() { app.time.paused = true; },
+        clearSamples() { samples.length = 0; },
+        sample() {
+          const view = window.__reachPanoramaStatus?.() ?? null;
+          const renderer = app.engine.renderer;
+          const follower = app.panorama?.isPrimaryDisplay === false;
+          const state = follower ? null : app.reach.capture();
+          const slotIndex = app.universe.landmarks.findIndex(landmark => landmark.def.id === 'l-ngc1850');
+          return {
+            samples: samples.slice(), view,
+            viewport: [renderer.domElement.width, renderer.domElement.height],
+            adapter: adapter ? gl.getParameter(adapter.UNMASKED_RENDERER_WEBGL) : null,
+            contextLost: gl.isContextLost(),
+            position: app.camera.position.toArray(), orientation: app.camera.quaternion.toArray(),
+            attributionVisible: Boolean(document.querySelector('#reach-encounter-credit'))
+              || /CC BY 4\.0|Martino Romaniello|Hubble Heritage Team/.test(document.querySelector('#info')?.innerText ?? ''),
+            opacity: app.encounterImage?.opacity ?? 0,
+            resident: app.encounterImage?.resident ?? false,
+            ngc1850Slot: app.landmarkSprites.mesh.geometry.getAttribute('iImg').getX(slotIndex),
+            cloudPoints: [...app.clouds].map(([i, cloud]) => [i, cloud.points.geometry.getAttribute('position').count, cloud.points.visible]),
+            jsHeapBytes: performance.memory?.usedJSHeapSize ?? null,
+            gpuObjects: { ...renderer.info.memory },
+            storageKeys: Object.keys(localStorage),
+            destination: follower ? app.panoramaSync.latest?.targetId : state.destinationId,
+            phase: follower ? app.panoramaSync.latest?.phase : state.phase.kind,
+            assets: performance.getEntriesByType('resource').filter(r => /ngc1850|reach-encounters/.test(r.name))
+              .map(r => [r.name, r.transferSize, r.decodedBodySize]),
+          };
+        },
+      };

@@ -754,7 +754,7 @@ internal static class ReachWebApplication
                             await Task.Delay(3000);
                             if (!_shutdownRequested && !IsDisposed)
                             {
-                                var status = await core.ExecuteScriptAsync("JSON.stringify({canvas: [document.querySelector('canvas')?.width, document.querySelector('canvas')?.height], countdown: !!document.getElementById('reach-countdown'), panorama: !!window.__reachPanorama, journey: !!localStorage.getItem('the-reach:journey:v9')})");
+                                var status = await core.ExecuteScriptAsync("JSON.stringify({canvas: [document.querySelector('canvas')?.width, document.querySelector('canvas')?.height], countdown: !!document.getElementById('reach-countdown'), panorama: !!window.__reachPanorama, journey: !!localStorage.getItem('" + JourneyReset.CheckpointKey + "')})");
                                 Log.Info($"Reach preview rendered status: {status}");
                                 var captures = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                                     "TheReachScreensaver", "logs", "preview-captures");
@@ -817,7 +817,7 @@ internal static class ReachWebApplication
                         await core.AddScriptToExecuteOnDocumentCreatedAsync(JourneyReset.RemovalScript);
                 }
                 if (Environment.GetEnvironmentVariable("REACH_WEB_VERIFY_CHECKPOINT") == "1")
-                    await core.AddScriptToExecuteOnDocumentCreatedAsync("window.__reachCheckpointAtStart = localStorage.getItem('the-reach:journey:v9');");
+                    await core.AddScriptToExecuteOnDocumentCreatedAsync("window.__reachCheckpointAtStart = localStorage.getItem('" + JourneyReset.CheckpointKey + "');");
                 if (_verifiedAssets.Count > 0)
                     core.SetVirtualHostNameToFolderMapping(AssetHost, _visualConfiguration.AssetDirectory,
                         CoreWebView2HostResourceAccessKind.Allow);
@@ -951,7 +951,7 @@ internal static class ReachWebApplication
                         await checkpoint;
                         Log.Info("Reach pagehide checkpoint event delivered before close.");
                         if (Environment.GetEnvironmentVariable("REACH_WEB_VERIFY_CHECKPOINT") == "1")
-                            await LogCheckpointFingerprint(core, "after pagehide", "localStorage.getItem('the-reach:journey:v9')");
+                            await LogCheckpointFingerprint(core, "after pagehide", "localStorage.getItem('" + JourneyReset.CheckpointKey + "')");
                     }
                     else Log.Warn("Reach pagehide checkpoint event timed out during close.");
                 }

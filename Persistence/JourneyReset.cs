@@ -5,8 +5,9 @@ namespace TheReachScreensaver.Persistence;
 internal static class JourneyReset
 {
     internal const string FullscreenMutexName = @"Local\TheReachScreensaverFullscreenVoyage";
-    internal const string CheckpointKey = "the-reach:journey:v9";
-    private const string MarkerName = "pending-journey-reset-v9.txt";
+    internal const int ItineraryVersion = 11;
+    internal const string CheckpointKey = "the-reach:journey:v11";
+    private const string MarkerName = "pending-journey-reset-v11.txt";
 
     private static string DefaultRoot => VisualAssets.ReachVisualConfiguration.RootDirectory;
     private static string MarkerPath(string root) => Path.Combine(root, MarkerName);
@@ -93,10 +94,10 @@ internal static class JourneyReset
             var odometer = state.GetProperty("odometer");
             return state.GetProperty("schema").GetInt32() == 1
                 && itinerary.GetProperty("id").GetString() == "solar-system-41"
-                && itinerary.GetProperty("version").GetInt32() == 9
+                && itinerary.GetProperty("version").GetInt32() == ItineraryVersion
                 && state.GetProperty("destinationId").GetString() == "earth"
                 && state.GetProperty("routeIndex").GetInt32() == 0
-                && state.GetProperty("cycleItineraryVersion").GetInt32() == 9
+                && state.GetProperty("cycleItineraryVersion").GetInt32() == ItineraryVersion
                 && state.GetProperty("direction").GetString() == "outbound"
                 && state.GetProperty("phase").GetProperty("kind").GetString() == "observe"
                 && odometer.GetProperty("completedKm").GetDouble() == 0

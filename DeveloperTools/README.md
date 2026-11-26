@@ -8,26 +8,25 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\Devel
 
 Requires the sibling Universe checkout and its installed npm dependencies, Node,
 and the .NET SDK/packages described in BUILD_FROM_SOURCE.md. Select a supported
-V8 FROM and any TO, then Launch single. Cruise defaults to 8 seconds and accepts
+production FROM and any TO, then Launch single. Cruise defaults to 8 seconds and accepts
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
 
-The TO list groups V8 production content and V9 Stage 1, 2, 3 and 4 development
-content. It reads live route definitions through list-destination-jumps.mjs.
-There are currently 86 retained V8 entries and 29 stage preview selections (26
-unique targets; Stage 2's three galaxies also appear in Stage 3). No coordinates
-or presentation settings are copied into the launcher. Sagittarius A* remains
-available as its V8 production entry.
+The TO list contains all 129 production V11 entries plus the retained stage
+preview aliases. It reads live route definitions through
+list-destination-jumps.mjs. No coordinates or presentation settings are copied
+into the launcher. Sagittarius A* remains available as a production entry.
 
-V9 single trips use the existing developer queue with the selected encounter
-followed by FROM. Queues containing V9 content also append FROM when needed.
-This permits observing departure from the final selected encounter. V8 single
-trips and V8-only queues retain their existing terminal behavior. Photographic
-landmarks cannot be FROM; V9 entries are TO selections only.
+Development single trips use the existing developer queue with the selected
+encounter followed by FROM. Mixed queues also append FROM when needed.
+This permits observing departure from the final selected encounter. Production single
+trips and production-only queues retain their existing terminal behavior. Photographic
+landmarks cannot be FROM. Development entries are TO selections only.
 
 The native parser accepts stage-qualified tokens, and Universe's
 reachDestinationQueueRoute resolves each against reachPreviewRoute's authored
-entries. The retained V8 index list is unchanged. Normal production now uses the separate 112-stop V9 itinerary and V9 checkpoint key.
+entries. All 119 V10 numeric indices retain their destination IDs. The launcher
+displays V11 route order and assigns tokens 119 through 128 to the new stops.
 main.ts already gates this path behind a development build flag, disables its
 journey store, and starts at developer departure. The native host uses the
 WebView2DestinationTest profile and skips pending owner resets. Settings are read
@@ -36,9 +35,44 @@ still appended under the usual application logs folder.
 
 Build output is confined to artifacts/destination-jump/web and
 artifacts/destination-jump/host. The launcher runs the local EXE directly. It
-does not install, select a screensaver, overwrite production web output, or
-register a production V9 itinerary. All rendering and encounter presentation
+does not install, select a screensaver, or overwrite production web output. All rendering and encounter presentation
 remain owned by Universe's existing implementations.
+
+In Universe's Vite development server, `?reach=1&reachPreview=v10-stage1-route`
+selects the 114-stop isolated round trip. The developer queue tokens
+`v10-stage1:galaxy:g48` and `v10-stage1:galaxy:g49` select the individual
+encounters. The full preview and the queue have no journey store.
+
+`?reach=1&reachPreview=v10-stage2-route` selects the 117-stop Stage 2 round
+trip. The individual queue tokens are `v10-stage2:l-ngc1850`,
+`v10-stage2:galaxy:g33` (M64), and `v10-stage2:galaxy:g55` (Cartwheel).
+The developer build carries the three local assets and their provenance under
+`nebulae/ngc1850.jpg` and `reach-encounters/`.
+
+`?reach=1&reachPreview=v10-stage3-route` selects the 119-stop isolated round
+trip. The two individual queue tokens are `v10-stage3:galaxy:g56` (Stephan's
+Quintet) and `v10-stage3:galaxy:g57` (Cosmic Horseshoe).
+
+V11 Stage 1 has four isolated queue targets:
+`v11-stage1:galaxy:g20`, `v11-stage1:l-sn1987a`,
+`v11-stage1:l-markarian-chain` and `v11-stage1:l-v838-echo`.
+The M82 and SN 1987A treatments also play at their original production
+numbers. Use Earth or another supported production FROM
+stop to compare each treatment. Universe's Vite development URL
+`?reach=1&reachPreview=v11-stage1` runs the short outbound/return review route
+with M87* as its turnaround. Stage 1 routes use the 30 FPS review schedule and
+do not write journey checkpoints.
+
+V11 Stage 2 adds `v11-stage2:l-sgr-stream` and `v11-stage2:l-ngc4650a`.
+The Vite developer URL `?reach=1&reachPreview=v11-stage2` runs Earth,
+Sagittarius Dwarf and Tidal Stream, NGC 4650A and M87*, then returns along
+the same order in reverse. Stage 1 retains its own selections and preview route.
+
+V11 Stage 3 adds ten choices under **V11 stage 3 DEV**. Select Earth as FROM
+and look up the encounter by name in TO. The Vite development URL
+`?reach=1&reachPreview=v11-stage3` runs the ten Stage 3 encounters from Earth
+to M87* and back. Stage 1 and Stage 2 still have their own review routes and
+choices. All three Stage 3 groups share the same preview and queue prefix.
 
 ## Verification on 2026-11-16
 

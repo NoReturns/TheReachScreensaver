@@ -1,0 +1,2044 @@
+[
+  {
+    "tag": "outbound:galaxy:g14:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g14",
+      "routeIndex": 101,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.5067663705,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 96540182723848110000,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g16",
+          "toId": "galaxy:g14",
+          "departureJd": 2461360.5067594247,
+          "distanceKm": 52320042623009290000
+        }
+      },
+      "camera": {
+        "position": [
+          39492413270436370000,
+          -34478320787546620000,
+          3087836932394208000
+        ],
+        "orientation": [
+          -0.182418138434454,
+          -0.7179103024407499,
+          -0.09572984750031066,
+          0.6649542967130196
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g14",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g14",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            -57494878876093710000,
+            16378200366704853000,
+            3002769734019646500
+          ],
+          "endDirection": [
+            -0.7845403498418989,
+            -0.03847008498715095,
+            0.618883262038191
+          ],
+          "endDistance": 1767688645419217000,
+          "startOrientation": [
+            -0.18243962716526949,
+            -0.7179260156986638,
+            -0.09574241846866241,
+            0.6649296261474674
+          ],
+          "up": null,
+          "gentleStart": false,
+          "cinematicCruise": false,
+          "rollDelta": 0
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g14:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g14",
+      "routeIndex": 101,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.506790681,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 148860225346857400000,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          94168920541961260000,
+          -50396734413670100000,
+          989104389860491100
+        ],
+        "orientation": [
+          0.05522001661575909,
+          -0.4330232311849563,
+          -0.06996252851948949,
+          0.8969653703584408
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g14",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g14:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g14",
+      "routeIndex": 101,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g14",
+        "nextId": "galaxy:g20",
+        "offset": [
+          -1386823068288745500,
+          -68003132420096000,
+          1093992915144915000
+        ],
+        "orientation": [
+          0.05522001661575909,
+          -0.4330232311849563,
+          -0.06996252851948949,
+          0.8969653703584408
+        ],
+        "up": [
+          0.0776848305673078,
+          0.9841119887362298,
+          0.1596516856326652
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 10606131872515300000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.506802257,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 148860225346857400000,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g14",
+          "toId": "galaxy:g20",
+          "departureJd": 2461360.5068010995,
+          "distanceKm": 195029162328837230000
+        }
+      },
+      "camera": {
+        "position": [
+          93447772546451110000,
+          -50432096042528550000,
+          1557980705735847000
+        ],
+        "orientation": [
+          0.05522001661575909,
+          -0.4330232311849563,
+          -0.06996252851948949,
+          0.8969653703584408
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g14",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g36:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g36",
+      "routeIndex": 107,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.5070164194,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 786325297261631800000,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g22",
+          "toId": "galaxy:g36",
+          "departureJd": 2461360.5070094736,
+          "distanceKm": 69270274859674750000
+        }
+      },
+      "camera": {
+        "position": [
+          -97046869979876160000,
+          150680601239301060000,
+          -8449824363972182000
+        ],
+        "orientation": [
+          0.5655359654004024,
+          -0.061747715311938324,
+          0.4548503305766655,
+          0.6851769612783902
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g36",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g36",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            54550732514275410000,
+            -4129676050106351600,
+            45978511956885960000
+          ],
+          "endDirection": [
+            0.35475209263870866,
+            -0.1494857484697807,
+            0.9229328056651183
+          ],
+          "endDistance": 2618797993213654500,
+          "startOrientation": [
+            0.565611916770242,
+            -0.061882359232140624,
+            0.4547490602623988,
+            0.6851693406843464
+          ],
+          "up": null,
+          "gentleStart": false,
+          "cinematicCruise": false,
+          "rollDelta": 0
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g36:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g36",
+      "routeIndex": 107,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.5070407297,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 855595572121306500000,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          -149211325405709400000,
+          154373276229393300000,
+          -51112753882403140000
+        ],
+        "orientation": [
+          0.18032420181317782,
+          0.07756790191749724,
+          0.6796029429029723,
+          0.7068282979834475
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g36",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g36:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g36",
+      "routeIndex": 107,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g36",
+        "nextId": "galaxy:g23",
+        "offset": [
+          929024068290609200,
+          -391472978106712060,
+          2416974579346858000
+        ],
+        "orientation": [
+          0.18032420181317782,
+          0.07756790191749724,
+          0.6796029429029723,
+          0.7068282979834475
+        ],
+        "up": [
+          -0.9327504428741088,
+          0.011246044476119404,
+          0.3603472461415448
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 15712787959281960000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.507052306,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 855595572121306500000,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g36",
+          "toId": "galaxy:g23",
+          "departureJd": 2461360.5070511485,
+          "distanceKm": 66686711430906690000
+        }
+      },
+      "camera": {
+        "position": [
+          -148728232890198300000,
+          154169710280777800000,
+          -49855927101142780000
+        ],
+        "orientation": [
+          0.18032420181317782,
+          0.07756790191749724,
+          0.6796029429029723,
+          0.7068282979834475
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g36",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g24:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g24",
+      "routeIndex": 109,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.507099769,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 922282283552213200000,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g23",
+          "toId": "galaxy:g24",
+          "departureJd": 2461360.5070928233,
+          "distanceKm": 281494998030720760000
+        }
+      },
+      "camera": {
+        "position": [
+          -166625167597261500000,
+          190700373231947480000,
+          -10865052311726890000
+        ],
+        "orientation": [
+          -0.1822728404199054,
+          0.4616724729000844,
+          -0.5890744345418051,
+          0.6376726824796818
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g24",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g24",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            124263981695543640000,
+            233352946621549840000,
+            -83677458836342330000
+          ],
+          "endDirection": [
+            0.04236492842529494,
+            0.9420163770143556,
+            -0.3328818983908063
+          ],
+          "endDistance": 1898628545079899600,
+          "startOrientation": [
+            -0.18195548906608938,
+            0.4618262017549967,
+            -0.5891045052910422,
+            0.6376242163038272
+          ],
+          "up": null,
+          "gentleStart": false,
+          "cinematicCruise": false,
+          "rollDelta": 3.141592653589793
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g24:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g24",
+      "routeIndex": 109,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.5071240794,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 1.203777281582934e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          -285666153830581470000,
+          -32930075510167794000,
+          69325551903574835000
+        ],
+        "orientation": [
+          -0.272852707841712,
+          0.7694103905061639,
+          0.5351095276517399,
+          0.2172943722716481
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g24",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g24:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g24",
+      "routeIndex": 109,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g24",
+        "nextId": "galaxy:g49",
+        "offset": [
+          80435262418518020,
+          1788539183332204500,
+          -632019074425167900
+        ],
+        "orientation": [
+          -0.272852707841712,
+          0.7694103905061639,
+          0.5351095276517399,
+          0.2172943722716481
+        ],
+        "up": [
+          -0.6524239947976377,
+          0.2784183864795543,
+          0.7048589455220198
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 11391771270479389000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.5071356557,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 1.203777281582934e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g24",
+          "toId": "galaxy:g49",
+          "departureJd": 2461360.507134498,
+          "distanceKm": 800014158466220400000
+        }
+      },
+      "camera": {
+        "position": [
+          -285624327494123850000,
+          -32000035134835050000,
+          68996901984873750000
+        ],
+        "orientation": [
+          -0.272852707841712,
+          0.7694103905061639,
+          0.5351095276517399,
+          0.2172943722716481
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g24",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g49:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g49",
+      "routeIndex": 110,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.507141444,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 1.203777281582934e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g24",
+          "toId": "galaxy:g49",
+          "departureJd": 2461360.507134498,
+          "distanceKm": 800014158466220400000
+        }
+      },
+      "camera": {
+        "position": [
+          -259381628749432750000,
+          -24590333722909016000,
+          42250341525882860000
+        ],
+        "orientation": [
+          -0.3001453988699934,
+          0.7043925625989819,
+          0.6425595932915604,
+          0.02934325069579848
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g49",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g49",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            -635660918731488900000,
+            317600350974493200000,
+            371941046611449000000
+          ],
+          "endDirection": [
+            0.7363752182786752,
+            -0.023095917132595165,
+            -0.6761790565499923
+          ],
+          "endDistance": 3083215442353833500,
+          "startOrientation": [
+            -0.30029706755654256,
+            0.7042531977508187,
+            0.6426206872276838,
+            0.029795251663759598
+          ],
+          "up": [
+            -0.007049104283914606,
+            0.999101028634275,
+            -0.04180244862120299
+          ],
+          "gentleStart": false,
+          "cinematicCruise": false
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g49:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g49",
+      "routeIndex": 110,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.507165754,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 2.0037914400491543e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          352667344657363500000,
+          -341658940256358500000,
+          -307860395788951200000
+        ],
+        "orientation": [
+          -0.011633691228194054,
+          0.9153983753008323,
+          -0.01772407716270458,
+          0.4019904586103183
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g49",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g49:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g49",
+      "routeIndex": 110,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g49",
+        "nextId": "galaxy:g48",
+        "offset": [
+          2270403444363493400,
+          -71209688358518780,
+          -2084805708951191600
+        ],
+        "orientation": [
+          -0.011633691228194054,
+          0.9153983753008323,
+          -0.01772407716270458,
+          0.4019904586103183
+        ],
+        "up": [
+          -0.007049104283920197,
+          0.9991010286342751,
+          -0.04180244862119785
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 18499292654123065000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.5071773306,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 2.0037914400491543e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g49",
+          "toId": "galaxy:g48",
+          "departureJd": 2461360.507176173,
+          "distanceKm": 895169194613455800000
+        }
+      },
+      "camera": {
+        "position": [
+          353847954448432500000,
+          -341695969294304940000,
+          -308944494757605900000
+        ],
+        "orientation": [
+          -0.011633691228194054,
+          0.9153983753008323,
+          -0.01772407716270458,
+          0.4019904586103183
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g49",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g48:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g48",
+      "routeIndex": 111,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.5071831187,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 2.0037914400491543e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g49",
+          "toId": "galaxy:g48",
+          "departureJd": 2461360.507176173,
+          "distanceKm": 895169194613455800000
+        }
+      },
+      "camera": {
+        "position": [
+          338828726051965200000,
+          -321913628526053700000,
+          -304845126363814700000
+        ],
+        "orientation": [
+          0.03459734820145454,
+          0.8918554969187782,
+          -0.09148206495177165,
+          0.4416195510904678
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g48",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g48",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            689946239237180900000,
+            -510373665827651060000,
+            -302109664181488450000
+          ],
+          "endDirection": [
+            0.898493822437323,
+            -0.4384347508111274,
+            -0.02199591605624407
+          ],
+          "endDistance": 4169925636341444000,
+          "startOrientation": [
+            0.034709439826948435,
+            0.8918583826158442,
+            -0.09132188380758476,
+            0.44163807997339166
+          ],
+          "up": [
+            0.1558681688958873,
+            0.2870606412971501,
+            -0.9451461803039315
+          ],
+          "gentleStart": false,
+          "cinematicCruise": false
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g48:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g48",
+      "routeIndex": 111,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.507207429,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 2.8989606346626103e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          -322180224933724160000,
+          166530436822229700000,
+          -16266481486476497000
+        ],
+        "orientation": [
+          -0.2731563638799676,
+          0.6605933385222688,
+          -0.5235406256150311,
+          0.46358090480788766
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g48",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "outbound:galaxy:g48:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g48",
+      "routeIndex": 111,
+      "direction": "outbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g48",
+        "nextId": "galaxy:g25",
+        "offset": [
+          3746652424275820500,
+          -1828240307270287400,
+          -91721334257745920
+        ],
+        "orientation": [
+          -0.2731563638799676,
+          0.6605933385222688,
+          -0.5235406256150311,
+          0.46358090480788766
+        ],
+        "up": [
+          0.12451632514446445,
+          0.3025816284049931,
+          -0.9449550480971574
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 25019553818048710000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.5072190054,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 2.8989606346626103e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g48",
+          "toId": "galaxy:g25",
+          "departureJd": 2461360.5072178477,
+          "distanceKm": 172603245524682600000
+        }
+      },
+      "camera": {
+        "position": [
+          -320231965673100740000,
+          165579751862449180000,
+          -16314176580290525000
+        ],
+        "orientation": [
+          -0.2731563638799676,
+          0.6605933385222688,
+          -0.5235406256150311,
+          0.46358090480788766
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g48",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g48:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g48",
+      "routeIndex": 111,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.507349818,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 3.071563880187293e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g25",
+          "toId": "galaxy:g48",
+          "departureJd": 2461360.507342872,
+          "distanceKm": 172603245524682600000
+        }
+      },
+      "camera": {
+        "position": [
+          -466303636832098450000,
+          130393980561759630000,
+          13064843925878735000
+        ],
+        "orientation": [
+          -0.15924640252797234,
+          0.9640652573252326,
+          -0.010972291818174877,
+          0.21236377212836535
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g48",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g48",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            -144846680252297700000,
+            -36450881807105556000,
+            29510775128291455000
+          ],
+          "endDirection": [
+            0.898493822437323,
+            -0.4384347508111274,
+            -0.02199591605624407
+          ],
+          "endDistance": 4169925636341444000,
+          "startOrientation": [
+            -0.15943919822515795,
+            0.9639656965470669,
+            -0.010692692179145508,
+            0.2126850824195448
+          ],
+          "up": [
+            0.1558681688958873,
+            0.2870606412971501,
+            -0.9451461803039315
+          ],
+          "gentleStart": false,
+          "cinematicCruise": false
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g48:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g48",
+      "routeIndex": 111,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.5073741283,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 3.244167125711976e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          -322180224933724160000,
+          166530436822229700000,
+          -16266481486476497000
+        ],
+        "orientation": [
+          -0.2731563638799676,
+          0.6605933385222688,
+          -0.5235406256150311,
+          0.46358090480788766
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g48",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g48:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g48",
+      "routeIndex": 111,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g48",
+        "nextId": "galaxy:g49",
+        "offset": [
+          3746652424275820500,
+          -1828240307270287400,
+          -91721334257745920
+        ],
+        "orientation": [
+          -0.2731563638799676,
+          0.6605933385222688,
+          -0.5235406256150311,
+          0.46358090480788766
+        ],
+        "up": [
+          0.12451632514446445,
+          0.3025816284049931,
+          -0.9449550480971574
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 25019553818048710000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.5073857047,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 3.244167125711976e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g48",
+          "toId": "galaxy:g49",
+          "departureJd": 2461360.507384547,
+          "distanceKm": 895169194613455800000
+        }
+      },
+      "camera": {
+        "position": [
+          -320231965673100740000,
+          165579751862449180000,
+          -16314176580290525000
+        ],
+        "orientation": [
+          -0.2731563638799676,
+          0.6605933385222688,
+          -0.5235406256150311,
+          0.46358090480788766
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g48",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g49:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g49",
+      "routeIndex": 110,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.507391493,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 3.244167125711976e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g48",
+          "toId": "galaxy:g49",
+          "departureJd": 2461360.507384547,
+          "distanceKm": 895169194613455800000
+        }
+      },
+      "camera": {
+        "position": [
+          -273592187027301600000,
+          147826544253572940000,
+          -38526126816152850000
+        ],
+        "orientation": [
+          -0.42884036946088677,
+          0.41906693484203555,
+          -0.34568358568267143,
+          0.7217906207705407
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g49",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g49",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            -653843904025345100000,
+            498976965853878300000,
+            289050501922234800000
+          ],
+          "endDirection": [
+            0.7363752182786752,
+            -0.023095917132595165,
+            -0.6761790565499923
+          ],
+          "endDistance": 3083215442353833500,
+          "startOrientation": [
+            -0.4288193602323884,
+            0.4194204094337173,
+            -0.3456993426783042,
+            0.7215902167519501
+          ],
+          "up": [
+            -0.007049104283914606,
+            0.999101028634275,
+            -0.04180244862120299
+          ],
+          "gentleStart": false,
+          "cinematicCruise": false
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g49:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g49",
+      "routeIndex": 110,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.507415803,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 4.139336320325432e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          352667344657363500000,
+          -341658940256358500000,
+          -307860395788951200000
+        ],
+        "orientation": [
+          -0.011633691228194054,
+          0.9153983753008323,
+          -0.01772407716270458,
+          0.4019904586103183
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g49",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g49:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g49",
+      "routeIndex": 110,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g49",
+        "nextId": "galaxy:g24",
+        "offset": [
+          2270403444363493400,
+          -71209688358518780,
+          -2084805708951191600
+        ],
+        "orientation": [
+          -0.011633691228194054,
+          0.9153983753008323,
+          -0.01772407716270458,
+          0.4019904586103183
+        ],
+        "up": [
+          -0.007049104283920197,
+          0.9991010286342751,
+          -0.04180244862119785
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 18499292654123065000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.5074273795,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 4.139336320325432e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g49",
+          "toId": "galaxy:g24",
+          "departureJd": 2461360.507426222,
+          "distanceKm": 800014158466220400000
+        }
+      },
+      "camera": {
+        "position": [
+          353847954448432500000,
+          -341695969294304940000,
+          -308944494757605900000
+        ],
+        "orientation": [
+          -0.011633691228194054,
+          0.9153983753008323,
+          -0.01772407716270458,
+          0.4019904586103183
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g49",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g24:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g24",
+      "routeIndex": 109,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.5074331677,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 4.139336320325432e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g49",
+          "toId": "galaxy:g24",
+          "departureJd": 2461360.507426222,
+          "distanceKm": 800014158466220400000
+        }
+      },
+      "camera": {
+        "position": [
+          335896689406387950000,
+          -331720408374175470000,
+          -299543348757649160000
+        ],
+        "orientation": [
+          0.01493967368532693,
+          0.9014334924977421,
+          -0.06591636665114932,
+          0.4276090473329708
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g24",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g24",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            649765950972181000000,
+            -307296374004651070000,
+            -388241995311707200000
+          ],
+          "endDirection": [
+            0.6152403873170001,
+            -0.7868809517401338,
+            -0.0479336374852677
+          ],
+          "endDistance": 1898628545079899600,
+          "startOrientation": [
+            0.014915757699868649,
+            0.9014482961664316,
+            -0.06587001946377899,
+            0.4275858160027267
+          ],
+          "up": null,
+          "gentleStart": false,
+          "cinematicCruise": false,
+          "rollDelta": 3.141592653589793
+        },
+        "rollQuarterTurns": 2
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g24:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g24",
+      "routeIndex": 109,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.507457478,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 4.939350478791653e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          -284578476131553900000,
+          -36212609330053456000,
+          69866562805600960000
+        ],
+        "orientation": [
+          0.679750108284595,
+          -0.24881038770460406,
+          0.5859091192578035,
+          0.3643400681065851
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g24",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 2
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g24:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g24",
+      "routeIndex": 109,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g24",
+        "nextId": "galaxy:g23",
+        "offset": [
+          1168112961446084600,
+          -1493994636553457700,
+          -91008172399042560
+        ],
+        "orientation": [
+          0.679750108284595,
+          -0.24881038770460406,
+          0.5859091192578035,
+          0.3643400681065851
+        ],
+        "up": [
+          -0.765198112798388,
+          -0.6106994114847473,
+          0.20375985125134144
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 11391771270479456000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.5074690543,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 4.939350478791653e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g24",
+          "toId": "galaxy:g23",
+          "departureJd": 2461360.5074678967,
+          "distanceKm": 281494998030720760000
+        }
+      },
+      "camera": {
+        "position": [
+          -283971057391601940000,
+          -36989486541061250000,
+          69819238555953455000
+        ],
+        "orientation": [
+          0.679750108284595,
+          -0.24881038770460406,
+          0.5859091192578035,
+          0.3643400681065851
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g24",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 2
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g36:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g36",
+      "routeIndex": 107,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.5075165173,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 5.220845476822373e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g23",
+          "toId": "galaxy:g36",
+          "departureJd": 2461360.5075095715,
+          "distanceKm": 66686711430906690000
+        }
+      },
+      "camera": {
+        "position": [
+          -164371577523263180000,
+          196921733994182150000,
+          -11205707084853543000
+        ],
+        "orientation": [
+          0.16003658410962504,
+          0.2192990472663663,
+          -0.6111437235744763,
+          0.7435049218062452
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g36",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g36",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            -14587365883613643000,
+            43311650366797510000,
+            43130096359231230000
+          ],
+          "endDirection": [
+            -0.14715829873659567,
+            0.22933942286159595,
+            0.962157920631775
+          ],
+          "endDistance": 2618797993213654500,
+          "startOrientation": [
+            0.16018572280887955,
+            0.2195147504091327,
+            -0.611107222905121,
+            0.7434391506197421
+          ],
+          "up": null,
+          "gentleStart": false,
+          "cinematicCruise": false,
+          "rollDelta": 1.5707963267948966
+        },
+        "rollQuarterTurns": 1
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g36:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g36",
+      "routeIndex": 107,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.5075408276,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 5.28753218825328e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          -150525727331416150000,
+          155365342827854730000,
+          -51010031230044890000
+        ],
+        "orientation": [
+          -0.12334029748663553,
+          -0.0608950794401403,
+          0.11058868962153375,
+          0.9843013268525443
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g36",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 1
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g36:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g36",
+      "routeIndex": 107,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g36",
+        "nextId": "galaxy:g22",
+        "offset": [
+          -385377857416134660,
+          600593620354728000,
+          2519697231705112600
+        ],
+        "orientation": [
+          -0.12334029748663553,
+          -0.0608950794401403,
+          0.11058868962153375,
+          0.9843013268525443
+        ],
+        "up": [
+          -0.2026835534314813,
+          0.9451146254874007,
+          -0.2562766510203344
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 15712787959281918000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.507552404,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 5.28753218825328e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g36",
+          "toId": "galaxy:g22",
+          "departureJd": 2461360.5075512463,
+          "distanceKm": 69270274859674750000
+        }
+      },
+      "camera": {
+        "position": [
+          -150726123817272540000,
+          155677651510439180000,
+          -49699788669558230000
+        ],
+        "orientation": [
+          -0.12334029748663553,
+          -0.0608950794401403,
+          0.11058868962153375,
+          0.9843013268525443
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g36",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 1
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g14:cruise",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g14",
+      "routeIndex": 101,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "cruise",
+        "elapsed": 0.1,
+        "duration": 2
+      },
+      "simulation": {
+        "jd": 2461360.5077665662,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 5.799238372698891e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g20",
+          "toId": "galaxy:g14",
+          "departureJd": 2461360.5077596204,
+          "distanceKm": 195029162328837230000
+        }
+      },
+      "camera": {
+        "position": [
+          -30486778862829404000,
+          77532426740426600000,
+          -56934557431749255000
+        ],
+        "orientation": [
+          0.35550482348819656,
+          -0.7318296378347678,
+          -0.014862388029385762,
+          0.5812235465682047
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g14",
+        "autoOrbit": 0,
+        "flight": {
+          "targetId": "galaxy:g14",
+          "elapsed": 0.1,
+          "duration": 2,
+          "startOffset": [
+            -130984562023938560000,
+            132132940374832480000,
+            -57890721207245730000
+          ],
+          "endDirection": [
+            -0.1190527000693612,
+            0.5927412125736696,
+            -0.7965452338209617
+          ],
+          "endDistance": 1767688645419217000,
+          "startOrientation": [
+            0.35553748979957545,
+            -0.7317540156055533,
+            -0.014647420521080284,
+            0.5813042293534796
+          ],
+          "up": null,
+          "gentleStart": false,
+          "cinematicCruise": false,
+          "rollDelta": 1.5707963267948966
+        },
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g14:observe",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g14",
+      "routeIndex": 101,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "observe",
+        "elapsed": 0.19999999999999996,
+        "duration": 1
+      },
+      "simulation": {
+        "jd": 2461360.5077908766,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 5.994267535027728e+21,
+        "roundTrips": 0,
+        "leg": null
+      },
+      "camera": {
+        "position": [
+          95345295504130900000,
+          -49280949370111510000,
+          -1512932490672531700
+        ],
+        "orientation": [
+          0.46030502345335617,
+          0.8284877200623353,
+          0.24284290296806998,
+          -0.20677211506283774
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g14",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  },
+  {
+    "tag": "inbound:galaxy:g14:departure",
+    "state": {
+      "schema": 1,
+      "itinerary": {
+        "id": "solar-system-41",
+        "version": 10
+      },
+      "destinationId": "galaxy:g14",
+      "routeIndex": 101,
+      "direction": "inbound",
+      "cycleItineraryVersion": 10,
+      "phase": {
+        "kind": "departure",
+        "sourceId": "galaxy:g14",
+        "nextId": "galaxy:g16",
+        "offset": [
+          -210448106119102460,
+          1047781911138492400,
+          -1408043965388107800
+        ],
+        "orientation": [
+          0.46030502345335617,
+          0.8284877200623353,
+          0.24284290296806998,
+          -0.20677211506283774
+        ],
+        "up": [
+          0.8631404001776364,
+          0.4582932197232917,
+          0.2120282394796713
+        ],
+        "orbitRate": 0,
+        "radialSpeed": 0,
+        "endRadius": 10606131872515283000,
+        "elapsed": 0.1,
+        "duration": 0.5
+      },
+      "simulation": {
+        "jd": 2461360.507802453,
+        "rate": 1
+      },
+      "frame": {
+        "starId": "c0"
+      },
+      "odometer": {
+        "completedKm": 5.994267535027728e+21,
+        "roundTrips": 0,
+        "leg": {
+          "fromId": "galaxy:g14",
+          "toId": "galaxy:g16",
+          "departureJd": 2461360.5078012953,
+          "distanceKm": 52320042623009290000
+        }
+      },
+      "camera": {
+        "position": [
+          95235862488948970000,
+          -48736102776319490000,
+          -2245115352674348300
+        ],
+        "orientation": [
+          0.46030502345335617,
+          0.8284877200623353,
+          0.24284290296806998,
+          -0.20677211506283774
+        ],
+        "referenceId": "sun",
+        "targetId": "galaxy:g14",
+        "autoOrbit": 0,
+        "flight": null,
+        "rollQuarterTurns": 0
+      }
+    }
+  }
+]

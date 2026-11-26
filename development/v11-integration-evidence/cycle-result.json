@@ -1,0 +1,1838 @@
+{
+  "ids": [
+    "earth",
+    "iss",
+    "moon",
+    "hubble",
+    "jwst",
+    "mars",
+    "sun",
+    "parker",
+    "mercury",
+    "venus",
+    "phobos",
+    "deimos",
+    "vesta",
+    "ceres",
+    "jupiter",
+    "juno",
+    "io",
+    "europa",
+    "ganymede",
+    "callisto",
+    "saturn",
+    "mimas",
+    "enceladus",
+    "tethys",
+    "dione",
+    "rhea",
+    "titan",
+    "iapetus",
+    "halley",
+    "uranus",
+    "miranda",
+    "ariel",
+    "umbriel",
+    "titania",
+    "oberon",
+    "neptune",
+    "triton",
+    "pluto",
+    "charon",
+    "haumea",
+    "makemake",
+    "newhorizons",
+    "eris",
+    "pioneer11",
+    "pioneer10",
+    "voyager2",
+    "voyager1",
+    "star:c64548",
+    "alpha-centauri-ab",
+    "star:c80155",
+    "star:c108500",
+    "star:c49269",
+    "star:c29786",
+    "star:c109365",
+    "star:c15247",
+    "star:c7458",
+    "star:c83130",
+    "star:c19796",
+    "star:c10818",
+    "l-pleiades",
+    "star:c25822",
+    "star:c73646",
+    "l-helix",
+    "l-vela",
+    "l-m27",
+    "star:c22577",
+    "l-m42",
+    "star:c92866",
+    "l-lich",
+    "l-m57",
+    "a0620",
+    "l-m8",
+    "l-m16",
+    "l-m1",
+    "l-crabpsr",
+    "cygx1",
+    "l-v838-echo",
+    "star:l3",
+    "v404",
+    "l-carina",
+    "l-casa",
+    "l-omegacen",
+    "sgra",
+    "l-sgr-stream",
+    "star:l15",
+    "l-30dor",
+    "l-sn1987a",
+    "star:l17",
+    "galaxy:g3",
+    "lmcx1",
+    "lmcx3",
+    "l-ngc1850",
+    "galaxy:g4",
+    "l-ngc346",
+    "l-ngc602",
+    "galaxy:g5",
+    "galaxy:g1",
+    "l-g1",
+    "l-ngc206",
+    "star:l23",
+    "m31star",
+    "galaxy:g6",
+    "galaxy:g2",
+    "l-ngc604",
+    "m33x7",
+    "galaxy:g16",
+    "galaxy:g14",
+    "galaxy:g20",
+    "galaxy:g19",
+    "galaxy:g17",
+    "cenastar",
+    "galaxy:g33",
+    "galaxy:g22",
+    "galaxy:g36",
+    "galaxy:g23",
+    "galaxy:g54",
+    "galaxy:g24",
+    "galaxy:g49",
+    "galaxy:g51",
+    "galaxy:g48",
+    "l-ngc4650a",
+    "galaxy:g56",
+    "galaxy:g55",
+    "galaxy:g57",
+    "l-tadpole",
+    "l-hoag",
+    "l-markarian-chain",
+    "galaxy:g25",
+    "m87star"
+  ],
+  "legs": [
+    {
+      "fromId": "earth",
+      "toId": "iss",
+      "departureJd": 2461371.0000231527,
+      "distanceKm": 6787.664381783266
+    },
+    {
+      "fromId": "iss",
+      "toId": "moon",
+      "departureJd": 2461371.000104187,
+      "distanceKm": 366090.4740268376
+    },
+    {
+      "fromId": "moon",
+      "toId": "hubble",
+      "departureJd": 2461371.0001852214,
+      "distanceKm": 358758.28322885773
+    },
+    {
+      "fromId": "hubble",
+      "toId": "jwst",
+      "departureJd": 2461371.000266256,
+      "distanceKm": 1503256.9700189822
+    },
+    {
+      "fromId": "jwst",
+      "toId": "mars",
+      "departureJd": 2461371.00034729,
+      "distanceKm": 181915905.67196745
+    },
+    {
+      "fromId": "mars",
+      "toId": "sun",
+      "departureJd": 2461371.0004283246,
+      "distanceKm": 242295303.45853034
+    },
+    {
+      "fromId": "sun",
+      "toId": "parker",
+      "departureJd": 2461371.000509359,
+      "distanceKm": 16328749.959672393
+    },
+    {
+      "fromId": "parker",
+      "toId": "mercury",
+      "departureJd": 2461371.0005903933,
+      "distanceKm": 70963995.12144238
+    },
+    {
+      "fromId": "mercury",
+      "toId": "venus",
+      "departureJd": 2461371.0006714277,
+      "distanceKm": 115106005.88319202
+    },
+    {
+      "fromId": "venus",
+      "toId": "phobos",
+      "departureJd": 2461371.000752462,
+      "distanceKm": 156273155.2818118
+    },
+    {
+      "fromId": "phobos",
+      "toId": "deimos",
+      "departureJd": 2461371.0008334965,
+      "distanceKm": 30189.538379800066
+    },
+    {
+      "fromId": "deimos",
+      "toId": "vesta",
+      "departureJd": 2461371.000914531,
+      "distanceKm": 282390454.2159596
+    },
+    {
+      "fromId": "vesta",
+      "toId": "ceres",
+      "departureJd": 2461371.000995565,
+      "distanceKm": 642412072.6611005
+    },
+    {
+      "fromId": "ceres",
+      "toId": "jupiter",
+      "departureJd": 2461371.0010765996,
+      "distanceKm": 581406626.4404502
+    },
+    {
+      "fromId": "jupiter",
+      "toId": "juno",
+      "departureJd": 2461371.001157634,
+      "distanceKm": 8006667.574160855
+    },
+    {
+      "fromId": "juno",
+      "toId": "io",
+      "departureJd": 2461371.0012386683,
+      "distanceKm": 8018509.539753837
+    },
+    {
+      "fromId": "io",
+      "toId": "europa",
+      "departureJd": 2461371.0013197027,
+      "distanceKm": 1019731.365817377
+    },
+    {
+      "fromId": "europa",
+      "toId": "ganymede",
+      "departureJd": 2461371.001400737,
+      "distanceKm": 1178951.9364406846
+    },
+    {
+      "fromId": "ganymede",
+      "toId": "callisto",
+      "departureJd": 2461371.0014817715,
+      "distanceKm": 1042362.609437173
+    },
+    {
+      "fromId": "callisto",
+      "toId": "saturn",
+      "departureJd": 2461371.001562806,
+      "distanceKm": 1957011583.876585
+    },
+    {
+      "fromId": "saturn",
+      "toId": "mimas",
+      "departureJd": 2461371.00164384,
+      "distanceKm": 188074.1509674028
+    },
+    {
+      "fromId": "mimas",
+      "toId": "enceladus",
+      "departureJd": 2461371.0017248746,
+      "distanceKm": 395058.2204827015
+    },
+    {
+      "fromId": "enceladus",
+      "toId": "tethys",
+      "departureJd": 2461371.001805909,
+      "distanceKm": 349611.2038776472
+    },
+    {
+      "fromId": "tethys",
+      "toId": "dione",
+      "departureJd": 2461371.0018869434,
+      "distanceKm": 313520.87021391455
+    },
+    {
+      "fromId": "dione",
+      "toId": "rhea",
+      "departureJd": 2461371.0019679777,
+      "distanceKm": 177851.7525108083
+    },
+    {
+      "fromId": "rhea",
+      "toId": "titan",
+      "departureJd": 2461371.002049012,
+      "distanceKm": 1470546.0135274702
+    },
+    {
+      "fromId": "titan",
+      "toId": "iapetus",
+      "departureJd": 2461371.0021300465,
+      "distanceKm": 2623132.988947388
+    },
+    {
+      "fromId": "iapetus",
+      "toId": "halley",
+      "departureJd": 2461371.002211081,
+      "distanceKm": 5869402203.957349
+    },
+    {
+      "fromId": "halley",
+      "toId": "uranus",
+      "departureJd": 2461371.0025467947,
+      "distanceKm": 4685930718.828036
+    },
+    {
+      "fromId": "uranus",
+      "toId": "miranda",
+      "departureJd": 2461371.002627829,
+      "distanceKm": 129924.31901883779
+    },
+    {
+      "fromId": "miranda",
+      "toId": "ariel",
+      "departureJd": 2461371.0027088635,
+      "distanceKm": 78833.11816497394
+    },
+    {
+      "fromId": "ariel",
+      "toId": "umbriel",
+      "departureJd": 2461371.002789898,
+      "distanceKm": 431297.03885502164
+    },
+    {
+      "fromId": "umbriel",
+      "toId": "titania",
+      "departureJd": 2461371.002870932,
+      "distanceKm": 672431.6988176627
+    },
+    {
+      "fromId": "titania",
+      "toId": "oberon",
+      "departureJd": 2461371.0029519666,
+      "distanceKm": 473596.43864399084
+    },
+    {
+      "fromId": "oberon",
+      "toId": "neptune",
+      "departureJd": 2461371.003033001,
+      "distanceKm": 3944304349.606664
+    },
+    {
+      "fromId": "neptune",
+      "toId": "triton",
+      "departureJd": 2461371.0031140354,
+      "distanceKm": 354759.41385306785
+    },
+    {
+      "fromId": "triton",
+      "toId": "pluto",
+      "departureJd": 2461371.0031950697,
+      "distanceKm": 4849720168.193483
+    },
+    {
+      "fromId": "pluto",
+      "toId": "charon",
+      "departureJd": 2461371.003276104,
+      "distanceKm": 19588.10124149994
+    },
+    {
+      "fromId": "charon",
+      "toId": "haumea",
+      "departureJd": 2461371.0033571385,
+      "distanceKm": 7419486692.661171
+    },
+    {
+      "fromId": "haumea",
+      "toId": "makemake",
+      "departureJd": 2461371.003438173,
+      "distanceKm": 3167888170.3877225
+    },
+    {
+      "fromId": "makemake",
+      "toId": "newhorizons",
+      "departureJd": 2461371.0035192072,
+      "distanceKm": 11787240227.71188
+    },
+    {
+      "fromId": "newhorizons",
+      "toId": "eris",
+      "departureJd": 2461371.0036002416,
+      "distanceKm": 18189526816.941296
+    },
+    {
+      "fromId": "eris",
+      "toId": "pioneer11",
+      "departureJd": 2461371.003681276,
+      "distanceKm": 25762731683.836796
+    },
+    {
+      "fromId": "pioneer11",
+      "toId": "pioneer10",
+      "departureJd": 2461371.0037623104,
+      "distanceKm": 37779997126.70784
+    },
+    {
+      "fromId": "pioneer10",
+      "toId": "voyager2",
+      "departureJd": 2461371.0038433447,
+      "distanceKm": 39684175290.62557
+    },
+    {
+      "fromId": "voyager2",
+      "toId": "voyager1",
+      "departureJd": 2461371.003924379,
+      "distanceKm": 30372270461.842712
+    },
+    {
+      "fromId": "voyager1",
+      "toId": "star:c64548",
+      "departureJd": 2461371.0040054135,
+      "distanceKm": 39979297601772.06
+    },
+    {
+      "fromId": "star:c64548",
+      "toId": "alpha-centauri-ab",
+      "departureJd": 2461371.004086448,
+      "distanceKm": 1777984520428.074
+    },
+    {
+      "fromId": "alpha-centauri-ab",
+      "toId": "star:c80155",
+      "departureJd": 2461371.005173466,
+      "distanceKm": 60942214034603.48
+    },
+    {
+      "fromId": "star:c80155",
+      "toId": "star:c108500",
+      "departureJd": 2461371.0052545005,
+      "distanceKm": 103421753149545.48
+    },
+    {
+      "fromId": "star:c108500",
+      "toId": "star:c49269",
+      "departureJd": 2461371.005335535,
+      "distanceKm": 38422049745508.484
+    },
+    {
+      "fromId": "star:c49269",
+      "toId": "star:c29786",
+      "departureJd": 2461371.0054165693,
+      "distanceKm": 103414582263514.84
+    },
+    {
+      "fromId": "star:c29786",
+      "toId": "star:c109365",
+      "departureJd": 2461371.0054976037,
+      "distanceKm": 149386725266690.47
+    },
+    {
+      "fromId": "star:c109365",
+      "toId": "star:c15247",
+      "departureJd": 2461371.005578638,
+      "distanceKm": 119535520162568.05
+    },
+    {
+      "fromId": "star:c15247",
+      "toId": "star:c7458",
+      "departureJd": 2461371.0056596724,
+      "distanceKm": 51666586972138.35
+    },
+    {
+      "fromId": "star:c7458",
+      "toId": "star:c83130",
+      "departureJd": 2461371.005740707,
+      "distanceKm": 299259239507700.5
+    },
+    {
+      "fromId": "star:c83130",
+      "toId": "star:c19796",
+      "departureJd": 2461371.005821741,
+      "distanceKm": 770329343364139.4
+    },
+    {
+      "fromId": "star:c19796",
+      "toId": "star:c10818",
+      "departureJd": 2461371.0059027756,
+      "distanceKm": 3952811629969044
+    },
+    {
+      "fromId": "star:c10818",
+      "toId": "l-pleiades",
+      "departureJd": 2461371.00598381,
+      "distanceKm": 4465907916563403.5
+    },
+    {
+      "fromId": "l-pleiades",
+      "toId": "star:c25822",
+      "departureJd": 2461371.0060648443,
+      "distanceKm": 2717813924389707
+    },
+    {
+      "fromId": "star:c25822",
+      "toId": "star:c73646",
+      "departureJd": 2461371.0061458787,
+      "distanceKm": 9657661651225080
+    },
+    {
+      "fromId": "star:c73646",
+      "toId": "l-helix",
+      "departureJd": 2461371.006226913,
+      "distanceKm": 7439705828957412
+    },
+    {
+      "fromId": "l-helix",
+      "toId": "l-vela",
+      "departureJd": 2461371.0063079474,
+      "distanceKm": 12336079749104872
+    },
+    {
+      "fromId": "l-vela",
+      "toId": "l-m27",
+      "departureJd": 2461371.006388982,
+      "distanceKm": 20154799346989040
+    },
+    {
+      "fromId": "l-m27",
+      "toId": "star:c22577",
+      "departureJd": 2461371.006470016,
+      "distanceKm": 18602443449527310
+    },
+    {
+      "fromId": "star:c22577",
+      "toId": "l-m42",
+      "departureJd": 2461371.0065510506,
+      "distanceKm": 4667820016808251
+    },
+    {
+      "fromId": "l-m42",
+      "toId": "star:c92866",
+      "departureJd": 2461371.006632085,
+      "distanceKm": 22943490890391108
+    },
+    {
+      "fromId": "star:c92866",
+      "toId": "l-lich",
+      "departureJd": 2461371.0067131193,
+      "distanceKm": 24277589976214390
+    },
+    {
+      "fromId": "l-lich",
+      "toId": "l-m57",
+      "departureJd": 2461371.0067941537,
+      "distanceKm": 28357593740359416
+    },
+    {
+      "fromId": "l-m57",
+      "toId": "a0620",
+      "departureJd": 2461371.006875188,
+      "distanceKm": 54631676154531176
+    },
+    {
+      "fromId": "a0620",
+      "toId": "l-m8",
+      "departureJd": 2461371.0069562225,
+      "distanceKm": 69581022657219430
+    },
+    {
+      "fromId": "l-m8",
+      "toId": "l-m16",
+      "departureJd": 2461371.007037257,
+      "distanceKm": 17518651239803592
+    },
+    {
+      "fromId": "l-m16",
+      "toId": "l-m1",
+      "departureJd": 2461371.007118291,
+      "distanceKm": 114627772102448450
+    },
+    {
+      "fromId": "l-m1",
+      "toId": "l-crabpsr",
+      "departureJd": 2461371.0071993256,
+      "distanceKm": 0
+    },
+    {
+      "fromId": "l-crabpsr",
+      "toId": "cygx1",
+      "departureJd": 2461371.00728036,
+      "distanceKm": 71037089596329010
+    },
+    {
+      "fromId": "cygx1",
+      "toId": "l-v838-echo",
+      "departureJd": 2461371.0073613944,
+      "distanceKm": 204676085642259200
+    },
+    {
+      "fromId": "l-v838-echo",
+      "toId": "star:l3",
+      "departureJd": 2461371.007697108,
+      "distanceKm": 177622971905012160
+    },
+    {
+      "fromId": "star:l3",
+      "toId": "v404",
+      "departureJd": 2461371.008032822,
+      "distanceKm": 138182704275607090
+    },
+    {
+      "fromId": "v404",
+      "toId": "l-carina",
+      "departureJd": 2461371.0081138564,
+      "distanceKm": 147077614591635170
+    },
+    {
+      "fromId": "l-carina",
+      "toId": "l-casa",
+      "departureJd": 2461371.008194891,
+      "distanceKm": 184965587232192800
+    },
+    {
+      "fromId": "l-casa",
+      "toId": "l-omegacen",
+      "departureJd": 2461371.008275925,
+      "distanceKm": 262176716031379520
+    },
+    {
+      "fromId": "l-omegacen",
+      "toId": "sgra",
+      "departureJd": 2461371.0083569596,
+      "distanceKm": 200905270843006080
+    },
+    {
+      "fromId": "sgra",
+      "toId": "l-sgr-stream",
+      "departureJd": 2461371.009990381,
+      "distanceKm": 570913710599731650
+    },
+    {
+      "fromId": "l-sgr-stream",
+      "toId": "star:l15",
+      "departureJd": 2461371.010326095,
+      "distanceKm": 1626997692973475000
+    },
+    {
+      "fromId": "star:l15",
+      "toId": "l-30dor",
+      "departureJd": 2461371.0104071293,
+      "distanceKm": 1500484265661632
+    },
+    {
+      "fromId": "l-30dor",
+      "toId": "l-sn1987a",
+      "departureJd": 2461371.0104881637,
+      "distanceKm": 11126908446946862
+    },
+    {
+      "fromId": "l-sn1987a",
+      "toId": "star:l17",
+      "departureJd": 2461371.0108238775,
+      "distanceKm": 126138361075703570
+    },
+    {
+      "fromId": "star:l17",
+      "toId": "galaxy:g3",
+      "departureJd": 2461371.010904912,
+      "distanceKm": 96249425136283550
+    },
+    {
+      "fromId": "galaxy:g3",
+      "toId": "lmcx1",
+      "departureJd": 2461371.0109859463,
+      "distanceKm": 46324539322304930
+    },
+    {
+      "fromId": "lmcx1",
+      "toId": "lmcx3",
+      "departureJd": 2461371.0110669807,
+      "distanceKm": 154825415701589630
+    },
+    {
+      "fromId": "lmcx3",
+      "toId": "l-ngc1850",
+      "departureJd": 2461371.011148015,
+      "distanceKm": 156835265187148260
+    },
+    {
+      "fromId": "l-ngc1850",
+      "toId": "galaxy:g4",
+      "departureJd": 2461371.0112290494,
+      "distanceKm": 701009274970531300
+    },
+    {
+      "fromId": "galaxy:g4",
+      "toId": "l-ngc346",
+      "departureJd": 2461371.011310084,
+      "distanceKm": 51257807649615250
+    },
+    {
+      "fromId": "l-ngc346",
+      "toId": "l-ngc602",
+      "departureJd": 2461371.011391118,
+      "distanceKm": 85825410056008480
+    },
+    {
+      "fromId": "l-ngc602",
+      "toId": "galaxy:g5",
+      "departureJd": 2461371.011726832,
+      "distanceKm": 24268306724255097000
+    },
+    {
+      "fromId": "galaxy:g5",
+      "toId": "galaxy:g1",
+      "departureJd": 2461371.0118078664,
+      "distanceKm": 639481364345822800
+    },
+    {
+      "fromId": "galaxy:g1",
+      "toId": "l-g1",
+      "departureJd": 2461371.011888901,
+      "distanceKm": 863892150678897500
+    },
+    {
+      "fromId": "l-g1",
+      "toId": "l-ngc206",
+      "departureJd": 2461371.011969935,
+      "distanceKm": 1820042223104872400
+    },
+    {
+      "fromId": "l-ngc206",
+      "toId": "star:l23",
+      "departureJd": 2461371.0120509695,
+      "distanceKm": 842599944817226200
+    },
+    {
+      "fromId": "star:l23",
+      "toId": "m31star",
+      "departureJd": 2461371.012132004,
+      "distanceKm": 485827392089017150
+    },
+    {
+      "fromId": "m31star",
+      "toId": "galaxy:g6",
+      "departureJd": 2461371.0122130383,
+      "distanceKm": 1261811451591639800
+    },
+    {
+      "fromId": "galaxy:g6",
+      "toId": "galaxy:g2",
+      "departureJd": 2461371.0122940727,
+      "distanceKm": 6886783221011025000
+    },
+    {
+      "fromId": "galaxy:g2",
+      "toId": "l-ngc604",
+      "departureJd": 2461371.012375107,
+      "distanceKm": 146587138958046370
+    },
+    {
+      "fromId": "l-ngc604",
+      "toId": "m33x7",
+      "departureJd": 2461371.0124561414,
+      "distanceKm": 187730099318576350
+    },
+    {
+      "fromId": "m33x7",
+      "toId": "galaxy:g16",
+      "departureJd": 2461371.0127918553,
+      "distanceKm": 54871590429666810000
+    },
+    {
+      "fromId": "galaxy:g16",
+      "toId": "galaxy:g14",
+      "departureJd": 2461371.0128728896,
+      "distanceKm": 52320042623009290000
+    },
+    {
+      "fromId": "galaxy:g14",
+      "toId": "galaxy:g20",
+      "departureJd": 2461371.012953924,
+      "distanceKm": 195029162328837230000
+    },
+    {
+      "fromId": "galaxy:g20",
+      "toId": "galaxy:g19",
+      "departureJd": 2461371.013289638,
+      "distanceKm": 3302524142657850000
+    },
+    {
+      "fromId": "galaxy:g19",
+      "toId": "galaxy:g17",
+      "departureJd": 2461371.0133706722,
+      "distanceKm": 196325483611414360000
+    },
+    {
+      "fromId": "galaxy:g17",
+      "toId": "cenastar",
+      "departureJd": 2461371.013706386,
+      "distanceKm": 0
+    },
+    {
+      "fromId": "cenastar",
+      "toId": "galaxy:g33",
+      "departureJd": 2461371.0137874205,
+      "distanceKm": 155918160026412150000
+    },
+    {
+      "fromId": "galaxy:g33",
+      "toId": "galaxy:g22",
+      "departureJd": 2461371.013868455,
+      "distanceKm": 113271545176744670000
+    },
+    {
+      "fromId": "galaxy:g22",
+      "toId": "galaxy:g36",
+      "departureJd": 2461371.013949489,
+      "distanceKm": 69270274859674750000
+    },
+    {
+      "fromId": "galaxy:g36",
+      "toId": "galaxy:g23",
+      "departureJd": 2461371.0140305236,
+      "distanceKm": 66686711430906690000
+    },
+    {
+      "fromId": "galaxy:g23",
+      "toId": "galaxy:g54",
+      "departureJd": 2461371.014111558,
+      "distanceKm": 633990758965775200000
+    },
+    {
+      "fromId": "galaxy:g54",
+      "toId": "galaxy:g24",
+      "departureJd": 2461371.014447272,
+      "distanceKm": 393390385496052600000
+    },
+    {
+      "fromId": "galaxy:g24",
+      "toId": "galaxy:g49",
+      "departureJd": 2461371.014528306,
+      "distanceKm": 800014158466220400000
+    },
+    {
+      "fromId": "galaxy:g49",
+      "toId": "galaxy:g51",
+      "departureJd": 2461371.0146093406,
+      "distanceKm": 180299905846817980000
+    },
+    {
+      "fromId": "galaxy:g51",
+      "toId": "galaxy:g48",
+      "departureJd": 2461371.0149450544,
+      "distanceKm": 907305535348759700000
+    },
+    {
+      "fromId": "galaxy:g48",
+      "toId": "l-ngc4650a",
+      "departureJd": 2461371.015026089,
+      "distanceKm": 1.1373257776720002e+21
+    },
+    {
+      "fromId": "l-ngc4650a",
+      "toId": "galaxy:g56",
+      "departureJd": 2461371.0153618027,
+      "distanceKm": 3.918837465552282e+21
+    },
+    {
+      "fromId": "galaxy:g56",
+      "toId": "galaxy:g55",
+      "departureJd": 2461371.015442837,
+      "distanceKm": 4.670488925933193e+21
+    },
+    {
+      "fromId": "galaxy:g55",
+      "toId": "galaxy:g57",
+      "departureJd": 2461371.0155238714,
+      "distanceKm": 4.821092327421701e+22
+    },
+    {
+      "fromId": "galaxy:g57",
+      "toId": "l-tadpole",
+      "departureJd": 2461371.015604906,
+      "distanceKm": 4.191470102801083e+22
+    },
+    {
+      "fromId": "l-tadpole",
+      "toId": "l-hoag",
+      "departureJd": 2461371.0159406196,
+      "distanceKm": 3.3294001211239327e+21
+    },
+    {
+      "fromId": "l-hoag",
+      "toId": "l-markarian-chain",
+      "departureJd": 2461371.0162763335,
+      "distanceKm": 5.312062561955404e+21
+    },
+    {
+      "fromId": "l-markarian-chain",
+      "toId": "galaxy:g25",
+      "departureJd": 2461371.0166120473,
+      "distanceKm": 11925147718245265000
+    },
+    {
+      "fromId": "galaxy:g25",
+      "toId": "m87star",
+      "departureJd": 2461371.016947761,
+      "distanceKm": 0
+    },
+    {
+      "fromId": "m87star",
+      "toId": "galaxy:g25",
+      "departureJd": 2461371.0170287956,
+      "distanceKm": 0
+    },
+    {
+      "fromId": "galaxy:g25",
+      "toId": "l-markarian-chain",
+      "departureJd": 2461371.0173645094,
+      "distanceKm": 11925147718245265000
+    },
+    {
+      "fromId": "l-markarian-chain",
+      "toId": "l-hoag",
+      "departureJd": 2461371.0177002233,
+      "distanceKm": 5.312062561955404e+21
+    },
+    {
+      "fromId": "l-hoag",
+      "toId": "l-tadpole",
+      "departureJd": 2461371.018035937,
+      "distanceKm": 3.3294001211239327e+21
+    },
+    {
+      "fromId": "l-tadpole",
+      "toId": "galaxy:g57",
+      "departureJd": 2461371.018371651,
+      "distanceKm": 4.191470102801083e+22
+    },
+    {
+      "fromId": "galaxy:g57",
+      "toId": "galaxy:g55",
+      "departureJd": 2461371.0184526853,
+      "distanceKm": 4.821092327421701e+22
+    },
+    {
+      "fromId": "galaxy:g55",
+      "toId": "galaxy:g56",
+      "departureJd": 2461371.0185337197,
+      "distanceKm": 4.670488925933193e+21
+    },
+    {
+      "fromId": "galaxy:g56",
+      "toId": "l-ngc4650a",
+      "departureJd": 2461371.018614754,
+      "distanceKm": 3.918837465552282e+21
+    },
+    {
+      "fromId": "l-ngc4650a",
+      "toId": "galaxy:g48",
+      "departureJd": 2461371.018950468,
+      "distanceKm": 1.1373257776720002e+21
+    },
+    {
+      "fromId": "galaxy:g48",
+      "toId": "galaxy:g51",
+      "departureJd": 2461371.0190315023,
+      "distanceKm": 907305535348759700000
+    },
+    {
+      "fromId": "galaxy:g51",
+      "toId": "galaxy:g49",
+      "departureJd": 2461371.019367216,
+      "distanceKm": 180299905846817980000
+    },
+    {
+      "fromId": "galaxy:g49",
+      "toId": "galaxy:g24",
+      "departureJd": 2461371.0194482505,
+      "distanceKm": 800014158466220400000
+    },
+    {
+      "fromId": "galaxy:g24",
+      "toId": "galaxy:g54",
+      "departureJd": 2461371.019529285,
+      "distanceKm": 393390385496052600000
+    },
+    {
+      "fromId": "galaxy:g54",
+      "toId": "galaxy:g23",
+      "departureJd": 2461371.0198649988,
+      "distanceKm": 633990758965775200000
+    },
+    {
+      "fromId": "galaxy:g23",
+      "toId": "galaxy:g36",
+      "departureJd": 2461371.019946033,
+      "distanceKm": 66686711430906690000
+    },
+    {
+      "fromId": "galaxy:g36",
+      "toId": "galaxy:g22",
+      "departureJd": 2461371.0200270675,
+      "distanceKm": 69270274859674750000
+    },
+    {
+      "fromId": "galaxy:g22",
+      "toId": "galaxy:g33",
+      "departureJd": 2461371.020108102,
+      "distanceKm": 113271545176744670000
+    },
+    {
+      "fromId": "galaxy:g33",
+      "toId": "cenastar",
+      "departureJd": 2461371.0201891363,
+      "distanceKm": 155918160026412150000
+    },
+    {
+      "fromId": "cenastar",
+      "toId": "galaxy:g17",
+      "departureJd": 2461371.0202701706,
+      "distanceKm": 0
+    },
+    {
+      "fromId": "galaxy:g17",
+      "toId": "galaxy:g19",
+      "departureJd": 2461371.0206058845,
+      "distanceKm": 196325483611414360000
+    },
+    {
+      "fromId": "galaxy:g19",
+      "toId": "galaxy:g20",
+      "departureJd": 2461371.020686919,
+      "distanceKm": 3302524142657850000
+    },
+    {
+      "fromId": "galaxy:g20",
+      "toId": "galaxy:g14",
+      "departureJd": 2461371.0210226327,
+      "distanceKm": 195029162328837230000
+    },
+    {
+      "fromId": "galaxy:g14",
+      "toId": "galaxy:g16",
+      "departureJd": 2461371.021103667,
+      "distanceKm": 52320042623009290000
+    },
+    {
+      "fromId": "galaxy:g16",
+      "toId": "m33x7",
+      "departureJd": 2461371.0211847015,
+      "distanceKm": 54871590429666810000
+    },
+    {
+      "fromId": "m33x7",
+      "toId": "l-ngc604",
+      "departureJd": 2461371.0215204153,
+      "distanceKm": 187730099318576350
+    },
+    {
+      "fromId": "l-ngc604",
+      "toId": "galaxy:g2",
+      "departureJd": 2461371.0216014497,
+      "distanceKm": 146587138958046370
+    },
+    {
+      "fromId": "galaxy:g2",
+      "toId": "galaxy:g6",
+      "departureJd": 2461371.021682484,
+      "distanceKm": 6886783221011025000
+    },
+    {
+      "fromId": "galaxy:g6",
+      "toId": "m31star",
+      "departureJd": 2461371.0217635185,
+      "distanceKm": 1261811451591639800
+    },
+    {
+      "fromId": "m31star",
+      "toId": "star:l23",
+      "departureJd": 2461371.021844553,
+      "distanceKm": 485827392089017150
+    },
+    {
+      "fromId": "star:l23",
+      "toId": "l-ngc206",
+      "departureJd": 2461371.021925587,
+      "distanceKm": 842599944817226200
+    },
+    {
+      "fromId": "l-ngc206",
+      "toId": "l-g1",
+      "departureJd": 2461371.0220066216,
+      "distanceKm": 1820042223104872400
+    },
+    {
+      "fromId": "l-g1",
+      "toId": "galaxy:g1",
+      "departureJd": 2461371.022087656,
+      "distanceKm": 863892150678897500
+    },
+    {
+      "fromId": "galaxy:g1",
+      "toId": "galaxy:g5",
+      "departureJd": 2461371.0221686903,
+      "distanceKm": 639481364345822800
+    },
+    {
+      "fromId": "galaxy:g5",
+      "toId": "l-ngc602",
+      "departureJd": 2461371.0222497247,
+      "distanceKm": 24268306724255097000
+    },
+    {
+      "fromId": "l-ngc602",
+      "toId": "l-ngc346",
+      "departureJd": 2461371.0225854386,
+      "distanceKm": 85825410056008480
+    },
+    {
+      "fromId": "l-ngc346",
+      "toId": "galaxy:g4",
+      "departureJd": 2461371.022666473,
+      "distanceKm": 51257807649615250
+    },
+    {
+      "fromId": "galaxy:g4",
+      "toId": "l-ngc1850",
+      "departureJd": 2461371.0227475073,
+      "distanceKm": 701009274970531300
+    },
+    {
+      "fromId": "l-ngc1850",
+      "toId": "lmcx3",
+      "departureJd": 2461371.0228285417,
+      "distanceKm": 156835265187150750
+    },
+    {
+      "fromId": "lmcx3",
+      "toId": "lmcx1",
+      "departureJd": 2461371.022909576,
+      "distanceKm": 154825415701842270
+    },
+    {
+      "fromId": "lmcx1",
+      "toId": "galaxy:g3",
+      "departureJd": 2461371.0229906105,
+      "distanceKm": 46324539322338424
+    },
+    {
+      "fromId": "galaxy:g3",
+      "toId": "star:l17",
+      "departureJd": 2461371.023071645,
+      "distanceKm": 96249425136283550
+    },
+    {
+      "fromId": "star:l17",
+      "toId": "l-sn1987a",
+      "departureJd": 2461371.023152679,
+      "distanceKm": 126138361075703570
+    },
+    {
+      "fromId": "l-sn1987a",
+      "toId": "l-30dor",
+      "departureJd": 2461371.023488393,
+      "distanceKm": 11126908446946862
+    },
+    {
+      "fromId": "l-30dor",
+      "toId": "star:l15",
+      "departureJd": 2461371.0235694274,
+      "distanceKm": 1500484265661632
+    },
+    {
+      "fromId": "star:l15",
+      "toId": "l-sgr-stream",
+      "departureJd": 2461371.023650462,
+      "distanceKm": 1626997692973475000
+    },
+    {
+      "fromId": "l-sgr-stream",
+      "toId": "sgra",
+      "departureJd": 2461371.0239861757,
+      "distanceKm": 570913710599731650
+    },
+    {
+      "fromId": "sgra",
+      "toId": "l-omegacen",
+      "departureJd": 2461371.025619597,
+      "distanceKm": 200905270843006080
+    },
+    {
+      "fromId": "l-omegacen",
+      "toId": "l-casa",
+      "departureJd": 2461371.0257006316,
+      "distanceKm": 262176716031379520
+    },
+    {
+      "fromId": "l-casa",
+      "toId": "l-carina",
+      "departureJd": 2461371.025781666,
+      "distanceKm": 184965587232192800
+    },
+    {
+      "fromId": "l-carina",
+      "toId": "v404",
+      "departureJd": 2461371.0258627003,
+      "distanceKm": 147077614591631140
+    },
+    {
+      "fromId": "v404",
+      "toId": "star:l3",
+      "departureJd": 2461371.0259437347,
+      "distanceKm": 138182704275602850
+    },
+    {
+      "fromId": "star:l3",
+      "toId": "l-v838-echo",
+      "departureJd": 2461371.0262794485,
+      "distanceKm": 177622971905012160
+    },
+    {
+      "fromId": "l-v838-echo",
+      "toId": "cygx1",
+      "departureJd": 2461371.0266151624,
+      "distanceKm": 204676085642175300
+    },
+    {
+      "fromId": "cygx1",
+      "toId": "l-crabpsr",
+      "departureJd": 2461371.0266961968,
+      "distanceKm": 71037089596413736
+    },
+    {
+      "fromId": "l-crabpsr",
+      "toId": "l-m1",
+      "departureJd": 2461371.026777231,
+      "distanceKm": 0
+    },
+    {
+      "fromId": "l-m1",
+      "toId": "l-m16",
+      "departureJd": 2461371.0268582655,
+      "distanceKm": 114627772102448450
+    },
+    {
+      "fromId": "l-m16",
+      "toId": "l-m8",
+      "departureJd": 2461371.0269393,
+      "distanceKm": 17518651239803592
+    },
+    {
+      "fromId": "l-m8",
+      "toId": "a0620",
+      "departureJd": 2461371.0270203343,
+      "distanceKm": 69581022657263710
+    },
+    {
+      "fromId": "a0620",
+      "toId": "l-m57",
+      "departureJd": 2461371.0271013686,
+      "distanceKm": 54631676154578840
+    },
+    {
+      "fromId": "l-m57",
+      "toId": "l-lich",
+      "departureJd": 2461371.027182403,
+      "distanceKm": 28357593740359416
+    },
+    {
+      "fromId": "l-lich",
+      "toId": "star:c92866",
+      "departureJd": 2461371.0272634374,
+      "distanceKm": 24277589976214390
+    },
+    {
+      "fromId": "star:c92866",
+      "toId": "l-m42",
+      "departureJd": 2461371.027344472,
+      "distanceKm": 22943490890391108
+    },
+    {
+      "fromId": "l-m42",
+      "toId": "star:c22577",
+      "departureJd": 2461371.027425506,
+      "distanceKm": 4667820016808251
+    },
+    {
+      "fromId": "star:c22577",
+      "toId": "l-m27",
+      "departureJd": 2461371.0275065405,
+      "distanceKm": 18602443449527310
+    },
+    {
+      "fromId": "l-m27",
+      "toId": "l-vela",
+      "departureJd": 2461371.027587575,
+      "distanceKm": 20154799346989040
+    },
+    {
+      "fromId": "l-vela",
+      "toId": "l-helix",
+      "departureJd": 2461371.0276686093,
+      "distanceKm": 12336079749104872
+    },
+    {
+      "fromId": "l-helix",
+      "toId": "star:c73646",
+      "departureJd": 2461371.0277496437,
+      "distanceKm": 7439705828957412
+    },
+    {
+      "fromId": "star:c73646",
+      "toId": "star:c25822",
+      "departureJd": 2461371.027830678,
+      "distanceKm": 9657661651225080
+    },
+    {
+      "fromId": "star:c25822",
+      "toId": "l-pleiades",
+      "departureJd": 2461371.0279117124,
+      "distanceKm": 2717813924389707
+    },
+    {
+      "fromId": "l-pleiades",
+      "toId": "star:c10818",
+      "departureJd": 2461371.027992747,
+      "distanceKm": 4465907916563403.5
+    },
+    {
+      "fromId": "star:c10818",
+      "toId": "star:c19796",
+      "departureJd": 2461371.028073781,
+      "distanceKm": 3952811629969044
+    },
+    {
+      "fromId": "star:c19796",
+      "toId": "star:c83130",
+      "departureJd": 2461371.0281548155,
+      "distanceKm": 770329343364139.4
+    },
+    {
+      "fromId": "star:c83130",
+      "toId": "star:c7458",
+      "departureJd": 2461371.02823585,
+      "distanceKm": 299259239507700.5
+    },
+    {
+      "fromId": "star:c7458",
+      "toId": "star:c15247",
+      "departureJd": 2461371.0283168843,
+      "distanceKm": 51666586972138.35
+    },
+    {
+      "fromId": "star:c15247",
+      "toId": "star:c109365",
+      "departureJd": 2461371.0283979187,
+      "distanceKm": 119535520162568.05
+    },
+    {
+      "fromId": "star:c109365",
+      "toId": "star:c29786",
+      "departureJd": 2461371.028478953,
+      "distanceKm": 149386725266690.47
+    },
+    {
+      "fromId": "star:c29786",
+      "toId": "star:c49269",
+      "departureJd": 2461371.0285599874,
+      "distanceKm": 103414582263514.84
+    },
+    {
+      "fromId": "star:c49269",
+      "toId": "star:c108500",
+      "departureJd": 2461371.028641022,
+      "distanceKm": 38422049745508.484
+    },
+    {
+      "fromId": "star:c108500",
+      "toId": "star:c80155",
+      "departureJd": 2461371.028722056,
+      "distanceKm": 103421753149545.48
+    },
+    {
+      "fromId": "star:c80155",
+      "toId": "alpha-centauri-ab",
+      "departureJd": 2461371.0288030906,
+      "distanceKm": 60942214034603.48
+    },
+    {
+      "fromId": "alpha-centauri-ab",
+      "toId": "star:c64548",
+      "departureJd": 2461371.029890109,
+      "distanceKm": 1777984520428.074
+    },
+    {
+      "fromId": "star:c64548",
+      "toId": "voyager1",
+      "departureJd": 2461371.029971143,
+      "distanceKm": 39979297596095.29
+    },
+    {
+      "fromId": "voyager1",
+      "toId": "voyager2",
+      "departureJd": 2461371.0300521776,
+      "distanceKm": 30372316874.194992
+    },
+    {
+      "fromId": "voyager2",
+      "toId": "pioneer10",
+      "departureJd": 2461371.030133212,
+      "distanceKm": 39684232728.182945
+    },
+    {
+      "fromId": "pioneer10",
+      "toId": "pioneer11",
+      "departureJd": 2461371.0302142464,
+      "distanceKm": 37780048106.799034
+    },
+    {
+      "fromId": "pioneer11",
+      "toId": "eris",
+      "departureJd": 2461371.0302952807,
+      "distanceKm": 25762754514.33359
+    },
+    {
+      "fromId": "eris",
+      "toId": "newhorizons",
+      "departureJd": 2461371.030376315,
+      "distanceKm": 18189548535.983444
+    },
+    {
+      "fromId": "newhorizons",
+      "toId": "makemake",
+      "departureJd": 2461371.0304573495,
+      "distanceKm": 11787257097.493721
+    },
+    {
+      "fromId": "makemake",
+      "toId": "haumea",
+      "departureJd": 2461371.030538384,
+      "distanceKm": 3167890638.4022245
+    },
+    {
+      "fromId": "haumea",
+      "toId": "charon",
+      "departureJd": 2461371.0306194182,
+      "distanceKm": 7419490180.066694
+    },
+    {
+      "fromId": "charon",
+      "toId": "pluto",
+      "departureJd": 2461371.0307004526,
+      "distanceKm": 19588.031175983917
+    },
+    {
+      "fromId": "pluto",
+      "toId": "triton",
+      "departureJd": 2461371.030781487,
+      "distanceKm": 4849721240.452871
+    },
+    {
+      "fromId": "triton",
+      "toId": "neptune",
+      "departureJd": 2461371.0308625214,
+      "distanceKm": 354759.58158143697
+    },
+    {
+      "fromId": "neptune",
+      "toId": "oberon",
+      "departureJd": 2461371.0309435558,
+      "distanceKm": 3944317514.56218
+    },
+    {
+      "fromId": "oberon",
+      "toId": "titania",
+      "departureJd": 2461371.03102459,
+      "distanceKm": 470519.40581059473
+    },
+    {
+      "fromId": "titania",
+      "toId": "umbriel",
+      "departureJd": 2461371.0311056245,
+      "distanceKm": 674613.5163671966
+    },
+    {
+      "fromId": "umbriel",
+      "toId": "ariel",
+      "departureJd": 2461371.031186659,
+      "distanceKm": 429114.5390477808
+    },
+    {
+      "fromId": "ariel",
+      "toId": "miranda",
+      "departureJd": 2461371.0312676933,
+      "distanceKm": 84448.42897155441
+    },
+    {
+      "fromId": "miranda",
+      "toId": "uranus",
+      "departureJd": 2461371.0313487276,
+      "distanceKm": 129902.84637733611
+    },
+    {
+      "fromId": "uranus",
+      "toId": "halley",
+      "departureJd": 2461371.031429762,
+      "distanceKm": 4685912681.477927
+    },
+    {
+      "fromId": "halley",
+      "toId": "iapetus",
+      "departureJd": 2461371.031765476,
+      "distanceKm": 5869372272.011639
+    },
+    {
+      "fromId": "iapetus",
+      "toId": "titan",
+      "departureJd": 2461371.0318465102,
+      "distanceKm": 2632252.7547226087
+    },
+    {
+      "fromId": "titan",
+      "toId": "rhea",
+      "departureJd": 2461371.0319275446,
+      "distanceKm": 1482601.1940780291
+    },
+    {
+      "fromId": "rhea",
+      "toId": "dione",
+      "departureJd": 2461371.032008579,
+      "distanceKm": 171642.84108806658
+    },
+    {
+      "fromId": "dione",
+      "toId": "tethys",
+      "departureJd": 2461371.0320896134,
+      "distanceKm": 304524.7773471734
+    },
+    {
+      "fromId": "tethys",
+      "toId": "enceladus",
+      "departureJd": 2461371.0321706478,
+      "distanceKm": 357070.6961724081
+    },
+    {
+      "fromId": "enceladus",
+      "toId": "mimas",
+      "departureJd": 2461371.032251682,
+      "distanceKm": 400099.2342046471
+    },
+    {
+      "fromId": "mimas",
+      "toId": "saturn",
+      "departureJd": 2461371.0323327165,
+      "distanceKm": 188545.06081819467
+    },
+    {
+      "fromId": "saturn",
+      "toId": "callisto",
+      "departureJd": 2461371.032413751,
+      "distanceKm": 1957009925.579889
+    },
+    {
+      "fromId": "callisto",
+      "toId": "ganymede",
+      "departureJd": 2461371.0324947853,
+      "distanceKm": 1029028.8737404686
+    },
+    {
+      "fromId": "ganymede",
+      "toId": "europa",
+      "departureJd": 2461371.0325758196,
+      "distanceKm": 1162495.9666091132
+    },
+    {
+      "fromId": "europa",
+      "toId": "io",
+      "departureJd": 2461371.032656854,
+      "distanceKm": 1008923.9874097602
+    },
+    {
+      "fromId": "io",
+      "toId": "juno",
+      "departureJd": 2461371.0327378884,
+      "distanceKm": 8016930.820058268
+    },
+    {
+      "fromId": "juno",
+      "toId": "jupiter",
+      "departureJd": 2461371.032818923,
+      "distanceKm": 8005483.951543477
+    },
+    {
+      "fromId": "jupiter",
+      "toId": "ceres",
+      "departureJd": 2461371.032899957,
+      "distanceKm": 581440719.9840044
+    },
+    {
+      "fromId": "ceres",
+      "toId": "vesta",
+      "departureJd": 2461371.0329809915,
+      "distanceKm": 642416198.4529885
+    },
+    {
+      "fromId": "vesta",
+      "toId": "deimos",
+      "departureJd": 2461371.033062026,
+      "distanceKm": 282425455.85899687
+    },
+    {
+      "fromId": "deimos",
+      "toId": "phobos",
+      "departureJd": 2461371.0331430603,
+      "distanceKm": 26996.20417852674
+    },
+    {
+      "fromId": "phobos",
+      "toId": "venus",
+      "departureJd": 2461371.0332240947,
+      "distanceKm": 156230654.94801736
+    },
+    {
+      "fromId": "venus",
+      "toId": "mercury",
+      "departureJd": 2461371.033305129,
+      "distanceKm": 115196854.69167513
+    },
+    {
+      "fromId": "mercury",
+      "toId": "parker",
+      "departureJd": 2461371.0333861634,
+      "distanceKm": 70704668.61191565
+    },
+    {
+      "fromId": "parker",
+      "toId": "sun",
+      "departureJd": 2461371.033467198,
+      "distanceKm": 16080078.412642
+    },
+    {
+      "fromId": "sun",
+      "toId": "mars",
+      "departureJd": 2461371.033548232,
+      "distanceKm": 242299785.76315674
+    },
+    {
+      "fromId": "mars",
+      "toId": "jwst",
+      "departureJd": 2461371.0336292665,
+      "distanceKm": 181872024.1396799
+    },
+    {
+      "fromId": "jwst",
+      "toId": "hubble",
+      "departureJd": 2461371.033710301,
+      "distanceKm": 1496973.3047999498
+    },
+    {
+      "fromId": "hubble",
+      "toId": "moon",
+      "departureJd": 2461371.0337913353,
+      "distanceKm": 368223.8884935187
+    },
+    {
+      "fromId": "moon",
+      "toId": "iss",
+      "departureJd": 2461371.0338723697,
+      "distanceKm": 360116.0735475837
+    },
+    {
+      "fromId": "iss",
+      "toId": "earth",
+      "departureJd": 2461371.033953404,
+      "distanceKm": 6789.695350816762
+    }
+  ],
+  "checksum": "362f37531b721c488ef4a044036ac7dec37c9d2e3e1200ad9b90a0e6e21883ca",
+  "reconstructed": 872,
+  "spatialReconstructed": 200,
+  "steps": 29380,
+  "final": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destinationId": "earth",
+    "routeIndex": 0,
+    "direction": "outbound",
+    "cycleItineraryVersion": 11,
+    "phase": {
+      "kind": "observe",
+      "elapsed": 0,
+      "duration": 2
+    },
+    "simulation": {
+      "jd": 2461371.0340112858,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 2.247409938443097e+23,
+      "roundTrips": 1,
+      "leg": null
+    },
+    "camera": {
+      "position": [
+        64953312.478687204,
+        -18180.522077015863,
+        -132566167.442068
+      ],
+      "orientation": [
+        -0.13107762142136825,
+        -0.2555930154079157,
+        0.9438648814549789,
+        0.16312557492062413
+      ],
+      "referenceId": "earth",
+      "targetId": "earth",
+      "autoOrbit": 0.012,
+      "flight": null,
+      "rollQuarterTurns": 1
+    }
+  },
+  "fresh": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destinationId": "earth",
+    "routeIndex": 0,
+    "direction": "outbound",
+    "cycleItineraryVersion": 11,
+    "phase": {
+      "kind": "observe",
+      "elapsed": 0,
+      "duration": 2
+    },
+    "simulation": {
+      "jd": 2461371,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 0,
+      "roundTrips": 0,
+      "leg": null
+    },
+    "camera": {
+      "position": [
+        65028981.48638849,
+        -1874.2252175299473,
+        -132525471.42365244
+      ],
+      "orientation": [
+        -0.11905475483357823,
+        -0.24756747873997062,
+        -0.03066898353944145,
+        0.9610388765656196
+      ],
+      "referenceId": "earth",
+      "targetId": "earth",
+      "autoOrbit": 0.012,
+      "flight": null,
+      "rollQuarterTurns": 0
+    }
+  },
+  "prior": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 10
+    },
+    "destinationId": "earth",
+    "routeIndex": 0,
+    "direction": "outbound",
+    "cycleItineraryVersion": 10,
+    "phase": {
+      "kind": "observe",
+      "elapsed": 0,
+      "duration": 2
+    },
+    "simulation": {
+      "jd": 2461371,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 0,
+      "roundTrips": 0,
+      "leg": null
+    },
+    "camera": {
+      "position": [
+        65028981.48638849,
+        -1874.2252175299473,
+        -132525471.42365244
+      ],
+      "orientation": [
+        -0.11905475483357823,
+        -0.24756747873997062,
+        -0.03066898353944145,
+        0.9610388765656196
+      ],
+      "referenceId": "earth",
+      "targetId": "earth",
+      "autoOrbit": 0.012,
+      "flight": null,
+      "rollQuarterTurns": 0
+    }
+  },
+  "timing": {
+    "min": {
+      "travel": 51780,
+      "observation": 8710,
+      "departure": 2434,
+      "outbound": 31517,
+      "roundTrip": 62924
+    },
+    "expected": {
+      "travel": 121995,
+      "observation": 15098,
+      "departure": 2434,
+      "outbound": 69871,
+      "roundTrip": 139527
+    },
+    "max": {
+      "travel": 192210,
+      "observation": 21486,
+      "departure": 2434,
+      "outbound": 108225,
+      "roundTrip": 216130
+    }
+  },
+  "alphaSeconds": 88,
+  "sagittariusSeconds": 136
+}

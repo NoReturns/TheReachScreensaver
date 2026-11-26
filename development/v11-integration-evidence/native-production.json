@@ -1,0 +1,2055 @@
+{
+  "initial": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destinationId": "earth",
+    "routeIndex": 0,
+    "direction": "outbound",
+    "cycleItineraryVersion": 11,
+    "phase": {
+      "kind": "observe",
+      "elapsed": 0,
+      "duration": 112.88841201760806
+    },
+    "simulation": {
+      "jd": 2461371.265014132,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 0,
+      "roundTrips": 0,
+      "leg": null
+    },
+    "camera": {
+      "position": [
+        64404957.99797282,
+        -1891.1053752742355,
+        -132821883.7737224
+      ],
+      "orientation": [
+        -0.11916098788158695,
+        -0.2451019779768375,
+        -0.030370799664880196,
+        0.9616669350074598
+      ],
+      "referenceId": "earth",
+      "targetId": "earth",
+      "autoOrbit": 0.012,
+      "flight": null,
+      "rollQuarterTurns": 0
+    }
+  },
+  "fresh": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destinationId": "earth",
+    "routeIndex": 0,
+    "direction": "outbound",
+    "cycleItineraryVersion": 11,
+    "phase": {
+      "kind": "observe",
+      "elapsed": 0,
+      "duration": 50.359259334491604
+    },
+    "simulation": {
+      "jd": 2461371.2650620025,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 0,
+      "roundTrips": 0,
+      "leg": null
+    },
+    "camera": {
+      "position": [
+        64404845.15219767,
+        -1891.1084098009187,
+        -132821937.05653319
+      ],
+      "orientation": [
+        -0.11916100698372419,
+        -0.24510153239997737,
+        -0.03037074575610319,
+        0.961667047907968
+      ],
+      "referenceId": "earth",
+      "targetId": "earth",
+      "autoOrbit": 0.012,
+      "flight": null,
+      "rollQuarterTurns": 0
+    }
+  },
+  "before": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destinationId": "l-hoag",
+    "routeIndex": 125,
+    "direction": "outbound",
+    "cycleItineraryVersion": 11,
+    "phase": {
+      "kind": "cruise",
+      "elapsed": 288,
+      "duration": 600
+    },
+    "simulation": {
+      "jd": 2461371.015981137,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 1.037171090913573e+23,
+      "roundTrips": 0,
+      "leg": {
+        "fromId": "l-tadpole",
+        "toId": "l-hoag",
+        "departureJd": 2461371.0159406196,
+        "distanceKm": 3.3294001211239327e+21
+      }
+    },
+    "camera": {
+      "position": [
+        -3.382754908875136e+21,
+        3.4957131285710887e+21,
+        2.79577753182795e+21
+      ],
+      "orientation": [
+        -0.13167095011098084,
+        0.8863402685837135,
+        -0.19326993111842183,
+        0.399637864709167
+      ],
+      "referenceId": "sun",
+      "targetId": "l-hoag",
+      "autoOrbit": 0,
+      "flight": {
+        "targetId": "l-hoag",
+        "elapsed": 288,
+        "duration": 600,
+        "startOffset": [
+          2.365596424201809e+21,
+          261727812653534940000,
+          -2.3346313257245074e+21
+        ],
+        "endDirection": [
+          0.7858392690836737,
+          -0.40787546820940057,
+          -0.4648593826083326
+        ],
+        "endDistance": 1746451681481237000,
+        "startOrientation": [
+          -0.06380235520380699,
+          0.8508477130627587,
+          -0.45204698201662263,
+          0.26007874710553236
+        ],
+        "up": [
+          0.2398513690911591,
+          0.7421779634691377,
+          -0.6258140229220659
+        ],
+        "gentleStart": false,
+        "cinematicCruise": false
+      },
+      "rollQuarterTurns": 0
+    }
+  },
+  "after": {
+    "schema": 1,
+    "itinerary": {
+      "id": "solar-system-41",
+      "version": 11
+    },
+    "destinationId": "l-hoag",
+    "routeIndex": 125,
+    "direction": "outbound",
+    "cycleItineraryVersion": 11,
+    "phase": {
+      "kind": "cruise",
+      "elapsed": 293.51926599999945,
+      "duration": 600
+    },
+    "simulation": {
+      "jd": 2461371.016045023,
+      "rate": 1
+    },
+    "frame": {
+      "starId": "c0"
+    },
+    "odometer": {
+      "completedKm": 1.037171090913573e+23,
+      "roundTrips": 0,
+      "leg": {
+        "fromId": "l-tadpole",
+        "toId": "l-hoag",
+        "departureJd": 2461371.0159406196,
+        "distanceKm": 3.3294001211239327e+21
+      }
+    },
+    "camera": {
+      "position": [
+        -3.3751455277652346e+21,
+        3.4947015277702603e+21,
+        2.789431551037217e+21
+      ],
+      "orientation": [
+        -0.13136715091282583,
+        0.8872976310213577,
+        -0.1977342592684652,
+        0.3954070666496552
+      ],
+      "referenceId": "sun",
+      "targetId": "l-hoag",
+      "autoOrbit": 0,
+      "flight": {
+        "targetId": "l-hoag",
+        "elapsed": 293.51926599999945,
+        "duration": 600,
+        "startOffset": [
+          2.365596424201809e+21,
+          261727812653534940000,
+          -2.3346313257245074e+21
+        ],
+        "endDirection": [
+          0.7858392690836737,
+          -0.40787546820940057,
+          -0.4648593826083326
+        ],
+        "endDistance": 1746451681481237000,
+        "startOrientation": [
+          -0.06380235520380699,
+          0.8508477130627587,
+          -0.45204698201662263,
+          0.26007874710553236
+        ],
+        "up": [
+          0.2398513690911591,
+          0.7421779634691377,
+          -0.6258140229220659
+        ],
+        "gentleStart": false,
+        "cinematicCruise": false
+      },
+      "rollQuarterTurns": 0
+    }
+  },
+  "retainedV10": true,
+  "sampled": [
+    {
+      "name": "halley",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 67,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5696,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.599999999999999,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 67,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -704,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.533333333333333,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 67,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 3136,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "Halley's Comet",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    },
+    {
+      "name": "m33x7",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 68,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5696,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.599999999999999,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 68,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -704,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.533333333333333,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 68,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 3136,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "M33 X-7",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    },
+    {
+      "name": "hoag-early",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 54,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5184,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.0666666666666673,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 54,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -1216,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.7999999999999996,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 54,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 2624,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              -0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "Hoag's Object",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    },
+    {
+      "name": "hoag-middle",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 53,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5184,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.0666666666666673,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 53,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -1216,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.7999999999999996,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 53,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 2624,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              -0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "Hoag's Object",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    },
+    {
+      "name": "hoag-late",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 54,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5184,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.0666666666666673,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 54,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -1216,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.7999999999999996,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 55,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 2624,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 1216,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              -0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "Hoag's Object",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    },
+    {
+      "name": "sgra",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 66,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5696,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.599999999999999,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 66,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -704,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.533333333333333,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 66,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 3136,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "Sagittarius A*",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    },
+    {
+      "name": "cenastar",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 70,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5440,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 960,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.3333333333333335,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 70,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -960,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 960,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.6666666666666663,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 70,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 2880,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 960,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              -1.9617854586693714e-16,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "Centaurus A*",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    },
+    {
+      "name": "m87star",
+      "rows": [
+        {
+          "view": {
+            "primary": false,
+            "sequence": 69,
+            "countdown": false,
+            "viewport": [
+              1920,
+              1080
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 5696,
+              "offsetY": 1080,
+              "width": 1920,
+              "height": 1080
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              2.4125702855732536,
+              0,
+              0,
+              0,
+              0,
+              4.289013841019117,
+              0,
+              0,
+              2.599999999999999,
+              -0.9999999999999998,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              1920,
+              1080
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": 2560,
+                "y": 360,
+                "width": 1920,
+                "height": 1080
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 6400,
+              "viewportOffsetY": 1080,
+              "viewportWidth": 1920,
+              "viewportHeight": 1080,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": false,
+            "sequence": 69,
+            "countdown": false,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": -704,
+              "offsetY": 0,
+              "width": 3840,
+              "height": 2160
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.2062851427866268,
+              0,
+              0,
+              0,
+              0,
+              2.1445069205095586,
+              0,
+              0,
+              -1.533333333333333,
+              0,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              3840,
+              2160
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": false,
+              "monitorBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 3840,
+                "height": 2160
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 0,
+              "viewportOffsetY": 0,
+              "viewportWidth": 3840,
+              "viewportHeight": 2160,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1.5
+            },
+            "developerProjection": null
+          },
+          "card": "",
+          "hidden": true,
+          "url": "https://reach.example/index.html?reach=1&panorama=1",
+          "externalResources": []
+        },
+        {
+          "view": {
+            "primary": true,
+            "sequence": 69,
+            "countdown": true,
+            "viewport": [
+              2560,
+              1440
+            ],
+            "viewOffset": {
+              "enabled": true,
+              "fullWidth": 8320,
+              "fullHeight": 2160,
+              "offsetX": 3136,
+              "offsetY": 720,
+              "width": 2560,
+              "height": 1440
+            },
+            "compositionShiftX": 704,
+            "projection": [
+              1.80942771417994,
+              0,
+              0,
+              0,
+              0,
+              3.216760380764338,
+              0,
+              0,
+              0.20000000000000007,
+              -0.5000000000000001,
+              -1.0000000000000004,
+              -1,
+              0,
+              0,
+              -0.0020000000000000005,
+              0
+            ],
+            "canvas": [
+              2560,
+              1440
+            ],
+            "contract": {
+              "schema": 1,
+              "sessionId": "18c895e7d4e748f2ada66f1eb1159c37",
+              "isPrimaryDisplay": true,
+              "monitorBounds": {
+                "x": 0,
+                "y": 0,
+                "width": 2560,
+                "height": 1440
+              },
+              "virtualDesktopBounds": {
+                "x": -3840,
+                "y": -720,
+                "width": 8320,
+                "height": 2160
+              },
+              "viewportOffsetX": 3840,
+              "viewportOffsetY": 720,
+              "viewportWidth": 2560,
+              "viewportHeight": 1440,
+              "totalPanoramaWidth": 8320,
+              "totalPanoramaHeight": 2160,
+              "devicePixelRatio": 1
+            },
+            "developerProjection": null
+          },
+          "card": "M87*",
+          "hidden": false,
+          "url": "https://reach.example/index.html?reach=1&lang=en",
+          "externalResources": []
+        }
+      ]
+    }
+  ],
+  "cadence": [
+    29.98798881088161,
+    29.98798881088161,
+    29.98798881088161
+  ],
+  "assetVerification": [
+    {
+      "path": "nebulae/ngc1850.jpg",
+      "bytes": 129564,
+      "sha256": "6e196ae4eec9777cbf9985a71df12b0e60d8cc8929f539ab07a5cdd3f2a44554"
+    },
+    {
+      "path": "reach-encounters/m64.png",
+      "bytes": 1466369,
+      "sha256": "eeb688224e2cc066416462a2d31435ef6d0010b445abbf16d9e0f3164f575723"
+    },
+    {
+      "path": "reach-encounters/cartwheel.png",
+      "bytes": 1780534,
+      "sha256": "30b012b0ab9774d7f29ce2bbec8625052eb5e9ac967c2b91f67f9393d9add9dd"
+    },
+    {
+      "path": "reach-encounters/quintet.png",
+      "bytes": 1402942,
+      "sha256": "6b2864951f38bdde5151d4b4d01d05f0c4cc2d72fa3e49cc9c08c287c613b8d6"
+    },
+    {
+      "path": "reach-encounters/horseshoe.png",
+      "bytes": 983237,
+      "sha256": "d2460e4ec0b1d2b8ffcb90d8f8d093ba5e43308e3951cecd6e0c72077ae9b9f2"
+    }
+  ]
+}

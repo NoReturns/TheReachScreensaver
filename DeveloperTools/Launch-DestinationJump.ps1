@@ -27,7 +27,7 @@ try {
 }
 
 if ($ValidateOnly) {
-    Write-Output "Loaded $($stops.Count) V8 production stops and $($itinerary.development.Count) V9 development selections, version $($itinerary.version)."
+    Write-Output "Loaded $($stops.Count) production stops and $($itinerary.development.Count) development selections, version $($itinerary.version)."
     return
 }
 
@@ -124,7 +124,7 @@ $launchQueue.SetBounds(330, 350, 140, 34)
 $form.Controls.Add($launchQueue)
 
 $status = [System.Windows.Forms.Label]::new()
-$status.Text = 'V8 production entries / V9 development previews. Isolated local build. V9 tests return to FROM after observation; fullscreen exits on input.'
+$status.Text = 'Production route entries and development previews. Preview tests return to FROM after observation. Fullscreen exits on input.'
 $status.SetBounds(20, 405, 520, 45)
 $form.Controls.Add($status)
 
@@ -152,15 +152,15 @@ function Start-DestinationTest($isQueue) {
                 $previousId = $queue[$i].Id
             }
             $tokens = @($queue | ForEach-Object { $_.Token })
-            if (($tokens -match '^v9-stage').Count -gt 0 -and $tokens[-1] -ne [string]$from.index) {
+            if (($tokens -match '^v(9|10|11)-stage').Count -gt 0 -and $previousId -ne $from.id) {
                 $tokens += [string]$from.index
             }
             $routeArgs = '--reach-dev-queue {0} {1} {2} /s' -f [int]$from.index,
                 ($tokens -join ','), [int]$duration.Value
         } else {
             $to = $targets[$toBox.SelectedIndex]
-            if ($to.token -eq [string]$from.index) { throw 'FROM and TO must be different itinerary stops.' }
-            if ($to.content -like 'V9*') {
+            if ($to.id -eq $from.id) { throw 'FROM and TO must be different itinerary stops.' }
+            if ($to.token -notmatch '^\d+$') {
                 $routeArgs = '--reach-dev-queue {0} {1},{0} {2} /s' -f [int]$from.index,
                     $to.token, [int]$duration.Value
             } else {
@@ -240,13 +240,21 @@ if ($UiSelfTest) {
         if ($queue.Count -ne 1) { throw 'Remove did not update the queue.' }
         $clearQueueButton.PerformClick()
         if ($queue.Count -ne 0 -or $queueBox.Items.Count -ne 0) { throw 'Clear did not empty the queue.' }
+        foreach ($target in $stops) {
+            $toBox.SelectedIndex = [array]::IndexOf($stops, $target)
+            $addQueueButton.PerformClick()
+            if ($queue[$queue.Count - 1].Id -ne $target.id -or $queue[$queue.Count - 1].Token -ne $target.token) {
+                throw 'Production selection identity mismatch.'
+            }
+        }
+        $clearQueueButton.PerformClick()
         foreach ($target in $itinerary.development) {
             $toBox.SelectedIndex = $stops.Count + [array]::IndexOf(@($itinerary.development), $target)
             $addQueueButton.PerformClick()
-            if ($queue[$queue.Count - 1].Token -ne $target.token) { throw 'V9 selection identity mismatch.' }
+            if ($queue[$queue.Count - 1].Token -ne $target.token) { throw 'Development selection identity mismatch.' }
         }
         $clearQueueButton.PerformClick()
-        Write-Output 'PASS V9 canonical selections and destination queue UI Add, Remove, Up, Down, Clear'
+        Write-Output 'PASS production and development selections and destination queue UI Add, Remove, Up, Down, Clear'
     } finally { $form.Close() }
     return
 }
