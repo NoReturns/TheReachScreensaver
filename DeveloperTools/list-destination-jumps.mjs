@@ -2,7 +2,8 @@
 import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
-const universe = resolve(dirname(fileURLToPath(import.meta.url)), '../../Universe');
+const universe = process.argv[2] ? resolve(process.argv[2])
+  : resolve(dirname(fileURLToPath(import.meta.url)), '../../Universe');
 const { rolldown } = await import(pathToFileURL(resolve(universe, 'node_modules/rolldown/dist/index.mjs')));
 const THREE = await import(pathToFileURL(resolve(universe, 'node_modules/three/build/three.module.js')));
 const bundle = await rolldown({

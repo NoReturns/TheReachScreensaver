@@ -1,4 +1,4 @@
-param([switch]$ValidateOnly, [switch]$UiSelfTest)
+param([switch]$ValidateOnly, [switch]$UiSelfTest, [string]$UniverseRepo)
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Windows.Forms
@@ -6,7 +6,8 @@ Add-Type -AssemblyName System.Drawing
 
 try {
     $hostRepo = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
-    $universeRepo = Join-Path (Split-Path $hostRepo -Parent) 'Universe'
+    if (!$UniverseRepo) { $UniverseRepo = Join-Path (Split-Path $hostRepo -Parent) 'Universe' }
+    $universeRepo = (Resolve-Path -LiteralPath $UniverseRepo).Path
     $itineraryScript = Join-Path $PSScriptRoot 'list-destination-jumps.mjs'
     if (-not (Test-Path -LiteralPath $itineraryScript)) {
         throw "Universe itinerary source is missing: $itineraryScript"
@@ -14,7 +15,7 @@ try {
     $node = (Get-Command node.exe -ErrorAction Stop).Source
     Push-Location $universeRepo
     try {
-        $itineraryJson = & $node $itineraryScript
+        $itineraryJson = & $node $itineraryScript $universeRepo
         if ($LASTEXITCODE -ne 0) { throw 'Could not read the production itinerary from Universe.' }
     } finally { Pop-Location }
     $itinerary = $itineraryJson | ConvertFrom-Json

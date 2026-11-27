@@ -12,7 +12,7 @@ production FROM and any TO, then Launch single. Cruise defaults to 8 seconds and
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
 
-The TO list contains all 129 production V11 entries plus the retained stage
+The TO list contains all 144 production V12 entries plus the retained stage
 preview aliases. It reads live route definitions through
 list-destination-jumps.mjs. No coordinates or presentation settings are copied
 into the launcher. Sagittarius A* remains available as a production entry.
@@ -25,8 +25,10 @@ landmarks cannot be FROM. Development entries are TO selections only.
 
 The native parser accepts stage-qualified tokens, and Universe's
 reachDestinationQueueRoute resolves each against reachPreviewRoute's authored
-entries. All 119 V10 numeric indices retain their destination IDs. The launcher
-displays V11 route order and assigns tokens 119 through 128 to the new stops.
+entries. The launcher displays V12 route order. Tokens 0 through 128 retain
+their V11 destinations and tokens 129 through 143 select the new V12 stops.
+Use `-UniverseRepo` with an alternate local Universe checkout when validating
+a staged release.
 main.ts already gates this path behind a development build flag, disables its
 journey store, and starts at developer departure. The native host uses the
 WebView2DestinationTest profile and skips pending owner resets. Settings are read
