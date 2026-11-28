@@ -5,6 +5,12 @@ modes, settings, reset handling, installation, and packaging. The sibling
 Universe repository supplies the Reach web bundle and its voyage state.
 Read the relevant code and BUILD_FROM_SOURCE.md before editing.
 
+Reach development is independent. Use independent astronomical research and original
+implementations. Do not audit, compare against, or synchronize with the historical
+upstream project. Do not import upstream code, shaders, assets, catalogue entries,
+designs, or other content. Preserve historical licensing obligations, attribution,
+and repository ancestry. Existing historical references document provenance.
+
 Keep changes focused and maintainable. Inspect Git status first, preserve
 unrelated work, and make sensible decisions within the requested scope.
 Use existing utilities where they fit; justify a different approach when it

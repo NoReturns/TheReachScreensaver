@@ -5,9 +5,9 @@ namespace TheReachScreensaver.Persistence;
 internal static class JourneyReset
 {
     internal const string FullscreenMutexName = @"Local\TheReachScreensaverFullscreenVoyage";
-    internal const int ItineraryVersion = 12;
-    internal const string CheckpointKey = "the-reach:journey:v12";
-    private const string MarkerName = "pending-journey-reset-v12.txt";
+    internal const int ItineraryVersion = 13;
+    internal const string CheckpointKey = "the-reach:journey:v13";
+    private const string MarkerName = "pending-journey-reset-v13.txt";
 
     private static string DefaultRoot => VisualAssets.ReachVisualConfiguration.RootDirectory;
     private static string MarkerPath(string root) => Path.Combine(root, MarkerName);

@@ -29,6 +29,31 @@ dist/reach-encounters/provenance.json.
 The sixteen V11 spatial encounter treatments use original deterministic
 geometry. Their observational references are listed in the V11 review reports.
 
+The twenty V13 encounters and the SMC X-1 surface use original procedural
+geometry. Observational material informs the authored treatments. Research
+references are documented in the V13 stage results.
+
+- Stage 1 includes the [NGC 247 underdensity study](https://doi.org/10.1093/mnras/stu1327),
+  [E0102 expansion data](https://arxiv.org/abs/2101.05288), the
+  [SNR 0540 multiwavelength study](https://doi.org/10.1088/0004-637x/780/1/50),
+  and Hubble observations of [NGC 185](https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-18/)
+  and [Fornax 5](https://esahubble.org/images/heic1425f/).
+- Stage 2 includes the [HH 1177 disc observations](https://www.eso.org/public/archives/releases/sciencepapers/eso2318a.pdf),
+  [SN 1885A absorption study](https://arxiv.org/abs/1412.3815),
+  [SMC X-1 warped-disc analysis](https://academic.oup.com/mnras/article/546/4/stag168/8439543),
+  [SN 1993J radio epochs](https://arxiv.org/abs/1007.2552), and
+  [Mrk 71 gas observations](https://arxiv.org/abs/1902.03952).
+- Stage 3 includes the [S26 discovery](https://www.nature.com/articles/nature09168),
+  [NGC 300 ULX-1 pulsation measurements](https://authors.library.caltech.edu/records/m4d41-pfx84),
+  [NGC 4631 halo maps](https://arxiv.org/abs/1910.07590),
+  [M49 shell photometry](https://arxiv.org/abs/1004.1473), and
+  [NGC 4522 Hubble observations](https://esahubble.org/news/heic0911/).
+- Stage 4 includes the [FRB 20200120E localization](https://www.nature.com/articles/s41586-021-04354-w),
+  [Circinus maser maps](https://arxiv.org/abs/astro-ph/0302533),
+  [Boomerang ALMA observations](https://arxiv.org/abs/1703.06929),
+  [Fermi Bubbles discovery](https://arxiv.org/abs/1005.5480), and
+  [NGC 4550 spectroscopy](https://ntrs.nasa.gov/citations/19930032141).
+
 The offline Basis Universal and Draco decoders bundled by three.js retain
 Apache-2.0. Include licenses/Basis-LICENSE.txt and licenses/Draco-LICENSE.txt
 from the packaging sources as well as the notices listed above.

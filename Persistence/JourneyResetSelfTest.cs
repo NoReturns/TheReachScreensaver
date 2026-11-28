@@ -10,8 +10,8 @@ internal static class JourneyResetSelfTest
     private const string Host = "reach.example";
     private const string Url = "https://reach.example/index.html?reach=1";
     private const string PopulatedCheckpoint = """
-        {"schema":1,"itinerary":{"id":"solar-system-41","version":12},"destinationId":"mars",
-        "routeIndex":5,"direction":"outbound","cycleItineraryVersion":12,"phase":{"kind":"observe","elapsed":8,"duration":30},
+        {"schema":1,"itinerary":{"id":"solar-system-41","version":13},"destinationId":"mars",
+        "routeIndex":5,"direction":"outbound","cycleItineraryVersion":13,"phase":{"kind":"observe","elapsed":8,"duration":30},
         "simulation":{"jd":2460000,"rate":1},"frame":{"starId":"c0"},
         "odometer":{"completedKm":123456789,"roundTrips":3,"leg":null},
         "camera":{"position":[1000000,2000000,3000000],"orientation":[0,0,0,1],
@@ -143,8 +143,13 @@ internal static class JourneyResetSelfTest
         var v11Marker = Path.Combine(root, "pending-journey-reset-v11.txt");
         var v11Token = Guid.NewGuid().ToString("N");
         File.WriteAllText(v11Marker, v11Token);
-        var marker = Path.Combine(root, "pending-journey-reset-v12.txt");
-        Check(JourneyReset.PendingToken(root) is null && !File.Exists(marker), "cancelled reset leaves no marker");
+        var v12Marker = Path.Combine(root, "pending-journey-reset-v12.txt");
+        var v12Token = Guid.NewGuid().ToString("N");
+        File.WriteAllText(v12Marker, v12Token);
+        var marker = Path.Combine(root, "pending-journey-reset-v13.txt");
+        var declined = TheReachScreensaver.Application.ConfigurationDialog.TryScheduleTripReset(
+            () => DialogResult.No, () => JourneyReset.Schedule(root, "Local\\ReachResetCancelledFixture"));
+        Check(!declined && JourneyReset.PendingToken(root) is null && !File.Exists(marker), "cancelled reset leaves no marker");
         var heldName = "Local\\ReachJourneyResetFixtureHeld-" + Guid.NewGuid().ToString("N");
         using (var held = new Mutex(false, heldName))
         using (var acquired = new ManualResetEventSlim())
@@ -177,15 +182,17 @@ internal static class JourneyResetSelfTest
         var seed = await NewView(form, environment, site);
         await Navigate(seed.CoreWebView2, "https://reach.example/index.html");
         static string PriorCheckpoint(int version) => PopulatedCheckpoint
-            .Replace("\"version\":12", $"\"version\":{version}")
-            .Replace("\"cycleItineraryVersion\":12", $"\"cycleItineraryVersion\":{version}");
+            .Replace("\"version\":13", $"\"version\":{version}")
+            .Replace("\"cycleItineraryVersion\":13", $"\"cycleItineraryVersion\":{version}");
         var v9Checkpoint = PriorCheckpoint(9);
         var v10Checkpoint = PriorCheckpoint(10);
         var v11Checkpoint = PriorCheckpoint(11);
+        var v12Checkpoint = PriorCheckpoint(12);
         var setupScript = "localStorage.setItem('the-reach:journey:v9',"
             + JsonSerializer.Serialize(v9Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v10'," + JsonSerializer.Serialize(v10Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v11'," + JsonSerializer.Serialize(v11Checkpoint) + "); "
+            + "localStorage.setItem('the-reach:journey:v12'," + JsonSerializer.Serialize(v12Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v1','retained V8 fixture history'); localStorage.setItem('" + JourneyReset.CheckpointKey + "', "
             + JsonSerializer.Serialize(PopulatedCheckpoint) + "); "
             + "localStorage.setItem('reach:test:preference', 'keep'); "
@@ -206,7 +213,8 @@ internal static class JourneyResetSelfTest
         RemoveView(form, oldVoyage);
 
         var mutexName = "Local\\ReachJourneyResetFixture-" + Guid.NewGuid().ToString("N");
-        JourneyReset.Schedule(root, mutexName);
+        Check(TheReachScreensaver.Application.ConfigurationDialog.TryScheduleTripReset(
+            () => DialogResult.Yes, () => JourneyReset.Schedule(root, mutexName)), "confirmed reset schedules the current trip");
         var token = JourneyReset.PendingToken(root);
         Check(token is not null && File.Exists(marker), "reset request survives process boundary");
         var resetVoyage = await NewView(form, environment, dist);
@@ -226,7 +234,7 @@ internal static class JourneyResetSelfTest
         var freshCheckpoint = await ReadCheckpoint(resetVoyage.CoreWebView2);
         Check(freshCheckpoint.GetProperty("itinerary").GetProperty("version").GetInt32() == JourneyReset.ItineraryVersion
             && freshCheckpoint.GetProperty("cycleItineraryVersion").GetInt32() == JourneyReset.ItineraryVersion,
-            "reset confirms a fresh V12 itinerary");
+            "reset confirms a fresh V13 itinerary");
         Check(JourneyReset.PendingToken(root) == token, "marker remains until fresh checkpoint confirmation");
         Check(JourneyReset.Complete(token!, root) && JourneyReset.PendingToken(root) is null,
             "marker cleared only after fresh checkpoint");
@@ -244,6 +252,9 @@ internal static class JourneyResetSelfTest
         var retainedV11 = await resetVoyage.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v11')");
         Check(JsonSerializer.Deserialize<string>(retainedV11) == v11Checkpoint, "V11 checkpoint remains byte-identical");
         Check(File.ReadAllText(v11Marker) == v11Token, "V11 reset marker remains unchanged");
+        var retainedV12 = await resetVoyage.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v12')");
+        Check(JsonSerializer.Deserialize<string>(retainedV12) == v12Checkpoint, "V12 checkpoint remains byte-identical");
+        Check(File.ReadAllText(v12Marker) == v12Token, "V12 reset marker remains unchanged");
         RemoveView(form, resetVoyage);
 
         var restarted = await NewView(form, environment, dist);
@@ -258,11 +269,11 @@ internal static class JourneyResetSelfTest
         RemoveView(form, restarted);
 
         // Optional bounded production encounter review, confined to this temporary profile.
-        var smokePath = Environment.GetEnvironmentVariable("REACH_V12_SMOKE_FIXTURES");
+        var smokePath = Environment.GetEnvironmentVariable("REACH_V13_SMOKE_FIXTURES");
         if (!string.IsNullOrWhiteSpace(smokePath))
         {
             using var smokes = JsonDocument.Parse(File.ReadAllText(smokePath));
-            var captures = Environment.GetEnvironmentVariable("REACH_V12_SMOKE_OUTPUT")
+            var captures = Environment.GetEnvironmentVariable("REACH_V13_SMOKE_OUTPUT")
                 ?? Path.Combine(root, "captures");
             Directory.CreateDirectory(captures);
             foreach (var sample in smokes.RootElement.EnumerateArray())

@@ -191,11 +191,10 @@ internal static class ConfigurationDialog
                 + "This will return your voyage to its starting point and reset your total distance travelled.\n\n"
                 + "Downloaded images and application settings will be preserved.\n\n"
                 + "This cannot be undone.";
-            if (MessageBox.Show(form, question, "Reset Trip", MessageBoxButtons.YesNo,
-                    MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2) != DialogResult.Yes) return;
             try
             {
-                JourneyReset.Schedule();
+                if (!TryScheduleTripReset(() => MessageBox.Show(form, question, "Reset Trip", MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2), JourneyReset.Schedule)) return;
                 resetStatus.Text = "Reset scheduled for the next fullscreen launch.";
                 MessageBox.Show(form, "Journey reset scheduled for the next fullscreen launch.",
                     "Reset Trip", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -236,6 +235,13 @@ internal static class ConfigurationDialog
         form.AcceptButton = close;
         form.CancelButton = close;
         return form;
+    }
+
+    internal static bool TryScheduleTripReset(Func<DialogResult> confirm, Action schedule)
+    {
+        if (confirm() != DialogResult.Yes) return false;
+        schedule();
+        return true;
     }
 
     private static GroupBox Section(string title) => new()
