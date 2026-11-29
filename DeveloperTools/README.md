@@ -12,7 +12,7 @@ production FROM and any TO, then Launch single. Cruise defaults to 8 seconds and
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
 
-The TO list contains all 164 production V13 entries plus the retained stage
+The TO list contains all 185 production V14 entries plus the retained stage
 preview aliases. It reads live route definitions through
 list-destination-jumps.mjs. No coordinates or presentation settings are copied
 into the launcher. Sagittarius A* remains available as a production entry.
@@ -25,8 +25,8 @@ landmarks cannot be FROM. Development entries are TO selections only.
 
 The native parser accepts stage-qualified tokens, and Universe's
 reachDestinationQueueRoute resolves each against reachPreviewRoute's authored
-entries. The launcher displays V13 route order. Tokens 0 through 128 retain
-their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions.
+entries. The launcher displays V14 route order. Tokens 0 through 128 retain
+their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions.
 Use `-UniverseRepo` with an alternate local Universe checkout when validating
 a staged release.
 main.ts already gates this path behind a development build flag, disables its
