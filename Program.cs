@@ -72,8 +72,7 @@ internal static class Program
                 || from < 0 || to < 0 || from == to || cruise is < 2 or > 120
                 || !string.Equals(args[4], "/s", StringComparison.OrdinalIgnoreCase))
                 return 1;
-            Log.Initialize(new JourneyStateStore().RootDirectory);
-            return RunScreensaver(new ReachDevTest("destination-jump", from, to, cruise));
+            return RunDestinationTest(new ReachDevTest("destination-jump", from, to, cruise));
         }
         if (args.Length > 0 && string.Equals(args[0], "--reach-dev-queue", StringComparison.OrdinalIgnoreCase))
         {
@@ -86,8 +85,7 @@ internal static class Program
                 && !System.Text.RegularExpressions.Regex.IsMatch(token, @"^(v9-stage[1-4]|v10-stage[1-3]|v11-stage[1-3]):[a-zA-Z0-9:-]+$")
                 && (!int.TryParse(token, NumberStyles.None, CultureInfo.InvariantCulture, out var index) || index < 0)))
                 return 1;
-            Log.Initialize(new JourneyStateStore().RootDirectory);
-            return RunScreensaver(new ReachDevTest("destination-queue", from, null, cruise, args[2]));
+            return RunDestinationTest(new ReachDevTest("destination-queue", from, null, cruise, args[2]));
         }
         if (args.Any(a => string.Equals(a, "--path-audit", StringComparison.OrdinalIgnoreCase)))
         {
@@ -155,9 +153,25 @@ internal static class Program
         return 0;
     }
 
+    private static int RunDestinationTest(ReachDevTest test)
+    {
+        var stagedRoot = Environment.GetEnvironmentVariable("REACH_STAGED_JUMP_ROOT");
+        if (!string.IsNullOrEmpty(stagedRoot))
+        {
+            if (!Path.IsPathFullyQualified(stagedRoot) ||
+                (test.Queue is { } queue && queue.Split(',').Any(token =>
+                    !int.TryParse(token, NumberStyles.None, CultureInfo.InvariantCulture, out _))))
+                return 1;
+            test = test with { StagedRoot = stagedRoot };
+        }
+        Log.Initialize(new JourneyStateStore(test.StagedRoot).RootDirectory);
+        return RunScreensaver(test);
+    }
+
     private static int RunScreensaver(ReachDevTest? test = null)
     {
-        using var mutex = new Mutex(false, JourneyReset.FullscreenMutexName);
+        var mutexName = test?.StagedRoot is null ? JourneyReset.FullscreenMutexName : "TheReachScreensaverStagedDestinationJump";
+        using var mutex = new Mutex(false, mutexName);
         bool acquired;
         try { acquired = mutex.WaitOne(0); }
         catch (AbandonedMutexException) { acquired = true; }

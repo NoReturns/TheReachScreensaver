@@ -12,12 +12,25 @@ production FROM and any TO, then Launch single. Cruise defaults to 8 seconds and
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
 
-The TO list contains all 185 production V14 entries plus the retained stage
-preview aliases. It reads live route definitions through
-list-destination-jumps.mjs. No coordinates or presentation settings are copied
-into the launcher. Sagittarius A* remains available as a production entry.
+When the staged V15 package is available, the numeric FROM and TO entries
+come from its manifest-checked registry. **Staged V15 [number]** uses the EXE
+and offline web bundle in `artifacts/v15-integration/stage`, from a fresh
+profile under `artifacts/v15-integration/jump-sessions`. Ordinary playback
+uses the installation selected in Windows. The launcher uses its own
+staged or developer payload.
 
-Development single trips use the existing developer queue with the selected
+The TO list also retains the earlier stage aliases and, when the local
+consolidation candidate is present, all 22 **V15 isolated DEV** selections.
+`list-destination-jumps.mjs` reads the source definitions to supply those
+preview choices. Sagittarius A* remains available as a production entry.
+
+For the V15 isolated DEV entries, select Earth as FROM. **Launch single** visits the selected V15 stop
+and then the Moon. **Start journey** accepts an ordered queue of V15 stops and
+also ends at the Moon. V15 uses the existing executable and offline bundle in
+`artifacts/v15-consolidation/host` with a fresh isolated WebView2 profile.
+Keep the isolated DEV entries in a separate queue from the production and earlier preview entries.
+
+Earlier development single trips use the existing developer queue with the selected
 encounter followed by FROM. Mixed queues also append FROM when needed.
 This permits observing departure from the final selected encounter. Production single
 trips and production-only queues retain their existing terminal behavior. Photographic
@@ -25,20 +38,15 @@ landmarks cannot be FROM. Development entries are TO selections only.
 
 The native parser accepts stage-qualified tokens, and Universe's
 reachDestinationQueueRoute resolves each against reachPreviewRoute's authored
-entries. The launcher displays V14 route order. Tokens 0 through 128 retain
-their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions.
-Use `-UniverseRepo` with an alternate local Universe checkout when validating
-a staged release.
-main.ts already gates this path behind a development build flag, disables its
-journey store, and starts at developer departure. The native host uses the
-WebView2DestinationTest profile and skips pending owner resets. Settings are read
-for presentation; this path does not save settings or owner progress. Logs are
-still appended under the usual application logs folder.
-
-Build output is confined to artifacts/destination-jump/web and
-artifacts/destination-jump/host. The launcher runs the local EXE directly. It
-does not install, select a screensaver, or overwrite production web output. All rendering and encounter presentation
-remain owned by Universe's existing implementations.
+entries. The launcher displays V15 route order. Tokens 0 through 128 retain
+their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions. Tokens 185 through 206 select the production V15 additions.
+Use `-StagedToken 206` for a direct two-second test from Earth. Numeric
+staged queues use only production entries. Mixed queues for earlier previews
+accept the retained numeric range 0-184. Use `-UniverseRepo` to supply an
+alternate local checkout for those earlier previews. Their separate builds
+still use `artifacts/destination-jump/web` and
+`artifacts/destination-jump/host`. Both developer paths use native fullscreen
+and start at developer departure with production journey storage disabled.
 
 In Universe's Vite development server, `?reach=1&reachPreview=v10-stage1-route`
 selects the 114-stop isolated round trip. The developer queue tokens

@@ -13,7 +13,10 @@ using TheReachScreensaver.Persistence;
 namespace TheReachScreensaver.Application;
 
 internal sealed record ReachDevTest(string PreviewId, int? FromIndex = null, int? ToIndex = null,
-    int? CruiseSeconds = null, string? Queue = null);
+    int? CruiseSeconds = null, string? Queue = null, string? StagedRoot = null)
+{
+    public string? StagedProfile => StagedRoot is null ? null : Path.Combine(StagedRoot, "WebView2");
+}
 
 internal static class ReachWebApplication
 {
@@ -44,7 +47,7 @@ internal static class ReachWebApplication
             return 1;
         }
 
-        var dist = FindDist();
+        var dist = FindDist(packagedOnly: test?.StagedRoot is not null);
         if (dist is null)
         {
             const string message = "Reach web assets were not found. Place the built Universe dist folder beside the screensaver as dist, or set REACH_WEB_DIST to its absolute path. Build Universe with npm run build first.";
@@ -56,7 +59,9 @@ internal static class ReachWebApplication
         IReadOnlyList<ReachAsset> verifiedAssets;
         try
         {
-            configuration = ReachVisualConfiguration.Load();
+            configuration = test?.StagedRoot is { } root
+                ? ReachVisualConfiguration.Default with { AssetDirectory = Path.Combine(root, "Assets") }
+                : ReachVisualConfiguration.Load();
             verifiedAssets = new ReachAssetCache(ReachAssetManifest.LoadPinned(), configuration).VerifiedAssets();
             Log.Info($"Reach visual mode: {configuration.Mode}; verified local assets: {verifiedAssets.Count}.");
         }
@@ -111,9 +116,9 @@ internal static class ReachWebApplication
         }
     }
 
-    private static string? FindDist()
+    private static string? FindDist(bool packagedOnly = false)
     {
-        var explicitPath = Environment.GetEnvironmentVariable("REACH_WEB_DIST");
+        var explicitPath = packagedOnly ? null : Environment.GetEnvironmentVariable("REACH_WEB_DIST");
         if (!string.IsNullOrWhiteSpace(explicitPath))
         {
             if (ValidDist(explicitPath)) return Path.GetFullPath(explicitPath);
@@ -128,6 +133,7 @@ internal static class ReachWebApplication
             Log.Info($"Reach packaged assets lookup: {packagedDist}.");
             if (ValidDist(packagedDist)) return packagedDist;
         }
+        if (packagedOnly) return null;
 
         var installedDist = Path.Combine(AppContext.BaseDirectory, "dist");
         if (ValidDist(installedDist)) return installedDist;
@@ -352,7 +358,7 @@ internal static class ReachWebApplication
         private Task<CoreWebView2Environment> SharedEnvironment()
         {
             if (_environment is not null) return _environment;
-            var profile = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+            var profile = _test?.StagedProfile ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                 "TheReachScreensaver", _test is null ? "WebView2Prototype" : "WebView2DestinationTest");
             Directory.CreateDirectory(profile);
             return _environment = CoreWebView2Environment.CreateAsync(userDataFolder: profile,
@@ -599,7 +605,7 @@ internal static class ReachWebApplication
                     _cursorHidden = true;
                     Activate();
                 }
-                var profile = Path.Combine(
+                var profile = _test?.StagedProfile ?? Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                     "TheReachScreensaver", _test is not null ? "WebView2DestinationTest"
                         : _previewParent == IntPtr.Zero ? "WebView2Prototype" : "WebView2Preview");
@@ -879,6 +885,7 @@ internal static class ReachWebApplication
                 core.SetVirtualHostNameToFolderMapping(Host, _dist, CoreWebView2HostResourceAccessKind.DenyCors);
                 var url = StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
                     + "&reachTestStart=departure"
+                    + (_test.StagedRoot is not null ? "&reachStagedJump=15" : "")
                     + (_test.FromIndex is int from ? "&reachTestFrom=" + from : "")
                     + (_test.ToIndex is int to ? "&reachTestTo=" + to : "")
                     + (_test.CruiseSeconds is int cruise ? "&reachTestCruise=" + cruise : "")

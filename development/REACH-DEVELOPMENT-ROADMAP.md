@@ -6,17 +6,42 @@ Effective November 28, 2026, Reach develops independently. Use independent astro
 
 ## Current production and owner checks
 
-Aster accepted the local V14 installation on November 29, 2026. The production voyage has 185 destinations and 368 directed round-trip legs. Hercules A is the permanent turnaround and retains numeric Destination Jump token 176. M87* remains a production encounter immediately after Virgo A on the outbound route. All 164 V13 identities and their numeric tokens are preserved. V14 began a fresh journey at Earth, with V13 history retained separately. [Integration results](REACH-V14-INTEGRATION-RESULTS.md) and [installation results](REACH-V14-INSTALLATION-RESULTS.md).
-
-The remaining owner-only check is to let Windows idle for five minutes in normal desktop use and confirm it launches V14 automatically. The configured timeout and resume-security setting were preserved, and direct installed playback passed on all three physical displays.
-
-The 490.6-second native soak measured 29.99-30.02 FPS across the three displays during observation. AT2022tsd had a 202.1 ms entry interval and VFTS 352 reached 181.9 ms on entry. Hercules A's earlier 61.1 ms observation p99 did not recur. Its two integration passes measured 35.2 ms and 35.1 ms. Both transients averaged 30 FPS on the followers without lossless capture. These findings are non-blocking. Longer-run process memory remains unmeasured. [Native performance](REACH-V14-INTEGRATION-RESULTS.md#native-three-monitor-soak).
-
-Development is at the owner and Aster review gate.
+The owner and Aster accepted the V15 installation on December 2, 2026.
+It began at Earth with zero distance and zero round trips.
+The V14 checkpoint and two verified V14 recovery payloads are available for
+rollback. The five-minute idle configuration and resume-security choice were
+preserved. Automatic activation after five minutes of idle and dismissal
+by physical mouse movement remain pending owner checks.
+[Installation results](REACH-V15-INSTALLATION-RESULTS.md).
 
 ## Version history
 
+### V15 curated encounters and point shader preparation
+
+V15 adds 22 curated encounters at numeric tokens 185-206 and retains every
+token from V14. The production voyage has 207 unique stops and 412 directed
+legs. Hercules A is the permanent turnaround at token 176. The modeled
+midpoint round trip is 65 h 36 min 44 s. The closeout audited all Earth
+distances and documented the separate light-travel and route conventions.
+
+Asynchronous point shader preparation reduced cold entry stalls when the
+full approach supplied enough lead time. The owner accepted the 38.7 ms
+full-approach activation p95, the isolated 56.1 ms desktop preparation gap,
+and the insufficient-preparation fallback for near-entry checkpoint restores.
+[Integration results](REACH-V15-INTEGRATION-RESULTS.md).
+[Distance audit](REACH-V15-DISTANCE-CARD-AUDIT.md).
+
 ### V14 curated destination expansion
+
+Aster accepted the V14 installation on November 29, 2026. Its voyage had
+185 destinations and 368 directed legs. M87* followed Virgo A outbound and
+Hercules A remained the turnaround at token 176. V14 began a fresh voyage at
+Earth and retained the V13 history. [Installation results](REACH-V14-INSTALLATION-RESULTS.md).
+
+The 490.6-second V14 native soak measured 29.99-30.02 FPS across the three
+displays during observation. Entry intervals reached 202.1 ms for AT2022tsd
+and 181.9 ms for VFTS 352. Hercules A measured 35.2 ms and 35.1 ms on its two
+integration passes. [V14 native performance](REACH-V14-INTEGRATION-RESULTS.md#native-three-monitor-soak).
 
 | Accepted stage | Encounters and final presentations |
 | --- | --- |
@@ -36,4 +61,4 @@ V13 expanded the autonomous voyage to 164 unique destinations and 326 directed r
 
 The Reach screensaver will supply the astronomical environment and rendering foundation for a future first-person idle and incremental space exploration game. After the curated expansion, research observed galaxy groups and clusters, local and neighbouring superclusters including Laniakea, cosmic filaments, walls and voids, and large-scale cosmic web populations. Deep-universe observations and the cosmic microwave background follow as a separate presentation area.
 
-This work needs a separately designed hierarchical spatial and rendering architecture. It will have its own design and review. V14 remains focused on curated encounters.
+This work needs a separately designed hierarchical spatial and rendering architecture. It will have its own design and review.

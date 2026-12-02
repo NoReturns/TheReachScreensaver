@@ -1,9 +1,13 @@
-// Read the live sibling definitions; no IDs, coordinates or presentation data are copied.
-import { readFileSync } from 'node:fs';
+// Read the production definitions and the local isolated V15 registry when present.
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 const universe = process.argv[2] ? resolve(process.argv[2])
   : resolve(dirname(fileURLToPath(import.meta.url)), '../../Universe');
+const v15Registry = resolve(dirname(fileURLToPath(import.meta.url)),
+  '../artifacts/v15-consolidation/Universe/src/reach/ReachV15Preview.ts');
+const v15Export = existsSync(v15Registry)
+  ? `export { REACH_V15_STOPS } from ${JSON.stringify(v15Registry.replaceAll('\\', '/'))};` : '';
 const { rolldown } = await import(pathToFileURL(resolve(universe, 'node_modules/rolldown/dist/index.mjs')));
 const THREE = await import(pathToFileURL(resolve(universe, 'node_modules/three/build/three.module.js')));
 const bundle = await rolldown({
@@ -17,7 +21,8 @@ const bundle = await rolldown({
     load(id) {
       if (id === '\0destination-list') return `
         export { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute } from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
-        export { destinationRef } from ${JSON.stringify(resolve(universe, 'src/reach/ReachDestinations.ts').replaceAll('\\', '/'))};`;
+        export { destinationRef } from ${JSON.stringify(resolve(universe, 'src/reach/ReachDestinations.ts').replaceAll('\\', '/'))};
+        ${v15Export}`;
       if (id.endsWith('?raw')) return `export default ${JSON.stringify(readFileSync(id.slice(0, -4), 'utf8'))};`;
     },
   }],
@@ -27,7 +32,7 @@ await bundle.close();
 const module = { exports: {} };
 new Function('require', 'module', 'exports', output.output[0].code)(
   (id) => id === 'three' ? THREE : { _: (text) => text, fixed: String, fmtNum: String }, module, module.exports);
-const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute, destinationRef } = module.exports;
+const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute, destinationRef, REACH_V15_STOPS = [] } = module.exports;
 const indices = new Map(REACH_DESTINATION_JUMP_STOPS.map((stop, index) => [stop.id, index]));
 const stops = REACH_PRODUCTION_ROUTE.stops.map(stop => ({
   index: indices.get(stop.id), id: stop.id, token: String(indices.get(stop.id)), content: `V${REACH_PRODUCTION_ROUTE.version} production`,
@@ -46,4 +51,8 @@ const development = stages.flatMap(([preview, content]) => {
     token: `${preview}:${stop.id}`,
   }));
 });
+development.push(...REACH_V15_STOPS.map(stop => ({
+  id: stop.id, name: stop.label ?? stop.id, content: 'V15 isolated DEV',
+  token: `v15:${stop.id}`,
+})));
 process.stdout.write(JSON.stringify({ version: REACH_PRODUCTION_ROUTE.version, stops, development }));

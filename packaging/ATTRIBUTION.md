@@ -95,3 +95,32 @@ Each encounter uses original procedural geometry and display colors. References 
 - UGC 3697 uses Matthews and Uson's optical and neutral-hydrogen observations. Credit NRAO/AUI/NSF and the observers. The reference composite carries J. M. Uson's copyright. [Optical and H I study](https://arxiv.org/abs/astro-ph/0412391) / [Radio observing reference](https://www.astropix.org/image/nrao/NRAO_Gallery020)
 - NGC 5291 uses the ESO VLT/FORS and MUSE observations and the study of young clusters in its tidal dwarf galaxies. The debris and star-forming condensations use illustrative geometry. [ESO field](https://www.eso.org/public/news/eso1547/) / [Cluster study](https://doi.org/10.1051/0004-6361/201834403)
 - NGC 1052-DF2 uses the Hubble ACS morphology and distance measurement. Credit NASA, ESA, STScI, Zili Shen, Pieter van Dokkum, Shany Danieli and Alyssa Pagan. The rendered globular placements and depth are illustrative. [Hubble field and credits](https://science.nasa.gov/asset/hubble/ngc1052-df2/)
+
+## V15 production encounters
+
+V15 uses original deterministic procedural artwork. The encounter cards retain
+the accepted wavelength, false-colour, and schematic descriptions. The
+following observational references informed the authored presentations.
+
+- ORC-1 uses the [MeerKAT follow-up](https://arxiv.org/abs/2203.10669) and [ASKAP discovery paper](https://doi.org/10.1017/pasa.2020.52).
+- NGC 3314. [ESA/Hubble image and coordinates](https://esahubble.org/images/heic1208a/), [NASA distances](https://apod.nasa.gov/apod/ap110715.html).
+- Cloud-9. [Anand et al.](https://arxiv.org/abs/2508.20157), [NASA Hubble summary](https://science.nasa.gov/missions/hubble/nasas-hubble-examines-cloud-9-first-of-new-type-of-object/).
+- Umbrella Galaxy. [Foster et al.](https://arxiv.org/abs/1406.5511), [Subaru observing summary](https://subarutelescope.org/en/results/2014/07/01/2384.html).
+- NGC 55. [ESO VLT observations](https://www.eso.org/sci/publications/messenger/archive/no.114-dec03/messenger-no114-39-42.pdf), [Araucaria Cepheid distance](https://araucaria.camk.edu.pl/index.php/distances-target/).
+- AM 0644-741. [MUSE double-ring study](https://academic.oup.com/mnras/article/529/4/4369/7612979), [Chandra coordinates](https://www.chandra.harvard.edu/photo/2018/ring/index.html).
+- Arp 194. [Zasov et al. tidal bridge study](https://arxiv.org/abs/1607.08761), [NASA Hubble multi-band view](https://science.nasa.gov/asset/hubble/interacting-galaxies-group-arp-194/).
+- JO206. [GASP H I and H-alpha study](https://arxiv.org/abs/1906.03686), [ESA Hubble view](https://esahubble.org/images/potw2323a/).
+- IC 3418. [Kenney et al. fireball study](https://arxiv.org/abs/1311.5501), [VIVA atlas](https://www.astro.yale.edu/viva/papers/viva_atlas.pdf).
+- NGC 4485 / 4490. [ESA/Webb bridge observations](https://esawebb.org/images/potm2511a/).
+- Mice Galaxies. [NASA Hubble view](https://science.nasa.gov/asset/hubble/the-mice-ngc-4676-colliding-galaxies-with-tails-of-stars-and-gas/), [Barnes interaction models](https://home.ifa.hawaii.edu/users/barnes/research/interaction_models/mice/).
+- AT2022cmc. [Andreoni et al. discovery and astrometry](https://www.nature.com/articles/s41586-022-05465-8).
+- NGC 3079. [Chandra superbubbles](https://chandra.cfa.harvard.edu/photo/2019/ngc3079/index.html).
+- Pictor A. [Chandra jet and hotspot](https://www.chandra.si.edu/photo/2000/pictor/), [Hardcastle et al. Chandra study](https://doi.org/10.1093/mnras/stv2553).
+- Holmberg II X-1. [Cseh et al. resolved radio components](https://academic.oup.com/mnrasl/article/439/1/L1/1028330).
+- AT2018cow. [Perley et al. optical campaign](https://doi.org/10.1093/mnras/sty3420), [late-time observations and host distance](https://academic.oup.com/mnrasl/article/512/1/L66/6544700).
+- Infinity Galaxy (Cosmic Owl). [van Dokkum et al.](https://doi.org/10.3847/2041-8213/addcfe), [Li et al.](https://arxiv.org/abs/2506.10058).
+- LEDA 074886. [Graham et al.](https://doi.org/10.1088/0004-637X/750/2/121), [Subaru observation](https://www.nao.ac.jp/en/results/2012/03/19/2314.html).
+- RBH-1. [JWST kinematics](https://arxiv.org/abs/2512.04166), [competing interpretation](https://arxiv.org/abs/2602.10682), [JWST pointing](https://www.stsci.edu/jwst-program-info/download/jwst/pdf/3149/).
+- N6946-BH1. [Optical disappearance](https://academic.oup.com/mnras/article/468/4/4968/3098190), [JWST infrared counterpart](https://www.ipac.caltech.edu/publication/2024ApJ...964..171B), [follow-up pointing](https://www.stsci.edu/jwst-program-info/download/jwst/pdf/12571/).
+- NGC 4214. [MacKenty et al.](https://arxiv.org/abs/astro-ph/0007150), [H-alpha kinematics](https://academic.oup.com/mnras/article/524/4/4907/7221352).
+- NGC 1569. [Hubble observations](https://science.nasa.gov/asset/hubble/starburst-galaxy-ngc-1569/), [Aloisi et al.](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2008/11/STScI-01EVSRMEPCKD4605ZRKC8TCRBK.pdf).
