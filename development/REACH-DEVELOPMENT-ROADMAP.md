@@ -18,6 +18,10 @@ by physical mouse movement remain pending owner checks.
 
 ### V15 curated encounters and point shader preparation
 
+The accepted V15 implementation was committed locally in Screensaver
+`8ad1afb2724769d3bc1778a3a82bfc52c2712a18` and Universe
+`b1ce21b4172a7eac699a290bdb7ae84d56f44066` on December 2, 2026.
+
 V15 adds 22 curated encounters at numeric tokens 185-206 and retains every
 token from V14. The production voyage has 207 unique stops and 412 directed
 legs. Hercules A is the permanent turnaround at token 176. The modeled

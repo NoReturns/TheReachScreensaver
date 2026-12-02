@@ -43,6 +43,10 @@ checkpoint. No live rollback was needed during this installation.
 [Post-playback integrity](../artifacts/v15-install/evidence/final-integrity.json).
 [Rollback procedure](../artifacts/v15-integration/INSTALLATION-REVIEW.md#rollback).
 
+Closeout reverified all 101 installed V15 payload hashes, the selected SCR,
+both V14 rollback copies and the integration-time V14 snapshot. The archived
+V14 checkpoint still matches the live V14 record at sequence 33380.
+
 ## Installed production validation
 
 The earliest V15 production checkpoint was sequence 33382, Earth
