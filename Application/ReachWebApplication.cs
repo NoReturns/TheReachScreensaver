@@ -885,7 +885,7 @@ internal static class ReachWebApplication
                 core.SetVirtualHostNameToFolderMapping(Host, _dist, CoreWebView2HostResourceAccessKind.DenyCors);
                 var url = StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
                     + "&reachTestStart=departure"
-                    + (_test.StagedRoot is not null ? "&reachStagedJump=15" : "")
+                    + (_test.StagedRoot is not null ? $"&reachStagedJump={JourneyReset.ItineraryVersion}" : "")
                     + (_test.FromIndex is int from ? "&reachTestFrom=" + from : "")
                     + (_test.ToIndex is int to ? "&reachTestTo=" + to : "")
                     + (_test.CruiseSeconds is int cruise ? "&reachTestCruise=" + cruise : "")

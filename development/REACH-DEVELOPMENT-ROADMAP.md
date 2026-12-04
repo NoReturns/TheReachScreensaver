@@ -6,15 +6,126 @@ Effective November 28, 2026, Reach develops independently. Use independent astro
 
 ## Current production and owner checks
 
-The owner and Aster accepted the V15 installation on December 2, 2026.
-It began at Earth with zero distance and zero round trips.
-The V14 checkpoint and two verified V14 recovery payloads are available for
-rollback. The five-minute idle configuration and resume-security choice were
-preserved. Automatic activation after five minutes of idle and dismissal
-by physical mouse movement remain pending owner checks.
-[Installation results](REACH-V15-INSTALLATION-RESULTS.md).
+The owner and Aster accepted the V16 production installation on December 4,
+2026. Production has **230 unique destinations**, **458 directed legs** and
+Hercules A as the permanent turnaround at jump token **176**. The modeled
+midpoint round trip is **3 days, 1 hour, 34 minutes, 20 seconds**. **20 curated
+destinations remain** before the 250-destination milestone.
+
+The installed payload matched **104/104** manifest hashes. Ordinary playback
+measured **29.92-29.99 FPS** across all three physical displays. Escape saved the
+V16 journey and relaunch continued it from its checkpoint. V16 began fresh at
+Earth. The exact V15 checkpoint was archived, and both rollback copies were
+verified. The five-minute idle timeout and the existing resume-security choice
+were preserved. The installation run used direct fullscreen playback.
+[Installation results](REACH-V16-INSTALLATION-RESULTS.md).
+
+## Visual acceptance for destination reviews
+
+Resolved physical bodies must have coherent, appropriately opaque surfaces
+and correct depth behavior. Point-based rendering remains appropriate for
+unresolved sources, diffuse emission, stellar populations, gas, dust and
+other structures where the observing scale and band support it.
+
+For each new or materially revised destination, record the astronomical
+classification, observing band, important physical constituents, renderer
+choices and reconstruction assumptions. Use observational references to
+check the defining geometry, scale and behavior. Each review must verify:
+
+- Renderer selection appropriate to the subject, scale and observing band.
+- Correct opacity and depth ordering, with background, foreground and off-limb probes for resolved opaque bodies.
+- Absence of unintended duplicate sources.
+- Visibility of the constituents needed to understand the encounter.
+- Agreement between the observation card and the rendered scene.
+- Consistency with scientific references, with uncertainty and unresolved detail stated on the card where relevant.
+- A verdict that distinguishes a visible defect from missing verification.
+
+Performance and deterministic playback are separate acceptance checks.
+They do not substitute for visual integrity.
 
 ## Version history
+
+### V16 curated encounters, visual integrity and native closeout
+
+The accepted Universe implementation was committed locally as `d9df93caf4bca0e082433bc9707d814bf2491e09`.
+
+Tokens 207-229 add these 23 destinations in outbound order. All 207 prior
+numeric tokens and the relative order of retained destinations are preserved.
+
+| Jump token | Destination |
+| ---: | --- |
+| 207 | AR Scorpii |
+| 208 | Mira and its ultraviolet wake |
+| 209 | Red Rectangle |
+| 210 | Double Pulsar |
+| 211 | R Aquarii |
+| 212 | Spaghetti Nebula |
+| 213 | Guitar Nebula |
+| 214 | Fleming 1 |
+| 215 | SN 1006 |
+| 216 | CK Vulpeculae |
+| 217 | Milky Way |
+| 218 | SNR 0509-67.5 |
+| 219 | Magellanic Stream |
+| 220 | Virgo H-alpha Bridge |
+| 221 | NGC 4622 |
+| 222 | 3C 321 |
+| 223 | Dragon Arc |
+| 224 | Einstein Zigzag |
+| 225 | 3C 279 |
+| 226 | Taffy Galaxies |
+| 227 | Penguin and Egg |
+| 228 | AT 2019qiz |
+| 229 | 3C 236 |
+
+The dedicated Milky Way exterior follows Sagittarius Dwarf and Tidal Stream
+and precedes R136a1. Its primary observation card shares its fade with a red
+23 px **Earth** locator at the projected, approximate Solar System position.
+The marker only appears during the Milky Way hold while the point is in frame.
+[Milky Way science and placement](REACH-V16-STAGE1R-RESULTS.md) /
+[Final review fixes](REACH-V16-FINAL-REVIEW-FIXES-RESULTS.md).
+
+The visual integrity audit identified perforated photospheres in AR Scorpii and
+M33 X-7. Both received coherent opaque surfaces, and M33 X-7 retains its donor
+eclipse. Haumea gained its narrow ring and revised framing. Target-scoped
+catalogue suppression removed duplicate cues for R Aquarii and Mirach. The
+Fleming 1 card identifies its unresolved central binary. SMC X-1 and VFTS 352
+retained their opaque positive-control behavior. The audit retains unverified
+entries and distinguishes missing evidence from observed defects.
+[Visual integrity audit](REACH-V16-VISUAL-INTEGRITY-AUDIT.md) /
+[Correction results](REACH-V16-VISUAL-INTEGRITY-02-RESULTS.md).
+
+Legacy maintenance centres the compact source of LMC X-1 in front of its
+opaque O-type donor and of LMC X-3 in front of the Milky Way. Both holds have a
+slow arc and dolly. LMC X-1 passed background, foreground and off-limb probes
+in both directions. Whirlpool distinguishes NGC 5195 from M51. Sombrero uses a
+warm bulge, broad disc, dark lane and diffuse halo. Needle retains its thin
+edge-on disc and dark lane. Sombrero and Needle now move gently during the hold.
+WOH G64 retains a clearly labeled historical photosphere portrait.
+[Legacy maintenance](REACH-V16-PREINTEGRATION-MAINTENANCE-RESULTS.md).
+
+M31* now accepts its existing frame identity on the side displays, preventing
+those views from freezing while the primary continues. The 3C 236 checkpoint
+validator accepts the authored departure envelope. Destination Jump presents
+alphabetical lists, limits FROM to supported sources, defaults to Earth and
+Moon, and groups only distinct DEV-only destinations after route entries. The
+picker uses the manifest-matched installed payload and isolates each test.
+
+Integration replayed 458 legs and reconstructed 2,333 checkpoints, including
+1,636 authored-encounter samples. Native checks covered both directions through
+the Milky Way placement, depth, shader preparation and resource disposal. The
+offline [owner review gallery](REACH-V16-VISUAL-REVIEW.html) and
+[manifest](REACH-V16-VISUAL-REVIEW-MANIFEST.md) contain 230 principal images,
+378 phase images, before/after comparisons, references and audit verdicts.
+The gallery media, private profiles, raw checkpoints and diagnostics remain
+local under the ignored artifacts directory.
+[Integration results](REACH-V16-INTEGRATION-RESULTS.md) /
+[Installation results](REACH-V16-INSTALLATION-RESULTS.md).
+
+Accepted limitations include faint outer edges in Whirlpool and Needle, the
+historical WOH G64 portrait without modeled asymmetric dust, and documented
+reconstruction choices for Milky Way spiral structure and other subjects.
+Historical audit entries with incomplete coverage stay open.
 
 ### V15 curated encounters and point shader preparation
 

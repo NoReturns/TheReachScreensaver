@@ -12,17 +12,19 @@ production FROM and any TO, then Launch single. Cruise defaults to 8 seconds and
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
 
-When the staged V15 package is available, the numeric FROM and TO entries
-come from its manifest-checked registry. **Staged V15 [number]** uses the EXE
-and offline web bundle in `artifacts/v15-integration/stage`, from a fresh
-profile under `artifacts/v15-integration/jump-sessions`. Ordinary playback
-uses the installation selected in Windows. The launcher uses its own
-staged or developer payload.
+The picker opens with Earth as FROM and the Moon as TO. FROM lists supported
+route destinations alphabetically. TO lists route destinations alphabetically,
+followed by any DEV-only destinations, also alphabetically. Each destination
+appears once per list. Centaurus A and Centaurus A* have separate jump tokens.
 
-The TO list also retains the earlier stage aliases and, when the local
-consolidation candidate is present, all 22 **V15 isolated DEV** selections.
-`list-destination-jumps.mjs` reads the source definitions to supply those
-preview choices. Sagittarius A* remains available as a production entry.
+The launcher uses the manifest-checked staged V16 registry when present, then
+falls back to staged V15. Once the installed manifest matches the selected
+candidate, the picker uses the installed EXE and registry. Each jump uses a
+fresh profile under the candidate's `jump-sessions` directory. Ordinary
+playback uses the installation selected in Windows.
+
+`list-destination-jumps.mjs` supplies isolated preview choices. A preview is
+labeled DEV only while its destination is outside the selected route.
 
 For the V15 isolated DEV entries, select Earth as FROM. **Launch single** visits the selected V15 stop
 and then the Moon. **Start journey** accepts an ordered queue of V15 stops and
@@ -38,8 +40,8 @@ landmarks cannot be FROM. Development entries are TO selections only.
 
 The native parser accepts stage-qualified tokens, and Universe's
 reachDestinationQueueRoute resolves each against reachPreviewRoute's authored
-entries. The launcher displays V15 route order. Tokens 0 through 128 retain
-their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions. Tokens 185 through 206 select the production V15 additions.
+entries. Sorting the picker preserves each numeric token. Tokens 0 through 128 retain
+their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions. Tokens 185 through 206 select the production V15 additions. Tokens 207 through 229 select the staged V16 additions.
 Use `-StagedToken 206` for a direct two-second test from Earth. Numeric
 staged queues use only production entries. Mixed queues for earlier previews
 accept the retained numeric range 0-184. Use `-UniverseRepo` to supply an

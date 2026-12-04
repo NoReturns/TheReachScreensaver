@@ -2,7 +2,7 @@
 
 **A free, open-source cinematic space screensaver for Windows 11, with Windows 10 support intended.**
 
-Let your idle desktop take you from Earth through the Solar System, nearby stars and galaxies to Hercules A. The current source follows a persistent **207-stop V15 voyage** over 412 travel legs, with 206 in each direction. It resumes from V15 checkpoints when it starts again. V15 begins a separate journey at Earth. Earlier checkpoints retain their original storage keys. [Development roadmap and voyage history](development/REACH-DEVELOPMENT-ROADMAP.md).
+Let your idle desktop take you from Earth through the Solar System, nearby stars and galaxies to Hercules A. The current source follows a persistent **230-stop V16 voyage** over 458 travel legs, with 229 in each direction. It resumes from V16 checkpoints when it starts again. V16 begins a separate journey at Earth. Earlier checkpoints retain their original storage keys. [Development roadmap and voyage history](development/REACH-DEVELOPMENT-ROADMAP.md).
 
 Created by **NoReturns**, The Reach Screensaver is an independent project based on *Your Eyes In Space* by **Berk Comba / BigBrains**. The original author is credited for the engine, but this fork is not presented as endorsed by him or BigBrains.
 

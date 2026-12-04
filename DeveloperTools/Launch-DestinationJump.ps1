@@ -2,7 +2,7 @@ param(
     [switch]$ValidateOnly,
     [switch]$UiSelfTest,
     [string]$UniverseRepo,
-    [ValidateRange(0, 206)][int]$StagedToken
+    [ValidateRange(0, 229)][int]$StagedToken
 )
 
 $ErrorActionPreference = 'Stop'
@@ -24,9 +24,16 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Could not read the production itinerary from Universe.' }
     } finally { Pop-Location }
     $itinerary = $itineraryJson | ConvertFrom-Json
-    $stage = Join-Path $hostRepo 'artifacts\v15-integration\stage'
+    $stageVersion = 16
+    $stage = Join-Path $hostRepo 'artifacts\v16-integration\stage'
+    if (!(Test-Path -LiteralPath (Join-Path $stage 'DESTINATION-JUMPS.json') -PathType Leaf)) {
+        $stageVersion = 15
+        $stage = Join-Path $hostRepo 'artifacts\v15-integration\stage'
+    }
+    $stageCount = if ($stageVersion -eq 16) { 230 } else { 207 }
     $stagedRegistry = Join-Path $stage 'DESTINATION-JUMPS.json'
-    $stageExecutable = Join-Path $stage 'TheReachScreensaver.exe'
+    $jumpPackage = $stage
+    $jumpBuild = "staged V$stageVersion"
     $stageReady = Test-Path -LiteralPath $stagedRegistry -PathType Leaf
     if ($stageReady) {
         $manifest = Get-Content -LiteralPath (Join-Path $stage 'PAYLOAD-SHA256.json') -Raw | ConvertFrom-Json
@@ -35,12 +42,27 @@ try {
             (Get-FileHash -LiteralPath $stagedRegistry).Hash -cne $registryEntry[0].SHA256) {
             throw 'The staged Destination Jump registry failed its payload manifest check.'
         }
-        $registry = Get-Content -LiteralPath $stagedRegistry -Raw | ConvertFrom-Json
+        # The picker uses the installed copy once it matches the accepted candidate.
+        $installed = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Programs\TheReachScreensaver'
+        $installedManifest = Join-Path $installed 'PAYLOAD-SHA256.json'
+        if (!$PSBoundParameters.ContainsKey('StagedToken') -and
+            (Test-Path -LiteralPath $installedManifest -PathType Leaf) -and
+            (Get-FileHash -LiteralPath $installedManifest).Hash -ceq (Get-FileHash -LiteralPath (Join-Path $stage 'PAYLOAD-SHA256.json')).Hash) {
+            foreach ($name in 'DESTINATION-JUMPS.json','TheReachScreensaver.exe','dist/index.html') {
+                $entry = @($manifest.Files | Where-Object Path -CEQ $name)
+                if ($entry.Count -ne 1 -or (Get-FileHash -LiteralPath (Join-Path $installed $name)).Hash -cne $entry[0].SHA256) {
+                    throw "The installed Destination Jump package failed verification: $name"
+                }
+            }
+            $jumpPackage = $installed
+            $jumpBuild = "installed V$stageVersion"
+        }
+        $registry = Get-Content -LiteralPath (Join-Path $jumpPackage 'DESTINATION-JUMPS.json') -Raw | ConvertFrom-Json
         $stops = @($registry.stops)
         $ordered = @($stops | Sort-Object index)
-        if ($registry.version -ne 15 -or $stops.Count -ne 207 -or
-            @($stops.id | Sort-Object -Unique).Count -ne 207 -or $ordered[176].id -cne 'l-v14-herculesa') {
-            throw 'Expected the staged V15 registry with 207 stops and Hercules A at token 176.'
+        if ($registry.version -ne $stageVersion -or $stops.Count -ne $stageCount -or
+            @($stops.id | Sort-Object -Unique).Count -ne $stageCount -or $ordered[176].id -cne 'l-v14-herculesa') {
+            throw "Expected the staged V$stageVersion registry with $stageCount stops and Hercules A at token 176."
         }
         for ($i = 0; $i -lt $ordered.Count; $i++) {
             if ($ordered[$i].index -ne $i -or $ordered[$i].token -cne [string]$i) {
@@ -50,7 +72,17 @@ try {
     } else {
         $stops = @($itinerary.stops)
     }
-    $targets = @($stops) + @($itinerary.development)
+    $jumpExecutable = Join-Path $jumpPackage 'TheReachScreensaver.exe'
+    $stops = @($stops | Sort-Object name, id)
+    $fromStops = @($stops | Where-Object fromSupported)
+    $seen = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+    foreach ($stop in $stops) { [void]$seen.Add($stop.id) }
+    # Use the latest listed preview for a DEV-only destination with multiple aliases.
+    $previews = @($itinerary.development)
+    $devStops = @(for ($i = $previews.Count - 1; $i -ge 0; $i--) {
+        if ($seen.Add($previews[$i].id)) { $previews[$i] }
+    })
+    $targets = $stops + @($devStops | Sort-Object name, id)
     if ($stops.Count -lt 2) { throw 'The production itinerary has fewer than two stops.' }
 } catch {
     if (-not ($ValidateOnly -or $UiSelfTest -or $PSBoundParameters.ContainsKey('StagedToken'))) {
@@ -60,7 +92,7 @@ try {
 }
 
 if ($ValidateOnly) {
-    Write-Output "Loaded $($stops.Count) production stops and $($itinerary.development.Count) development selections. Staged V15 available: $stageReady."
+    Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Selected jump package: $jumpBuild. Package available: $stageReady."
     return
 }
 
@@ -83,22 +115,24 @@ Add-Label 'TO' 72
 Add-Label 'CRUISE DURATION (s)' 122
 Add-Label 'ORDERED QUEUE' 164
 
+function Get-DestinationDisplayName($stop) {
+    if ($stop.token -match '^\d+$') { return $stop.name }
+    return "$($stop.name) [DEV]"
+}
+
 $fromBox = [System.Windows.Forms.ComboBox]::new()
 $toBox = [System.Windows.Forms.ComboBox]::new()
 foreach ($box in @($fromBox, $toBox)) {
     $box.DropDownStyle = 'DropDownList'
-    $box.DropDownWidth = 650
     $box.DropDownWidth = 600
     $box.SetBounds(178, $(if ($box -eq $fromBox) { 18 } else { 68 }), 360, 29)
-    foreach ($stop in $(if ($box -eq $fromBox) { $stops } else { $targets })) {
-        $suffix = if ($box -eq $fromBox -and -not $stop.fromSupported) { ' (unsupported FROM)' } else { '' }
-        $content = if ($stageReady -and $stop.token -match '^\d+$') { "Staged V15 [$($stop.token)]" } else { $stop.content }
-        [void]$box.Items.Add(('{0}  {1}{2}' -f $content, $stop.name, $suffix))
+    foreach ($stop in $(if ($box -eq $fromBox) { $fromStops } else { $targets })) {
+        [void]$box.Items.Add((Get-DestinationDisplayName $stop))
     }
     $form.Controls.Add($box)
 }
-$fromBox.SelectedIndex = 0
-$toBox.SelectedIndex = 1
+$fromBox.SelectedIndex = [array]::IndexOf([string[]]$fromStops.id, 'earth')
+$toBox.SelectedIndex = [array]::IndexOf([string[]]$targets.id, 'moon')
 
 $duration = [System.Windows.Forms.NumericUpDown]::new()
 $duration.Minimum = 2
@@ -130,7 +164,7 @@ function Add-QueueButton($text, $top, $action) {
 }
 $addQueueButton = Add-QueueButton 'Add' 162 {
     $stop = $targets[$toBox.SelectedIndex]
-    [void]$queue.Add([pscustomobject]@{ Token = $stop.token; Id = $stop.id; Name = "$($stop.content)  $($stop.name)" })
+    [void]$queue.Add([pscustomobject]@{ Token = $stop.token; Id = $stop.id; Name = (Get-DestinationDisplayName $stop) })
     Refresh-Queue
 }
 $removeQueueButton = Add-QueueButton 'Remove' 196 {
@@ -159,7 +193,7 @@ $form.Controls.Add($launchQueue)
 
 $status = [System.Windows.Forms.Label]::new()
 $status.Text = if ($stageReady) {
-    'Numeric jumps use the staged V15 package. V15 isolated DEV starts at Earth and ends at the Moon. Windows uses the selected installation.'
+    "Route destinations use $jumpBuild. DEV destinations use isolated previews. Move the mouse or press a key to exit."
 } else {
     'Production route entries and development previews. Preview tests return to FROM after observation. Fullscreen exits on input.'
 }
@@ -171,16 +205,16 @@ $v15Root = Join-Path $hostRepo 'artifacts\v15-consolidation'
 $v15Executable = Join-Path $v15Root 'host\TheReachScreensaver.exe'
 
 function New-StagedStartInfo($from, [string[]]$tokens, [int]$cruiseSeconds, [bool]$isQueue) {
-    if (!$stageReady -or !(Test-Path -LiteralPath $stageExecutable -PathType Leaf) -or
-        !(Test-Path -LiteralPath (Join-Path $stage 'dist\index.html') -PathType Leaf)) {
-        throw 'Build the staged V15 package before launching its production route.'
+    if (!$stageReady -or !(Test-Path -LiteralPath $jumpExecutable -PathType Leaf) -or
+        !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist\index.html') -PathType Leaf)) {
+        throw "Build the staged V$stageVersion package before launching its production route."
     }
     if (!$from.fromSupported -or !$tokens.Count -or @($tokens | Where-Object { $_ -cnotin $stops.token }).Count) {
         throw 'Select a supported FROM and only staged production tokens.'
     }
-    $start = [Diagnostics.ProcessStartInfo]::new($stageExecutable)
+    $start = [Diagnostics.ProcessStartInfo]::new($jumpExecutable)
     $start.UseShellExecute = $false
-    $start.WorkingDirectory = $stage
+    $start.WorkingDirectory = $jumpPackage
     $mode = if ($isQueue) { 'queue' } else { 'route' }
     $start.Arguments = '--reach-dev-{0} {1} {2} {3} /s' -f $mode, $from.token, ($tokens -join ','), $cruiseSeconds
     foreach ($key in @($start.EnvironmentVariables.Keys)) {
@@ -196,7 +230,7 @@ if ($PSBoundParameters.ContainsKey('StagedToken')) {
     if ($StagedToken -eq 0) { throw 'Choose a destination other than Earth for a jump from Earth.' }
     $start = New-StagedStartInfo ($stops | Where-Object token -CEQ '0') @([string]$StagedToken) 2 $false
     $process = [Diagnostics.Process]::Start($start)
-    if ($null -eq $process) { throw 'Windows did not start staged V15.' }
+    if ($null -eq $process) { throw "Windows did not start $jumpBuild." }
     try { [pscustomobject]@{ ProcessId = $process.Id; Root = $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] } }
     finally { $process.Dispose() }
     return
@@ -228,14 +262,14 @@ function New-V15StartInfo($from, [string[]]$tokens, [int]$cruiseSeconds) {
 
 function Start-DestinationTest($isQueue) {
     if (@(Get-Process -Name TheReachScreensaver -ErrorAction SilentlyContinue |
-        Where-Object { $_.Path -in @($testExecutable, $v15Executable, $stageExecutable) }).Count -gt 0) {
+        Where-Object { $_.Path -in @($testExecutable, $v15Executable, $jumpExecutable) }).Count -gt 0) {
         $status.Text = 'Exit the current test before starting another destination.'
         return
     }
     $launch.Enabled = $false
     $launchQueue.Enabled = $false
     try {
-        $from = $stops[$fromBox.SelectedIndex]
+        $from = $fromStops[$fromBox.SelectedIndex]
         if (-not $from.fromSupported) {
             throw "$($from.name) cannot be a FROM stop. Its photographic landmark has no initial body camera pose."
         }
@@ -264,16 +298,16 @@ function Start-DestinationTest($isQueue) {
             return
         }
 
-        if (!($tokens -notmatch '^\d+$') -and ($stageReady -or $itinerary.version -eq 15)) {
+        if (!($tokens -notmatch '^\d+$') -and ($stageReady -or $itinerary.version -ge 15)) {
             $start = New-StagedStartInfo $from $tokens ([int]$duration.Value) $isQueue
             $process = [Diagnostics.Process]::Start($start)
-            if ($null -eq $process) { throw 'Windows did not start staged V15.' }
-            try { $status.Text = "Launched staged V15 test $($process.Id). Move the mouse or press a key to exit." }
+            if ($null -eq $process) { throw "Windows did not start $jumpBuild." }
+            try { $status.Text = "Launched $jumpBuild test $($process.Id). Move the mouse or press a key to exit." }
             finally { $process.Dispose() }
             return
         }
         if ($from.index -ge 185 -or @($tokens -match '^\d+$' | Where-Object { [int]$_ -ge 185 }).Count) {
-            throw 'Tokens 185-206 require the staged V15 production route. Keep them out of earlier preview queues.'
+            throw 'Tokens 185 and above require the staged production route. Keep them out of earlier preview queues.'
         }
 
         if ($isQueue) {
@@ -349,6 +383,25 @@ if ($UiSelfTest) {
     $form.Opacity = 0
     $form.Show()
     try {
+        if ($fromStops[$fromBox.SelectedIndex].id -cne 'earth' -or $targets[$toBox.SelectedIndex].id -cne 'moon') {
+            throw 'Earth and Moon defaults were lost while sorting.'
+        }
+        if (@($targets.id | Sort-Object -Unique).Count -ne $targets.Count) { throw 'Duplicate TO destinations.' }
+        $expectedFrom = @($stops | Where-Object fromSupported | Sort-Object name, id)
+        if ($fromBox.Items.Count -ne $expectedFrom.Count -or
+            ($fromBox.Items -join '|') -cne ($expectedFrom.name -join '|')) {
+            throw 'FROM contains an unsupported, missing or out-of-order destination.'
+        }
+        Write-Output "PASS $($fromStops.Count) alphabetical supported FROM entries, $($targets.Count) TO entries, Earth and Moon defaults"
+        $expectedTo = @($stops.name) + @($devStops | Sort-Object name, id | ForEach-Object { "$($_.name) [DEV]" })
+        if (($toBox.Items -join '|') -cne ($expectedTo -join '|') -or
+            ($fromBox.Items -join '|') -cne (($fromStops | Sort-Object name, id).name -join '|')) {
+            throw 'Destination labels or alphabetical ordering do not match the route and DEV groups.'
+        }
+        if (@($stops | Where-Object { $_.id -in 'cenastar','galaxy:g17' }).Count -eq 2 -and
+            (($toBox.Items -ceq 'Centaurus A').Count -ne 1 -or ($toBox.Items -ceq 'Centaurus A*').Count -ne 1)) {
+            throw 'Centaurus A and its black hole must appear once each.'
+        }
         $toBox.SelectedIndex = [array]::FindIndex([object[]]$stops, [Predicate[object]]{ param($stop) $stop.token -ceq '5' })
         $addQueueButton.PerformClick()
         $toBox.SelectedIndex = [array]::FindIndex([object[]]$stops, [Predicate[object]]{ param($stop) $stop.token -ceq '4' })
@@ -364,15 +417,15 @@ if ($UiSelfTest) {
         $clearQueueButton.PerformClick()
         if ($stageReady) {
             $earth = $stops | Where-Object token -CEQ '0'
-            foreach ($index in 185..206) {
+            foreach ($index in 185..($stageCount - 1)) {
                 $plan = New-StagedStartInfo $earth @([string]$index) 2 $false
-                if ($plan.FileName -cne $stageExecutable -or $plan.WorkingDirectory -cne $stage -or
+                if ($plan.FileName -cne $jumpExecutable -or $plan.WorkingDirectory -cne $jumpPackage -or
                     $plan.Arguments -cne "--reach-dev-route 0 $index 2 /s" -or
                     $plan.EnvironmentVariables.ContainsKey('REACH_WEB_DIST')) {
-                    throw "Incorrect staged V15 launch for token $index."
+                    throw "Incorrect $jumpBuild launch for token $index."
                 }
             }
-            Write-Output 'PASS staged production launch plans for tokens 185-206'
+            Write-Output "PASS $jumpBuild launch plans for tokens 185-$($stageCount - 1)"
         }
         if ($queue.Count -ne 0 -or $queueBox.Items.Count -ne 0) { throw 'Clear did not empty the queue.' }
         foreach ($target in $stops) {
@@ -383,8 +436,8 @@ if ($UiSelfTest) {
             }
         }
         $clearQueueButton.PerformClick()
-        foreach ($target in $itinerary.development) {
-            $toBox.SelectedIndex = $stops.Count + [array]::IndexOf(@($itinerary.development), $target)
+        foreach ($target in $targets | Where-Object { $_.token -notmatch '^\d+$' }) {
+            $toBox.SelectedIndex = [array]::IndexOf($targets, $target)
             $addQueueButton.PerformClick()
             if ($queue[$queue.Count - 1].Token -ne $target.token) { throw 'Development selection identity mismatch.' }
         }

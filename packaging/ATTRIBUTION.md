@@ -124,3 +124,20 @@ following observational references informed the authored presentations.
 - N6946-BH1. [Optical disappearance](https://academic.oup.com/mnras/article/468/4/4968/3098190), [JWST infrared counterpart](https://www.ipac.caltech.edu/publication/2024ApJ...964..171B), [follow-up pointing](https://www.stsci.edu/jwst-program-info/download/jwst/pdf/12571/).
 - NGC 4214. [MacKenty et al.](https://arxiv.org/abs/astro-ph/0007150), [H-alpha kinematics](https://academic.oup.com/mnras/article/524/4/4907/7221352).
 - NGC 1569. [Hubble observations](https://science.nasa.gov/asset/hubble/starburst-galaxy-ngc-1569/), [Aloisi et al.](https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2008/11/STScI-01EVSRMEPCKD4605ZRKC8TCRBK.pdf).
+
+## V16 production encounters
+
+V16 uses original procedural light, structure, continuum textures and camera
+paths. The [V16 destination audit](../development/REACH-V16-DESTINATION-AUDIT.md)
+records the observational references, source measurements and distance
+conventions for the added encounters. The exterior Milky Way uses the
+[maser spiral-arm map](https://doi.org/10.3847/1538-4357/ab4a11) and
+[Gaia dust constraints](https://doi.org/10.1051/0004-6361/202142846). Its Earth
+locator marks the approximate Solar System position.
+
+The original Sombrero continuum uses
+[Hubble optical morphology](https://science.nasa.gov/asset/hubble/the-majestic-sombrero-galaxy-m104/)
+as its reference. The Einstein Zigzag foreground and AT 2019qiz host are
+original projected continuum reconstructions informed by
+[lens spectroscopy](https://doi.org/10.1051/0004-6361/202452970) and
+[transient photometry](https://doi.org/10.1093/mnras/staa2824), respectively.
