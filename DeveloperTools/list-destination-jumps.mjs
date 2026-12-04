@@ -21,6 +21,7 @@ const bundle = await rolldown({
     load(id) {
       if (id === '\0destination-list') return `
         export { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute } from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
+        export * as director from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
         export { destinationRef } from ${JSON.stringify(resolve(universe, 'src/reach/ReachDestinations.ts').replaceAll('\\', '/'))};
         ${v15Export}`;
       if (id.endsWith('?raw')) return `export default ${JSON.stringify(readFileSync(id.slice(0, -4), 'utf8'))};`;
@@ -32,7 +33,7 @@ await bundle.close();
 const module = { exports: {} };
 new Function('require', 'module', 'exports', output.output[0].code)(
   (id) => id === 'three' ? THREE : { _: (text) => text, fixed: String, fmtNum: String }, module, module.exports);
-const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute, destinationRef, REACH_V15_STOPS = [] } = module.exports;
+const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute, destinationRef, director, REACH_V15_STOPS = [] } = module.exports;
 const indices = new Map(REACH_DESTINATION_JUMP_STOPS.map((stop, index) => [stop.id, index]));
 const stops = REACH_PRODUCTION_ROUTE.stops.map(stop => ({
   index: indices.get(stop.id), id: stop.id, token: String(indices.get(stop.id)), content: `V${REACH_PRODUCTION_ROUTE.version} production`,
@@ -55,4 +56,10 @@ development.push(...REACH_V15_STOPS.map(stop => ({
   id: stop.id, name: stop.label ?? stop.id, content: 'V15 isolated DEV',
   token: `v15:${stop.id}`,
 })));
+// Older Universe checkouts have no scoped stage registry.
+for (const [stage, scoped] of director.REACH_SCOPED_PREVIEW_STOPS ?? []) {
+  if (!stage.startsWith('v17-')) continue;
+  development.push(...scoped.map(stop => ({ id: stop.id, name: stop.label ?? stop.id,
+    content: `V17 stage ${stage.at(-1)} DEV`, token: `${stage}:${stop.id}` })));
+}
 process.stdout.write(JSON.stringify({ version: REACH_PRODUCTION_ROUTE.version, stops, development }));

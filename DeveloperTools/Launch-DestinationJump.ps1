@@ -2,7 +2,7 @@ param(
     [switch]$ValidateOnly,
     [switch]$UiSelfTest,
     [string]$UniverseRepo,
-    [ValidateRange(0, 229)][int]$StagedToken
+    [ValidateRange(0, 249)][int]$StagedToken
 )
 
 $ErrorActionPreference = 'Stop'
@@ -24,13 +24,12 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Could not read the production itinerary from Universe.' }
     } finally { Pop-Location }
     $itinerary = $itineraryJson | ConvertFrom-Json
-    $stageVersion = 16
-    $stage = Join-Path $hostRepo 'artifacts\v16-integration\stage'
-    if (!(Test-Path -LiteralPath (Join-Path $stage 'DESTINATION-JUMPS.json') -PathType Leaf)) {
-        $stageVersion = 15
-        $stage = Join-Path $hostRepo 'artifacts\v15-integration\stage'
+    # Use the newest staged production package. Expected counts are independent of its registry.
+    foreach ($candidate in @(@(17, 250), @(16, 230), @(15, 207))) {
+        $stageVersion, $stageCount = $candidate
+        $stage = Join-Path $hostRepo "artifacts\v$stageVersion-integration\stage"
+        if (Test-Path -LiteralPath (Join-Path $stage 'DESTINATION-JUMPS.json') -PathType Leaf) { break }
     }
-    $stageCount = if ($stageVersion -eq 16) { 230 } else { 207 }
     $stagedRegistry = Join-Path $stage 'DESTINATION-JUMPS.json'
     $jumpPackage = $stage
     $jumpBuild = "staged V$stageVersion"
@@ -260,6 +259,17 @@ function New-V15StartInfo($from, [string[]]$tokens, [int]$cruiseSeconds) {
     return $start
 }
 
+function New-V17PreviewPlan($from, [string[]]$tokens, [int]$cruiseSeconds) {
+    if ($from.id -ne 'earth' -or $from.index -ne 0) { throw 'Select Earth as FROM for V17 stage previews.' }
+    if ($tokens.Count -ne 1 -or $tokens[0] -cnotmatch '^v17-stage[1-4]:[a-zA-Z0-9:-]+$') {
+        throw 'Launch one V17 stage destination at a time.'
+    }
+    [pscustomobject]@{
+        Arguments = "--reach-dev-queue 0 $($tokens[0]),2 $cruiseSeconds /s"
+        Profile = Join-Path $hostRepo ('artifacts\destination-jump\profiles\' + [Guid]::NewGuid().ToString('N'))
+    }
+}
+
 function Start-DestinationTest($isQueue) {
     if (@(Get-Process -Name TheReachScreensaver -ErrorAction SilentlyContinue |
         Where-Object { $_.Path -in @($testExecutable, $v15Executable, $jumpExecutable) }).Count -gt 0) {
@@ -310,7 +320,12 @@ function Start-DestinationTest($isQueue) {
             throw 'Tokens 185 and above require the staged production route. Keep them out of earlier preview queues.'
         }
 
-        if ($isQueue) {
+        $previewProfile = $null
+        if ($tokens -match '^v17-') {
+            $plan = New-V17PreviewPlan $from $tokens ([int]$duration.Value)
+            $routeArgs = $plan.Arguments
+            $previewProfile = $plan.Profile
+        } elseif ($isQueue) {
             if (($tokens -match '^v(9|10|11)-stage').Count -gt 0 -and $previousId -ne $from.id) {
                 $tokens += [string]$from.index
             }
@@ -367,6 +382,7 @@ function Start-DestinationTest($isQueue) {
         $start.WorkingDirectory = $debugDir
         $start.Arguments = $routeArgs
         $start.EnvironmentVariables['REACH_WEB_DIST'] = $devDist
+        if ($previewProfile) { $start.EnvironmentVariables['WEBVIEW2_USER_DATA_FOLDER'] = $previewProfile }
         $process = [Diagnostics.Process]::Start($start)
         if ($null -eq $process) { throw 'Windows did not start the debug screensaver.' }
         $status.Text = "Launched test process $($process.Id). Move the mouse or press a key to exit."
@@ -474,6 +490,20 @@ if ($UiSelfTest) {
             }
             Write-Output "PASS V15 single and ordered launch plans for $($v15Targets.Count) isolated targets"
         }
+        $earth = $stops | Where-Object { $_.id -eq 'earth' }
+        $first = New-V17PreviewPlan $earth @('v17-stage1:l-v17-self-test') 8
+        $second = New-V17PreviewPlan $earth @('v17-stage4:l-v17-self-test') 8
+        if ($first.Arguments -cne '--reach-dev-queue 0 v17-stage1:l-v17-self-test,2 8 /s' -or
+            $first.Profile -eq $second.Profile -or
+            (Split-Path -Parent $first.Profile) -cne (Join-Path $hostRepo 'artifacts\destination-jump\profiles')) {
+            throw 'V17 preview launch plan mismatch.'
+        }
+        foreach ($invalid in @(@('v17-stage5:l-v17-self-test'), @('v17-stage1:l-a', 'v17-stage1:l-b'), @('v17-stage1:l-a', '5'))) {
+            $rejected = $false
+            try { $null = New-V17PreviewPlan $earth $invalid 8 } catch { $rejected = $true }
+            if (!$rejected) { throw "The launcher accepted an invalid V17 preview: $invalid" }
+        }
+        Write-Output 'PASS V17 stage preview launch plans'
         Write-Output 'PASS production and development selections and destination queue UI Add, Remove, Up, Down, Clear'
     } finally { $form.Close() }
     return

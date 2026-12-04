@@ -10,7 +10,7 @@ const THREE = await import(pathToFileURL(resolve(universeRoot, 'node_modules/thr
 
 const entry = `
   export { ReachVoyageDirector, REACH_ITINERARY, REACH_PRODUCTION_ROUTE, REACH_V15_ROUTE, REACH_V13_ROUTE, REACH_V10_ROUTE, REACH_V11_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachDestinationQueueRoute,
-    reachDestinationTestRoute, reachPreviewRoute }
+    reachDestinationTestRoute, reachPreviewRoute, REACH_SCOPED_PREVIEW_STOPS }
     from './src/reach/ReachVoyageDirector.ts';
   export { destinationRef, destinationSystem } from './src/reach/ReachDestinations.ts';
   export { parseReachJourney } from './src/reach/JourneyState.ts';
@@ -64,7 +64,7 @@ new Function('require', 'module', 'exports', output.output[0].code)(
   module, module.exports,
 );
 const { ReachVoyageDirector, REACH_ITINERARY, REACH_PRODUCTION_ROUTE, REACH_V15_ROUTE, REACH_V13_ROUTE, REACH_V10_ROUTE, REACH_V11_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachDestinationQueueRoute,
-  reachDestinationTestRoute, reachPreviewRoute,
+  reachDestinationTestRoute, reachPreviewRoute, REACH_SCOPED_PREVIEW_STOPS,
   destinationRef, destinationSystem, parseReachJourney, CameraController,
   TimeSystem, Universe, StarCatalog, ReachTiming, createAlphaCentauriPreviewSystem,
   ReachPanoramaSync, REACH_STAGE1_LANDMARKS, REACH_STAGE2_LANDMARKS, REACH_STAGE3_LANDMARKS,
@@ -149,6 +149,31 @@ assert.throws(() => reachDestinationQueueRoute(59, ['4']), /source/);
 assert.throws(() => reachDestinationQueueRoute(0, ['bogus']), /destination 1.*unavailable/);
 assert.throws(() => reachDestinationQueueRoute(0, [String(REACH_PRODUCTION_ROUTE.stops.length)]), /destination 1.*unavailable/);
 assert.throws(() => reachDestinationQueueRoute(0, ['0']), /destination 1.*repeats/);
+// Every V16 stage destination keeps its Earth, encounter, Moon preview.
+const v16StageIds = { 1: REACH_V16_LANDMARKS, 2: REACH_V16_STAGE2_LANDMARKS,
+  3: REACH_V16_STAGE3_LANDMARKS, 4: REACH_V16_STAGE4_LANDMARKS };
+let scopedPreviews = 0;
+for (const [stage, definitions] of Object.entries(v16StageIds)) for (const { id } of definitions) {
+  const token = `v16-stage${stage}:${id}`;
+  const preview = reachDestinationQueueRoute(0, [token, '2']);
+  assert.equal(preview.id, `preview:${token}`);
+  assert.equal(preview.roundTrip && preview.repeat, true);
+  assert.deepEqual(preview.stops.map(stop => stop.id), ['earth', id, 'moon']);
+  for (const invalid of [[token], [token, '3'], [token, '2', '2']])
+    assert.throws(() => reachDestinationQueueRoute(0, invalid), /scoped V16/);
+  assert.throws(() => reachDestinationQueueRoute(2, [token, '2']), /scoped V16/);
+  scopedPreviews++;
+}
+// V17 stages are recognised, but no V17 destination exists yet.
+assert.equal(REACH_PRODUCTION_ROUTE.version, 16);
+for (const stage of [1, 2, 3, 4]) {
+  assert.deepEqual(REACH_SCOPED_PREVIEW_STOPS.get(`v17-stage${stage}`), []);
+  for (const id of ['l-v17-unknown', 'l-v16-3c236', 'moon'])
+    assert.throws(() => reachDestinationQueueRoute(0, [`v17-stage${stage}:${id}`, '2']), /scoped V17/);
+}
+for (const token of ['v17-stage5:moon', 'v17:moon', 'v18-stage1:moon', 'v16-stage1'])
+  assert.throws(() => reachDestinationQueueRoute(0, [token, '2']), /unavailable|scoped V16/);
+console.log('PASS', scopedPreviews, 'V16 stage previews and empty V17 stages');
 assert.ok(REACH_ITINERARY.some((stop) => stop.id === 'sgra'));
 
 function runQueue(tokens, cruiseSeconds) {

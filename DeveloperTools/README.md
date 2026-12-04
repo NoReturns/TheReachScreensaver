@@ -17,8 +17,8 @@ route destinations alphabetically. TO lists route destinations alphabetically,
 followed by any DEV-only destinations, also alphabetically. Each destination
 appears once per list. Centaurus A and Centaurus A* have separate jump tokens.
 
-The launcher uses the manifest-checked staged V16 registry when present, then
-falls back to staged V15. Once the installed manifest matches the selected
+The launcher uses the newest manifest-checked staged registry present: V17 (250
+stops), V16 (230) or V15 (207). Once the installed manifest matches the selected
 candidate, the picker uses the installed EXE and registry. Each jump uses a
 fresh profile under the candidate's `jump-sessions` directory. Ordinary
 playback uses the installation selected in Windows.
@@ -31,6 +31,12 @@ and then the Moon. **Start journey** accepts an ordered queue of V15 stops and
 also ends at the Moon. V15 uses the existing executable and offline bundle in
 `artifacts/v15-consolidation/host` with a fresh isolated WebView2 profile.
 Keep the isolated DEV entries in a separate queue from the production and earlier preview entries.
+
+V17 stage previews use tokens such as `v17-stage1:<destination id>`. They appear in
+TO once the destination is listed in Universe's `REACH_SCOPED_PREVIEW_STOPS`; that
+registry is empty for V17. Select Earth as FROM and launch one at a time. Each launch
+builds the current checkouts, uses a new profile under
+`artifacts/destination-jump/profiles`, and plays Earth, the encounter and the Moon.
 
 Earlier development single trips use the existing developer queue with the selected
 encounter followed by FROM. Mixed queues also append FROM when needed.
@@ -85,6 +91,32 @@ and look up the encounter by name in TO. The Vite development URL
 `?reach=1&reachPreview=v11-stage3` runs the ten Stage 3 encounters from Earth
 to M87* and back. Stage 1 and Stage 2 still have their own review routes and
 choices. All three Stage 3 groups share the same preview and queue prefix.
+
+## Production replay, native checks and package manifest
+
+Universe's `scripts/test-reach-production-cycle.mjs` replays one complete production
+round trip and compares it with the independently recorded counts and checksums in
+`scripts/reach-production-release.json`. Update that file from the approved route
+when a release changes it, and list new landmark modules in the script. `--out`
+writes `cycle-result.json` and `checkpoints.json`; `--baseline` compares with an
+earlier `cycle-result.json`. The replay takes about seven minutes.
+
+`native/test-native.mjs` runs an isolated package fullscreen, checks cadence on each
+listed display, restores a replay checkpoint above the former 1e25 km limit, and
+checks clean shutdown, jumps and stage previews:
+
+```powershell
+node DeveloperTools\native\test-native.mjs --package <package> --work <new folder> --displays 1920x1080,2560x1440,3840x2160 --checkpoints <checkpoints.json> --tag 'outbound|l-v14-herculesa|cruise|0.48' --jumps 87,217,229
+```
+
+The package folder needs the published EXE and `dist`. Profiles are created under
+`--work`, and the harness refuses the installed copy and owner data folders. Input
+ends a run, so leave the mouse and keyboard alone. Ordinary playback still reads the
+owner's display settings and appends to the owner's daily log, because Windows
+resolves that folder independently of the environment.
+
+`python DeveloperTools\release\package-manifest.py <stage>` writes
+`PAYLOAD-SHA256.json`. Add `--check` to compare a package with its manifest.
 
 ## Verification on 2026-11-16
 

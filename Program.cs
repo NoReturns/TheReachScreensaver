@@ -81,8 +81,9 @@ internal static class Program
                 || cruise is < 2 or > 120 || !string.Equals(args[4], "/s", StringComparison.OrdinalIgnoreCase))
                 return 1;
             var queue = args[2].Split(',');
+            // Only the token syntax is checked here; the web bundle decides which preview destinations exist.
             if (queue.Length == 0 || queue.Any(token => token != "sgra"
-                && !System.Text.RegularExpressions.Regex.IsMatch(token, @"^(v9-stage[1-4]|v10-stage[1-3]|v11-stage[1-3]):[a-zA-Z0-9:-]+$")
+                && !System.Text.RegularExpressions.Regex.IsMatch(token, @"^v[1-9][0-9]?(-stage[1-9])?:[a-zA-Z0-9:-]+\z")
                 && (!int.TryParse(token, NumberStyles.None, CultureInfo.InvariantCulture, out var index) || index < 0)))
                 return 1;
             return RunDestinationTest(new ReachDevTest("destination-queue", from, null, cruise, args[2]));

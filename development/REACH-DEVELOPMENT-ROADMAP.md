@@ -43,6 +43,23 @@ check the defining geometry, scale and behavior. Each review must verify:
 Performance and deterministic playback are separate acceptance checks.
 They do not substitute for visual integrity.
 
+## V17 in development
+
+V17 completes the initial 250-destination milestone with 20 new destinations,
+498 directed legs and Hercules A as the permanent turnaround. It is planned as
+four stages of five, with owner acceptance between stages. V16 remains the
+installed production version.
+
+The accepted foundation ties the saved-distance limit to counted round trips
+and route length, moves the production replay, native harness and package
+manifest tools into version control, and prepares empty V17 preview stages.
+Installed V16 keeps the former 1e25 km limit, reached after about 16.7 days of
+cumulative playback. The correction ships with V17. Distance conventions,
+checkpoint coordinate limits, stage registry restructuring, Magellanic Stream
+visuals and historical gallery remediation are deferred. The paired Universe
+commit is `98af9e6867244a8721dff1bb9bb42cc27d27b69d`.
+[Foundation results](REACH-V17-FOUNDATION-RESULTS.md).
+
 ## Version history
 
 ### V16 curated encounters, visual integrity and native closeout
