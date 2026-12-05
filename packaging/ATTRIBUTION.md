@@ -141,3 +141,34 @@ as its reference. The Einstein Zigzag foreground and AT 2019qiz host are
 original projected continuum reconstructions informed by
 [lens spectroscopy](https://doi.org/10.1051/0004-6361/202452970) and
 [transient photometry](https://doi.org/10.1093/mnras/staa2824), respectively.
+
+## V17 production encounters
+
+V17 adds 20 encounters built from original procedural geometry, shaders, light
+and camera paths. No published image, texture, shape model or code is bundled.
+Published figures were used for measurement only. The Arrokoth and Comet 67P
+meshes are original fits to published sizes and pole tables. The Radcliffe Wave
+places its clouds at the published CC0 positions. The
+[V17 destination audit](../development/REACH-V17-DESTINATION-AUDIT.md) records
+the evidence and distance conventions.
+
+- Barnard 68. [arXiv:1208.4512](https://arxiv.org/abs/1208.4512), [arXiv:0809.1457](https://arxiv.org/abs/0809.1457).
+- LL Pegasi. [arXiv:1704.00449](https://arxiv.org/abs/1704.00449).
+- WR 140. [arXiv:2210.06452](https://arxiv.org/abs/2210.06452), [arXiv:2101.10563](https://arxiv.org/abs/2101.10563).
+- Pa 30. [arXiv:2410.10940](https://arxiv.org/abs/2410.10940), [arXiv:2301.04809](https://arxiv.org/abs/2301.04809).
+- Radio Arc. [arXiv:1909.08268](https://arxiv.org/abs/1909.08268), [arXiv:2201.10552](https://arxiv.org/abs/2201.10552).
+- Luhman 16. [arXiv:1401.8145](https://arxiv.org/abs/1401.8145), [arXiv:2408.09606](https://arxiv.org/abs/2408.09606).
+- HR 8799. [arXiv:2009.07006](https://arxiv.org/abs/2009.07006), [arXiv:2104.02088](https://arxiv.org/abs/2104.02088).
+- WASP-121 b. [arXiv:2510.09809](https://arxiv.org/abs/2510.09809).
+- PDS 70. [arXiv:2108.07123](https://arxiv.org/abs/2108.07123), [arXiv:1902.07639](https://arxiv.org/abs/1902.07639).
+- GW Orionis. [arXiv:2004.01204](https://arxiv.org/abs/2004.01204), [arXiv:2004.03135](https://arxiv.org/abs/2004.03135).
+- Arrokoth. [Porter et al. 2026](https://arxiv.org/abs/2605.30069), [Spencer et al. 2020](https://arxiv.org/abs/2004.00727).
+- Comet 67P. [arXiv:1505.07021](https://arxiv.org/abs/1505.07021), [arXiv:1609.09774](https://arxiv.org/abs/1609.09774).
+- HH 211. [arXiv:0708.1365](https://arxiv.org/abs/0708.1365), [arXiv:1511.07973](https://arxiv.org/abs/1511.07973).
+- Epsilon Aurigae. [Kloppenborg et al. 2015](https://arxiv.org/abs/1508.01909).
+- Radcliffe Wave. [arXiv:2001.08748](https://arxiv.org/abs/2001.08748), [arXiv:2402.12596](https://arxiv.org/abs/2402.12596); CC0 cloud positions [doi:10.7910/DVN/07L7YZ](https://doi.org/10.7910/DVN/07L7YZ), [doi:10.7910/DVN/K16GQX](https://doi.org/10.7910/DVN/K16GQX).
+- 3C 75. [astro-ph/0603272](https://arxiv.org/abs/astro-ph/0603272), [arXiv:1612.02341](https://arxiv.org/abs/1612.02341).
+- SDSS J1531+3414. [arXiv:1407.2251](https://arxiv.org/abs/1407.2251), [arXiv:2312.06762](https://arxiv.org/abs/2312.06762).
+- Africa Nebula and Circinus X-1. [arXiv:2507.22998](https://arxiv.org/abs/2507.22998), [arXiv:2509.08951](https://arxiv.org/abs/2509.08951).
+- Slug Nebula. [arXiv:1401.4469](https://arxiv.org/abs/1401.4469), [arXiv:1811.11783](https://arxiv.org/abs/1811.11783).
+- Orbits of Arrokoth and 67P. JPL Horizons osculating elements, epoch 2026-12-04.

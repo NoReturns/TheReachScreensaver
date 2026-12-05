@@ -13,7 +13,7 @@ import { measureCadence, nativeRun } from './native-harness.mjs';
 
 const { values } = parseArgs({ options: { package: { type: 'string' }, work: { type: 'string' },
   displays: { type: 'string' }, port: { type: 'string', default: '9254' }, seconds: { type: 'string', default: '20' },
-  'journey-key': { type: 'string', default: 'the-reach:journey:v16' }, checkpoints: { type: 'string' },
+  'journey-key': { type: 'string', default: 'the-reach:journey:v17' }, checkpoints: { type: 'string' },
   tag: { type: 'string' }, jumps: { type: 'string' }, 'preview-package': { type: 'string' }, previews: { type: 'string' } } });
 assert.ok(values.package && values.work && values.displays, '--package, --work and --displays are required');
 const workRoot = resolve(values.work);

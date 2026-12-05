@@ -9,7 +9,7 @@ const { rolldown } = await import(pathToFileURL(resolve(universeRoot, 'node_modu
 const THREE = await import(pathToFileURL(resolve(universeRoot, 'node_modules/three/build/three.module.js')));
 
 const entry = `
-  export { ReachVoyageDirector, REACH_ITINERARY, REACH_PRODUCTION_ROUTE, REACH_V15_ROUTE, REACH_V13_ROUTE, REACH_V10_ROUTE, REACH_V11_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachDestinationQueueRoute,
+  export { ReachVoyageDirector, REACH_ITINERARY, REACH_PRODUCTION_ROUTE, REACH_V16_ROUTE, REACH_V15_ROUTE, REACH_V13_ROUTE, REACH_V10_ROUTE, REACH_V11_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachDestinationQueueRoute,
     reachDestinationTestRoute, reachPreviewRoute, REACH_SCOPED_PREVIEW_STOPS }
     from './src/reach/ReachVoyageDirector.ts';
   export { destinationRef, destinationSystem } from './src/reach/ReachDestinations.ts';
@@ -25,6 +25,7 @@ const entry = `
   export { REACH_V16_STAGE2_LANDMARKS } from './src/reach/ReachV16Stage2.ts';
   export { REACH_V16_STAGE3_LANDMARKS } from './src/reach/ReachV16Stage3.ts';
   export { REACH_V16_STAGE4_LANDMARKS } from './src/reach/ReachV16Stage4.ts';
+  export { REACH_V17_LANDMARKS } from './src/reach/ReachV17.ts';
   export { ReachPanoramaSync } from './src/reach/ReachPanorama.ts';
   export { REACH_STAGE1_LANDMARKS } from './src/reach/ReachStage1.ts';
   export { REACH_STAGE2_LANDMARKS } from './src/reach/ReachStage2.ts';
@@ -63,7 +64,7 @@ new Function('require', 'module', 'exports', output.output[0].code)(
   (id) => id === 'three' ? THREE : { _: (text) => text, fixed: String, fmtNum: String, localeTag: () => 'en' },
   module, module.exports,
 );
-const { ReachVoyageDirector, REACH_ITINERARY, REACH_PRODUCTION_ROUTE, REACH_V15_ROUTE, REACH_V13_ROUTE, REACH_V10_ROUTE, REACH_V11_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachDestinationQueueRoute,
+const { ReachVoyageDirector, REACH_ITINERARY, REACH_PRODUCTION_ROUTE, REACH_V16_ROUTE, REACH_V15_ROUTE, REACH_V13_ROUTE, REACH_V10_ROUTE, REACH_V11_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachDestinationQueueRoute,
   reachDestinationTestRoute, reachPreviewRoute, REACH_SCOPED_PREVIEW_STOPS,
   destinationRef, destinationSystem, parseReachJourney, CameraController,
   TimeSystem, Universe, StarCatalog, ReachTiming, createAlphaCentauriPreviewSystem,
@@ -71,12 +72,14 @@ const { ReachVoyageDirector, REACH_ITINERARY, REACH_PRODUCTION_ROUTE, REACH_V15_
   REACH_V12_STAGE1_LANDMARKS, REACH_V12_STAGE2_LANDMARKS, REACH_V12_STAGE3_LANDMARKS,
   REACH_V12_STAGE4_LANDMARKS, REACH_V13_STAGE1_LANDMARKS, REACH_V13_STAGE2_LANDMARKS, REACH_V13_STAGE3_LANDMARKS, REACH_V13_STAGE4_LANDMARKS, REACH_V14_STAGE1_LANDMARKS, REACH_V14_STAGE2_LANDMARKS,
   REACH_V14_STAGE3_LANDMARKS, REACH_V14_STAGE4_LANDMARKS, REACH_V15_LANDMARKS,
-  REACH_V16_LANDMARKS, REACH_V16_STAGE2_LANDMARKS, REACH_V16_STAGE3_LANDMARKS, REACH_V16_STAGE4_LANDMARKS } = module.exports;
+  REACH_V16_LANDMARKS, REACH_V16_STAGE2_LANDMARKS, REACH_V16_STAGE3_LANDMARKS, REACH_V16_STAGE4_LANDMARKS,
+  REACH_V17_LANDMARKS } = module.exports;
 const landmarks = [REACH_STAGE1_LANDMARKS, REACH_STAGE2_LANDMARKS, REACH_STAGE3_LANDMARKS,
   REACH_V12_STAGE1_LANDMARKS, REACH_V12_STAGE2_LANDMARKS, REACH_V12_STAGE3_LANDMARKS,
   REACH_V12_STAGE4_LANDMARKS, REACH_V13_STAGE1_LANDMARKS, REACH_V13_STAGE2_LANDMARKS, REACH_V13_STAGE3_LANDMARKS, REACH_V13_STAGE4_LANDMARKS, REACH_V14_STAGE1_LANDMARKS, REACH_V14_STAGE2_LANDMARKS,
   REACH_V14_STAGE3_LANDMARKS, REACH_V14_STAGE4_LANDMARKS, REACH_V15_LANDMARKS,
-  REACH_V16_LANDMARKS, REACH_V16_STAGE2_LANDMARKS, REACH_V16_STAGE3_LANDMARKS, REACH_V16_STAGE4_LANDMARKS].flat();
+  REACH_V16_LANDMARKS, REACH_V16_STAGE2_LANDMARKS, REACH_V16_STAGE3_LANDMARKS, REACH_V16_STAGE4_LANDMARKS,
+  REACH_V17_LANDMARKS].flat();
 const bin = readFileSync('public/data/stars.bin');
 const names = JSON.parse(readFileSync('public/data/star-names.json', 'utf8'));
 const catalog = new StarCatalog(bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.byteLength), names);
@@ -164,16 +167,26 @@ for (const [stage, definitions] of Object.entries(v16StageIds)) for (const { id 
   assert.throws(() => reachDestinationQueueRoute(2, [token, '2']), /scoped V16/);
   scopedPreviews++;
 }
-// V17 stages are recognised, but no V17 destination exists yet.
-assert.equal(REACH_PRODUCTION_ROUTE.version, 16);
+// V17 stage previews stay scoped to Earth / encounter / Moon after integration.
+assert.equal(REACH_PRODUCTION_ROUTE.version, 17);
+let v17Previews = 0;
 for (const stage of [1, 2, 3, 4]) {
-  assert.deepEqual(REACH_SCOPED_PREVIEW_STOPS.get(`v17-stage${stage}`), []);
+  const stops = REACH_SCOPED_PREVIEW_STOPS.get(`v17-stage${stage}`);
+  assert.equal(stops.length, 5);
+  for (const { id } of stops) {
+    const token = `v17-stage${stage}:${id}`;
+    assert.deepEqual(reachDestinationQueueRoute(0, [token, '2']).stops.map(stop => stop.id), ['earth', id, 'moon']);
+    assert.throws(() => reachDestinationQueueRoute(0, [token]), /scoped V17/);
+    assert.throws(() => reachDestinationQueueRoute(2, [token, '2']), /scoped V17/);
+    v17Previews++;
+  }
   for (const id of ['l-v17-unknown', 'l-v16-3c236', 'moon'])
     assert.throws(() => reachDestinationQueueRoute(0, [`v17-stage${stage}:${id}`, '2']), /scoped V17/);
 }
+assert.equal(v17Previews, 20);
 for (const token of ['v17-stage5:moon', 'v17:moon', 'v18-stage1:moon', 'v16-stage1'])
   assert.throws(() => reachDestinationQueueRoute(0, [token, '2']), /unavailable|scoped V16/);
-console.log('PASS', scopedPreviews, 'V16 stage previews and empty V17 stages');
+console.log('PASS', scopedPreviews, 'V16 and', v17Previews, 'V17 stage previews');
 assert.ok(REACH_ITINERARY.some((stop) => stop.id === 'sgra'));
 
 function runQueue(tokens, cruiseSeconds) {
@@ -295,13 +308,19 @@ assert.throws(() => reachDestinationQueueRoute(0, ['v9-stage2:galaxy:g1', 'v9-st
 assert.equal(reachPreviewRoute('v9'), null);
 
 const production = REACH_DESTINATION_JUMP_STOPS;
-assert.equal(production.length, 230);
+assert.equal(production.length, 250);
 assert.equal(production[176].id, 'l-v14-herculesa');
 const retainedIds = new Set(production.slice(0, 207).map(stop => stop.id));
 assert.deepEqual(REACH_PRODUCTION_ROUTE.stops.filter(stop => retainedIds.has(stop.id)).map(stop => stop.id),
   REACH_V15_ROUTE.stops.map(stop => stop.id));
 assert.equal(REACH_PRODUCTION_ROUTE.stops.at(-1).id, 'l-v14-herculesa');
 assert.equal(production[217].id, 'galaxy:g0');
+const v16Ids = new Set(production.slice(0, 230).map(stop => stop.id));
+assert.deepEqual(REACH_PRODUCTION_ROUTE.stops.filter(stop => v16Ids.has(stop.id)).map(stop => stop.id),
+  REACH_V16_ROUTE.stops.map(stop => stop.id));
+assert.deepEqual(production.slice(230).map(stop => stop.id), ['comet-67p', 'arrokoth', ...['luhman16', 'hr8799', 'gworionis',
+  'barnard68', 'pds70', 'wasp121', 'hh211', 'radcliffe', 'epsaur', 'wr140', 'pa30', 'llpegasi', 'ss433', 'radioarc', 'africa',
+  'threec75', 'slug', 'j1531'].map(id => `l-v17-${id}`)]);
 assert.ok(production.slice(185, 207).every(stop => stop.id.startsWith('l-v15-')));
 assert.deepEqual(new Set(production.slice(0, 164).map(stop => stop.id)), new Set(REACH_V13_ROUTE.stops.map(stop => stop.id)));
 assert.deepEqual(production.slice(0, 119).map(stop => stop.id), REACH_V10_ROUTE.stops.map(stop => stop.id));
@@ -324,4 +343,4 @@ for (const [index, stop] of production.entries()) {
 }
 const horseshoe = production.findIndex(stop => stop.id === 'galaxy:g57');
 run(reachDestinationTestRoute(horseshoe, 0), 2, false);
-console.log('PASS all 230 production indices, 101 V12-V16 direct and return queues, and retained direct trips');
+console.log('PASS all 250 production indices, 121 V12-V17 direct and return queues, and retained direct trips');

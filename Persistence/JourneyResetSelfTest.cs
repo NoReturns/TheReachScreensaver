@@ -10,8 +10,8 @@ internal static class JourneyResetSelfTest
     private const string Host = "reach.example";
     private const string Url = "https://reach.example/index.html?reach=1";
     private const string PopulatedCheckpoint = """
-        {"schema":1,"itinerary":{"id":"solar-system-41","version":16},"destinationId":"mars",
-        "routeIndex":5,"direction":"outbound","cycleItineraryVersion":16,"phase":{"kind":"observe","elapsed":8,"duration":30},
+        {"schema":1,"itinerary":{"id":"solar-system-41","version":17},"destinationId":"mars",
+        "routeIndex":5,"direction":"outbound","cycleItineraryVersion":17,"phase":{"kind":"observe","elapsed":8,"duration":30},
         "simulation":{"jd":2460000,"rate":1},"frame":{"starId":"c0"},
         "odometer":{"completedKm":123456789,"roundTrips":3,"leg":null},
         "camera":{"position":[1000000,2000000,3000000],"orientation":[0,0,0,1],
@@ -155,7 +155,10 @@ internal static class JourneyResetSelfTest
         var v15Marker = Path.Combine(root, "pending-journey-reset-v15.txt");
         var v15Token = Guid.NewGuid().ToString("N");
         File.WriteAllText(v15Marker, v15Token);
-        var marker = Path.Combine(root, "pending-journey-reset-v16.txt");
+        var v16Marker = Path.Combine(root, "pending-journey-reset-v16.txt");
+        var v16Token = Guid.NewGuid().ToString("N");
+        File.WriteAllText(v16Marker, v16Token);
+        var marker = Path.Combine(root, "pending-journey-reset-v17.txt");
         var declined = TheReachScreensaver.Application.ConfigurationDialog.TryScheduleTripReset(
             () => DialogResult.No, () => JourneyReset.Schedule(root, "Local\\ReachResetCancelledFixture"));
         Check(!declined && JourneyReset.PendingToken(root) is null && !File.Exists(marker), "cancelled reset leaves no marker");
@@ -191,8 +194,8 @@ internal static class JourneyResetSelfTest
         var seed = await NewView(form, environment, site);
         await Navigate(seed.CoreWebView2, "https://reach.example/index.html");
         static string PriorCheckpoint(int version) => PopulatedCheckpoint
-            .Replace("\"version\":16", $"\"version\":{version}")
-            .Replace("\"cycleItineraryVersion\":16", $"\"cycleItineraryVersion\":{version}");
+            .Replace("\"version\":17", $"\"version\":{version}")
+            .Replace("\"cycleItineraryVersion\":17", $"\"cycleItineraryVersion\":{version}");
         var v9Checkpoint = PriorCheckpoint(9);
         var v10Checkpoint = PriorCheckpoint(10);
         var v11Checkpoint = PriorCheckpoint(11);
@@ -200,6 +203,7 @@ internal static class JourneyResetSelfTest
         var v13Checkpoint = PriorCheckpoint(13);
         var v14Checkpoint = PriorCheckpoint(14);
         var v15Checkpoint = PriorCheckpoint(15);
+        var v16Checkpoint = PriorCheckpoint(16);
         var setupScript = "localStorage.setItem('the-reach:journey:v9',"
             + JsonSerializer.Serialize(v9Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v10'," + JsonSerializer.Serialize(v10Checkpoint) + "); "
@@ -208,6 +212,7 @@ internal static class JourneyResetSelfTest
             + "localStorage.setItem('the-reach:journey:v13'," + JsonSerializer.Serialize(v13Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v14'," + JsonSerializer.Serialize(v14Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v15'," + JsonSerializer.Serialize(v15Checkpoint) + "); "
+            + "localStorage.setItem('the-reach:journey:v16'," + JsonSerializer.Serialize(v16Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v1','retained V8 fixture history'); localStorage.setItem('" + JourneyReset.CheckpointKey + "', "
             + JsonSerializer.Serialize(PopulatedCheckpoint) + "); "
             + "localStorage.setItem('reach:test:preference', 'keep'); "
@@ -249,7 +254,7 @@ internal static class JourneyResetSelfTest
         var freshCheckpoint = await ReadCheckpoint(resetVoyage.CoreWebView2);
         Check(freshCheckpoint.GetProperty("itinerary").GetProperty("version").GetInt32() == JourneyReset.ItineraryVersion
             && freshCheckpoint.GetProperty("cycleItineraryVersion").GetInt32() == JourneyReset.ItineraryVersion,
-            "reset confirms a fresh V16 itinerary");
+            "reset confirms a fresh V17 itinerary");
         Check(JourneyReset.PendingToken(root) == token, "marker remains until fresh checkpoint confirmation");
         Check(JourneyReset.Complete(token!, root) && JourneyReset.PendingToken(root) is null,
             "marker cleared only after fresh checkpoint");
@@ -279,6 +284,9 @@ internal static class JourneyResetSelfTest
         var retainedV15 = await resetVoyage.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v15')");
         Check(JsonSerializer.Deserialize<string>(retainedV15) == v15Checkpoint, "V15 checkpoint remains byte-identical");
         Check(File.ReadAllText(v15Marker) == v15Token, "V15 reset marker remains unchanged");
+        var retainedV16 = await resetVoyage.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v16')");
+        Check(JsonSerializer.Deserialize<string>(retainedV16) == v16Checkpoint, "V16 checkpoint remains byte-identical");
+        Check(File.ReadAllText(v16Marker) == v16Token, "V16 reset marker remains unchanged");
         RemoveView(form, resetVoyage);
 
         var restarted = await NewView(form, environment, dist);

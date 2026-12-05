@@ -6,19 +6,49 @@ Effective November 28, 2026, Reach develops independently. Use independent astro
 
 ## Current production and owner checks
 
-The owner and Aster accepted the V16 production installation on December 4,
-2026. Production has **230 unique destinations**, **458 directed legs** and
-Hercules A as the permanent turnaround at jump token **176**. The modeled
-midpoint round trip is **3 days, 1 hour, 34 minutes, 20 seconds**. **20 curated
-destinations remain** before the 250-destination milestone.
+**V17 is accepted and installed as the current production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. Production has **250 unique destinations**, **498 directed legs** and Hercules A as the permanent turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.
 
-The installed payload matched **104/104** manifest hashes. Ordinary playback
-measured **29.92-29.99 FPS** across all three physical displays. Escape saved the
-V16 journey and relaunch continued it from its checkpoint. V16 began fresh at
-Earth. The exact V15 checkpoint was archived, and both rollback copies were
-verified. The five-minute idle timeout and the existing resume-security choice
-were preserved. The installation run used direct fullscreen playback.
-[Installation results](REACH-V16-INSTALLATION-RESULTS.md).
+**Installation.** The installation replaced the program folder only after verified backups:
+
+- **Payload.** All 105 installed files match the accepted manifest. The installed EXE and SCR are identical.
+- **V16 checkpoint.** The exact live V16 checkpoint, at sequence 34295, was archived in decoded and raw form.
+- **Rollback.** Both V16 rollback copies, the verified copy and the moved original, were verified. The rollback path was recorded before the folder swap.
+- **Journeys.** All nine historical journeys (V1 and V9 to V16) are preserved byte for byte.
+- **Settings.** The owner settings, the Windows screensaver path, the five-minute timeout, the active state and the resume-security choice are unchanged.
+
+**Playback.**
+
+- V17 began fresh at Earth with zero distance and zero round trips.
+- Ordinary playback rendered **30 FPS** on each of the three displays.
+- Escape closed all three displays, and relaunch resumed the saved V17 journey.
+- Isolated Destination Jumps to tokens 231, 246, 249 and 176 left every journey untouched.
+- Windows started V17 automatically after the five-minute idle timeout, and a key press closed all three displays.
+- The Settings embedded preview ran in its isolated profile and closed with the dialog.
+
+**Outstanding non-blocking owner check.** Inspect the small picture in the Settings embedded preview. Its operation was verified from the process and the log, but the picture itself was not inspected.
+
+The complete 250-destination gallery, `REACH-V17-GALLERY.html`, stays local under the ignored `artifacts/v17-integration/` folder, together with all V17 stage, consolidation, integration and installation evidence.
+
+[Installation results](REACH-V17-INSTALLATION-RESULTS.md) /
+[Installation procedure](REACH-V17-INSTALLATION-PROCEDURE.md) /
+[Promotion results](REACH-V17-PROMOTION-RESULTS.md).
+
+V16 was the previous production version. It was accepted on December 4, 2026, with 230 destinations and 104 payload files. [V16 installation results](REACH-V16-INSTALLATION-RESULTS.md).
+
+## Development fullscreen testing policy
+
+Effective December 5, 2026, after repeated fullscreen tests interrupted the owner's normal computer use:
+
+- Headless rendering and automated validation are the default.
+- Native fullscreen validation needs the owner's explicit authorization for that testing session. Desktop inactivity alone is not authorization.
+- Plan native validation as one consolidated batch wherever practical.
+- Do not automatically retry an interrupted or unsuccessful fullscreen run.
+- Do not launch over games, fullscreen applications or other owner activity.
+- Do not terminate applications or ordinary production screensaver sessions to obtain desktop access.
+- Do not change Windows screensaver settings to make development testing easier.
+- Use targeted regression checks while iterating, and complete regression runs at meaningful acceptance milestones.
+
+This policy governs development tools and agents. It does not change ordinary Windows screensaver activation or production behavior. Both repositories' `AGENTS.md` files carry it.
 
 ## Visual acceptance for destination reviews
 
@@ -43,24 +73,160 @@ check the defining geometry, scale and behavior. Each review must verify:
 Performance and deterministic playback are separate acceptance checks.
 They do not substitute for visual integrity.
 
-## V17 in development
+## V17 status: accepted and installed
 
-V17 completes the initial 250-destination milestone with 20 new destinations,
-498 directed legs and Hercules A as the permanent turnaround. It is planned as
-four stages of five, with owner acceptance between stages. V16 remains the
-installed production version.
+V17 completes the initial **250-destination milestone**: 250 unique
+destinations, 498 directed legs, and Hercules A as the permanent turnaround at
+jump token 176, immediately after Hoag's Object. Its checkpoint key is
+`the-reach:journey:v17` with itinerary version 17. The modeled midpoint round
+trip is **3 days, 8 hours, 34 minutes, 44 seconds**, about 7 hours longer than
+V16.
 
-The accepted foundation ties the saved-distance limit to counted round trips
-and route length, moves the production replay, native harness and package
-manifest tools into version control, and prepares empty V17 preview stages.
-Installed V16 keeps the former 1e25 km limit, reached after about 16.7 days of
-cumulative playback. The correction ships with V17. Distance conventions,
-checkpoint coordinate limits, stage registry restructuring, Magellanic Stream
-visuals and historical gallery remediation are deferred. The paired Universe
-commit is `98af9e6867244a8721dff1bb9bb42cc27d27b69d`.
-[Foundation results](REACH-V17-FOUNDATION-RESULTS.md).
+V17 was installed and accepted on December 5, 2026. The details are in the version history below. V17 development is complete.
+
+The accepted V17 implementation was committed locally as Universe
+`17e46162ed85c23447ac59ea3ffe9a57dc7692b2`. The Screensaver commit is recorded in
+the follow-up documentation commit.
 
 ## Version history
+
+### V17 250-destination milestone (accepted and installed)
+
+V17 was built in four stages of five destinations. The owner accepted each
+stage on December 4, 2026. Aster accepted the consolidation, the integration
+and the staged candidate. The candidate was staged on December 5, 2026. Its
+source was promoted and the package installed the same day, and Aster accepted
+the installation.
+[Installation results](REACH-V17-INSTALLATION-RESULTS.md).
+
+**Route and tokens.** Tokens 230-249 add these 20 destinations once each, in
+V17 outbound order. Tokens 0-229 and the relative order of the 230 V16
+destinations are unchanged. No two new stops are adjacent. The route SHA-256 is
+`e55c24836eb2e7638265959c0e03d06ddc210f9185ec3cb611cda0dc322f7e42` and the token
+SHA-256 is `f53333bd8f493fcf8bd46768a006104404a51371e159613f95ea26c6be81f265`.
+
+| Jump token | Destination | Stage |
+| ---: | --- | ---: |
+| 230 | Comet 67P | 3 |
+| 231 | Arrokoth | 3 |
+| 232 | Luhman 16 | 2 |
+| 233 | HR 8799 | 2 |
+| 234 | GW Orionis | 2 |
+| 235 | Barnard 68 | 1 |
+| 236 | PDS 70 | 2 |
+| 237 | WASP-121 b | 2 |
+| 238 | HH 211 | 3 |
+| 239 | Radcliffe Wave | 4 |
+| 240 | Epsilon Aurigae | 3 |
+| 241 | WR 140 | 1 |
+| 242 | Pa 30 / SN 1181 | 1 |
+| 243 | LL Pegasi | 1 |
+| 244 | SS 433 and W50 | 3 |
+| 245 | Galactic Centre Radio Arc | 1 |
+| 246 | Africa Nebula | 4 |
+| 247 | 3C 75 | 4 |
+| 248 | Slug Nebula | 4 |
+| 249 | SDSS J1531+3414 | 4 |
+
+| Accepted stage | Encounters |
+| --- | --- |
+| [Stage 1](REACH-V17-STAGE1-RESULTS.md) | **Barnard 68** dims and reddens the stars behind it and switches between visible and near-infrared light. **LL Pegasi** winds one spiral arm with its two forks. **WR 140** builds seventeen dust shells, with an eighteenth forming during one 7.9-year orbit. **Pa 30** surrounds its surviving star with radial filaments. The **Galactic Centre Radio Arc** shows three strand bundles in false-colour radio, and they vanish in visible light. |
+| [Stage 2](REACH-V17-STAGE2-RESULTS.md) | **Luhman 16** turns two brown dwarfs, one with patchy and one with veiled cloud. **HR 8799** moves four planets through about 230 years, with a derived orbital precession. **WASP-121 b** follows its helium streams from transit to the planet. **PDS 70** crosses the dust ring to the disc around planet c. **GW Orionis** stands its tipped inner ring above the outer rings and casts its shadows. |
+| [Stage 3](REACH-V17-STAGE3-RESULTS.md) | **Arrokoth** and **Comet 67P** are the first authored irregular bodies, and 67P has dust jets. **HH 211** follows a protostellar jet to its dark core. **SS 433 and W50** widen from the precessing corkscrew to the stretched shell. **Epsilon Aurigae** eclipses its star with a dark disc, then reveals the disc from above. |
+| [Stage 4](REACH-V17-STAGE4-RESULTS.md) | The **Radcliffe Wave** turns a straight chain of clouds into a wave by changing viewpoint, with a labelled model of its motion. **3C 75** colours the jets of its two black holes separately. **SDSS J1531+3414** strings 19 young clusters along gas threads. The **Africa Nebula** shows two fronts moving outward through the Circinus X-1 remnant between 2001 and 2025. The **Slug Nebula** travels along a thread of glowing hydrogen toward its quasar. |
+
+**Africa Nebula replaces the Bullseye Galaxy.** The Africa Nebula and
+Circinus X-1 passed scientific screening and visual differentiation from
+SS 433 and W50, and the owner accepted the scene at Stage 4. The Bullseye
+Galaxy, PKS 2014-55 and GD-1 stay in reserve.
+[Destination audit](REACH-V17-DESTINATION-AUDIT.md).
+
+**Foundation corrections and reusable tooling.** The saved-distance limit
+now scales with counted round trips and route length. It replaces the
+former 1e25 km limit, which installed V16 keeps and which is reached after
+about 16.7 days of cumulative playback. The correction ships with V17. The
+production replay, native harness and package manifest tools are in version
+control. Paired Universe foundation commit:
+`98af9e6867244a8721dff1bb9bb42cc27d27b69d`.
+[Foundation results](REACH-V17-FOUNDATION-RESULTS.md).
+
+The integration added reusable local tools under the ignored
+`artifacts/v17-integration/tools`:
+
+- a route and token verifier against the approved plan
+- a production bundle builder
+- native production cases for reset, jumps, playback, restoration and performance, which count rendered frames rather than browser callbacks
+- an idle guard that starts native sessions only when the desktop is free
+- a graceful host close
+- a checkpoint and seek pipeline that captures every destination without real-time playback
+
+**New rendering and animation capabilities.**
+
+- **Single-pass ray-traced scenes.** Worlds, dust and gas are traced together, so dust can hide, dim and shadow what lies behind it without sorting.
+- **Authored irregular bodies.** A short function defines each shape. It becomes one closed, opaque, self-shadowing mesh, built deterministically in a background worker during the cruise and released on departure. The spheroid renderer is unchanged for every other body.
+- **Dust extinction of background stars and glow.** Used for Barnard 68.
+- **Band switching named on the card.** Visible, infrared and radio.
+- **Disc shadowing and warped disc surfaces.**
+- **Orbital motion with precession and light trails.**
+- **Dated observed and between-image timelines.**
+- **Labelled accelerated time and scale joins.**
+- **Expanded information cards.** Every V17 card separates observed, reconstructed and artistic content, and states scale and time where they change.
+
+**Orientation corrections.** HH 211, SS 433 and W50, and Epsilon Aurigae were
+drawn about 8° to 29° from their published position angles. Their
+geometry was authored in the camera's rotated frame. One axis rule
+corrects them, and they now measure within 1.6° of the published angles.
+The other rotated V17 scenes were within 1° before and after, except
+GW Orionis at 2.8°. No older destination was audited.
+[Consolidation results](REACH-V17-CONSOLIDATION-RESULTS.md#sky-orientation).
+
+**Cold restoration improvements.** Before the fix, reopening Reach inside
+Arrokoth or 67P built the shape in the drawing loop and froze every display
+for 2.4 to 4.8 seconds. Reach now waits for the background build: the sky
+keeps moving and the body lights up over 1.2 seconds. A direct build runs as a
+last resort after 20 seconds. In the staged package, all four restoration
+cases restored the saved phase, and the shapes appeared after 2.6 to 4.9
+seconds at 30 FPS.
+
+**Integration results.**
+
+- **Replay.** One full 498-leg replay reconstructed 2,573 checkpoints, 1,876 of them spatial. The minimum, midpoint and maximum round trips are 133,591 s, 290,084 s and 446,577 s, equal to the plan.
+- **Tests.** The typecheck and 25 of 26 focused Universe suites pass. The destination-jump test passes for all 250 tokens. Host display fixtures, checkpoint validation and the WebView2 reset rehearsal pass, and the rehearsal keeps the V16 checkpoint.
+- **Three-display native checks of the staged package.**
+  - Fresh playback rendered 30 FPS.
+  - Graceful exit and resume work.
+  - The Africa Nebula and the Slug Nebula held 30 FPS in both directions.
+  - Isolated staged jumps created no journey key.
+- **Package.** The staged package has 105 files, with manifest SHA-256 `254D92D7C824E0B4E07ACFCFA6D112F83BE4FA1902BC1E2C6EA9EA6DE4F37BD9`.
+
+[Integration results](REACH-V17-INTEGRATION-RESULTS.md).
+
+**Gallery.** The offline gallery has 250 of 250 destinations, captured from
+the staged build without real-time playback:
+[REACH-V17-GALLERY.html](../artifacts/v17-integration/REACH-V17-GALLERY.html).
+The images are in `artifacts/v17-integration/gallery-images/` and the receipts
+in `artifacts/v17-integration/evidence/`. These stay local under the ignored
+artifacts directory, together with the Stage 1-4 and consolidation folders.
+
+**Accepted limitations.**
+
+- After arrival at the Radcliffe Wave, frame rate dips briefly to 28.5-29.7 FPS for about 6 seconds.
+- When Reach restarts late in a 67P departure, it can show only sky while the shape is still loading.
+- The `test-reach-mars-surface` suite fails on a stale source pattern, as it already did in 98af9e6.
+- Performance on weaker GPUs is unmeasured. At 30 FPS the Africa Nebula uses up to about 90% of the RTX 4080 SUPER on three displays.
+- No smoke test was run on a single physical display.
+- The staged native sessions wrote one diagnostic log to the owner's logs folder.
+- The visual limitations recorded at each stage remain. Examples are the artificial-looking Stage 2 surfaces, smooth close-up bodies, and the assumed depth in 3C 75 and the Slug Nebula.
+
+**Deferred maintenance.**
+
+- Remove the unused "miles" fallback distances on the Arrokoth and 67P cards.
+- Localize the Turkish "Denge sıcaklığı" label on Solar System body cards.
+- Study scalable volumetric quality and the GPU and power budget for long unattended playback.
+- Consider irregular shapes for Phobos, Deimos, Vesta and Halley.
+- Carry out the 250-destination visual integrity review.
+- Repair the stale mars-surface test pattern.
+- From the foundation: distance conventions, checkpoint coordinate limits, stage registry restructuring, Magellanic Stream visuals and historical gallery remediation.
 
 ### V16 curated encounters, visual integrity and native closeout
 

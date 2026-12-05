@@ -39,6 +39,19 @@ relevant ones unless broader validation is justified. Inspect Windows or
 browser presentation when appearance is an acceptance criterion. Automated
 checks do not establish owner visual acceptance.
 
+Fullscreen testing policy. Native fullscreen sessions take over the owner's
+computer, so headless rendering and automated validation are the default.
+Native fullscreen validation needs the owner's explicit authorization for that
+testing session. Desktop inactivity alone is not authorization. Plan native
+validation as one consolidated batch wherever practical. Do not automatically
+retry an interrupted or unsuccessful fullscreen run. Do not launch over games,
+fullscreen applications or other owner activity. Do not terminate applications
+or ordinary production screensaver sessions to obtain desktop access. Do not
+change Windows screensaver settings to make testing easier. Use targeted
+regression checks while iterating, and complete regression runs at meaningful
+acceptance milestones. This policy governs development tools and agents; it does
+not change ordinary Windows screensaver activation or production behavior.
+
 Only the human owner may write to a remote. Agents must never run `git push`,
 `git push --tags`, remote merges, `gh release create` or upload, cloud deployment
 commands, or any other remote-write action, even if a later request casually

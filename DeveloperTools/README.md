@@ -47,7 +47,7 @@ landmarks cannot be FROM. Development entries are TO selections only.
 The native parser accepts stage-qualified tokens, and Universe's
 reachDestinationQueueRoute resolves each against reachPreviewRoute's authored
 entries. Sorting the picker preserves each numeric token. Tokens 0 through 128 retain
-their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions. Tokens 185 through 206 select the production V15 additions. Tokens 207 through 229 select the staged V16 additions.
+their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions. Tokens 185 through 206 select the production V15 additions. Tokens 207 through 229 select the V16 additions. Tokens 230 through 249 select the staged V17 additions.
 Use `-StagedToken 206` for a direct two-second test from Earth. Numeric
 staged queues use only production entries. Mixed queues for earlier previews
 accept the retained numeric range 0-184. Use `-UniverseRepo` to supply an
