@@ -85,8 +85,8 @@ V16.
 V17 was installed and accepted on December 5, 2026. The details are in the version history below. V17 development is complete.
 
 The accepted V17 implementation was committed locally as Universe
-`17e46162ed85c23447ac59ea3ffe9a57dc7692b2`. The Screensaver commit is recorded in
-the follow-up documentation commit.
+`17e46162ed85c23447ac59ea3ffe9a57dc7692b2` and Screensaver
+`0c617a215dd0c9f9813a3df5c8f15cdea2ac8c28` on December 5, 2026.
 
 ## Version history
 
