@@ -88,6 +88,29 @@ The accepted V17 implementation was committed locally as Universe
 `17e46162ed85c23447ac59ea3ffe9a57dc7692b2` and Screensaver
 `0c617a215dd0c9f9813a3df5c8f15cdea2ac8c28` on December 5, 2026.
 
+## Audit 01 - astronomical distance and coordinate integrity (accepted)
+
+Audit 01 was accepted on December 7, 2026. It covered all 250 V17
+destinations and 498 directed legs. Independent evidence verified both
+distance and position for 154 destinations and partially verified 96.
+The audit recorded 28 findings, including 6 High-severity findings.
+The V17 replay reproduced a modeled round trip of about 215.245 billion
+light-years under the current coordinate conventions.
+
+Remediation is pending. First approve the cosmology, card distance labels,
+navigation anchors for lenses and extended structures, and the policy for
+retaining saved mileage. Then correct navigation inputs, including the
+Cygnus X-1 distance, displaced sky positions, and sampled minor-body orbits.
+Decouple host-member depths from rendered galaxy geometry and verify
+checkpoint limits under the approved distance model. Recompute all 498 legs
+in the existing order before auditing route efficiency or travel timing.
+Deep-universe expansion also depends on proving checkpoint restoration and
+distance precision at the proposed scales.
+
+[Astronomical integrity audit](REACH-V17-AUDIT-01-ASTRONOMICAL-INTEGRITY.md) /
+[Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
+[Remediation plan](REACH-V17-AUDIT-01-REMEDIATION-PLAN.md).
+
 ## Version history
 
 ### V17 250-destination milestone (accepted and installed)
