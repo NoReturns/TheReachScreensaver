@@ -111,6 +111,54 @@ distance precision at the proposed scales.
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
 [Remediation plan](REACH-V17-AUDIT-01-REMEDIATION-PLAN.md).
 
+## Audit 04 - animation and encounter motion (accepted)
+
+Aster accepted Audit 04 for documentation closeout on December 7, 2026.
+The audit covered all 250 production destinations, including all 49 Solar
+System stops. It recorded 122 camera-led holds, 81 with subject animation,
+29 with timed presentation cues, and 18 static holds. Coverage comes from
+production source and isolated diagnostics. Per-display motion visibility
+still needs visual review.
+
+Outstanding work requires a separate assignment.
+
+- **Technical defects and follow-up.** At the audit epoch, float32 shader
+  clocks quantize simulation time to 56.25-second steps in the shared
+  body shaders and 64-second steps in the belt shader at 1x (M03).
+  The nominal 30 FPS cadence aliases the Crab pulsar's roughly 30 Hz
+  beam sweep (M04). Measure visible severity. Verify the possible
+  accretion shader wrap seam and suspected duplicate-source behavior
+  in production (M11, M13). The measured Radcliffe arrival hitch,
+  Africa's GPU headroom, and cold irregular-mesh attachment remain
+  performance and restoration follow-ups (M07, M10, M12, M15).
+- **Observational timeline policy.** Review the Radcliffe Wave's explicit
+  40-million-year forward projection against the observational
+  reconstruction policy. Review how HR 8799, 3C 75 and WR 140 label
+  extrapolated or repeating local motion. Keep non-Solar navigation
+  anchors fixed and distinguish observed epochs, historical interpolation
+  and illustrative local cycles (M08, I01).
+- **Solar System modernization.** Assess reuse of the Arrokoth and 67P
+  mesh, lighting and shadow path for candidates such as Phobos, Deimos,
+  Vesta and Halley. Verify spin/pole conventions and body-relative
+  framing before selecting any changes. Cloud, plume and spacecraft
+  attitude treatments are candidates for review with the owner and
+  Aster (M02, M05-M07, M18 and I02-I04).
+- **Legacy static encounters.** Review camera-only and parked holds for
+  visual integrity, phase continuity and intentional composition. Preserve
+  accepted static treatments where they serve the subject. The number of
+  animated effects is not an acceptance criterion (M09, M17 and I05-I07).
+- **New Horizons model identity.** The New Horizons entry uses the same
+  Pioneer GLB as Pioneer 10 and 11, marked representative in source.
+  Review whether that stand-in sufficiently distinguishes New Horizons
+  in the encounter and whether an identity-faithful model is warranted.
+  Asset selection and approval are separate from the trajectory and
+  attitude review (M06, I03).
+
+[Animation integrity](REACH-V17-AUDIT-04-ANIMATION-INTEGRITY.md) /
+[Destination inventory](REACH-V17-AUDIT-04-DESTINATION-INVENTORY.md) /
+[Solar System assessment](REACH-V17-AUDIT-04-SOLAR-SYSTEM.md) /
+[Technical opportunity register](REACH-V17-AUDIT-04-IMPROVEMENT-REGISTER.md).
+
 ## Version history
 
 ### V17 250-destination milestone (accepted and installed)
