@@ -111,6 +111,39 @@ distance precision at the proposed scales.
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
 [Remediation plan](REACH-V17-AUDIT-01-REMEDIATION-PLAN.md).
 
+## Audit 03 - voyage timing and pacing (accepted)
+
+Aster accepted Audit 03 for documentation closeout on December 7, 2026.
+It covered all **250 destinations**, including **49 Solar System stops**,
+and **498 directed legs**. The isolated production replay verified a
+**290,084-second** modeled midpoint round trip. Cruise, including approach
+and arrival, accounts for **89.607%** of modeled playback.
+
+Production draws cruise duration from the destination's timing class,
+independent of the modeled astronomical separation. Moving Solar System
+bodies affect the sampled chord and approach geometry. The **401 interstellar
+legs** share a **570-second nominal cruise**, and six directed passages
+between coincident model anchors still run a timed camera approach. Review
+those passages against the corrected anchors and the purpose of each
+reframing. V17 distances and chord-derived speeds remain provisional.
+
+Audit 03 confirmed that the Magellanic Stream's production fade uses a preview clock
+reference (T01). Its visible impact remains unmeasured. Shared findings
+with Audit 04 are recorded once under
+[Shared timing and animation follow-ups](#shared-timing-and-animation-follow-ups).
+
+Complete Audit 01 astronomical remediation and recompute the existing
+498 legs before final route optimization in Audit 02. Use that result
+before selecting final pacing. Review travel and encounter durations
+individually, based on framing, cue legibility and each leg's role in a
+sequence. Preserve treatments that benefit from their current dwell. Carry
+Solar System pacing into the modernization review.
+
+[Timing integrity](REACH-V17-AUDIT-03-TIMING-INTEGRITY.md) /
+[Destination timing inventory](REACH-V17-AUDIT-03-DESTINATION-TIMING-INVENTORY.md) /
+[Directed leg inventory](REACH-V17-AUDIT-03-TRAVEL-LEG-INVENTORY.md) /
+[Pacing review register](REACH-V17-AUDIT-03-PACING-REVIEW-REGISTER.md).
+
 ## Audit 04 - animation and encounter motion (accepted)
 
 Aster accepted Audit 04 for documentation closeout on December 7, 2026.
@@ -120,44 +153,55 @@ System stops. It recorded 122 camera-led holds, 81 with subject animation,
 production source and isolated diagnostics. Per-display motion visibility
 still needs visual review.
 
-Outstanding work requires a separate assignment.
+[Animation integrity](REACH-V17-AUDIT-04-ANIMATION-INTEGRITY.md) /
+[Destination inventory](REACH-V17-AUDIT-04-DESTINATION-INVENTORY.md) /
+[Solar System assessment](REACH-V17-AUDIT-04-SOLAR-SYSTEM.md) /
+[Technical opportunity register](REACH-V17-AUDIT-04-IMPROVEMENT-REGISTER.md).
 
-- **Technical defects and follow-up.** At the audit epoch, float32 shader
-  clocks quantize simulation time to 56.25-second steps in the shared
-  body shaders and 64-second steps in the belt shader at 1x (M03).
-  The nominal 30 FPS cadence aliases the Crab pulsar's roughly 30 Hz
-  beam sweep (M04). Measure visible severity. Verify the possible
-  accretion shader wrap seam and suspected duplicate-source behavior
-  in production (M11, M13). The measured Radcliffe arrival hitch,
-  Africa's GPU headroom, and cold irregular-mesh attachment remain
-  performance and restoration follow-ups (M07, M10, M12, M15).
+### Shared timing and animation follow-ups
+
+These entries consolidate Audit 03 and Audit 04 findings for future review.
+Implementation requires separate authorization.
+
+- **Shared animation clocks.** At the audit epoch, float32 shader clocks
+  quantize simulation time to 56.25-second steps in the shared body shaders
+  and 64-second steps in the belt shader at 1x (Audit 04 M03, Audit 03 T02).
+  The nominal 30 FPS cadence aliases the Crab pulsar's roughly 30 Hz beam
+  sweep (M04, T03). Measure visible severity and verify the possible
+  accretion shader wrap seam and suspected production duplicate-source
+  behavior (M11, M13).
+- **Readiness, visibility and restoration.** Loaded resources, fade gates
+  and render cadence govern how much of an observation is visible. Review
+  cold irregular-mesh attachment, the Radcliffe arrival hitch, Africa's
+  GPU headroom, and first-frame subject visibility on primary and follower
+  displays (M07, M10, M12, M15). Checkpoint validation caps individual
+  phases at 1,000 seconds. Ordinary active phases keep their saved duration,
+  Alpha Centauri validates the exact shot duration, and Sagittarius A*
+  rebuilds from elapsed time and current segment constants. Validate cue
+  alignment, phase joins and restore before changing a timing contract
+  (Audit 03 L01-L03).
 - **Observational timeline policy.** Review the Radcliffe Wave's explicit
   40-million-year forward projection against the observational
   reconstruction policy. Review how HR 8799, 3C 75 and WR 140 label
   extrapolated or repeating local motion. Keep non-Solar navigation
   anchors fixed and distinguish observed epochs, historical interpolation
   and illustrative local cycles (M08, I01).
-- **Solar System modernization.** Assess reuse of the Arrokoth and 67P
-  mesh, lighting and shadow path for candidates such as Phobos, Deimos,
-  Vesta and Halley. Verify spin/pole conventions and body-relative
-  framing before selecting any changes. Cloud, plume and spacecraft
-  attitude treatments are candidates for review with the owner and
-  Aster (M02, M05-M07, M18 and I02-I04).
-- **Legacy static encounters.** Review camera-only and parked holds for
-  visual integrity, phase continuity and intentional composition. Preserve
-  accepted static treatments where they serve the subject. The number of
-  animated effects is not an acceptance criterion (M09, M17 and I05-I07).
-- **New Horizons model identity.** The New Horizons entry uses the same
-  Pioneer GLB as Pioneer 10 and 11, marked representative in source.
-  Review whether that stand-in sufficiently distinguishes New Horizons
-  in the encounter and whether an identity-faithful model is warranted.
-  Asset selection and approval are separate from the trajectory and
-  attitude review (M06, I03).
-
-[Animation integrity](REACH-V17-AUDIT-04-ANIMATION-INTEGRITY.md) /
-[Destination inventory](REACH-V17-AUDIT-04-DESTINATION-INVENTORY.md) /
-[Solar System assessment](REACH-V17-AUDIT-04-SOLAR-SYSTEM.md) /
-[Technical opportunity register](REACH-V17-AUDIT-04-IMPROVEMENT-REGISTER.md).
+- **Solar System modernization and pacing.** Review repeated moon flybys
+  and spacecraft visits alongside body-relative framing, verified spin and
+  pole conventions, and the separate simulation and presentation clocks.
+  Assess reuse of Arrokoth and 67P mesh, lighting and shadow treatments for
+  candidates such as Phobos, Deimos, Vesta and Halley. Cloud, plume and
+  spacecraft attitude treatments remain candidates for owner and Aster
+  review. New Horizons uses a representative Pioneer GLB shared with
+  Pioneer 10 and 11. Review whether it sufficiently distinguishes the
+  encounter. Asset approval remains separate from trajectory and attitude
+  review (Audit 04 M02, M05-M07, M18 and I02-I04, Audit 03 R02).
+- **Individual encounter pacing.** Review camera-only and parked holds
+  for visibility, phase continuity and composition. Preserve intentional
+  stillness where it serves the subject. For staged encounters, review
+  cue boundaries, camera speed and the represented physical span together.
+  Compare both directions and use contiguous playback where sequence
+  rhythm matters (Audit 04 M09, M16, M17 and I05-I07, Audit 03 R01-R04).
 
 ## Audit 05 - deep-universe research and expansion (accepted)
 
