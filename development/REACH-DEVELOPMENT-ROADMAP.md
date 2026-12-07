@@ -159,6 +159,55 @@ Outstanding work requires a separate assignment.
 [Solar System assessment](REACH-V17-AUDIT-04-SOLAR-SYSTEM.md) /
 [Technical opportunity register](REACH-V17-AUDIT-04-IMPROVEMENT-REGISTER.md).
 
+## Audit 05 - deep-universe research and expansion (accepted)
+
+Aster accepted Audit 05 for documentation closeout on December 7, 2026.
+The audit assessed **31 ordinary research candidates**, shortlisted **16**,
+and evaluated **three separate cosmological landmark classes**. The landmark
+classes cover the CMB and surface of last scattering, the observable particle
+horizon, and the transition from galaxy surveys to reconstructed matter
+distribution.
+
+Aster recommends promoting **South Pole Wall**, **Eridanus Supervoid** and
+**MoM-z14** to preview consideration, bringing the proposed preview roster
+to **19**. A future review should evaluate **Laniakea** and the **Great
+Attractor** as dedicated contextual landmarks, with clear definitions and
+checks for overlap with neighboring structures and existing encounters.
+
+The Journey Home feasibility study explores an approximately 20-minute
+return from cosmological scales to Earth. It distinguishes the observed
+CMB and its finite last-scattering region from the observer-dependent
+particle horizon. Hierarchical survey tiles, consistent coordinate frames
+and scale-dependent detail could support both expansion encounters and
+the finale. Continuous transitions across survey, galactic and local
+scales remain to be proven.
+
+- **Scientific and visual review.** Verify the evidence, survey boundaries
+  and reconstruction assumptions for each treatment. Check for visual
+  redundancy against V17 and among the proposed previews. Keep encounters
+  immersive and carry the main explanation through composition, scale and
+  motion. Use concise cards or overlays where they clarify an essential
+  distinction, and avoid excessive diagrams or overlays.
+- **Data and coordinate dependencies.** Verify data provenance, licensing,
+  attribution and offline redistribution rights. Resolve Audit 01's
+  distance conventions, coordinate precision and checkpoint restoration
+  limits before using these scales in production. Apply Audit 04's
+  observational timeline and restore continuity findings to transitions
+  and any local motion.
+- **Performance.** Measure cold and warm entry, frame timing, resource
+  use and seam continuity across three monitors. Existing V17 measurements
+  are a reference. Hierarchical survey rendering and its transitions
+  require separate performance and visual acceptance.
+
+Acceptance covers documentation closeout and a recommendation for preview
+consideration. Production destination additions and finale implementation
+require separate approval.
+
+[Deep-universe research](REACH-V17-AUDIT-05-DEEP-UNIVERSE-RESEARCH.md) /
+[Candidate inventory](REACH-V17-AUDIT-05-CANDIDATE-INVENTORY.md) /
+[Original research shortlist](REACH-V17-AUDIT-05-EXPANSION-SHORTLIST.md) /
+[The Journey Home feasibility](REACH-V17-AUDIT-05-THE-JOURNEY-HOME-FEASIBILITY.md).
+
 ## Version history
 
 ### V17 250-destination milestone (accepted and installed)
