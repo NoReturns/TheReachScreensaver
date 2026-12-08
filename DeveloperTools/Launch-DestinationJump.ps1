@@ -12,7 +12,7 @@ param(
 $ErrorActionPreference = 'Stop'
 if ($AstronomicalPilotHost) {
     if ($ValidateOnly -or $UiSelfTest -or $UniverseRepo -or !$AstronomicalPilotRoot) {
-        throw 'Select the local Stage 3 host and a dedicated profile root for astronomical pilot playback.'
+        throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
     }
     $pilotHost = (Resolve-Path -LiteralPath $AstronomicalPilotHost).Path
     $pilotBuild = Split-Path -Parent $pilotHost
@@ -20,7 +20,7 @@ if ($AstronomicalPilotHost) {
     if ((Split-Path -Leaf $pilotHost) -cne 'TheReachScreensaver.exe' -or
         !(Test-Path -LiteralPath $pilotAssembly -PathType Leaf) -or
         !([Text.Encoding]::Unicode.GetString([IO.File]::ReadAllBytes($pilotAssembly)).Contains('--reach-dev-astronomy'))) {
-        throw 'Select the unpackaged Stage 3 development host produced by dotnet build.'
+        throw 'Select the unpackaged development host produced by dotnet build.'
     }
     if (!(Test-Path -LiteralPath (Join-Path $pilotBuild 'dist/index.html') -PathType Leaf)) {
         throw 'The astronomical development bundle must be beside the host.'
@@ -32,9 +32,7 @@ if ($AstronomicalPilotHost) {
     $launch = @('--reach-dev-astronomy', $(if ($Fullscreen) { '/s' } else { '/w' }))
     $root = [IO.Path]::GetFullPath($AstronomicalPilotRoot)
     if ($PSBoundParameters.ContainsKey('StagedToken')) {
-        if ($StagedToken -notin @(75, 116, 169, 171, 172, 178, 196, 223, 224, 248)) {
-            throw 'The astronomical pilot supports tokens 75, 116, 169, 171, 172, 178, 196, 223, 224 and 248.'
-        }
+        # The isolated web bundle validates whether this token is calibrated for its catalogue version.
         if (Test-Path -LiteralPath (Join-Path $root 'WebView2AstronomicalPilot')) {
             throw 'Use a fresh pilot profile for a destination jump, or omit StagedToken to resume the profile.'
         }

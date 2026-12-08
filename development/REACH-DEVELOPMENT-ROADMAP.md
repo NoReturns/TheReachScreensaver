@@ -144,8 +144,30 @@ for performance comparisons and session controls.
 Local Stages 1-4A checkpoint. The accepted Universe implementation is at
 `f0146811ded2773eadb828eb5d8e052461ebbab4`.
 
-Consider deep redshift anchors and representative fields for Stage 4B,
-then measured stellar or binary distances and galaxy-member depth. Keep
+The Stage 4B development checkpoint uses the later owner guidance revisions
+`85fde52eba1b26a8433d99d7183b4c3e1625671f` in Universe and
+`9afae1c863acd49147594d44a3348723b308c240` in Screensaver. It adds 94 sourced
+non-lens waypoints, including eight provisional choices, and records 14
+unresolved placements. The version 3 isolated journey has 104 catalogue
+anchors and a provisional shadow round trip of 2.911503870078808e24 km at
+JD 2461378. The V17 replay and both identity hashes match their accepted
+receipts. Aster accepted Stage 4B for isolated development, including the
+94 new records under their recorded provisional classifications and the
+30 sampled observation pairs in contact sheets 04, 05, 10 and 12.
+[Stage 4B report](REACH-V17-REMEDIATION-01-STAGE-4B.md).
+
+Stage 4B-R sources all 14 remaining waypoints and retains the eight previous
+provisional classifications. The isolated version 4 journey has 118 anchors,
+including 17 provisional records. The frozen 498-edge shadow round trip is
+2.9125105000415837e24 km, 0.03457% above Stage 4B. The implementation is
+checkpointed locally in both repositories. The Universe checkpoint is
+`e6f5078a24ba818548b4fbbdcead44cecabf26ce`. Owner and Aster review of the
+Stage 4B-R information cards is pending. Production continues on the
+installed V17 payload.
+[Stage 4B-R report](REACH-V17-REMEDIATION-01-STAGE-4B-R.md).
+
+Proposed Stage 4C covers measured stellar or binary distances and source
+reference epochs. Keep galaxy-member depth in its own work package and
 Solar System ephemeris maintenance separate. Recompute the same directed
 itinerary after catalogue acceptance and resolve production history policy
 before any production metric change. Route optimization, timing changes
