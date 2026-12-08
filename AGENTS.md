@@ -11,6 +11,10 @@ upstream project. Do not import upstream code, shaders, assets, catalogue entrie
 designs, or other content. Preserve historical licensing obligations, attribution,
 and repository ancestry. Existing historical references document provenance.
 
+**Permanent design principle**
+
+> The Reach presents an observational reconstruction of the universe as known from Earth. Destinations outside the Solar System retain fixed astronomical navigation anchors and their observed historical appearance. Local encounter animations are permitted, but speculative evolutionary advancement, cosmological drift and distance-dependent aging are prohibited. Scientific navigation geometry must remain independent of artistic presentation.
+
 Keep changes focused and maintainable. Inspect Git status first, preserve
 unrelated work, and make sensible decisions within the requested scope.
 Use existing utilities where they fit; justify a different approach when it
