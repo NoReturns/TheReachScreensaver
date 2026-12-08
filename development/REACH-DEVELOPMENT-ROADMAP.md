@@ -166,12 +166,22 @@ Stage 4B-R information cards is pending. Production continues on the
 installed V17 payload.
 [Stage 4B-R report](REACH-V17-REMEDIATION-01-STAGE-4B-R.md).
 
-Proposed Stage 4C covers measured stellar or binary distances and source
-reference epochs. Keep galaxy-member depth in its own work package and
-Solar System ephemeris maintenance separate. Recompute the same directed
-itinerary after catalogue acceptance and resolve production history policy
-before any production metric change. Route optimization, timing changes
-and deep-universe expansion remain separate work.
+Stage 4C implements stellar and binary calibration in isolated journey version
+5. Of 46 eligible destinations, 27 receive calibrated waypoints, 16 receive
+provisional waypoints and three remain explicitly unresolved. The previous
+118 catalogue anchors and 17 provisional classifications carry forward.
+Aster accepted Stage 4C for continued isolated development. The eight
+Universe files were checkpointed in `790be2413079853ddd474d762224f64bf78af71b`.
+Final owner and Aster review of Stage 4B-R and Stage 4C card presentation
+remains pending. Deferred consolidation covers scene obstruction, historical
+distance copy, duplicate fields and consistent units, precision, terminology
+and uncertainty. [Stage 4C report](REACH-V17-REMEDIATION-01-STAGE-4C.md).
+
+The proposed next astronomical work package covers galaxy-member depth
+and component identification (S03, D04 and D16). Keep extended structures
+and Solar System ephemeris maintenance in their own packages. Resolve
+production history policy before any production metric change. Route
+optimization, timing changes and deep-universe expansion remain separate.
 
 [Astronomical integrity audit](REACH-V17-AUDIT-01-ASTRONOMICAL-INTEGRITY.md) /
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
