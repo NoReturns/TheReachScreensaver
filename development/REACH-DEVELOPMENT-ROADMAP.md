@@ -177,11 +177,19 @@ remains pending. Deferred consolidation covers scene obstruction, historical
 distance copy, duplicate fields and consistent units, precision, terminology
 and uncertainty. [Stage 4C report](REACH-V17-REMEDIATION-01-STAGE-4C.md).
 
-The proposed next astronomical work package covers galaxy-member depth
-and component identification (S03, D04 and D16). Keep extended structures
-and Solar System ephemeris maintenance in their own packages. Resolve
-production history policy before any production metric change. Route
-optimization, timing changes and deep-universe expansion remain separate.
+Stage 4D covers galaxy-member depth and component identification (S03,
+D04 and D16) in isolated journey version 6. Aster provisionally accepted
+the reported results for continued development. The checkpoint review
+verified the four-file delta and evidence covering twelve new sightlines,
+eleven explicit host proxies, Fornax 5's cluster distance, all 161 prior
+anchors and eight deferred extended fields. The catalogue now has 129
+calibrated anchors, 44 provisional anchors and 77 compatibility endpoints.
+The Stage 4B-R, 4C and 4D card limitations carry into the pending review.
+[Stage 4D checkpoint review](REACH-V17-REMEDIATION-01-STAGE-4D.md).
+
+Stage 4E is the isolated extended-structure waypoint work package.
+Solar System ephemerides, production mileage history, route optimization,
+timing changes and deep-universe expansion have separate scopes.
 
 [Astronomical integrity audit](REACH-V17-AUDIT-01-ASTRONOMICAL-INTEGRITY.md) /
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
