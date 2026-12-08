@@ -13,14 +13,17 @@ using TheReachScreensaver.Persistence;
 namespace TheReachScreensaver.Application;
 
 internal sealed record ReachDevTest(string PreviewId, int? FromIndex = null, int? ToIndex = null,
-    int? CruiseSeconds = null, string? Queue = null, string? StagedRoot = null)
+    int? CruiseSeconds = null, string? Queue = null, string? StagedRoot = null,
+    bool AstronomicalPilot = false, bool AstronomicalInbound = false)
 {
-    public string? StagedProfile => StagedRoot is null ? null : Path.Combine(StagedRoot, "WebView2");
+    public string? StagedProfile => StagedRoot is null ? null : Path.Combine(StagedRoot,
+        AstronomicalPilot ? "WebView2AstronomicalPilot" : "WebView2");
 }
 
 internal static class ReachWebApplication
 {
     private const string Host = "reach.example";
+    private const string AstronomicalPilotHost = "reach-astronomy.example";
     private const string AssetHost = "reach-assets.example";
     private const string StartUrl = "https://reach.example/index.html?reach=1";
 
@@ -882,14 +885,18 @@ internal static class ReachWebApplication
                         "else document.addEventListener('DOMContentLoaded', markPanorama, { once: true });");
                     if (_shutdownRequested || IsDisposed) return;
                 }
-                core.SetVirtualHostNameToFolderMapping(Host, _dist, CoreWebView2HostResourceAccessKind.DenyCors);
-                var url = StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
+                core.SetVirtualHostNameToFolderMapping(LocalHost, _dist, CoreWebView2HostResourceAccessKind.DenyCors);
+                var url = (_test?.AstronomicalPilot == true
+                    ? $"https://{AstronomicalPilotHost}/index.html?reach=1&reachAstronomicalPilot=1"
+                        + (_test.ToIndex is int token ? $"&reachAstronomicalToken={token}" : "")
+                        + (_test.AstronomicalInbound ? "&reachAstronomicalDirection=inbound" : "")
+                    : StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
                     + "&reachTestStart=departure"
                     + (_test.StagedRoot is not null ? $"&reachStagedJump={JourneyReset.ItineraryVersion}" : "")
                     + (_test.FromIndex is int from ? "&reachTestFrom=" + from : "")
                     + (_test.ToIndex is int to ? "&reachTestTo=" + to : "")
                     + (_test.CruiseSeconds is int cruise ? "&reachTestCruise=" + cruise : "")
-                    + (_test.Queue is { } queue ? "&reachTestQueue=" + Uri.EscapeDataString(queue) : ""))
+                    + (_test.Queue is { } queue ? "&reachTestQueue=" + Uri.EscapeDataString(queue) : "")))
                     + (_panorama is null ? "" : "&panorama=1");
                 core.Navigate(url);
                 Log.Info($"Navigating to {url} using local dist {_dist}.");
@@ -907,10 +914,12 @@ internal static class ReachWebApplication
             }
         }
 
-        private static bool IsLocalUrl(string value) =>
+        private string LocalHost => _test?.AstronomicalPilot == true ? AstronomicalPilotHost : Host;
+
+        private bool IsLocalUrl(string value) =>
             Uri.TryCreate(value, UriKind.Absolute, out var uri) &&
             uri.Scheme == Uri.UriSchemeHttps &&
-            string.Equals(uri.Host, Host, StringComparison.OrdinalIgnoreCase);
+            string.Equals(uri.Host, LocalHost, StringComparison.OrdinalIgnoreCase);
 
         private async Task ProbeLocalAssets(CoreWebView2 core)
         {

@@ -2,10 +2,56 @@ param(
     [switch]$ValidateOnly,
     [switch]$UiSelfTest,
     [string]$UniverseRepo,
-    [ValidateRange(0, 249)][int]$StagedToken
+    [ValidateRange(0, 249)][int]$StagedToken,
+    [string]$AstronomicalPilotHost,
+    [string]$AstronomicalPilotRoot,
+    [switch]$Inbound,
+    [switch]$Fullscreen
 )
 
 $ErrorActionPreference = 'Stop'
+if ($AstronomicalPilotHost) {
+    if ($ValidateOnly -or $UiSelfTest -or $UniverseRepo -or !$AstronomicalPilotRoot) {
+        throw 'Select the local Stage 3 host and a dedicated profile root for astronomical pilot playback.'
+    }
+    $pilotHost = (Resolve-Path -LiteralPath $AstronomicalPilotHost).Path
+    $pilotBuild = Split-Path -Parent $pilotHost
+    $pilotAssembly = Join-Path $pilotBuild 'TheReachScreensaver.dll'
+    if ((Split-Path -Leaf $pilotHost) -cne 'TheReachScreensaver.exe' -or
+        !(Test-Path -LiteralPath $pilotAssembly -PathType Leaf) -or
+        !([Text.Encoding]::Unicode.GetString([IO.File]::ReadAllBytes($pilotAssembly)).Contains('--reach-dev-astronomy'))) {
+        throw 'Select the unpackaged Stage 3 development host produced by dotnet build.'
+    }
+    if (!(Test-Path -LiteralPath (Join-Path $pilotBuild 'dist/index.html') -PathType Leaf)) {
+        throw 'The astronomical development bundle must be beside the host.'
+    }
+    if ($AstronomicalPilotRoot -notmatch '^(?:[A-Za-z]:[\\/]|\\\\)') {
+        throw 'The astronomical profile root must be an absolute path.'
+    }
+    if ($env:WEBVIEW2_USER_DATA_FOLDER) { throw 'Clear the WebView2 profile override before starting the pilot.' }
+    $launch = @('--reach-dev-astronomy', $(if ($Fullscreen) { '/s' } else { '/w' }))
+    $root = [IO.Path]::GetFullPath($AstronomicalPilotRoot)
+    if ($PSBoundParameters.ContainsKey('StagedToken')) {
+        if ($StagedToken -notin @(75, 116, 169, 171, 172, 178, 196, 223, 224, 248)) {
+            throw 'The astronomical pilot supports tokens 75, 116, 169, 171, 172, 178, 196, 223, 224 and 248.'
+        }
+        if (Test-Path -LiteralPath (Join-Path $root 'WebView2AstronomicalPilot')) {
+            throw 'Use a fresh pilot profile for a destination jump, or omit StagedToken to resume the profile.'
+        }
+        $launch += @([string]$StagedToken, $(if ($Inbound) { 'inbound' } else { 'outbound' }))
+    } elseif ($Inbound) {
+        throw 'Inbound requires a destination token.'
+    }
+    $priorRoot = $env:REACH_STAGED_JUMP_ROOT
+    try {
+        $env:REACH_STAGED_JUMP_ROOT = $root
+        Start-Process -FilePath $pilotHost -ArgumentList $launch -WorkingDirectory $pilotBuild
+    } finally {
+        $env:REACH_STAGED_JUMP_ROOT = $priorRoot
+    }
+    return
+}
+if ($AstronomicalPilotRoot -or $Inbound -or $Fullscreen) { throw 'These options require AstronomicalPilotHost.' }
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 

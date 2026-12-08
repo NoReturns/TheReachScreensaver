@@ -97,15 +97,59 @@ The audit recorded 28 findings, including 6 High-severity findings.
 The V17 replay reproduced a modeled round trip of about 215.245 billion
 light-years under the current coordinate conventions.
 
-Remediation is pending. First approve the cosmology, card distance labels,
-navigation anchors for lenses and extended structures, and the policy for
-retaining saved mileage. Then correct navigation inputs, including the
-Cygnus X-1 distance, displaced sky positions, and sampled minor-body orbits.
-Decouple host-member depths from rendered galaxy geometry and verify
-checkpoint limits under the approved distance model. Recompute all 498 legs
-in the existing order before auditing route efficiency or travel timing.
-Deep-universe expansion also depends on proving checkpoint restoration and
-distance precision at the proposed scales.
+Aster accepted Stage 1's typed distance model, reference cosmology and
+scientific navigation anchors. Its five destination fixtures remain isolated
+from production. S01 remains open for production adoption.
+[Stage 1 implementation report](REACH-V17-REMEDIATION-01-STAGE-1.md).
+
+Stage 2 adds separate scientific, presentation and flight bounds, stable
+origin-relative chords, split cumulative mileage and a distinct development
+checkpoint metric. V17 retains its route, metric and installed payload.
+S04 and S05 remain open for calibrated production adoption. Aster accepted
+Stages 1 and 2 for continued development on December 8, 2026.
+[Stage 2 implementation report](REACH-V17-REMEDIATION-01-STAGE-2.md).
+
+Stage 3 connects Cygnus X-1, the Slug Nebula, AT2022cmc, the Cosmic Horseshoe
+and J0313-1806 to a source-vetted catalogue in an isolated native
+development itinerary. It retains V17's 250 stops, timing and jump tokens.
+The provisional 498-edge comparison gives 2.860426774044717e24 km, with
+20 mixed edges and 478 legacy edges. The installed V17 continues to use
+its existing metric and journey. The V17 replay matched the accepted receipt,
+and the calibrated pilot completed its windowed and three-monitor restore
+checks. Aster accepted those Stage 3 results for the isolated pilot.
+[Stage 3 completion report](REACH-V17-REMEDIATION-01-STAGE-3.md).
+
+On December 8, 2026, Aster accepted Stage 3B and closed the calibrated-only
+Cygnus X-1 cold-arrival finding for the isolated pilot. Acceptance includes
+the matched performance and catalogue timings, the Cygnus distance card and
+its immutability regression, calibrated persistence, automated panorama
+checks, the complete V17 replay and protected-state evidence.
+[Stage 3B performance report](REACH-V17-REMEDIATION-01-STAGE-3B.md).
+
+Stage 4A migrates the five remaining dedicated lens encounters in the
+isolated development catalogue. The Cosmic Horseshoe remains the lens
+control. Ten stops are calibrated, with six fully calibrated directed
+edges, 28 mixed edges and 464 legacy edges. The shadow round trip is
+2.9035349846568484e24 km at the same reference epoch. The isolated
+development key advances to version 2 to separate the two pilot histories.
+On December 8, 2026, Aster accepted Stage 4A for continued isolated
+development, including the six dedicated lens encounters, scientific
+waypoints and cards, 113 paired restorations, automated panorama validation,
+full-duration preparation evidence, and the complete V17 replay.
+Production adoption requires separate authorization. Use the
+[development testing policy](../BUILD_FROM_SOURCE.md#development-testing-policy)
+for performance comparisons and session controls.
+[Stage 4A lens catalogue report](REACH-V17-REMEDIATION-01-STAGE-4A.md).
+
+Local Stages 1-4A checkpoint. The accepted Universe implementation is at
+`f0146811ded2773eadb828eb5d8e052461ebbab4`.
+
+Consider deep redshift anchors and representative fields for Stage 4B,
+then measured stellar or binary distances and galaxy-member depth. Keep
+Solar System ephemeris maintenance separate. Recompute the same directed
+itinerary after catalogue acceptance and resolve production history policy
+before any production metric change. Route optimization, timing changes
+and deep-universe expansion remain separate work.
 
 [Astronomical integrity audit](REACH-V17-AUDIT-01-ASTRONOMICAL-INTEGRITY.md) /
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
@@ -174,7 +218,13 @@ Implementation requires separate authorization.
   and render cadence govern how much of an observation is visible. Review
   cold irregular-mesh attachment, the Radcliffe arrival hitch, Africa's
   GPU headroom, and first-frame subject visibility on primary and follower
-  displays (M07, M10, M12, M15). Checkpoint validation caps individual
+  displays (M07, M10, M12, M15). Stage 3B also measured a shared
+  `BlackHolePass` first-use stall during both ordinary Cygnus approaches.
+  The 240-second cruise pair recorded 200.1 and 211.2 ms submission gaps
+  near cruise second 132. The stall remains open for renderer maintenance.
+  Evaluate extending the existing asynchronous preparation path when that
+  work is authorized. [Stage 3B attribution and traces](REACH-V17-REMEDIATION-01-STAGE-3B.md#attribution).
+  Checkpoint validation caps individual
   phases at 1,000 seconds. Ordinary active phases keep their saved duration,
   Alpha Centauri validates the exact shot duration, and Sagittarius A*
   rebuilds from elapsed time and current segment constants. Validate cue

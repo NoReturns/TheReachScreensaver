@@ -110,6 +110,12 @@ internal static class JourneyResetSelfTest
             "non-Earth checkpoint rejected");
         Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(JourneyReset.ItineraryVersion, completedKm: 1))),
             "nonzero odometer rejected");
+        var freshV17 = Fresh(JourneyReset.ItineraryVersion);
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(freshV17.Insert(1, "\"metric\":\"reach-comoving-chord-v1\","))),
+            "recalibrated metric cannot acknowledge a V17 reset");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(freshV17.Replace("\"completedKm\":",
+            "\"completedDistanceParts\":[0,0,0],\"completedKm\":", StringComparison.Ordinal))),
+            "split recalibrated mileage cannot acknowledge a V17 reset");
         Check(!JourneyReset.IsFreshCheckpoint(Probe(null)), "missing checkpoint rejected");
         Check(!JourneyReset.IsFreshCheckpoint(Probe("invalid")), "invalid checkpoint rejected");
     }
@@ -204,6 +210,14 @@ internal static class JourneyResetSelfTest
         var v14Checkpoint = PriorCheckpoint(14);
         var v15Checkpoint = PriorCheckpoint(15);
         var v16Checkpoint = PriorCheckpoint(16);
+        const string developmentKey = "the-reach:journey:development:stage2:v1:reach-comoving-chord-v1";
+        var developmentPath = Environment.GetEnvironmentVariable("REACH_STAGE2_FIXTURE_CHECKPOINT");
+        var developmentCheckpoint = string.IsNullOrWhiteSpace(developmentPath)
+            ? "retained development fixture" : File.ReadAllText(developmentPath);
+        const string astronomicalKey = "the-reach:journey:development:v17-astronomical-pilot:v1:reach-comoving-chord-v1";
+        var astronomicalPath = Environment.GetEnvironmentVariable("REACH_ASTRONOMICAL_FIXTURE_CHECKPOINT");
+        var astronomicalCheckpoint = string.IsNullOrWhiteSpace(astronomicalPath)
+            ? "retained astronomical pilot fixture" : File.ReadAllText(astronomicalPath);
         var setupScript = "localStorage.setItem('the-reach:journey:v9',"
             + JsonSerializer.Serialize(v9Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v10'," + JsonSerializer.Serialize(v10Checkpoint) + "); "
@@ -215,6 +229,8 @@ internal static class JourneyResetSelfTest
             + "localStorage.setItem('the-reach:journey:v16'," + JsonSerializer.Serialize(v16Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v1','retained V8 fixture history'); localStorage.setItem('" + JourneyReset.CheckpointKey + "', "
             + JsonSerializer.Serialize(PopulatedCheckpoint) + "); "
+            + "localStorage.setItem('" + developmentKey + "'," + JsonSerializer.Serialize(developmentCheckpoint) + "); "
+            + "localStorage.setItem('" + astronomicalKey + "'," + JsonSerializer.Serialize(astronomicalCheckpoint) + "); "
             + "localStorage.setItem('reach:test:preference', 'keep'); "
             + "localStorage.setItem('the-reach:journey:pilot-proxima:v4', 'pilot-keep'); true";
         Check(await seed.CoreWebView2.ExecuteScriptAsync(setupScript) == "true", "populated checkpoint seeded");
@@ -298,6 +314,12 @@ internal static class JourneyResetSelfTest
             && afterRestart.GetProperty("odometer").GetProperty("completedKm").GetDouble() == 0
             && afterRestart.GetProperty("odometer").GetProperty("roundTrips").GetInt32() == 0,
             "fresh voyage persists through restart without stale restoration");
+        var retainedDevelopment = await restarted.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('" + developmentKey + "')");
+        Check(JsonSerializer.Deserialize<string>(retainedDevelopment) == developmentCheckpoint,
+            "development metric checkpoint remains byte-identical after V17 reset and restart");
+        var retainedAstronomical = await restarted.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('" + astronomicalKey + "')");
+        Check(JsonSerializer.Deserialize<string>(retainedAstronomical) == astronomicalCheckpoint,
+            "astronomical pilot checkpoint remains byte-identical after V17 reset and restart");
         RemoveView(form, restarted);
 
         // Optional bounded production encounter review, confined to this temporary profile.
@@ -307,6 +329,7 @@ internal static class JourneyResetSelfTest
             using var smokes = JsonDocument.Parse(File.ReadAllText(smokePath));
             var captures = Environment.GetEnvironmentVariable("REACH_V13_SMOKE_OUTPUT")
                 ?? Path.Combine(root, "captures");
+            var benchmark = Environment.GetEnvironmentVariable("REACH_STAGE2_BENCHMARK") == "1";
             Directory.CreateDirectory(captures);
             foreach (var sample in smokes.RootElement.EnumerateArray())
             {
@@ -324,10 +347,11 @@ internal static class JourneyResetSelfTest
                 await Task.Delay(sample.GetProperty("dwellMs").GetInt32());
                 var actual = await ReadCheckpoint(view.CoreWebView2);
                 var card = await view.CoreWebView2.ExecuteScriptAsync("document.getElementById('info-name')?.textContent");
+                var performance = benchmark ? await MeasureFrameCadence(view.CoreWebView2) : (JsonElement?)null;
                 using (var capture = File.Create(Path.Combine(captures, name + ".png")))
                     await view.CoreWebView2.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png, capture);
                 File.WriteAllText(Path.Combine(captures, name + ".json"), JsonSerializer.Serialize(new
-                    { checkpoint = actual, card, url = view.CoreWebView2.Source }));
+                    { checkpoint = actual, card, url = view.CoreWebView2.Source, performance }));
                 Check(actual.GetProperty("itinerary").GetProperty("version").GetInt32() == JourneyReset.ItineraryVersion,
                     name + " production itinerary, normal-speed dwell and native render");
                 var legacy = await view.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v1')");
@@ -339,6 +363,58 @@ internal static class JourneyResetSelfTest
         Check(settingsHash == Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(settings)))
             && assetHash == Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(asset))),
             "imagery and preferences remain unchanged");
+    }
+
+    private static async Task<JsonElement> MeasureFrameCadence(CoreWebView2 core)
+    {
+        await core.ExecuteScriptAsync("""
+            (() => {
+                const intervals = [];
+                const drawIntervals = [];
+                const prototype = WebGL2RenderingContext.prototype;
+                const methods = ['drawArrays', 'drawElements', 'drawArraysInstanced', 'drawElementsInstanced'];
+                const originals = methods.map(name => prototype[name]);
+                let draws = 0;
+                methods.forEach((name, index) => {
+                    prototype[name] = function (...args) {
+                        draws++;
+                        return originals[index].apply(this, args);
+                    };
+                });
+                let previous;
+                let previousDraw;
+                let lastCount = 0;
+                window.__reachFixtureFrameSample = null;
+                const sample = now => {
+                    if (previous !== undefined) intervals.push(now - previous);
+                    previous = now;
+                    if (draws !== lastCount) {
+                        if (previousDraw !== undefined) drawIntervals.push(now - previousDraw);
+                        previousDraw = now;
+                        lastCount = draws;
+                    }
+                    if (intervals.length < 240) requestAnimationFrame(sample);
+                    else {
+                        methods.forEach((name, index) => { prototype[name] = originals[index]; });
+                        window.__reachFixtureFrameSample = {
+                            intervals, drawIntervals, jsHeapUsedBytes: performance.memory?.usedJSHeapSize ?? null
+                        };
+                    }
+                };
+                requestAnimationFrame(sample);
+            })()
+            """);
+        for (var attempt = 0; attempt < 80; attempt++)
+        {
+            await Task.Delay(250);
+            var raw = await core.ExecuteScriptAsync("window.__reachFixtureFrameSample");
+            if (raw != "null")
+            {
+                using var sample = JsonDocument.Parse(raw);
+                return sample.RootElement.Clone();
+            }
+        }
+        throw new TimeoutException("The WebView2 frame cadence sample did not finish.");
     }
 
     private static async Task<WebView2> NewView(Form form, CoreWebView2Environment environment, string contentRoot)

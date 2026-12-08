@@ -57,6 +57,26 @@ internal static class Program
             return JourneyResetSelfTest.RunCheckpointValidation();
         if (args.Length == 1 && string.Equals(args[0], "--reach-web-display-self-test", StringComparison.OrdinalIgnoreCase))
             return ReachWebApplication.RunDisplayFixtures();
+        if (args.Length > 0 && string.Equals(args[0], "--reach-dev-astronomy", StringComparison.OrdinalIgnoreCase))
+        {
+            var root = Environment.GetEnvironmentVariable("REACH_STAGED_JUMP_ROOT");
+            if (args.Length is not (2 or 4) || args[1] is not ("/w" or "/s")
+                || string.IsNullOrWhiteSpace(root) || !Path.IsPathFullyQualified(root)
+                || !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("WEBVIEW2_USER_DATA_FOLDER")))
+                return 1;
+            int? token = null;
+            if (args.Length == 4)
+            {
+                if (!int.TryParse(args[2], NumberStyles.None, CultureInfo.InvariantCulture, out var target)
+                    || target is < 0 or > 249 || args[3] is not ("outbound" or "inbound"))
+                    return 1;
+                token = target;
+            }
+            var test = new ReachDevTest("astronomical-pilot", ToIndex: token, StagedRoot: root,
+                AstronomicalPilot: true, AstronomicalInbound: token.HasValue && args[3] == "inbound");
+            Log.Initialize(Path.Combine(root, "AstronomicalPilot"));
+            return args[1] == "/s" ? RunScreensaver(test) : ReachWebApplication.Run(fullscreen: false, test: test);
+        }
         if (args.Length > 0 && string.Equals(args[0], "--reach-dev-pluto-sgra", StringComparison.OrdinalIgnoreCase))
         {
             if (args.Length != 2 || !string.Equals(args[1], "/s", StringComparison.OrdinalIgnoreCase))

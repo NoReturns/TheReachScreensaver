@@ -92,7 +92,10 @@ internal static class JourneyReset
             var state = checkpoint.RootElement;
             var itinerary = state.GetProperty("itinerary");
             var odometer = state.GetProperty("odometer");
+            // The installed reset contract is V17 and acknowledges only its original metric.
             return state.GetProperty("schema").GetInt32() == 1
+                && !state.TryGetProperty("metric", out _)
+                && !odometer.TryGetProperty("completedDistanceParts", out _)
                 && itinerary.GetProperty("id").GetString() == "solar-system-41"
                 && itinerary.GetProperty("version").GetInt32() == ItineraryVersion
                 && state.GetProperty("destinationId").GetString() == "earth"

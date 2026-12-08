@@ -8,7 +8,7 @@ This describes a Windows x64 build from the two public repositories:
 The original Universe project is https://github.com/berkcomba/youreyesinspace.
 
 Use the exact revisions selected for a release. The commands below
-assume sibling checkouts at `C:\Storage\Screensaver` and `C:\Storage\Universe`.
+assume sibling checkouts named `Screensaver` and `Universe`.
 Record both commit IDs and any working-tree changes with the release evidence.
 The v1.2.0 release uses host version 1.2.0. Build from the exact approved
 commits in both repositories; the Universe fork's upstream npm package version
@@ -25,8 +25,10 @@ Microsoft Edge WebView2 Evergreen Runtime and WebGL-capable graphics hardware.
 
 ## Build both repositories
 
+Start in the root of the Screensaver checkout.
+
 ```powershell
-Set-Location C:\Storage\Universe
+Set-Location ..\Universe
 npm ci
 $env:BUILD_ID = 'reach-v1.2.0'
 $env:REACH_PACKAGE = '1'
@@ -34,7 +36,7 @@ npm run build
 Remove-Item Env:REACH_PACKAGE
 Remove-Item Env:BUILD_ID
 
-Set-Location C:\Storage\Screensaver
+Set-Location ..\Screensaver
 dotnet restore .\TheReachScreensaver.csproj
 dotnet publish .\TheReachScreensaver.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o .\publish\win-x64
 ```
@@ -82,12 +84,12 @@ RELEASE-METADATA.txt    (release source and build identity)
 PAYLOAD-SHA256.json      (SHA-256 manifest for staged installer validation)
 ```
 
-For example, from PowerShell after both builds (choose a fresh destination):
+For example, from PowerShell in the Screensaver checkout after both builds (choose a fresh destination):
 
 ```powershell
-$hostRepo = 'C:\Storage\Screensaver'
-$webRepo = 'C:\Storage\Universe'
-$packageRoot = 'C:\Storage\Screensaver\artifacts\v1.2.0\TheReachScreensaver-1.2.0-win-x64'
+$hostRepo = (Resolve-Path .).Path
+$webRepo = (Resolve-Path ..\Universe).Path
+$packageRoot = Join-Path $hostRepo 'artifacts\v1.2.0\TheReachScreensaver-1.2.0-win-x64'
 New-Item -ItemType Directory -Path $packageRoot, "$packageRoot\licenses", "$packageRoot\docs" | Out-Null
 Copy-Item "$hostRepo\publish\win-x64\TheReachScreensaver.scr", "$hostRepo\publish\win-x64\TheReachScreensaver.exe", "$hostRepo\publish\win-x64\LICENSE", "$hostRepo\publish\win-x64\PRIVACY.md", "$hostRepo\publish\win-x64\CREDITS.txt" -Destination $packageRoot
 Copy-Item "$hostRepo\README.md", "$hostRepo\BUILD_FROM_SOURCE.md" -Destination $packageRoot
@@ -158,7 +160,9 @@ without `-Apply` for its completeness check. This is a rehearsal only.
 
 ## Run without changing Windows settings
 
-From the assembled folder, launch the `.exe` directly:
+From the assembled folder, launch the `.exe` directly. For development
+testing, run `/s` only with explicit owner authorization for that fullscreen
+session. See the [development testing policy](#development-testing-policy).
 
 ```powershell
 .\TheReachScreensaver.exe /c
@@ -180,3 +184,39 @@ $p.Arguments = '/s'
 Windows Screen Saver Settings provides `/p` preview after selection. The
 manual per-user install and separate selection path remains documented in
 `packaging/INSTALL.md`.
+
+## Development testing policy
+
+Use isolated development profiles and windowed native or automated panorama
+tests by default. Keep these performance scenarios distinct in test reports.
+
+- Immediate destination jumps and direct checkpoint restores exercise cold
+  entry, restoration and continuity.
+- Accelerated development playback exercises correctness, route coverage and
+  phase transitions. Shortened elapsed cruise can leave asynchronous encounter
+  preparation incomplete at arrival.
+- Ordinary continuous playback uses the full production cruise duration and
+  the existing asynchronous preparation mechanism. Use representative
+  full-duration approaches for cold-arrival performance acceptance. Reproduce
+  suspect accelerated hitches in this scenario before attributing them to
+  ordinary playback.
+
+For each measured approach, record whether the encounter participates in
+asynchronous preparation and whether that work finished before first render
+use. Preserve production travel and observation durations.
+
+### Temporary suppression of automatic activation
+
+Windows screensaver settings are owner data. Leave them alone unless the
+owner explicitly authorizes temporary suppression of automatic activation for
+the specific test session. Before suppression, verify that production
+screensaver playback is inactive. If production playback is active, wait or
+defer the test. Never terminate production playback to obtain desktop access.
+
+Record the original activation state, selected screensaver, idle timeout and
+secure-resume setting. Limit the change to automatic activation. Restore its
+original state in a `finally` block or equivalent cleanup path, including on
+failure or interruption. At closeout, verify and record that all four settings
+match preflight. This exception grants no fullscreen testing authorization.
+Physical fullscreen or three-monitor development testing requires its own
+explicit owner authorization for the session.
