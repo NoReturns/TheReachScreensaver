@@ -178,8 +178,8 @@ distance copy, duplicate fields and consistent units, precision, terminology
 and uncertainty. [Stage 4C report](REACH-V17-REMEDIATION-01-STAGE-4C.md).
 
 Stage 4D covers galaxy-member depth and component identification (S03,
-D04 and D16) in isolated journey version 6. Aster provisionally accepted
-the reported results for continued development. The checkpoint review
+D04 and D16) in isolated journey version 6. Aster upgraded the provisional
+acceptance to report-level acceptance on December 9, 2026. The checkpoint review
 verified the four-file delta and evidence covering twelve new sightlines,
 eleven explicit host proxies, Fornax 5's cluster distance, all 161 prior
 anchors and eight deferred extended fields. The catalogue now has 129
@@ -187,9 +187,28 @@ calibrated anchors, 44 provisional anchors and 77 compatibility endpoints.
 The Stage 4B-R, 4C and 4D card limitations carry into the pending review.
 [Stage 4D checkpoint review](REACH-V17-REMEDIATION-01-STAGE-4D.md).
 
-Stage 4E is the isolated extended-structure waypoint work package.
-Solar System ephemerides, production mileage history, route optimization,
-timing changes and deep-universe expansion have separate scopes.
+Stage 4E was accepted for continued development and promoted locally as
+development journey version 7. It preserves all 173 prior catalogue
+anchors and adds 23 representative waypoints. The Crab Nebula and Crab
+Pulsar share a waypoint with exact zero scientific chords in both
+directions. The catalogue has 136 calibrated anchors, 60 provisional
+anchors and 54 compatibility endpoints, including 49 Solar System
+destinations and five deferred non-Solar System destinations. The route
+identity, timing and jump contracts carry forward.
+[Stage 4E checkpoint review](REACH-V17-REMEDIATION-01-STAGE-4E.md).
+
+The information-card consolidation register retains earlier reviews.
+Add NGC 346 card height and scene obstruction, Tarantula's concurrent
+navigation, catalogue and legacy model distances, the Crab Nebula's inherited
+combined classification, NGC 206 and NGC 604 density, and NGC 5253 legibility.
+Choose AU, light-years, pc, kpc or Mpc at an appropriate scale. Label adopted
+waypoint distance, structural extent and nearest boundary distinctly.
+
+Stage 4F is the isolated Solar System ephemeris package (S12, D01, D10 and
+D11). Establish the astronomical time and frame contract and validate
+offline vectors at multiple epochs. Production mileage policy, route
+optimization, timing changes and deep-universe expansion retain separate
+scopes. Full-duration performance acceptance remains deferred to consolidation.
 
 [Astronomical integrity audit](REACH-V17-AUDIT-01-ASTRONOMICAL-INTEGRITY.md) /
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
