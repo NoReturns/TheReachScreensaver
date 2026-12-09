@@ -85,9 +85,11 @@ cannot replace the ordinary-workload acceptance case.
 
 Only the human owner may write to a remote. Agents must never run `git push`,
 `git push --tags`, remote merges, `gh release create` or upload, cloud deployment
-commands, or any other remote-write action, even if a later request casually
-asks to publish. Agents may prepare local commits and checked commands for the
-owner to execute manually. This rule has no implied exceptions.
+commands, or any other remote-write action. This rule has no implied exceptions.
+
+Agents may stage files and create local commits for authorized work in this
+repository. This permission overrides any global manual-only rule for local
+staging and commits. Verify the staged inventory and preserve unrelated changes.
 
 Do not install, change Windows selection, remove backups, or reset owner data
 without explicit authorization. A rehearsal or isolated fixture may proceed
