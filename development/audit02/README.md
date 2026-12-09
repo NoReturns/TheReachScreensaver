@@ -36,3 +36,41 @@ Keep the source ephemerides, combined coefficient pack, local audit inputs,
 generated candidate files and owner-state fingerprints under the existing
 local artifact handling. Only the analysis source and derived D-H
 verification receipt are included in this checkpoint.
+
+## Selected D-H candidate replay and windowed validation
+
+Use the isolated Universe branch `codex/reach-v17-audit02-dh` with the
+accepted local kernel and its existing Node.js dependencies. From
+Screensaver, pass that checkout's full path as `<candidate>`.
+
+For an uninstrumented candidate, set `VITE_REACH_ASTRONOMICAL_PILOT=1`,
+`VITE_REACH_LONG_EPHEMERIS=1` and `VITE_REACH_AUDIT02_DH=1` in the build
+shell. Set `REACH_KERNEL_INPUT` to the accepted local
+`final-rebuilt-kernel` path. Build with Vite's `--outDir` pointing outside
+the checkout's default `dist`. Keep `REACH_PACKAGE` unset. The normal
+astronomical development host entry point remains
+`--reach-dev-astronomy /w` with an absolute, isolated
+`REACH_STAGED_JUMP_ROOT`. The instrumented build below is for the review
+capture only.
+
+```powershell
+node development/audit02/replay-dh.mjs <candidate>
+node development/audit02/replay-dh.mjs <candidate> --control
+node development/audit02/build-visual.mjs <candidate> dh
+node development/audit02/build-visual.mjs <candidate> 4g
+node development/audit02/capture-dh.mjs
+```
+
+The visual build reuses the Stage 4G artifact's development hook and the
+CDP helper under `artifacts/v17-integration/tools`. The capture runner
+launches a copy of the Stage 4G fixture host in `/w`, with a separate
+profile per variant. It records the ordinary workload before each launch.
+It keeps the original renderer cadence and timing for the full-duration
+Hercules A approach and labels accelerated samples separately. Run on the
+ordinary owner desktop. Physical fullscreen and three-monitor validation
+require separate session authorization.
+
+The runner prints the local evidence directory. Pass that directory to
+`make-gallery.py` and `summarize-windowed.py` for review. The raw desktop
+process inventory, coefficient files, profiles and protected-state
+fingerprints stay under ignored artifacts.

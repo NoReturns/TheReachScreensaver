@@ -1,0 +1,192 @@
+{
+  "isolatedUniverseCommit": "77b1a92e6f8d6b84a1b6dd1890acae40fbee5a0f",
+  "itineraryId": "development:v17-audit02-dh",
+  "itineraryVersion": 10,
+  "journeyKey": "the-reach:journey:development:v17-audit02-dh:v10:reach-comoving-chord-v1",
+  "routeSha256": "52576eb9d10697d9278da13126e0a522282e7064c3e28856f157a70292c23cd0",
+  "jumpSha256": "f53333bd8f493fcf8bd46768a006104404a51371e159613f95ea26c6be81f265",
+  "legs": 498,
+  "zeroDirectedLegs": [
+    106,
+    113,
+    138,
+    177,
+    188,
+    311,
+    322,
+    361,
+    386,
+    393
+  ],
+  "arrivals": 498,
+  "restoredPhases": {
+    "observe": 1230,
+    "departure": 773,
+    "cruise": 510,
+    "flyby": 42,
+    "binary": 18
+  },
+  "fixedClockCompletedKm": 2.838910461285725e+24,
+  "completedRoundTrips": 1,
+  "timingSeconds": {
+    "min": {
+      "travel": 109860,
+      "observation": 18877,
+      "departure": 4854,
+      "outbound": 66848,
+      "roundTrip": 133591
+    },
+    "expected": {
+      "travel": 259935,
+      "observation": 25295,
+      "departure": 4854,
+      "outbound": 145162,
+      "roundTrip": 290084
+    },
+    "max": {
+      "travel": 410010,
+      "observation": 31713,
+      "departure": 4854,
+      "outbound": 223476,
+      "roundTrip": 446577
+    }
+  },
+  "providerRefresh": "passed",
+  "preservedKeys": [
+    "the-reach:journey:development:v17-astronomical-pilot:v9:reach-comoving-chord-v1",
+    "the-reach:journey:v17"
+  ],
+  "historicalV17ReceiptMatches": true,
+  "localEvidence": {
+    "candidate": {
+      "file": "replay-dh.json",
+      "sha256": "0db08b3e5d56f6b955d7f88fc03afc93d6972c06fac15092ddaf76e850d88fe1"
+    },
+    "candidateCheckpoints": {
+      "file": "checkpoints-dh.json",
+      "sha256": "e6ce32f603810b087cf07906b6ecedebee286091be89cca278572b419edd865a"
+    },
+    "control": {
+      "file": "replay-4g.json",
+      "sha256": "fd571c98e3603fa81f124a30c5fc86525bb342775ca28df84ebe6bd048810a1f"
+    },
+    "controlCheckpoints": {
+      "file": "checkpoints-4g.json",
+      "sha256": "23f9fce1c500b824d2f41b4724680040b68a2105134aca1379ff9c1d4577611c"
+    },
+    "v17Replay": {
+      "file": "replay-v17/cycle-result.json",
+      "sha256": "e755c35f04ce36827e45903ee8469b8fe4d13c3b26935f53fd76ae86943ad690"
+    },
+    "gallery": {
+      "file": "windowed-1796834048914/gallery.html",
+      "sha256": "d070981105c79eaf2363d1e42b4890a0f2979a8281308af6bfa3ff84cd709c9d"
+    },
+    "windowedControl": {
+      "file": "windowed-1796834048914/4g/windowed-result.json",
+      "sha256": "c05444b262b596d94bcbb32ac562c4044f35dbe72e5842bf18b331ea6c47b6b4"
+    },
+    "windowedCandidate": {
+      "file": "windowed-1796834048914/dh/windowed-result.json",
+      "sha256": "9f07a32da69451b4c530f47bab126820234032dc55cb6a84dc4e0b70188b01c0"
+    },
+    "performance": {
+      "file": "windowed-1796834048914/performance-summary.json",
+      "sha256": "8e823131cebba8308168e0d87084e43e9ab9421b2fc88e11160ff3d90e88d66a"
+    },
+    "startupRepeat": {
+      "file": "windowed-1796834977289/performance-summary.json",
+      "sha256": "d37a273b6a94df58dde8920ff3caf36f3e40bda0e1bb84b7d5c6fe4f40462bd1"
+    },
+    "protectedState": {
+      "file": "protected-state-verification.json",
+      "sha256": "2d7af3006b55f88752eae7cc854fa7391f48cec86c31c917e291b3a14b7990b2"
+    }
+  },
+  "windowed": {
+    "4g": {
+      "stills": 104,
+      "contiguousSequences": 7,
+      "ordinaryCruiseSeconds": 240,
+      "ordinaryCruiseFrames": 7200,
+      "p99FrameGapMs": 35.3,
+      "maximumFrameGapMs": 41.3,
+      "compatibility": {
+        "primaryStoreAndHistory": "passed",
+        "expiredDateReloadPreservesActiveLeg": "passed",
+        "syntheticFollowerCannotWrite": "passed"
+      }
+    },
+    "dh": {
+      "stills": 104,
+      "contiguousSequences": 7,
+      "ordinaryCruiseSeconds": 240,
+      "ordinaryCruiseFrames": 7200,
+      "p99FrameGapMs": 36.1,
+      "maximumFrameGapMs": 41.5,
+      "compatibility": {
+        "primaryStoreAndHistory": "passed",
+        "expiredDateReloadPreservesActiveLeg": "passed",
+        "syntheticFollowerCannotWrite": "passed"
+      }
+    }
+  },
+  "protectedState": {
+    "ownerFilesBefore": 11984,
+    "ownerFilesAfter": 11985,
+    "ownerFileChanges": 42,
+    "removedEntries": 2,
+    "allChangesWithinProductionProfileAndLogs": true,
+    "latestSurvivingChangedFileWriteUtc": "2026-12-09T14:09:24.268026+00:00",
+    "firstIsolatedWindowBaselineUtc": "2026-12-09T16:29:05.242411+00:00",
+    "productionAdvancePredatesIsolatedWindows": true,
+    "unreadableBefore": 0,
+    "unreadableAfter": 0,
+    "windowsSettingsMatch": true,
+    "manifests": [
+      {
+        "version": "v17",
+        "entries": 105,
+        "unchanged": true,
+        "matched": 105
+      },
+      {
+        "version": "v15",
+        "entries": 101,
+        "unchanged": true,
+        "matched": 101
+      },
+      {
+        "version": "v15",
+        "entries": 101,
+        "unchanged": true,
+        "matched": 101
+      },
+      {
+        "version": "v16",
+        "entries": 104,
+        "unchanged": true,
+        "matched": 104
+      },
+      {
+        "version": "v16",
+        "entries": 104,
+        "unchanged": true,
+        "matched": 104
+      }
+    ],
+    "archivedJourneyRecords": {
+      "compared": 10,
+      "matched": 9,
+      "differingVersions": [
+        17
+      ]
+    },
+    "frozenSha256": "ef678e77e918a5365c65615a26ce450547a2273d522df859f5415ab29591fee7",
+    "canonicalUniverseHead": "41475b994bc3d69913306fbcdb0af22f9b92823a",
+    "timingSha256": "9ccea660bed44aeda051b087225b30f0935dd9ffd9c9950a875e0ca28599ea20",
+    "candidateTimingUnchanged": true,
+    "agentFullscreenExecuted": false,
+    "installationExecuted": false
+  }
+}
