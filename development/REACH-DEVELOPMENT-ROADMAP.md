@@ -204,11 +204,24 @@ combined classification, NGC 206 and NGC 604 density, and NGC 5253 legibility.
 Choose AU, light-years, pc, kpc or Mpc at an appropriate scale. Label adopted
 waypoint distance, structural extent and nearest boundary distinctly.
 
-Stage 4F is the isolated Solar System ephemeris package (S12, D01, D10 and
-D11). Establish the astronomical time and frame contract and validate
-offline vectors at multiple epochs. Production mileage policy, route
-optimization, timing changes and deep-universe expansion retain separate
-scopes. Full-duration performance acceptance remains deferred to consolidation.
+Stage 4F was accepted for continued development and locally checkpointed as isolated journey version 8
+(S12, D01, D10 and D11). It validates 48 offline Solar System
+providers and preserves the 196 accepted non-Solar System anchors.
+The full catalogue has 175 calibrated, 69 provisional and six compatibility
+destinations. Parker retains a provisional legacy waypoint under the
+compatibility policy after the dated reference yielded a false Sun
+coincidence. The 498-edge frozen shadow and live wall-epoch playback use
+the same route and retain the existing timing and jump contracts.
+[Stage 4F completion report](REACH-V17-REMEDIATION-01-STAGE-4F.md).
+
+Stage 4G consolidation should resolve a dated Parker source and define
+offline update and expiration policy, especially for TLE and mission
+predictions. Review the current-date science clock, production mileage,
+the remaining five non-Solar System cases, full-duration performance
+and the earlier information-card consolidation register. Add the sampled
+Stage 4F range precision and denser generic Solar body cards to that
+register. Production mileage adoption, route optimization, timing changes
+and deep-universe expansion retain their separate scopes.
 
 [Astronomical integrity audit](REACH-V17-AUDIT-01-ASTRONOMICAL-INTEGRITY.md) /
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
