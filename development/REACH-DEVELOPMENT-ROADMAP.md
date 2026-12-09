@@ -256,7 +256,7 @@ authoritative science state from the primary. Preserve the ordinary
 desktop workload, and obtain separate authorization for physical
 three-monitor acceptance.
 
-## Audit 03 - voyage timing and pacing
+## Audit 03 - voyage timing and pacing (investigation closed)
 
 Aster accepted Audit 03 for documentation closeout on December 7, 2026.
 It covered all **250 destinations**, including **49 Solar System stops**,
@@ -288,11 +288,24 @@ continuity, restored phase duration, and primary/follower behavior.
 [D-H pacing analysis](REACH-V17-AUDIT-03-DH-PACING-ANALYSIS.md) /
 [Compatibility and preparation](REACH-V17-AUDIT-03-DH-COMPATIBILITY.md).
 
-Aster accepted the D-H development closeout and the pacing analysis at
-report-review level on December 9, 2026, and prefers C for experimental
-use. Final timing selection remains open. Audit 03 now adds an isolated
-D timing option and measures it against A and C without promoting it.
-[Pacing refinement and isolated review](REACH-V17-AUDIT-03-PACING-REFINEMENT.md).
+Aster accepted the D-H development closeout, Audit 03 investigation,
+playback report and evidence receipt at report-review level. The owner
+stopped the extended windowed batch during Saturn. Close Audit 03 at
+investigation level and retain Profiles A-D, their evidence and the
+documented coverage limits. Final timing selection remains open.
+[Pacing refinement](REACH-V17-AUDIT-03-PACING-REFINEMENT.md) /
+[Playback report](REACH-V17-AUDIT-03-PLAYBACK-EVIDENCE.md) /
+[Evidence receipt](audit03/pacing-refinement-receipt.json).
+
+The [timing architecture proposal](REACH-V17-AUDIT-03-TIMING-ARCHITECTURE.md)
+models all 498 D-H legs with independent, configurable screensaver and
+game profiles, stable authored clocks and a versioned restore contract.
+Review the example profiles and model with the owner and Aster. A later
+implementation gate needs isolated legacy and long-clock restore fixtures
+in Universe and host reset acknowledgment coverage before any adoption.
+The Audit 04 items below carry forward, including first-use lensing,
+subject readiness and legibility, shared clocks and authored joins.
+The stopped playback matrix stays closed.
 
 [Timing integrity](REACH-V17-AUDIT-03-TIMING-INTEGRITY.md) /
 [Destination timing inventory](REACH-V17-AUDIT-03-DESTINATION-TIMING-INVENTORY.md) /
@@ -341,6 +354,12 @@ Implementation requires separate authorization.
   near cruise second 132. The stall remains open for renderer maintenance.
   Evaluate extending the existing asynchronous preparation path when that
   work is authorized. [Stage 3B attribution and traces](REACH-V17-REMEDIATION-01-STAGE-3B.md#attribution).
+  Keep the compact-target submission hitches and late Milky Way exterior
+  appearance from the windowed samples open. Track readiness, submission,
+  geometric eligibility and recognizable framing as distinct milestones.
+  Review the late-reveal directions separately, including the Radio Arc
+  inbound framing delay. Measure the Magellanic Stream production fade
+  after addressing its preview-clock dependency (Audit 03 T01).
   Checkpoint validation caps individual
   phases at 1,000 seconds. Ordinary active phases keep their saved duration,
   Alpha Centauri validates the exact shot duration, and Sagittarius A*

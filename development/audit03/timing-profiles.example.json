@@ -1,0 +1,113 @@
+{
+  "configSchemaVersion": 1,
+  "profiles": {
+    "A": { "mode": "audit", "legacyTable": "A" },
+    "B": { "mode": "audit", "legacyTable": "B" },
+    "C": { "mode": "audit", "legacyTable": "C" },
+    "D": { "mode": "audit", "legacyTable": "D" },
+    "screensaver-log": {
+      "mode": "screensaver",
+      "rules": "expedition",
+      "travel": {
+        "curve": "logarithmic",
+        "referenceKm": [10000000, 1e23],
+        "logKneeKm": 10000000,
+        "boundsSeconds": [600, 2700],
+        "variationFraction": 0
+      }
+    },
+    "screensaver-power": {
+      "mode": "screensaver",
+      "rules": "expedition",
+      "travel": {
+        "curve": "power",
+        "referenceKm": [10000000, 1e23],
+        "powerExponent": 0.12,
+        "boundsSeconds": [600, 2700],
+        "variationFraction": 0
+      }
+    },
+    "game-example": {
+      "mode": "game",
+      "rules": "game-example",
+      "travel": {
+        "curve": "linear",
+        "referenceKm": [10000000, 1e23],
+        "boundsSeconds": [30, 180],
+        "variationFraction": 0.05
+      }
+    }
+  },
+  "ruleSets": {
+    "expedition": {
+      "observationSeconds": [300, 600],
+      "categoryObservationSeconds": {
+        "planet": [360, 540],
+        "probe": [300, 480],
+        "star/system": [300, 480],
+        "gas/dust/stellar nursery": [360, 600],
+        "galaxy morphology": [360, 600],
+        "galaxy field/large structure": [420, 600],
+        "compact/accretion": [420, 600],
+        "lens": [420, 600]
+      },
+      "destinationOverrides": {
+        "earth": { "observationSeconds": [420, 600] },
+        "iss": { "observationSeconds": [360, 540] }
+      },
+      "departureSeconds": { "default": 10, "moon": 7 },
+      "flybyPolicy": "accepted-control-range",
+      "authoredPolicy": "accepted-fixed-duration",
+      "directedLegOverrides": {
+        "earth|iss": { "kind": "local", "travelSeconds": 50, "reason": "Keep the sampled Earth limb and ISS structure approach." },
+        "iss|earth": { "kind": "local", "travelSeconds": 72.5, "reason": "Allow the ISS exit and Earth globe to re-establish. D model only." },
+        "mars|phobos": { "kind": "local", "travelSeconds": 60, "reason": "Keep the sampled Mars limb and recognizable Phobos relief." },
+        "phobos|deimos": { "kind": "local", "travelSeconds": 55, "reason": "Keep the sampled contiguous Mars-moon handoff and Deimos outline." },
+        "deimos|phobos": { "kind": "local", "travelSeconds": 60, "reason": "Allow relief and the foreground silhouette to resolve on return. D model only." },
+        "phobos|mars": { "kind": "local", "travelSeconds": 75, "reason": "Allow clearance from Phobos and room for the Mars globe to return. D model only." },
+        "juno|io": { "kind": "local", "travelSeconds": 72.5, "reason": "Keep the sampled Juno departure and Jupiter limb approach to Io." },
+        "io|europa": { "kind": "local", "travelSeconds": 72.5, "reason": "Keep the sampled handoff from Io colours to Europa surface markings." },
+        "europa|io": { "kind": "local", "travelSeconds": 72.5, "reason": "Allow separate surface and parent context in the reverse handoff. D model only." },
+        "io|juno": { "kind": "local", "travelSeconds": 135, "reason": "Allow a distinct spacecraft reveal after the moon exit. D model only." },
+        "l-m1|l-crabpsr": { "kind": "coincident", "travelSeconds": 31, "reason": "Frame the pulsar beam with the nebula as context." },
+        "l-crabpsr|l-m1": { "kind": "coincident", "travelSeconds": 35, "reason": "Pull back until the Crab shell resolves." },
+        "sgra|galaxy:g0": { "kind": "coincident", "travelSeconds": 37.5, "reason": "Pull back from the compact source into the galactic field. Exterior layer arrives later." },
+        "galaxy:g0|sgra": { "kind": "coincident", "travelSeconds": 39.5, "reason": "Retain the observed lensing first-use and approach window." },
+        "galaxy:g1|m31star": { "kind": "coincident", "travelSeconds": 34, "reason": "Retain the cold and warm tests' ring-reveal window." },
+        "m31star|galaxy:g1": { "kind": "coincident", "travelSeconds": 30, "reason": "Allow the inbound spiral arms to become legible." },
+        "galaxy:g17|cenastar": { "kind": "coincident", "travelSeconds": 37, "reason": "Retain the sampled Centaurus A* lensing preparation and framing time." },
+        "cenastar|galaxy:g17": { "kind": "coincident", "travelSeconds": 32, "reason": "Allow the Centaurus host dust lane to return to frame." },
+        "galaxy:g25|m87star": { "kind": "coincident", "travelSeconds": 38, "reason": "Retain the sampled M87* lensing preparation and framing time." },
+        "m87star|galaxy:g25": { "kind": "coincident", "travelSeconds": 33, "reason": "Allow the Virgo A host jet to return to frame." }
+      },
+      "sequenceOverrides": {
+        "alpha-centauri-ab": { "recipeId": "alpha-binary", "revision": 1, "dwellPolicy": "hold-final-if-approved" },
+        "sgra": { "recipeId": "sagittarius-a", "revision": 1, "dwellPolicy": "hold-final-if-approved" }
+      },
+      "finaleOverrides": {
+        "future-homecoming": {
+          "enabled": false,
+          "routeId": "future-finale-route",
+          "destinationId": "earth",
+          "event": "final-arrival",
+          "direction": "inbound",
+          "recipeId": "future-homecoming",
+          "revision": 1,
+          "observationSeconds": [480, 600]
+        }
+      }
+    },
+    "game-example": {
+      "observationSeconds": [20, 60],
+      "categoryObservationSeconds": {},
+      "destinationOverrides": {},
+      "departureSeconds": { "default": 5, "moon": 4 },
+      "flybyPolicy": "accepted-control-range",
+      "authoredPolicy": "accepted-fixed-duration",
+      "coincidentDefaultSeconds": 12,
+      "directedLegOverrides": {},
+      "sequenceOverrides": {},
+      "finaleOverrides": {}
+    }
+  }
+}
