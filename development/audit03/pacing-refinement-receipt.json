@@ -95,10 +95,10 @@
       }
     }
   },
-  "checkpointScope": "Selected actual-duration windowed comparisons. Final timing selection is open.",
+  "checkpointScope": "Selected actual-duration windowed comparisons, ended at owner request. Final timing selection is open.",
   "fullWindowedMatrixComplete": false,
-  "windowedColdCases": 21,
-  "windowedColdLegs": 24,
+  "windowedColdCases": 22,
+  "windowedColdLegs": 26,
   "windowedZeroDistanceLegs": 10,
   "additionalWarmCases": 1,
   "windowedResults": {
@@ -122,7 +122,8 @@
     "windowed-1796853232683/galactic-core/inbound/D/result.json": "892fd8ab8da5e971b50e69fa8c1b41cfd8cd6251ca476bb3b9397b0e2ab8b6a0",
     "windowed-1796853232683/galactic-core/outbound/D/result.json": "aefbca86189bb718370ab8ff78bcbdbebf38e08fa31c8c5be35e3e1f76721b3c",
     "windowed-1796853232683/virgo/inbound/D/result.json": "ac014bac25956e2f30a0c23e1988bae883aeef475dd2f77cc0a209921184570d",
-    "windowed-1796853232683/virgo/outbound/D/result.json": "6a3cbcafa876721fa92207d02293f1d197547e5de7c5b4e23526a807d367e0de"
+    "windowed-1796853232683/virgo/outbound/D/result.json": "6a3cbcafa876721fa92207d02293f1d197547e5de7c5b4e23526a807d367e0de",
+    "windowed-1796854603124/jupiter-local/outbound/D/result.json": "c7a73b5c7e2954f110ad48a823732c4fca3cc0abfdc16e1a8fc344b92b197eab"
   },
   "evidenceSha256": {
     "summary.json": "86b45116be088946681e01f8c01d2a3cf557ded065333aaeae4fbede55caa749",
@@ -131,6 +132,14 @@
     "playback-timing-v1.json": "4a0100e30967b3fcf5d0477506deb4a5e89ce1bb4a9fca2d9663e9d877e73700",
     "timing-contract.json": "8d5540e09b6124e95b09a7bf62a010a39c037c416d6c6fb30484da3affc146fa",
     "playback-summary-coanchors.json": "a1b473d51bcf2f4a4252fb799291854b40c0bca4facf9c478497336f310adb99",
-    "protected-state-coanchors.json": "e4a574f98cbbf51b142a7bf03d0ead444cb3c7507dd5e674293eda041dc79815"
+    "protected-state-coanchors.json": "e4a574f98cbbf51b142a7bf03d0ead444cb3c7507dd5e674293eda041dc79815",
+    "playback-summary.json": "c4af79149f8613342e110abe9e0c200a0acfd95d406581b9638589f55c4ca74c"
+  },
+  "ownerStop": {
+    "interrupted": "windowed-1796854603124/saturn-local/outbound/D/result.json",
+    "interruptedSha256": "43e0351f9a4148b22f8d1404e28d4b8008feaa08658a3bca38c6cdf5c15935ce",
+    "reversalWindowStarted": false,
+    "fixtureProcessTreeExited": true,
+    "finalOwnerFingerprintMatchesCoincidentLegCheckpoint": true
   }
 }

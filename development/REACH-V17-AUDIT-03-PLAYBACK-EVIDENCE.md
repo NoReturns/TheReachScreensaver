@@ -64,6 +64,20 @@ were outside this instrumentation.
 [C Mars moon stills](../artifacts/v17-audit03-refinement/mars-moons-profile-c.jpg) /
 [D Mars moon stills](../artifacts/v17-audit03-refinement/mars-moons-windowed-review.jpg).
 
+## Jupiter moon handoffs
+
+D completed Juno to Io to Europa as a single sequence. Each cruise used
+72.5 seconds. The Io and Europa flybys used 26.5 and 21.5 seconds. The
+first cruise restored through WebView2. On the outgoing Juno departure,
+model preparation took 1.41 seconds from request to readiness, followed
+by its first instrumented mesh submission about 5 ms later. The Jupiter
+limb establishes the parent system and the close views distinguish Io's
+surface colours from Europa's markings. Europa entered mesh eligibility
+at cruise start, while its surface detail appeared later in the stills.
+The p99 frame gap was 35.3 ms for the sampled sequence.
+[Jupiter moon stills](../artifacts/v17-audit03-refinement/jupiter-moons-windowed-review.jpg) /
+[Jupiter fixture data](../artifacts/v17-audit03-refinement/windowed-1796854603124/jupiter-local/outbound/D/result.json).
+
 ## Coincident-anchor preparation sample
 
 D completed the Andromeda to M31* reframe twice at 34 seconds, starting
@@ -264,15 +278,19 @@ advanced during the ordinary installed panorama session logged from
 14:53 to 15:55 Toronto time between isolated batches. Forty-five raw
 entries changed in the production browser profile and logs. The latest
 surviving change was at 15:55:20, before the next isolated launch.
+The final owner fingerprint matched this checkpoint after the stopped
+batch's runner, copied host and WebView2 processes had exited.
 [Protection receipt](../artifacts/v17-audit03-refinement/protected-state-coanchors.json).
 
-## Playback coverage at this checkpoint
+## Playback coverage at the review stop
 
-Twenty-one isolated windowed cases completed, covering 24 cold directed
+Twenty-two isolated windowed cases completed, covering 26 cold directed
 legs and one additional warm reframe. The matched A/C/D groups were Earth
 to ISS and Mars through Phobos and Deimos. D also ran the named outbound
-late reveals, the inbound Radio Arc, and all ten coincident legs. The
-remaining default windowed matrix, including longer signature and regional
-sequences, remains open for experimental evaluation. Final timing
-selection stays with the owner and Aster.
+late reveals, the inbound Radio Arc, all ten coincident legs and the Jupiter
+moon handoffs. The owner ended the run during the Saturn sample. The
+windowed outer-probe, Magellanic and satellite, deep-lens, deep-universe
+and Hoag/Hercules sequences remain open. The headless reversal and
+checkpoint checks cover the latter's timing and direction contract.
+Final timing selection stays with the owner and Aster.
 [Evidence hashes and coverage](audit03/pacing-refinement-receipt.json).
