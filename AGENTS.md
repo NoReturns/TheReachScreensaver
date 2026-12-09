@@ -56,6 +56,33 @@ regression checks while iterating, and complete regression runs at meaningful
 acceptance milestones. This policy governs development tools and agents; it does
 not change ordinary Windows screensaver activation or production behavior.
 
+## Ordinary-workload memory and performance acceptance
+
+Use the owner's ordinary application-heavy desktop as the primary acceptance
+environment. Capture a system-wide baseline and application/process inventory,
+including relevant resource use, before launching any candidate. Record installed
+and available physical RAM, committed memory and commit limit, memory compression,
+paging activity and pressure, CPU utilization, dedicated and shared GPU memory,
+and GPU utilization.
+
+Identify the complete Reach process tree, including WebView2 browser, renderer and
+associated GPU processes. Record private committed memory, private working sets,
+shared working sets and system-wide memory separately. Account for physically
+shared pages once. Establish whether initialization allocates the 83.7 MB
+coefficient buffer per display or shares it across views. Measure transient
+loading and validation allocations separately from steady-state residency.
+
+Capture matched pre-launch, startup, steady playback, encounter preparation,
+arrival, shutdown and post-shutdown samples for control and candidate. Match
+workloads, measure background drift and repeat samples where needed. Report
+absolute system consumption separately from incremental Reach consumption and
+judge acceptance using measured memory pressure and paging behavior.
+
+Do not close owner applications, terminate background processes, clear caches,
+force system-wide memory reclamation, reboot or modify Windows settings for this
+testing. A clean-desktop benchmark requires separate owner authorization and
+cannot replace the ordinary-workload acceptance case.
+
 Only the human owner may write to a remote. Agents must never run `git push`,
 `git push --tags`, remote merges, `gh release create` or upload, cloud deployment
 commands, or any other remote-write action, even if a later request casually

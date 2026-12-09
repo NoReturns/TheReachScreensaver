@@ -214,18 +214,38 @@ coincidence. The 498-edge frozen shadow and live wall-epoch playback use
 the same route and retain the existing timing and jump contracts.
 [Stage 4F completion report](REACH-V17-REMEDIATION-01-STAGE-4F.md).
 
-Stage 4G consolidation should resolve a dated Parker source and define
-offline update and expiration policy, especially for TLE and mission
-predictions. Review the current-date science clock, production mileage,
-the remaining five non-Solar System cases, full-duration performance
-and the earlier information-card consolidation register. Add the sampled
-Stage 4F range precision and denser generic Solar body cards to that
-register. Production mileage adoption, route optimization, timing changes
-and deep-universe expansion retain their separate scopes.
+Stage 4G is checkpointed in local development. Aster accepted the technical
+consolidation and independently verified the frozen 250-destination, 498-leg
+baseline for Audit 02. The 28 original dispositions and their prerequisites
+remain in the [finding register](REACH-V17-AUDIT-01-FINDINGS.md). The isolated
+v9 science journey is the development implementation. Installed V17 remains
+the production control.
+
+Public redistribution of the combined coefficient pack remains blocked.
+Newer Uranian and Neptunian kernels need fitted-vector and matched centre-chain
+validation. Parker remains compatibility-based, Juno remains provisional,
+and the other identified proxies retain their documented limitations.
+Carry all card reviews forward. Production scientific mileage needs a
+separate persistence and migration decision. Physical three-monitor
+acceptance needs session authorization and the ordinary-workload protocol.
+See the [final consolidation](REACH-V17-AUDIT-01-FINAL-CONSOLIDATION.md)
+and [physical acceptance plan](REACH-V17-AUDIT-01-PERFORMANCE.md).
 
 [Astronomical integrity audit](REACH-V17-AUDIT-01-ASTRONOMICAL-INTEGRITY.md) /
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
 [Remediation plan](REACH-V17-AUDIT-01-REMEDIATION-PLAN.md).
+
+## Audit 02 - route analysis (selection pending)
+
+The frozen Stage 4G scientific baseline is verified. Aster accepted the
+report and independently checked all four original route proposals.
+Curated Exploration is the preferred architecture. D-H moves Hoag's Object
+to the final approach and preserves the roster, token mapping, turnaround
+and exact reverse order. Explicit owner selection of D or D-H opens
+isolated integration under a new itinerary version and journey key.
+Aster and owner review of the isolated evidence precedes promotion.
+See the [Audit 02 report](REACH-V17-AUDIT-02-ROUTE-ANALYSIS.md)
+and [roadmap proposal](REACH-V17-AUDIT-01-ROADMAP-PROPOSAL.md).
 
 ## Audit 03 - voyage timing and pacing (accepted)
 
@@ -248,9 +268,8 @@ reference (T01). Its visible impact remains unmeasured. Shared findings
 with Audit 04 are recorded once under
 [Shared timing and animation follow-ups](#shared-timing-and-animation-follow-ups).
 
-Complete Audit 01 astronomical remediation and recompute the existing
-498 legs before final route optimization in Audit 02. Use that result
-before selecting final pacing. Review travel and encounter durations
+Audit 02 uses the frozen Audit 01 scientific chords to compare orderings.
+Wait for route selection before choosing final pacing. Review travel and encounter durations
 individually, based on framing, cue legibility and each leg's role in a
 sequence. Preserve treatments that benefit from their current dwell. Carry
 Solar System pacing into the modernization review.
@@ -261,6 +280,12 @@ Solar System pacing into the modernization review.
 [Pacing review register](REACH-V17-AUDIT-03-PACING-REVIEW-REGISTER.md).
 
 ## Audit 04 - animation and encounter motion (accepted)
+
+Open renderer maintenance includes the Cygnus X-1 BlackHolePass first-use
+hitch carried forward from Audit 01. Compare cold first use with a fully
+prepared ordinary arrival and preserve the existing camera and panorama
+behavior. Track physical memory and performance through the authorized
+[acceptance plan](REACH-V17-AUDIT-01-PERFORMANCE.md).
 
 Aster accepted Audit 04 for documentation closeout on December 7, 2026.
 The audit covered all 250 production destinations, including all 49 Solar

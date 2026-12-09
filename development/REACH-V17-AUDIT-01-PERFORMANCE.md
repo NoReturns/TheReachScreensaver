@@ -104,6 +104,50 @@ profile checksums read-only before and after. Prepare separate controls and
 candidate profiles. Record monitor arrangement, WebView2/GPU versions,
 frame-cap settings and exact bundle hashes.
 
+The owner's ordinary application-heavy desktop is the primary acceptance
+environment. Leave its existing workload in place. Do not close owner
+applications, terminate background processes, clear caches, force system-wide
+memory reclamation, reboot or modify Windows settings. A clean-desktop run
+requires separate authorization and cannot replace this primary case.
+
+### Memory measurement protocol
+
+- Before any candidate launch, record installed and available physical RAM,
+  committed memory and commit limit, compressed memory, paging activity
+  (including reads/writes and hard-fault rates), CPU utilization, dedicated and
+  shared GPU memory, and GPU utilization. Record the existing application and
+  process inventory with relevant memory, CPU and GPU consumption. Document
+  counter source, units, sampling interval and unavailable counters.
+- Identify the host and all WebView2 browser, renderer and associated GPU and
+  utility processes by parent PID, creation time, command-line role and
+  profile/renderer association. Correlate each display's view with its
+  renderer; capture processes that start or exit during the run. Account for
+  shared GPU processes and record attribution limits.
+- Track private committed bytes, private working sets, shared working sets
+  and OS-wide resident and commit deltas as distinct measurements. A sum of
+  working sets can count the same shared pages repeatedly. Use deduplicated
+  accounting where available, and explicitly label shared totals that cannot
+  be attributed or deduplicated. Keep shared GPU allocation distinct from
+  system RAM totals and record allocation versus residency where observable.
+- Instrument coefficient fetch/transfer, validation/index creation, ready
+  state and shutdown. Compare the number and byte size of live buffers by
+  view and renderer in one- and three-display runs. Show whether the 83.7 MB
+  backing buffer is independently allocated per display, shared, or still
+  indeterminate. Log transient peak commit and residency separately from
+  steady state. Include any browser-side transfer copies and cached pages.
+- Capture matched windows for pre-launch, startup, steady playback, encounter
+  preparation, arrival, shutdown and post-shutdown. Compare control and
+  candidate with matched owner workloads and monitor settings. Use a
+  no-candidate background sample and repeated or interleaved controls to
+  estimate natural workload drift. Repeat samples when that drift is large
+  relative to the observed difference.
+- Report absolute system RAM, commit, GPU and CPU separately from incremental
+  Reach use and state the attribution method. Include post-exit recovery and
+  remaining background caches. Assess acceptability using available headroom,
+  compression and paging with frame-time behavior under load.
+
+### Physical run sequence
+
 1. Compare one-display and physical three-display startup with cold and
    same-process warm starts. Record transfer, validation, process-tree
    resident and peak memory, browser GPU memory, process/driver peaks,
@@ -127,3 +171,6 @@ frame-cap settings and exact bundle hashes.
 Absolute resident, GPU peak and native tail acceptance thresholds for this
 larger buffer need owner review with the measured controls. Do not infer
 physical panorama memory or a long-run GPU bound from the one-window tests.
+The Cygnus X-1 BlackHolePass first-use hitch is open Audit 04 renderer
+maintenance. Preserve the cold first-use and ordinary prepared approaches
+as separate validation cases.

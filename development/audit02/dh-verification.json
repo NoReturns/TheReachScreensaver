@@ -1,0 +1,98 @@
+{
+  "frozenSha256": "ef678e77e918a5365c65615a26ce450547a2273d522df859f5415ab29591fee7",
+  "jumpTokenSha256": "f53333bd8f493fcf8bd46768a006104404a51371e159613f95ea26c6be81f265",
+  "routeSha256": {
+    "D": "f8c76381e988b866baa64e6b0484ade24fa7ac1937c369570ee7de6f82d5b1d3",
+    "D-H": "52576eb9d10697d9278da13126e0a522282e7064c3e28856f157a70292c23cd0"
+  },
+  "independentRoundTripKm": {
+    "D": 2.8008631149637026e+24,
+    "D-H": 2.838910461285725e+24
+  },
+  "deltaVsControlPct": -2.5264455445823786,
+  "deltaVsDPct": 1.3584150585136845,
+  "zeroLegs": {
+    "D": [
+      106,
+      113,
+      138,
+      177,
+      188,
+      311,
+      322,
+      361,
+      386,
+      393
+    ],
+    "D-H": [
+      106,
+      113,
+      138,
+      177,
+      188,
+      311,
+      322,
+      361,
+      386,
+      393
+    ]
+  },
+  "removed": [
+    {
+      "outboundLeg": 225,
+      "inboundLeg": 274,
+      "fromId": "l-v14-bootes",
+      "fromToken": 174,
+      "toId": "l-hoag",
+      "toToken": 127,
+      "distanceKm": 2.8869758234611994e+21
+    },
+    {
+      "outboundLeg": 226,
+      "inboundLeg": 273,
+      "fromId": "l-hoag",
+      "fromToken": 127,
+      "toId": "l-v14-sloan",
+      "toToken": 175,
+      "distanceKm": 5.840572950197245e+21
+    },
+    {
+      "outboundLeg": 249,
+      "inboundLeg": 250,
+      "fromId": "l-v15-at2022cmc",
+      "fromToken": 196,
+      "toId": "l-v14-herculesa",
+      "toToken": 176,
+      "distanceKm": 1.05170879373957e+23
+    }
+  ],
+  "added": [
+    {
+      "outboundLeg": 225,
+      "inboundLeg": 274,
+      "fromId": "l-v14-bootes",
+      "fromToken": 174,
+      "toId": "l-v14-sloan",
+      "toToken": 175,
+      "distanceKm": 7.163319876037575e+21
+    },
+    {
+      "outboundLeg": 248,
+      "inboundLeg": 251,
+      "fromId": "l-v15-at2022cmc",
+      "fromToken": 196,
+      "toId": "l-hoag",
+      "toToken": 127,
+      "distanceKm": 1.1068727235035265e+23
+    },
+    {
+      "outboundLeg": 249,
+      "inboundLeg": 250,
+      "fromId": "l-hoag",
+      "fromToken": 127,
+      "toId": "l-v14-herculesa",
+      "toToken": 176,
+      "distanceKm": 1.5071509082236397e+22
+    }
+  ]
+}

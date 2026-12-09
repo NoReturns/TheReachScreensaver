@@ -1,8 +1,15 @@
 # Reach V17 Audit 01 final technical consolidation
 
 December 9, 2026. Stage 4G is checkpointed for continued local development.
-Aster reviewed the completion report and sampled screenshots. Independent
-execution of the receipts and owner visual acceptance are separate gates. Installed V17 remains the production control.
+Aster accepted the technical consolidation as the development baseline for
+Audit 02. Aster independently verified the frozen JSON SHA-256, destination
+and token uniqueness, continuity, exact reverse inbound sequence, turnaround,
+zero-distance legs, classifications and compensated distance. This acceptance
+covers the frozen artifact and the technical consolidation for development.
+The prior replay, source rebuild and native results remain evidence from
+their original execution. Owner card acceptance, physical three-monitor
+acceptance, redistribution, numerical-source modernization and production
+mileage adoption remain open. Installed V17 remains the production control.
 
 ## Scientific and route outcome
 
@@ -61,22 +68,26 @@ unresolved.
 
 ## Production acceptance gates
 
-1. Owner and Aster review the frozen route, numerical choices, remaining
-   compatibility destinations and complete finding statuses. Retain all
-   owner visual entries and approve the proposed roadmap language.
+1. Review remaining numerical choices, compatibility destinations and
+   complete finding statuses before adoption. Retain the owner card gates
+   for height, obstruction, distance rows, precision and uncertainty.
 2. Select a redistribution basis or an owner-local distribution model.
    Resolve rights for the transformed coefficients before publishing
-   an ephemeris-enabled bundle. Establish the next update's source-version
-   and clock policy.
+   an ephemeris-enabled bundle. Validate newer Uranian and Neptunian fits
+   and matched centre chains before changing providers. Maintain clock and
+   publication policy, including leap-offset and spacecraft expiry handling.
 3. Review the memory and cold-start cost against the actual installed
    machine's headroom. Execute the consolidated physical three-monitor
    batch with explicit authorization for that session. Compare ordinary
    playback and prepared deep encounters against V17 and the Stage 4F
-   windowed reference. Review the shared BlackHolePass first-use issue.
+   windowed reference under the ordinary-workload memory policy. Carry the
+   Cygnus X-1 BlackHolePass first-use hitch into Audit 04 renderer maintenance.
 4. Resolve the production journey contract before adopting scientific
    mileage. Decide how to preserve historical journeys and whether the
    new metric starts a new production journey. Validate release packaging,
    rollback, native modes and production acceptance as a distinct decision.
-5. Approve Audit 02 against this frozen baseline before changing route order.
-   Keep pacing, card and visual modernization, new destinations and
-   The Journey Home in their existing work packages.
+5. Obtain explicit owner selection of D or D-H after Audit 02. Aster
+   accepted the route-data analysis. Isolated implementation follows owner
+   selection, and production adoption requires its own decision. Keep pacing, card
+   and visual modernization, new destinations and The Journey Home in their
+   existing work packages.
