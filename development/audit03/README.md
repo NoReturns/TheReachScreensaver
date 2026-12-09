@@ -36,3 +36,55 @@ The [evidence index](pacing-receipt.json) pins the generated files. Runtime
 timings are maintained in Universe and are outside this analysis.
 Restricted coefficients, source ephemerides, owner profiles and raw
 fingerprints stay local.
+
+## Isolated pacing refinement
+
+Use the same accepted local inputs and Universe checkout. Run these commands
+from Screensaver.
+
+```powershell
+python development/audit03/refine-pacing.py
+node development/audit03/test-timing-contract.mjs
+node development/audit03/build-playback.mjs
+node development/audit03/run-playback.mjs --plan=1
+node development/audit03/run-playback.mjs --groups=earth-iss,near-earth --profiles=A,C,D
+node development/audit03/run-playback.mjs --groups=galactic-core,andromeda,centaurus,virgo --profiles=D --warm=1
+python development/audit03/summarize-playback.py windowed-<timestamp>
+```
+
+The generator checks the three original inventory digests and writes the
+A-D review data, 250-stop and 498-leg D CSVs, and the A/C/D playback table
+under `artifacts/v17-audit03-refinement`. The logical replay uses two-second
+steps with the same directed timing entry point as the bundle. It checks
+phase duration and save parsing. Its execution time cannot measure rendering.
+
+`--profiles=C` selects the already reviewed conservative timing for the
+isolated playback. Each A/C/D identity has a separate development journey
+key. The test chooses midpoints and seeds from the accepted fixture at the
+first saved departure. Contiguous playback uses real elapsed cruise and
+hold time. The later reload tests the active cruise and peer-key isolation.
+Cold passes start in a fresh isolated browser profile with the ordinary
+system and driver caches in place.
+`--warm=1` repeats the selected sequence in the same renderer and records
+its frame intervals and render events separately. Pass group names to
+`--warm` to repeat only those groups. Keep identical groups,
+directions and warm settings when comparing timings. The full default cold
+plan totals about 46.3 hours of modeled playback, before native startup and
+resource sampling. Use `--plan=1` with selected groups before running a batch.
+
+The browser captures event timestamps and stills. Inspect frames on either
+side of a proposed first-legible moment and record a time bracket. Identify
+the subject feature being read and any legible contextual view during the
+approach. Card geometry, shader readiness and submitted draws are distinct
+measurements. Count useful observation only over intervals supported by
+the picture evidence. Sparse stills can bracket first legibility and show
+sampled usable frames. They cannot establish frame-by-frame usefulness.
+
+The runner writes system and process samples before launch, through live
+playback and after shutdown. Compare the ordinary-workload system samples
+and private process figures independently. Treat any shared working-set
+sum as overlapping. Keep the raw WebView2 profiles, application inventory,
+stills, accepted local kernel and owner-state receipts in ignored artifacts.
+Use only the `/w` host and leave the Windows configuration and owner
+processes in place. Fullscreen and production work remain behind their
+existing gates.

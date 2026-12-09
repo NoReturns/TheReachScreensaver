@@ -1,0 +1,136 @@
+{
+  "canonicalUniverse": "77b1a92e6f8d6b84a1b6dd1890acae40fbee5a0f",
+  "acceptedDestinations": 250,
+  "acceptedDirectedLegs": 498,
+  "modeledRoundTripSeconds": {
+    "A": [
+      133591,
+      290084.0,
+      446577
+    ],
+    "B": [
+      133591,
+      276914.0,
+      420237
+    ],
+    "C": [
+      134437,
+      255798.5,
+      377160
+    ],
+    "D": [
+      105149,
+      155460.0,
+      205771
+    ]
+  },
+  "timingContract": {
+    "A": {
+      "key": "the-reach:journey:development:v17-audit03-a-timing-v1:v10:reach-comoving-chord-v1",
+      "arrivals": 498,
+      "zero": [
+        106,
+        113,
+        138,
+        177,
+        188,
+        311,
+        322,
+        361,
+        386,
+        393
+      ],
+      "checks": {
+        "observe": 454,
+        "departure": 498,
+        "cruise": 498,
+        "flyby": 42,
+        "binary": 18
+      }
+    },
+    "C": {
+      "key": "the-reach:journey:development:v17-audit03-c-timing-v1:v10:reach-comoving-chord-v1",
+      "arrivals": 498,
+      "zero": [
+        106,
+        113,
+        138,
+        177,
+        188,
+        311,
+        322,
+        361,
+        386,
+        393
+      ],
+      "checks": {
+        "observe": 454,
+        "departure": 498,
+        "cruise": 498,
+        "flyby": 42,
+        "binary": 18
+      }
+    },
+    "D": {
+      "key": "the-reach:journey:development:v17-audit03-d-timing-v1:v10:reach-comoving-chord-v1",
+      "arrivals": 498,
+      "zero": [
+        106,
+        113,
+        138,
+        177,
+        188,
+        311,
+        322,
+        361,
+        386,
+        393
+      ],
+      "checks": {
+        "observe": 454,
+        "departure": 498,
+        "cruise": 498,
+        "flyby": 42,
+        "binary": 18
+      }
+    }
+  },
+  "checkpointScope": "Selected actual-duration windowed comparisons. Final timing selection is open.",
+  "fullWindowedMatrixComplete": false,
+  "windowedColdCases": 21,
+  "windowedColdLegs": 24,
+  "windowedZeroDistanceLegs": 10,
+  "additionalWarmCases": 1,
+  "windowedResults": {
+    "windowed-1796838069347/earth-iss/outbound/A/result.json": "f7a5bfa57930b90f7cfc1de13b9e3f598ddda1631aaee0f0298ec4e2dd89d4c3",
+    "windowed-1796838069347/earth-iss/outbound/C/result.json": "571783dcbe27f52107ab260da29f26fb7b825aba4001ed7ba33fe879aff0d16b",
+    "windowed-1796838069347/earth-iss/outbound/D/result.json": "9ac302f4084416475a4de78a03293fc2ad3a3b80e112b8949ce72395a888b327",
+    "windowed-1796838569608/andromeda/outbound/D/result.json": "f216010c0da6d6855109b7d1ecca9236ad58f8eddeb0945b3751c57bdcc8e084",
+    "windowed-1796838569608/late-luhman/outbound/D/result.json": "f45b492b50848bc9bea310e765e480219493e13078f47aa42c1bb9e8926bf6ab",
+    "windowed-1796851424789/late-epsilon/outbound/D/result.json": "e1bd06079d275763d37215f9b4b787212347be0d8578aa4857e9042796456da4",
+    "windowed-1796851424789/late-radio/outbound/D/result.json": "cce1e7c7b877b8b5622496e349cb60478b166207dc97b0799d1b44ef3a34a0b9",
+    "windowed-1796851424789/late-wasp/outbound/D/result.json": "2a09c7be16d180dbe1f435238fd5a35df9725bbe67cb7574065e264154a22d12",
+    "windowed-1796851424789/mars-local/outbound/D/result.json": "6265538d93e498ff54282103d96a95ce0e69be9327c3a50a9a1b09016be6399c",
+    "windowed-1796852256698/andromeda/inbound/D/result.json": "6d518f2ee2e4216b03649d75fe7641a35273645777b91a6849cc3d2c5d54bb36",
+    "windowed-1796852446500/mars-local/outbound/A/result.json": "219dfc4b4ef765b79c647de550805e9410521f5ffcd721a6f80b901d5e9bf5a0",
+    "windowed-1796852446500/mars-local/outbound/C/result.json": "e0e21c246d322535b0f0de5eeb242fba225c45e36cf3bfde1364d71d2754735f",
+    "windowed-1796853035433/late-radio-return/inbound/D/result.json": "e5f2fc7cb0fa19c04731897879eecf8fafe7e6393d02d6d14970b04cb6e3b26c",
+    "windowed-1796853232683/centaurus/inbound/D/result.json": "ab64275173793cc5ca95672a8aac86dc62b008c28edda393380dcd4eae488bb9",
+    "windowed-1796853232683/centaurus/outbound/D/result.json": "07f93e1487889b7eb43765b13f44e24c16d8b0a406cc078ef0e92a9b345fafcd",
+    "windowed-1796853232683/crab/inbound/D/result.json": "610663341b18b4df5413e154eeb35e0c65fb5d39542c59dd06443417cd3a1153",
+    "windowed-1796853232683/crab/outbound/D/result.json": "8c1f17003951382d5b70c0019f7bfc3f93e10bddcadc6fe2c958e238760c31f5",
+    "windowed-1796853232683/galactic-core/inbound/D/result.json": "892fd8ab8da5e971b50e69fa8c1b41cfd8cd6251ca476bb3b9397b0e2ab8b6a0",
+    "windowed-1796853232683/galactic-core/outbound/D/result.json": "aefbca86189bb718370ab8ff78bcbdbebf38e08fa31c8c5be35e3e1f76721b3c",
+    "windowed-1796853232683/virgo/inbound/D/result.json": "ac014bac25956e2f30a0c23e1988bae883aeef475dd2f77cc0a209921184570d",
+    "windowed-1796853232683/virgo/outbound/D/result.json": "6a3cbcafa876721fa92207d02293f1d197547e5de7c5b4e23526a807d367e0de"
+  },
+  "evidenceSha256": {
+    "summary.json": "86b45116be088946681e01f8c01d2a3cf557ded065333aaeae4fbede55caa749",
+    "profile-d-destinations.csv": "b98da1e269893ca56eb19afd4340fdb9b6895cf4e0d6670c753b6205e4adff71",
+    "profile-d-directed-legs.csv": "e19d0f82218f7c19a95ae73de85520ed7e4b82f4fc8e7ec3e246a83a698bf216",
+    "playback-timing-v1.json": "4a0100e30967b3fcf5d0477506deb4a5e89ce1bb4a9fca2d9663e9d877e73700",
+    "timing-contract.json": "8d5540e09b6124e95b09a7bf62a010a39c037c416d6c6fb30484da3affc146fa",
+    "playback-summary-coanchors.json": "a1b473d51bcf2f4a4252fb799291854b40c0bca4facf9c478497336f310adb99",
+    "protected-state-coanchors.json": "e4a574f98cbbf51b142a7bf03d0ead444cb3c7507dd5e674293eda041dc79815"
+  }
+}

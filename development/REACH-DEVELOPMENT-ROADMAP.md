@@ -288,6 +288,12 @@ continuity, restored phase duration, and primary/follower behavior.
 [D-H pacing analysis](REACH-V17-AUDIT-03-DH-PACING-ANALYSIS.md) /
 [Compatibility and preparation](REACH-V17-AUDIT-03-DH-COMPATIBILITY.md).
 
+Aster accepted the D-H development closeout and the pacing analysis at
+report-review level on December 9, 2026, and prefers C for experimental
+use. Final timing selection remains open. Audit 03 now adds an isolated
+D timing option and measures it against A and C without promoting it.
+[Pacing refinement and isolated review](REACH-V17-AUDIT-03-PACING-REFINEMENT.md).
+
 [Timing integrity](REACH-V17-AUDIT-03-TIMING-INTEGRITY.md) /
 [Destination timing inventory](REACH-V17-AUDIT-03-DESTINATION-TIMING-INVENTORY.md) /
 [Directed leg inventory](REACH-V17-AUDIT-03-TRAVEL-LEG-INVENTORY.md) /

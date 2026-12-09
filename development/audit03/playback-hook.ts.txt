@@ -1,0 +1,171 @@
+    if (AUDIT03_PROFILE && app.reach) {
+      const engine = app.engine;
+      const events: { type: string; at: number; target?: string; stage?: string; detail?: unknown }[] = [];
+      const intervals: number[] = [];
+      let lastAt = 0;
+      let currentPhase = '';
+      let cardVisible = false;
+      let submitted = new Set<string>();
+      const record = (type: string, detail?: unknown) => events.push({ type, at: performance.now(),
+        target: app.reach?.cameraTargetId, stage: app.reach?.stage, detail });
+      const first = (type: string) => {
+        if (submitted.has(type)) return;
+        submitted.add(type);
+        record(type);
+      };
+      const signals = new Set<string>();
+      Object.assign(window, { audit03Signal(type: string, detail: unknown) {
+        const phase = app.reach?.cameraTargetId + '|' + app.reach?.stage;
+        const bodyId = (detail as { bodyId?: string } | undefined)?.bodyId ?? '';
+        const key = phase + '|' + type + '|' + bodyId;
+        if (signals.has(key)) return;
+        signals.add(key);
+        record(type, detail);
+      } });
+      const prepare = engine.prepareEncounterProgram.bind(engine);
+      engine.prepareEncounterProgram = candidate => {
+        const target = app.reach?.cameraTargetId;
+        record('pointProgramStart');
+        const job = prepare(candidate);
+        if (job) void job.then(() => queueMicrotask(() => record('pointProgramSettled', { target })),
+          () => record('pointProgramRejected', { target }));
+        else record('pointProgramUnavailable');
+        return job;
+      };
+      let lensBody = '';
+      const targetLens = engine.blackHole.target.bind(engine.blackHole);
+      engine.blackHole.target = (...args) => {
+        const enabled = targetLens(...args);
+        lensBody = engine.blackHole.enabled ? args[0].id : '';
+        const target = app.reach?.cameraTargetId;
+        const stop = REACH_ROUTE.stops.find(s => s.id === target);
+        const ref = stop ? destinationRef(stop) : null;
+        if (ref?.kind === 'body' && ref.bodyId === lensBody) {
+          const key = target + '|' + app.reach?.stage + '|compactEligible';
+          if (!signals.has(key)) {
+            signals.add(key);
+            record('compactEligible', { bodyId: lensBody });
+          }
+        }
+        return enabled;
+      };
+      const lens = engine.blackHole.render.bind(engine.blackHole);
+      engine.blackHole.render = (...args) => {
+        const started = performance.now();
+        const result = lens(...args);
+        const target = app.reach?.cameraTargetId;
+        const stop = REACH_ROUTE.stops.find(s => s.id === target);
+        const ref = stop ? destinationRef(stop) : null;
+        if (ref?.kind === 'body' && ref.bodyId === lensBody && !submitted.has('compactPassSubmitted')) {
+          submitted.add('compactPassSubmitted');
+          record('compactPassSubmitted', { bodyId: lensBody, submitMs: performance.now() - started });
+        }
+        return result;
+      };
+      const seen = new WeakSet<object>();
+      const seenSurfaces = new WeakSet<object>();
+      const seenModels = new WeakSet<object>();
+      const render = engine.render.bind(engine);
+      let nextCardPoll = 0;
+      engine.render = () => {
+        const director = app.reach!;
+        const now = performance.now();
+        if (lastAt && intervals.length < 25000) intervals.push(now - lastAt);
+        lastAt = now;
+        const phase = director.cameraTargetId + '|' + director.stage;
+        if (phase !== currentPhase) {
+          currentPhase = phase;
+          submitted = new Set<string>();
+          cardVisible = false;
+          record('phase', director.capture());
+        }
+        const view = app.developerEncounterView as unknown as { points?: import('three').Points };
+        const points = view?.points;
+        if (points && !seen.has(points)) {
+          seen.add(points);
+          const before = points.onBeforeRender.bind(points);
+          points.onBeforeRender = (...args) => {
+            before(...args);
+            first('pointLayerSubmitted');
+          };
+        }
+        const stop = REACH_ROUTE.stops.find(stop => stop.id === director.cameraTargetId);
+        const ref = stop ? destinationRef(stop) : null;
+        if (ref?.kind === 'body' && !stop?.blackHolePresentation) {
+          const bodyView = app.bodies.views.find(view => view.body.id === ref.bodyId);
+          const surface = bodyView?.surface;
+          if (bodyView?.group.visible) first('bodyGeometryEligible');
+          if (surface && !seenSurfaces.has(surface)) {
+            seenSurfaces.add(surface);
+            const before = surface.onBeforeRender.bind(surface);
+            surface.onBeforeRender = (...args) => {
+              before(...args);
+              if (app.reach?.cameraTargetId === stop?.id) first('bodySurfaceSubmitted');
+            };
+          }
+          const model = (bodyView as unknown as { model?: import('three').Group } | undefined)?.model;
+          if (model && !seenModels.has(model)) {
+            seenModels.add(model);
+            model.traverse(object => {
+              const mesh = object as import('three').Mesh;
+              if (!mesh.isMesh) return;
+              const before = mesh.onBeforeRender.bind(mesh);
+              mesh.onBeforeRender = (...args) => {
+                before(...args);
+                if (app.reach?.cameraTargetId === stop?.id) first('spacecraftMeshSubmitted');
+              };
+            });
+          }
+        }
+        render();
+        if (now >= nextCardPoll) {
+          nextCardPoll = now + 100;
+          const card = document.querySelector<HTMLElement>('#info');
+          const visible = !!card && !!card.getBoundingClientRect().height
+            && card.checkVisibility({ opacityProperty: true, visibilityProperty: true });
+          if (visible !== cardVisible) {
+            cardVisible = visible;
+            record(visible ? 'cardVisible' : 'cardHidden');
+          }
+        }
+      };
+      Object.assign(window, { audit03: {
+        read() {
+          return { profile: AUDIT03_PROFILE, state: app.reach?.capture(), canWrite: app.reachCheckpointWritable,
+            contextLost: engine.renderer.getContext().isContextLost(), visible: document.visibilityState,
+            viewport: [innerWidth, innerHeight], card: cardVisible,
+            kernel: performance.getEntriesByName(new URL('reach-kernel/positions.bin', location.href).href)
+              .map(entry => (entry as PerformanceResourceTiming).decodedBodySize) };
+        },
+        drain() { return { events: events.splice(0), intervals: intervals.splice(0) }; },
+        replayWarm(state: ReachJourneyState) {
+          if (state.itinerary.id !== app.reach?.capture().itinerary.id) throw new Error('Wrong warm-replay itinerary');
+          app.time.jd = state.simulation.jd;
+          app.time.setRate(state.simulation.rate);
+          if (app.universe.current.starId !== state.frame.starId)
+            app.universe.switchTo(state.frame.starId, app.time.jd, app.time.t);
+          app.universe.update(app.time.jd, app.time.t);
+          const route = reachAstronomicalPilotRoute(app.universe, 'D-H', solarEphemeris, AUDIT03_ASTRONOMICAL_CLOCK);
+          app.reach = new ReachVoyageDirector(app.universe, app.camera, app.time, audit03Timing(AUDIT03_PROFILE),
+            state, () => app.checkpointReach(), { ...route, id: state.itinerary.id }, engine.camera.fov * Math.PI / 180);
+          for (const overlay of [app.reachCountdown, app.reachOdometer]) {
+            if (overlay) Object.assign(overlay, { director: app.reach, lastUpdate: -Infinity, lastRouteIndex: -1 });
+          }
+          app.compositionInitialized = false;
+          events.length = 0;
+          intervals.length = 0;
+          signals.clear();
+          currentPhase = '';
+          lastAt = 0;
+        },
+        stageReload(key: string, state: ReachJourneyState) {
+          const route = reachAstronomicalPilotRoute(app.universe, 'D-H', solarEphemeris, AUDIT03_ASTRONOMICAL_CLOCK);
+          const identity = 'development:v17-audit03-' + AUDIT03_PROFILE.toLowerCase() + '-timing-v1';
+          if (state.itinerary.id !== identity || key !== reachDevelopmentJourneyKey({ ...route, id: identity }))
+            throw new Error('Checkpoint does not match the instrumented journey');
+          app.reachCheckpointWritable = false;
+          localStorage.setItem(key, JSON.stringify(state));
+        },
+        checkpoint() { app.checkpointReach(); },
+      } });
+    }
