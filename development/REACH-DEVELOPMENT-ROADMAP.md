@@ -235,18 +235,26 @@ and [physical acceptance plan](REACH-V17-AUDIT-01-PERFORMANCE.md).
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
 [Remediation plan](REACH-V17-AUDIT-01-REMEDIATION-PLAN.md).
 
-## Audit 02 - D-H selected for isolated integration
+## Audit 02 - D-H closed at development level
 
 The frozen Stage 4G scientific baseline is verified. Aster accepted the
 report and independently checked all four original route proposals.
 Curated Exploration is the preferred architecture. D-H moves Hoag's Object
 to the final approach and preserves the roster, token mapping, turnaround
-and exact reverse order. The owner selected D-H for isolated integration
-under a new itinerary version and journey key. Hercules A at token 176
-remains the turnaround for the 250-destination route and immediate remediation.
-Aster and owner review of the isolated evidence precedes promotion.
-See the [Audit 02 report](REACH-V17-AUDIT-02-ROUTE-ANALYSIS.md)
-and [roadmap proposal](REACH-V17-AUDIT-01-ROADMAP-PROPOSAL.md).
+and exact reverse order. Aster accepted the completion report and sampled
+visual review. With owner authorization, canonical Universe fast-forwarded
+to `77b1a92`. D-H uses the isolated version 10 journey key. Hercules A at
+token 176 remains the turnaround for the 250-destination route and
+immediate remediation. Installed V17 remains the production control.
+Carry forward all Audit 01 and Audit 02 production gates.
+[Development closeout](REACH-V17-AUDIT-02-DH-CLOSEOUT.md).
+
+During consolidated performance review, measure the 83,733,696-byte
+ephemeris ArrayBuffer initialized independently on each display page.
+Investigate whether followers need the full provider or can use
+authoritative science state from the primary. Preserve the ordinary
+desktop workload, and obtain separate authorization for physical
+three-monitor acceptance.
 
 ## Audit 03 - voyage timing and pacing (accepted)
 
