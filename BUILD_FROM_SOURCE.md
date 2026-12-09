@@ -41,6 +41,14 @@ dotnet restore .\TheReachScreensaver.csproj
 dotnet publish .\TheReachScreensaver.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o .\publish\win-x64
 ```
 
+Stage 4G is an isolated development build. For a standard package, leave
+`REACH_KERNEL_INPUT` and all `VITE_REACH_*` pilot flags unset. The build
+rejects release packaging with local ephemeris inputs and requires a
+separate output directory for a long-ephemeris build. The generation
+procedure is in `Universe/scripts/reach-ephemeris/README.md`. See the
+[redistribution register](development/REACH-V17-AUDIT-01-REDISTRIBUTION.md)
+for the local-only data boundary.
+
 Set a fixed `BUILD_ID` for a repeatable bundle reference. `npm ci` uses
 Universe's lockfile. The Reach package build removes upstream logo, favicon,
 social preview, `robots.txt`, and `sitemap.xml` files from `dist`, removes
@@ -90,6 +98,11 @@ For example, from PowerShell in the Screensaver checkout after both builds (choo
 $hostRepo = (Resolve-Path .).Path
 $webRepo = (Resolve-Path ..\Universe).Path
 $packageRoot = Join-Path $hostRepo 'artifacts\v1.2.0\TheReachScreensaver-1.2.0-win-x64'
+$localEphemeris = Get-ChildItem -LiteralPath "$webRepo\dist" -Recurse -Force |
+  Where-Object { $_.Name -match '^(reach-kernel|positions\.bin)$|\.bsp(\.lbl)?$|-horizons\.json$' }
+if ($localEphemeris) {
+  throw 'This build contains local ephemeris data. Assemble a fresh standard package.'
+}
 New-Item -ItemType Directory -Path $packageRoot, "$packageRoot\licenses", "$packageRoot\docs" | Out-Null
 Copy-Item "$hostRepo\publish\win-x64\TheReachScreensaver.scr", "$hostRepo\publish\win-x64\TheReachScreensaver.exe", "$hostRepo\publish\win-x64\LICENSE", "$hostRepo\publish\win-x64\PRIVACY.md", "$hostRepo\publish\win-x64\CREDITS.txt" -Destination $packageRoot
 Copy-Item "$hostRepo\README.md", "$hostRepo\BUILD_FROM_SOURCE.md" -Destination $packageRoot
