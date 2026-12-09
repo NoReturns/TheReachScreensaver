@@ -256,7 +256,7 @@ authoritative science state from the primary. Preserve the ordinary
 desktop workload, and obtain separate authorization for physical
 three-monitor acceptance.
 
-## Audit 03 - voyage timing and pacing (accepted)
+## Audit 03 - voyage timing and pacing
 
 Aster accepted Audit 03 for documentation closeout on December 7, 2026.
 It covered all **250 destinations**, including **49 Solar System stops**,
@@ -277,11 +277,16 @@ reference (T01). Its visible impact remains unmeasured. Shared findings
 with Audit 04 are recorded once under
 [Shared timing and animation follow-ups](#shared-timing-and-animation-follow-ups).
 
-Audit 02 uses the frozen Audit 01 scientific chords to compare orderings.
-Wait for route selection before choosing final pacing. Review travel and encounter durations
-individually, based on framing, cue legibility and each leg's role in a
-sequence. Preserve treatments that benefit from their current dwell. Carry
-Solar System pacing into the modernization review.
+The D-H follow-up reconciles the historical timing inventory to the
+accepted route. At development level D-H has ten directed zero-distance
+legs. The recomputed control remains 133,591 / 290,084 / 446,577 seconds.
+The follow-up recommends reviewing the curated individual profile
+alongside the unchanged control and the narrower engagement profile.
+Aster and owner selection is required before implementing timing changes.
+Keep any approved timing trial isolated and validate preparation, camera
+continuity, restored phase duration, and primary/follower behavior.
+[D-H pacing analysis](REACH-V17-AUDIT-03-DH-PACING-ANALYSIS.md) /
+[Compatibility and preparation](REACH-V17-AUDIT-03-DH-COMPATIBILITY.md).
 
 [Timing integrity](REACH-V17-AUDIT-03-TIMING-INTEGRITY.md) /
 [Destination timing inventory](REACH-V17-AUDIT-03-DESTINATION-TIMING-INVENTORY.md) /

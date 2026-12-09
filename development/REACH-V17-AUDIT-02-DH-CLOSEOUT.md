@@ -41,7 +41,7 @@ prepared arrivals, native modes and historical checkpoint compatibility
 for any production adoption.
 
 `ReachKernelEphemeris.load` initializes an 83,733,696-byte ArrayBuffer
-independently on each display page. During consolidated performance review,
+independently on each long-ephemeris display page. During consolidated performance review,
 determine whether each follower needs the full provider, or whether the
 primary can supply authoritative scientific state while the follower keeps
 the data necessary for local rendering. Measure startup validation,
@@ -52,8 +52,9 @@ Provider sharing remains a research item.
 
 Installed V17 and the rollback payloads matched their manifests during
 the isolated review. The V17 owner journey advanced during ordinary
-playback before the isolated windows opened. The 42 production profile
-and log changes predated the first isolated window, and all nine older
-decoded journey records matched. The isolated test's raw before/after
+playback before the isolated windows opened. Of 42 differing production
+profile and log entries, the latest surviving changed-file write predates
+the first isolated window. All nine older decoded journey records matched.
+The isolated test's raw before/after
 profile comparison was not byte-identical. Production installation
 remains outside this acceptance.

@@ -1,0 +1,252 @@
+# Stable ID | C hold (seconds, or keep) | C inbound emphasis | Specific review reason
+# Emphasis is a test intent, resolved per directed leg with adjacency and safety constraints.
+earth|keep|scale|Both the opening globe and final homecoming need a distinct framing beat.
+iss|20-35|link|The station silhouette and solar arrays resolve quickly after leaving Earth.
+moon|16-28|scale|Keep limb clearance and sufficient angular sweep across the cratered face.
+hubble|20-34|link|The barrel and solar panels read in a compact pass before JWST.
+jwst|25-42|link|Leave time to distinguish the mirror assembly from the sunshield.
+sun|48-90|scale|A disc-to-corona look marks the move from the near-Earth craft into the inner system.
+parker|48-105|setup|Heat-shield orientation and solar glare are more useful than a long fixed craft track.
+mercury|28-72|link|Read the crater field and day-night boundary after Parker.
+venus|34-88|normal|Give the cloud-covered disc and limb time without implying rapid surface motion.
+mars|48-105|scale|Surface contrast establishes the parent before the two moon flybys.
+phobos|15-26|link|The irregular silhouette needs a side view close to Mars.
+deimos|12-22|link|Use a briefer sweep after Phobos to keep the two silhouettes distinct.
+vesta|24-60|normal|The small body benefits from a turn that exposes shape and relief.
+ceres|32-78|link|A rounded dwarf-planet portrait contrasts with nearby Vesta.
+jupiter|52-115|scale|The banded parent globe establishes scale before the Jovian moons.
+juno|46-105|setup|Allow a clear view of the spacecraft against Jupiter before returning to natural bodies.
+io|18-30|link|Sulfur coloration and Jovian background reward a longer first moon pass.
+europa|16-28|link|Retain enough sweep to read the bright fractured surface.
+ganymede|14-25|link|Use the largest moon as a visual comparison within the four-moon sequence.
+callisto|12-23|link|Its darker cratered portrait closes the moon block without a repeated long dwell.
+comet-67p|keep|protect|Keep the bilobed nucleus and jet reveal while the cold mesh worker can still lag.
+saturn|55-115|scale|The ring opening, disc and shadow need time before the repeat moon flybys.
+mimas|14-25|link|Give the large crater a clear limb crossing.
+enceladus|18-30|link|The bright ice and small silhouette justify a distinct beat after Mimas.
+tethys|12-23|link|A shorter cratered-moon view offsets the longer Enceladus pass.
+dione|13-24|link|Give the surface contrast one readable camera sweep.
+rhea|12-22|link|Use a brief contrasting view before the more distinctive Titan.
+titan|20-32|link|Allow the hazy limb and atmospheric silhouette to register.
+iapetus|16-29|link|Let the contrasting terrain remain legible at the Saturn-family exit.
+halley|keep|protect|Preserve the comet coma cue and existing fixed observation.
+uranus|38-90|scale|The tilted parent establishes the frame for its five moons.
+miranda|15-27|link|Give the irregular surface relief more room at the start of the Uranian sequence.
+ariel|12-23|link|A compact flyby contrasts its brightness with Umbriel next.
+umbriel|12-24|link|Allow time for the low-contrast dark disc to become readable.
+titania|14-26|link|Use the larger disc as a reset in the repeated moon cadence.
+oberon|13-24|link|Close the Uranian family with one complete cratered-limb sweep.
+neptune|42-96|scale|The outer giant's atmosphere marks another scale step before Triton.
+triton|18-30|link|Keep the retrograde satellite distinct from the parent and earlier moon families.
+pluto|44-96|scale|Give the surface and the paired setting time before the Charon handoff.
+charon|18-31|link|The Pluto-Charon pairing needs clearance and a distinct second silhouette.
+haumea|keep|protect|Keep the existing irregular-body and ring-opening choreography.
+makemake|32-76|normal|A compact outer-body portrait separates Haumea from the approaching craft.
+newhorizons|44-95|setup|Retain the spacecraft context before Arrokoth while allowing for representative model limitations.
+arrokoth|keep|protect|The contact binary's two lobes and cold worker promotion need the existing fixed view.
+eris|32-77|normal|Finish the large-body portraits before the run of outward probes.
+pioneer11|42-95|link|Give the first Pioneer enough time to establish the antenna silhouette.
+pioneer10|38-86|link|The related Pioneer view warrants less repeat tracking.
+voyager2|44-100|link|Allow the shift from Pioneer to Voyager geometry to register.
+voyager1|52-115|scale|Keep a final spacecraft beat before the stellar scale transition.
+star:c64548|40-78|scale|Proxima links the outbound probes to the Alpha Centauri branch.
+alpha-centauri-ab|keep|protect|Preserve all nine binary shots, exact durations and the overview-to-components story.
+l-v17-luhman16|keep|setup|The brown-dwarf pair warrants time after its late geometric reveal.
+star:c108500|38-68|link|Give the nearby red dwarf a compact comparison after Luhman 16.
+star:c49269|38-70|link|A shorter red-dwarf portrait interrupts repetition with Wolf 359.
+star:c29786|44-82|normal|Let the bright Sirius A portrait reset the neighboring-star sequence.
+star:c15247|40-76|normal|Keep a comparable nearby-star interval into Tau Ceti.
+star:c7458|40-76|link|A compact Sun-like comparison works next to Epsilon Eridani.
+star:c109365|36-64|link|The dim red dwarf is a brief contrast with Tau Ceti.
+star:c80155|38-70|link|Differentiate consecutive nearby dwarfs without adding a long generic wait.
+star:c83130|44-86|normal|Vega's brighter portrait prepares the move into the HR 8799 system.
+l-v17-hr8799|keep|protect|Preserve the four-planet choreography and its explicit model-time mapping.
+star:c19796|40-78|normal|The giant portrait contrasts with the modeled young planetary system.
+l-v16-mira|keep|setup|Retain enough view to differentiate the star and the ultraviolet wake.
+l-pleiades|48-92|scale|A multiple-star cluster field benefits from a wider scan after Mira.
+star:c25822|45-87|normal|Keep the red supergiant portrait as a distinct landmark between cluster and disc views.
+l-v17-gworionis|keep|setup|The misaligned rings need their existing layered reveal.
+star:c22577|40-78|normal|A bright blue stellar portrait contrasts with the preceding disc and Orion's nebula.
+l-m42|48-95|setup|The bright core and extended nebular structure need a useful scan.
+l-v17-wasp121|keep|setup|Keep the atmospheric layers and late reveal aligned with the authored view.
+l-vela|47-90|setup|Allow a pulse/beam viewing interval without treating display alias as physics.
+l-v17-pds70|keep|setup|Keep the authored view through the disc gap and companion context.
+l-v16-ar-scorpii|keep|setup|Preserve the timed beam and compact binary viewpoint.
+l-v17-barnard68|keep|normal|Allow the dark cloud outline to emerge against the field.
+star:c73646|41-80|normal|Antares provides a bright red portrait after the dark cloud.
+l-helix|48-91|setup|Allow the central opening and surrounding shell to read separately.
+l-v16-r-aquarii|keep|protect|Hold the existing jet/camera cues and review the duplicate-star gate independently.
+l-v17-radcliffe|keep|protect|Preserve the deliberate 8-second approach fade and flag the modeled future phase for separate review.
+l-v17-hh211|keep|setup|Keep the narrow jets and bow shocks readable through the authored passage.
+star:c10818|42-79|normal|A brief bright-star pause separates the jet and planetary nebula.
+l-m27|45-86|normal|Give the two lobes a readable comparison with the next ring-shaped nebula.
+l-m57|45-87|link|A compact annulus portrait follows the broader Dumbbell without a second long cruise.
+star:c92866|41-78|normal|The isolated bright star changes visual density after M57.
+l-v16-guitar-nebula|keep|setup|Keep the bow-shock outline and its elongated trail visible through their scan.
+l-v17-epsaur|keep|setup|Preserve the occulting disc reveal after its late visibility gate.
+l-v16-spaghetti|keep|setup|The low-contrast filaments reward the existing authored framing.
+a0620|48-94|protect|Retain the close accretion read and allow for unmeasured first-use shader latency.
+l-v16-red-rectangle|keep|protect|Keep its banded geometry and existing star-suppression review gate.
+l-v16-double-pulsar|keep|setup|Retain the staged binary and beam geometry rather than relying on added dwell to cure alias.
+l-lich|46-91|setup|Give the pulsed beam and planetary context a distinct interval.
+l-m8|46-88|normal|The Lagoon's extended structure needs a scan before the Eagle.
+l-m16|51-97|normal|Allow a second look at the pillars within the natal field.
+l-v17-wr140|keep|setup|Keep the dust shells and the mapped orbital-cycle demonstration aligned.
+l-v17-llpegasi|keep|setup|Keep the line-of-sight parallax that makes the spiral convincing.
+l-v13-boomerang|keep|normal|Preserve the changing view of the cold bipolar form.
+l-v16-sn1006|keep|setup|Leave enough time for the shell and contrasting rims to read.
+l-v16-fleming1|keep|setup|Preserve the opposing jets and knot spacing through the existing view.
+star:l3|keep|protect|Keep the bright star and Homunculus contrast with its separately gated layer.
+l-carina|50-95|setup|Widen from Eta Carinae to the parent complex and identify its dense structure.
+l-omegacen|46-88|normal|A cluster scan changes the visual texture after Carina.
+l-v17-ss433|keep|protect|Preserve the precession staging and the final wide W50 span.
+l-v16-ck-vul|keep|setup|Hold the faint lobes long enough to read with the remnant context.
+v404|49-96|protect|Preserve time for the tracked accretion view and unproven cold readiness.
+cygx1|keep|protect|The BlackHolePass first-use spike prevents an evidence-based cruise reduction here.
+l-v17-pa30|keep|setup|Preserve the remnant's radial filament read during the existing treatment.
+l-casa|46-94|setup|The remnant shell deserves more useful dwell than generic transit.
+l-m1|48-95|normal|Read the Crab remnant before changing camera scale to its pulsar.
+l-crabpsr|47-92|setup|Keep the core view and pulsar cue separate from the remnant, with alias risk open.
+l-v838-echo|keep|protect|Protect its 24-second echo sequence and any later cue-specific review.
+l-v17-africa|keep|protect|Retain existing approach margin pending the documented GPU headroom review.
+l-sgr-stream|keep|scale|Use the broad tidal field to lead into Galactic structures of different origin.
+l-v13-fermi|keep|scale|Preserve the lobes against the Galactic orientation.
+l-v17-radioarc|keep|setup|Allow the contrasting filaments to set up the adjacent Galactic Centre close view.
+sgra|keep|protect|Preserve all eight lensing segments and the explicit 136-second save-compatible sequence.
+galaxy:g0|keep|scale|Keep the Galactic establishing view distinct from its zero-chord nucleus.
+l-v16-magellanic-stream|keep|protect|Leave the production preview-clock defect outside pacing changes.
+galaxy:g4|44-88|scale|Give the SMC host view a distinct beat after its extended Stream.
+l-v13-e0102|keep|setup|Preserve the remnant structure within its SMC context.
+l-ngc346|48-93|normal|Give the cluster and adjacent star-forming field enough time for context.
+l-v13-smcx1|keep|protect|Keep the compact-source presentation distinct from nearby nebular objects.
+l-ngc602|44-86|link|Use its compact star-forming complex as the tail of the SMC chapter.
+galaxy:g3|keep|scale|Establish the LMC before its cluster, remnant and compact-source examples.
+l-30dor|52-97|setup|The bright nebula and its embedded stellar region justify an anchoring hold.
+star:l15|44-85|link|Zoom the story from 30 Doradus to its massive member without repeating the full host buildup.
+l-v14-vfts352|keep|setup|Keep the contact binary geometry and its contrast with the neighboring massive star.
+l-sn1987a|keep|setup|Preserve the remnant rings and the historical transient context.
+l-v16-snr0509|keep|setup|Retain the shell silhouette as a different remnant stage and morphology.
+l-v12-n49|keep|normal|Give the irregular shock front its existing fixed scan.
+star:l17|43-85|normal|The red supergiant contrast separates two SNR encounters.
+l-v13-snr0540|keep|setup|Keep the compact remnant and surrounding structure distinct from WOH G64.
+l-v12-n44|keep|normal|Preserve the superbubble cavity view before the compact sources.
+lmcx1|50-96|protect|Keep the close accretion view readable against the companion.
+l-ngc1850|47-90|link|A cluster field provides a short visual reset between the two LMC accretors.
+lmcx3|48-93|protect|Preserve its close binary framing and retain cold preparation margin.
+l-v13-hh1177|keep|setup|Keep the opposing jet structures legible before changing satellite systems.
+l-v13-fornax5|keep|normal|A globular cluster makes a compact departure from the Magellanic sequence.
+l-v12-ngc6822|keep|scale|Let the resolved dwarf morphology establish a new Local Group neighborhood.
+l-v13-ngc185|keep|normal|Spell out the transition from a dwarf portrait to Andromeda's wider field.
+galaxy:g1|50-97|scale|The host disc deserves an establishing view before the co-anchored nucleus.
+m31star|48-93|protect|Preserve the separate compact-source framing despite the shared Andromeda anchor.
+l-g1|45-87|link|A globular cluster within the M31 chapter needs a useful scale step.
+l-ngc206|46-89|link|Read the association as a different member-scale field.
+l-v12-m31nova|keep|setup|Preserve the transient cue and revisit any time extension only with a boundary test.
+star:l23|43-82|link|Give the V1 Cepheid an identity beat within the M31 historical sequence.
+l-v13-sn1885a|keep|setup|Keep the historical transient's M31 backdrop aligned during the hold.
+galaxy:g5|40-78|link|M32's compact profile should contrast with the wider M110 immediately after it.
+galaxy:g6|41-79|link|Use the diffuse satellite as a short comparison before Triangulum.
+galaxy:g2|48-94|scale|Establish the Triangulum disc before the nebular and accretor encounters.
+l-ngc604|50-92|link|Allow the nebular field structure to read when leaving the host overview.
+m33x7|keep|protect|Retain the 24-second close framing and verify core and donor together.
+l-v12-wlm|keep|normal|Use the isolated dwarf as the end of the Local Group sequence.
+l-v13-ngc300ulx1|keep|setup|Separate the compact accretor from the adjacent NGC 300 host view.
+galaxy:g16|45-89|normal|The host disc contextualizes ULX-1 before shifting to NGC 55.
+l-v15-ngc55|keep|setup|Preserve the star-forming detail and existing duplicate-suppression gate.
+l-v13-s26|keep|setup|Retain the jet-bubble interpretation and contrast with the nearby host fields.
+galaxy:g14|50-94|scale|Keep the inclined Sculptor Galaxy image as a morphological landmark.
+l-v13-ngc247|keep|normal|Retain the disc structure and local-group comparison with NGC 253.
+l-v12-ic342|keep|setup|Preserve the obscured spiral's visibility and authored composition.
+l-v15-ngc1569|keep|setup|Keep the starburst field and dense cluster structure visible.
+l-v13-mrk71|keep|setup|Preserve the compact star-forming knot and its host context.
+galaxy:g19|50-94|scale|Establish M81 before its supernova and neighboring galaxies.
+l-v13-sn1993j|keep|setup|Keep the radio-stage event window tied to its existing clock.
+galaxy:g20|49-93|normal|Give the edge-on burst morphology its own contrast after the M81 transient.
+l-v13-frb20200120e|keep|setup|Preserve the localized burst and cluster context.
+l-v15-holmberg2x1|keep|setup|Let the compact source and local nebula stand apart from the FRB treatment.
+l-v12-ngc4449|keep|setup|Preserve the structured starburst motion for its existing duration.
+l-v15-cloud9|keep|setup|A low-contrast gas field benefits from the authored hold and cautious entry.
+galaxy:g33|46-86|normal|Give the central dust lane the time needed to distinguish the Black Eye.
+l-v15-ngc4214|keep|setup|Retain the compact star-forming regions across the existing camera path.
+l-v15-ngc4490|keep|setup|Keep both interacting components and their connection readable.
+galaxy:g36|44-85|normal|A Seyfert host resets the sequence before the explicit companion framing.
+galaxy:g23|48-94|setup|Preserve the companion arc and time for the related disc morphology.
+l-v12-ngc5474|keep|normal|The off-centered companion adds a short morphological contrast before M101.
+galaxy:g22|47-90|normal|A face-on disc scan makes a useful foil to neighboring asymmetry.
+l-v13-ngc4631|keep|setup|Retain the elongated disc with its contextual structure.
+galaxy:g24|49-92|setup|Give the dust lane and bulge time within the fixed photographic aim.
+l-v12-ngc5253|keep|setup|Keep the compact radio nursery distinct from the adjacent giant galaxies.
+galaxy:g17|48-93|normal|Read the dust lane and host structure before the separate nucleus.
+cenastar|48-94|protect|The shared host anchor still requires a separate accretion reframe.
+l-v13-circinusmasers|keep|setup|Preserve the maser geometry as a different compact-source view.
+l-v12-ngc404|keep|protect|Keep the foreground reversal and the authored depth threshold intact.
+l-v12-ngc6946|keep|protect|Retain all four Fireworks pulse windows and the final six-second tail.
+l-v15-n6946bh1|keep|setup|Keep the compact transient distinct after the host's multi-event sequence.
+galaxy:g48|48-92|setup|Give the thin disc and dust lane time in the authored aim.
+l-v12-ngc4625|keep|setup|Keep the outer ultraviolet disc visible beyond the bright core.
+l-v13-ngc4522|keep|scale|Establish stripped material as a Virgo environmental example.
+l-v12-m60ucd1|keep|setup|Preserve the compact view after the extended stripped field.
+l-v13-ngc4550|keep|setup|Keep the two populations readable without implying that longer dwell changes their physics.
+galaxy:g25|50-95|scale|Establish Virgo A before the co-anchored M87* close view.
+m87star|49-97|protect|Keep the core view and renderer margin at the fifth coincident transition.
+l-markarian-chain|keep|scale|An extended group sweep needs context after the isolated black hole.
+l-v15-ic3418|keep|setup|Preserve the stripped tail and knots in the Virgo chapter.
+l-v13-m49|keep|normal|Use the bright elliptical as a morphology contrast before the bridge.
+l-v16-virgo-bridge|keep|protect|Retain the low-surface-brightness bridge and existing duplicate suppression.
+l-v12-ngc4532|keep|setup|Keep the extended trail readable as a contrast with the Virgo bridge.
+galaxy:g54|53-99|setup|Give the two interacting systems and tidal tails a readable pass.
+l-v15-ngc4651|keep|setup|The stellar stream needs enough time for the umbrella outline to register.
+l-v15-ngc3079|keep|setup|Preserve the bubble structure above the inclined host.
+l-v12-m77|keep|setup|Keep both the central source orientation and cone visible.
+galaxy:g49|48-92|normal|Make the barred spiral a sustained morphological comparison.
+l-v15-leda074886|keep|normal|Keep the unusual projected shape as a compact contrast to the preceding bar.
+l-v14-df2|keep|normal|Give the diffuse galaxy and sparse visual anchors the existing dwell.
+galaxy:g51|50-96|scale|The large-scale host and radio context reset the regional sequence.
+l-v15-ngc3314|keep|setup|Keep the distinct overlapping discs and foreground dust readable.
+l-ngc4650a|keep|setup|Preserve the contrasting planes of the polar ring and host.
+l-v14-gw170817|keep|setup|Retain the localized transient view and its host context.
+l-v16-ngc4622|keep|setup|Allow the spiral-arm comparison as a different morphology beat.
+l-v14-ngc5291|keep|setup|Preserve the ring and distinct condensations in the debris.
+l-v15-at2018cow|keep|setup|Retain its transient brightness staging as a change from static galaxy portraits.
+l-v14-ngc6240|keep|setup|Keep multiple nuclei readable in the disturbed host.
+l-v15-ngc4676|keep|setup|Give both tails of the Mice their existing traversal.
+l-v14-abell1367|keep|scale|Let the faint gas cloud register against the cluster-scale scene.
+l-v16-penguin-egg|keep|setup|Retain the contrasting galaxy shapes and their pair context.
+l-v16-at2019qiz|keep|setup|Keep the transient sequence distinct from the preceding interacting pair.
+l-v17-threec75|keep|protect|Retain the twin-source camera and mapped local illustration time.
+l-v14-ngc1275|keep|setup|Keep the filament network and bright core distinct within its cluster setting.
+l-v16-taffy|keep|setup|Keep the intergalactic bridge and both discs readable.
+galaxy:g56|52-98|scale|Allow a scan across distinct members of the Quintet.
+l-v14-ugc3697|keep|normal|The bent edge-on disc makes a concise shape contrast.
+l-v15-am0644|keep|setup|Preserve the luminous ring and center relationship.
+l-v15-pictora|keep|setup|A longer approach accent gives the broad jet and terminal feature context.
+l-v14-abell3376|keep|scale|Use the cluster field to establish the large separation between radio features.
+galaxy:g55|51-96|setup|Show the outer ring, spokes and central structure before the lens sequence.
+l-v14-einsteincross|keep|setup|Keep the foreground-centre and four image positions legible.
+l-v15-jo206|keep|setup|Retain the stripped tendrils and host contrast.
+l-v14-bootes|keep|scale|Give the void context before the direct handoff to Sloan's dense wall.
+l-v14-sloan|keep|scale|Keep the sparse-to-dense composition change visible from the new predecessor.
+l-v16-3c321|keep|setup|Retain the contrast between the jet and the paired host context.
+l-tadpole|keep|setup|Allow the long tail to remain visible through the authored framing.
+l-v15-arp194|keep|setup|Keep both interacting systems and the bridge in the existing observation.
+l-v14-hannysvoorwerp|keep|setup|Preserve the contrast between the ionized cloud and its host.
+l-v16-3c236|keep|scale|The extended radio structure justifies a buildup rather than another short juxtaposition.
+l-v14-quipu|keep|scale|Preserve a sense of expansion when moving to the extended structure.
+l-v14-3c273|keep|setup|Retain the active nucleus and jet as a compact contrast after Quipu.
+l-v16-zigzag|keep|protect|Keep the ordering of the two lens planes and allow cold shader margin.
+l-v17-j1531|keep|protect|Preserve the authored structure and multiple visual features during the fixed hold.
+galaxy:g57|keep|setup|Retain the ring comparison before the transient lens sequence.
+l-v14-refsdal|keep|protect|Keep the timed multi-image event and lens geometry synchronized.
+l-v16-3c279|keep|setup|A compact active nucleus changes visual density between lens encounters.
+l-v14-sunburst|keep|setup|Preserve the multiple images and foreground geometry.
+l-v14-bullet|keep|scale|Keep the different structure tracers readable at cluster scale.
+l-v14-at2022tsd|keep|protect|Preserve the fast transient staging at the beginning of the late excursion.
+l-v16-dragon-arc|keep|protect|Preserve the lensed arc layers and their cold preparation margin.
+l-v15-rbh1|keep|setup|Keep the narrow trail readable after the broad lensed arc.
+l-v14-j0313|keep|scale|Make the deep quasar a scale landmark without setting its duration from chord length.
+l-v17-slug|keep|protect|Keep the low-contrast extended field and existing fixed hold.
+l-v15-orc1|keep|setup|Give the faint radio ring its own reveal after the diffuse nebula.
+l-v15-infinity|keep|setup|Retain the interacting components and their central relationship before the transient.
+l-v15-at2022cmc|keep|protect|Preserve the jetted transient staging before the new Hoag handoff.
+l-hoag|keep|protect|Retain the 24-second ring reveal and its late cues ahead of the current turnaround.
+l-v14-herculesa|keep|protect|Preserve the 45-second reversal hold and radio-banded reveal in the outbound authored pose.

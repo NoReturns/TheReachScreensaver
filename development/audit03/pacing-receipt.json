@@ -1,0 +1,148 @@
+{
+  "canonicalUniverse": "77b1a92e6f8d6b84a1b6dd1890acae40fbee5a0f",
+  "acceptedRouteFileSha256": "af0bac646f5b40ab050d036982896196e6f934f655837ef4dba8af176018ead0",
+  "outboundIdentitySha256": "52576eb9d10697d9278da13126e0a522282e7064c3e28856f157a70292c23cd0",
+  "jumpIdentitySha256": "f53333bd8f493fcf8bd46768a006104404a51371e159613f95ea26c6be81f265",
+  "destinations": 250,
+  "directedLegs": 498,
+  "zeroDirectedLegs": [
+    106,
+    113,
+    138,
+    177,
+    188,
+    311,
+    322,
+    361,
+    386,
+    393
+  ],
+  "scientificBasisCounts": {
+    "provisional": 262,
+    "compatibility": 20,
+    "evaluated": 216
+  },
+  "profiles": {
+    "A": {
+      "roundTrip": [
+        133591,
+        290084.0,
+        446577
+      ],
+      "roundTripDeltaPct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phaseSeconds": {
+        "cruise": [
+          109860,
+          259935.0,
+          410010
+        ],
+        "observation": [
+          18373,
+          24413.0,
+          30453
+        ],
+        "flyby": [
+          504,
+          882,
+          1260
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ]
+      },
+      "changedCruises": 0,
+      "changedHolds": 0,
+      "longestConsecutiveCruisesAtLeast570Midpoint": 419
+    },
+    "B": {
+      "roundTrip": [
+        133591,
+        276914.0,
+        420237
+      ],
+      "roundTripDeltaPct": [
+        0.0,
+        -4.5401,
+        -5.8982
+      ],
+      "phaseSeconds": {
+        "cruise": [
+          109860,
+          247000.0,
+          384140
+        ],
+        "observation": [
+          18373,
+          24248.0,
+          30123
+        ],
+        "flyby": [
+          504,
+          812.0,
+          1120
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ]
+      },
+      "changedCruises": 152,
+      "changedHolds": 17,
+      "longestConsecutiveCruisesAtLeast570Midpoint": 113
+    },
+    "C": {
+      "roundTrip": [
+        134437,
+        255798.5,
+        377160
+      ],
+      "roundTripDeltaPct": [
+        0.6333,
+        -11.8192,
+        -15.5442
+      ],
+      "phaseSeconds": {
+        "cruise": [
+          109860,
+          226977.5,
+          344095
+        ],
+        "observation": [
+          19103,
+          23105.0,
+          27107
+        ],
+        "flyby": [
+          620,
+          862.0,
+          1104
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ]
+      },
+      "changedCruises": 387,
+      "changedHolds": 106,
+      "longestConsecutiveCruisesAtLeast570Midpoint": 5
+    }
+  },
+  "recommendedForReview": "C",
+  "evidenceSha256": {
+    "source-control.json": "814f5c18498ec812f909fff7fc37ec62b381043056b79da1225a35359afe8834",
+    "destinations.json": "d7e177650f52865a2597befb3de15b3280bddeed754cd0bb4a034c84d1272874",
+    "directed-legs.json": "36ad23b5a6710f9bbd8323172090cd6dc70e83af4af95cc6940d5413d4f55407",
+    "profiles.json": "aeeda27f9a5a442b3884ce18a971bde5daebb95999484d8d2526f4701954b6df",
+    "phase-allocation.svg": "adb9c59dd596b999e70d4e4c9ca7ebc89c2e7f5abe71e3ca1fe156b904f7db23",
+    "regional-allocation.svg": "2632b6052bc3dea85b5938aee15e7c777142b8861e8baf6eb8ba4dbf04bc4dcf",
+    "protected-state.json": "13f43d04cd1f6c47ceeb9ce0527aa0f2b6a11a2fe6c0c09f24f2c8e44bf82372"
+  }
+}
