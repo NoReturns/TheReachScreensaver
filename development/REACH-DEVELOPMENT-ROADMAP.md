@@ -6,7 +6,7 @@ Effective November 28, 2026, Reach develops independently. Use independent astro
 
 ## Current production and owner checks
 
-**V17 is accepted and installed as the current production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. Production has **250 unique destinations**, **498 directed legs** and Hercules A as the permanent turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.
+**V17 is accepted and installed as the current production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. Production has **250 unique destinations**, **498 directed legs** and Hercules A as the current turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.
 
 **Installation.** The installation replaced the program folder only after verified backups:
 
@@ -76,7 +76,7 @@ They do not substitute for visual integrity.
 ## V17 status: accepted and installed
 
 V17 completes the initial **250-destination milestone**: 250 unique
-destinations, 498 directed legs, and Hercules A as the permanent turnaround at
+destinations, 498 directed legs, and Hercules A as the current turnaround at
 jump token 176, immediately after Hoag's Object. Its checkpoint key is
 `the-reach:journey:v17` with itinerary version 17. The modeled midpoint round
 trip is **3 days, 8 hours, 34 minutes, 44 seconds**, about 7 hours longer than
@@ -235,14 +235,15 @@ and [physical acceptance plan](REACH-V17-AUDIT-01-PERFORMANCE.md).
 [Destination inventory](REACH-V17-AUDIT-01-DESTINATION-INVENTORY.md) /
 [Remediation plan](REACH-V17-AUDIT-01-REMEDIATION-PLAN.md).
 
-## Audit 02 - route analysis (selection pending)
+## Audit 02 - D-H selected for isolated integration
 
 The frozen Stage 4G scientific baseline is verified. Aster accepted the
 report and independently checked all four original route proposals.
 Curated Exploration is the preferred architecture. D-H moves Hoag's Object
 to the final approach and preserves the roster, token mapping, turnaround
-and exact reverse order. Explicit owner selection of D or D-H opens
-isolated integration under a new itinerary version and journey key.
+and exact reverse order. The owner selected D-H for isolated integration
+under a new itinerary version and journey key. Hercules A at token 176
+remains the turnaround for the 250-destination route and immediate remediation.
 Aster and owner review of the isolated evidence precedes promotion.
 See the [Audit 02 report](REACH-V17-AUDIT-02-ROUTE-ANALYSIS.md)
 and [roadmap proposal](REACH-V17-AUDIT-01-ROADMAP-PROPOSAL.md).
@@ -358,6 +359,14 @@ and evaluated **three separate cosmological landmark classes**. The landmark
 classes cover the CMB and surface of last scattering, the observable particle
 horizon, and the transition from galaxy surveys to reconstructed matter
 distribution.
+
+The future deep-universe expansion will culminate in a sequence through
+the observed CMB last-scattering region and the observable particle
+horizon, followed by The Journey Home. The last-scattering region is
+the finite region from which the observed CMB photons last scattered.
+The particle horizon is the observer-dependent limit on causal contact
+since the beginning of cosmic expansion. The expansion and finale are
+separate development work.
 
 Aster recommends promoting **South Pole Wall**, **Eridanus Supervoid** and
 **MoM-z14** to preview consideration, bringing the proposed preview roster

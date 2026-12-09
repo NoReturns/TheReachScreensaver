@@ -40,7 +40,7 @@ This proposal retains every entry in the
 - Audit 04 renderer maintenance. Keep the Cygnus X-1 BlackHolePass first-use
   hitch open. Test cold and ordinarily prepared approaches separately.
   [Roadmap](REACH-DEVELOPMENT-ROADMAP.md#audit-04---animation-and-encounter-motion-accepted)
-- Audit 02. Obtain the owner's explicit selection of D or D-H after
+- Audit 02. Integrate the owner's selected D-H route after
   [route-data acceptance](REACH-V17-AUDIT-02-CHECKPOINT.md). Integrate in
   isolation with a distinct itinerary version and journey key. Take the
   deterministic, transition and performance evidence to Aster and the
