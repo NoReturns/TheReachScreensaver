@@ -1,0 +1,2 @@
+WOH G64 convection identity and wall-clock phase regression passed.
+exit 0

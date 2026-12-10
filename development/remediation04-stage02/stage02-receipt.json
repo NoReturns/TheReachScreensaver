@@ -1,0 +1,94 @@
+{
+ "createdUtc": "2026-12-10T15:47:49+00:00",
+ "universe": {
+  "head": "3b946ea7a46aa66de1baa7989ac0648892319637",
+  "branch": "dev/2026-11-15-rendering-checkpoint",
+  "uncommitted": {},
+  "stage01Base": "9819c91e2d6d90ec42dfb97932d8fc9f163dc8ae",
+  "changedSinceStage01": {
+   "src/core/Engine.ts": {
+    "sha256": "0730b39dda615ecadd4c594ac89886c40c6c51f3bb0bfc9c71b8c9dfc4a33675",
+    "blob": "d59ad6e43b376665ca599a7b375cc1d112ecaf3e"
+   },
+   "src/galaxy/ProcStars.ts": {
+    "sha256": "81cee5e32c409aae3a8e9b20742d7f037864dbd8042ced736fcf4f165018a848",
+    "blob": "b7d6634b37f6621fc4d154a99fcae21d9e7074fd"
+   },
+   "src/main.ts": {
+    "sha256": "16c8bb71f78ce2ce7c7959e20567c20247fe47836a53597d7e6547624262ae02",
+    "blob": "dd4fec572cf17135c2ab5c50432e6e98dbe13227"
+   },
+   "src/reach/ReachStage1View.ts": {
+    "sha256": "192448ad5989d99c62830b25cfb4ed754d52ac65d93485af0eb7da78620f2eb1",
+    "blob": "eabb78885b200df7f46c4f5a67746d896e1a14e9"
+   },
+   "src/render/BodyRenderer.ts": {
+    "sha256": "a31788219b3d0048961a267a3d2d56e004ed961275c04ddb5ad824b522d0a19c",
+    "blob": "b43dede207f112dc93b81c12f6ab652bdb749cb2"
+   },
+   "src/render/RenderReadiness.ts": {
+    "sha256": "b2a2be9b9c5ce0f18e2bb964ddee6e7a9d71f86120eea10c0632102b6535d964",
+    "blob": "d7b278d217f5564fd1f71c05c3ca5ae98d1911e9"
+   },
+   "src/render/irregular/IrregularBody.ts": {
+    "sha256": "2e5fa307d2bafd06ac63b1b9c36cfaa7eeb5d12d21dac90b87f5e820eb062372",
+    "blob": "f4e10b8c3b2c45b9ff1c43ddc5d1f76cca0c87f8"
+   },
+   "src/render/shaders/beam.vert": {
+    "sha256": "133fee51877d7642411e794e6fdf8956ae23757df74b698df288feab204e1db3",
+    "blob": "f39b1c2b47bbcb61eef3377eb1b2f95df681e215"
+   }
+  },
+  "diffStat": [
+   " 8 files changed, 567 insertions(+), 74 deletions(-)"
+  ]
+ },
+ "screensaver": {
+  "head": "fb285a6fcf0af717bf03cd43f0f57e2e58795055",
+  "branch": "dev/2026-11-15-host-checkpoint"
+ },
+ "buildIndexSha256": {
+  "baseline": "2395aa2b30c771710220589e07714d837ac74ed6b0fdfc3039b3c030d3a0b470",
+  "candidate": "c8851e54d6a24c7421fc69acf6d5416ca3680373509d3ec38794611700e3da41",
+  "prem13": "fa3178a2263a1d1324c5c50773dde77e432ab6904bddcdd0afdd9bf35f620ff9",
+  "nosupp": "de6acd788c48f57760625e5914d91d1da531770cc67f01cba602cc695eada4e8"
+ },
+ "evidence": {
+  "README.md": "3a1310d61786a54e46771f4d82910a10755a9967fbf8775f16bf0855b7c4c317",
+  "protected-state.json": "59c9c1c8bf508c86eff461dc61f72f53cf2a36cdf1ebd448fd7aa1584a0fff19",
+  "boards/pulsar-matched-board.png": "379c19a4ec534d6da897206d432ca4cb69bf3c57864863ff002381f4047a09d0",
+  "boards/redrect-hold-spot.png": "a85d6cc39416d8423f173f786af8dcfafb73abc9e50f517eb02e7724cdf92bba",
+  "boards/redrect-inbound-40s-dev7.png": "0ddd6a48df3d01bbc9ec210654a90fb41111821631dd695f51091f6660a01969",
+  "boards/redrect-outbound-40s-dev7.png": "50cf049dba447d20d83ec2810c8feb096d8d3411e81f8b7183064912f1c2cdcd",
+  "boards/redrect-outbound-waist-zoom.png": "eb791326f2ebf1e22d1d2656dc56da139b9496e48cc6e76ae24a7c47390e7df4",
+  "numeric/ambient-images-d3d11-report.json": "1d7c8f76362e448d2d4356ebc8537903a623a6b7a3d2ac3a8dc429a15f7bdc05",
+  "numeric/ambient-multi-d3d11-1280x720-report.json": "05c93fc9af6fc713c70a451bc2e8221d656ce2defd626e645002012e9392cdec",
+  "numeric/ambient-multi-d3d11-2560x1440-report.json": "948d150e8c344225450e25caaf7424a23d91c49702b10230b1070272f2bda4bd",
+  "numeric/lifecycle-results.json": "1832ced5c51bf0c4ae43cf018a2e231b8f630d53368b633a3e6d5ac5ff768f18",
+  "numeric/pulsar-images-d3d11-pixel-compare.json": "6c5e3c755e43aa2f3202ed6bd1fd90d6897c347b58d58b13b7fa094edb25686b",
+  "numeric/pulsar-images-d3d11-report.json": "09b30edfbbe87fa64b2455d4884e02b9617d670e2b43e18bb0aecd71380ab751",
+  "numeric/pulsar-perf-d3d11-1280x720-report.json": "ab1f0b61af4948c11940bd6e097c1387fd2ad80ca02c190ca57bb3483939535f",
+  "numeric/pulsar-perf-d3d11-2560x1440-report.json": "ac399d1c2ceb92e786a1a4827d39a7782da3f4a7b0441daa4711dfd98499540b",
+  "numeric/red-rectangle-uniform-traces.json": "d553d3a0eca2cf039870cb079593af06d840a990372be8bdbe234de771b297fa",
+  "panorama/panorama-summary.json": "e40629140c4b7be6a0e24b50b795aa5131fe3a939acb22ffa3d507d4f4055772",
+  "performance/app-runs-summary.json": "8d7ee517ea8ed4d9a1199bf39951725cc2365be967fc53488e67f38d1fa8c47d",
+  "performance/lens-summary-dev7.json": "82ff1b9a542cd2bfc70082b2e754ca328b81dca3ec0e47cc09ec4bb1c5487394",
+  "regression/r04s02-test-blackhole-panorama-projection.txt": "00692f3d81fea91be1180ab16b6a1398802d52fbc048b14755926023fcc60d4c",
+  "regression/r04s02-test-reach-cinematic.txt": "8bc10ba2107da400cf01ec8d01ade7d39ce1e27572a3ac05da21e9968b87ed73",
+  "regression/r04s02-test-reach-interstellar.txt": "9184f390edb12e288e195be5c51488409fe74b7c3c8bfdf275cd12e99287fb1b",
+  "regression/r04s02-test-reach-journey.txt": "7eac39244786103baaf62785bfa83d5f84706a0c591620c3e383db0f90d20295",
+  "regression/r04s02-test-reach-landmark.txt": "22b63088125bb6184c13a675580e2ef108514a1d0eac0148b6001194fcbdd33a",
+  "regression/r04s02-test-reach-lens-pilot.txt": "f445697c3f21ab97807cbebc54ab92e7a204069ef7834fc1f2f56c17efa512ef",
+  "regression/r04s02-test-reach-navigation-persistence.txt": "2f62f09ced8d400c493857dda200a17796bfc9e0511948331744052d326a0023",
+  "regression/r04s02-test-reach-sgra.txt": "ab351f9a1101f7d0d63ea4141ff0c00596e378b3e51d0a7a370c0bd86e5a7bc6",
+  "regression/r04s02-test-reach-solar-ephemeris.txt": "28d3b9e880a77975493dc7e359144c0295a4f694cfe0af4f928c22307bc5c320",
+  "regression/r04s02-test-reach-timing-boundaries.txt": "ef8b7c2021e78dca56de798230f78ac9155c3abfba840c23811287ca64b254e5",
+  "regression/r04s02-test-reach-timing-headless.txt": "aa2c9991034d2d62c5a28c4f3ea7270c86ae35b099f421c90a4b0af6ffabcf96",
+  "regression/r04s02-test-reach-timing.txt": "5799bd8f0c56090e2a202815178d3b8b289ad515f208ad15daa0cf4257cc5f0d",
+  "regression/r04s02-test-stellar-seeds.txt": "340ca9cd186750d7c64c8d24cf9f783a61847b2514c6d0ffc4d1182197eaa818",
+  "regression/r04s02-test-woh-g64.txt": "f4085730fe22f2afdc826e1b7d8ecb10c6bc399bad1b78103b29515ec0181750",
+  "regression/route-budget.json": "d486504c345f7bcd4eb674cab6d19388e12a09c1a7601580aecfbe3f63a700b4",
+  "regression/universe-production-build.txt": "6505b6b3e9a05e422b627f4011cc85c02409d55f89de7c66d74a8417e46b713b",
+  "regression/universe-tsc.txt": "28d3b9e880a77975493dc7e359144c0295a4f694cfe0af4f928c22307bc5c320"
+ }
+}

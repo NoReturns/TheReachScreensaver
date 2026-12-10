@@ -1,0 +1,2 @@
+PASS black-hole centered and unequal three-monitor projection rays, lookup, and single shadow
+exit 0

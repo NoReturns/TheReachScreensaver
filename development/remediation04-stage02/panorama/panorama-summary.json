@@ -1,0 +1,8136 @@
+{
+ "panorama/a0620-approach-40s-dev8/baseline.json": {
+  "pages": [
+   {
+    "index": 1,
+    "primary": true,
+    "frames": 1696,
+    "intervals": null,
+    "timeOrigin": 1796908096492.3,
+    "status": {
+     "sequence": 1695
+    },
+    "slowOver50": [
+     [
+      1157,
+      299.2
+     ],
+     [
+      1508,
+      88.4
+     ],
+     [
+      1609,
+      247
+     ],
+     [
+      20401,
+      115
+     ],
+     [
+      33035,
+      268.5
+     ]
+    ],
+    "readiness": {}
+   },
+   {
+    "index": 0,
+    "primary": false,
+    "frames": 1596,
+    "intervals": null,
+    "timeOrigin": 1796908100539.2,
+    "status": {
+     "sequence": 1696
+    },
+    "slowOver50": [
+     [
+      16360,
+      112.6
+     ],
+     [
+      28994,
+      266.7
+     ]
+    ],
+    "readiness": {}
+   },
+   {
+    "index": 2,
+    "primary": false,
+    "frames": 1501,
+    "intervals": null,
+    "timeOrigin": 1796908103789.1,
+    "status": {
+     "sequence": 1696
+    },
+    "slowOver50": [
+     [
+      13110,
+      111.2
+     ],
+     [
+      25743,
+      269.4
+     ]
+    ],
+    "readiness": {}
+   }
+  ],
+  "memory": [
+   {
+    "label": "browser-idle",
+    "at": null,
+    "total": 459.6,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 83.4,
+      "workingSetMB": 175.4
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 127.1,
+      "workingSetMB": 92.3
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 12.8,
+      "workingSetMB": 38.9
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.5,
+      "workingSetMB": 18
+     },
+     "renderer": {
+      "count": 9,
+      "privateMB": 226.1,
+      "workingSetMB": 404.4
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 83.4140625,
+      "workingSetMB": 175.44921875
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.62109375,
+      "workingSetMB": 7.98046875
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 127.12890625,
+      "workingSetMB": 92.31640625
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 12.78125,
+      "workingSetMB": 38.86328125
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.5390625,
+      "workingSetMB": 17.95703125
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.8828125,
+      "workingSetMB": 42.69921875
+     },
+     {
+      "pid": 1680,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.34375,
+      "workingSetMB": 43.39453125
+     },
+     {
+      "pid": 26700,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.546875,
+      "workingSetMB": 46.3359375
+     },
+     {
+      "pid": 28204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.03515625,
+      "workingSetMB": 44.21484375
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.30078125,
+      "workingSetMB": 56.0625
+     },
+     {
+      "pid": 2192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 28.21875,
+      "workingSetMB": 47.64453125
+     },
+     {
+      "pid": 27932,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.60546875,
+      "workingSetMB": 37.8984375
+     },
+     {
+      "pid": 12216,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.3125,
+      "workingSetMB": 45.578125
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.828125,
+      "workingSetMB": 40.54296875
+     }
+    ]
+   },
+   {
+    "label": "loaded-1-page",
+    "at": 3627.199999999255,
+    "total": 1309.2,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 109.5,
+      "workingSetMB": 219.3
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 461.3,
+      "workingSetMB": 207.6
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.2,
+      "workingSetMB": 41.4
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18.5
+     },
+     "renderer": {
+      "count": 11,
+      "privateMB": 705.9,
+      "workingSetMB": 908.4
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.1,
+      "workingSetMB": 18.5
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 109.4609375,
+      "workingSetMB": 219.28125
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.625,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 461.25,
+      "workingSetMB": 207.609375
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.24609375,
+      "workingSetMB": 41.4453125
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.6171875,
+      "workingSetMB": 18.5234375
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.93359375,
+      "workingSetMB": 43.26953125
+     },
+     {
+      "pid": 1680,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.35546875,
+      "workingSetMB": 43.45703125
+     },
+     {
+      "pid": 26700,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.546875,
+      "workingSetMB": 46.38671875
+     },
+     {
+      "pid": 28204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.0390625,
+      "workingSetMB": 44.265625
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.33203125,
+      "workingSetMB": 56.53125
+     },
+     {
+      "pid": 2192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 28.2265625,
+      "workingSetMB": 47.703125
+     },
+     {
+      "pid": 27932,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.60546875,
+      "workingSetMB": 37.96484375
+     },
+     {
+      "pid": 12216,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.3125,
+      "workingSetMB": 45.6484375
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.83203125,
+      "workingSetMB": 40.62109375
+     },
+     {
+      "pid": 2212,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.61328125,
+      "workingSetMB": 30.109375
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 463.08984375,
+      "workingSetMB": 472.39453125
+     },
+     {
+      "pid": 28252,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.13671875,
+      "workingSetMB": 18.47265625
+     }
+    ]
+   },
+   {
+    "label": "loaded-2-pages",
+    "at": 2839.89999999851,
+    "total": 2022.4,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 116.1,
+      "workingSetMB": 226.8
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 670,
+      "workingSetMB": 284.4
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.3,
+      "workingSetMB": 42.5
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18.7
+     },
+     "renderer": {
+      "count": 12,
+      "privateMB": 1202.5,
+      "workingSetMB": 1415.7
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 116.13671875,
+      "workingSetMB": 226.8203125
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6328125,
+      "workingSetMB": 7.9921875
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 669.99609375,
+      "workingSetMB": 284.37890625
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.29296875,
+      "workingSetMB": 42.5390625
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.640625,
+      "workingSetMB": 18.68359375
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.93359375,
+      "workingSetMB": 43.26953125
+     },
+     {
+      "pid": 1680,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.35546875,
+      "workingSetMB": 43.45703125
+     },
+     {
+      "pid": 26700,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.55078125,
+      "workingSetMB": 46.390625
+     },
+     {
+      "pid": 28204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.04296875,
+      "workingSetMB": 44.26953125
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.33203125,
+      "workingSetMB": 56.53125
+     },
+     {
+      "pid": 2192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 28.2265625,
+      "workingSetMB": 47.703125
+     },
+     {
+      "pid": 27932,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.60546875,
+      "workingSetMB": 37.96484375
+     },
+     {
+      "pid": 12216,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.31640625,
+      "workingSetMB": 45.65234375
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.83203125,
+      "workingSetMB": 40.62109375
+     },
+     {
+      "pid": 2212,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 437.9765625,
+      "workingSetMB": 449.5390625
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 516.38671875,
+      "workingSetMB": 527.62890625
+     },
+     {
+      "pid": 28252,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.234375,
+      "workingSetMB": 19.19140625
+     },
+     {
+      "pid": 24180,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.94921875,
+      "workingSetMB": 32.71484375
+     }
+    ]
+   },
+   {
+    "label": "loaded-3-pages",
+    "at": 2801.89999999851,
+    "total": 2783.4,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 137,
+      "workingSetMB": 247.7
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 904.2,
+      "workingSetMB": 358.4
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.8,
+      "workingSetMB": 43
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.8
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1707.9,
+      "workingSetMB": 1933.2
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 136.96875,
+      "workingSetMB": 247.7421875
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6328125,
+      "workingSetMB": 7.9921875
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 904.2265625,
+      "workingSetMB": 358.40234375
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.80078125,
+      "workingSetMB": 42.99609375
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.671875,
+      "workingSetMB": 18.83203125
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.93359375,
+      "workingSetMB": 43.28125
+     },
+     {
+      "pid": 1680,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.35546875,
+      "workingSetMB": 43.48828125
+     },
+     {
+      "pid": 26700,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.5546875,
+      "workingSetMB": 46.45703125
+     },
+     {
+      "pid": 28204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.04296875,
+      "workingSetMB": 44.33203125
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.33203125,
+      "workingSetMB": 56.54296875
+     },
+     {
+      "pid": 2192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 28.2265625,
+      "workingSetMB": 47.73046875
+     },
+     {
+      "pid": 27932,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.60546875,
+      "workingSetMB": 37.9765625
+     },
+     {
+      "pid": 12216,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.31640625,
+      "workingSetMB": 45.6640625
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.83203125,
+      "workingSetMB": 40.6328125
+     },
+     {
+      "pid": 2212,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 447.2890625,
+      "workingSetMB": 459.0703125
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 481.62109375,
+      "workingSetMB": 498.4609375
+     },
+     {
+      "pid": 28252,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.26171875,
+      "workingSetMB": 19.23046875
+     },
+     {
+      "pid": 24180,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 530.80078125,
+      "workingSetMB": 536.82421875
+     },
+     {
+      "pid": 28904,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.9765625,
+      "workingSetMB": 32.75
+     }
+    ]
+   },
+   {
+    "label": "mark-cruise",
+    "at": 10454.5,
+    "total": 2788.6,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 137,
+      "workingSetMB": 247.7
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 903.4,
+      "workingSetMB": 357.6
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.8,
+      "workingSetMB": 43
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1713.8,
+      "workingSetMB": 1938.9
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 136.96875,
+      "workingSetMB": 247.7421875
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6328125,
+      "workingSetMB": 7.9921875
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 903.4296875,
+      "workingSetMB": 357.62890625
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.80078125,
+      "workingSetMB": 42.99609375
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.671875,
+      "workingSetMB": 18.8515625
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.93359375,
+      "workingSetMB": 43.28125
+     },
+     {
+      "pid": 1680,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.35546875,
+      "workingSetMB": 43.48828125
+     },
+     {
+      "pid": 26700,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.5546875,
+      "workingSetMB": 46.45703125
+     },
+     {
+      "pid": 28204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.04296875,
+      "workingSetMB": 44.33203125
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.33203125,
+      "workingSetMB": 56.54296875
+     },
+     {
+      "pid": 2192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 28.2265625,
+      "workingSetMB": 47.73046875
+     },
+     {
+      "pid": 27932,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.60546875,
+      "workingSetMB": 37.9765625
+     },
+     {
+      "pid": 12216,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.31640625,
+      "workingSetMB": 45.6640625
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.83203125,
+      "workingSetMB": 40.6328125
+     },
+     {
+      "pid": 2212,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 449.45703125,
+      "workingSetMB": 461.12890625
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 483.83984375,
+      "workingSetMB": 500.390625
+     },
+     {
+      "pid": 28252,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.26171875,
+      "workingSetMB": 19.23046875
+     },
+     {
+      "pid": 24180,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 532.359375,
+      "workingSetMB": 538.515625
+     },
+     {
+      "pid": 28904,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.9765625,
+      "workingSetMB": 32.75
+     }
+    ]
+   },
+   {
+    "label": "mark-arrived",
+    "at": 51820.59999999963,
+    "total": 2131,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 123.3,
+      "workingSetMB": 233.6
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.4,
+      "workingSetMB": 14.9
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 759.9,
+      "workingSetMB": 325.1
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.8,
+      "workingSetMB": 43.2
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1220.9,
+      "workingSetMB": 1339.4
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 123.296875,
+      "workingSetMB": 233.5546875
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.37890625,
+      "workingSetMB": 14.87109375
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 759.88671875,
+      "workingSetMB": 325.125
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.83984375,
+      "workingSetMB": 43.1796875
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.72265625,
+      "workingSetMB": 18.94921875
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.93359375,
+      "workingSetMB": 43.28125
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.33203125,
+      "workingSetMB": 56.54296875
+     },
+     {
+      "pid": 2212,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 384.68359375,
+      "workingSetMB": 402.875
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 385.17578125,
+      "workingSetMB": 406.93359375
+     },
+     {
+      "pid": 24180,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 380.796875,
+      "workingSetMB": 396.921875
+     },
+     {
+      "pid": 28904,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.9765625,
+      "workingSetMB": 32.8125
+     }
+    ]
+   },
+   {
+    "label": "mark-end",
+    "at": 58155.800000000745,
+    "total": 2158,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 117.1,
+      "workingSetMB": 228.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 761.1,
+      "workingSetMB": 326.5
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.6,
+      "workingSetMB": 42.3
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1245.7,
+      "workingSetMB": 1364.8
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 25.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 117.10546875,
+      "workingSetMB": 228.9453125
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.13671875,
+      "workingSetMB": 10.19140625
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 761.12890625,
+      "workingSetMB": 326.5
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.61328125,
+      "workingSetMB": 42.3203125
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.640625,
+      "workingSetMB": 18.90234375
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.93359375,
+      "workingSetMB": 43.2890625
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.3046875,
+      "workingSetMB": 56.55078125
+     },
+     {
+      "pid": 2212,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 391.3515625,
+      "workingSetMB": 409.97265625
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 394.8984375,
+      "workingSetMB": 417.1328125
+     },
+     {
+      "pid": 24180,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 389.2265625,
+      "workingSetMB": 405.05859375
+     },
+     {
+      "pid": 28904,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.98046875,
+      "workingSetMB": 32.828125
+     },
+     {
+      "pid": 1996,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.6953125,
+      "workingSetMB": 25.8359375
+     }
+    ]
+   },
+   {
+    "label": "scenario-end",
+    "at": 58477.09999999963,
+    "total": 2158.4,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 117.1,
+      "workingSetMB": 228.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 761.1,
+      "workingSetMB": 326.5
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.6,
+      "workingSetMB": 42.3
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1246,
+      "workingSetMB": 1365.4
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 25.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 117.10546875,
+      "workingSetMB": 228.9453125
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.13671875,
+      "workingSetMB": 10.19140625
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 761.12890625,
+      "workingSetMB": 326.5078125
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.61328125,
+      "workingSetMB": 42.3203125
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.640625,
+      "workingSetMB": 18.90234375
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.93359375,
+      "workingSetMB": 43.2890625
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.3046875,
+      "workingSetMB": 56.55078125
+     },
+     {
+      "pid": 2212,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 391.3515625,
+      "workingSetMB": 410.02734375
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 394.8359375,
+      "workingSetMB": 417.09765625
+     },
+     {
+      "pid": 24180,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 389.625,
+      "workingSetMB": 405.5703125
+     },
+     {
+      "pid": 28904,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.98046875,
+      "workingSetMB": 32.828125
+     },
+     {
+      "pid": 1996,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.6953125,
+      "workingSetMB": 25.8359375
+     }
+    ]
+   },
+   {
+    "label": "followers-closed",
+    "at": null,
+    "total": 1092.7,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 112.2,
+      "workingSetMB": 224.7
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 494.6,
+      "workingSetMB": 210.2
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.4,
+      "workingSetMB": 42.1
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 4,
+      "privateMB": 452.1,
+      "workingSetMB": 537.5
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 25.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 112.17578125,
+      "workingSetMB": 224.6875
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.13671875,
+      "workingSetMB": 10.19140625
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 494.56640625,
+      "workingSetMB": 210.2265625
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.4296875,
+      "workingSetMB": 42.11328125
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.64453125,
+      "workingSetMB": 18.9609375
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.22265625,
+      "workingSetMB": 44.07421875
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.8359375,
+      "workingSetMB": 56.17578125
+     },
+     {
+      "pid": 8052,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 382.01171875,
+      "workingSetMB": 404.39453125
+     },
+     {
+      "pid": 28904,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.98046875,
+      "workingSetMB": 32.828125
+     },
+     {
+      "pid": 1996,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.6953125,
+      "workingSetMB": 25.8359375
+     }
+    ]
+   },
+   {
+    "label": "all-closed",
+    "at": null,
+    "total": 573.9,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 112.9,
+      "workingSetMB": 225.1
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 356.9,
+      "workingSetMB": 157.5
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.6,
+      "workingSetMB": 42.2
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 3,
+      "privateMB": 70,
+      "workingSetMB": 133.1
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.8,
+      "workingSetMB": 26
+     }
+    },
+    "rows": [
+     {
+      "pid": 12576,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 112.85546875,
+      "workingSetMB": 225.10546875
+     },
+     {
+      "pid": 18660,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.13671875,
+      "workingSetMB": 10.19140625
+     },
+     {
+      "pid": 18028,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 356.8828125,
+      "workingSetMB": 157.515625
+     },
+     {
+      "pid": 23696,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.55078125,
+      "workingSetMB": 42.17578125
+     },
+     {
+      "pid": 24932,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.64453125,
+      "workingSetMB": 18.94921875
+     },
+     {
+      "pid": 21196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.22265625,
+      "workingSetMB": 44.07421875
+     },
+     {
+      "pid": 304,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.8359375,
+      "workingSetMB": 56.17578125
+     },
+     {
+      "pid": 28904,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.98046875,
+      "workingSetMB": 32.828125
+     },
+     {
+      "pid": 1996,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.76953125,
+      "workingSetMB": 25.9921875
+     }
+    ]
+   }
+  ]
+ },
+ "panorama/a0620-approach-40s-dev8/candidate.json": {
+  "pages": [
+   {
+    "index": 1,
+    "primary": true,
+    "frames": 1671,
+    "intervals": null,
+    "timeOrigin": 1796908164831.6,
+    "status": {
+     "sequence": 1670
+    },
+    "slowOver50": [],
+    "readiness": {
+     "layer:spaghetti": {
+      "requested": 1104,
+      "program-ready": 1462,
+      "eligible": 2458,
+      "attached": 2462,
+      "first-visible": 2462,
+      "recognizable": 2462,
+      "first-submit": 2508
+     },
+     "startup-programs": {
+      "requested": 1113,
+      "program-ready": 2427
+     },
+     "lensing:a0620": {
+      "requested": 2439,
+      "eligible": 32402,
+      "first-submit": 32402,
+      "first-visible": 34769,
+      "recognizable": 41369,
+      "stable": 49805
+     },
+     "lensing-program": {
+      "requested": 2439,
+      "program-ready": 2741
+     },
+     "stellar-programs": {
+      "requested": 2440,
+      "program-ready": 2583
+     }
+    }
+   },
+   {
+    "index": 0,
+    "primary": false,
+    "frames": 1610,
+    "intervals": null,
+    "timeOrigin": 1796908168132.7,
+    "status": {
+     "sequence": 1670
+    },
+    "slowOver50": [],
+    "readiness": {
+     "startup-programs": {
+      "requested": 1047,
+      "program-ready": 1112
+     },
+     "lensing:a0620": {
+      "requested": 1142,
+      "eligible": 29107,
+      "first-submit": 29107,
+      "first-visible": 31473,
+      "recognizable": 38073,
+      "stable": 46507
+     },
+     "lensing-program": {
+      "requested": 1142,
+      "program-ready": 1331
+     },
+     "stellar-programs": {
+      "requested": 1143,
+      "program-ready": 1226
+     },
+     "layer:spaghetti": {
+      "requested": 1159,
+      "eligible": 1160,
+      "program-ready": 1353,
+      "attached": 1379,
+      "first-visible": 1379,
+      "first-submit": 1380
+     }
+    }
+   },
+   {
+    "index": 2,
+    "primary": false,
+    "frames": 1512,
+    "intervals": null,
+    "timeOrigin": 1796908171443.6,
+    "status": {
+     "sequence": 1670
+    },
+    "slowOver50": [],
+    "readiness": {
+     "startup-programs": {
+      "requested": 1070,
+      "program-ready": 1136
+     },
+     "lensing:a0620": {
+      "requested": 1176,
+      "eligible": 25796,
+      "first-submit": 25796,
+      "first-visible": 28162,
+      "recognizable": 34762,
+      "stable": 43196
+     },
+     "lensing-program": {
+      "requested": 1176,
+      "program-ready": 1307
+     },
+     "stellar-programs": {
+      "requested": 1177,
+      "program-ready": 1235
+     },
+     "layer:spaghetti": {
+      "requested": 1183,
+      "program-ready": 1314
+     }
+    }
+   }
+  ],
+  "memory": [
+   {
+    "label": "browser-idle",
+    "at": null,
+    "total": 446.9,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 80.3,
+      "workingSetMB": 175.6
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 126.7,
+      "workingSetMB": 92.2
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 12.8,
+      "workingSetMB": 38.9
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18
+     },
+     "renderer": {
+      "count": 9,
+      "privateMB": 209.2,
+      "workingSetMB": 394.3
+     },
+     "utility:PooledProcess2": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 18
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 80.30078125,
+      "workingSetMB": 175.5703125
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.60546875,
+      "workingSetMB": 7.97265625
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 126.67578125,
+      "workingSetMB": 92.1953125
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 12.81640625,
+      "workingSetMB": 38.8671875
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.55859375,
+      "workingSetMB": 17.97265625
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.90234375,
+      "workingSetMB": 42.71875
+     },
+     {
+      "pid": 21648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.296875,
+      "workingSetMB": 43.37109375
+     },
+     {
+      "pid": 11072,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76171875,
+      "workingSetMB": 44.01171875
+     },
+     {
+      "pid": 23192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.41796875,
+      "workingSetMB": 41.375
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.4375,
+      "workingSetMB": 56.24609375
+     },
+     {
+      "pid": 26956,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.0234375,
+      "workingSetMB": 45.2265625
+     },
+     {
+      "pid": 18960,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.9765625,
+      "workingSetMB": 40.59375
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.91796875,
+      "workingSetMB": 42.8984375
+     },
+     {
+      "pid": 12940,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.421875,
+      "workingSetMB": 37.83984375
+     },
+     {
+      "pid": 21732,
+      "type": "utility",
+      "sub": "PooledProcess2",
+      "privateMB": 7.7734375,
+      "workingSetMB": 18.0234375
+     }
+    ]
+   },
+   {
+    "label": "loaded-1-page",
+    "at": 2889.2999999988824,
+    "total": 1361.1,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 112.3,
+      "workingSetMB": 220.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 469.3,
+      "workingSetMB": 214.4
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.3,
+      "workingSetMB": 41.5
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18.5
+     },
+     "renderer": {
+      "count": 11,
+      "privateMB": 746.8,
+      "workingSetMB": 955.1
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.1,
+      "workingSetMB": 18.6
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 112.3359375,
+      "workingSetMB": 220.87109375
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.609375,
+      "workingSetMB": 7.9765625
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 469.27734375,
+      "workingSetMB": 214.3984375
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.3125,
+      "workingSetMB": 41.52734375
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.625,
+      "workingSetMB": 18.52734375
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96484375,
+      "workingSetMB": 43.30859375
+     },
+     {
+      "pid": 21648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.3125,
+      "workingSetMB": 43.421875
+     },
+     {
+      "pid": 11072,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76953125,
+      "workingSetMB": 44.0546875
+     },
+     {
+      "pid": 23192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.421875,
+      "workingSetMB": 41.4140625
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.4765625,
+      "workingSetMB": 56.73046875
+     },
+     {
+      "pid": 26956,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.03515625,
+      "workingSetMB": 45.27734375
+     },
+     {
+      "pid": 18960,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.98046875,
+      "workingSetMB": 40.65234375
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.91796875,
+      "workingSetMB": 42.95703125
+     },
+     {
+      "pid": 12940,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.42578125,
+      "workingSetMB": 37.90625
+     },
+     {
+      "pid": 7032,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.55078125,
+      "workingSetMB": 30.03125
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 520.9453125,
+      "workingSetMB": 529.34375
+     },
+     {
+      "pid": 17532,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.1484375,
+      "workingSetMB": 18.55859375
+     }
+    ]
+   },
+   {
+    "label": "loaded-2-pages",
+    "at": 2895.0999999996275,
+    "total": 2069.7,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 116.9,
+      "workingSetMB": 226.5
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 680.6,
+      "workingSetMB": 302.5
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 41.8
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18.7
+     },
+     "renderer": {
+      "count": 12,
+      "privateMB": 1239.2,
+      "workingSetMB": 1455.8
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 116.87890625,
+      "workingSetMB": 226.51953125
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6171875,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 680.5703125,
+      "workingSetMB": 302.54296875
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.4921875,
+      "workingSetMB": 41.76171875
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.6484375,
+      "workingSetMB": 18.6875
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96484375,
+      "workingSetMB": 43.30859375
+     },
+     {
+      "pid": 21648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.3125,
+      "workingSetMB": 43.421875
+     },
+     {
+      "pid": 11072,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76953125,
+      "workingSetMB": 44.0546875
+     },
+     {
+      "pid": 23192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.421875,
+      "workingSetMB": 41.4140625
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.4765625,
+      "workingSetMB": 56.73046875
+     },
+     {
+      "pid": 26956,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.03515625,
+      "workingSetMB": 45.27734375
+     },
+     {
+      "pid": 18960,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.98046875,
+      "workingSetMB": 40.65234375
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.91796875,
+      "workingSetMB": 42.95703125
+     },
+     {
+      "pid": 12940,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.42578125,
+      "workingSetMB": 37.90625
+     },
+     {
+      "pid": 7032,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 460.11328125,
+      "workingSetMB": 473.19921875
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 547.8203125,
+      "workingSetMB": 554.171875
+     },
+     {
+      "pid": 17532,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.2421875,
+      "workingSetMB": 19.20703125
+     },
+     {
+      "pid": 29376,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.96875,
+      "workingSetMB": 32.73046875
+     }
+    ]
+   },
+   {
+    "label": "loaded-3-pages",
+    "at": 2836.0999999996275,
+    "total": 2761.2,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 136.7,
+      "workingSetMB": 246.4
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 911.1,
+      "workingSetMB": 374.9
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.6,
+      "workingSetMB": 42.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.8
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1679.1,
+      "workingSetMB": 1910.9
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 136.734375,
+      "workingSetMB": 246.4375
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6171875,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 911.140625,
+      "workingSetMB": 374.91796875
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.64453125,
+      "workingSetMB": 42.6875
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.671875,
+      "workingSetMB": 18.828125
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96484375,
+      "workingSetMB": 43.3203125
+     },
+     {
+      "pid": 21648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.3125,
+      "workingSetMB": 43.453125
+     },
+     {
+      "pid": 11072,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.7734375,
+      "workingSetMB": 44.12109375
+     },
+     {
+      "pid": 23192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.42578125,
+      "workingSetMB": 41.48046875
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.4765625,
+      "workingSetMB": 56.7421875
+     },
+     {
+      "pid": 26956,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.03515625,
+      "workingSetMB": 45.3046875
+     },
+     {
+      "pid": 18960,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.98046875,
+      "workingSetMB": 40.6640625
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.91796875,
+      "workingSetMB": 42.96875
+     },
+     {
+      "pid": 12940,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.42578125,
+      "workingSetMB": 37.91796875
+     },
+     {
+      "pid": 7032,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 473.4296875,
+      "workingSetMB": 486.859375
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 494.41796875,
+      "workingSetMB": 506.7265625
+     },
+     {
+      "pid": 17532,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.26953125,
+      "workingSetMB": 19.24609375
+     },
+     {
+      "pid": 29376,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 485.4140625,
+      "workingSetMB": 491.28515625
+     },
+     {
+      "pid": 29528,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.57421875,
+      "workingSetMB": 30.0390625
+     }
+    ]
+   },
+   {
+    "label": "mark-cruise",
+    "at": 9813.199999999255,
+    "total": 2767.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 136.7,
+      "workingSetMB": 246.4
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 908.9,
+      "workingSetMB": 372.9
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.6,
+      "workingSetMB": 42.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.8
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1687.4,
+      "workingSetMB": 1918.9
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.3
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 136.734375,
+      "workingSetMB": 246.44140625
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6171875,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 908.9296875,
+      "workingSetMB": 372.94140625
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.64453125,
+      "workingSetMB": 42.69140625
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.671875,
+      "workingSetMB": 18.84765625
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96484375,
+      "workingSetMB": 43.3203125
+     },
+     {
+      "pid": 21648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.3125,
+      "workingSetMB": 43.453125
+     },
+     {
+      "pid": 11072,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.7734375,
+      "workingSetMB": 44.12109375
+     },
+     {
+      "pid": 23192,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.42578125,
+      "workingSetMB": 41.48046875
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.4765625,
+      "workingSetMB": 56.7421875
+     },
+     {
+      "pid": 26956,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.03515625,
+      "workingSetMB": 45.3046875
+     },
+     {
+      "pid": 18960,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.98046875,
+      "workingSetMB": 40.6640625
+     },
+     {
+      "pid": 9872,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.91796875,
+      "workingSetMB": 42.96875
+     },
+     {
+      "pid": 12940,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.42578125,
+      "workingSetMB": 37.91796875
+     },
+     {
+      "pid": 7032,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 475.72265625,
+      "workingSetMB": 489.1640625
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 499.1015625,
+      "workingSetMB": 511.05859375
+     },
+     {
+      "pid": 17532,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.26953125,
+      "workingSetMB": 19.25390625
+     },
+     {
+      "pid": 29376,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 486.703125,
+      "workingSetMB": 492.69921875
+     },
+     {
+      "pid": 29528,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.57421875,
+      "workingSetMB": 30.0390625
+     }
+    ]
+   },
+   {
+    "label": "mark-arrived",
+    "at": 51192.79999999888,
+    "total": 2189.8,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 124.2,
+      "workingSetMB": 237.2
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.4,
+      "workingSetMB": 18.7
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 773.2,
+      "workingSetMB": 340.3
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.9,
+      "workingSetMB": 46
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 22.6
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1266.4,
+      "workingSetMB": 1407.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 124.1953125,
+      "workingSetMB": 237.23046875
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.41796875,
+      "workingSetMB": 18.73828125
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 773.16015625,
+      "workingSetMB": 340.3125
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.859375,
+      "workingSetMB": 45.98046875
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.734375,
+      "workingSetMB": 22.5546875
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96484375,
+      "workingSetMB": 46.875
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.4765625,
+      "workingSetMB": 60.296875
+     },
+     {
+      "pid": 7032,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 391.4921875,
+      "workingSetMB": 414.8359375
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 411.09375,
+      "workingSetMB": 433.87109375
+     },
+     {
+      "pid": 29376,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 398.81640625,
+      "workingSetMB": 418.265625
+     },
+     {
+      "pid": 29528,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.57421875,
+      "workingSetMB": 33.65625
+     }
+    ]
+   },
+   {
+    "label": "mark-end",
+    "at": 57532.199999999255,
+    "total": 2201.1,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 117.8,
+      "workingSetMB": 232.3
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.2,
+      "workingSetMB": 14.1
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 771,
+      "workingSetMB": 338.1
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 45.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 22.5
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1286.9,
+      "workingSetMB": 1427.4
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 117.8203125,
+      "workingSetMB": 232.2890625
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1796875,
+      "workingSetMB": 14.0546875
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 770.9609375,
+      "workingSetMB": 338.09375
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.49609375,
+      "workingSetMB": 45.65234375
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.65234375,
+      "workingSetMB": 22.5078125
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96875,
+      "workingSetMB": 46.87890625
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.484375,
+      "workingSetMB": 60.3046875
+     },
+     {
+      "pid": 7032,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 401.921875,
+      "workingSetMB": 424.6875
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 411.9765625,
+      "workingSetMB": 435.18359375
+     },
+     {
+      "pid": 29376,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 408.01171875,
+      "workingSetMB": 426.65625
+     },
+     {
+      "pid": 29528,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.578125,
+      "workingSetMB": 33.671875
+     }
+    ]
+   },
+   {
+    "label": "scenario-end",
+    "at": 57877,
+    "total": 2206.8,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 117.8,
+      "workingSetMB": 232.5
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.2,
+      "workingSetMB": 14.1
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 767.4,
+      "workingSetMB": 334.1
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 45.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 22.5
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1287.6,
+      "workingSetMB": 1428.3
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 29.3
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 117.8203125,
+      "workingSetMB": 232.453125
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1796875,
+      "workingSetMB": 14.0546875
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 767.4140625,
+      "workingSetMB": 334.09765625
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.49609375,
+      "workingSetMB": 45.69140625
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.65234375,
+      "workingSetMB": 22.5078125
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96875,
+      "workingSetMB": 46.88671875
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.45703125,
+      "workingSetMB": 60.30078125
+     },
+     {
+      "pid": 7032,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 402.1796875,
+      "workingSetMB": 425.15625
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 411.98046875,
+      "workingSetMB": 435.1953125
+     },
+     {
+      "pid": 29376,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 408.40625,
+      "workingSetMB": 427.11328125
+     },
+     {
+      "pid": 29528,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.578125,
+      "workingSetMB": 33.671875
+     },
+     {
+      "pid": 12116,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.703125,
+      "workingSetMB": 29.25390625
+     }
+    ]
+   },
+   {
+    "label": "followers-closed",
+    "at": null,
+    "total": 1014,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 118.1,
+      "workingSetMB": 233.3
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.2,
+      "workingSetMB": 14.1
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 398.1,
+      "workingSetMB": 220.3
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 45.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 22.6
+     },
+     "renderer": {
+      "count": 4,
+      "privateMB": 463.8,
+      "workingSetMB": 563.9
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 29.3
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 118.0546875,
+      "workingSetMB": 233.3359375
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1796875,
+      "workingSetMB": 14.0546875
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 398.0625,
+      "workingSetMB": 220.32421875
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.5078125,
+      "workingSetMB": 45.6875
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.65625,
+      "workingSetMB": 22.5703125
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.23046875,
+      "workingSetMB": 47.62890625
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.98828125,
+      "workingSetMB": 59.92578125
+     },
+     {
+      "pid": 24336,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 399.04296875,
+      "workingSetMB": 422.6640625
+     },
+     {
+      "pid": 29528,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.578125,
+      "workingSetMB": 33.671875
+     },
+     {
+      "pid": 12116,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.703125,
+      "workingSetMB": 29.25390625
+     }
+    ]
+   },
+   {
+    "label": "all-closed",
+    "at": null,
+    "total": 573.5,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 111.6,
+      "workingSetMB": 226.6
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.2,
+      "workingSetMB": 14.1
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 362.9,
+      "workingSetMB": 169.8
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.6,
+      "workingSetMB": 45.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 22.6
+     },
+     "renderer": {
+      "count": 3,
+      "privateMB": 64.8,
+      "workingSetMB": 141.2
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.8,
+      "workingSetMB": 29.4
+     }
+    },
+    "rows": [
+     {
+      "pid": 14772,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 111.5703125,
+      "workingSetMB": 226.61328125
+     },
+     {
+      "pid": 9168,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1796875,
+      "workingSetMB": 14.0546875
+     },
+     {
+      "pid": 19964,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 362.90625,
+      "workingSetMB": 169.828125
+     },
+     {
+      "pid": 15984,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.6171875,
+      "workingSetMB": 45.74609375
+     },
+     {
+      "pid": 11988,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.66015625,
+      "workingSetMB": 22.55859375
+     },
+     {
+      "pid": 16648,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.23046875,
+      "workingSetMB": 47.62890625
+     },
+     {
+      "pid": 8840,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.98828125,
+      "workingSetMB": 59.92578125
+     },
+     {
+      "pid": 29528,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.578125,
+      "workingSetMB": 33.671875
+     },
+     {
+      "pid": 12116,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.7734375,
+      "workingSetMB": 29.41015625
+     }
+    ]
+   }
+  ]
+ },
+ "panorama/a0620-approach-40s-dev9/baseline.json": {
+  "pages": [
+   {
+    "index": 1,
+    "primary": true,
+    "frames": 1703,
+    "intervals": {
+     "mean": 33.52,
+     "p95": 33.5,
+     "p99": 42.3,
+     "max": 288.40000000000146,
+     "over50": 8
+    },
+    "timeOrigin": 1796916027594.7,
+    "status": {
+     "sequence": 1703
+    },
+    "slowOver50": [
+     [
+      1159,
+      372.6
+     ],
+     [
+      1593,
+      107.8
+     ],
+     [
+      1719,
+      252
+     ],
+     [
+      20802,
+      121
+     ],
+     [
+      33469,
+      280.2
+     ]
+    ],
+    "readiness": {}
+   },
+   {
+    "index": 0,
+    "primary": false,
+    "frames": 1600,
+    "intervals": {
+     "mean": 33.52,
+     "p95": 33.4,
+     "p99": 38.9,
+     "max": 283.7000000000007,
+     "over50": 3
+    },
+    "timeOrigin": 1796916031782.5,
+    "status": {
+     "sequence": 1703
+    },
+    "slowOver50": [
+     [
+      16622,
+      118.3
+     ],
+     [
+      29287,
+      277.9
+     ]
+    ],
+    "readiness": {}
+   },
+   {
+    "index": 2,
+    "primary": false,
+    "frames": 1502,
+    "intervals": {
+     "mean": 33.54,
+     "p95": 33.4,
+     "p99": 38.8,
+     "max": 283.6999999999971,
+     "over50": 2
+    },
+    "timeOrigin": 1796916035234.3,
+    "status": {
+     "sequence": 1703
+    },
+    "slowOver50": [
+     [
+      13168,
+      118.6
+     ],
+     [
+      25835,
+      280.6
+     ]
+    ],
+    "readiness": {}
+   }
+  ],
+  "memory": [
+   {
+    "label": "browser-idle",
+    "at": null,
+    "total": 448.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 76.8,
+      "workingSetMB": 170.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 126.5,
+      "workingSetMB": 97.1
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 12.8,
+      "workingSetMB": 38.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18
+     },
+     "renderer": {
+      "count": 9,
+      "privateMB": 214.2,
+      "workingSetMB": 397.1
+     },
+     "utility:PooledProcess2": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 18
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 76.82421875,
+      "workingSetMB": 170.94140625
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.61328125,
+      "workingSetMB": 7.96875
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 126.4609375,
+      "workingSetMB": 97.0546875
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 12.77734375,
+      "workingSetMB": 38.71875
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.61328125,
+      "workingSetMB": 17.9921875
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.515625,
+      "workingSetMB": 40.02734375
+     },
+     {
+      "pid": 8116,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.6484375,
+      "workingSetMB": 46
+     },
+     {
+      "pid": 20496,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.37109375,
+      "workingSetMB": 41.30859375
+     },
+     {
+      "pid": 27316,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.82421875,
+      "workingSetMB": 44.140625
+     },
+     {
+      "pid": 18008,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.75390625,
+      "workingSetMB": 48.015625
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.703125,
+      "workingSetMB": 56.23046875
+     },
+     {
+      "pid": 9524,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.015625,
+      "workingSetMB": 40.61328125
+     },
+     {
+      "pid": 26300,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.9296875,
+      "workingSetMB": 42.88671875
+     },
+     {
+      "pid": 26636,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.4375,
+      "workingSetMB": 37.8515625
+     },
+     {
+      "pid": 26680,
+      "type": "utility",
+      "sub": "PooledProcess2",
+      "privateMB": 7.78125,
+      "workingSetMB": 18.015625
+     }
+    ]
+   },
+   {
+    "label": "loaded-1-page",
+    "at": 3777.5,
+    "total": 1315.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 112.5,
+      "workingSetMB": 221.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 436.1,
+      "workingSetMB": 211.8
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.4,
+      "workingSetMB": 41.5
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.6
+     },
+     "renderer": {
+      "count": 11,
+      "privateMB": 734,
+      "workingSetMB": 937.9
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.1,
+      "workingSetMB": 18.5
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 112.453125,
+      "workingSetMB": 221.87890625
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6171875,
+      "workingSetMB": 7.97265625
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 436.12890625,
+      "workingSetMB": 211.8359375
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.3515625,
+      "workingSetMB": 41.51171875
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.6796875,
+      "workingSetMB": 18.55078125
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.5703125,
+      "workingSetMB": 40.6015625
+     },
+     {
+      "pid": 8116,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.65234375,
+      "workingSetMB": 46.05859375
+     },
+     {
+      "pid": 20496,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.375,
+      "workingSetMB": 41.36328125
+     },
+     {
+      "pid": 27316,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.828125,
+      "workingSetMB": 44.19140625
+     },
+     {
+      "pid": 18008,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.7578125,
+      "workingSetMB": 48.0703125
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.73828125,
+      "workingSetMB": 56.703125
+     },
+     {
+      "pid": 9524,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.015625,
+      "workingSetMB": 40.6796875
+     },
+     {
+      "pid": 26300,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.9296875,
+      "workingSetMB": 42.95703125
+     },
+     {
+      "pid": 26636,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.44140625,
+      "workingSetMB": 37.92578125
+     },
+     {
+      "pid": 23408,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.5703125,
+      "workingSetMB": 30.06640625
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 503.09765625,
+      "workingSetMB": 509.2890625
+     },
+     {
+      "pid": 26972,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.125,
+      "workingSetMB": 18.54296875
+     }
+    ]
+   },
+   {
+    "label": "loaded-2-pages",
+    "at": 3025.199999999255,
+    "total": 2063.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 129.6,
+      "workingSetMB": 239.7
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 671.2,
+      "workingSetMB": 281.8
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 41.8
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.7
+     },
+     "renderer": {
+      "count": 12,
+      "privateMB": 1229.5,
+      "workingSetMB": 1445.8
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 129.5625,
+      "workingSetMB": 239.66796875
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.62109375,
+      "workingSetMB": 7.9765625
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 671.21484375,
+      "workingSetMB": 281.8046875
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.54296875,
+      "workingSetMB": 41.76953125
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.70703125,
+      "workingSetMB": 18.71484375
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.5703125,
+      "workingSetMB": 40.6015625
+     },
+     {
+      "pid": 8116,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.65234375,
+      "workingSetMB": 46.05859375
+     },
+     {
+      "pid": 20496,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.375,
+      "workingSetMB": 41.36328125
+     },
+     {
+      "pid": 27316,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.828125,
+      "workingSetMB": 44.19140625
+     },
+     {
+      "pid": 18008,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.7578125,
+      "workingSetMB": 48.0703125
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.73828125,
+      "workingSetMB": 56.703125
+     },
+     {
+      "pid": 9524,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.015625,
+      "workingSetMB": 40.6796875
+     },
+     {
+      "pid": 26300,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.9296875,
+      "workingSetMB": 42.95703125
+     },
+     {
+      "pid": 26636,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.44140625,
+      "workingSetMB": 37.92578125
+     },
+     {
+      "pid": 23408,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 516.8125,
+      "workingSetMB": 523.87890625
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 476.37109375,
+      "workingSetMB": 490.6640625
+     },
+     {
+      "pid": 26972,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.21875,
+      "workingSetMB": 19.19140625
+     },
+     {
+      "pid": 20204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.96875,
+      "workingSetMB": 32.75390625
+     }
+    ]
+   },
+   {
+    "label": "loaded-3-pages",
+    "at": 2854.60000000149,
+    "total": 2811.1,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 143.5,
+      "workingSetMB": 253.6
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 895.2,
+      "workingSetMB": 349.9
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.7,
+      "workingSetMB": 42.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1738.1,
+      "workingSetMB": 1958.9
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 143.453125,
+      "workingSetMB": 253.5859375
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.625,
+      "workingSetMB": 7.98046875
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 895.22265625,
+      "workingSetMB": 349.9453125
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.6953125,
+      "workingSetMB": 42.71875
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.74609375,
+      "workingSetMB": 18.87109375
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.5703125,
+      "workingSetMB": 40.61328125
+     },
+     {
+      "pid": 8116,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.65625,
+      "workingSetMB": 46.09375
+     },
+     {
+      "pid": 20496,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.375,
+      "workingSetMB": 41.42578125
+     },
+     {
+      "pid": 27316,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.828125,
+      "workingSetMB": 44.25390625
+     },
+     {
+      "pid": 18008,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.7578125,
+      "workingSetMB": 48.09765625
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.73828125,
+      "workingSetMB": 56.71484375
+     },
+     {
+      "pid": 9524,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.015625,
+      "workingSetMB": 40.69140625
+     },
+     {
+      "pid": 26300,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.9296875,
+      "workingSetMB": 42.96875
+     },
+     {
+      "pid": 26636,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.44140625,
+      "workingSetMB": 37.9375
+     },
+     {
+      "pid": 23408,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 533.328125,
+      "workingSetMB": 540.34375
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 505.88671875,
+      "workingSetMB": 516.75
+     },
+     {
+      "pid": 26972,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.24609375,
+      "workingSetMB": 19.23828125
+     },
+     {
+      "pid": 20204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 462.63671875,
+      "workingSetMB": 470.26953125
+     },
+     {
+      "pid": 12156,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.71484375
+     }
+    ]
+   },
+   {
+    "label": "mark-cruise",
+    "at": 10852.60000000149,
+    "total": 2821.9,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 143.5,
+      "workingSetMB": 253.6
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 896.5,
+      "workingSetMB": 351.4
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.7,
+      "workingSetMB": 42.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1747.6,
+      "workingSetMB": 1966.6
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 143.453125,
+      "workingSetMB": 253.5859375
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.625,
+      "workingSetMB": 7.98046875
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 896.51953125,
+      "workingSetMB": 351.39453125
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.6953125,
+      "workingSetMB": 42.71875
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.74609375,
+      "workingSetMB": 18.890625
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.5703125,
+      "workingSetMB": 40.61328125
+     },
+     {
+      "pid": 8116,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.65625,
+      "workingSetMB": 46.09375
+     },
+     {
+      "pid": 20496,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.375,
+      "workingSetMB": 41.42578125
+     },
+     {
+      "pid": 27316,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.828125,
+      "workingSetMB": 44.25390625
+     },
+     {
+      "pid": 18008,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.7578125,
+      "workingSetMB": 48.09765625
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.73828125,
+      "workingSetMB": 56.71484375
+     },
+     {
+      "pid": 9524,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 27.015625,
+      "workingSetMB": 40.69140625
+     },
+     {
+      "pid": 26300,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.9296875,
+      "workingSetMB": 42.96875
+     },
+     {
+      "pid": 26636,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.44140625,
+      "workingSetMB": 37.9375
+     },
+     {
+      "pid": 23408,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 536.96875,
+      "workingSetMB": 542.765625
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 510.75390625,
+      "workingSetMB": 520.953125
+     },
+     {
+      "pid": 26972,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.24609375,
+      "workingSetMB": 19.23828125
+     },
+     {
+      "pid": 20204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 463.5859375,
+      "workingSetMB": 471.34375
+     },
+     {
+      "pid": 12156,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.71484375
+     }
+    ]
+   },
+   {
+    "label": "mark-arrived",
+    "at": 52221,
+    "total": 2126.7,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 128.8,
+      "workingSetMB": 238.5
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.4,
+      "workingSetMB": 14.8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 764.9,
+      "workingSetMB": 319.9
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.6,
+      "workingSetMB": 42.8
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1206.3,
+      "workingSetMB": 1327.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 128.7578125,
+      "workingSetMB": 238.53125
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.35546875,
+      "workingSetMB": 14.84375
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 764.875,
+      "workingSetMB": 319.91015625
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.62109375,
+      "workingSetMB": 42.84765625
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.80078125,
+      "workingSetMB": 18.9921875
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.5703125,
+      "workingSetMB": 40.61328125
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.73828125,
+      "workingSetMB": 56.71484375
+     },
+     {
+      "pid": 23408,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 376.57421875,
+      "workingSetMB": 395.0703125
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 381.3515625,
+      "workingSetMB": 403.6640625
+     },
+     {
+      "pid": 20204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 383.08203125,
+      "workingSetMB": 398.9140625
+     },
+     {
+      "pid": 12156,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.77734375
+     }
+    ]
+   },
+   {
+    "label": "mark-end",
+    "at": 58552.5,
+    "total": 2149.8,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 117.6,
+      "workingSetMB": 229.2
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 763.3,
+      "workingSetMB": 318.4
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 42
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1234.9,
+      "workingSetMB": 1356.5
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 25.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 117.609375,
+      "workingSetMB": 229.19140625
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1171875,
+      "workingSetMB": 10.1640625
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 763.25,
+      "workingSetMB": 318.40234375
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.484375,
+      "workingSetMB": 42.04296875
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.72265625,
+      "workingSetMB": 18.94921875
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.57421875,
+      "workingSetMB": 40.625
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.2421875,
+      "workingSetMB": 56.3359375
+     },
+     {
+      "pid": 23408,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 384.6875,
+      "workingSetMB": 402.9609375
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 394.04296875,
+      "workingSetMB": 416.6328125
+     },
+     {
+      "pid": 20204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 391.44140625,
+      "workingSetMB": 407.10546875
+     },
+     {
+      "pid": 12156,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.9609375,
+      "workingSetMB": 32.79296875
+     },
+     {
+      "pid": 29160,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.6875,
+      "workingSetMB": 25.8359375
+     }
+    ]
+   },
+   {
+    "label": "scenario-end",
+    "at": 58876.39999999851,
+    "total": 2150,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 117.6,
+      "workingSetMB": 229.2
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 762.8,
+      "workingSetMB": 318
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 42
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1235.6,
+      "workingSetMB": 1357.5
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 25.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 117.609375,
+      "workingSetMB": 229.19140625
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1171875,
+      "workingSetMB": 10.1640625
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 762.78125,
+      "workingSetMB": 318.015625
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.484375,
+      "workingSetMB": 42.04296875
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.72265625,
+      "workingSetMB": 18.94921875
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.57421875,
+      "workingSetMB": 40.625
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.2421875,
+      "workingSetMB": 56.3359375
+     },
+     {
+      "pid": 23408,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 385.07421875,
+      "workingSetMB": 403.39453125
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 394.04296875,
+      "workingSetMB": 416.70703125
+     },
+     {
+      "pid": 20204,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 391.71484375,
+      "workingSetMB": 407.6015625
+     },
+     {
+      "pid": 12156,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.9609375,
+      "workingSetMB": 32.79296875
+     },
+     {
+      "pid": 29160,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.6875,
+      "workingSetMB": 25.8359375
+     }
+    ]
+   },
+   {
+    "label": "followers-closed",
+    "at": null,
+    "total": 1036,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 112.6,
+      "workingSetMB": 224.8
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 442.6,
+      "workingSetMB": 213.2
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.3,
+      "workingSetMB": 41.9
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 4,
+      "privateMB": 446.9,
+      "workingSetMB": 535.5
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.7,
+      "workingSetMB": 25.8
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 112.578125,
+      "workingSetMB": 224.83203125
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1171875,
+      "workingSetMB": 10.1640625
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 442.61328125,
+      "workingSetMB": 213.19140625
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.33203125,
+      "workingSetMB": 41.87109375
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.7265625,
+      "workingSetMB": 19.0078125
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.83984375,
+      "workingSetMB": 41.37890625
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.2421875,
+      "workingSetMB": 56.3359375
+     },
+     {
+      "pid": 11884,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 381.87109375,
+      "workingSetMB": 404.94921875
+     },
+     {
+      "pid": 12156,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.9609375,
+      "workingSetMB": 32.79296875
+     },
+     {
+      "pid": 29160,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.6875,
+      "workingSetMB": 25.8359375
+     }
+    ]
+   },
+   {
+    "label": "all-closed",
+    "at": null,
+    "total": 571.4,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 110.1,
+      "workingSetMB": 222.2
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 362.3,
+      "workingSetMB": 167.7
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.3,
+      "workingSetMB": 41.8
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 3,
+      "privateMB": 65,
+      "workingSetMB": 130.5
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.8,
+      "workingSetMB": 26.1
+     }
+    },
+    "rows": [
+     {
+      "pid": 27844,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 110.12890625,
+      "workingSetMB": 222.234375
+     },
+     {
+      "pid": 26556,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1171875,
+      "workingSetMB": 10.1640625
+     },
+     {
+      "pid": 4944,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 362.25390625,
+      "workingSetMB": 167.74609375
+     },
+     {
+      "pid": 27484,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.30078125,
+      "workingSetMB": 41.83984375
+     },
+     {
+      "pid": 22340,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.73046875,
+      "workingSetMB": 18.99609375
+     },
+     {
+      "pid": 964,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 18.83984375,
+      "workingSetMB": 41.37890625
+     },
+     {
+      "pid": 28704,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.2421875,
+      "workingSetMB": 56.3359375
+     },
+     {
+      "pid": 12156,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.9609375,
+      "workingSetMB": 32.79296875
+     },
+     {
+      "pid": 29160,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.78515625,
+      "workingSetMB": 26.05859375
+     }
+    ]
+   }
+  ]
+ },
+ "panorama/a0620-approach-40s-dev9/candidate.json": {
+  "pages": [
+   {
+    "index": 1,
+    "primary": true,
+    "frames": 1665,
+    "intervals": {
+     "mean": 33.33,
+     "p95": 33.4,
+     "p99": 33.5,
+     "max": 41.099999999998545,
+     "over50": 0
+    },
+    "timeOrigin": 1796916096155.1,
+    "status": {
+     "sequence": 1665
+    },
+    "slowOver50": [],
+    "readiness": {
+     "layer:spaghetti": {
+      "requested": 1122,
+      "program-ready": 1511,
+      "eligible": 2611,
+      "attached": 2615,
+      "first-visible": 2616,
+      "recognizable": 2616,
+      "first-submit": 2661
+     },
+     "startup-programs": {
+      "requested": 1129,
+      "program-ready": 2578
+     },
+     "lensing:a0620": {
+      "requested": 2591,
+      "eligible": 32439,
+      "first-submit": 32439,
+      "first-visible": 34804,
+      "recognizable": 41404,
+      "stable": 49840
+     },
+     "lensing-program": {
+      "requested": 2591,
+      "program-ready": 2941
+     },
+     "stellar-programs": {
+      "requested": 2591,
+      "program-ready": 2750
+     }
+    }
+   },
+   {
+    "index": 0,
+    "primary": false,
+    "frames": 1609,
+    "intervals": {
+     "mean": 33.33,
+     "p95": 33.4,
+     "p99": 33.5,
+     "max": 55.5,
+     "over50": 1
+    },
+    "timeOrigin": 1796916099383.4,
+    "status": {
+     "sequence": 1665
+    },
+    "slowOver50": [],
+    "readiness": {
+     "startup-programs": {
+      "requested": 1091,
+      "program-ready": 1158
+     },
+     "lensing:a0620": {
+      "requested": 1199,
+      "eligible": 29216,
+      "first-submit": 29216,
+      "first-visible": 31581,
+      "recognizable": 38181,
+      "stable": 46615
+     },
+     "lensing-program": {
+      "requested": 1199,
+      "program-ready": 1382
+     },
+     "stellar-programs": {
+      "requested": 1199,
+      "program-ready": 1279
+     },
+     "layer:spaghetti": {
+      "requested": 1216,
+      "eligible": 1216,
+      "program-ready": 1403,
+      "attached": 1438,
+      "first-visible": 1438,
+      "first-submit": 1439
+     }
+    }
+   },
+   {
+    "index": 2,
+    "primary": false,
+    "frames": 1511,
+    "intervals": {
+     "mean": 33.33,
+     "p95": 33.4,
+     "p99": 33.5,
+     "max": 42.5,
+     "over50": 0
+    },
+    "timeOrigin": 1796916102771.2,
+    "status": {
+     "sequence": 1665
+    },
+    "slowOver50": [],
+    "readiness": {
+     "startup-programs": {
+      "requested": 1096,
+      "program-ready": 1112
+     },
+     "lensing:a0620": {
+      "requested": 1232,
+      "eligible": 25827,
+      "first-submit": 25827,
+      "first-visible": 28193,
+      "recognizable": 34794,
+      "stable": 43227
+     },
+     "lensing-program": {
+      "requested": 1232,
+      "program-ready": 1336
+     },
+     "stellar-programs": {
+      "requested": 1232,
+      "program-ready": 1291
+     },
+     "layer:spaghetti": {
+      "requested": 1239,
+      "program-ready": 1345
+     }
+    }
+   }
+  ],
+  "memory": [
+   {
+    "label": "browser-idle",
+    "at": null,
+    "total": 447.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 82.8,
+      "workingSetMB": 176.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 127.1,
+      "workingSetMB": 96.7
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 12.8,
+      "workingSetMB": 38.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18
+     },
+     "renderer": {
+      "count": 9,
+      "privateMB": 214.3,
+      "workingSetMB": 396.5
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 82.79296875,
+      "workingSetMB": 176.86328125
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.609375,
+      "workingSetMB": 7.97265625
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 127.125,
+      "workingSetMB": 96.69140625
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 12.81640625,
+      "workingSetMB": 38.7109375
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.61328125,
+      "workingSetMB": 18.03515625
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.90234375,
+      "workingSetMB": 42.71484375
+     },
+     {
+      "pid": 16380,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.31640625,
+      "workingSetMB": 43.3359375
+     },
+     {
+      "pid": 24040,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.74609375,
+      "workingSetMB": 44
+     },
+     {
+      "pid": 2984,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76953125,
+      "workingSetMB": 43.96484375
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.6484375,
+      "workingSetMB": 56.38671875
+     },
+     {
+      "pid": 20484,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 22.59375,
+      "workingSetMB": 44.76171875
+     },
+     {
+      "pid": 21616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.59765625,
+      "workingSetMB": 37.9296875
+     },
+     {
+      "pid": 5616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.28125,
+      "workingSetMB": 45.56640625
+     },
+     {
+      "pid": 28732,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.4609375,
+      "workingSetMB": 37.859375
+     }
+    ]
+   },
+   {
+    "label": "loaded-1-page",
+    "at": 2750.699999999255,
+    "total": 1357.4,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 111.1,
+      "workingSetMB": 223.8
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 464.9,
+      "workingSetMB": 221
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.3,
+      "workingSetMB": 41.4
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.6
+     },
+     "renderer": {
+      "count": 11,
+      "privateMB": 748.7,
+      "workingSetMB": 955.1
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 18.5
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 111.14453125,
+      "workingSetMB": 223.7890625
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.61328125,
+      "workingSetMB": 7.9765625
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 464.875,
+      "workingSetMB": 221.046875
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.2890625,
+      "workingSetMB": 41.3984375
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.68359375,
+      "workingSetMB": 18.6015625
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.94921875,
+      "workingSetMB": 43.28125
+     },
+     {
+      "pid": 16380,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.3203125,
+      "workingSetMB": 43.38671875
+     },
+     {
+      "pid": 24040,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.75390625,
+      "workingSetMB": 44.03125
+     },
+     {
+      "pid": 2984,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76953125,
+      "workingSetMB": 43.98828125
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.6796875,
+      "workingSetMB": 56.84375
+     },
+     {
+      "pid": 20484,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 22.60546875,
+      "workingSetMB": 44.80859375
+     },
+     {
+      "pid": 21616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.59765625,
+      "workingSetMB": 37.96484375
+     },
+     {
+      "pid": 5616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.28515625,
+      "workingSetMB": 45.6015625
+     },
+     {
+      "pid": 28732,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.4609375,
+      "workingSetMB": 37.890625
+     },
+     {
+      "pid": 5720,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 16.5625,
+      "workingSetMB": 30.046875
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 517.68359375,
+      "workingSetMB": 527.28125
+     },
+     {
+      "pid": 27352,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.15625,
+      "workingSetMB": 18.49609375
+     }
+    ]
+   },
+   {
+    "label": "loaded-2-pages",
+    "at": 2973.599999997765,
+    "total": 2199.8,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 131.2,
+      "workingSetMB": 244.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 672.9,
+      "workingSetMB": 297
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.3,
+      "workingSetMB": 42.2
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.8
+     },
+     "renderer": {
+      "count": 12,
+      "privateMB": 1362,
+      "workingSetMB": 1573.2
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 131.16796875,
+      "workingSetMB": 244.9140625
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.62109375,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 672.86328125,
+      "workingSetMB": 296.9921875
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.2578125,
+      "workingSetMB": 42.18359375
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.69921875,
+      "workingSetMB": 18.75390625
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.94921875,
+      "workingSetMB": 43.28125
+     },
+     {
+      "pid": 16380,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.3203125,
+      "workingSetMB": 43.3984375
+     },
+     {
+      "pid": 24040,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.75390625,
+      "workingSetMB": 44.04296875
+     },
+     {
+      "pid": 2984,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76953125,
+      "workingSetMB": 44
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.6796875,
+      "workingSetMB": 56.85546875
+     },
+     {
+      "pid": 20484,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 22.60546875,
+      "workingSetMB": 44.81640625
+     },
+     {
+      "pid": 21616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.59765625,
+      "workingSetMB": 37.984375
+     },
+     {
+      "pid": 5616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.28515625,
+      "workingSetMB": 45.62890625
+     },
+     {
+      "pid": 28732,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.4609375,
+      "workingSetMB": 37.91796875
+     },
+     {
+      "pid": 5720,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 581.8515625,
+      "workingSetMB": 589.6015625
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 543.75,
+      "workingSetMB": 552.92578125
+     },
+     {
+      "pid": 27352,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.234375,
+      "workingSetMB": 19.2109375
+     },
+     {
+      "pid": 4276,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.97265625,
+      "workingSetMB": 32.7578125
+     }
+    ]
+   },
+   {
+    "label": "loaded-3-pages",
+    "at": 2862.39999999851,
+    "total": 2953.7,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 152,
+      "workingSetMB": 266
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 915.4,
+      "workingSetMB": 373.6
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.6,
+      "workingSetMB": 42.6
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1852,
+      "workingSetMB": 2077.6
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.3
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 152.03125,
+      "workingSetMB": 265.96875
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.62109375,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 915.43359375,
+      "workingSetMB": 373.640625
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.60546875,
+      "workingSetMB": 42.55078125
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.74609375,
+      "workingSetMB": 18.9140625
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.94921875,
+      "workingSetMB": 43.29296875
+     },
+     {
+      "pid": 16380,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.32421875,
+      "workingSetMB": 43.43359375
+     },
+     {
+      "pid": 24040,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.75390625,
+      "workingSetMB": 44.10546875
+     },
+     {
+      "pid": 2984,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76953125,
+      "workingSetMB": 44.0625
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.6796875,
+      "workingSetMB": 56.8671875
+     },
+     {
+      "pid": 20484,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 22.60546875,
+      "workingSetMB": 44.84375
+     },
+     {
+      "pid": 21616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.59765625,
+      "workingSetMB": 37.99609375
+     },
+     {
+      "pid": 5616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.28515625,
+      "workingSetMB": 45.640625
+     },
+     {
+      "pid": 28732,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.4609375,
+      "workingSetMB": 37.9296875
+     },
+     {
+      "pid": 5720,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 603.37890625,
+      "workingSetMB": 611.05078125
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 491.01171875,
+      "workingSetMB": 506.0859375
+     },
+     {
+      "pid": 27352,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.26171875,
+      "workingSetMB": 19.25
+     },
+     {
+      "pid": 4276,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 521.23828125,
+      "workingSetMB": 529.53515625
+     },
+     {
+      "pid": 27576,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.7265625
+     }
+    ]
+   },
+   {
+    "label": "mark-cruise",
+    "at": 9846.199999999255,
+    "total": 2961.4,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 152,
+      "workingSetMB": 265.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 914,
+      "workingSetMB": 372.3
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.6,
+      "workingSetMB": 42.6
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1861.2,
+      "workingSetMB": 2086.7
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.3
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 151.98828125,
+      "workingSetMB": 265.92578125
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.62109375,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 913.9921875,
+      "workingSetMB": 372.34375
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.60546875,
+      "workingSetMB": 42.5546875
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.74609375,
+      "workingSetMB": 18.93359375
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.94921875,
+      "workingSetMB": 43.29296875
+     },
+     {
+      "pid": 16380,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 20.32421875,
+      "workingSetMB": 43.43359375
+     },
+     {
+      "pid": 24040,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.75390625,
+      "workingSetMB": 44.10546875
+     },
+     {
+      "pid": 2984,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.76953125,
+      "workingSetMB": 44.0625
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.6796875,
+      "workingSetMB": 56.8671875
+     },
+     {
+      "pid": 20484,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 22.60546875,
+      "workingSetMB": 44.84375
+     },
+     {
+      "pid": 21616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.59765625,
+      "workingSetMB": 37.99609375
+     },
+     {
+      "pid": 5616,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.28515625,
+      "workingSetMB": 45.640625
+     },
+     {
+      "pid": 28732,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.4609375,
+      "workingSetMB": 37.9296875
+     },
+     {
+      "pid": 5720,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 606.51953125,
+      "workingSetMB": 614.37109375
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 495.078125,
+      "workingSetMB": 509.87109375
+     },
+     {
+      "pid": 27352,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.26171875,
+      "workingSetMB": 19.25
+     },
+     {
+      "pid": 4276,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 523.17578125,
+      "workingSetMB": 531.5390625
+     },
+     {
+      "pid": 27576,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.7265625
+     }
+    ]
+   },
+   {
+    "label": "mark-arrived",
+    "at": 51224.39999999851,
+    "total": 2193.9,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 130.5,
+      "workingSetMB": 244.1
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.4,
+      "workingSetMB": 14.9
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 765.5,
+      "workingSetMB": 334.1
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.8,
+      "workingSetMB": 42.2
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1271.9,
+      "workingSetMB": 1391.4
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 130.48046875,
+      "workingSetMB": 244.08984375
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.36328125,
+      "workingSetMB": 14.859375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 765.4921875,
+      "workingSetMB": 334.0546875
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.84765625,
+      "workingSetMB": 42.2109375
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.796875,
+      "workingSetMB": 19.03125
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.94921875,
+      "workingSetMB": 43.29296875
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.6796875,
+      "workingSetMB": 56.8671875
+     },
+     {
+      "pid": 5720,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 398.42578125,
+      "workingSetMB": 416.66796875
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 404.765625,
+      "workingSetMB": 426.71484375
+     },
+     {
+      "pid": 4276,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 398.1015625,
+      "workingSetMB": 415.0546875
+     },
+     {
+      "pid": 27576,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.7890625
+     }
+    ]
+   },
+   {
+    "label": "mark-end",
+    "at": 57558.5,
+    "total": 2214.5,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 130.5,
+      "workingSetMB": 244.1
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.4,
+      "workingSetMB": 14.9
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 765.5,
+      "workingSetMB": 334.1
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.9,
+      "workingSetMB": 42.2
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1292.4,
+      "workingSetMB": 1411.7
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 130.48046875,
+      "workingSetMB": 244.13671875
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.36328125,
+      "workingSetMB": 14.859375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 765.53515625,
+      "workingSetMB": 334.10546875
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.85546875,
+      "workingSetMB": 42.21875
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.796875,
+      "workingSetMB": 19.03125
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.94921875,
+      "workingSetMB": 43.29296875
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.6796875,
+      "workingSetMB": 56.8671875
+     },
+     {
+      "pid": 5720,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 407.17578125,
+      "workingSetMB": 425.19921875
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 407.89453125,
+      "workingSetMB": 430.19140625
+     },
+     {
+      "pid": 4276,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 406.76953125,
+      "workingSetMB": 423.3125
+     },
+     {
+      "pid": 27576,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.7890625
+     }
+    ]
+   },
+   {
+    "label": "scenario-end",
+    "at": 57873.300000000745,
+    "total": 2208.9,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 119.3,
+      "workingSetMB": 234.7
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 762.7,
+      "workingSetMB": 330.7
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 41.9
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1292.8,
+      "workingSetMB": 1412.3
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.8,
+      "workingSetMB": 25.9
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 119.2734375,
+      "workingSetMB": 234.71484375
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.12890625,
+      "workingSetMB": 10.18359375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 762.72265625,
+      "workingSetMB": 330.7109375
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.48828125,
+      "workingSetMB": 41.89453125
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.71875,
+      "workingSetMB": 18.98828125
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.9609375,
+      "workingSetMB": 43.3125
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.66015625,
+      "workingSetMB": 56.87109375
+     },
+     {
+      "pid": 5720,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 407.17578125,
+      "workingSetMB": 425.31640625
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 407.90234375,
+      "workingSetMB": 430.203125
+     },
+     {
+      "pid": 4276,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 407.16015625,
+      "workingSetMB": 423.75
+     },
+     {
+      "pid": 27576,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.8125
+     },
+     {
+      "pid": 4912,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.78515625,
+      "workingSetMB": 25.91796875
+     }
+    ]
+   },
+   {
+    "label": "followers-closed",
+    "at": null,
+    "total": 1209.2,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 119.3,
+      "workingSetMB": 235.4
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 589.6,
+      "workingSetMB": 272
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 41.9
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 4,
+      "privateMB": 466.1,
+      "workingSetMB": 551.2
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.8,
+      "workingSetMB": 25.9
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 119.33984375,
+      "workingSetMB": 235.3671875
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.12890625,
+      "workingSetMB": 10.18359375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 589.6171875,
+      "workingSetMB": 271.9765625
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.50390625,
+      "workingSetMB": 41.92578125
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.71875,
+      "workingSetMB": 19.046875
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.22265625,
+      "workingSetMB": 44.05859375
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.19140625,
+      "workingSetMB": 56.49609375
+     },
+     {
+      "pid": 24436,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 395.69140625,
+      "workingSetMB": 417.84375
+     },
+     {
+      "pid": 27576,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.8125
+     },
+     {
+      "pid": 4912,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.78515625,
+      "workingSetMB": 25.91796875
+     }
+    ]
+   },
+   {
+    "label": "all-closed",
+    "at": null,
+    "total": 586.9,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 112.9,
+      "workingSetMB": 228.7
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.1,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 369.3,
+      "workingSetMB": 170.3
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.6,
+      "workingSetMB": 42
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 3,
+      "privateMB": 70.4,
+      "workingSetMB": 133.4
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.9,
+      "workingSetMB": 26.1
+     }
+    },
+    "rows": [
+     {
+      "pid": 28036,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 112.85546875,
+      "workingSetMB": 228.65234375
+     },
+     {
+      "pid": 9068,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.12890625,
+      "workingSetMB": 10.18359375
+     },
+     {
+      "pid": 27036,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 369.3359375,
+      "workingSetMB": 170.296875
+     },
+     {
+      "pid": 26020,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.62890625,
+      "workingSetMB": 41.99609375
+     },
+     {
+      "pid": 14128,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.72265625,
+      "workingSetMB": 19.03515625
+     },
+     {
+      "pid": 9140,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.22265625,
+      "workingSetMB": 44.05859375
+     },
+     {
+      "pid": 1196,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.19140625,
+      "workingSetMB": 56.49609375
+     },
+     {
+      "pid": 27576,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.8125
+     },
+     {
+      "pid": 4912,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.875,
+      "workingSetMB": 26.09765625
+     }
+    ]
+   }
+  ]
+ },
+ "panorama/africa-arrival-closeout/candidate.json": {
+  "pages": [
+   {
+    "index": 1,
+    "primary": true,
+    "frames": 1640,
+    "intervals": {
+     "mean": 33.33,
+     "p95": 33.4,
+     "p99": 33.8,
+     "max": 35.30000000000018,
+     "over50": 0
+    },
+    "timeOrigin": 1796916948289.7,
+    "status": {
+     "sequence": 1640
+    },
+    "slowOver50": [],
+    "readiness": {
+     "layer:africa": {
+      "requested": 1164,
+      "program-ready": 1582,
+      "eligible": 2592,
+      "attached": 2592,
+      "first-visible": 2593,
+      "recognizable": 2593,
+      "first-submit": 2630
+     },
+     "startup-programs": {
+      "requested": 1174,
+      "program-ready": 2561
+     }
+    }
+   },
+   {
+    "index": 0,
+    "primary": false,
+    "frames": 1575,
+    "intervals": {
+     "mean": 33.36,
+     "p95": 33.4,
+     "p99": 33.7,
+     "max": 73.80000000000018,
+     "over50": 1
+    },
+    "timeOrigin": 1796916951729.7,
+    "status": {
+     "sequence": 1640
+    },
+    "slowOver50": [],
+    "readiness": {
+     "startup-programs": {
+      "requested": 1126,
+      "program-ready": 1197
+     },
+     "layer:africa": {
+      "eligible": 1260,
+      "attached": 1261,
+      "first-visible": 1262,
+      "recognizable": 1262,
+      "first-submit": 1301
+     }
+    }
+   },
+   {
+    "index": 2,
+    "primary": false,
+    "frames": 1473,
+    "intervals": {
+     "mean": 33.33,
+     "p95": 33.4,
+     "p99": 33.6,
+     "max": 35.30000000000291,
+     "over50": 0
+    },
+    "timeOrigin": 1796916955157.3,
+    "status": {
+     "sequence": 1640
+    },
+    "slowOver50": [],
+    "readiness": {
+     "startup-programs": {
+      "requested": 1133,
+      "program-ready": 1207
+     },
+     "layer:africa": {
+      "eligible": 1270,
+      "attached": 1270,
+      "first-visible": 1272,
+      "recognizable": 1272,
+      "first-submit": 1306
+     }
+    }
+   }
+  ],
+  "memory": [
+   {
+    "label": "browser-idle",
+    "at": null,
+    "total": 449.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 83.4,
+      "workingSetMB": 174.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 127.8,
+      "workingSetMB": 98.2
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 12.7,
+      "workingSetMB": 38.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.6,
+      "workingSetMB": 18
+     },
+     "renderer": {
+      "count": 9,
+      "privateMB": 215.1,
+      "workingSetMB": 397.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 83.3671875,
+      "workingSetMB": 174.87890625
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.62109375,
+      "workingSetMB": 7.97265625
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 127.83203125,
+      "workingSetMB": 98.1796875
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 12.734375,
+      "workingSetMB": 38.74609375
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.60546875,
+      "workingSetMB": 18
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.91015625,
+      "workingSetMB": 42.70703125
+     },
+     {
+      "pid": 15240,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.6953125,
+      "workingSetMB": 43.6796875
+     },
+     {
+      "pid": 21236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.00390625,
+      "workingSetMB": 44.29296875
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.57421875,
+      "workingSetMB": 56.3125
+     },
+     {
+      "pid": 8900,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.3984375,
+      "workingSetMB": 41.265625
+     },
+     {
+      "pid": 27580,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.76953125,
+      "workingSetMB": 44.85546875
+     },
+     {
+      "pid": 10988,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.6171875,
+      "workingSetMB": 37.953125
+     },
+     {
+      "pid": 29236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.29296875,
+      "workingSetMB": 45.54296875
+     },
+     {
+      "pid": 15724,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.8828125,
+      "workingSetMB": 40.5859375
+     }
+    ]
+   },
+   {
+    "label": "loaded-1-page",
+    "at": 2984.400000002235,
+    "total": 1365.4,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 104.8,
+      "workingSetMB": 210
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 476.2,
+      "workingSetMB": 221.8
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.2,
+      "workingSetMB": 41.2
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.5
+     },
+     "renderer": {
+      "count": 11,
+      "privateMB": 751.7,
+      "workingSetMB": 955.5
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.2,
+      "workingSetMB": 18.5
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 104.828125,
+      "workingSetMB": 210.01171875
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.625,
+      "workingSetMB": 7.9765625
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 476.1875,
+      "workingSetMB": 221.76171875
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.19921875,
+      "workingSetMB": 41.2421875
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.6796875,
+      "workingSetMB": 18.53515625
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.94921875,
+      "workingSetMB": 43.21875
+     },
+     {
+      "pid": 15240,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.70703125,
+      "workingSetMB": 43.734375
+     },
+     {
+      "pid": 21236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.0078125,
+      "workingSetMB": 44.33984375
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.60546875,
+      "workingSetMB": 56.76171875
+     },
+     {
+      "pid": 8900,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.3984375,
+      "workingSetMB": 41.30859375
+     },
+     {
+      "pid": 27580,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.7734375,
+      "workingSetMB": 44.90625
+     },
+     {
+      "pid": 10988,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.6171875,
+      "workingSetMB": 37.984375
+     },
+     {
+      "pid": 29236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.296875,
+      "workingSetMB": 45.5859375
+     },
+     {
+      "pid": 15724,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.88671875,
+      "workingSetMB": 40.6328125
+     },
+     {
+      "pid": 29056,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.96875,
+      "workingSetMB": 32.7421875
+     },
+     {
+      "pid": 16660,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 514.50390625,
+      "workingSetMB": 524.3203125
+     },
+     {
+      "pid": 2748,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.16015625,
+      "workingSetMB": 18.48828125
+     }
+    ]
+   },
+   {
+    "label": "loaded-2-pages",
+    "at": 2974,
+    "total": 2194.1,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 132.1,
+      "workingSetMB": 241.9
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 694.2,
+      "workingSetMB": 315.9
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.5,
+      "workingSetMB": 41.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 18.8
+     },
+     "renderer": {
+      "count": 12,
+      "privateMB": 1334.6,
+      "workingSetMB": 1544.9
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 132.08984375,
+      "workingSetMB": 241.91796875
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6328125,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 694.2421875,
+      "workingSetMB": 315.91796875
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.5390625,
+      "workingSetMB": 41.66015625
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.7265625,
+      "workingSetMB": 18.75
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.9609375,
+      "workingSetMB": 43.2734375
+     },
+     {
+      "pid": 15240,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.70703125,
+      "workingSetMB": 43.73828125
+     },
+     {
+      "pid": 21236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.015625,
+      "workingSetMB": 44.3515625
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.60546875,
+      "workingSetMB": 56.78125
+     },
+     {
+      "pid": 8900,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.41015625,
+      "workingSetMB": 41.32421875
+     },
+     {
+      "pid": 27580,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.77734375,
+      "workingSetMB": 44.9140625
+     },
+     {
+      "pid": 10988,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.62109375,
+      "workingSetMB": 38.02734375
+     },
+     {
+      "pid": 29236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.296875,
+      "workingSetMB": 45.6171875
+     },
+     {
+      "pid": 15724,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.88671875,
+      "workingSetMB": 40.6640625
+     },
+     {
+      "pid": 29056,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 570.9609375,
+      "workingSetMB": 575.234375
+     },
+     {
+      "pid": 16660,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 526.421875,
+      "workingSetMB": 538.11328125
+     },
+     {
+      "pid": 2748,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.25390625,
+      "workingSetMB": 19.1953125
+     },
+     {
+      "pid": 11928,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.97265625,
+      "workingSetMB": 32.81640625
+     }
+    ]
+   },
+   {
+    "label": "loaded-3-pages",
+    "at": 2955.300000000745,
+    "total": 2987.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 152.1,
+      "workingSetMB": 262
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 907,
+      "workingSetMB": 388.4
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.5,
+      "workingSetMB": 42.5
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 18.9
+     },
+     "renderer": {
+      "count": 13,
+      "privateMB": 1894.1,
+      "workingSetMB": 2109
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 152.10546875,
+      "workingSetMB": 261.97265625
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6328125,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 906.96875,
+      "workingSetMB": 388.37109375
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.4921875,
+      "workingSetMB": 42.5
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.75,
+      "workingSetMB": 18.921875
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.9609375,
+      "workingSetMB": 43.28515625
+     },
+     {
+      "pid": 15240,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.70703125,
+      "workingSetMB": 43.76953125
+     },
+     {
+      "pid": 21236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 25.015625,
+      "workingSetMB": 44.4140625
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.60546875,
+      "workingSetMB": 56.79296875
+     },
+     {
+      "pid": 8900,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 19.41015625,
+      "workingSetMB": 41.38671875
+     },
+     {
+      "pid": 27580,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.77734375,
+      "workingSetMB": 44.94140625
+     },
+     {
+      "pid": 10988,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.62109375,
+      "workingSetMB": 38.0390625
+     },
+     {
+      "pid": 29236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.296875,
+      "workingSetMB": 45.62890625
+     },
+     {
+      "pid": 15724,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.88671875,
+      "workingSetMB": 40.67578125
+     },
+     {
+      "pid": 29056,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 575.19921875,
+      "workingSetMB": 579.9140625
+     },
+     {
+      "pid": 16660,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 540.37890625,
+      "workingSetMB": 552.04296875
+     },
+     {
+      "pid": 2748,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.28125,
+      "workingSetMB": 19.234375
+     },
+     {
+      "pid": 11928,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 541.23828125,
+      "workingSetMB": 545.38671875
+     },
+     {
+      "pid": 19128,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.7265625
+     }
+    ]
+   },
+   {
+    "label": "mark-entry6",
+    "at": 16225.10000000149,
+    "total": 2620.1,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 130,
+      "workingSetMB": 239.2
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 2.6,
+      "workingSetMB": 8
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 795,
+      "workingSetMB": 345.9
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.5,
+      "workingSetMB": 42.5
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 9,
+      "privateMB": 1661,
+      "workingSetMB": 1798.7
+     },
+     "utility:entity_extraction_service.mojom.Extractor": {
+      "count": 1,
+      "privateMB": 8.3,
+      "workingSetMB": 19.2
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 129.95703125,
+      "workingSetMB": 239.18359375
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 2.6328125,
+      "workingSetMB": 7.984375
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 795,
+      "workingSetMB": 345.91015625
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.5,
+      "workingSetMB": 42.52734375
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.796875,
+      "workingSetMB": 19.0078125
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.9609375,
+      "workingSetMB": 43.28515625
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.60546875,
+      "workingSetMB": 56.79296875
+     },
+     {
+      "pid": 10988,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.62109375,
+      "workingSetMB": 38.0390625
+     },
+     {
+      "pid": 29236,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 30.296875,
+      "workingSetMB": 45.62890625
+     },
+     {
+      "pid": 15724,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 26.88671875,
+      "workingSetMB": 40.67578125
+     },
+     {
+      "pid": 29056,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 487.640625,
+      "workingSetMB": 497.046875
+     },
+     {
+      "pid": 16660,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 534.78515625,
+      "workingSetMB": 547.03125
+     },
+     {
+      "pid": 2748,
+      "type": "utility",
+      "sub": "entity_extraction_service.mojom.Extractor",
+      "privateMB": 8.28125,
+      "workingSetMB": 19.2421875
+     },
+     {
+      "pid": 11928,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 489.2109375,
+      "workingSetMB": 497.453125
+     },
+     {
+      "pid": 19128,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.77734375
+     }
+    ]
+   },
+   {
+    "label": "mark-end",
+    "at": 56619.300000000745,
+    "total": 2301.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 130,
+      "workingSetMB": 239.6
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.4,
+      "workingSetMB": 14.9
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 769.1,
+      "workingSetMB": 336.7
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.4,
+      "workingSetMB": 42.6
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1375.5,
+      "workingSetMB": 1490.7
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 129.99609375,
+      "workingSetMB": 239.55859375
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.4140625,
+      "workingSetMB": 14.86328125
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 769.14453125,
+      "workingSetMB": 336.71484375
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.4375,
+      "workingSetMB": 42.63671875
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.80078125,
+      "workingSetMB": 19.0390625
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.9609375,
+      "workingSetMB": 43.28515625
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.60546875,
+      "workingSetMB": 56.79296875
+     },
+     {
+      "pid": 29056,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 414.62109375,
+      "workingSetMB": 430.640625
+     },
+     {
+      "pid": 16660,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 481.11328125,
+      "workingSetMB": 501.46875
+     },
+     {
+      "pid": 11928,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 409.26171875,
+      "workingSetMB": 425.6796875
+     },
+     {
+      "pid": 19128,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.7890625
+     }
+    ]
+   },
+   {
+    "label": "scenario-end",
+    "at": 56972.800000000745,
+    "total": 2300.1,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 130,
+      "workingSetMB": 239.6
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.4,
+      "workingSetMB": 14.9
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 769.2,
+      "workingSetMB": 336.7
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 15.4,
+      "workingSetMB": 42.6
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.8,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 6,
+      "privateMB": 1374.3,
+      "workingSetMB": 1490
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 129.99609375,
+      "workingSetMB": 239.55859375
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.4140625,
+      "workingSetMB": 14.86328125
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 769.15234375,
+      "workingSetMB": 336.71875
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 15.4375,
+      "workingSetMB": 42.63671875
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.80078125,
+      "workingSetMB": 19.0390625
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.9609375,
+      "workingSetMB": 43.28515625
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.60546875,
+      "workingSetMB": 56.79296875
+     },
+     {
+      "pid": 29056,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 413.37109375,
+      "workingSetMB": 430.015625
+     },
+     {
+      "pid": 16660,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 481.12109375,
+      "workingSetMB": 501.46875
+     },
+     {
+      "pid": 11928,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 409.26171875,
+      "workingSetMB": 425.6796875
+     },
+     {
+      "pid": 19128,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.953125,
+      "workingSetMB": 32.7890625
+     }
+    ]
+   },
+   {
+    "label": "followers-closed",
+    "at": null,
+    "total": 1171.3,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 114,
+      "workingSetMB": 225.8
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.2,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 479.7,
+      "workingSetMB": 232.1
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.1,
+      "workingSetMB": 41.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 4,
+      "privateMB": 543.7,
+      "workingSetMB": 626.7
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.8,
+      "workingSetMB": 25.9
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 114.02734375,
+      "workingSetMB": 225.83984375
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1796875,
+      "workingSetMB": 10.1875
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 479.7109375,
+      "workingSetMB": 232.1015625
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.1484375,
+      "workingSetMB": 41.6640625
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.7109375,
+      "workingSetMB": 19.03515625
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 23.96875,
+      "workingSetMB": 43.30078125
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.12109375,
+      "workingSetMB": 56.42578125
+     },
+     {
+      "pid": 16660,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 473.6640625,
+      "workingSetMB": 494.18359375
+     },
+     {
+      "pid": 19128,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.8046875
+     },
+     {
+      "pid": 23424,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.76171875,
+      "workingSetMB": 25.9296875
+     }
+    ]
+   },
+   {
+    "label": "all-closed",
+    "at": null,
+    "total": 552.1,
+    "by": {
+     "browser": {
+      "count": 1,
+      "privateMB": 110.9,
+      "workingSetMB": 222.8
+     },
+     "crashpad-handler": {
+      "count": 1,
+      "privateMB": 3.2,
+      "workingSetMB": 10.2
+     },
+     "gpu-process": {
+      "count": 1,
+      "privateMB": 337,
+      "workingSetMB": 169.5
+     },
+     "utility:network.mojom.NetworkService": {
+      "count": 1,
+      "privateMB": 14.1,
+      "workingSetMB": 41.7
+     },
+     "utility:storage.mojom.StorageService": {
+      "count": 1,
+      "privateMB": 7.7,
+      "workingSetMB": 19
+     },
+     "renderer": {
+      "count": 3,
+      "privateMB": 70.3,
+      "workingSetMB": 133.3
+     },
+     "utility:edge_search_indexer.mojom.SearchIndexerInterfaceBroker": {
+      "count": 1,
+      "privateMB": 8.8,
+      "workingSetMB": 26
+     }
+    },
+    "rows": [
+     {
+      "pid": 13000,
+      "type": "browser",
+      "sub": "",
+      "privateMB": 110.8984375,
+      "workingSetMB": 222.75
+     },
+     {
+      "pid": 7092,
+      "type": "crashpad-handler",
+      "sub": "",
+      "privateMB": 3.1796875,
+      "workingSetMB": 10.1875
+     },
+     {
+      "pid": 28776,
+      "type": "gpu-process",
+      "sub": "",
+      "privateMB": 337.03125,
+      "workingSetMB": 169.546875
+     },
+     {
+      "pid": 10724,
+      "type": "utility",
+      "sub": "network.mojom.NetworkService",
+      "privateMB": 14.1484375,
+      "workingSetMB": 41.67578125
+     },
+     {
+      "pid": 5444,
+      "type": "utility",
+      "sub": "storage.mojom.StorageService",
+      "privateMB": 7.72265625,
+      "workingSetMB": 19.046875
+     },
+     {
+      "pid": 8112,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.23046875,
+      "workingSetMB": 44.05078125
+     },
+     {
+      "pid": 11808,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 24.12109375,
+      "workingSetMB": 56.42578125
+     },
+     {
+      "pid": 19128,
+      "type": "renderer",
+      "sub": "",
+      "privateMB": 21.95703125,
+      "workingSetMB": 32.8046875
+     },
+     {
+      "pid": 23424,
+      "type": "utility",
+      "sub": "edge_search_indexer.mojom.SearchIndexerInterfaceBroker",
+      "privateMB": 8.76171875,
+      "workingSetMB": 25.96875
+     }
+    ]
+   }
+  ]
+ },
+ "panorama/buffer-census-candidate.json": {
+  "build": "candidate",
+  "followers": 2,
+  "pages": [
+   {
+    "index": 0,
+    "primary": true,
+    "largeBuffers": [],
+    "largeMB": 0,
+    "kernelCopies": 0,
+    "jsHeapUsedMB": 24,
+    "arrayBuffers": {
+     "count": 0,
+     "max": 0
+    },
+    "dataViews": {
+     "count": 0,
+     "large": []
+    },
+    "kernelFetch": [
+     {
+      "size": 83733696,
+      "ms": 156
+     }
+    ],
+    "snapshotLarge": [
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 83733696
+     },
+     {
+      "type": "native",
+      "name": "system / ExternalStringData",
+      "bytes": 7602960
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 2279232
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1879960
+     },
+     {
+      "type": "string",
+      "name": "{\"earth\":{\"classification\":\"calibrated\",\"trajectory\":\"Geomet",
+      "bytes": 1812860
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1329376
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1312812
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1312812
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1200000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1200000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     }
+    ],
+    "snapshotTotalMB": 222,
+    "snapshotKernelCopies": 1
+   },
+   {
+    "index": 1,
+    "primary": false,
+    "largeBuffers": [],
+    "largeMB": 0,
+    "kernelCopies": 0,
+    "jsHeapUsedMB": 17.2,
+    "arrayBuffers": {
+     "count": 0,
+     "max": 0
+    },
+    "dataViews": {
+     "count": 0,
+     "large": []
+    },
+    "kernelFetch": [
+     {
+      "size": 83733696,
+      "ms": 153
+     }
+    ],
+    "snapshotLarge": [
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 83733696
+     },
+     {
+      "type": "native",
+      "name": "system / ExternalStringData",
+      "bytes": 7602960
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 2279232
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1879960
+     },
+     {
+      "type": "string",
+      "name": "{\"earth\":{\"classification\":\"calibrated\",\"trajectory\":\"Geomet",
+      "bytes": 1812860
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1329376
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1312812
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1312812
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1200000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1200000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     }
+    ],
+    "snapshotTotalMB": 216.1,
+    "snapshotKernelCopies": 1
+   },
+   {
+    "index": 2,
+    "primary": false,
+    "largeBuffers": [],
+    "largeMB": 0,
+    "kernelCopies": 0,
+    "jsHeapUsedMB": 14.8,
+    "arrayBuffers": {
+     "count": 0,
+     "max": 0
+    },
+    "dataViews": {
+     "count": 0,
+     "large": []
+    },
+    "kernelFetch": [
+     {
+      "size": 83733696,
+      "ms": 161
+     }
+    ],
+    "snapshotLarge": [
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 83733696
+     },
+     {
+      "type": "native",
+      "name": "system / ExternalStringData",
+      "bytes": 7602960
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 3120000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 2279232
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1920000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1879960
+     },
+     {
+      "type": "string",
+      "name": "{\"earth\":{\"classification\":\"calibrated\",\"trajectory\":\"Geomet",
+      "bytes": 1812860
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1329376
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1320696
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1312812
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1312812
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1200000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1200000
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     },
+     {
+      "type": "native",
+      "name": "system / JSArrayBufferData",
+      "bytes": 1048576
+     }
+    ],
+    "snapshotTotalMB": 210.3,
+    "snapshotKernelCopies": 1
+   }
+  ]
+ }
+}

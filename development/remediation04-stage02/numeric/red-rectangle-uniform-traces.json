@@ -1,0 +1,312 @@
+{
+ "perf/redrect-inbound-40s-dev7/candidate-t0-r0.json": {
+  "build": "candidate",
+  "marks": {
+   "ready": 2291,
+   "cruise": 2301,
+   "arrived": 43061,
+   "end": 61167
+  },
+  "secondIndexValues": [
+   27752
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    2748,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    2748,
+    "uReachSecondIndex",
+    27752
+   ],
+   [
+    2748,
+    "uReachSecondOpacity",
+    0
+   ]
+  ]
+ },
+ "perf/redrect-inbound-40s-dev7/prem13-t0-r0.json": {
+  "build": "prem13",
+  "marks": {
+   "ready": 2262,
+   "cruise": 2270,
+   "arrived": 43038,
+   "end": 61142
+  },
+  "secondIndexValues": [
+   -1
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    1739,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    1739,
+    "uReachSecondIndex",
+    -1
+   ],
+   [
+    1739,
+    "uReachSecondOpacity",
+    1
+   ]
+  ]
+ },
+ "perf/redrect-inbound-40s-dev8/candidate-t0-r0.json": {
+  "build": "candidate",
+  "marks": {
+   "ready": 1695,
+   "cruise": 1704,
+   "arrived": 42485,
+   "end": 60606
+  },
+  "secondIndexValues": [
+   27752
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    2583,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    2583,
+    "uReachSecondIndex",
+    27752
+   ],
+   [
+    2583,
+    "uReachSecondOpacity",
+    0
+   ]
+  ]
+ },
+ "perf/redrect-inbound-40s-dev8/nosupp-t0-r0.json": {
+  "build": "nosupp",
+  "marks": {
+   "ready": 1822,
+   "cruise": 1830,
+   "arrived": 42624,
+   "end": 60732
+  },
+  "secondIndexValues": [
+   -1
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    2539,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    2539,
+    "uReachSecondIndex",
+    -1
+   ],
+   [
+    2539,
+    "uReachSecondOpacity",
+    1
+   ]
+  ]
+ },
+ "perf/redrect-outbound-40s-dev7/candidate-t0-r0.json": {
+  "build": "candidate",
+  "marks": {
+   "ready": 1649,
+   "cruise": 1874,
+   "arrived": 42627,
+   "end": 60739
+  },
+  "secondIndexValues": [
+   -1,
+   27752
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    1736,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    1736,
+    "uReachSecondIndex",
+    -1
+   ],
+   [
+    1736,
+    "uReachSecondOpacity",
+    1
+   ],
+   [
+    1843,
+    "uReachSecondIndex",
+    27752
+   ],
+   [
+    1843,
+    "uReachSecondOpacity",
+    0
+   ]
+  ]
+ },
+ "perf/redrect-outbound-40s-dev7/prem13-t0-r0.json": {
+  "build": "prem13",
+  "marks": {
+   "ready": 2425,
+   "cruise": 2485,
+   "arrived": 43252,
+   "end": 61360
+  },
+  "secondIndexValues": [
+   -1
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    1815,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    1815,
+    "uReachSecondIndex",
+    -1
+   ],
+   [
+    1815,
+    "uReachSecondOpacity",
+    1
+   ]
+  ]
+ },
+ "perf/redrect-outbound-40s-dev8/candidate-t0-r0.json": {
+  "build": "candidate",
+  "marks": {
+   "ready": 1721,
+   "cruise": 1802,
+   "arrived": 42587,
+   "end": 60716
+  },
+  "secondIndexValues": [
+   -1,
+   27752
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    1642,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    1642,
+    "uReachSecondIndex",
+    -1
+   ],
+   [
+    1642,
+    "uReachSecondOpacity",
+    1
+   ],
+   [
+    1788,
+    "uReachSecondIndex",
+    27752
+   ],
+   [
+    1788,
+    "uReachSecondOpacity",
+    0
+   ]
+  ]
+ },
+ "perf/redrect-outbound-40s-dev8/nosupp-t0-r0.json": {
+  "build": "nosupp",
+  "marks": {
+   "ready": 1752,
+   "cruise": 1830,
+   "arrived": 42617,
+   "end": 60732
+  },
+  "secondIndexValues": [
+   -1
+  ],
+  "targetIndexValues": [
+   -1
+  ],
+  "hideIndexValues": [
+   -1,
+   0
+  ],
+  "transitions": [
+   [
+    1674,
+    "uReachTargetIndex",
+    -1
+   ],
+   [
+    1674,
+    "uReachSecondIndex",
+    -1
+   ],
+   [
+    1674,
+    "uReachSecondOpacity",
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+  "targets": {
+    "Eta Carinae": 2395,
+    "R136a1": 7025,
+    "WOH G64": 6261
+  },
+  "authoredStarCount": 15,
+  "authoredChanged": 15,
+  "authoredCollisionGroups": [],
+  "namedCatalogCount": 460,
+  "namedChanged": 457,
+  "namedCatalogCollisionGroups": [],
+  "crossGroupCollisions": [],
+  "pulsarChanges": [
+    [
+      "l-crabpsr",
+      156,
+      5855
+    ],
+    [
+      "l-vela",
+      105,
+      10693
+    ],
+    [
+      "l-b1919",
+      122,
+      10737
+    ],
+    [
+      "l-lich",
+      105,
+      4375
+    ],
+    [
+      "l-j1748",
+      122,
+      13319
+    ],
+    [
+      "l-hulsetaylor",
+      224,
+      4003
+    ],
+    [
+      "l-geminga",
+      156,
+      6087
+    ],
+    [
+      "l-j0437",
+      122,
+      10997
+    ],
+    [
+      "l-sgr1806",
+      156,
+      11329
+    ]
+  ],
+  "pulsarCollisionGroups": []
+}
+Stellar seed regression passed across two independent launches.
+exit 0

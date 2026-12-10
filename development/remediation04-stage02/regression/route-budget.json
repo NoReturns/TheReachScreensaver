@@ -1,0 +1,50 @@
+[
+  {
+    "mode": "screensaver",
+    "revision": "audit03-defaults-1",
+    "profileId": "screensaver-power",
+    "route": {
+      "totalSeconds": [
+        666006.7947741702,
+        685194.7947741702,
+        704382.7947741702
+      ],
+      "totalDays": [
+        "7.708",
+        "7.930",
+        "8.153"
+      ],
+      "phaseSeconds": {
+        "cruise": [
+          587565.7947741702,
+          587565.7947741702,
+          587565.7947741702
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ],
+        "demonstration": [
+          11343,
+          11343,
+          11343
+        ],
+        "dwell": [
+          61740,
+          80550,
+          99360
+        ],
+        "flyby": [
+          504,
+          882,
+          1260
+        ]
+      },
+      "cruiseRules": {
+        "directed": 20,
+        "profile": 478
+      }
+    }
+  }
+]

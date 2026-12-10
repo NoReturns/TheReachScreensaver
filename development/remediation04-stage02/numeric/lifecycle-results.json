@@ -1,0 +1,137 @@
+{
+ "universeSrc": "C:\\Storage\\Universe\\src",
+ "cases": {
+  "lifecycle": {
+   "checks": [
+    {
+     "name": "layer: preparation promise while pending",
+     "pass": true
+    },
+    {
+     "name": "layer: prepared attempt ready after compile",
+     "pass": true
+    },
+    {
+     "name": "destination change: zigzag pending",
+     "pass": true
+    },
+    {
+     "name": "destination change: pending zigzag material disposed",
+     "pass": true
+    },
+    {
+     "name": "destination change: new attempt is africa",
+     "pass": true
+    },
+    {
+     "name": "destination change: stale zigzag completion did not replace africa",
+     "pass": true
+    },
+    {
+     "name": "timeout: pending attempt cancelled at about 2 s",
+     "pass": true,
+     "detail": {
+      "cancelledAfterMs": 2018
+     }
+    },
+    {
+     "name": "dispose: pending attempt cancelled and material disposed",
+     "pass": true
+    },
+    {
+     "name": "dispose: late completion after disposal is harmless",
+     "pass": true
+    },
+    {
+     "name": "lensing: pending while compiling; second request collapses",
+     "pass": true
+    },
+    {
+     "name": "lensing: deferred up to the limit, then falls back to first use",
+     "pass": true,
+     "detail": {
+      "deferred": [
+       false,
+       false,
+       false
+      ],
+      "fallback": true,
+      "limitMs": 1500
+     }
+    },
+    {
+     "name": "context loss: lensing returns to idle",
+     "pass": true,
+     "detail": "idle"
+    },
+    {
+     "name": "context loss: pending layer attempt cancelled and disposed",
+     "pass": true
+    },
+    {
+     "name": "context loss: frames during loss neither wait nor throw",
+     "pass": true
+    },
+    {
+     "name": "context restore: restored event received",
+     "pass": true,
+     "detail": {
+      "defaultPrevented": true,
+      "contextLost": false,
+      "error": 0
+     }
+    },
+    {
+     "name": "context restore: lensing idle and re-preparable",
+     "pass": true,
+     "detail": "idle"
+    },
+    {
+     "name": "stale completion: pre-loss lensing compile did not mark ready",
+     "pass": true,
+     "detail": "idle"
+    },
+    {
+     "name": "context restore: lensing prepared again and ready",
+     "pass": true,
+     "detail": "ready"
+    },
+    {
+     "name": "context restore: layer prepared again and ready",
+     "pass": true
+    },
+    {
+     "name": "engine dispose while lensing pending: no error",
+     "pass": true,
+     "detail": "ready"
+    }
+   ],
+   "errors": [],
+   "done": true
+  },
+  "noparallel": {
+   "checks": [
+    {
+     "name": "noparallel: scene preparation returns null (startup does not wait)",
+     "pass": true
+    },
+    {
+     "name": "noparallel: lensing state is unsupported",
+     "pass": true,
+     "detail": "unsupported"
+    },
+    {
+     "name": "noparallel: lensing usable immediately (no deferral)",
+     "pass": true
+    },
+    {
+     "name": "noparallel: no layer preparation attempt",
+     "pass": true
+    }
+   ],
+   "errors": [],
+   "done": true
+  }
+ },
+ "failed": 0
+}

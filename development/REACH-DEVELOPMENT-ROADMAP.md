@@ -394,23 +394,46 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
    - Unverified: native fullscreen, three-monitor presentation and
      ordinary-workload memory.
    [Stage 01 report](REACH-V17-REMEDIATION-04-STAGE-01.md).
-2. **Stage 02 - renderer readiness and performance.** Ready to scope;
-   authorization not yet given.
-   - BlackHolePass first-use stall and lensing preparation (confirmed
-     defect).
-   - Cold irregular-mesh attachment, the Radcliffe Wave arrival hitch and
-     Africa Nebula GPU headroom (confirmed measurements, cause unproven).
-   - Primary and follower subject visibility (unverified).
-   - Late Milky Way exterior readiness and the Radio Arc inbound
-     recognizable-framing delay (confirmed samples).
-   - Red Rectangle duplicate-source verification at approach ranges
-     (provisional).
-   - Crab envelope draw-call optimization. The current cost is about +1 ms
-     per display close to the pulsar. A single-draw envelope is an
-     optimization candidate; claim no improvement until it is measured.
-   - Ambient blend-window performance (unverified on the panorama).
-   - Ephemeris buffer duplication and ordinary-workload memory
-     measurements.
+2. **Stage 02 - renderer readiness and performance.** Provisionally accepted by
+   Aster at the isolated-development level (Stage 02 closeout) and committed
+   locally in both repositories; not pushed, promoted or installed. Native
+   production certification, physical three-monitor validation, owner visual
+   acceptance and the `test-reach-lens-pilot` fixture certification remain
+   outstanding. [Stage 02 report](REACH-V17-REMEDIATION-04-STAGE-02.md).
+   - Accepted, headless:
+     - BlackHolePass, stellar and restored-scene programs are compiled in parallel
+       ahead of first use. A shared lensing state machine dedupes requests and
+       handles context loss.
+     - Startup preparation is bounded at 2.5 s.
+     - Point layers are prepared from departure, with a bounded adoption wait (the
+       Radio Arc defect).
+     - The first frame's own duration dropped from 0.55–2.5 s to 0.10–0.17 s.
+       Time to the first completed frame is 0.5–0.9 s longer in most restores,
+       because of the preparation wait (owner acceptance item).
+     - Cygnus X-1 and A0620 cruises hold about 33.3 ms, with no frame over 50 ms
+       across repeated cold trials.
+     - Lifecycle (closeout): 24 deterministic checks and targeted full-app fault
+       runs cover context loss and restore, stale completion, destination change,
+       disposal, timeouts, no parallel compile, follower restore (simulated) and
+       the journey clock.
+   - Procedural-star cell cache (bit-identical output) removes the Radcliffe Wave
+     hitch and reduces the Milky Way bulge hitch.
+   - Crab and averaged-pulsar envelope instanced: 80 → 17 draw calls, about 0.1 ms
+     saved. Retained; no further fill optimization is authorized.
+   - Retained unchanged: ambient blending; Africa GPU headroom (no shortfall); the
+     Red Rectangle defensive gate.
+   - Accepted deferrals:
+     - ephemeris residency (one 83.7 MB copy per display page) pending Stage 06
+       ordinary-workload memory measurement; lazy follower loading is a candidate
+       only;
+     - irregular-body generation (precomputed meshes for fixed authored bodies may
+       be considered later);
+     - the residual Milky Way bulge CPU hitch (tracked apart from its framing);
+     - Radio Arc and Milky Way exterior framing (Stage 04/05);
+     - the residual Africa CPU callback (tracked, not a blocker).
+   - Stage 03 inherits these renderer dependencies: prepare new authored content
+     through the shared compile path from departure, reuse the single lensing
+     program, and record readiness through `renderReadiness`.
 3. **Stage 03 - authored sequence pilot and historical recipe compatibility.**
    - Revision-keyed executable recipe dispatch: the mandatory gate before any
      recipe change.
@@ -434,7 +457,17 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
    approved-endpoint registry stays empty until Stage 04 approvals.
    - One consolidated native fullscreen and three-monitor session, with owner
      authorization.
-   - Ordinary-workload performance acceptance.
+   - Stage 02 gates:
+     - native single-monitor startup and lensing/encounter first use;
+     - physical three-monitor readiness, including a simultaneous cold start
+       beside an authored encounter;
+     - driver-initiated context loss;
+     - a GPU without parallel compilation;
+     - owner acceptance of the startup trade (shorter first frame, longer time to
+       the first completed frame);
+     - `test-reach-lens-pilot` with the accepted V17 fixtures.
+   - Ordinary-workload performance and memory acceptance, including per-display
+     ephemeris residency (Stage 02 deferral).
    - Promotion decision.
 
 ### Shared timing and animation follow-ups

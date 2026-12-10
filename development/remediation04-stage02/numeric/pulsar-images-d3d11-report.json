@@ -1,0 +1,2358 @@
+{
+ "plan": "pulsar-images",
+ "description": "Matched pulsar envelope frames, both builds",
+ "runs": [
+  {
+   "id": "crab-los20-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 10.928829089506173,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 586.7999999998137,
+     "png": "crab-los20-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0004327417695473251,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.928793724279835,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 7.900000000372529,
+     "png": "crab-los20-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.005131815843621399,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.92813850308642,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 3.7999999998137355,
+     "png": "crab-los20-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los20-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 10.928595679012346,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 456.79999999981374,
+     "png": "crab-los20-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0004288837448559671,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.928555169753086,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.7999999998137355,
+     "png": "crab-los20-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.005209619341563786,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.927936599794238,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 3.099999999627471,
+     "png": "crab-los20-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 11.036586291152263,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 33.40000000037253,
+     "png": "crab-los55-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00034915123456790125,
+     "max": 2,
+     "changed": 0,
+     "luma": 11.036548353909465,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 4.7999999998137355,
+     "png": "crab-los55-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.004873971193415638,
+     "max": 3,
+     "changed": 0,
+     "luma": 11.03613811728395,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 3.5,
+     "png": "crab-los55-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 11.036758616255144,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 33.59999999962747,
+     "png": "crab-los55-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00038708847736625514,
+     "max": 2,
+     "changed": 0,
+     "luma": 11.036736754115227,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5.2000000001862645,
+     "png": "crab-los55-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.00481738683127572,
+     "max": 3,
+     "changed": 0,
+     "luma": 11.036390817901234,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.2000000001862645,
+     "png": "crab-los55-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los85-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 10.444301054526749,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 34.5,
+     "png": "crab-los85-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00033114711934156376,
+     "max": 1,
+     "changed": 0,
+     "luma": 10.444279835390946,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 5.099999999627471,
+     "png": "crab-los85-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.004194315843621399,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.44376478909465,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 4.099999999627471,
+     "png": "crab-los85-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los85-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 10.443911394032922,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35.5,
+     "png": "crab-los85-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00033050411522633744,
+     "max": 1,
+     "changed": 0,
+     "luma": 10.443903677983538,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5,
+     "png": "crab-los85-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.004197530864197531,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.443478009259259,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 3.8999999994412065,
+     "png": "crab-los85-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "hulse-taylor-los20-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 1,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 6.370357510288065,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 34.700000000186265,
+     "png": "hulse-taylor-los20-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00021412037037037038,
+     "max": 1,
+     "changed": 0,
+     "luma": 6.37035558127572,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 5.2000000001862645,
+     "png": "hulse-taylor-los20-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.002637602880658436,
+     "max": 2,
+     "changed": 0,
+     "luma": 6.370192258230452,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 4.2000000001862645,
+     "png": "hulse-taylor-los20-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "hulse-taylor-los20-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 1,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 6.370210262345679,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35.10000000055879,
+     "png": "hulse-taylor-los20-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00021347736625514403,
+     "max": 1,
+     "changed": 0,
+     "luma": 6.370208976337449,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5.1000000005587935,
+     "png": "hulse-taylor-los20-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.002640817901234568,
+     "max": 3,
+     "changed": 0,
+     "luma": 6.370087448559671,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 3.2999999998137355,
+     "png": "hulse-taylor-los20-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "hulse-taylor-los55-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 1,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 7.42019933127572,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 33.90000000037253,
+     "png": "hulse-taylor-los55-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00023984053497942386,
+     "max": 1,
+     "changed": 0,
+     "luma": 7.420189686213992,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 5.400000000372529,
+     "png": "hulse-taylor-los55-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.0029179526748971192,
+     "max": 3,
+     "changed": 0,
+     "luma": 7.420088091563786,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 4.2999999998137355,
+     "png": "hulse-taylor-los55-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "hulse-taylor-los55-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 1,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 7.420348508230453,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35.10000000055879,
+     "png": "hulse-taylor-los55-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00024112654320987653,
+     "max": 1,
+     "changed": 0,
+     "luma": 7.42035686728395,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5.2999999998137355,
+     "png": "hulse-taylor-los55-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.0028748713991769547,
+     "max": 2,
+     "changed": 0,
+     "luma": 7.420264917695473,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 3.7000000001862645,
+     "png": "hulse-taylor-los55-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "hulse-taylor-los85-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 1,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 7.36592528292181,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 34,
+     "png": "hulse-taylor-los85-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00019675925925925926,
+     "max": 2,
+     "changed": 0,
+     "luma": 7.365905992798354,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 5.7999999998137355,
+     "png": "hulse-taylor-los85-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.0024807098765432098,
+     "max": 3,
+     "changed": 0,
+     "luma": 7.365956147119341,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 3.900000000372529,
+     "png": "hulse-taylor-los85-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "hulse-taylor-los85-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 1,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 7.365742669753087,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35,
+     "png": "hulse-taylor-los85-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00020318930041152264,
+     "max": 2,
+     "changed": 0,
+     "luma": 7.365702803497943,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5.7999999998137355,
+     "png": "hulse-taylor-los85-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.0025218621399176956,
+     "max": 2,
+     "changed": 0,
+     "luma": 7.36580825617284,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.7000000001862645,
+     "png": "hulse-taylor-los85-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "lich-los20-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 2,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 13.408034979423869,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 35.39999999944121,
+     "png": "lich-los20-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0004893261316872428,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.408003472222223,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 7.1000000005587935,
+     "png": "lich-los20-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.006022376543209877,
+     "max": 3,
+     "changed": 0,
+     "luma": 13.407387474279835,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 4.3999999994412065,
+     "png": "lich-los20-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "lich-los20-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 2,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 13.407868441358024,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 38.30000000074506,
+     "png": "lich-los20-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0004777520576131687,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.407851080246914,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.2999999998137355,
+     "png": "lich-los20-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.005945859053497943,
+     "max": 3,
+     "changed": 0,
+     "luma": 13.407306455761317,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.6000000005587935,
+     "png": "lich-los20-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "lich-los55-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 2,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 13.287289737654321,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 35.30000000074506,
+     "png": "lich-los55-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0004584619341563786,
+     "max": 1,
+     "changed": 0,
+     "luma": 13.287290380658437,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 9.799999999813735,
+     "png": "lich-los55-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.005841692386831276,
+     "max": 3,
+     "changed": 0,
+     "luma": 13.286759902263375,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 5,
+     "png": "lich-los55-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "lich-los55-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 2,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 13.287458847736625,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 37.200000000186265,
+     "png": "lich-los55-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00042116769547325105,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.287446630658437,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.599999999627471,
+     "png": "lich-los55-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.005835262345679012,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.286995884773663,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.7999999998137355,
+     "png": "lich-los55-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "lich-los85-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 2,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 12.419754372427983,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 36.80000000074506,
+     "png": "lich-los85-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00041087962962962964,
+     "max": 2,
+     "changed": 0,
+     "luma": 12.419716435185185,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.599999999627471,
+     "png": "lich-los85-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.004777520576131687,
+     "max": 3,
+     "changed": 0,
+     "luma": 12.419428369341563,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 4.7999999998137355,
+     "png": "lich-los85-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "lich-los85-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 2,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 12.4193454218107,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35.89999999944121,
+     "png": "lich-los85-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00043016975308641977,
+     "max": 2,
+     "changed": 0,
+     "luma": 12.419347350823045,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 7.400000000372529,
+     "png": "lich-los85-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.004851466049382716,
+     "max": 2,
+     "changed": 0,
+     "luma": 12.419138374485597,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5.2999999998137355,
+     "png": "lich-los85-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j0437-los20-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 3,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 10.176676311728395,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 36.700000000186265,
+     "png": "j0437-los20-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0003761574074074074,
+     "max": 1,
+     "changed": 0,
+     "luma": 10.176633230452675,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 7.2000000001862645,
+     "png": "j0437-los20-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.0048193158436213995,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.176172196502058,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 8.199999999254942,
+     "png": "j0437-los20-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j0437-los20-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 3,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 10.176463477366255,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35,
+     "png": "j0437-los20-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0003780864197530864,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.176435185185186,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.2999999998137355,
+     "png": "j0437-los20-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.00481738683127572,
+     "max": 2,
+     "changed": 0,
+     "luma": 10.175950360082304,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.5,
+     "png": "j0437-los20-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j0437-los55-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 3,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 14.724155735596709,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 36.200000000186265,
+     "png": "j0437-los55-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00046103395061728396,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.72414609053498,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 7.5,
+     "png": "j0437-los55-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.006022376543209877,
+     "max": 3,
+     "changed": 0,
+     "luma": 14.723795010288066,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.1000000005587935,
+     "png": "j0437-los55-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j0437-los55-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 3,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 14.723835519547325,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 36,
+     "png": "j0437-los55-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0004809670781893004,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.723804655349793,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.6000000005587935,
+     "png": "j0437-los55-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.006077674897119341,
+     "max": 3,
+     "changed": 0,
+     "luma": 14.723461291152264,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 8.799999999813735,
+     "png": "j0437-los55-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j0437-los85-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 3,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 16.044974922839508,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 35.5,
+     "png": "j0437-los85-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0004925411522633745,
+     "max": 2,
+     "changed": 0,
+     "luma": 16.0449620627572,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 7.2999999998137355,
+     "png": "j0437-los85-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.006312371399176955,
+     "max": 3,
+     "changed": 0,
+     "luma": 16.044836676954734,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.7000000001862645,
+     "png": "j0437-los85-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j0437-los85-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 3,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 16.04436021090535,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 34.200000000186265,
+     "png": "j0437-los85-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0005066872427983539,
+     "max": 2,
+     "changed": 0,
+     "luma": 16.044339634773664,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 7.599999999627471,
+     "png": "j0437-los85-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.006378600823045267,
+     "max": 3,
+     "changed": 0,
+     "luma": 16.044127443415636,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6,
+     "png": "j0437-los85-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j1748-los20-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 4,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 16.552475565843622,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 37.59999999962747,
+     "png": "j1748-los20-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0005626286008230453,
+     "max": 2,
+     "changed": 0,
+     "luma": 16.552426054526748,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 8.199999999254942,
+     "png": "j1748-los20-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.007253086419753086,
+     "max": 3,
+     "changed": 0,
+     "luma": 16.551963091563785,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 5.400000000372529,
+     "png": "j1748-los20-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j1748-los20-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 4,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 16.552267875514403,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 37.5,
+     "png": "j1748-los20-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0005787037037037037,
+     "max": 2,
+     "changed": 0,
+     "luma": 16.552233153292182,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.2999999998137355,
+     "png": "j1748-los20-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.007334747942386831,
+     "max": 3,
+     "changed": 0,
+     "luma": 16.55170138888889,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5.099999999627471,
+     "png": "j1748-los20-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j1748-los55-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 4,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 14.75948816872428,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 34.40000000037253,
+     "png": "j1748-los55-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0005246913580246914,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.75945987654321,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.400000000372529,
+     "png": "j1748-los55-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.006513631687242798,
+     "max": 3,
+     "changed": 0,
+     "luma": 14.759104938271605,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.900000000372529,
+     "png": "j1748-los55-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j1748-los55-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 4,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 14.759781378600824,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35.299999999813735,
+     "png": "j1748-los55-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0005195473251028807,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.759741512345679,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.699999999254942,
+     "png": "j1748-los55-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.006538065843621399,
+     "max": 3,
+     "changed": 0,
+     "luma": 14.759337705761316,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.900000000372529,
+     "png": "j1748-los55-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j1748-los85-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 4,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 13.436857638888888,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 38.799999999813735,
+     "png": "j1748-los85-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00046939300411522636,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.436866640946501,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 7.599999999627471,
+     "png": "j1748-los85-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.005664223251028807,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.43661651234568,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.2000000001862645,
+     "png": "j1748-los85-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "j1748-los85-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 4,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 13.437223508230453,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 36,
+     "png": "j1748-los85-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00047453703703703704,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.437224794238682,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 7,
+     "png": "j1748-los85-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.005632716049382716,
+     "max": 2,
+     "changed": 0,
+     "luma": 13.436900720164608,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 11.299999999813735,
+     "png": "j1748-los85-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "vela-control-los20-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 5,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.793712705761317,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 38.5,
+     "png": "vela-control-los20-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 7.451664737654321,
+     "max": 482,
+     "changed": 108349,
+     "luma": 5.760783822016461,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 6.400000000372529,
+     "png": "vela-control-los20-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 6.760434670781893,
+     "max": 484,
+     "changed": 92875,
+     "luma": 5.01541216563786,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 4.3999999994412065,
+     "png": "vela-control-los20-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "vela-control-los20-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 5,
+    "losDeg": 20,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.793712705761317,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 41.09999999962747,
+     "png": "vela-control-los20-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 7.451664737654321,
+     "max": 482,
+     "changed": 108349,
+     "luma": 5.760783822016461,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 6.3999999994412065,
+     "png": "vela-control-los20-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 6.760434670781893,
+     "max": 484,
+     "changed": 92875,
+     "luma": 5.01541216563786,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 5.800000000745058,
+     "png": "vela-control-los20-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "vela-control-los55-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 5,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.914084362139918,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 35.09999999962747,
+     "png": "vela-control-los55-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 7.425199974279836,
+     "max": 480,
+     "changed": 106031,
+     "luma": 5.919999356995885,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 5.599999999627471,
+     "png": "vela-control-los55-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 6.720608924897119,
+     "max": 476,
+     "changed": 118077,
+     "luma": 5.106922582304526,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 4.099999999627471,
+     "png": "vela-control-los55-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "vela-control-los55-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 5,
+    "losDeg": 55,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.914084362139918,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 36,
+     "png": "vela-control-los55-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 7.425199974279836,
+     "max": 480,
+     "changed": 106031,
+     "luma": 5.919999356995885,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 6.099999999627471,
+     "png": "vela-control-los55-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 6.720608924897119,
+     "max": 476,
+     "changed": 118077,
+     "luma": 5.106922582304526,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 6,
+     "png": "vela-control-los55-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "vela-control-los85-r40-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 5,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.624455375514403,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 35.799999999813735,
+     "png": "vela-control-los85-r40-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 5.753078060699589,
+     "max": 481,
+     "changed": 67850,
+     "luma": 4.572829218106996,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 7.2000000001862645,
+     "png": "vela-control-los85-r40-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 3.177488425925926,
+     "max": 338,
+     "changed": 41443,
+     "luma": 3.9469161522633747,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 4.099999999627471,
+     "png": "vela-control-los85-r40-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "vela-control-los85-r40-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 5,
+    "losDeg": 85,
+    "distRadii": 40
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.624455375514403,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 34.89999999944121,
+     "png": "vela-control-los85-r40-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 5.753078060699589,
+     "max": 481,
+     "changed": 67850,
+     "luma": 4.572829218106996,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 7.2000000001862645,
+     "png": "vela-control-los85-r40-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 3.177488425925926,
+     "max": 338,
+     "changed": 41443,
+     "luma": 3.9469161522633747,
+     "calls": 18,
+     "triangles": 28176,
+     "ms": 3.699999999254942,
+     "png": "vela-control-los85-r40-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r15-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 15
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 40.6639654063786,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 35.200000000186265,
+     "png": "crab-los55-r15-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.000985082304526749,
+     "max": 2,
+     "changed": 0,
+     "luma": 40.66383937757202,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 9.099999999627471,
+     "png": "crab-los55-r15-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.012568158436213991,
+     "max": 3,
+     "changed": 0,
+     "luma": 40.66184606481482,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.7000000001862645,
+     "png": "crab-los55-r15-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r15-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 15
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 40.66384387860082,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35,
+     "png": "crab-los55-r15-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.0009368569958847736,
+     "max": 2,
+     "changed": 0,
+     "luma": 40.66370177469136,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 8.5,
+     "png": "crab-los55-r15-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.012359182098765431,
+     "max": 3,
+     "changed": 0,
+     "luma": 40.661721965020575,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.2000000001862645,
+     "png": "crab-los55-r15-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r120-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 120
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 1.3074794238683127,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 34.19999999925494,
+     "png": "crab-los55-r120-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00005336934156378601,
+     "max": 2,
+     "changed": 0,
+     "luma": 1.3074749228395062,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 10.5,
+     "png": "crab-los55-r120-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.0005349794238683127,
+     "max": 2,
+     "changed": 0,
+     "luma": 1.3074440586419753,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 6.5,
+     "png": "crab-los55-r120-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r120-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 120
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 1.3075276491769547,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 36.10000000055879,
+     "png": "crab-los55-r120-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00004758230452674897,
+     "max": 1,
+     "changed": 0,
+     "luma": 1.3075276491769547,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 7.900000000372529,
+     "png": "crab-los55-r120-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.000529835390946502,
+     "max": 2,
+     "changed": 0,
+     "luma": 1.307468492798354,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 5.099999999627471,
+     "png": "crab-los55-r120-candidate-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r400-baseline",
+   "build": "baseline",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 400
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 0.4420531121399177,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 40.59999999962747,
+     "png": "crab-los55-r400-baseline-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.00000257201646090535,
+     "max": 1,
+     "changed": 0,
+     "luma": 0.4420531121399177,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 9.5,
+     "png": "crab-los55-r400-baseline-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.000019290123456790123,
+     "max": 1,
+     "changed": 0,
+     "luma": 0.44205697016460904,
+     "calls": 80,
+     "triangles": 147216,
+     "ms": 4.7000000001862645,
+     "png": "crab-los55-r400-baseline-0002.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-los55-r400-candidate",
+   "build": "candidate",
+   "scene": "pulsar",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "pulsar": 0,
+    "losDeg": 55,
+    "distRadii": 400
+   },
+   "note": "",
+   "info": {
+    "width": 960,
+    "height": 540,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132800,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 0.44205375514403294,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 35.59999999962747,
+     "png": "crab-los55-r400-candidate-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132800.0333333,
+     "mean": 0.000001286008230452675,
+     "max": 1,
+     "changed": 0,
+     "luma": 0.4420524691358025,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 6.5,
+     "png": "crab-los55-r400-candidate-0001.png"
+    },
+    {
+     "index": 2,
+     "seconds": 850132800.5,
+     "mean": 0.000025720164609053497,
+     "max": 1,
+     "changed": 0,
+     "luma": 0.4420640432098765,
+     "calls": 17,
+     "triangles": 147216,
+     "ms": 4.2999999998137355,
+     "png": "crab-los55-r400-candidate-0002.png"
+    }
+   ]
+  }
+ ]
+}

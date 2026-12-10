@@ -1,0 +1,2104 @@
+[
+ {
+  "case": "lens-dragon-arrival",
+  "build": "baseline",
+  "allMax": 832.9,
+  "links": null,
+  "windows": {
+   "entry": [
+    35.1,
+    83.1
+   ],
+   "observe": [
+    33.5,
+    34
+   ]
+  },
+  "steady": {
+   "p99": 34.0,
+   "max": 83.1
+  },
+  "firstFrame": {
+   "atMs": -1003,
+   "ms": 801.8
+  },
+  "startupWorst": 832.9,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-dragon-arrival",
+  "build": "candidate",
+  "allMax": 108.4,
+  "links": null,
+  "windows": {
+   "entry": [
+    34.2,
+    108.4
+   ],
+   "observe": [
+    33.5,
+    33.5
+   ]
+  },
+  "steady": {
+   "p99": 33.9,
+   "max": 34.2
+  },
+  "firstFrame": {
+   "atMs": 735,
+   "ms": 102.9
+  },
+  "startupWorst": 108.4,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:dragon-arc",
+   "requested": -631,
+   "program-ready": -19,
+   "eligible": 742,
+   "attached": 745,
+   "first-visible": 745,
+   "recognizable": 745,
+   "first-submit": 778,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-dragon-inbound",
+  "build": "baseline",
+  "allMax": 821.6,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.8,
+    82.5
+   ],
+   "observe": [
+    34.2,
+    35
+   ],
+   "release": [
+    34.9,
+    35.1
+   ]
+  },
+  "steady": {
+   "p99": 34.8,
+   "max": 35.3
+  },
+  "firstFrame": {
+   "atMs": -986,
+   "ms": 800.7
+  },
+  "startupWorst": 821.6,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-dragon-inbound",
+  "build": "candidate",
+  "allMax": 109.4,
+  "links": null,
+  "windows": {
+   "cruise": [
+    35,
+    109.4
+   ],
+   "observe": [
+    38.9,
+    39.3
+   ],
+   "release": [
+    39,
+    39.2
+   ]
+  },
+  "steady": {
+   "p99": 38.9,
+   "max": 39.3
+  },
+  "firstFrame": {
+   "atMs": 688,
+   "ms": 108.3
+  },
+  "startupWorst": 109.4,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:dragon-arc",
+   "requested": 695,
+   "program-ready": 817,
+   "eligible": 22807,
+   "attached": 22811,
+   "first-submit": 22812,
+   "first-visible": 22872,
+   "recognizable": 24172,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-dragon-outbound",
+  "build": "baseline",
+  "allMax": 850,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.5,
+    53.6
+   ],
+   "observe": [
+    33.5,
+    35.1
+   ],
+   "release": [
+    33.5,
+    34
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 53.6
+  },
+  "firstFrame": {
+   "atMs": -1025,
+   "ms": 829.2
+  },
+  "startupWorst": 850,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 59,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-dragon-outbound",
+  "build": "candidate",
+  "allMax": 103.4,
+  "links": null,
+  "windows": {
+   "cruise": [
+    33.8,
+    103.4
+   ],
+   "observe": [
+    33.5,
+    34.4
+   ],
+   "release": [
+    33.8,
+    34.7
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 35.1
+  },
+  "firstFrame": {
+   "atMs": 705,
+   "ms": 102.3
+  },
+  "startupWorst": 103.4,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 59,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:dragon-arc",
+   "requested": 712,
+   "program-ready": 971,
+   "eligible": 22095,
+   "attached": 22098,
+   "first-submit": 22099,
+   "first-visible": 22162,
+   "recognizable": 23629,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-einsteincross-arrival",
+  "build": "baseline",
+  "allMax": 809.5,
+  "links": null,
+  "windows": {
+   "entry": [
+    36.3,
+    74.7
+   ],
+   "observe": [
+    33.5,
+    33.7
+   ]
+  },
+  "steady": {
+   "p99": 33.5,
+   "max": 74.7
+  },
+  "firstFrame": {
+   "atMs": -1000,
+   "ms": 795.3
+  },
+  "startupWorst": 809.5,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-einsteincross-arrival",
+  "build": "candidate",
+  "allMax": 114.9,
+  "links": null,
+  "windows": {
+   "entry": [
+    33.4,
+    114.9
+   ],
+   "observe": [
+    33.4,
+    33.5
+   ]
+  },
+  "steady": {
+   "p99": 33.4,
+   "max": 33.5
+  },
+  "firstFrame": {
+   "atMs": 820,
+   "ms": 106.8
+  },
+  "startupWorst": 114.9,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:einstein-cross",
+   "requested": -585,
+   "program-ready": -10,
+   "eligible": 828,
+   "attached": 831,
+   "first-visible": 831,
+   "recognizable": 831,
+   "first-submit": 868,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-einsteincross-inbound",
+  "build": "baseline",
+  "allMax": 800.7,
+  "links": null,
+  "windows": {
+   "cruise": [
+    33.8,
+    83.7
+   ],
+   "observe": [
+    33.6,
+    34.6
+   ],
+   "release": [
+    34.1,
+    35.2
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 35.2
+  },
+  "firstFrame": {
+   "atMs": -986,
+   "ms": 791.7
+  },
+  "startupWorst": 800.7,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-einsteincross-inbound",
+  "build": "candidate",
+  "allMax": 103.6,
+  "links": null,
+  "windows": {
+   "cruise": [
+    39,
+    103.6
+   ],
+   "observe": [
+    34.3,
+    34.9
+   ],
+   "release": [
+    34.8,
+    35.3
+   ]
+  },
+  "steady": {
+   "p99": 38.9,
+   "max": 45.8
+  },
+  "firstFrame": {
+   "atMs": 752,
+   "ms": 102.5
+  },
+  "startupWorst": 103.6,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:einstein-cross",
+   "requested": 760,
+   "program-ready": 859,
+   "eligible": 26882,
+   "attached": 26884,
+   "first-submit": 26884,
+   "first-visible": 27080,
+   "recognizable": 28513,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-einsteincross-outbound",
+  "build": "baseline",
+  "allMax": 596.9,
+  "links": null,
+  "windows": {
+   "cruise": [
+    35.1,
+    81.8
+   ],
+   "observe": [
+    33.7,
+    34.4
+   ],
+   "release": [
+    33.8,
+    34.7
+   ]
+  },
+  "steady": {
+   "p99": 34.8,
+   "max": 35.3
+  },
+  "firstFrame": {
+   "atMs": -788,
+   "ms": 586.6
+  },
+  "startupWorst": 596.9,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-einsteincross-outbound",
+  "build": "candidate",
+  "allMax": 102.3,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.3,
+    102.3
+   ],
+   "observe": [
+    35.1,
+    35.5
+   ],
+   "release": [
+    33.7,
+    34.3
+   ]
+  },
+  "steady": {
+   "p99": 34.2,
+   "max": 35.5
+  },
+  "firstFrame": {
+   "atMs": 698,
+   "ms": 101.2
+  },
+  "startupWorst": 102.3,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:einstein-cross",
+   "requested": 706,
+   "program-ready": 960,
+   "eligible": 26877,
+   "attached": 26880,
+   "first-submit": 26881,
+   "first-visible": 27077,
+   "recognizable": 28510,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-horseshoe-arrival",
+  "build": "baseline",
+  "allMax": 571.9,
+  "links": null,
+  "windows": {
+   "entry": [
+    36.5,
+    47.5
+   ],
+   "observe": [
+    34.1,
+    34.3
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 34.3
+  },
+  "firstFrame": {
+   "atMs": -743,
+   "ms": 545.9
+  },
+  "startupWorst": 571.9,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 66,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-horseshoe-arrival",
+  "build": "candidate",
+  "allMax": 106.7,
+  "links": null,
+  "windows": {
+   "entry": [
+    33.5,
+    106.7
+   ],
+   "observe": [
+    33.8,
+    34
+   ]
+  },
+  "steady": {
+   "p99": 33.5,
+   "max": 34.0
+  },
+  "firstFrame": {
+   "atMs": 849,
+   "ms": 101.5
+  },
+  "startupWorst": 106.7,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 19,
+    "buffers": 66,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-horseshoe-inbound",
+  "build": "baseline",
+  "allMax": 796.1,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.5,
+    82.9
+   ],
+   "observe": [
+    34.8,
+    35.3
+   ],
+   "release": [
+    34.9,
+    35.4
+   ]
+  },
+  "steady": {
+   "p99": 34.7,
+   "max": 35.4
+  },
+  "firstFrame": {
+   "atMs": -975,
+   "ms": 775.6
+  },
+  "startupWorst": 796.1,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 18,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-horseshoe-inbound",
+  "build": "candidate",
+  "allMax": 113,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.7,
+    113
+   ],
+   "observe": [
+    34.9,
+    35.4
+   ],
+   "release": [
+    33.6,
+    35.1
+   ]
+  },
+  "steady": {
+   "p99": 34.5,
+   "max": 35.4
+  },
+  "firstFrame": {
+   "atMs": 1135,
+   "ms": 111.8
+  },
+  "startupWorst": 113,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 27,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:j1531",
+   "requested": 44126,
+   "program-ready": 44645
+  }
+ },
+ {
+  "case": "lens-horseshoe-outbound",
+  "build": "baseline",
+  "allMax": 1348.6,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.2,
+    79.5
+   ],
+   "observe": [
+    33.5,
+    33.5
+   ],
+   "release": [
+    33.9,
+    34.7
+   ]
+  },
+  "steady": {
+   "p99": 34.0,
+   "max": 108.9
+  },
+  "firstFrame": {
+   "atMs": -1538,
+   "ms": 1326.6
+  },
+  "startupWorst": 1348.6,
+  "res": [
+   {
+    "textures": 19,
+    "buffers": 64,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 66,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 63,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 63,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-horseshoe-outbound",
+  "build": "candidate",
+  "allMax": 99.3,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.3,
+    99.3
+   ],
+   "observe": [
+    34.5,
+    34.7
+   ],
+   "release": [
+    34.2,
+    35.3
+   ]
+  },
+  "steady": {
+   "p99": 34.3,
+   "max": 35.3
+  },
+  "firstFrame": {
+   "atMs": 786,
+   "ms": 98
+  },
+  "startupWorst": 99.3,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 17,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 19,
+    "buffers": 66,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 63,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 63,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.56253433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:refsdal-delay",
+   "requested": 44171,
+   "program-ready": 44182
+  }
+ },
+ {
+  "case": "lens-refsdal-arrival",
+  "build": "baseline",
+  "allMax": 814.9,
+  "links": null,
+  "windows": {
+   "entry": [
+    34.9,
+    51
+   ],
+   "observe": [
+    33.9,
+    34.4
+   ]
+  },
+  "steady": {
+   "p99": 34.4,
+   "max": 34.9
+  },
+  "firstFrame": {
+   "atMs": -987,
+   "ms": 799.9
+  },
+  "startupWorst": 814.9,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-refsdal-arrival",
+  "build": "candidate",
+  "allMax": 121.3,
+  "links": null,
+  "windows": {
+   "entry": [
+    33.8,
+    121.3
+   ],
+   "observe": [
+    33.6,
+    33.8
+   ]
+  },
+  "steady": {
+   "p99": 33.6,
+   "max": 33.8
+  },
+  "firstFrame": {
+   "atMs": 747,
+   "ms": 115.6
+  },
+  "startupWorst": 121.3,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:refsdal-delay",
+   "requested": -631,
+   "program-ready": -16,
+   "eligible": 756,
+   "attached": 759,
+   "first-visible": 759,
+   "recognizable": 759,
+   "first-submit": 804,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-refsdal-inbound",
+  "build": "baseline",
+  "allMax": 836.4,
+  "links": null,
+  "windows": {
+   "cruise": [
+    33.6,
+    53.6
+   ],
+   "observe": [
+    34,
+    35
+   ],
+   "release": [
+    34.2,
+    35.1
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 53.6
+  },
+  "firstFrame": {
+   "atMs": -1016,
+   "ms": 827.9
+  },
+  "startupWorst": 836.4,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-refsdal-inbound",
+  "build": "candidate",
+  "allMax": 102.2,
+  "links": null,
+  "windows": {
+   "cruise": [
+    33.9,
+    102.2
+   ],
+   "observe": [
+    33.5,
+    34.8
+   ],
+   "release": [
+    33.5,
+    35.5
+   ]
+  },
+  "steady": {
+   "p99": 33.7,
+   "max": 35.5
+  },
+  "firstFrame": {
+   "atMs": 798,
+   "ms": 101.1
+  },
+  "startupWorst": 102.2,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:refsdal-delay",
+   "requested": 806,
+   "program-ready": 905,
+   "eligible": 25943,
+   "attached": 25946,
+   "first-submit": 25946,
+   "first-visible": 26177,
+   "recognizable": 27844,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-refsdal-outbound",
+  "build": "baseline",
+  "allMax": 568.1,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.5,
+    73.6
+   ],
+   "observe": [
+    33.7,
+    34.8
+   ],
+   "release": [
+    33.5,
+    34.8
+   ]
+  },
+  "steady": {
+   "p99": 33.9,
+   "max": 35.1
+  },
+  "firstFrame": {
+   "atMs": -744,
+   "ms": 559.1
+  },
+  "startupWorst": 568.1,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-refsdal-outbound",
+  "build": "candidate",
+  "allMax": 104.7,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.1,
+    104.7
+   ],
+   "observe": [
+    33.7,
+    33.8
+   ],
+   "release": [
+    33.8,
+    35.7
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 35.7
+  },
+  "firstFrame": {
+   "atMs": 700,
+   "ms": 103.6
+  },
+  "startupWorst": 104.7,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:refsdal-delay",
+   "requested": 708,
+   "program-ready": 956,
+   "eligible": 25390,
+   "attached": 25392,
+   "first-submit": 25393,
+   "first-visible": 25624,
+   "recognizable": 27457,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-sunburst-arrival",
+  "build": "baseline",
+  "allMax": 832.2,
+  "links": null,
+  "windows": {
+   "entry": [
+    33.5,
+    84.1
+   ],
+   "observe": [
+    33.5,
+    33.5
+   ]
+  },
+  "steady": {
+   "p99": 33.5,
+   "max": 33.5
+  },
+  "firstFrame": {
+   "atMs": -990,
+   "ms": 788.1
+  },
+  "startupWorst": 832.2,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-sunburst-arrival",
+  "build": "candidate",
+  "allMax": 111.7,
+  "links": null,
+  "windows": {
+   "entry": [
+    33.9,
+    111.7
+   ],
+   "observe": [
+    33.5,
+    33.5
+   ]
+  },
+  "steady": {
+   "p99": 33.5,
+   "max": 33.9
+  },
+  "firstFrame": {
+   "atMs": 768,
+   "ms": 106.6
+  },
+  "startupWorst": 111.7,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:sunburst-arcs",
+   "requested": -603,
+   "program-ready": -16,
+   "eligible": 775,
+   "attached": 779,
+   "first-visible": 779,
+   "recognizable": 779,
+   "first-submit": 817,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-sunburst-inbound",
+  "build": "baseline",
+  "allMax": 801.9,
+  "links": null,
+  "windows": {
+   "cruise": [
+    33.7,
+    80.1
+   ],
+   "observe": [
+    34.3,
+    34.9
+   ],
+   "release": [
+    34.8,
+    35.2
+   ]
+  },
+  "steady": {
+   "p99": 34.3,
+   "max": 35.2
+  },
+  "firstFrame": {
+   "atMs": -971,
+   "ms": 781
+  },
+  "startupWorst": 801.9,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 59,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 59,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-sunburst-inbound",
+  "build": "candidate",
+  "allMax": 96.5,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.2,
+    96.5
+   ],
+   "observe": [
+    33.5,
+    33.5
+   ],
+   "release": [
+    33.5,
+    34.9
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 35.5
+  },
+  "firstFrame": {
+   "atMs": 647,
+   "ms": 95.4
+  },
+  "startupWorst": 96.5,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 59,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 59,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:sunburst-arcs",
+   "requested": 655,
+   "program-ready": 749,
+   "eligible": 25287,
+   "attached": 25292,
+   "first-submit": 25292,
+   "first-visible": 25487,
+   "recognizable": 26754,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-sunburst-outbound",
+  "build": "baseline",
+  "allMax": 820.2,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.5,
+    93.9
+   ],
+   "observe": [
+    33.5,
+    34.3
+   ],
+   "release": [
+    34.2,
+    34.8
+   ]
+  },
+  "steady": {
+   "p99": 34.3,
+   "max": 35.3
+  },
+  "firstFrame": {
+   "atMs": -1018,
+   "ms": 798
+  },
+  "startupWorst": 820.2,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 15,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-sunburst-outbound",
+  "build": "candidate",
+  "allMax": 105.3,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.1,
+    105.3
+   ],
+   "observe": [
+    33.6,
+    35
+   ],
+   "release": [
+    33.9,
+    35.1
+   ]
+  },
+  "steady": {
+   "p99": 34.1,
+   "max": 35.1
+  },
+  "firstFrame": {
+   "atMs": 758,
+   "ms": 104
+  },
+  "startupWorst": 105.3,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 24,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 69,
+    "programs": 25,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:sunburst-arcs",
+   "requested": 766,
+   "program-ready": 868,
+   "eligible": 25642,
+   "attached": 25647,
+   "first-submit": 25648,
+   "first-visible": 25809,
+   "recognizable": 27043,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-zigzag-arrival",
+  "build": "baseline",
+  "allMax": 854.1,
+  "links": null,
+  "windows": {
+   "entry": [
+    36.7,
+    78
+   ],
+   "observe": [
+    39,
+    39
+   ]
+  },
+  "steady": {
+   "p99": 39.0,
+   "max": 78.0
+  },
+  "firstFrame": {
+   "atMs": -1018,
+   "ms": 837.4
+  },
+  "startupWorst": 854.1,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 62,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 66,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-zigzag-arrival",
+  "build": "candidate",
+  "allMax": 105.5,
+  "links": null,
+  "windows": {
+   "entry": [
+    34.8,
+    105.5
+   ],
+   "observe": [
+    34.1,
+    35.3
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 35.3
+  },
+  "firstFrame": {
+   "atMs": 807,
+   "ms": 100.1
+  },
+  "startupWorst": 105.5,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 19,
+    "buffers": 66,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:zigzag",
+   "requested": -555,
+   "program-ready": -10,
+   "eligible": 815,
+   "attached": 817,
+   "first-visible": 817,
+   "recognizable": 817,
+   "first-submit": 848,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-zigzag-inbound",
+  "build": "baseline",
+  "allMax": 1332.9,
+  "links": null,
+  "windows": {
+   "cruise": [
+    33.8,
+    87.6
+   ],
+   "observe": [
+    33.5,
+    33.8
+   ],
+   "release": [
+    34.2,
+    35
+   ]
+  },
+  "steady": {
+   "p99": 33.8,
+   "max": 103.9
+  },
+  "firstFrame": {
+   "atMs": -1522,
+   "ms": 1322.1
+  },
+  "startupWorst": 1332.9,
+  "res": [
+   {
+    "textures": 19,
+    "buffers": 64,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-zigzag-inbound",
+  "build": "candidate",
+  "allMax": 103.6,
+  "links": null,
+  "windows": {
+   "cruise": [
+    33.8,
+    103.6
+   ],
+   "observe": [
+    33.5,
+    34.6
+   ],
+   "release": [
+    33.5,
+    35.6
+   ]
+  },
+  "steady": {
+   "p99": 33.7,
+   "max": 35.6
+  },
+  "firstFrame": {
+   "atMs": 684,
+   "ms": 102.5
+  },
+  "startupWorst": 103.6,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 17,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:zigzag",
+   "requested": 691,
+   "program-ready": 792,
+   "eligible": 24102,
+   "attached": 24105,
+   "first-submit": 24105,
+   "first-visible": 24169,
+   "recognizable": 24801,
+   "material": "prepared"
+  }
+ },
+ {
+  "case": "lens-zigzag-outbound",
+  "build": "baseline",
+  "allMax": 800.3,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34,
+    81.3
+   ],
+   "observe": [
+    33.5,
+    34.9
+   ],
+   "release": [
+    33.5,
+    34.6
+   ]
+  },
+  "steady": {
+   "p99": 33.7,
+   "max": 35.2
+  },
+  "firstFrame": {
+   "atMs": -973,
+   "ms": 791.1
+  },
+  "startupWorst": 800.3,
+  "res": [
+   {
+    "textures": 18,
+    "buffers": 72,
+    "programs": 16,
+    "framebuffers": 16,
+    "uploadMB": 16.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 17,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 18,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   }
+  ],
+  "layer": null
+ },
+ {
+  "case": "lens-zigzag-outbound",
+  "build": "candidate",
+  "allMax": 107.6,
+  "links": null,
+  "windows": {
+   "cruise": [
+    34.3,
+    107.6
+   ],
+   "observe": [
+    34.1,
+    34.8
+   ],
+   "release": [
+    33.8,
+    35.3
+   ]
+  },
+  "steady": {
+   "p99": 34.0,
+   "max": 35.3
+  },
+  "firstFrame": {
+   "atMs": 413,
+   "ms": 106.5
+  },
+  "startupWorst": 107.6,
+  "res": [
+   {
+    "textures": 5,
+    "buffers": 0,
+    "programs": 16,
+    "framebuffers": 4,
+    "uploadMB": 3.4332275390625e-05
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 19,
+    "buffers": 76,
+    "programs": 26,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   },
+   {
+    "textures": 18,
+    "buffers": 73,
+    "programs": 27,
+    "framebuffers": 16,
+    "uploadMB": 17.00003433227539
+   }
+  ],
+  "layer": {
+   "subject": "layer:zigzag",
+   "requested": 420,
+   "program-ready": 524,
+   "eligible": 23832,
+   "attached": 23834,
+   "first-submit": 23834,
+   "first-visible": 23899,
+   "recognizable": 24531,
+   "material": "prepared"
+  }
+ }
+]
