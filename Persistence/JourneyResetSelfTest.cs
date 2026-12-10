@@ -17,6 +17,10 @@ internal static class JourneyResetSelfTest
         "camera":{"position":[1000000,2000000,3000000],"orientation":[0,0,0,1],
         "referenceId":"mars","targetId":"mars","autoOrbit":0.012,"flight":null}}
         """;
+    // Captured from the isolated Universe timing bundle by DeveloperTools/test-reach-timing-headless.mjs.
+    private const string WebTimingCheckpoint = """
+        {"schema":2,"timing":{"contract":2,"configSchemaVersion":1,"profileId":"screensaver-power","configRevision":"audit03-defaults-1","seed":"199c6bed-39c9-4e94-91f1-d5fabcd8ce6d"},"itinerary":{"id":"development:v17-timing","version":10},"metric":"reach-comoving-chord-v1","destinationId":"earth","routeIndex":0,"direction":"outbound","cycleItineraryVersion":10,"phase":{"kind":"dwell","completedDemonstration":0,"elapsed":0,"duration":549.7799138585106},"simulation":{"jd":2461384.4783324767,"rate":1},"frame":{"starId":"c0"},"odometer":{"completedKm":0,"roundTrips":0,"completedDistanceParts":[0,0,0],"completedEstimatedLegs":0,"leg":null},"camera":{"position":[31809328.679807726,-2521.0337564800348,-143835915.15336457],"orientation":[-0.12316129142634849,-0.11949143692396966,-0.014940024627012011,0.9850532414342807],"referenceId":"earth","targetId":"earth","autoOrbit":0.012,"flight":null,"rollQuarterTurns":0}}
+        """;
 
     public static int Run()
     {
@@ -118,6 +122,53 @@ internal static class JourneyResetSelfTest
             "split recalibrated mileage cannot acknowledge a V17 reset");
         Check(!JourneyReset.IsFreshCheckpoint(Probe(null)), "missing checkpoint rejected");
         Check(!JourneyReset.IsFreshCheckpoint(Probe("invalid")), "invalid checkpoint rejected");
+
+        var timing = JsonSerializer.Serialize(new
+        {
+            schema = 2,
+            metric = "reach-comoving-chord-v1",
+            itinerary = new { id = JourneyReset.TimingItinerary("screensaver"), version = JourneyReset.TimingItineraryVersion },
+            destinationId = "earth",
+            direction = "outbound",
+            cycleItineraryVersion = JourneyReset.TimingItineraryVersion,
+            routeIndex = 0,
+            phase = new { kind = "dwell", elapsed = 0, duration = 600, completedDemonstration = 0 },
+            timing = new { contract = 2, configSchemaVersion = 1, profileId = "screensaver-power", configRevision = "test", seed = "fixture" },
+            odometer = new { completedKm = 0, roundTrips = 0, leg = (object?)null, completedEstimatedLegs = 0,
+                completedDistanceParts = new[] { 0, 0, 0 } }
+        });
+        Check(JourneyReset.IsFreshCheckpoint(Probe(timing), "screensaver"), "fresh timing envelope accepted");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(timing)), "timing checkpoint cannot acknowledge production reset");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(timing), "game"), "screensaver timing cannot acknowledge game reset");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(freshV17), "screensaver"), "production cannot acknowledge timing reset");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(timing.Replace("\"duration\":600", "\"duration\":3601")),
+            "screensaver"), "timing dwell exceeds fixed ceiling");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(timing.Replace("\"roundTrips\":0", "\"roundTrips\":1")),
+            "screensaver"), "non-fresh timing journey rejected");
+        Check(JourneyReset.TimingCheckpointKey("screensaver")
+            == "the-reach:journey:development:v17-timing:v10:reach-comoving-chord-v1", "timing key matches the web bundle");
+        Check(JourneyReset.IsFreshCheckpoint(Probe(WebTimingCheckpoint), "screensaver"),
+            "web-produced fresh timing checkpoint acknowledges the timing reset");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(WebTimingCheckpoint)), "web timing checkpoint cannot acknowledge production reset");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(WebTimingCheckpoint), "game"), "web screensaver checkpoint cannot acknowledge game reset");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(WebTimingCheckpoint.Replace("\"elapsed\":0,", "\"elapsed\":600,")),
+            "screensaver"), "elapsed beyond duration rejected");
+
+        var root = Path.Combine(Path.GetTempPath(), "ReachTimingReset-" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            JourneyReset.Schedule(root, @"Local\ReachTimingFixture-" + Guid.NewGuid(), "screensaver");
+            var token = JourneyReset.PendingToken(root, "screensaver");
+            Check(token is not null, "timing marker is scheduled");
+            Check(JourneyReset.PendingToken(root) is null && JourneyReset.PendingToken(root, "game") is null,
+                "timing marker is mode-isolated");
+            Check(JourneyReset.Complete(token!, root, "screensaver"), "timing marker is acknowledged");
+            Check(JourneyReset.PendingToken(root, "screensaver") is null, "timing marker removed once");
+        }
+        finally
+        {
+            if (Directory.Exists(root)) Directory.Delete(root);
+        }
     }
 
     private static async Task RunFixture(Form form, string root)

@@ -312,6 +312,34 @@ The stopped playback matrix stays closed.
 [Directed leg inventory](REACH-V17-AUDIT-03-TRAVEL-LEG-INVENTORY.md) /
 [Pacing review register](REACH-V17-AUDIT-03-PACING-REVIEW-REGISTER.md).
 
+### Timing implementation 01 - configurable voyage timing (isolated development)
+
+The owner and Aster approved the timing architecture for isolated
+development, with the bounded power-law profile as the preferred screensaver
+candidate. The shared resolver, external data-only configuration, separate
+demonstration and dwell clocks, checkpoint contract 2 and the host's isolated
+reset acknowledgment are implemented in the D-H development host and bundle.
+All 498 directed legs resolve exactly as modeled for cruise. Historical
+Profiles A-D reproduce their accepted totals. No authored endpoint is
+approved, so every authored visit remains sequence-only. The executable
+`screensaver-power` round trip is 685,195 seconds (7d 22h 20m) at midpoint,
+against the model's 804,142 seconds with assumed post-demonstration holds.
+Production adoption, installation and native fullscreen or three-monitor
+validation remain unauthorized. Audit 04 remediation needs separate
+authorization.
+
+Closeout: Aster accepted the infrastructure at report-review level for
+isolated development. Focused fixtures established exactly-once,
+exact-boundary restoration of an ordinary 2,700-second cruise and of every
+Alpha Centauri shot. The endpoint registry stays empty. Executable historical
+recipe revisions are not yet supported. Supporting them is a mandatory
+Audit 04 gate before any existing recipe changes. Pending checks: native
+host and reset, three-monitor, long-cruise lighting, point-anchor framing
+and long-hold performance. The Audit 04 handoff is ready. Universe commit `2f0a713`.
+[Implementation report](REACH-V17-TIMING-IMPLEMENTATION-01.md) /
+[Configuration and developer usage](REACH-TIMING-CONFIGURATION.md) /
+[Audit 04 handoff](REACH-V17-AUDIT-04-HANDOFF.md).
+
 ## Audit 04 - animation and encounter motion (accepted)
 
 Open renderer maintenance includes the Cygnus X-1 BlackHolePass first-use
@@ -360,12 +388,14 @@ Implementation requires separate authorization.
   Review the late-reveal directions separately, including the Radio Arc
   inbound framing delay. Measure the Magellanic Stream production fade
   after addressing its preview-clock dependency (Audit 03 T01).
-  Checkpoint validation caps individual
+  Production checkpoint validation caps individual
   phases at 1,000 seconds. Ordinary active phases keep their saved duration,
   Alpha Centauri validates the exact shot duration, and Sagittarius A*
   rebuilds from elapsed time and current segment constants. Validate cue
   alignment, phase joins and restore before changing a timing contract
-  (Audit 03 L01-L03).
+  (Audit 03 L01-L03). Timing implementation 01 adds isolated contract 2 with
+  pinned authored recipes and saved Sagittarius A* duration; the joins and
+  endpoints are carried in the [Audit 04 handoff](REACH-V17-AUDIT-04-HANDOFF.md).
 - **Observational timeline policy.** Review the Radcliffe Wave's explicit
   40-million-year forward projection against the observational
   reconstruction policy. Review how HR 8799, 3C 75 and WR 140 label

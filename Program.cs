@@ -72,9 +72,21 @@ internal static class Program
                     return 1;
                 token = target;
             }
+            var timingProfile = Environment.GetEnvironmentVariable("REACH_DEV_TIMING_PROFILE");
+            var timingMode = Environment.GetEnvironmentVariable("REACH_DEV_TIMING_MODE") ?? "screensaver";
+            var timingArrival = Environment.GetEnvironmentVariable("REACH_DEV_TIMING_ARRIVAL") == "1";
+            var timingReset = Environment.GetEnvironmentVariable("REACH_DEV_TIMING_RESET") == "1";
+            if (timingMode is not ("screensaver" or "game") || timingProfile is { } id
+                && (id.Length is < 1 or > 96 || !id.All(c => char.IsAsciiLetterOrDigit(c) || c is '-' or '_' or '.' or ':'))
+                || timingProfile is null && (timingReset || timingArrival || timingMode != "screensaver")
+                || timingArrival && !token.HasValue || timingReset && token.HasValue)
+                return 1;
+            if (timingReset)
+                JourneyReset.Schedule(root, @"Local\TheReachTimingPilotReset", timingMode);
             var test = new ReachDevTest("astronomical-pilot", ToIndex: token, StagedRoot: root,
-                AstronomicalPilot: true, AstronomicalInbound: token.HasValue && args[3] == "inbound");
-            Log.Initialize(Path.Combine(root, "AstronomicalPilot"));
+                AstronomicalPilot: true, AstronomicalInbound: token.HasValue && args[3] == "inbound",
+                TimingProfile: timingProfile, TimingMode: timingMode, TimingArrival: timingArrival);
+            Log.Initialize(Path.Combine(root, timingProfile is null ? "AstronomicalPilot" : "TimingPilot"));
             return args[1] == "/s" ? RunScreensaver(test) : ReachWebApplication.Run(fullscreen: false, test: test);
         }
         if (args.Length > 0 && string.Equals(args[0], "--reach-dev-pluto-sgra", StringComparison.OrdinalIgnoreCase))

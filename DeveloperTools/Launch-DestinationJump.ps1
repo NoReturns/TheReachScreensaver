@@ -6,7 +6,11 @@ param(
     [string]$AstronomicalPilotHost,
     [string]$AstronomicalPilotRoot,
     [switch]$Inbound,
-    [switch]$Fullscreen
+    [switch]$Fullscreen,
+    [ValidatePattern('^[A-Za-z0-9._:-]{1,96}$')][string]$TimingProfile,
+    [ValidateSet('screensaver', 'game')][string]$TimingMode = 'screensaver',
+    [switch]$TimingArrival,
+    [switch]$ResetTimingJourney
 )
 
 $ErrorActionPreference = 'Stop'
@@ -14,6 +18,11 @@ if ($AstronomicalPilotHost) {
     if ($ValidateOnly -or $UiSelfTest -or $UniverseRepo -or !$AstronomicalPilotRoot) {
         throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
     }
+    if (($TimingMode -ne 'screensaver' -or $TimingArrival -or $ResetTimingJourney) -and !$TimingProfile) {
+        throw 'Select a timing profile or use -TimingProfile default.'
+    }
+    if ($TimingArrival -and !$PSBoundParameters.ContainsKey('StagedToken')) { throw 'TimingArrival requires a token.' }
+    if ($ResetTimingJourney -and $PSBoundParameters.ContainsKey('StagedToken')) { throw 'Reset and jump require separate launches.' }
     $pilotHost = (Resolve-Path -LiteralPath $AstronomicalPilotHost).Path
     $pilotBuild = Split-Path -Parent $pilotHost
     $pilotAssembly = Join-Path $pilotBuild 'TheReachScreensaver.dll'
@@ -33,23 +42,36 @@ if ($AstronomicalPilotHost) {
     $root = [IO.Path]::GetFullPath($AstronomicalPilotRoot)
     if ($PSBoundParameters.ContainsKey('StagedToken')) {
         # The isolated web bundle validates whether this token is calibrated for its catalogue version.
-        if (Test-Path -LiteralPath (Join-Path $root 'WebView2AstronomicalPilot')) {
+        $profileDirectory = if ($TimingProfile) { 'WebView2TimingPilot' } else { 'WebView2AstronomicalPilot' }
+        if (Test-Path -LiteralPath (Join-Path $root $profileDirectory)) {
             throw 'Use a fresh pilot profile for a destination jump, or omit StagedToken to resume the profile.'
         }
         $launch += @([string]$StagedToken, $(if ($Inbound) { 'inbound' } else { 'outbound' }))
     } elseif ($Inbound) {
         throw 'Inbound requires a destination token.'
     }
-    $priorRoot = $env:REACH_STAGED_JUMP_ROOT
+    $pilotEnvironment = @{
+        REACH_STAGED_JUMP_ROOT = $root
+        REACH_DEV_TIMING_PROFILE = if ($TimingProfile) { $TimingProfile } else { $null }
+        REACH_DEV_TIMING_MODE = $TimingMode
+        REACH_DEV_TIMING_ARRIVAL = if ($TimingArrival) { '1' } else { $null }
+        REACH_DEV_TIMING_RESET = if ($ResetTimingJourney) { '1' } else { $null }
+    }
+    $previous = @{}
     try {
-        $env:REACH_STAGED_JUMP_ROOT = $root
+        foreach ($key in $pilotEnvironment.Keys) {
+            $previous[$key] = [Environment]::GetEnvironmentVariable($key, 'Process')
+            [Environment]::SetEnvironmentVariable($key, $pilotEnvironment[$key], 'Process')
+        }
         Start-Process -FilePath $pilotHost -ArgumentList $launch -WorkingDirectory $pilotBuild
     } finally {
-        $env:REACH_STAGED_JUMP_ROOT = $priorRoot
+        foreach ($key in $previous.Keys) {
+            [Environment]::SetEnvironmentVariable($key, $previous[$key], 'Process')
+        }
     }
     return
 }
-if ($AstronomicalPilotRoot -or $Inbound -or $Fullscreen) { throw 'These options require AstronomicalPilotHost.' }
+if ($AstronomicalPilotRoot -or $Inbound -or $Fullscreen -or $TimingProfile -or $TimingArrival -or $ResetTimingJourney -or $TimingMode -ne 'screensaver') { throw 'These options require AstronomicalPilotHost.' }
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 

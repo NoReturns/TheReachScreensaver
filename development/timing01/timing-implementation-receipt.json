@@ -1,0 +1,236 @@
+{
+ "assignment": "REACH-V17-TIMING-IMPLEMENTATION-01",
+ "date": "2026-12-09",
+ "baseline": {
+  "universe": "77b1a92 (dirty: prior uncommitted timing work)",
+  "screensaver": "af96d04 (dirty: prior uncommitted timing work)"
+ },
+ "committed": {
+  "universe": "2f0a7136c02a6e7464210ff6ec209aa4e3ae2f1c",
+  "screensaver": "this commit (parent af96d04)",
+  "pushed": false
+ },
+ "selectedProfile": "screensaver-power",
+ "packagedRevision": "audit03-defaults-1",
+ "results": {
+  "typecheck": "pass",
+  "catalogueCheck": "pass",
+  "resolver": {
+   "curves": 3,
+   "sha256Vectors": 2,
+   "invalidUpdates": 20
+  },
+  "logicalReplay": {
+   "arrivals": 498,
+   "zero": [
+    106,
+    113,
+    138,
+    177,
+    188,
+    311,
+    322,
+    361,
+    386,
+    393
+   ],
+   "bases": {
+    "provisional": 262,
+    "compatibility": 20,
+    "evaluated": 216
+   },
+   "mileage": 2.838910461285725e+24,
+   "restorations": {
+    "dwell": 3,
+    "departure": 8,
+    "cruise": 8,
+    "flyby": 2,
+    "demonstration": 275,
+    "binary": 18
+   },
+   "boundaries": {
+    "dwell": 6,
+    "departure": 8,
+    "flyby": 2,
+    "demonstration": 275
+   },
+   "arrivalGeometry": {
+    "checked": 160,
+    "pointAnchors": 337,
+    "maxOffAxisDeg": 18.098407345846727,
+    "minDistanceRadii": 3.5999999996944334,
+    "maxDistanceRadii": 329725.3552843129
+   }
+  },
+  "syntheticEndpointFixtures": {
+   "comet-67p": {
+    "recipe": "comet-67p",
+    "demonstration": 52,
+    "budget": 396.56722547952086,
+    "dwell": 344.56722547952086
+   },
+   "alpha-centauri-ab": {
+    "recipe": "alpha-binary",
+    "demonstration": 88,
+    "budget": 437.01041385065764,
+    "dwell": 349.01041385065764
+   },
+   "sgra": {
+    "recipe": "sagittarius-a",
+    "demonstration": 136,
+    "budget": 516.9106808491051,
+    "dwell": 380.9106808491051
+   }
+  },
+  "roundTripSeconds": {
+   "A": [
+    133591,
+    290084,
+    446577
+   ],
+   "B": [
+    133591,
+    276914,
+    420237
+   ],
+   "C": [
+    134437,
+    255798.5,
+    377160
+   ],
+   "D": [
+    105149,
+    155460,
+    205771
+   ],
+   "screensaver-log": [
+    967370.2907216955,
+    986558.2907216955,
+    1005746.2907216955
+   ],
+   "screensaver-power": [
+    666006.7947741702,
+    685194.7947741702,
+    704382.7947741702
+   ]
+  },
+  "modelDwellDifferenceSeconds": {
+   "screensaver-log": [
+    83277,
+    118947,
+    154617
+   ],
+   "screensaver-power": [
+    83277,
+    118947,
+    154617
+   ]
+  },
+  "hostBuild": "0 errors",
+  "hostCheckpointSelfTest": "pass",
+  "headless": "pass",
+  "universeJourneyRegression": "pass",
+  "universeProductionCycle": "PASS 250 destinations, 498 directed legs, 2573 restorations; 14 large checkpoints; storage protection",
+  "launcherInvalidOptions": "4/4 rejected before launch"
+ },
+ "headlessFreshCheckpointSha256": "9919b4879d82eb8474f8f3b247f0dc3e89814db45251149f1c6331b4361f34fc",
+ "protectedState": {
+  "desktop": {
+   "SCRNSAVE.EXE": "C:\\Users\\chaos\\AppData\\Local\\Programs\\THEREA~1\\THEREA~1.SCR",
+   "ScreenSaveActive": "1",
+   "ScreenSaveTimeOut": "300",
+   "ScreenSaverIsSecure": "0"
+  },
+  "desktopUnchangedSinceAudit03": true,
+  "manifestFiles": 105,
+  "manifestMatched": 105,
+  "installedFilesComparedToAudit03Closeout": 703,
+  "installedFilesChanged": [],
+  "ownerRoots": [
+   "Programs\\TheReachScreensaver",
+   "Programs\\TheReachScreensaver.Uninstall",
+   "Programs\\TheReachScreensaver.dist.pre-web-20261024T093937Z-9d813e93af494624811c487aea9cef64",
+   "Programs\\TheReachScreensaver.rollback-6632b6879c4f443198b6e7b2da0c50d7",
+   "TheReachScreensaver"
+  ],
+  "timingMarkersInOwnerData": [],
+  "timingProfilesInOwnerData": []
+ },
+ "notRun": [
+  "windowed or fullscreen timing host launch",
+  "--reach-journey-reset-self-test (windowed WebView2)",
+  "three-monitor",
+  "owner visual acceptance",
+  "ordinary-workload performance"
+ ],
+ "sourceSha256": {
+  "Universe/src/main.ts": "db3c1f2ce2f1072c7f0b069836805c4d901539aa237accfc157a12c6f5c1f440",
+  "Universe/src/reach/JourneyState.ts": "86361267709c81a931160c4121db4b1c66d5aba9ccc5a2f39526c0d4370ff44a",
+  "Universe/src/reach/ReachVoyageDirector.ts": "2dd9a216b140b2168fc454c7fe2bae5169eb33af842266edf394acf9c5f1518f",
+  "Universe/src/reach/ReachExpeditionTiming.ts": "65b17d8b13e1843994b4c31ee429c190b75b703d4e9f9623971d1c847380eda2",
+  "Universe/src/reach/ReachTimingCatalogue.json": "372bb86758589cb7dc26730806d027c83f3d654aebbc11e3070bcac7ab8db906",
+  "Universe/src/reach/ReachTimingDefaults.json": "ca4520e479cb8803ca3189cf9960605d00f9efb2d95e22d4ef4fb0196de7e1c5",
+  "Universe/src/reach/ReachTimingDevelopment.ts": "a58d027adcbb775d310803762b95813c219d503ea48d157e9e77b9d54e3f3f8e",
+  "Universe/src/reach/ReachTimingSeed.ts": "6794f5a177bcb163dbb131f6b5fc06c020585be021c4258366b8650bbebb1b05",
+  "Screensaver/Application/ReachWebApplication.cs": "bb838e8b276d24c12ae091d0e223fc5edcb49823dbf96e5c0e4c1c6ed9d92522",
+  "Screensaver/Persistence/JourneyReset.cs": "2b773ac92fc84d99576632fb486eb005b96a424c47049a8f90e91257b152b9d4",
+  "Screensaver/Persistence/JourneyResetSelfTest.cs": "37f92a2e9e7d472678f5258b89ec81501c1cab7224b0e64c1955c59a73e81a9a",
+  "Screensaver/Program.cs": "75163adf87f1449a09808f51a0614b20b4581ad66e02986370f9710300223141",
+  "Screensaver/DeveloperTools/Launch-DestinationJump.ps1": "5b26ec0e2946cc184c1398a4db49ec3643cd3da8a81014b04701d1b8951229ab",
+  "Screensaver/DeveloperTools/inspect-reach-timing.mjs": "45b60dd2b766b3b794f03142c1338780706661ff81c3d8151ca67570757f2078",
+  "Screensaver/DeveloperTools/reach-timing-fixture.mjs": "c91dc9a162f1bec8d195a4519663fe0eaa71101d4fd10758383d6190cd97d82f",
+  "Screensaver/DeveloperTools/test-reach-timing.mjs": "992c2f4557624767490c96f287fdc333cfd977dec6e4bd64ab3e6c7e44a80abe",
+  "Screensaver/DeveloperTools/test-reach-timing-headless.mjs": "e34b31ba89bf8260fe867305d69cfda2f653765261703f93c0105581415c66eb",
+  "Screensaver/DeveloperTools/build-reach-timing-bundle.mjs": "8406fc02557a83e3c0f116d6e89a5484b2d00a5da341d78ef8b2daebc4d40e3b",
+  "Screensaver/DeveloperTools/build-reach-timing-catalogue.mjs": "e2a919ce66bdd39921168315e01959c427d3303719cf1660c48955a5fbe14cd3",
+  "Screensaver/development/timing01/endpoint-approval-register.csv": "16cc6ffc7d79d545a402d5ddccf54bc98f744a478112d1c93b2f4c786376c0dd",
+  "Screensaver/DeveloperTools/test-reach-timing-boundaries.mjs": "c442a218dded4ab41b040521e8487e9c108b8ece1eb9e75a77771aced0b2a933"
+ },
+ "closeout": {
+  "assignment": "REACH-V17-TIMING-IMPLEMENTATION-01-CLOSEOUT",
+  "asterAcceptance": "report-review level, isolated development",
+  "focusedBoundaryFixture": {
+   "command": "node DeveloperTools/test-reach-timing-boundaries.mjs",
+   "result": "pass",
+   "ordinaryCruise": {
+    "leg": "l-v15-rbh1|l-v14-j0313",
+    "durationSeconds": 2700,
+    "scientificKm": 1.771029196755145e+23,
+    "rule": "profile curve",
+    "sequence": [
+     "l-v14-j0313|outbound|demonstration|",
+     "l-v14-j0313|outbound|departure|",
+     "l-v17-slug|outbound|cruise|"
+    ]
+   },
+   "alphaShotBoundaries": [
+    "establish",
+    "approach-a",
+    "observe-a",
+    "retract-a",
+    "cross-to-b",
+    "approach-b",
+    "observe-b",
+    "retract-b",
+    "final-overview"
+   ],
+   "alphaAfter": "alpha-centauri-ab|outbound|departure|"
+  },
+  "establishedByExistingEvidence": [
+   "saved durations preserved under configuration change (logical replay, headless)",
+   "screensaver/game namespace separation (logical replay, host self-test, headless key capture)"
+  ],
+  "productionCycleRerun": false,
+  "recipeCompatibility": {
+   "persistIdAndRevision": "implemented",
+   "rejectUnknownRevision": "implemented, bytes protected",
+   "executableHistoricalRevisions": "not implemented; mandatory Audit 04 gate"
+  },
+  "approvedEndpointRegistry": "empty",
+  "endpointRegister": {
+   "recipes": 139,
+   "visitsPerRoundTrip": 277
+  },
+  "ownerProvenanceConfirmed": "2026-12-09"
+ }
+}

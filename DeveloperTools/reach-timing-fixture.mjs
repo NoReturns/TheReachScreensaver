@@ -1,0 +1,98 @@
+import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+export const host = resolve(import.meta.dirname, '..');
+export const web = resolve(host, '../Universe');
+export const fixtures = resolve(host, 'artifacts/v17-audit03-refinement');
+export const read = path => JSON.parse(readFileSync(path, 'utf8'));
+export const accepted = () => read(resolve(fixtures, 'directed-legs.json'));
+const requireWeb = createRequire(resolve(web, 'package.json'));
+
+export async function resolverModules() {
+  const { rolldown } = await import(pathToFileURL(requireWeb.resolve('rolldown')));
+  const build = await rolldown({ input: {
+    resolver: resolve(web, 'src/reach/ReachExpeditionTiming.ts'),
+    seed: resolve(web, 'src/reach/ReachTimingSeed.ts'),
+  } });
+  try {
+    const { output } = await build.generate({ format: 'cjs' });
+    const chunks = new Map(output.map(chunk => [chunk.fileName, chunk.code]));
+    const cache = new Map();
+    function load(name) {
+      if (cache.has(name)) return cache.get(name);
+      const module = { exports: {} };
+      new Function('module', 'exports', 'require', chunks.get(name))(module, module.exports,
+        id => load(id.replace(/^\.\//, '')));
+      cache.set(name, module.exports);
+      return module.exports;
+    }
+    return { ...load('resolver.js'), ...load('seed.js') };
+  } finally { await build.close(); }
+}
+
+export function legContext(leg) {
+  return { destinationId: leg.to, direction: leg.direction, pair: leg.from + '|' + leg.to,
+    scientificKm: leg.frozenChordKm, scientificBasis: leg.scientificBasis,
+    event: 'arrival', seed: 'audit03-midpoint', cycle: 0 };
+}
+
+export async function directorFixture() {
+  const test = readFileSync(resolve(web, 'scripts/test-reach-production-cycle.mjs'), 'utf8');
+  const end = test.indexOf('const run = make(null);');
+  if (end < 0) throw new Error('Production fixture entry changed');
+  const source = test.slice(0, end)
+    .replace('parseArgs({ options:', 'parseArgs({ args: [], options:')
+    .replace("from 'rolldown'", "from '" + pathToFileURL(requireWeb.resolve('rolldown')) + "'")
+    .replace("from 'three'", "from '" + pathToFileURL(resolve(web, 'node_modules/three/build/three.module.js')) + "'")
+    .replace("process.chdir(fileURLToPath(new URL('../', import.meta.url)));", 'process.chdir(' + JSON.stringify(web) + ');')
+    .replace('  export * as director', [
+      "  export * as pilot from './src/reach/ReachPilotRoute.ts';",
+      "  export * as solar from './src/reach/ReachSolarEphemeris.ts';",
+      "  export * as kernel from './src/reach/ReachKernelEphemeris.ts';",
+      "  export * as nav from './src/reach/ReachNavigation.ts';",
+      "  export * as timing from './src/reach/ReachExpeditionTiming.ts';",
+      "  export * as panorama from './src/reach/ReachPanorama.ts';",
+      '  export * as director',
+    ].join('\n'))
+    .replace('function make(saved, selected = route)', 'function make(saved, selected = route, timing)')
+    .replace('selected.stops.some(stop => stop.id === def.id)', 'route.stops.some(stop => stop.id === def.id)')
+    .replace('  if (saved) {', "  if (typeof selected === 'function') selected = selected(world);\n  if (saved) {")
+    .replace('saved, undefined, selected, fov);', 'saved, undefined, selected, fov, timing);')
+    .replace('function step(run) {', 'function step(run, seconds) {')
+    .replaceAll('(0.5,', '(seconds,').replace('advance(0.5)', 'advance(seconds)');
+  const fixture = source + '\nexport { make, step, hasTarget, jumpIds, route }; export const modules = module.exports;';
+  return import('data:text/javascript;base64,' + Buffer.from(fixture).toString('base64'));
+}
+
+/**
+ * Elapsed playback budget of one accepted D-H round trip, without real-time traversal.
+ * Each outgoing leg is charged its origin hold, departure and cruise at draws 0, 0.5 and 1.
+ */
+export function routeBudget(resolver, timingRecipe, legs = accepted(),
+  stops = new Map(read(resolve(fixtures, 'destinations.json')).map(stop => [stop.identity, stop]))) {
+  const phases = { cruise: [0, 0, 0], departure: [0, 0, 0], demonstration: [0, 0, 0], dwell: [0, 0, 0], flyby: [0, 0, 0] };
+  const rules = {};
+  for (const leg of legs) {
+    const context = legContext(leg);
+    const origin = { ...context, pair: undefined, event: undefined, destinationId: leg.from };
+    const recipe = timingRecipe(leg.from);
+    [0, 0.5, 1].forEach((draw, index) => {
+      const cruise = resolver.resolve({ ...context, phase: 'cruise' }, draw);
+      if (index === 1) rules[cruise.rule.split(' ')[0]] = (rules[cruise.rule.split(' ')[0]] ?? 0) + 1;
+      phases.cruise[index] += cruise.seconds;
+      phases.departure[index] += resolver.resolve({ ...origin, phase: 'departure' }, draw).seconds;
+      if (stops.get(leg.from).holdKind === 'flyby') {
+        phases.flyby[index] += resolver.resolve({ ...origin, phase: 'flyby' }, draw).seconds;
+        return;
+      }
+      const shown = recipe ? resolver.resolve({ ...origin, phase: 'demonstration' }, draw).seconds : 0;
+      phases.demonstration[index] += shown;
+      phases.dwell[index] += resolver.resolve({ ...origin, phase: 'dwell', completedDemonstration: shown }, draw).seconds;
+    });
+  }
+  const totalSeconds = [0, 1, 2].map(i => Object.values(phases).reduce((sum, values) => sum + values[i], 0));
+  const days = seconds => (seconds / 86400).toFixed(3);
+  return { totalSeconds, totalDays: totalSeconds.map(days), phaseSeconds: phases, cruiseRules: rules };
+}

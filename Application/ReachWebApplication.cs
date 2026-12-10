@@ -14,18 +14,42 @@ namespace TheReachScreensaver.Application;
 
 internal sealed record ReachDevTest(string PreviewId, int? FromIndex = null, int? ToIndex = null,
     int? CruiseSeconds = null, string? Queue = null, string? StagedRoot = null,
-    bool AstronomicalPilot = false, bool AstronomicalInbound = false)
+    bool AstronomicalPilot = false, bool AstronomicalInbound = false,
+    string? TimingProfile = null, string TimingMode = "screensaver", bool TimingArrival = false)
 {
     public string? StagedProfile => StagedRoot is null ? null : Path.Combine(StagedRoot,
-        AstronomicalPilot ? "WebView2AstronomicalPilot" : "WebView2");
+        TimingProfile is not null ? "WebView2TimingPilot" : AstronomicalPilot ? "WebView2AstronomicalPilot" : "WebView2");
 }
 
 internal static class ReachWebApplication
 {
     private const string Host = "reach.example";
     private const string AstronomicalPilotHost = "reach-astronomy.example";
+    private const string TimingConfigUrl = "https://reach-astronomy.example/__reach_timing/config.json";
     private const string AssetHost = "reach-assets.example";
     private const string StartUrl = "https://reach.example/index.html?reach=1";
+
+    private static CoreWebView2WebResourceResponse ReadTimingConfiguration(CoreWebView2Environment environment, string path)
+    {
+        const string headers = "Content-Type: application/json; charset=utf-8\r\nCache-Control: no-store";
+        const int maximumBytes = 512 * 1024;
+        try
+        {
+            using var file = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read | FileShare.Delete);
+            if (file.Length > maximumBytes)
+                return environment.CreateWebResourceResponse(null, 413, "Timing configuration too large", headers);
+            var bytes = new byte[(int)file.Length];
+            file.ReadExactly(bytes);
+            return environment.CreateWebResourceResponse(new MemoryStream(bytes, writable: false), 200, "OK", headers);
+        }
+        catch (FileNotFoundException) { return environment.CreateWebResourceResponse(null, 204, "No external configuration", headers); }
+        catch (DirectoryNotFoundException) { return environment.CreateWebResourceResponse(null, 204, "No external configuration", headers); }
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
+        {
+            Log.Warn($"Timing configuration could not be read: {exception.Message}");
+            return environment.CreateWebResourceResponse(null, 503, "Timing configuration unavailable", headers);
+        }
+    }
 
     public static int RunPreview(IntPtr parentHwnd)
     {
@@ -682,17 +706,21 @@ internal static class ReachWebApplication
                     {
                         try
                         {
+                            var timingMode = _test?.TimingProfile is not null ? _test.TimingMode : null;
+                            var probe = timingMode is null ? JourneyReset.ProbeScript
+                                : JourneyReset.ProbeScriptFor(JourneyReset.TimingCheckpointKey(timingMode));
                             var freshCheckpoint = false;
                             for (var attempt = 0; attempt < 60 && !_shutdownRequested; attempt++)
                             {
-                                if (JourneyReset.IsFreshCheckpoint(await core.ExecuteScriptAsync(JourneyReset.ProbeScript)))
+                                if (JourneyReset.IsFreshCheckpoint(await core.ExecuteScriptAsync(probe), timingMode))
                                 {
                                     freshCheckpoint = true;
                                     break;
                                 }
                                 await Task.Delay(500);
                             }
-                            if (freshCheckpoint && JourneyReset.Complete(resetToken))
+                            if (freshCheckpoint && (timingMode is null ? JourneyReset.Complete(resetToken)
+                                : JourneyReset.Complete(resetToken, _test!.StagedRoot!, timingMode)))
                             {
                                 _pendingResetToken = null;
                                 Log.Info("Pending Reach journey reset completed with a fresh initial checkpoint.");
@@ -825,6 +853,26 @@ internal static class ReachWebApplication
                     if (!string.IsNullOrEmpty(_pendingResetToken))
                         await core.AddScriptToExecuteOnDocumentCreatedAsync(JourneyReset.RemovalScript);
                 }
+                if (_isPrimaryDisplay && _test is { TimingProfile: not null, StagedRoot: { } timingRoot })
+                {
+                    var mode = _test.TimingMode;
+                    var timingResetToken = JourneyReset.PendingToken(timingRoot, mode);
+                    if (timingResetToken is not null)
+                    {
+                        if (_test.ToIndex is not null) throw new InvalidOperationException("Finish the pending timing reset before a jump.");
+                        _pendingResetToken = timingResetToken;
+                        await core.AddScriptToExecuteOnDocumentCreatedAsync(
+                            JourneyReset.RemovalScriptFor(JourneyReset.TimingCheckpointKey(mode)));
+                    }
+                    var path = Path.Combine(timingRoot, "timing-profiles.json");
+                    core.AddWebResourceRequestedFilter(TimingConfigUrl, CoreWebView2WebResourceContext.Fetch,
+                        CoreWebView2WebResourceRequestSourceKinds.Document);
+                    core.WebResourceRequested += (_, args) =>
+                    {
+                        if (args.Request.Uri == TimingConfigUrl)
+                            args.Response = ReadTimingConfiguration(environment, path);
+                    };
+                }
                 if (Environment.GetEnvironmentVariable("REACH_WEB_VERIFY_CHECKPOINT") == "1")
                     await core.AddScriptToExecuteOnDocumentCreatedAsync("window.__reachCheckpointAtStart = localStorage.getItem('" + JourneyReset.CheckpointKey + "');");
                 if (_verifiedAssets.Count > 0)
@@ -890,6 +938,9 @@ internal static class ReachWebApplication
                     ? $"https://{AstronomicalPilotHost}/index.html?reach=1&reachAstronomicalPilot=1"
                         + (_test.ToIndex is int token ? $"&reachAstronomicalToken={token}" : "")
                         + (_test.AstronomicalInbound ? "&reachAstronomicalDirection=inbound" : "")
+                        + (_test.TimingProfile is { } profileId
+                            ? $"&reachTimingProfile={Uri.EscapeDataString(profileId)}&reachTimingMode={_test.TimingMode}" : "")
+                        + (_test.TimingArrival ? "&reachTimingArrival=1" : "")
                     : StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
                     + "&reachTestStart=departure"
                     + (_test.StagedRoot is not null ? $"&reachStagedJump={JourneyReset.ItineraryVersion}" : "")

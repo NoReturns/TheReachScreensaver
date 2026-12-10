@@ -1,0 +1,140 @@
+destinationId,name,category,recipeId,revision,authoredEncounter,demonstrationSeconds,visitsPerRoundTrip,modeledWindowSeconds,modeledDwellMidpointSeconds,executableDwellSeconds,endpointStatus
+comet-67p,Comet 67P,small,comet-67p,1,comet67p,52,2,300-600,398.0,0,approval required (Audit 04); sequence-only until approved
+halley,Halley's Comet,small,halley,1,halley-coma,24,2,300-600,426.0,0,approval required (Audit 04); sequence-only until approved
+arrokoth,Arrokoth,small,arrokoth,1,arrokoth,48,2,300-600,402.0,0,approval required (Audit 04); sequence-only until approved
+alpha-centauri-ab,Alpha Centauri A/B,star/system,alpha-binary,1,alpha-binary-cinematic,88,2,300-480,302.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-luhman16,Luhman 16,other authored field,l-v17-luhman16,1,luhman16,44,2,300-600,406.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-hr8799,HR 8799,other authored field,l-v17-hr8799,1,hr8799,48,2,300-600,402.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-mira,Mira and its ultraviolet wake,gas/dust/stellar nursery,l-v16-mira,1,mira,46,2,360-600,434.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-gworionis,GW Orionis,gas/dust/stellar nursery,l-v17-gworionis,1,gworionis,50,2,360-600,430.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-wasp121,WASP-121 b,other authored field,l-v17-wasp121,1,wasp121,48,2,300-600,402.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-pds70,PDS 70,gas/dust/stellar nursery,l-v17-pds70,1,pds70,50,2,360-600,430.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-ar-scorpii,AR Scorpii,other authored field,l-v16-ar-scorpii,1,ar-scorpii,44,2,300-600,406.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-barnard68,Barnard 68,gas/dust/stellar nursery,l-v17-barnard68,1,barnard68,46,2,360-600,434.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-r-aquarii,R Aquarii,other authored field,l-v16-r-aquarii,1,r-aquarii,44,2,300-600,406.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-radcliffe,Radcliffe Wave,gas/dust/stellar nursery,l-v17-radcliffe,1,radcliffe,56,2,360-600,424.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-hh211,HH 211,gas/dust/stellar nursery,l-v17-hh211,1,hh211,52,2,360-600,428.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-guitar-nebula,Guitar Nebula,compact/accretion,l-v16-guitar-nebula,1,guitar-nebula,42,2,420-600,468.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-epsaur,Epsilon Aurigae,gas/dust/stellar nursery,l-v17-epsaur,1,epsaur,52,2,360-600,428.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-spaghetti,Spaghetti Nebula,other authored field,l-v16-spaghetti,1,spaghetti,43,2,300-600,407.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-red-rectangle,Red Rectangle,gas/dust/stellar nursery,l-v16-red-rectangle,1,red-rectangle,44,2,360-600,436.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-double-pulsar,Double Pulsar,other authored field,l-v16-double-pulsar,1,double-pulsar,36,2,300-600,414.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-wr140,WR 140,gas/dust/stellar nursery,l-v17-wr140,1,wr140,48,2,360-600,432.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-llpegasi,LL Pegasi,gas/dust/stellar nursery,l-v17-llpegasi,1,llpegasi,46,2,360-600,434.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-boomerang,Boomerang Nebula,gas/dust/stellar nursery,l-v13-boomerang,1,boomerang-outflow,37,2,360-600,443.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-sn1006,SN 1006,explosion/echo/remnant,l-v16-sn1006,1,sn1006,43,2,300-600,407.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-fleming1,Fleming 1,gas/dust/stellar nursery,l-v16-fleming1,1,fleming1,43,2,360-600,437.0,0,approval required (Audit 04); sequence-only until approved
+star:l3,Eta Carinae,gas/dust/stellar nursery,star:l3,1,eta-homunculus,24,2,360-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-ss433,SS 433 and W50,explosion/echo/remnant,l-v17-ss433,1,ss433,56,2,300-600,394.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-ck-vul,CK Vulpeculae,explosion/echo/remnant,l-v16-ck-vul,1,ck-vul,34,2,300-600,416.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-pa30,Pa 30 / SN 1181,explosion/echo/remnant,l-v17-pa30,1,pa30,48,2,300-600,402.0,0,approval required (Audit 04); sequence-only until approved
+l-v838-echo,V838 Monocerotis Light Echo,explosion/echo/remnant,l-v838-echo,1,v838-echo,24,2,300-600,426.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-africa,Africa Nebula,explosion/echo/remnant,l-v17-africa,1,africa,58,2,300-600,392.0,0,approval required (Audit 04); sequence-only until approved
+l-sgr-stream,Sagittarius Dwarf and Tidal Stream,galaxy morphology,l-sgr-stream,1,sagittarius-stream,24,2,360-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-fermi,Fermi Bubbles,other authored field,l-v13-fermi,1,fermi-bubbles,39,2,300-600,411.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-radioarc,Galactic Centre Radio Arc,gas/dust/stellar nursery,l-v17-radioarc,1,radioarc,50,2,360-600,430.0,0,approval required (Audit 04); sequence-only until approved
+sgra,Sagittarius A*,compact/accretion,sagittarius-a,1,sagittarius-a-sequence,136,2,420-600,374.0,0,approval required (Audit 04); sequence-only until approved
+galaxy:g0,Milky Way,galaxy morphology,galaxy:g0,1,milky-way-exterior,58,2,360-600,422.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-magellanic-stream,Magellanic Stream,other authored field,l-v16-magellanic-stream,1,magellanic-stream,46,2,300-600,404.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-e0102,E0102,explosion/echo/remnant,l-v13-e0102,1,e0102-bands,34,2,300-600,416.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-smcx1,SMC X-1,compact/accretion,l-v13-smcx1,1,smcx1-warp,38,2,420-600,472.0,0,approval required (Audit 04); sequence-only until approved
+l-ngc602,NGC 602,gas/dust/stellar nursery,l-ngc602,1,ngc602-nursery,24,2,360-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-vfts352,VFTS 352,other authored field,l-v14-vfts352,1,vfts352-contact,42,2,300-600,408.0,0,approval required (Audit 04); sequence-only until approved
+l-sn1987a,SN 1987A,explosion/echo/remnant,l-sn1987a,1,sn1987a-shock,24,2,300-600,426.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-snr0509,SNR 0509-67.5,explosion/echo/remnant,l-v16-snr0509,1,snr0509,45,2,300-600,405.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-n49,N49 Shock Front,explosion/echo/remnant,l-v12-n49,1,n49-shock,28,2,300-600,422.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-snr0540,SNR 0540,compact/accretion,l-v13-snr0540,1,snr0540-wind,30,2,420-600,480.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-n44,N44 Superbubble,gas/dust/stellar nursery,l-v12-n44,1,n44-superbubble,26,2,360-600,454.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-hh1177,HH 1177,other authored field,l-v13-hh1177,1,hh1177-disc,36,2,300-600,414.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-fornax5,Fornax 5,stellar cluster/association,l-v13-fornax5,1,fornax5-nested,36,2,300-600,414.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc6822,Barnard's Galaxy (NGC 6822),galaxy morphology,l-v12-ngc6822,1,barnard-dust,28,2,360-600,452.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-ngc185,NGC 185,galaxy morphology,l-v13-ngc185,1,ngc185-dust,32,2,360-600,448.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-m31nova,M31N 2008-12a,explosion/echo/remnant,l-v12-m31nova,1,m31-recurrent-nova,28,2,300-600,422.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-sn1885a,SN 1885A,explosion/echo/remnant,l-v13-sn1885a,1,sn1885-absorption,34,2,300-600,416.0,0,approval required (Audit 04); sequence-only until approved
+m33x7,M33 X-7,compact/accretion,m33x7,1,m33-eclipse,24,2,420-600,486.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-wlm,WLM,galaxy morphology,l-v12-wlm,1,wlm-sparse,28,2,360-600,452.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-ngc300ulx1,NGC 300 ULX-1,compact/accretion,l-v13-ngc300ulx1,1,ngc300-ulx-funnel,36,2,420-600,474.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc55,NGC 55,galaxy morphology,l-v15-ngc55,1,ngc55-hii,38,2,360-600,442.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-s26,S26,compact/accretion,l-v13-s26,1,s26-cocoon,36,2,420-600,474.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-ngc247,NGC 247,galaxy morphology,l-v13-ngc247,1,ngc247-void,30,2,360-600,450.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ic342,IC 342 Hidden Galaxy,other authored field,l-v12-ic342,1,ic342-infrared,34,2,300-600,416.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc1569,NGC 1569,galaxy morphology,l-v15-ngc1569,1,ngc1569-clusters,45,2,360-600,435.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-mrk71,Mrk 71,other authored field,l-v13-mrk71,1,mrk71-channel,36,2,300-600,414.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-sn1993j,SN 1993J,explosion/echo/remnant,l-v13-sn1993j,1,sn1993j-radio,40,2,300-600,410.0,0,approval required (Audit 04); sequence-only until approved
+galaxy:g20,Cigar Galaxy (M82),galaxy morphology,galaxy:g20,1,m82-wind,24,2,360-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-frb20200120e,FRB 20200120E,compact/accretion,l-v13-frb20200120e,1,frb-cluster,38,2,420-600,472.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-holmberg2x1,Holmberg II X-1,other authored field,l-v15-holmberg2x1,1,holmberg2x1-knots,39,2,300-600,411.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc4449,NGC 4449,galaxy morphology,l-v12-ngc4449,1,ngc4449-starburst,32,2,360-600,448.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-cloud9,Cloud-9,other authored field,l-v15-cloud9,1,cloud9-hi,35,2,300-600,415.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc4214,NGC 4214,other authored field,l-v15-ngc4214,1,ngc4214-cavities,45,2,300-600,405.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc4490,NGC 4485 / 4490 (Cocoon),galaxy field/large structure,l-v15-ngc4490,1,ngc4490-bridge,38,2,420-600,472.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc5474,NGC 5474,galaxy morphology,l-v12-ngc5474,1,ngc5474-offset,30,2,360-600,450.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-ngc4631,NGC 4631,galaxy morphology,l-v13-ngc4631,1,ngc4631-radio-halo,37,2,360-600,443.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc5253,NGC 5253 Radio Supernebula,other authored field,l-v12-ngc5253,1,ngc5253-radio,38,2,300-600,412.0,0,approval required (Audit 04); sequence-only until approved
+galaxy:g17,Centaurus A,active nucleus/radio,galaxy:g17,1,centaurus-outflow,24,2,300-600,426.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-circinusmasers,Circinus Water Masers,other authored field,l-v13-circinusmasers,1,circinus-masers,39,2,300-600,411.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc404,NGC 404 (Mirach's Ghost),galaxy morphology,l-v12-ngc404,1,mirach-depth,34,2,360-600,446.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc6946,NGC 6946 (Fireworks Galaxy),explosion/echo/remnant,l-v12-ngc6946,1,fireworks-history,50,2,300-600,400.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-n6946bh1,N6946-BH1,other authored field,l-v15-n6946bh1,1,n6946bh1-fade,49,2,300-600,401.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc4625,NGC 4625 Ultraviolet Disc,other authored field,l-v12-ngc4625,1,ngc4625-uv,32,2,300-600,418.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-ngc4522,NGC 4522,galaxy morphology,l-v13-ngc4522,1,ngc4522-stripping,36,2,360-600,444.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-m60ucd1,M60-UCD1,galaxy morphology,l-v12-m60ucd1,1,m60-ucd1,36,2,360-600,444.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-ngc4550,NGC 4550,gas/dust/stellar nursery,l-v13-ngc4550,1,ngc4550-counterrotation,40,2,360-600,440.0,0,approval required (Audit 04); sequence-only until approved
+galaxy:g25,Virgo A (M87),active nucleus/radio,galaxy:g25,1,virgo-jet,24,2,300-600,426.0,0,approval required (Audit 04); sequence-only until approved
+l-markarian-chain,Markarian's Chain,galaxy field/large structure,l-markarian-chain,1,markarian-chain,24,2,420-600,486.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ic3418,IC 3418,other authored field,l-v15-ic3418,1,ic3418-fireballs,36,2,300-600,414.0,0,approval required (Audit 04); sequence-only until approved
+l-v13-m49,M49,gas/dust/stellar nursery,l-v13-m49,1,m49-shells,38,2,360-600,442.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-virgo-bridge,Virgo H-alpha Bridge,gas/dust/stellar nursery,l-v16-virgo-bridge,1,virgo-bridge,34,2,360-600,446.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-ngc4532,NGC 4532 / DDO 137,other authored field,l-v12-ngc4532,1,virgo-hydrogen,38,2,300-600,412.0,0,approval required (Audit 04); sequence-only until approved
+galaxy:g54,Antennae Galaxies,galaxy field/large structure,galaxy:g54,1,antennae-tails,24,2,420-600,486.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc4651,Umbrella Galaxy (NGC 4651),other authored field,l-v15-ngc4651,1,ngc4651-umbrella,40,2,300-600,410.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc3079,NGC 3079,gas/dust/stellar nursery,l-v15-ngc3079,1,ngc3079-bubbles,40,2,360-600,440.0,0,approval required (Audit 04); sequence-only until approved
+l-v12-m77,M77 Ionization Cone,active nucleus/radio,l-v12-m77,1,m77-cone,28,2,300-600,422.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-leda074886,LEDA 074886,other authored field,l-v15-leda074886,1,leda074886-box,42,2,300-600,408.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-df2,NGC 1052-DF2,galaxy morphology,l-v14-df2,1,ngc1052df2-clusters,45,2,360-600,435.0,0,approval required (Audit 04); sequence-only until approved
+galaxy:g51,Fornax A (NGC 1316),active nucleus/radio,galaxy:g51,1,fornax-lobes,24,2,300-600,426.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc3314,NGC 3314,galaxy field/large structure,l-v15-ngc3314,1,ngc3314-overlap,38,2,420-600,472.0,0,approval required (Audit 04); sequence-only until approved
+l-ngc4650a,NGC 4650A Polar-ring Galaxy,galaxy morphology,l-ngc4650a,1,ngc4650a-polar-ring,24,2,360-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-gw170817,AT2017gfo / GW170817,explosion/echo/remnant,l-v14-gw170817,1,gw170817-kilonova,49,2,300-600,401.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-ngc4622,NGC 4622,galaxy morphology,l-v16-ngc4622,1,ngc4622,45,2,360-600,435.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-ngc5291,NGC 5291,other authored field,l-v14-ngc5291,1,ngc5291-debris,48,2,300-600,402.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-at2018cow,AT2018cow,explosion/echo/remnant,l-v15-at2018cow,1,at2018cow-decay,39,2,300-600,411.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-ngc6240,NGC 6240,other authored field,l-v14-ngc6240,1,ngc6240-nuclei,48,2,300-600,402.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-ngc4676,Mice Galaxies (NGC 4676),galaxy field/large structure,l-v15-ngc4676,1,ngc4676-mice,40,2,420-600,470.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-abell1367,Abell 1367 orphan cloud,galaxy field/large structure,l-v14-abell1367,1,abell1367-cloud,42,2,420-600,468.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-penguin-egg,Penguin and Egg,other authored field,l-v16-penguin-egg,1,penguin-egg,44,2,300-600,406.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-at2019qiz,AT 2019qiz,explosion/echo/remnant,l-v16-at2019qiz,1,at2019qiz,36,2,300-600,414.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-threec75,3C 75,compact/accretion,l-v17-threec75,1,threec75,54,2,420-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-ngc1275,NGC 1275,gas/dust/stellar nursery,l-v14-ngc1275,1,perseus-filaments,44,2,360-600,436.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-taffy,Taffy Galaxies,galaxy morphology,l-v16-taffy,1,taffy,44,2,360-600,436.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-ugc3697,Integral Sign Galaxy (UGC 3697),gas/dust/stellar nursery,l-v14-ugc3697,1,ugc3697-warp,45,2,360-600,435.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-am0644,AM 0644-741,galaxy morphology,l-v15-am0644,1,am0644-ring,40,2,360-600,440.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-pictora,Pictor A,active nucleus/radio,l-v15-pictora,1,pictora-hotspot,44,2,300-600,406.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-abell3376,Abell 3376,other authored field,l-v14-abell3376,1,abell3376-relics,43,2,300-600,407.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-einsteincross,Einstein Cross,lens,l-v14-einsteincross,1,einstein-cross,40,2,420-600,470.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-jo206,JO206,galaxy morphology,l-v15-jo206,1,jo206-tendrils,41,2,360-600,439.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-bootes,Boötes Void,galaxy field/large structure,l-v14-bootes,1,bootes-void,46,2,420-600,464.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-sloan,Sloan Great Wall,galaxy field/large structure,l-v14-sloan,1,sloan-wall,46,2,420-600,464.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-3c321,3C 321,active nucleus/radio,l-v16-3c321,1,3c321,45,2,300-600,405.0,0,approval required (Audit 04); sequence-only until approved
+l-tadpole,Tadpole Galaxy,galaxy morphology,l-tadpole,1,tadpole-tail,24,2,360-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-arp194,Arp 194,galaxy morphology,l-v15-arp194,1,arp194-splash,39,2,360-600,441.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-hannysvoorwerp,Hanny's Voorwerp,active nucleus/radio,l-v14-hannysvoorwerp,1,voorwerp-echo,43,2,300-600,407.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-3c236,3C 236,active nucleus/radio,l-v16-3c236,1,3c236,58,2,300-600,392.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-quipu,Quipu,other authored field,l-v14-quipu,1,quipu-survey,47,2,300-600,403.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-3c273,3C 273,active nucleus/radio,l-v14-3c273,1,quasar-273,47,2,300-600,403.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-zigzag,Einstein Zigzag,lens,l-v16-zigzag,1,zigzag,30,2,420-600,480.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-j1531,SDSS J1531+3414,galaxy field/large structure,l-v17-j1531,1,j1531,52,2,420-600,458.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-refsdal,Supernova Refsdal,lens,l-v14-refsdal,1,refsdal-delay,52,2,420-600,458.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-3c279,3C 279,active nucleus/radio,l-v16-3c279,1,3c279,42,2,300-600,408.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-sunburst,Sunburst Arc,lens,l-v14-sunburst,1,sunburst-arcs,48,2,420-600,462.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-bullet,Bullet Cluster,galaxy field/large structure,l-v14-bullet,1,bullet-cluster,45,2,420-600,465.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-at2022tsd,AT2022tsd (Tasmanian Devil),explosion/echo/remnant,l-v14-at2022tsd,1,at2022tsd-flares,54,2,300-600,396.0,0,approval required (Audit 04); sequence-only until approved
+l-v16-dragon-arc,Dragon Arc,lens,l-v16-dragon-arc,1,dragon-arc,42,2,420-600,468.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-rbh1,RBH-1,other authored field,l-v15-rbh1,1,rbh1-wake,46,2,300-600,404.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-j0313,J0313-1806,active nucleus/radio,l-v14-j0313,1,j0313-shell,49,2,300-600,401.0,0,approval required (Audit 04); sequence-only until approved
+l-v17-slug,Slug Nebula,gas/dust/stellar nursery,l-v17-slug,1,slug,54,2,360-600,426.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-orc1,ORC-1 (ORC J2103-6200),other authored field,l-v15-orc1,1,orc1-radio,44,2,300-600,406.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-infinity,Infinity Galaxy (Cosmic Owl),galaxy morphology,l-v15-infinity,1,infinity-rings,48,2,360-600,432.0,0,approval required (Audit 04); sequence-only until approved
+l-v15-at2022cmc,AT2022cmc,explosion/echo/remnant,l-v15-at2022cmc,1,at2022cmc-beamed,40,2,300-600,410.0,0,approval required (Audit 04); sequence-only until approved
+l-hoag,Hoag's Object,galaxy morphology,l-hoag,1,hoag-ring,24,2,360-600,456.0,0,approval required (Audit 04); sequence-only until approved
+l-v14-herculesa,Hercules A,active nucleus/radio,l-v14-herculesa,1,hercules-rings,45,1,300-600,405.0,0,approval required (Audit 04); sequence-only until approved
