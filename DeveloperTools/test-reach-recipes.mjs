@@ -36,8 +36,8 @@ for (const [destinationId, row] of authored) {
   assert.deepEqual(timing.timingRecipe(destinationId), { recipeId: id, revision: 1, seconds: row[2] }, destinationId + ' accepted channel');
   for (const [revision, def] of registry.get(id)) if (revision !== 1) candidates.push(def);
 }
-// Stage 04A registers alpha-binary@3 beside the Stage 03 candidates; revision 2 stays executable.
-assert.deepEqual(candidates.map(recipes.recipeKey).sort(), ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'sagittarius-a@2']);
+// Stage 04A registers alpha-binary@3 and Stage 04A-R comet-67p@3 beside the Stage 03 candidates; revision 2 stays executable.
+assert.deepEqual(candidates.map(recipes.recipeKey).sort(), ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'comet-67p@3', 'sagittarius-a@2']);
 for (const def of candidates) {
   const first = registry.get(def.recipeId).get(1);
   assert.equal(def.status, 'candidate');
@@ -45,7 +45,7 @@ for (const def of candidates) {
   if (def.kind === 'alpha-binary') assert.equal(def.shots, first.shots, 'Alpha revision 2 shares the frozen revision 1 shot table');
   if (def.kind === 'sagittarius') assert.equal(def.sequence, first.sequence, 'Sgr A* revision 2 shares the frozen revision 1 segments');
   if (def.revision === 2) assert.equal(timing.timingRecipe(def.destinationId, 'candidate').revision, 2);
-  else assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04a').revision, def.revision);
+  else assert.equal(timing.timingRecipe(def.destinationId, def.recipeId === 'comet-67p' ? 'candidate-04a-r' : 'candidate-04a').revision, def.revision);
   assert.notEqual(def.observation.kind, 'hold');
 }
 assert.equal(recipes.recipeRevision({ recipeId: 'alpha-binary', revision: 99 }), undefined, 'unknown revision');
@@ -57,6 +57,9 @@ assert.equal(recipes.recipeRevision({ recipeId: 'alpha-binary', revision: 1.5 })
   const def = registry.get('comet-67p').get(2).observation;
   assert.ok(Math.abs(def.degreesPerSecond - turn / (hold * (1 - ease))) < 1e-3, '67P held rate ' + turn / (hold * (1 - ease)));
   assert.ok(Math.abs(def.rampSeconds - ease * hold) < 1e-9);
+  // Revision 3 (Stage 04A-R) keeps the same nominal rate and ease, without whole-turn rounding.
+  const r3 = registry.get('comet-67p').get(3).observation;
+  assert.deepEqual(r3, { kind: 'body-spin', degreesPerSecond: def.degreesPerSecond, rampSeconds: def.rampSeconds });
 }
 // Composition profile: rests at both ends, reaches its total exactly, body turns are whole rotations.
 for (const def of candidates) for (const duration of [0, 3, 30, 300, 3548]) {
@@ -93,7 +96,8 @@ const candidate = generate('candidate');
 const strip = samples => samples.map(({ recipe, ...rest }) => rest);
 for (const [key, entry] of Object.entries(golden.director)) {
   assert.deepEqual(strip(candidate.director[key].samples), strip(entry.samples), key + ' revision 2 demonstration equals revision 1');
-  const saved = candidate.director[key].samples.filter(s => s.recipe).map(s => s.recipe.revision);
+  // Stage 04A-R: a departure sample's recipe is the pinned recipe of the incoming visit, not of this one.
+  const saved = candidate.director[key].samples.filter(s => s.recipe && s.kind !== 'departure').map(s => s.recipe.revision);
   assert.ok(saved.length && saved.every(r => r === 2), key + ' candidate visits save revision 2');
 }
 report.historicalOutput = { baseline: golden.web, spatial: 137, executable: golden.executable,

@@ -40,7 +40,7 @@ assert.equal(recipes.selectRecipe('alpha-centauri-ab', 'candidate').revision, 2,
 assert.equal(recipes.selectRecipe('alpha-centauri-ab', 'candidate-04a').revision, 3);
 assert.equal(recipes.selectRecipe('comet-67p', 'candidate-04a').revision, 2, '67P keeps revision 2 (no revision 3)');
 assert.equal(recipes.selectRecipe('sgra', 'candidate-04a').revision, 2);
-assert.equal(registry.get('comet-67p').size, 2);
+assert.ok(registry.get('comet-67p').get(2), '67P revision 2 retained'); // Stage 04A-R adds comet-67p@3
 assert.equal(registry.get('sagittarius-a').size, 2);
 assert.equal(recipes.recipeRevision({ recipeId: 'alpha-binary', revision: 4 }), undefined, 'unknown revision');
 report.registry = { revisions: [...registry.values()].reduce((n, m) => n + m.size, 0),

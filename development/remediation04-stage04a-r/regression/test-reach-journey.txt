@@ -1,0 +1,39 @@
+src\reach\ReachCountdownOverlay.ts (80:8) [33m[EMPTY_IMPORT_META] [0m`import.meta` may not be a valid syntax with the `cjs` output format.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/reach/ReachCountdownOverlay.ts:80:9 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m80 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mi[0m[38;5;249mf[0m[38;5;249m [0m[38;5;249m([0mimport.meta[38;5;249m.[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mv[0m[38;5;249m?[0m[38;5;249m.[0m[38;5;249mD[0m[38;5;249mE[0m[38;5;249mV[0m[38;5;249m [0m[38;5;249m![0m[38;5;249m=[0m[38;5;249m=[0m[38;5;249m [0m[38;5;249mf[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249m [0m[38;5;249m&[0m[38;5;249m&[0m[38;5;249m [0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249mi[0m[38;5;249ms[0m[38;5;249m.[0m[38;5;249md[0m[38;5;249mi[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249mt[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249m.[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249mp[0m[38;5;249mh[0m[38;5;249ma[0m[38;5;249mP[0m[38;5;249mr[0m[38;5;249me[0m[38;5;249mv[0m[38;5;249mi[0m[38;5;249me[0m[38;5;249mw[0m[38;5;249m)[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m   │[0m         ─────┬─────  
+ [38;5;240m   │[0m              ╰─────── This `import.meta` will be replaced with an empty object (`{}`) automatically. If this is desired, you can suppress this warning by adding `transform.define: { 'import.meta': {} }`. If `import.meta` needs to be kept as-is, you need to set the output format to `esm`.
+[38;5;246m────╯[0m
+
+PASS fresh Earth opening without save data
+PASS planet observation save, restore, remaining duration, and continuity through the next phase
+PASS departure save, restore, remaining duration, and continuity through the next phase
+PASS interplanetary cruise save, restore, remaining duration, and continuity through the next phase
+PASS moving moon flyby save, restore, remaining duration, and continuity through the next phase
+PASS Pioneer observation save, restore, remaining duration, and continuity through the next phase
+PASS Voyager observation save, restore, remaining duration, and continuity through the next phase
+PASS iss observation save, restore, remaining duration, and continuity through the next phase
+PASS hubble observation save, restore, remaining duration, and continuity through the next phase
+PASS jwst observation save, restore, remaining duration, and continuity through the next phase
+PASS juno observation save, restore, remaining duration, and continuity through the next phase
+PASS newhorizons observation save, restore, remaining duration, and continuity through the next phase
+PASS parker observation save, restore, remaining duration, and continuity through the next phase
+PASS corrupt, incompatible, removed-body, invalid-quaternion, index, and checkpoint-preservation guards
+PASS production bounds, test durations, and non-finite random input for all 47 stops
+PASS eight spacecraft resolve to catalogue positions, parents, appearances, and local GLBs
+PASS all 47 test-mode arrivals and travel legs
+PASS geometric Solar System separation and adaptive km/AU/LY display
+PASS mid-flight progress, pause, restart, exactly-once arrival, and leg validation
+PASS route-derived odometer bound, former limit, and malformed totals
+PASS six anchors, auto rotation, display gating, formatting, and DOM update throttle
+PASS 1-4 display panorama fixtures, negative and stacked coordinates, and primary-only frame publication
+PASS production timing draws once per new phase and never rerolls on resume
+PASS test-to-production switch preserves active flight and applies to the next flyby
+PASS production-to-test switch retains observation, then uses 30-second travel and 8-second flyby
+PASS legacy v1 cruise retains its duration and adopts the selected profile afterward
+PASS v1 route migration preserves active departure, cruise, index, odometer, and round trips
+PASS v1 and v2 observation, departure, flyby, and cruise migration
+PASS old nonadjacent legs, transitional reloads, countdown, odometer, and v3 successor
+PASS direct preview routes approach, observe, stop, and cannot restore as production saves
+exit 0

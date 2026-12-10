@@ -1,0 +1,18 @@
+{
+ "workerAdoption": "ready",
+ "workerSynchronous": "ready",
+ "missingWorkerMilestones": [
+  "requested",
+  "cpu-ready",
+  "program-ready"
+ ],
+ "missingWorkerReason": "finish",
+ "workerError": "ready (synchronous fallback)",
+ "disposedBeforeReady": "released, not ready",
+ "disposedDuringCompile": "released, not ready",
+ "lensing": {
+  "compiled": true,
+  "failed": false,
+  "superseded": false
+ }
+}

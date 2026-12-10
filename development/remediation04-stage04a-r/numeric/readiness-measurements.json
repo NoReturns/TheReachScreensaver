@@ -1,0 +1,736 @@
+{
+ "coldrestore-67p-outbound-stage04a-r-r3-control-run1": {
+  "readinessGate": false,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 1573.9000000059605,
+   "startupReason": "ready",
+   "startupWaitMs": 217.9,
+   "initialScene": null,
+   "firstCompletedFrameMs": 1575.3,
+   "essentialReadyMs": 6025.20000000298,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": 6236.30000000447,
+   "inSession": {
+    "frames": 403,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.7,
+    "maxIntervalMs": 35.3,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1348.9000000059605,
+      "cpu-ready": 5827.70000000298,
+      "program-ready": 6025.20000000298,
+      "attached": 6036.4000000059605,
+      "first-submit": 6036.4000000059605,
+      "first-visible": 6203,
+      "recognizable": 7236.4000000059605
+     },
+     "notes": {
+      "buildMs": 4478.9,
+      "programMs": 196.7,
+      "programReason": "compiled",
+      "attachedRadiusPx": 138.928
+     }
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-control-run2": {
+  "readinessGate": false,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 1424.3999999985099,
+   "startupReason": "ready",
+   "startupWaitMs": 182.9,
+   "initialScene": null,
+   "firstCompletedFrameMs": 1424.6,
+   "essentialReadyMs": 5375.39999999851,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": 5600.5,
+   "inSession": {
+    "frames": 409,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 35.4,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1236,
+      "cpu-ready": 5187,
+      "program-ready": 5375.39999999851,
+      "attached": 5401.5,
+      "first-submit": 5401.5,
+      "first-visible": 5567.20000000298,
+      "recognizable": 6602.60000000149
+     },
+     "notes": {
+      "buildMs": 3951.1,
+      "programMs": 187.6,
+      "programReason": "compiled",
+      "attachedRadiusPx": 138.928
+     }
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 5835.10000000149,
+   "startupReason": "ready",
+   "startupWaitMs": 4475.2,
+   "initialScene": {
+    "subject": "initial-scene",
+    "episode": 2,
+    "milestones": {
+     "requested": 1359.9000000059605,
+     "resource-ready": 5835.10000000149
+    },
+    "notes": {
+     "essentials": "irregular:comet-67p",
+     "boundMs": 8000,
+     "reason": "ready",
+     "waitMs": 4475.2
+    },
+    "samples": []
+   },
+   "firstCompletedFrameMs": 5840,
+   "essentialReadyMs": 5835.10000000149,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": 6068,
+   "inSession": {
+    "frames": 276,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.5,
+    "maxIntervalMs": 35.3,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1353.8000000044703,
+      "cpu-ready": 5639.80000000447,
+      "program-ready": 5835.10000000149,
+      "attached": 5853,
+      "first-submit": 5853,
+      "first-visible": 6034.80000000447,
+      "recognizable": 7068.20000000298
+     },
+     "notes": {
+      "buildMs": 4286.2,
+      "programMs": 194.3,
+      "programReason": "compiled",
+      "attachedRadiusPx": 138.928
+     }
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate-delay-12000": {
+  "readinessGate": true,
+  "worker": "delay:12000",
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 9032.39999999851,
+   "startupReason": "timeout",
+   "startupWaitMs": 8003.6,
+   "initialScene": {
+    "subject": "initial-scene",
+    "episode": 2,
+    "milestones": {
+     "requested": 1028.7999999970198
+    },
+    "notes": {
+     "essentials": "irregular:comet-67p",
+     "boundMs": 8000,
+     "reason": "timeout",
+     "waitMs": 8003.6
+    },
+    "samples": []
+   },
+   "firstCompletedFrameMs": 9037.6,
+   "essentialReadyMs": null,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": null,
+   "inSession": {
+    "frames": 180,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 33.9,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1023.7999999970198
+     },
+     "notes": {}
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate-follower": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": "follower",
+  "refused": null,
+  "restoredFrom": null,
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 2474.10000000149,
+   "startupReason": "ready",
+   "startupWaitMs": 1344.8,
+   "initialScene": null,
+   "firstCompletedFrameMs": null,
+   "essentialReadyMs": null,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": null,
+   "inSession": {
+    "frames": 0,
+    "p50IntervalMs": null,
+    "p95IntervalMs": null,
+    "maxIntervalMs": null,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": null,
+   "slowLinkCallsTotal": 0,
+   "irregular": []
+  },
+  "restoredRecipe": null,
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate-missing": {
+  "readinessGate": true,
+  "worker": "missing",
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 4508.60000000149,
+   "startupReason": "ready",
+   "startupWaitMs": 3467.2,
+   "initialScene": {
+    "subject": "initial-scene",
+    "episode": 2,
+    "milestones": {
+     "requested": 1041.3999999985099,
+     "resource-ready": 4508.60000000149
+    },
+    "notes": {
+     "essentials": "irregular:comet-67p",
+     "boundMs": 8000,
+     "reason": "ready",
+     "waitMs": 3467.2
+    },
+    "samples": []
+   },
+   "firstCompletedFrameMs": 4508.8,
+   "essentialReadyMs": null,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": null,
+   "inSession": {
+    "frames": 316,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 35.4,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1036.3999999985099,
+      "cpu-ready": 4507,
+      "attached": 4519.29999999702,
+      "first-submit": 4519.29999999702,
+      "first-visible": 4686.70000000298,
+      "recognizable": 5736.79999999702
+     },
+     "notes": {
+      "buildMs": 3470.6,
+      "programReason": "finish",
+      "attachedRadiusPx": 138.928
+     }
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate-primary": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": "primary",
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 7047.80000000447,
+   "startupReason": "ready",
+   "startupWaitMs": 5631.4,
+   "initialScene": {
+    "subject": "initial-scene",
+    "episode": 2,
+    "milestones": {
+     "requested": 1416.4000000059605,
+     "resource-ready": 7047.80000000447
+    },
+    "notes": {
+     "essentials": "irregular:comet-67p",
+     "boundMs": 8000,
+     "reason": "ready",
+     "waitMs": 5631.4
+    },
+    "samples": []
+   },
+   "firstCompletedFrameMs": 7049.5,
+   "essentialReadyMs": 7047.70000000298,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": 7272.10000000149,
+   "inSession": {
+    "frames": 240,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 34.4,
+    "maxIntervalMs": 35.3,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1410.1000000014901,
+      "cpu-ready": 6845.5,
+      "program-ready": 7047.70000000298,
+      "attached": 7062.30000000447,
+      "first-submit": 7062.4000000059605,
+      "first-visible": 7239,
+      "recognizable": 8272.10000000149
+     },
+     "notes": {
+      "buildMs": 5435.6,
+      "programMs": 201.1,
+      "programReason": "compiled",
+      "attachedRadiusPx": 138.928
+     }
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate-run1": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 5197.5,
+   "startupReason": "ready",
+   "startupWaitMs": 4110.7,
+   "initialScene": {
+    "subject": "initial-scene",
+    "episode": 2,
+    "milestones": {
+     "requested": 1086.7999999970198,
+     "resource-ready": 5197.5
+    },
+    "notes": {
+     "essentials": "irregular:comet-67p",
+     "boundMs": 8000,
+     "reason": "ready",
+     "waitMs": 4110.7
+    },
+    "samples": []
+   },
+   "firstCompletedFrameMs": 5202.5,
+   "essentialReadyMs": 5197.5,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": 5436,
+   "inSession": {
+    "frames": 295,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.5,
+    "maxIntervalMs": 35.1,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1082.3999999985099,
+      "cpu-ready": 5005,
+      "program-ready": 5197.5,
+      "attached": 5215.5999999940395,
+      "first-submit": 5215.5999999940395,
+      "first-visible": 5414,
+      "recognizable": 6436.0999999940395
+     },
+     "notes": {
+      "buildMs": 3922.7,
+      "programMs": 191.6,
+      "programReason": "compiled",
+      "attachedRadiusPx": 138.928
+     }
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate-run2": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 52,
+   "elapsed": 154,
+   "duration": 308
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 5046.10000000149,
+   "startupReason": "ready",
+   "startupWaitMs": 3956.3,
+   "initialScene": {
+    "subject": "initial-scene",
+    "episode": 2,
+    "milestones": {
+     "requested": 1089.8000000044703,
+     "resource-ready": 5046.10000000149
+    },
+    "notes": {
+     "essentials": "irregular:comet-67p",
+     "boundMs": 8000,
+     "reason": "ready",
+     "waitMs": 3956.3
+    },
+    "samples": []
+   },
+   "firstCompletedFrameMs": 5046.2,
+   "essentialReadyMs": 5046.10000000149,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": 5268.30000000447,
+   "inSession": {
+    "frames": 299,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 35.4,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": [
+    {
+     "subject": "irregular:comet67p",
+     "milestones": {
+      "requested": 1084.4000000059605,
+      "cpu-ready": 4807.5,
+      "program-ready": 5046.10000000149,
+      "attached": 5058.20000000298,
+      "first-submit": 5058.20000000298,
+      "first-visible": 5235.20000000298,
+      "recognizable": 6269.60000000149
+     },
+     "notes": {
+      "buildMs": 3723.2,
+      "programMs": 236.9,
+      "programReason": "compiled",
+      "attachedRadiusPx": 138.928
+     }
+    }
+   ]
+  },
+  "restoredRecipe": "comet-67p@3",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-ordinary-outbound-stage04a-r-r1-control": {
+  "readinessGate": false,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 0,
+   "elapsed": 180,
+   "duration": 360
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 1444.4000000059605,
+   "startupReason": "ready",
+   "startupWaitMs": 201.1,
+   "initialScene": null,
+   "firstCompletedFrameMs": 1444.5,
+   "essentialReadyMs": null,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": null,
+   "inSession": {
+    "frames": 408,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.8,
+    "maxIntervalMs": 35.2,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": []
+  },
+  "restoredRecipe": null,
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-ordinary-outbound-stage04a-r-r1-gate": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 0,
+   "elapsed": 180,
+   "duration": 360
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 1229.3999999985099,
+   "startupReason": "ready",
+   "startupWaitMs": 158.3,
+   "initialScene": null,
+   "firstCompletedFrameMs": 1230.1,
+   "essentialReadyMs": null,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": null,
+   "inSession": {
+    "frames": 414,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 34.1,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": []
+  },
+  "restoredRecipe": null,
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-sgra-outbound-stage04a-r-r2-control": {
+  "readinessGate": false,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 136,
+   "elapsed": 112,
+   "duration": 224
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 1233.3999999985099,
+   "startupReason": "ready",
+   "startupWaitMs": 153.3,
+   "initialScene": null,
+   "firstCompletedFrameMs": 1233.5,
+   "essentialReadyMs": 1083.7999999970198,
+   "lensingProgram": {
+    "requested": 978.6000000014901,
+    "program-ready": 1083.7999999970198
+   },
+   "firstCompleteVisibleEncounterMs": 1319.3999999985099,
+   "inSession": {
+    "frames": 416,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 35.4,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": []
+  },
+  "restoredRecipe": "sagittarius-a@2",
+  "inSessionArrivalInitialScene": null
+ },
+ "coldrestore-sgra-outbound-stage04a-r-r2-gate": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": {
+   "kind": "dwell",
+   "completedDemonstration": 136,
+   "elapsed": 112,
+   "duration": 224
+  },
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 1362.2999999970198,
+   "startupReason": "ready",
+   "startupWaitMs": 179.7,
+   "initialScene": {
+    "subject": "initial-scene",
+    "episode": 3,
+    "milestones": {
+     "requested": 1182.5999999940395,
+     "resource-ready": 1362.2999999970198
+    },
+    "notes": {
+     "essentials": "lensing-program",
+     "boundMs": 8000,
+     "reason": "ready",
+     "waitMs": 179.7
+    },
+    "samples": []
+   },
+   "firstCompletedFrameMs": 1362.5,
+   "essentialReadyMs": 1189.7999999970198,
+   "lensingProgram": {
+    "requested": 1055.1999999955297,
+    "program-ready": 1189.7999999970198
+   },
+   "firstCompleteVisibleEncounterMs": 1457.0999999940395,
+   "inSession": {
+    "frames": 412,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 34.3,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": []
+  },
+  "restoredRecipe": "sagittarius-a@2",
+  "inSessionArrivalInitialScene": null
+ },
+ "embedded-stage04a-r-control": {
+  "readinessGate": false,
+  "worker": null,
+  "panorama": null,
+  "refused": null,
+  "restoredFrom": null,
+  "errors": [],
+  "metrics": {
+   "initialLoadingMs": 2533.89999999851,
+   "startupReason": "ready",
+   "startupWaitMs": 1367.7,
+   "initialScene": null,
+   "firstCompletedFrameMs": 2534.9,
+   "essentialReadyMs": null,
+   "lensingProgram": null,
+   "firstCompleteVisibleEncounterMs": null,
+   "inSession": {
+    "frames": 130,
+    "p50IntervalMs": 33.3,
+    "p95IntervalMs": 33.4,
+    "maxIntervalMs": 33.5,
+    "over50ms": 0
+   },
+   "slowLinkCallsAfterFirstFrame": 0,
+   "slowLinkCallsTotal": 0,
+   "irregular": []
+  },
+  "restoredRecipe": null,
+  "inSessionArrivalInitialScene": null
+ },
+ "embedded-stage04a-r-gate": {
+  "readinessGate": true,
+  "worker": null,
+  "panorama": null,
+  "refused": true,
+  "restoredFrom": null,
+  "errors": [
+   "Error: The initial readiness candidate requires the isolated D-H timing host in screensaver mode\n    at http://reach-astronomy.example:65077/assets/index-CH0d4mLD.js:9046:2024126"
+  ],
+  "restoredRecipe": null,
+  "inSessionArrivalInitialScene": null
+ }
+}

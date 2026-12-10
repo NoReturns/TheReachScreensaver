@@ -1,0 +1,12 @@
+rollback-fixture: pass -> C:\Storage\Screensaver\development\remediation04-stage04a-r\numeric\closeout-rollback-fixture.json
+accepted:departure-toward-67p        pin comet-67p@1    turn -        gateA refuses  canWrite false writes 0 preserved true
+accepted:cruise-toward-67p           pin comet-67p@1    turn -        gateA refuses  canWrite false writes 0 preserved true
+accepted:dwell-at-67p                pin null           turn -        gateA restores canWrite true writes 0 preserved true
+accepted:departure-from-67p          pin null           turn -        gateA restores canWrite true writes 0 preserved true
+accepted:early-cruise-from-67p       pin null           turn -        gateA restores canWrite true writes 0 preserved true
+candidate-04a-r:departure-toward-67p pin comet-67p@3    turn -        gateA refuses  canWrite false writes 0 preserved true
+candidate-04a-r:cruise-toward-67p    pin comet-67p@3    turn -        gateA refuses  canWrite false writes 0 preserved true
+candidate-04a-r:dwell-at-67p         pin comet-67p@3    turn -        gateA refuses  canWrite false writes 0 preserved true
+candidate-04a-r:departure-from-67p   pin null           turn -36.91   gateA restores canWrite true writes 0 preserved true
+candidate-04a-r:early-cruise-from-67p pin null           turn -36.91   gateA restores canWrite true writes 0 preserved true
+exit 0

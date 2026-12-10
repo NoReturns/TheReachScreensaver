@@ -1,0 +1,27 @@
+== coldrestore 67p --readiness --build stage04a-r-closeout --tag closeout
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout before-reload dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout restored-1.2s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout restored-2.5s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout restored-4.1s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout restored-6.1s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout restored-9.1s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:31"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout restored-12.1s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:28"
+exit 0
+== coldrestore 67p --readiness --worker missing --build stage04a-r-closeout --tag closeout
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout before-reload dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout restored-2.2s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout restored-8.0s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout restored-8.3s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout restored-8.6s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout restored-9.1s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:33"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout restored-12.2s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:30"
+exit 0
+== coldrestore 67p --readiness --worker delay:12000 --build stage04a-r-closeout --tag closeout
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout before-reload dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout restored-1.0s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout restored-2.5s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout restored-4.0s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout restored-6.0s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout restored-9.0s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:34"
+coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout restored-12.0s dwell "OBSERVING: COMET 67P · DEPARTS IN 02:31"
+exit 0

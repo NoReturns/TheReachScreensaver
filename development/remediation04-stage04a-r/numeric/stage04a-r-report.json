@@ -1,0 +1,243 @@
+{
+ "bodySpinProfile": [
+  {
+   "dwell": 0.5,
+   "r3TotalDeg": 0.567875,
+   "r3PeakDegPerS": 2.2692284999999424,
+   "r2TotalDeg": 0,
+   "r2HeldRateDegPerS": 0
+  },
+  {
+   "dwell": 4,
+   "r3TotalDeg": 4.543,
+   "r3PeakDegPerS": 2.270932125000069,
+   "r2TotalDeg": 0,
+   "r2HeldRateDegPerS": 0
+  },
+  {
+   "dwell": 8,
+   "r3TotalDeg": 9.086,
+   "r3PeakDegPerS": 2.2709321250009573,
+   "r2TotalDeg": 0,
+   "r2HeldRateDegPerS": 0
+  },
+  {
+   "dwell": 14.56,
+   "r3TotalDeg": 16.53652,
+   "r3PeakDegPerS": 2.271187980769973,
+   "r2TotalDeg": 0,
+   "r2HeldRateDegPerS": 0
+  },
+  {
+   "dwell": 60,
+   "r3TotalDeg": 119.75348,
+   "r3PeakDegPerS": 2.271500000006199,
+   "r2TotalDeg": 0,
+   "r2HeldRateDegPerS": 0
+  },
+  {
+   "dwell": 308,
+   "r3TotalDeg": 683.0854800000001,
+   "r3PeakDegPerS": 2.2715000000630425,
+   "r2TotalDeg": 720,
+   "r2HeldRateDegPerS": 2.3942537909018355
+  },
+  {
+   "dwell": 1748,
+   "r3TotalDeg": 3954.0454800000007,
+   "r3PeakDegPerS": 2.271500000233573,
+   "r2TotalDeg": 3960,
+   "r2HeldRateDegPerS": 2.274920722459672
+  },
+  {
+   "dwell": 3548,
+   "r3TotalDeg": 8042.74548,
+   "r3PeakDegPerS": 2.271500000915694,
+   "r2TotalDeg": 7920,
+   "r2HeldRateDegPerS": 2.2368331864705486
+  }
+ ],
+ "pinning": {
+  "outbound": {
+   "openingDifference": {
+    "positionRel": 0.0003596045721625544,
+    "orientationDeg": 29.179279839220175
+   },
+   "rejected": [
+    "otherDestination",
+    "unknownRevision",
+    "stringRevision",
+    "extraField",
+    "notRecord",
+    "departureNamesSource",
+    "departureUnknown"
+   ],
+   "departurePin": {
+    "recipeId": "l-v13-boomerang",
+    "revision": 1
+   },
+   "futureVisitPin": {
+    "recipeId": "l-v16-sn1006",
+    "revision": 901
+   }
+  },
+  "inbound": {
+   "openingDifference": {
+    "positionRel": 0.0003922548306980636,
+    "orientationDeg": 32.5689413625355
+   },
+   "rejected": [
+    "otherDestination",
+    "unknownRevision",
+    "stringRevision",
+    "extraField",
+    "notRecord",
+    "departureNamesSource",
+    "departureUnknown"
+   ],
+   "departurePin": {
+    "recipeId": "l-v13-boomerang",
+    "revision": 1
+   },
+   "futureVisitPin": {
+    "recipeId": "l-v17-llpegasi",
+    "revision": 901
+   }
+  }
+ },
+ "comet67pR3": {
+  "outbound|60": {
+   "dwell": 8,
+   "totalTurnDeg": 9.086,
+   "heldBodyTurnDeg": 9.086000000000013,
+   "maxRateDegPerS": 2.2147138190610973,
+   "plateauSamples": 0,
+   "demoJoinDeg": 1.8254940829269937e-9,
+   "departureDriftDeg": 0.000005276456022812431,
+   "cruiseJoinDeg": 1.3214526654431705e-8,
+   "restores": [
+    2,
+    5,
+    8
+   ],
+   "release": {
+    "cruiseSeconds": 22.25000000000018,
+    "apparentRadiusRad": 0.00001986214728909944
+   },
+   "lastVisibleApparentRadiusRad": 0.000020122545513445036
+  },
+  "outbound|360": {
+   "dwell": 308,
+   "totalTurnDeg": 683.0854800000001,
+   "heldBodyTurnDeg": -36.914519999999925,
+   "maxRateDegPerS": 2.2715013191202957,
+   "plateauSamples": 1153,
+   "demoJoinDeg": 1.8254940829269937e-9,
+   "departureDriftDeg": 0.0000052764797701541036,
+   "cruiseJoinDeg": 1.3214511073410776e-8,
+   "restores": [
+    32,
+    155,
+    278
+   ],
+   "release": {
+    "cruiseSeconds": 22.25000000000018,
+    "apparentRadiusRad": 0.000019862185607858988
+   },
+   "lastVisibleApparentRadiusRad": 0.000020122584337015083
+  },
+  "outbound|1800": {
+   "dwell": 1748,
+   "totalTurnDeg": 3954.0454800000007,
+   "heldBodyTurnDeg": -5.95451999999932,
+   "maxRateDegPerS": 2.271501319151105,
+   "plateauSamples": 6913,
+   "demoJoinDeg": 1.8254940829269937e-9,
+   "departureDriftDeg": 0.00000527659372363357,
+   "cruiseJoinDeg": 1.3214826723626944e-8,
+   "restores": [
+    176,
+    875,
+    1574
+   ],
+   "release": {
+    "cruiseSeconds": 22.25000000000018,
+    "apparentRadiusRad": 0.000019862369544251327
+   },
+   "lastVisibleApparentRadiusRad": 0.0000201227706952367
+  },
+  "inbound|60": {
+   "dwell": 8,
+   "totalTurnDeg": 9.086,
+   "heldBodyTurnDeg": 9.086000000000013,
+   "maxRateDegPerS": 2.2147138190608793,
+   "plateauSamples": 0,
+   "demoJoinDeg": 1.8253943134663512e-9,
+   "departureDriftDeg": 0.000005276456412801804,
+   "cruiseJoinDeg": 1.3214510691801842e-8,
+   "restores": [
+    2,
+    5,
+    8
+   ],
+   "release": {
+    "cruiseSeconds": 21.800000000000175,
+    "apparentRadiusRad": 0.00001980512408523489
+   },
+   "lastVisibleApparentRadiusRad": 0.00002007044596775997
+  },
+  "inbound|360": {
+   "dwell": 308,
+   "totalTurnDeg": 683.0854800000001,
+   "heldBodyTurnDeg": -36.914519999999925,
+   "maxRateDegPerS": 2.27150131912036,
+   "plateauSamples": 1153,
+   "demoJoinDeg": 1.8253943134663512e-9,
+   "departureDriftDeg": 0.000005276480163252254,
+   "cruiseJoinDeg": 1.3214548119714125e-8,
+   "restores": [
+    32,
+    155,
+    278
+   ],
+   "release": {
+    "cruiseSeconds": 21.800000000000175,
+    "apparentRadiusRad": 0.000019805177378884873
+   },
+   "lastVisibleApparentRadiusRad": 0.000020070500289327214
+  },
+  "inbound|1800": {
+   "dwell": 1748,
+   "totalTurnDeg": 3954.0454800000007,
+   "heldBodyTurnDeg": -5.95451999999932,
+   "maxRateDegPerS": 2.2715013191512337,
+   "plateauSamples": 6913,
+   "demoJoinDeg": 1.8253943134663512e-9,
+   "departureDriftDeg": 0.000005276594031815277,
+   "cruiseJoinDeg": 1.3214848975614943e-8,
+   "restores": [
+    176,
+    875,
+    1574
+   ],
+   "release": {
+    "cruiseSeconds": 21.800000000000175,
+    "apparentRadiusRad": 0.000019805433942632988
+   },
+   "lastVisibleApparentRadiusRad": 0.000020070761795478396
+  }
+ },
+ "bodyTurnRejected": [
+  "zero",
+  "outOfRange",
+  "notNumber",
+  "nonFinite",
+  "cruiseOutOfRange",
+  "nonTurningSource"
+ ],
+ "closeoutThreshold": {
+  "beforeCruiseSeconds": 22.20000000000018,
+  "afterCruiseSeconds": 22.25000000000018
+ },
+ "closeoutPersistence": "pass"
+}

@@ -1,0 +1,209 @@
+{
+ "coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-closeout": {
+  "firstCompletedFrameMs": 5246.6,
+  "startupReason": "ready",
+  "startupWaitMs": 4027.5,
+  "essentialReadyMs": 5243.10000000149,
+  "firstCompleteVisibleEncounterMs": 5468.9000000059605,
+  "slowLinkCallsAfterFirstFrame": 0,
+  "initialScene": {
+   "subject": "initial-scene",
+   "episode": 2,
+   "milestones": {
+    "requested": 1215.7000000029802,
+    "resource-ready": 5243.20000000298
+   },
+   "notes": {
+    "essentials": "irregular:comet-67p",
+    "boundMs": 8000,
+    "reason": "ready",
+    "waitMs": 4027.5
+   },
+   "samples": []
+  },
+  "irregular": [
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 1209.9000000059605,
+     "cpu-ready": 5045.20000000298,
+     "program-ready": 5243.10000000149,
+     "attached": 5258.5,
+     "first-submit": 5258.5,
+     "first-visible": 5435.9000000059605,
+     "recognizable": 6470.4000000059605
+    },
+    "notes": {
+     "buildMs": 3835.4,
+     "programMs": 196.9,
+     "programReason": "compiled",
+     "attachedRadiusPx": 138.928
+    }
+   }
+  ],
+  "observation": [
+   {
+    "subject": "observation:comet-67p@3",
+    "milestones": {
+     "eligible": 5247.20000000298,
+     "resource-requested": 5247.20000000298,
+     "resource-ready": 5247.20000000298,
+     "framed": 5247.20000000298,
+     "midpoint": 5247.20000000298,
+     "resource-attached": 5337.60000000149,
+     "visible": 5468.9000000059605
+    }
+   }
+  ]
+ },
+ "coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-missing-closeout": {
+  "firstCompletedFrameMs": 7679.8,
+  "startupReason": "ready",
+  "startupWaitMs": 5505,
+  "essentialReadyMs": 7679.5,
+  "firstCompleteVisibleEncounterMs": 7873.79999999702,
+  "slowLinkCallsAfterFirstFrame": 0,
+  "initialScene": {
+   "subject": "initial-scene",
+   "episode": 2,
+   "milestones": {
+    "requested": 2174.5999999940395,
+    "resource-ready": 7679.5999999940395
+   },
+   "notes": {
+    "essentials": "irregular:comet-67p",
+    "boundMs": 8000,
+    "reason": "ready",
+    "waitMs": 5505
+   },
+   "samples": []
+  },
+  "irregular": [
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 2163.0999999940395,
+     "cpu-ready": 7676.29999999702,
+     "program-ready": 7679.5,
+     "attached": 7694.19999999553,
+     "first-submit": 7694.19999999553,
+     "first-visible": 7870.69999999553,
+     "recognizable": 8900.89999999851
+    },
+    "notes": {
+     "buildMs": 5513.6,
+     "programReason": "finish",
+     "attachedRadiusPx": 138.928
+    }
+   }
+  ],
+  "observation": [
+   {
+    "subject": "observation:comet-67p@3",
+    "milestones": {
+     "eligible": 7680.29999999702,
+     "resource-requested": 7680.29999999702,
+     "resource-ready": 7680.29999999702,
+     "framed": 7680.29999999702,
+     "midpoint": 7680.29999999702,
+     "resource-attached": 7800.89999999851,
+     "visible": 7873.79999999702
+    }
+   }
+  ]
+ },
+ "coldrestore-67p-outbound-stage04a-r-closeout-r3-gate-delay-12000-closeout": {
+  "firstCompletedFrameMs": 9013.3,
+  "startupReason": "timeout",
+  "startupWaitMs": 8002,
+  "essentialReadyMs": null,
+  "firstCompleteVisibleEncounterMs": null,
+  "slowLinkCallsAfterFirstFrame": 0,
+  "initialScene": {
+   "subject": "initial-scene",
+   "episode": 2,
+   "milestones": {
+    "requested": 1005.9000000059605
+   },
+   "notes": {
+    "essentials": "irregular:comet-67p",
+    "boundMs": 8000,
+    "reason": "timeout",
+    "waitMs": 8002.1
+   },
+   "samples": []
+  },
+  "irregular": [
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 1001.7000000029802
+    },
+    "notes": {}
+   }
+  ],
+  "observation": [
+   {
+    "subject": "observation:comet-67p@3",
+    "milestones": {
+     "eligible": 9013.90000000596,
+     "resource-requested": 9013.90000000596,
+     "framed": 9013.90000000596,
+     "midpoint": 9013.90000000596
+    }
+   }
+  ]
+ },
+ "coldrestore-67p-outbound-stage04a-r-r3-gate-missing": {
+  "firstCompletedFrameMs": 4508.8,
+  "startupReason": "ready",
+  "startupWaitMs": 3467.2,
+  "essentialReadyMs": null,
+  "firstCompleteVisibleEncounterMs": null,
+  "slowLinkCallsAfterFirstFrame": 0,
+  "initialScene": {
+   "subject": "initial-scene",
+   "episode": 2,
+   "milestones": {
+    "requested": 1041.3999999985099,
+    "resource-ready": 4508.60000000149
+   },
+   "notes": {
+    "essentials": "irregular:comet-67p",
+    "boundMs": 8000,
+    "reason": "ready",
+    "waitMs": 3467.2
+   },
+   "samples": []
+  },
+  "irregular": [
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 1036.3999999985099,
+     "cpu-ready": 4507,
+     "attached": 4519.29999999702,
+     "first-submit": 4519.29999999702,
+     "first-visible": 4686.70000000298,
+     "recognizable": 5736.79999999702
+    },
+    "notes": {
+     "buildMs": 3470.6,
+     "programReason": "finish",
+     "attachedRadiusPx": 138.928
+    }
+   }
+  ],
+  "observation": [
+   {
+    "subject": "observation:comet-67p@3",
+    "milestones": {
+     "eligible": 4509.20000000298,
+     "resource-requested": 4509.20000000298,
+     "framed": 4509.20000000298,
+     "midpoint": 4509.20000000298
+    }
+   }
+  ]
+ }
+}

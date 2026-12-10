@@ -1,0 +1,183 @@
+{
+ "gateA": "ed3f4b19f34244decc21ea9ae0a240388ffe0af8",
+ "gateASources": 87,
+ "routeId": "development:v17-timing",
+ "results": {
+  "accepted:departure-toward-67p": {
+   "phase": "departure",
+   "schema": 2,
+   "pin": "comet-67p@1",
+   "bodyTurn": null,
+   "gateA": {
+    "restored": false,
+    "canWrite": false,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "79b1c5cc44c93ad75c695b85068a77988729f7372d0d2100d8df6dc5064f380b"
+  },
+  "accepted:cruise-toward-67p": {
+   "phase": "cruise",
+   "schema": 2,
+   "pin": "comet-67p@1",
+   "bodyTurn": null,
+   "gateA": {
+    "restored": false,
+    "canWrite": false,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "0a20cec410a87c8a25dfab85f04a828224e2e064987cce9c03b567a226ee579d"
+  },
+  "accepted:dwell-at-67p": {
+   "phase": "dwell",
+   "schema": 2,
+   "pin": null,
+   "bodyTurn": null,
+   "gateA": {
+    "restored": true,
+    "canWrite": true,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "8b6537f093227d4e08dec93ca89672b4927395964f302f8209ba636fcadf1f2a"
+  },
+  "accepted:departure-from-67p": {
+   "phase": "departure",
+   "schema": 2,
+   "pin": null,
+   "bodyTurn": null,
+   "gateA": {
+    "restored": true,
+    "canWrite": true,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "4ab15aa4a6a54e8f78903103246b90fe209f58617b4e6823dc03ade419fff4ab"
+  },
+  "accepted:early-cruise-from-67p": {
+   "phase": "cruise",
+   "schema": 2,
+   "pin": null,
+   "bodyTurn": null,
+   "gateA": {
+    "restored": true,
+    "canWrite": true,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "40acfefdb1461d276e97c82732baacfbbdc6cc665a38c8137aae93b0dda06344"
+  },
+  "candidate-04a-r:departure-toward-67p": {
+   "phase": "departure",
+   "schema": 2,
+   "pin": "comet-67p@3",
+   "bodyTurn": null,
+   "gateA": {
+    "restored": false,
+    "canWrite": false,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "698362ced09ad60d806ec0f752a1cb8dc5ac018f8dab60fecc51629d4eedbec3"
+  },
+  "candidate-04a-r:cruise-toward-67p": {
+   "phase": "cruise",
+   "schema": 2,
+   "pin": "comet-67p@3",
+   "bodyTurn": null,
+   "gateA": {
+    "restored": false,
+    "canWrite": false,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "27b61780598b580ed0db6963a78fc2f0e5ba54a12d20882d161b33034dac76a2"
+  },
+  "candidate-04a-r:dwell-at-67p": {
+   "phase": "dwell",
+   "schema": 2,
+   "pin": "comet-67p@3",
+   "bodyTurn": null,
+   "gateA": {
+    "restored": false,
+    "canWrite": false,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "3b54e42740e8e76776cca8b1480b04bd6af5abe94bc5df5c519351b24807543c"
+  },
+  "candidate-04a-r:departure-from-67p": {
+   "phase": "departure",
+   "schema": 2,
+   "pin": null,
+   "bodyTurn": -36.914519999999925,
+   "gateA": {
+    "restored": true,
+    "canWrite": true,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "413a339d3969c42910c98ec3c3f9a15513301f50c690d20ea6639b4261d57b83"
+  },
+  "candidate-04a-r:early-cruise-from-67p": {
+   "phase": "cruise",
+   "schema": 2,
+   "pin": null,
+   "bodyTurn": -36.914519999999925,
+   "gateA": {
+    "restored": true,
+    "canWrite": true,
+    "writes": 0,
+    "bytesPreserved": true
+   },
+   "current": {
+    "restored": true,
+    "canWrite": true
+   },
+   "sha256": "9aaf21b80b54e763a142f4a7c665f88279539923808365c1c92b62467ed8fdb9"
+  }
+ },
+ "emptyStore": {
+  "canWrite": true
+ },
+ "malformed": {
+  "canWrite": false
+ }
+}

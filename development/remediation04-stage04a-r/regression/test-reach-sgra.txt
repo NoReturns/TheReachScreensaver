@@ -1,0 +1,2 @@
+PASS Sagittarius preview route, 20.0 r_s clearance, continuous 136s camera loop
+exit 0

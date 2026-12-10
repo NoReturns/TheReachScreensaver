@@ -1,0 +1,17 @@
+{
+ "current": "working tree (ed3f4b1 + Stage 04A-R)",
+ "baseline": "3b946ea",
+ "records": 278,
+ "baselineRecords": 278,
+ "behaviourIdentical": 278,
+ "fullHashIdentical": 1,
+ "behaviourDifferences": [],
+ "errorsCurrent": 1,
+ "errorsIdentical": true,
+ "transitRecipesCurrent": {
+  "cruise:1,departure:null": 75,
+  "cruise:1,departure:1": 202,
+  "undefined": 1
+ },
+ "note": "behaviourSha256 drops the recipe field of departure and cruise samples (the new incoming pin); sha256 includes it."
+}

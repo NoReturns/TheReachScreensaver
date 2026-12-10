@@ -528,11 +528,36 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        into dependency-based review batches); 04C 110 spatial in seven groups;
        04D consolidation and endpoint approval reconciliation.
      - The 31-file protected-state gap was closed by one recheck: 0 unreadable.
-   - Stage 04A-R (foundation extension, authorized): the 67P `bodyTurn`
-     persistence and `comet-67p@3`; incoming recipe pinning, which replaces the
-     progress-0 invariant as the long-term rule; an isolated initial-scene
-     readiness candidate.
-   - Stage 04B (not begun): the 26 complex and specialized recipes.
+   - **Stage 04A-R - foundation extension** (isolated development, December 10,
+     2026; Gate B accepted by Aster at the isolated-development architectural
+     level and committed locally after the closeout; no endpoint approval or
+     default promotion):
+     [Stage 04A-R report](REACH-V17-REMEDIATION-04-STAGE-04A-R.md) /
+     [review package](remediation04-stage04a-r/README.md).
+     - Incoming recipe pinning: `timing.recipe` is also written on departure (for
+       the next stop) and cruise, from the moment the leg is established. This
+       replaces the progress-0 invariant, which is **retired**. Legacy unpinned
+       legs keep the historical channel selection. Older builds refuse pinned
+       checkpoints without overwriting them (fail closed; closeout fixture).
+       Historical executable revision protection remains mandatory.
+     - Optional `bodyTurn` (departure phase and early cruise flight record) and
+       the new candidate `comet-67p@3` (constant 2.2715°/s, eased in and out, no
+       whole-turn rounding) on channel `candidate-04a-r`. It is the **preferred**
+       67P development candidate, not production approved. `comet-67p@2` is
+       unchanged. `alpha-binary@3` remains pending owner visual review.
+     - Isolated initial-scene readiness candidate (`reachInitialReadiness=1`,
+       D-H timing host only, primary display, 8 s bound). It is intended for
+       production subject to Stage 06 native acceptance. The closeout corrected
+       it to report readiness rather than settlement.
+     - Real-director golden behaviour: 278/278 identical to `3b946ea`.
+     - Still tracked: physical follower readiness; the Sagittarius A* departure
+       cold-restore limitation; the missing `test-reach-lens-pilot` fixtures
+       (an outstanding certification obligation); native rollback and recovery
+       confirmation (Stage 06).
+   - Stage 04B (not begun): the 26 complex and specialized recipes, proposed in
+     five batches (04B-1 to 04B-5, Stage 04A-R report section 14.7). The first
+     proposed batch, 04B-1, has six V17 layer recipes. It awaits owner and Aster
+     authorization; 04B-2 also needs an epoch-presentation policy ruling (M08).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
