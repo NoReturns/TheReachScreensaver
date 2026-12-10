@@ -1,0 +1,784 @@
+{
+ "belt": {
+  "belt-1x-baseline": {
+   "frames": 201,
+   "changedFrames": 3,
+   "staticFrames": 197,
+   "longestHoldFrames": 64,
+   "maxMeanDiff": 0.0005,
+   "avgMeanDiff": 1e-05,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    0.009,
+    0.01
+   ],
+   "harnessMsMedian": 3.5
+  },
+  "belt-1x-candidate": {
+   "frames": 201,
+   "changedFrames": 20,
+   "staticFrames": 180,
+   "longestHoldFrames": 34,
+   "maxMeanDiff": 0.0002,
+   "avgMeanDiff": 1e-05,
+   "p95MeanDiff": 0.0,
+   "lumaRange": [
+    0.009,
+    0.009
+   ],
+   "harnessMsMedian": 3.5
+  },
+  "belt-epoch-baseline": {
+   "frames": 61,
+   "changedFrames": 0,
+   "staticFrames": 60,
+   "longestHoldFrames": 60,
+   "maxMeanDiff": 0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    0.012,
+    0.012
+   ],
+   "harnessMsMedian": 3.9
+  },
+  "belt-epoch-candidate": {
+   "frames": 61,
+   "changedFrames": 0,
+   "staticFrames": 60,
+   "longestHoldFrames": 60,
+   "maxMeanDiff": 0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    0.012,
+    0.012
+   ],
+   "harnessMsMedian": 3.9
+  }
+ },
+ "blackhole": {
+  "bh-500h-baseline": {
+   "frames": 31,
+   "changedFrames": 21,
+   "staticFrames": 9,
+   "longestHoldFrames": 3,
+   "maxMeanDiff": 0.85,
+   "avgMeanDiff": 0.05431,
+   "p95MeanDiff": 0.0018,
+   "lumaRange": [
+    10.313,
+    10.371
+   ],
+   "harnessMsMedian": 98.2
+  },
+  "bh-500h-candidate": {
+   "frames": 31,
+   "changedFrames": 30,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0006,
+   "avgMeanDiff": 0.00053,
+   "p95MeanDiff": 0.0006,
+   "lumaRange": [
+    10.313,
+    10.313
+   ],
+   "harnessMsMedian": 125.6
+  },
+  "bh-50h-baseline": {
+   "frames": 31,
+   "changedFrames": 18,
+   "staticFrames": 12,
+   "longestHoldFrames": 1,
+   "maxMeanDiff": 0.7546,
+   "avgMeanDiff": 0.02564,
+   "p95MeanDiff": 0.0009,
+   "lumaRange": [
+    10.36,
+    10.383
+   ],
+   "harnessMsMedian": 92.5
+  },
+  "bh-50h-candidate": {
+   "frames": 31,
+   "changedFrames": 18,
+   "staticFrames": 12,
+   "longestHoldFrames": 1,
+   "maxMeanDiff": 0.001,
+   "avgMeanDiff": 0.00052,
+   "p95MeanDiff": 0.0009,
+   "lumaRange": [
+    10.364,
+    10.365
+   ],
+   "harnessMsMedian": 126
+  },
+  "bh-window-baseline": {
+   "frames": 6,
+   "changedFrames": 5,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.8666,
+   "avgMeanDiff": 0.85699,
+   "p95MeanDiff": 0.8658,
+   "lumaRange": [
+    10.327,
+    10.407
+   ],
+   "harnessMsMedian": 86.6
+  },
+  "bh-window-candidate": {
+   "frames": 6,
+   "changedFrames": 5,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.8665,
+   "avgMeanDiff": 0.84476,
+   "p95MeanDiff": 0.8651,
+   "lumaRange": [
+    10.327,
+    10.397
+   ],
+   "harnessMsMedian": 134.6
+  }
+ },
+ "crab": {
+  "crab-30fps-baseline": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.4452,
+   "avgMeanDiff": 0.31174,
+   "p95MeanDiff": 0.3894,
+   "lumaRange": [
+    8.401,
+    9.266
+   ],
+   "harnessMsMedian": 25.8
+  },
+  "crab-30fps-candidate": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0008,
+   "avgMeanDiff": 0.00048,
+   "p95MeanDiff": 0.0006,
+   "lumaRange": [
+    14.636,
+    14.636
+   ],
+   "harnessMsMedian": 36.8
+  },
+  "crab-29.9fps-baseline": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.3423,
+   "avgMeanDiff": 0.22089,
+   "p95MeanDiff": 0.3,
+   "lumaRange": [
+    7.805,
+    9.252
+   ],
+   "harnessMsMedian": 25.5
+  },
+  "crab-29.9fps-candidate": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0008,
+   "avgMeanDiff": 0.00049,
+   "p95MeanDiff": 0.0006,
+   "lumaRange": [
+    14.636,
+    14.636
+   ],
+   "harnessMsMedian": 37.5
+  },
+  "crab-60fps-baseline": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 12.2818,
+   "avgMeanDiff": 11.79429,
+   "p95MeanDiff": 12.221,
+   "lumaRange": [
+    8.507,
+    9.609
+   ],
+   "harnessMsMedian": 25.5
+  },
+  "crab-60fps-candidate": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0006,
+   "avgMeanDiff": 0.00024,
+   "p95MeanDiff": 0.0003,
+   "lumaRange": [
+    14.636,
+    14.636
+   ],
+   "harnessMsMedian": 36.8
+  },
+  "crab-144hz-slots-baseline": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 10.8883,
+   "avgMeanDiff": 5.47345,
+   "p95MeanDiff": 10.6429,
+   "lumaRange": [
+    6.558,
+    9.262
+   ],
+   "harnessMsMedian": 25.5
+  },
+  "crab-144hz-slots-candidate": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0009,
+   "avgMeanDiff": 0.00048,
+   "p95MeanDiff": 0.0007,
+   "lumaRange": [
+    14.636,
+    14.636
+   ],
+   "harnessMsMedian": 36.4
+  },
+  "crab-jitter-1ms-baseline": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 11.2848,
+   "avgMeanDiff": 5.00866,
+   "p95MeanDiff": 10.1957,
+   "lumaRange": [
+    8.186,
+    9.28
+   ],
+   "harnessMsMedian": 25.6
+  },
+  "crab-jitter-1ms-candidate": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0008,
+   "avgMeanDiff": 0.00048,
+   "p95MeanDiff": 0.0006,
+   "lumaRange": [
+    14.636,
+    14.636
+   ],
+   "harnessMsMedian": 36.9
+  },
+  "crab-30fps-los20-baseline": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.4928,
+   "avgMeanDiff": 0.37042,
+   "p95MeanDiff": 0.4543,
+   "lumaRange": [
+    7.54,
+    8.628
+   ],
+   "harnessMsMedian": 25.8
+  },
+  "crab-30fps-los20-candidate": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0006,
+   "avgMeanDiff": 0.00052,
+   "p95MeanDiff": 0.0006,
+   "lumaRange": [
+    14.716,
+    14.719
+   ],
+   "harnessMsMedian": 36.3
+  },
+  "crab-slowed60-comparison": {
+   "frames": 75,
+   "changedFrames": 74,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 4.4123,
+   "avgMeanDiff": 2.07244,
+   "p95MeanDiff": 4.1575,
+   "lumaRange": [
+    4.013,
+    10.394
+   ],
+   "harnessMsMedian": 25.7
+  }
+ },
+ "m03-1x": {
+  "sun-1x-baseline": {
+   "frames": 121,
+   "changedFrames": 2,
+   "staticFrames": 118,
+   "longestHoldFrames": 55,
+   "maxMeanDiff": 0.0371,
+   "avgMeanDiff": 0.00051,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    98.821,
+    98.822
+   ],
+   "harnessMsMedian": 11.3
+  },
+  "sun-1x-candidate": {
+   "frames": 121,
+   "changedFrames": 120,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0007,
+   "avgMeanDiff": 0.00059,
+   "p95MeanDiff": 0.0007,
+   "lumaRange": [
+    99.179,
+    99.18
+   ],
+   "harnessMsMedian": 14.5
+  },
+  "sun-step-baseline": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0371,
+   "avgMeanDiff": 0.03715,
+   "p95MeanDiff": 0.0371,
+   "lumaRange": [
+    98.822,
+    98.822
+   ],
+   "harnessMsMedian": 16.2
+  },
+  "sun-step-candidate": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0,
+   "avgMeanDiff": 5e-05,
+   "p95MeanDiff": 0.0,
+   "lumaRange": [
+    99.18,
+    99.18
+   ],
+   "harnessMsMedian": 14.5
+  },
+  "neptune-1x-baseline": {
+   "frames": 121,
+   "changedFrames": 1,
+   "staticFrames": 119,
+   "longestHoldFrames": 98,
+   "maxMeanDiff": 0.0121,
+   "avgMeanDiff": 0.0001,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    71.969,
+    71.969
+   ],
+   "harnessMsMedian": 19.2
+  },
+  "neptune-1x-candidate": {
+   "frames": 121,
+   "changedFrames": 120,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0002,
+   "avgMeanDiff": 0.00014,
+   "p95MeanDiff": 0.0002,
+   "lumaRange": [
+    72.166,
+    72.167
+   ],
+   "harnessMsMedian": 19.9
+  },
+  "neptune-step-baseline": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0121,
+   "avgMeanDiff": 0.0121,
+   "p95MeanDiff": 0.0121,
+   "lumaRange": [
+    71.969,
+    71.969
+   ],
+   "harnessMsMedian": 18.5
+  },
+  "neptune-step-candidate": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0,
+   "avgMeanDiff": 2e-05,
+   "p95MeanDiff": 0.0,
+   "lumaRange": [
+    72.166,
+    72.166
+   ],
+   "harnessMsMedian": 19.6
+  },
+  "earth-1x-baseline": {
+   "frames": 121,
+   "changedFrames": 2,
+   "staticFrames": 118,
+   "longestHoldFrames": 55,
+   "maxMeanDiff": 0.0183,
+   "avgMeanDiff": 0.00018,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    66.614,
+    66.616
+   ],
+   "harnessMsMedian": 34.3
+  },
+  "earth-1x-candidate": {
+   "frames": 121,
+   "changedFrames": 120,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0004,
+   "avgMeanDiff": 0.00024,
+   "p95MeanDiff": 0.0003,
+   "lumaRange": [
+    64.342,
+    64.342
+   ],
+   "harnessMsMedian": 34.9
+  },
+  "earth-step-baseline": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0183,
+   "avgMeanDiff": 0.01825,
+   "p95MeanDiff": 0.0183,
+   "lumaRange": [
+    66.614,
+    66.615
+   ],
+   "harnessMsMedian": 36.6
+  },
+  "earth-step-candidate": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0.0,
+   "lumaRange": [
+    64.342,
+    64.342
+   ],
+   "harnessMsMedian": 33.5
+  },
+  "io-1x-baseline": {
+   "frames": 121,
+   "changedFrames": 0,
+   "staticFrames": 120,
+   "longestHoldFrames": 120,
+   "maxMeanDiff": 0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    20.832,
+    20.832
+   ],
+   "harnessMsMedian": 24.2
+  },
+  "io-1x-candidate": {
+   "frames": 121,
+   "changedFrames": 0,
+   "staticFrames": 120,
+   "longestHoldFrames": 120,
+   "maxMeanDiff": 0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    20.832,
+    20.832
+   ],
+   "harnessMsMedian": 24.2
+  },
+  "io-step-baseline": {
+   "frames": 2,
+   "changedFrames": 0,
+   "staticFrames": 1,
+   "longestHoldFrames": 1,
+   "maxMeanDiff": 0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    20.832,
+    20.832
+   ],
+   "harnessMsMedian": 25.3
+  },
+  "io-step-candidate": {
+   "frames": 2,
+   "changedFrames": 0,
+   "staticFrames": 1,
+   "longestHoldFrames": 1,
+   "maxMeanDiff": 0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    20.832,
+    20.832
+   ],
+   "harnessMsMedian": 25.2
+  },
+  "vela-1x-baseline": {
+   "frames": 121,
+   "changedFrames": 2,
+   "staticFrames": 118,
+   "longestHoldFrames": 55,
+   "maxMeanDiff": 0.0832,
+   "avgMeanDiff": 0.00137,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    2.036,
+    2.038
+   ],
+   "harnessMsMedian": 21.5
+  },
+  "vela-1x-candidate": {
+   "frames": 121,
+   "changedFrames": 120,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0017,
+   "avgMeanDiff": 0.00142,
+   "p95MeanDiff": 0.0015,
+   "lumaRange": [
+    2.032,
+    2.036
+   ],
+   "harnessMsMedian": 21
+  },
+  "vela-step-baseline": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0813,
+   "avgMeanDiff": 0.0813,
+   "p95MeanDiff": 0.0813,
+   "lumaRange": [
+    2.036,
+    2.036
+   ],
+   "harnessMsMedian": 22.2
+  },
+  "vela-step-candidate": {
+   "frames": 2,
+   "changedFrames": 1,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0001,
+   "avgMeanDiff": 0.0001,
+   "p95MeanDiff": 0.0001,
+   "lumaRange": [
+    2.032,
+    2.032
+   ],
+   "harnessMsMedian": 20.8
+  }
+ },
+ "m03-epochs": {
+  "sun-1950-baseline": {
+   "frames": 61,
+   "changedFrames": 1,
+   "staticFrames": 59,
+   "longestHoldFrames": 31,
+   "maxMeanDiff": 0.0729,
+   "avgMeanDiff": 0.00121,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    98.675,
+    98.677
+   ],
+   "harnessMsMedian": 11.7
+  },
+  "sun-1950-candidate": {
+   "frames": 61,
+   "changedFrames": 60,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0013,
+   "avgMeanDiff": 0.00118,
+   "p95MeanDiff": 0.0013,
+   "lumaRange": [
+    99.127,
+    99.127
+   ],
+   "harnessMsMedian": 13.7
+  },
+  "sun-2100-baseline": {
+   "frames": 61,
+   "changedFrames": 1,
+   "staticFrames": 59,
+   "longestHoldFrames": 56,
+   "maxMeanDiff": 0.1458,
+   "avgMeanDiff": 0.00243,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    99.133,
+    99.133
+   ],
+   "harnessMsMedian": 12.2
+  },
+  "sun-2100-candidate": {
+   "frames": 61,
+   "changedFrames": 60,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0013,
+   "avgMeanDiff": 0.00118,
+   "p95MeanDiff": 0.0013,
+   "lumaRange": [
+    98.869,
+    98.871
+   ],
+   "harnessMsMedian": 13.2
+  },
+  "sun-2500-baseline": {
+   "frames": 61,
+   "changedFrames": 0,
+   "staticFrames": 60,
+   "longestHoldFrames": 60,
+   "maxMeanDiff": 0,
+   "avgMeanDiff": 0.0,
+   "p95MeanDiff": 0,
+   "lumaRange": [
+    98.959,
+    98.959
+   ],
+   "harnessMsMedian": 11.2
+  },
+  "sun-2500-candidate": {
+   "frames": 61,
+   "changedFrames": 60,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0013,
+   "avgMeanDiff": 0.00119,
+   "p95MeanDiff": 0.0013,
+   "lumaRange": [
+    99.139,
+    99.14
+   ],
+   "harnessMsMedian": 14.4
+  }
+ },
+ "m03-rate": {
+  "sun-900x-baseline": {
+   "frames": 91,
+   "changedFrames": 48,
+   "staticFrames": 42,
+   "longestHoldFrames": 1,
+   "maxMeanDiff": 0.0519,
+   "avgMeanDiff": 0.01864,
+   "p95MeanDiff": 0.0373,
+   "lumaRange": [
+    98.818,
+    98.823
+   ],
+   "harnessMsMedian": 11.2
+  },
+  "sun-900x-candidate": {
+   "frames": 91,
+   "changedFrames": 90,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0184,
+   "avgMeanDiff": 0.01758,
+   "p95MeanDiff": 0.0179,
+   "lumaRange": [
+    99.154,
+    99.18
+   ],
+   "harnessMsMedian": 14.3
+  },
+  "neptune-900x-baseline": {
+   "frames": 91,
+   "changedFrames": 31,
+   "staticFrames": 59,
+   "longestHoldFrames": 3,
+   "maxMeanDiff": 0.0123,
+   "avgMeanDiff": 0.00414,
+   "p95MeanDiff": 0.0121,
+   "lumaRange": [
+    71.961,
+    71.964
+   ],
+   "harnessMsMedian": 19.1
+  },
+  "neptune-900x-candidate": {
+   "frames": 91,
+   "changedFrames": 90,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0043,
+   "avgMeanDiff": 0.00409,
+   "p95MeanDiff": 0.0043,
+   "lumaRange": [
+    72.161,
+    72.169
+   ],
+   "harnessMsMedian": 19.9
+  },
+  "earth-900x-baseline": {
+   "frames": 91,
+   "changedFrames": 48,
+   "staticFrames": 42,
+   "longestHoldFrames": 1,
+   "maxMeanDiff": 0.0189,
+   "avgMeanDiff": 0.00674,
+   "p95MeanDiff": 0.0181,
+   "lumaRange": [
+    66.618,
+    66.644
+   ],
+   "harnessMsMedian": 33.6
+  },
+  "earth-900x-candidate": {
+   "frames": 91,
+   "changedFrames": 90,
+   "staticFrames": 0,
+   "longestHoldFrames": 0,
+   "maxMeanDiff": 0.0057,
+   "avgMeanDiff": 0.00538,
+   "p95MeanDiff": 0.0056,
+   "lumaRange": [
+    64.345,
+    64.349
+   ],
+   "harnessMsMedian": 34.1
+  }
+ }
+}

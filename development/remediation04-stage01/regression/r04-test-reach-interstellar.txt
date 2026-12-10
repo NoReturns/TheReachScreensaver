@@ -1,0 +1,6 @@
+[reach-arrival-event] {"name":"first-corona-visible","atMs":129}
+[reach-arrival-event] {"name":"phase:NEXT","atMs":130}
+PASS real Proxima catalogue, Solar departure, frame switch, arrival, resume, distance, invalid recovery
+PASS isolated short preview, handoff state, generated-body points, and terminal observation
+PASS eight nearby catalogue stars, preview routes, clearance, handoff, observation and save isolation
+PASS Alpha Centauri barycentric orbit, two-star framing, A/B close-ups and terminal preview isolation

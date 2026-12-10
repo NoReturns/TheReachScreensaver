@@ -1,0 +1,385 @@
+{
+ "generated": "2026-12-10T10:42:07.719Z",
+ "constants": {
+  "AMBIENT_PERIOD": 8,
+  "AMBIENT_WINDOW": 2,
+  "AMBIENT_RATE": {
+   "star": 0.05,
+   "clouds": 0.01,
+   "corona": 0.01,
+   "gas": 0.02,
+   "disk": 0.02
+  },
+  "CYCLE_RATE": {
+   "lava": 0.7,
+   "beam": 30,
+   "storm": 0.004
+  },
+  "DISK_PERIOD_H": 500,
+  "DISK_WINDOW_H": 100,
+  "BELT_EPOCH_S": 1048576
+ },
+ "epochTable": [
+  {
+   "epoch": "1950-06-01",
+   "secondsSinceJ2000": -1564833600,
+   "hoursSinceJ2000": -434676,
+   "baselineBodyHourSpacingS": 112.5,
+   "baselineBeltSpacingS": 128,
+   "doubleSecondsSpacingS": 3.4746285848541447e-7,
+   "jdDoubleSpacingS": 0.000046684579402267445
+  },
+  {
+   "epoch": "2000-01-02",
+   "secondsSinceJ2000": 43200,
+   "hoursSinceJ2000": 12,
+   "baselineBodyHourSpacingS": 0.0034332275390625,
+   "baselineBeltSpacingS": 0.00390625,
+   "doubleSecondsSpacingS": 9.592326932761353e-12,
+   "jdDoubleSpacingS": 0.00004703205185307979
+  },
+  {
+   "epoch": "audit 2026-12-07",
+   "secondsSinceJ2000": 849873600,
+   "hoursSinceJ2000": 236076,
+   "baselineBodyHourSpacingS": 56.25,
+   "baselineBeltSpacingS": 64,
+   "doubleSecondsSpacingS": 1.887098477482141e-7,
+   "jdDoubleSpacingS": 0.000047220752108501074
+  },
+  {
+   "epoch": "2026-12-10",
+   "secondsSinceJ2000": 850132800,
+   "hoursSinceJ2000": 236148,
+   "baselineBodyHourSpacingS": 56.25,
+   "baselineBeltSpacingS": 64,
+   "doubleSecondsSpacingS": 1.8876740170981066e-7,
+   "jdDoubleSpacingS": 0.00004722080966246267
+  },
+  {
+   "epoch": "2100-06-01",
+   "secondsSinceJ2000": 3168763200,
+   "hoursSinceJ2000": 880212,
+   "baselineBodyHourSpacingS": 225,
+   "baselineBeltSpacingS": 256,
+   "doubleSecondsSpacingS": 7.03606772844978e-7,
+   "jdDoubleSpacingS": 0.00004773564903359784
+  },
+  {
+   "epoch": "2500-06-01",
+   "secondsSinceJ2000": 15791544000,
+   "hoursSinceJ2000": 4386540,
+   "baselineBodyHourSpacingS": 1800,
+   "baselineBeltSpacingS": 1024,
+   "doubleSecondsSpacingS": 0.0000035064271486362486,
+   "jdDoubleSpacingS": 0.00005053846940938911
+  },
+  {
+   "epoch": "3000-06-01",
+   "secondsSinceJ2000": 31569998400,
+   "hoursSinceJ2000": 8769444,
+   "baselineBodyHourSpacingS": 3600,
+   "baselineBeltSpacingS": 2048,
+   "doubleSecondsSpacingS": 0.0000070099478222118705,
+   "jdDoubleSpacingS": 0.00005404199008296473
+  }
+ ],
+ "candidateResolutionSeconds": {
+  "star noise (tau < 8)": 0.034332275390625,
+  "clouds noise": 0.171661376953125,
+  "corona noise": 0.171661376953125,
+  "gas noise": 0.0858306884765625,
+  "disk clock (h < 500)": 0.10986328125,
+  "beam streak phase": 0.000057220458984375,
+  "lava phase": 0.002452305385044643,
+  "storm phase": 0.4291534423828125,
+  "belt relative clock (< 2^20 s)": 0.0625
+ },
+ "holds1x120s": {
+  "body hours (baseline uTime)": {
+   "baseline": {
+    "distinct": 3,
+    "longestHoldS": 56.2333
+   },
+   "candidate": {
+    "distinct": 3496,
+    "longestHoldS": 0.0333
+   }
+  },
+  "belt seconds (baseline uTime)": {
+   "baseline": {
+    "distinct": 3,
+    "longestHoldS": 64
+   },
+   "candidate": {
+    "distinct": 1921,
+    "longestHoldS": 0.0333
+   }
+  },
+  "beam streak 30 rad/h": {
+   "baseline": {
+    "distinct": 3,
+    "longestHoldS": 56.2333
+   },
+   "candidate": {
+    "distinct": 3601,
+    "longestHoldS": 0
+   }
+  },
+  "clouds noise": {
+   "baseline": {
+    "distinct": 2,
+    "longestHoldS": 98.8667
+   },
+   "candidate": {
+    "distinct": 2797,
+    "longestHoldS": 0.0333
+   }
+  },
+  "disk clock": {
+   "baseline": {
+    "distinct": 2186,
+    "longestHoldS": 0.0333
+   },
+   "candidate": {
+    "distinct": 2186,
+    "longestHoldS": 0.0333
+   }
+  }
+ },
+ "rateChanges": {
+  "frames": 360,
+  "maxUploadErrorNoiseUnits": 2.3834581952542067e-7,
+  "wraps": 0
+ },
+ "wrapContinuity": {
+  "stepNoiseUnits": 0.002,
+  "outsideWindowP99": 0.04967904127291978,
+  "outsideWindowMax": 0.0853045211953514,
+  "insideWindowP99": 0.038772024917863135,
+  "insideWindowMax": 0.07232161151203487,
+  "seamAcrossWrapMax": 0.03584277471678787,
+  "contrast": [
+   {
+    "tau": 5.5,
+    "std": 0.7088,
+    "stdWithoutVarianceCorrection": 0.7088
+   },
+   {
+    "tau": 6.5,
+    "std": 0.5716,
+    "stdWithoutVarianceCorrection": 0.5158
+   },
+   {
+    "tau": 7,
+    "std": 0.7507,
+    "stdWithoutVarianceCorrection": 0.5309
+   },
+   {
+    "tau": 7.5,
+    "std": 0.5525,
+    "stdWithoutVarianceCorrection": 0.4986
+   },
+   {
+    "tau": 0.25,
+    "std": 0.5622,
+    "stdWithoutVarianceCorrection": 0.5622
+   }
+  ]
+ },
+ "belt": {
+  "particleAU": 2.75,
+  "baseline": {
+   "distinctPositions": 3,
+   "maxFrameJumpKm": 1569.3,
+   "trueMotionPerFrameKm": 0.599
+  },
+  "candidate": {
+   "distinctPositions": 88,
+   "maxFrameJumpKm": 24.5,
+   "trueMotionPerFrameKm": 0.599
+  },
+  "rebase": {
+   "boundarySeconds": 850395136,
+   "particles": 24000,
+   "maxDiscontinuityRad": 4.79041268127791e-7,
+   "maxDiscontinuityKm": 232,
+   "everySimulationDays": 12.14
+  }
+ },
+ "diskSeams": [
+  {
+   "radiusRs": 3,
+   "azimuthJumpAt500hRad": 2.635,
+   "turbulenceJumpEvery50hNoiseUnits": 1
+  },
+  {
+   "radiusRs": 4,
+   "azimuthJumpAt500hRad": 1.184,
+   "turbulenceJumpEvery50hNoiseUnits": 1
+  },
+  {
+   "radiusRs": 6,
+   "azimuthJumpAt500hRad": 1.083,
+   "turbulenceJumpEvery50hNoiseUnits": 1
+  },
+  {
+   "radiusRs": 9,
+   "azimuthJumpAt500hRad": 1.976,
+   "turbulenceJumpEvery50hNoiseUnits": 1
+  },
+  {
+   "radiusRs": 12,
+   "azimuthJumpAt500hRad": 0.456,
+   "turbulenceJumpEvery50hNoiseUnits": 1
+  }
+ ],
+ "crab": {
+  "periodMs": 33.392,
+  "physicalHz": 29.947,
+  "cadences": {
+   "30fps": {
+    "meanApparentStepDeg": -0.632,
+    "maxAbsStepDeg": 0.6,
+    "stdStepDeg": 0,
+    "apparentRotationHz": -0.0527,
+    "baselinePulseMean": 0.049,
+    "baselinePulseMax": 1,
+    "baselineCoronaGainRange": [
+     1,
+     2.5
+    ],
+    "baselineMaxFrameToFrameGainChange": 0.078,
+    "candidateIntegratedPulse": 0.0511,
+    "candidateCoronaGain": 1.0766
+   },
+   "29.9fps": {
+    "meanApparentStepDeg": 0.569,
+    "maxAbsStepDeg": 0.6,
+    "stdStepDeg": 0,
+    "apparentRotationHz": 0.0475,
+    "baselinePulseMean": 0.0543,
+    "baselinePulseMax": 1,
+    "baselineCoronaGainRange": [
+     1,
+     2.5
+    ],
+    "baselineMaxFrameToFrameGainChange": 0.071,
+    "candidateIntegratedPulse": 0.0511,
+    "candidateCoronaGain": 1.0766
+   },
+   "60fps": {
+    "meanApparentStepDeg": 179.684,
+    "maxAbsStepDeg": 179.7,
+    "stdStepDeg": 0,
+    "apparentRotationHz": 29.9473,
+    "baselinePulseMean": 0.049,
+    "baselinePulseMax": 1,
+    "baselineCoronaGainRange": [
+     1,
+     2.5
+    ],
+    "baselineMaxFrameToFrameGainChange": 1.5,
+    "candidateIntegratedPulse": 0.0511,
+    "candidateCoronaGain": 1.0766
+   },
+   "144hz-slots": {
+    "meanApparentStepDeg": -0.566,
+    "maxAbsStepDeg": 60.5,
+    "stdStepDeg": 29.9,
+    "apparentRotationHz": -0.0472,
+    "baselinePulseMean": 0.0625,
+    "baselinePulseMax": 1,
+    "baselineCoronaGainRange": [
+     1,
+     2.5
+    ],
+    "baselineMaxFrameToFrameGainChange": 1.5,
+    "candidateIntegratedPulse": 0.0511,
+    "candidateCoronaGain": 1.0766
+   },
+   "jitter-1ms": {
+    "meanApparentStepDeg": -0.621,
+    "maxAbsStepDeg": 48.3,
+    "stdStepDeg": 14.79,
+    "apparentRotationHz": -0.0517,
+    "baselinePulseMean": 0.0432,
+    "baselinePulseMax": 0.998,
+    "baselineCoronaGainRange": [
+     1,
+     2.497
+    ],
+    "baselineMaxFrameToFrameGainChange": 1.434,
+    "candidateIntegratedPulse": 0.0511,
+    "candidateCoronaGain": 1.0766
+   }
+  },
+  "integrationRule": "|P| < 66.7 ms",
+  "vela": {
+   "periodMs": 89.33,
+   "integrated": false,
+   "framesPerTurnAt30": 2.68
+  },
+  "catalogue": {
+   "l-crabpsr": {
+    "periodMs": 33.392,
+    "integrated": true,
+    "framesPerTurnAt30": 1
+   },
+   "l-vela": {
+    "periodMs": 89.33,
+    "integrated": false,
+    "framesPerTurnAt30": 2.68
+   },
+   "l-b1919": {
+    "periodMs": 1337.3,
+    "integrated": false,
+    "framesPerTurnAt30": 40.12
+   },
+   "l-lich": {
+    "periodMs": 6.219,
+    "integrated": true,
+    "framesPerTurnAt30": 0.19
+   },
+   "l-j1748": {
+    "periodMs": 1.3961,
+    "integrated": true,
+    "framesPerTurnAt30": 0.04
+   },
+   "l-hulsetaylor": {
+    "periodMs": 59.03,
+    "integrated": true,
+    "framesPerTurnAt30": 1.77
+   },
+   "l-geminga": {
+    "periodMs": 237.1,
+    "integrated": false,
+    "framesPerTurnAt30": 7.11
+   },
+   "l-j0437": {
+    "periodMs": 5.7575,
+    "integrated": true,
+    "framesPerTurnAt30": 0.17
+   },
+   "l-sgr1806": {
+    "periodMs": 7560,
+    "integrated": false,
+    "framesPerTurnAt30": 226.8
+   }
+  },
+  "crabIntegrated": true
+ },
+ "primaryFollower": {
+  "identicalSeconds": true,
+  "identicalAmbient": true,
+  "identicalBeltEpoch": true,
+  "note": "Every Stage 01 clock is a pure function of the shared Julian date; no per-display state."
+ },
+ "cost": {
+  "ambientClockNs": 7.5,
+  "cyclePhaseNs": 7.2,
+  "beltRebase24kMs": 0.152,
+  "beltRebaseUploadBytes": 459200,
+  "sink": true
+ }
+}

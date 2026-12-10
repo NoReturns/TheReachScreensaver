@@ -360,18 +360,95 @@ still needs visual review.
 [Solar System assessment](REACH-V17-AUDIT-04-SOLAR-SYSTEM.md) /
 [Technical opportunity register](REACH-V17-AUDIT-04-IMPROVEMENT-REGISTER.md).
 
+### Remediation 04 - staged plan
+
+The owner and Aster authorized Stage 01 for isolated development. Each later
+stage needs separate authorization. Stage boundaries keep renderer changes,
+recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
+**provisional** (implemented or proposed, awaiting review), **unverified**
+(not yet measured) and **optional** (candidate improvement, not required).
+
+1. **Stage 01 - shared animation infrastructure and clock integrity.**
+   Aster accepted Stage 01 at report-review level for isolated development
+   on December 10, 2026. It is committed locally (Universe `9819c91`),
+   not pushed or installed.
+   - A stateless shared `AnimationClock` makes the reductions:
+     double-precision phase reduction, a seamless cross-faded ambient noise
+     clock and a belt epoch rebase. It replaces every float32 epoch clock.
+     Residual quantization is bounded and sub-pixel.
+   - Confirmed fixes:
+     - M03/T02: 56.25 s and 64 s steps removed.
+     - M11: BlackHolePass 500 h and 50 h seams removed.
+     - T01: the Magellanic Stream reveal reads the authoritative cruise
+       clock.
+     - M13: duplicate catalogue points are suppressed on production routes
+       (NGC 404 and R Aquarii). The Red Rectangle is partly verified.
+   - M04: the Crab and four other sub-two-frame pulsars show a
+     rotation-averaged beam envelope with illustrative display gain 8.
+     Catalogue periods are unchanged.
+   - Outstanding owner visual acceptance: display gain 8, the Stream reveal
+     composition, and the changed procedural cloud, stellar-surface and band
+     patterns (at later visual consolidation).
+   - Future information-card requirement: identify the averaged pulsar
+     representation and its illustrative brightness enhancement.
+   - Unverified: native fullscreen, three-monitor presentation and
+     ordinary-workload memory.
+   [Stage 01 report](REACH-V17-REMEDIATION-04-STAGE-01.md).
+2. **Stage 02 - renderer readiness and performance.** Ready to scope;
+   authorization not yet given.
+   - BlackHolePass first-use stall and lensing preparation (confirmed
+     defect).
+   - Cold irregular-mesh attachment, the Radcliffe Wave arrival hitch and
+     Africa Nebula GPU headroom (confirmed measurements, cause unproven).
+   - Primary and follower subject visibility (unverified).
+   - Late Milky Way exterior readiness and the Radio Arc inbound
+     recognizable-framing delay (confirmed samples).
+   - Red Rectangle duplicate-source verification at approach ranges
+     (provisional).
+   - Crab envelope draw-call optimization. The current cost is about +1 ms
+     per display close to the pulsar. A single-draw envelope is an
+     optimization candidate; claim no improvement until it is measured.
+   - Ambient blend-window performance (unverified on the panorama).
+   - Ephemeris buffer duplication and ordinary-workload memory
+     measurements.
+3. **Stage 03 - authored sequence pilot and historical recipe compatibility.**
+   - Revision-keyed executable recipe dispatch: the mandatory gate before any
+     recipe change.
+   - Pilot the Sagittarius A* and Alpha Centauri joins and one spatial
+     encounter.
+4. **Stage 04 - authored encounter remediation and endpoint approval.**
+   - Approve endpoints one by one, with evidence and owner visual acceptance.
+     The registry stays empty until then.
+   - Dwell compositions and demonstration-to-dwell joins.
+5. **Stage 05 - ordinary encounter modernization.**
+   - Camera-only and parked holds, Solar System pacing and assets.
+   - Remaining presentation clocks: Vela's mild beam and surface-spin
+     aliasing, the landmark flash wrap every 1000 s, and late-cycle disk
+     speckle. All are optional.
+   - Averaged-pulsar information-card text.
+   - Point-anchor framing and late-reveal directions.
+6. **Stage 06 - consolidation and acceptance.** Retains the pending native
+   host and reset, long-cruise lighting, point-anchor framing, long-hold
+   performance and physical display gates. Historical recipe compatibility
+   stays mandatory before restoration-relevant recipe changes, and the
+   approved-endpoint registry stays empty until Stage 04 approvals.
+   - One consolidated native fullscreen and three-monitor session, with owner
+     authorization.
+   - Ordinary-workload performance acceptance.
+   - Promotion decision.
+
 ### Shared timing and animation follow-ups
 
 These entries consolidate Audit 03 and Audit 04 findings for future review.
 Implementation requires separate authorization.
 
-- **Shared animation clocks.** At the audit epoch, float32 shader clocks
-  quantize simulation time to 56.25-second steps in the shared body shaders
-  and 64-second steps in the belt shader at 1x (Audit 04 M03, Audit 03 T02).
-  The nominal 30 FPS cadence aliases the Crab pulsar's roughly 30 Hz beam
-  sweep (M04, T03). Measure visible severity and verify the possible
-  accretion shader wrap seam and suspected production duplicate-source
-  behavior (M11, M13).
+- **Shared animation clocks.** Addressed by Remediation 04 Stage 01, which
+  Aster accepted at report-review level. At the audit epoch, float32 shader clocks quantized simulation
+  time to 56.25-second steps in the shared body shaders and 64-second steps in
+  the belt shader at 1x (Audit 04 M03, Audit 03 T02). The nominal 30 FPS
+  cadence aliased the Crab pulsar's roughly 30 Hz beam sweep (M04, T03). Stage 01
+  confirmed and fixed the accretion shader wrap seam (M11) and the production
+  duplicate-source gap (M13).
 - **Readiness, visibility and restoration.** Loaded resources, fade gates
   and render cadence govern how much of an observation is visible. Review
   cold irregular-mesh attachment, the Radcliffe arrival hitch, Africa's
@@ -386,8 +463,9 @@ Implementation requires separate authorization.
   appearance from the windowed samples open. Track readiness, submission,
   geometric eligibility and recognizable framing as distinct milestones.
   Review the late-reveal directions separately, including the Radio Arc
-  inbound framing delay. Measure the Magellanic Stream production fade
-  after addressing its preview-clock dependency (Audit 03 T01).
+  inbound framing delay. Stage 01 moved the Magellanic Stream fade to the
+  authoritative cruise clock (Audit 03 T01). It now fades in 0.55-1.65 s after
+  cruise start in production. Owner visual acceptance is pending.
   Production checkpoint validation caps individual
   phases at 1,000 seconds. Ordinary active phases keep their saved duration,
   Alpha Centauri validates the exact shot duration, and Sagittarius A*

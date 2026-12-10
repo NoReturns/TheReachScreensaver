@@ -1,0 +1,887 @@
+{
+ "plan": "crab-gain",
+ "description": "M04/T03 presentation gain of the exposure-integrated Crab envelope",
+ "runs": [
+  {
+   "id": "crab-gain1-los55",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 55,
+    "beamGain": 1
+   },
+   "note": "Presentation-gain study: integrated envelope x1, camera 55 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 2.8164305555555558,
+     "ms": 386.20000000018626,
+     "png": "crab-gain1-los55-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.000002777777777777778,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.8164277777777778,
+     "ms": 40.199999999953434,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 2.8164277777777778,
+     "ms": 41.300000000046566,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.000002777777777777778,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.816425,
+     "ms": 39.5,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 2.816425,
+     "ms": 38.700000000186265,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.000005555555555555556,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.8164194444444446,
+     "ms": 39.0999999998603,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.000005555555555555556,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.8164194444444446,
+     "ms": 40.39999999990687,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.000002777777777777778,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.816422222222222,
+     "ms": 40,
+     "png": "crab-gain1-los55-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-gain1-los20",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 20,
+    "beamGain": 1
+   },
+   "note": "Presentation-gain study: integrated envelope x1, camera 20 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 2.9672944444444442,
+     "ms": 408,
+     "png": "crab-gain1-los20-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 2.9672944444444442,
+     "ms": 40.10000000009313,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.000005555555555555556,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.9672944444444442,
+     "ms": 39.199999999953434,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.000008333333333333334,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.9672972222222223,
+     "ms": 38.39999999990687,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.000005555555555555556,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.9672916666666667,
+     "ms": 38.89999999990687,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 2.9672916666666667,
+     "ms": 39.300000000046566,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.000005555555555555556,
+     "max": 1,
+     "changed": 0,
+     "luma": 2.9672916666666667,
+     "ms": 41,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 2.9672916666666667,
+     "ms": 38.699999999953434,
+     "png": "crab-gain1-los20-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-gain4-los55",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 55,
+    "beamGain": 4
+   },
+   "note": "Presentation-gain study: integrated envelope x4, camera 55 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.132519444444444,
+     "ms": 411.5999999998603,
+     "png": "crab-gain4-los55-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.0001388888888888889,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.132519444444444,
+     "ms": 39.39999999990687,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.00009722222222222222,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.132505555555555,
+     "ms": 39.699999999953434,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.00013333333333333334,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.132488888888889,
+     "ms": 39,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.00015277777777777777,
+     "max": 2,
+     "changed": 0,
+     "luma": 5.132469444444444,
+     "ms": 40.0999999998603,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.0001277777777777778,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.132458333333333,
+     "ms": 38.300000000046566,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.00014166666666666668,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.132466666666667,
+     "ms": 38,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.00013055555555555555,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.132452777777778,
+     "ms": 38.300000000046566,
+     "png": "crab-gain4-los55-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-gain4-los20",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 20,
+    "beamGain": 4
+   },
+   "note": "Presentation-gain study: integrated envelope x4, camera 20 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 5.121733333333333,
+     "ms": 415.5,
+     "png": "crab-gain4-los20-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.00014166666666666668,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.121697222222222,
+     "ms": 37.5,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.0001,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.121669444444445,
+     "ms": 38.200000000186265,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.0001277777777777778,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.121675,
+     "ms": 37.800000000046566,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.000125,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.1216333333333335,
+     "ms": 37.799999999813735,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.0000861111111111111,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.121619444444445,
+     "ms": 37.89999999990687,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.00011111111111111112,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.121569444444445,
+     "ms": 39.5,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.000125,
+     "max": 1,
+     "changed": 0,
+     "luma": 5.121544444444444,
+     "ms": 42.200000000186265,
+     "png": "crab-gain4-los20-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-gain8-los55",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 55,
+    "beamGain": 8
+   },
+   "note": "Presentation-gain study: integrated envelope x8, camera 55 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 14.635875,
+     "ms": 374.5,
+     "png": "crab-gain8-los55-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.0004611111111111111,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.635875,
+     "ms": 38.9000000001397,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.0004277777777777778,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.635863888888888,
+     "ms": 39.199999999953434,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.00085,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.636241666666667,
+     "ms": 39.699999999953434,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.0004388888888888889,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.636230555555555,
+     "ms": 38.39999999990687,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.0004166666666666667,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.636186111111112,
+     "ms": 38.699999999953434,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.0004888888888888889,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.636147222222222,
+     "ms": 39.699999999953434,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.0005,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.63616388888889,
+     "ms": 38.39999999990687,
+     "png": "crab-gain8-los55-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-gain8-los20",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 20,
+    "beamGain": 8
+   },
+   "note": "Presentation-gain study: integrated envelope x8, camera 20 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 14.718688888888888,
+     "ms": 396.60000000009313,
+     "png": "crab-gain8-los20-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.0005111111111111112,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.718644444444445,
+     "ms": 37.9000000001397,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.0004888888888888889,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.718655555555555,
+     "ms": 38.699999999953434,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.00047777777777777776,
+     "max": 2,
+     "changed": 0,
+     "luma": 14.71856111111111,
+     "ms": 38.300000000046566,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.0005194444444444444,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.718536111111112,
+     "ms": 37.699999999953434,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.0005083333333333333,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.718438888888889,
+     "ms": 38.300000000046566,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.0005444444444444444,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.718416666666666,
+     "ms": 37.60000000009313,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.0005083333333333333,
+     "max": 1,
+     "changed": 0,
+     "luma": 14.718369444444445,
+     "ms": 38.199999999953434,
+     "png": "crab-gain8-los20-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-gain12-los55",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 55,
+    "beamGain": 12
+   },
+   "note": "Presentation-gain study: integrated envelope x12, camera 55 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 28.716697222222223,
+     "ms": 398.30000000004657,
+     "png": "crab-gain12-los55-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.0009527777777777778,
+     "max": 2,
+     "changed": 0,
+     "luma": 28.716644444444444,
+     "ms": 38.5,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.0009611111111111112,
+     "max": 2,
+     "changed": 0,
+     "luma": 28.716622222222224,
+     "ms": 38.699999999953434,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.0008777777777777778,
+     "max": 2,
+     "changed": 0,
+     "luma": 28.71668888888889,
+     "ms": 38.5,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.0008555555555555556,
+     "max": 2,
+     "changed": 0,
+     "luma": 28.71665,
+     "ms": 38.299999999813735,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.0009833333333333332,
+     "max": 1,
+     "changed": 0,
+     "luma": 28.716605555555557,
+     "ms": 38.10000000009313,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.0009361111111111111,
+     "max": 2,
+     "changed": 0,
+     "luma": 28.716630555555554,
+     "ms": 38.39999999990687,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.0009305555555555556,
+     "max": 1,
+     "changed": 0,
+     "luma": 28.71666111111111,
+     "ms": 38,
+     "png": "crab-gain12-los55-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-gain12-los20",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 20,
+    "beamGain": 12
+   },
+   "note": "Presentation-gain study: integrated envelope x12, camera 20 degrees from the spin axis",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 30.227127777777778,
+     "ms": 402.30000000004657,
+     "png": "crab-gain12-los20-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.0010361111111111111,
+     "max": 2,
+     "changed": 0,
+     "luma": 30.227130555555554,
+     "ms": 37.799999999813735,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.0009722222222222222,
+     "max": 2,
+     "changed": 0,
+     "luma": 30.22706388888889,
+     "ms": 39.300000000046566,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.0010166666666666666,
+     "max": 2,
+     "changed": 0,
+     "luma": 30.22708611111111,
+     "ms": 39.10000000009313,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.0009805555555555555,
+     "max": 2,
+     "changed": 0,
+     "luma": 30.22698888888889,
+     "ms": 39,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.0009777777777777777,
+     "max": 2,
+     "changed": 0,
+     "luma": 30.226983333333333,
+     "ms": 38,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.0010888888888888888,
+     "max": 2,
+     "changed": 0,
+     "luma": 30.227027777777778,
+     "ms": 38.300000000046566,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.001063888888888889,
+     "max": 1,
+     "changed": 0,
+     "luma": 30.226997222222224,
+     "ms": 38.10000000009313,
+     "png": "crab-gain12-los20-0007.png"
+    }
+   ]
+  },
+  {
+   "id": "crab-instantaneous-ref",
+   "build": "baseline",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132805,
+    "losDeg": 55
+   },
+   "note": "Reference: current instantaneous beam brightness",
+   "info": {
+    "width": 400,
+    "height": 300,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+   },
+   "frames": [
+    {
+     "index": 0,
+     "seconds": 850132805,
+     "mean": 0,
+     "max": 0,
+     "changed": 0,
+     "luma": 9.212119444444445,
+     "ms": 338.80000000004657,
+     "png": "crab-instantaneous-ref-0000.png"
+    },
+    {
+     "index": 1,
+     "seconds": 850132805.0333333,
+     "mean": 0.2483027777777778,
+     "max": 62,
+     "changed": 5581,
+     "luma": 9.216305555555556,
+     "ms": 27,
+     "png": null
+    },
+    {
+     "index": 2,
+     "seconds": 850132805.0666667,
+     "mean": 0.23896944444444446,
+     "max": 58,
+     "changed": 5442,
+     "luma": 9.227780555555556,
+     "ms": 29.300000000046566,
+     "png": null
+    },
+    {
+     "index": 3,
+     "seconds": 850132805.1,
+     "mean": 0.24290277777777777,
+     "max": 70,
+     "changed": 5551,
+     "luma": 9.242577777777777,
+     "ms": 28.199999999953434,
+     "png": null
+    },
+    {
+     "index": 4,
+     "seconds": 850132805.1333333,
+     "mean": 0.2548361111111111,
+     "max": 53,
+     "changed": 5711,
+     "luma": 9.225825,
+     "ms": 27.399999999906868,
+     "png": null
+    },
+    {
+     "index": 5,
+     "seconds": 850132805.1666666,
+     "mean": 0.26671388888888886,
+     "max": 29,
+     "changed": 5471,
+     "luma": 9.176783333333333,
+     "ms": 27.4000000001397,
+     "png": null
+    },
+    {
+     "index": 6,
+     "seconds": 850132805.2,
+     "mean": 0.28601666666666664,
+     "max": 38,
+     "changed": 6086,
+     "luma": 9.232933333333333,
+     "ms": 26.899999999906868,
+     "png": null
+    },
+    {
+     "index": 7,
+     "seconds": 850132805.2333333,
+     "mean": 0.2595388888888889,
+     "max": 75,
+     "changed": 5733,
+     "luma": 9.20373888888889,
+     "ms": 27.0999999998603,
+     "png": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "assignment": "REACH-V17-REMEDIATION-04-STAGE-01",
+ "date": "2026-12-10",
+ "baseline": {
+  "universe": "2f0a7136c02a6e7464210ff6ec209aa4e3ae2f1c (clean)",
+  "screensaver": "03e69afb7594e3c04fee8c91b81bbb97f7c0fed7 (clean)"
+ },
+ "committed": {
+  "universe": "9819c91e2d6d90ec42dfb97932d8fc9f163dc8ae",
+  "screensaver": "this commit (parent 03e69afb7594e3c04fee8c91b81bbb97f7c0fed7)",
+  "pushed": false,
+  "installed": false
+ },
+ "selectedProfile": "screensaver-power",
+ "packagedRevision": "audit03-defaults-1",
+ "findings": {
+  "M03/T02": "fixed; confirmed numerically and visually",
+  "M04/T03": "fixed (rotation-averaged beam envelope, illustrative display gain 8 retained; owner visual acceptance outstanding)",
+  "T01": "fixed (authoritative cruise clock); confirmed in full app",
+  "M11": "fixed narrowly (seamless 500 h disk clock); confirmed; first-use stall deferred to Stage 02",
+  "M13": "fixed (REACH_ROUTE gate); NGC 404 and R Aquarii observed, Red Rectangle partial"
+ },
+ "protected": {
+  "destinations": 250,
+  "directedLegs": 498,
+  "token176": "l-v14-herculesa",
+  "routeBudgetSecondsScreensaverPower": [
+   666006.79,
+   685194.79,
+   704382.79
+  ],
+  "approvedEndpoints": 0,
+  "recipeChanges": 0,
+  "timingDefaultsChanged": false,
+  "checkpointContractChanged": false
+ },
+ "results": {
+  "typecheck": "pass",
+  "productionBuild": "pass",
+  "universeTests": [
+   "test-reach-journey",
+   "test-reach-navigation-persistence",
+   "test-blackhole-panorama-projection",
+   "test-stellar-seeds",
+   "test-woh-g64",
+   "test-reach-sgra",
+   "test-reach-interstellar",
+   "test-reach-landmark",
+   "test-reach-cinematic"
+  ],
+  "screensaverTests": [
+   "test-reach-timing",
+   "test-reach-timing-boundaries",
+   "test-reach-timing-headless (candidate bundle, primary/follower)"
+  ],
+  "allPassed": true
+ },
+ "performance": {
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER (ANGLE D3D11, headless)",
+  "size": "2560x1440",
+  "worstSceneDeltaMs": {
+   "crab": 0.98,
+   "earthBlendWindow": 0.34,
+   "sunAmbient": 0.28
+  },
+  "threeMonitorMeasured": false
+ },
+ "notRun": [
+  "native fullscreen",
+  "three-monitor",
+  "ordinary-workload memory acceptance",
+  "Audit 03 matrix",
+  "full production cycle"
+ ],
+ "closeout": {
+  "assignment": "REACH-V17-REMEDIATION-04-STAGE-01-CLOSEOUT",
+  "date": "2026-12-10",
+  "asterAcceptance": "report-review level, isolated development",
+  "outstandingOwnerVisualAcceptance": [
+   "display gain 8",
+   "Magellanic Stream reveal composition",
+   "changed procedural cloud, stellar-surface and band patterns"
+  ],
+  "candidateBundleMatchesCommit": "542 / 542 files byte-identical after comment-only correction",
+  "protectedState": {
+   "checkedUtc": "2026-12-10T11:14:00+00:00",
+   "baseline": "artifacts/v17-audit03-refinement/owner-after.json (Audit 03 closeout)",
+   "baselineFiles": 11986,
+   "currentFiles": 11986,
+   "unreadable": 0,
+   "installedManifest": "105 / 105",
+   "windowsSelectionMatchesBaseline": true,
+   "changedPathsByArea": {
+    "production-profile-or-logs": 50
+   },
+   "installedOrRollbackChanged": 0,
+   "developmentMarkersInOwnerData": 0,
+   "latestChangedFileWriteUtc": "2026-12-10T11:04:05+00:00"
+  },
+  "ownerChangesAttributableToDevelopment": 0,
+  "junctionsRemaining": 0,
+  "largestTrackedEvidenceBytes": 1226068,
+  "carriedToStage02": [
+   "BlackHolePass first-use stall",
+   "lensing preparation",
+   "cold irregular-mesh attachment",
+   "Radcliffe Wave arrival hitch",
+   "Africa Nebula GPU headroom",
+   "primary and follower subject visibility",
+   "late Milky Way exterior readiness",
+   "Radio Arc inbound recognizable-framing delay",
+   "Red Rectangle duplicate-source verification",
+   "Crab envelope draw-call optimization (unmeasured candidate)",
+   "ambient blend-window performance",
+   "ephemeris buffer duplication and ordinary-workload memory"
+  ],
+  "approvedEndpoints": 0
+ },
+ "sha256": {
+  "REACH-V17-REMEDIATION-04-STAGE-01.md": "a585892861fe9e61b497f534cfc39bf52fcb79ef145014ea9329222dd2033ab5",
+  "remediation04-stage01/README.md": "f2cc10b9c43366f9bafb621f2c236b5a4723cac8877f576940c9c59b99ef18c4",
+  "remediation04-stage01/app/crab-arrival.json": "9cf6a3e5093e15c1f8fecbdd19558ac7252057098696342389ce0dc245340899",
+  "remediation04-stage01/app/ngc404-seek.json": "34bc3038c45e30029e95d76d616882715b6348cb3b9e700a9d603f6104f49e97",
+  "remediation04-stage01/app/r-aquarii-seek.json": "2a1815ddb239f81d00fcfe2adbd62aaa5660b1be39912825e1cf8d2bda122a4d",
+  "remediation04-stage01/app/red-rectangle-seek.json": "81522101e2d4501af8cab673895fb6acb2e1ef27699f79365be783f61e07d083",
+  "remediation04-stage01/app/stream-cruise.json": "a62f28ef2d854024cf1820e727ff836832520a0db3924c4e04c30f369fb68c85",
+  "remediation04-stage01/boards/m03-1x-frame-diff-chart.png": "71dcc4178ad7f54dfbb762254bce92fd6d9a11ce854e35bb0d1f37b059dfc5da",
+  "remediation04-stage01/boards/m03-1x-sequence-board.png": "6b524792f5dfd19c1562e260e40680237e36350f8844d80585271a92cc4af708",
+  "remediation04-stage01/boards/m04-crab-app-arrival-board.png": "296a0bd76d4c6dbddcdbda7db88a6bfa6ab4249a0f26c1e1ca502c6cbdb42473",
+  "remediation04-stage01/boards/m04-crab-gain-study.png": "3f41886f938caf34ddf126b9118c6eb6fa49320cf53c504514b621d136e893be",
+  "remediation04-stage01/boards/m04-crab-sequence-board.png": "e5d7fd01d7a3aa8056cd93c4d07ee23548b03ffd1134aab7c3fe3b6d5179ff40",
+  "remediation04-stage01/boards/m11-blackhole-diff-chart.png": "42ede5ef6f739a261007d79f64cb03b88bf90557f8e4074cb9c44ab7ee5c946a",
+  "remediation04-stage01/boards/m11-blackhole-wrap-board.png": "0405a170a1aed5e80e4f0ffe374410a7f31f89bb70e95c4e0c8e6d337aa7b372",
+  "remediation04-stage01/boards/m13-duplicate-points-board.png": "e37662e7541f64d5fc2ccbbd7fbadfe96ca7a3ab3ff117601d98c234148ae0e6",
+  "remediation04-stage01/boards/t01-stream-cruise-board.png": "e37dd6979312071c58cd5ec12df808b3d14e2a055d2b119b1b6fdbcf2b8ef8b7",
+  "remediation04-stage01/numeric/capture-summary.json": "5a5edb45ed3b73b08235577364243e7287122e88bc2779169f300c7d909f32fa",
+  "remediation04-stage01/numeric/clock-precision.json": "b19167157bbe59a79a6c88a6152335fc1435ad95883b3db816d15eb4a840a28c",
+  "remediation04-stage01/numeric/m04-crab-gain-study.json": "b9242c4827cee1986ac3b089968e51107f706625accc17e4f539e0b37fad4478",
+  "remediation04-stage01/numeric/m11-blackhole-capture.json": "c1e61f82a0de92cab87d58d62f28a7f61029d942daac0bf03f159e701175beca",
+  "remediation04-stage01/performance/perf-d3d11-2560x1440.json": "0d57b3d6023c29fcf6f375e6dc09be0ea170b3565e1116fd20d99ec77c32b5c1",
+  "remediation04-stage01/performance/perf-d3d11-960x540.json": "f67e4b086e50d6724a2c6c884c5c944facd777d06e909bf217e5ac677856f175",
+  "remediation04-stage01/protected-state.json": "869b37ef6fb5cacd0f441bf2358d72d609181493c4728744b3c37a7b3dfb8663",
+  "remediation04-stage01/regression/r04-test-blackhole-panorama-projection.txt": "d22febfc1fff1aa9def661dd78f2a41f35cddfe5f1f4475f8a7bd69f2eede4b8",
+  "remediation04-stage01/regression/r04-test-reach-cinematic.txt": "ce20a294deb464f1362a85946a7ff53f9266557b2dc5b7f9af81b4ab33628447",
+  "remediation04-stage01/regression/r04-test-reach-interstellar.txt": "68f8f67ba41acaba3e47149a840b07989ba8a6c3ce846aa1d471e89d3795d006",
+  "remediation04-stage01/regression/r04-test-reach-journey.txt": "5e6d03eff0e42eb7bff4b48944ffb4a233b1b2ba51ca3b0d5534d9a692cac1ae",
+  "remediation04-stage01/regression/r04-test-reach-landmark.txt": "55d9593fd319682a19a36da4ebd1c5e1393455c0cd5ffeed983921f20e93c928",
+  "remediation04-stage01/regression/r04-test-reach-navigation-persistence.txt": "d6562bca45721f9fb8f3598232a4be63db979eacea46710e3f647d645639f11a",
+  "remediation04-stage01/regression/r04-test-reach-sgra.txt": "9fd418a5970f61cf4fb08226062a776f095e1dcaef8372ff90f2b5cbd88c0f69",
+  "remediation04-stage01/regression/r04-test-reach-timing-boundaries.txt": "9072b7590376d44aa02d38e7a7d81e0c866bcce49010ee6a5b7c2ca0ba3bd4c4",
+  "remediation04-stage01/regression/r04-test-reach-timing.txt": "c487f8d6c2ac2efd2bbfbd00231e6887fb66d2e7f692ca1091f59ec887af5420",
+  "remediation04-stage01/regression/r04-test-stellar-seeds.txt": "8146cd05513d83ee11d31d5148cc0339438fe014dafc0c6d57e380ca47a455b1",
+  "remediation04-stage01/regression/r04-test-woh-g64.txt": "4d93017e5fd7de12cea2f89410050a7204e079e1e43f2bd5e929ef03a505c027",
+  "remediation04-stage01/regression/route-budget.json": "3f9d40d3b53990318d863df41d0f5a5126b72b686f158cf3347e2b3935d635c6",
+  "remediation04-stage01/regression/test-reach-timing-headless.txt": "c38cb06e4726deea7815853fc0fafd833f1fa7ade0ee456b345a16206dcd41bc"
+ },
+ "sha256Basis": "SHA-256 of the committed (git-normalized, LF) blob content, as produced by `git show <commit>:<path>`; paths relative to development/"
+}

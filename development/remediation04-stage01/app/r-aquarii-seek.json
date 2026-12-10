@@ -1,0 +1,83 @@
+{
+ "scenario": "r-aquarii-seek",
+ "token": 211,
+ "arrival": false,
+ "builds": {
+  "baseline": {
+   "url": "/index.html?reach=1&reachAstronomicalPilot=1&reachTimingProfile=screensaver-power&reachAstronomicalToken=211",
+   "log": [
+    {
+     "at": 0,
+     "seek": {
+      "kind": "cruise",
+      "elapsed": 0,
+      "duration": 829.8717485737975
+     }
+    },
+    {
+     "at": 0,
+     "seek": {
+      "kind": "demonstration",
+      "elapsed": 0,
+      "duration": 44
+     }
+    },
+    {
+     "at": 0.01,
+     "inspect": {
+      "phase": {
+       "kind": "demonstration",
+       "elapsed": 0,
+       "duration": 44
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 0.01,
+     "shot": "r-aquarii-seek-baseline-00.png"
+    }
+   ],
+   "errors": []
+  },
+  "candidate": {
+   "url": "/index.html?reach=1&reachAstronomicalPilot=1&reachTimingProfile=screensaver-power&reachAstronomicalToken=211",
+   "log": [
+    {
+     "at": 0,
+     "seek": {
+      "kind": "cruise",
+      "elapsed": 0,
+      "duration": 829.8717485737975
+     }
+    },
+    {
+     "at": 0,
+     "seek": {
+      "kind": "demonstration",
+      "elapsed": 0,
+      "duration": 44
+     }
+    },
+    {
+     "at": 0.01,
+     "inspect": {
+      "phase": {
+       "kind": "demonstration",
+       "elapsed": 0,
+       "duration": 44
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 0.01,
+     "shot": "r-aquarii-seek-candidate-00.png"
+    }
+   ],
+   "errors": []
+  }
+ }
+}

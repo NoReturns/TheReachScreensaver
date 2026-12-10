@@ -1,0 +1,712 @@
+{
+ "plan": "perf",
+ "description": "Stage 01 frame-time comparison (render + GPU sync), baseline vs candidate",
+ "runs": [
+  {
+   "id": "sun-baseline",
+   "build": "baseline",
+   "scene": "sun",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.0509999999916181,
+    "p50": 0,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 1.0123333333339541,
+    "p50": 0.900000000372529,
+    "p95": 1.5,
+    "p99": 2,
+    "max": 2.1000000000931323
+   }
+  },
+  {
+   "id": "sun-candidate",
+   "build": "candidate",
+   "scene": "sun",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.048999999997516475,
+    "p50": 0,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 1.2863333333314706,
+    "p50": 1.2000000001862645,
+    "p95": 1.8000000002793968,
+    "p99": 2.2000000001862645,
+    "max": 9.899999999906868
+   }
+  },
+  {
+   "id": "sun-window-baseline",
+   "build": "baseline",
+   "scene": "sun",
+   "params": {
+    "spinEpochSeconds": 850680000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.048000000009002786,
+    "p50": 0,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.20000000018626451
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.967666666667598,
+    "p50": 0.8999999999068677,
+    "p95": 1.2999999998137355,
+    "p99": 1.8999999999068677,
+    "max": 2.099999999627471
+   }
+  },
+  {
+   "id": "sun-window-candidate",
+   "build": "candidate",
+   "scene": "sun",
+   "params": {
+    "spinEpochSeconds": 850680000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.05366666666852931,
+    "p50": 0,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 1.2210000000009313,
+    "p50": 1.1999999997206032,
+    "p95": 1.7000000001862645,
+    "p99": 2.099999999627471,
+    "max": 2.1000000000931323
+   }
+  },
+  {
+   "id": "neptune-baseline",
+   "build": "baseline",
+   "scene": "neptune",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.059666666664804024,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.2999999998137355
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.8583333333317811,
+    "p50": 0.7999999998137355,
+    "p95": 1.2000000001862645,
+    "p99": 1.7000000001862645,
+    "max": 1.8999999999068677
+   }
+  },
+  {
+   "id": "neptune-candidate",
+   "build": "candidate",
+   "scene": "neptune",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.06466666667101284,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.8446666666663563,
+    "p50": 0.7999999998137355,
+    "p95": 1.1000000000931323,
+    "p99": 1.6999999997206032,
+    "max": 1.8000000002793968
+   }
+  },
+  {
+   "id": "neptune-window-baseline",
+   "build": "baseline",
+   "scene": "neptune",
+   "params": {
+    "spinEpochSeconds": 850860000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.055333333330539365,
+    "p50": 0.09999999962747097,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.20000000018626451
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.9269999999987583,
+    "p50": 0.7999999998137355,
+    "p95": 1.3999999999068677,
+    "p99": 1.7999999998137355,
+    "max": 22.899999999906868
+   }
+  },
+  {
+   "id": "neptune-window-candidate",
+   "build": "candidate",
+   "scene": "neptune",
+   "params": {
+    "spinEpochSeconds": 850860000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.0709999999931703,
+    "p50": 0.10000000009313226,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 1.1889999999990686,
+    "p50": 1.1000000000931323,
+    "p95": 1.6000000000931323,
+    "p99": 2,
+    "max": 2.1000000000931323
+   }
+  },
+  {
+   "id": "earth-baseline",
+   "build": "baseline",
+   "scene": "earth",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.06900000000527749,
+    "p50": 0.09999999962747097,
+    "p95": 0.20000000018626451,
+    "p99": 0.20000000018626451,
+    "max": 0.20000000018626451
+   },
+   "total": {
+    "n": 300,
+    "mean": 2.2593333333342644,
+    "p50": 2.1999999997206032,
+    "p95": 2.8999999999068677,
+    "p99": 3.6000000000931323,
+    "max": 3.7999999998137355
+   }
+  },
+  {
+   "id": "earth-candidate",
+   "build": "candidate",
+   "scene": "earth",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.06900000000372529,
+    "p50": 0.10000000009313226,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 2.2506666666657353,
+    "p50": 2.1000000000931323,
+    "p95": 3,
+    "p99": 3.6000000000931323,
+    "max": 3.7999999998137355
+   }
+  },
+  {
+   "id": "earth-window-baseline",
+   "build": "baseline",
+   "scene": "earth",
+   "params": {
+    "spinEpochSeconds": 852120000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.061666666663562256,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.2999999998137355
+   },
+   "total": {
+    "n": 300,
+    "mean": 2.2390000000006207,
+    "p50": 2.1000000000931323,
+    "p95": 3.3999999999068677,
+    "p99": 3.7000000001862645,
+    "max": 3.8000000002793968
+   }
+  },
+  {
+   "id": "earth-window-candidate",
+   "build": "candidate",
+   "scene": "earth",
+   "params": {
+    "spinEpochSeconds": 852120000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.06266666665983697,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.20000000018626451
+   },
+   "total": {
+    "n": 300,
+    "mean": 2.5820000000003103,
+    "p50": 2.5,
+    "p95": 3.7000000001862645,
+    "p99": 3.8999999999068677,
+    "max": 4.099999999627471
+   }
+  },
+  {
+   "id": "vela-baseline",
+   "build": "baseline",
+   "scene": "vela",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.057666666670702395,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.34,
+    "p50": 0.3000000002793968,
+    "p95": 0.5,
+    "p99": 0.7000000001862645,
+    "max": 0.8999999999068677
+   }
+  },
+  {
+   "id": "vela-candidate",
+   "build": "candidate",
+   "scene": "vela",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.06066666666263094,
+    "p50": 0.09999999962747097,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.2999999998137355
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.3466666666651145,
+    "p50": 0.3000000002793968,
+    "p95": 0.5,
+    "p99": 0.7000000001862645,
+    "max": 1.1000000000931323
+   }
+  },
+  {
+   "id": "crab-baseline",
+   "build": "baseline",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "losDeg": 55
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.11599999999937911,
+    "p50": 0.10000000009313226,
+    "p95": 0.20000000018626451,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.5940000000006209,
+    "p50": 0.6000000000931323,
+    "p95": 0.8000000002793968,
+    "p99": 1,
+    "max": 1.3999999999068677
+   }
+  },
+  {
+   "id": "crab-candidate",
+   "build": "candidate",
+   "scene": "crab",
+   "params": {
+    "spinEpochSeconds": 850132800,
+    "losDeg": 55
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.1770000000142803,
+    "p50": 0.19999999972060323,
+    "p95": 0.3000000002793968,
+    "p99": 0.39999999990686774,
+    "max": 0.5
+   },
+   "total": {
+    "n": 300,
+    "mean": 1.5733333333317812,
+    "p50": 1.5,
+    "p95": 2.2000000001862645,
+    "p99": 3.1000000000931323,
+    "max": 3.3999999999068677
+   }
+  },
+  {
+   "id": "belt-baseline",
+   "build": "baseline",
+   "scene": "belt",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.03399999999906868,
+    "p50": 0,
+    "p95": 0.10000000009313226,
+    "p99": 0.10000000009313226,
+    "max": 0.20000000018626451
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.22133333333302288,
+    "p50": 0.20000000018626451,
+    "p95": 0.39999999990686774,
+    "p99": 0.6000000000931323,
+    "max": 0.8000000002793968
+   }
+  },
+  {
+   "id": "belt-candidate",
+   "build": "candidate",
+   "scene": "belt",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.03700000000341485,
+    "p50": 0,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.20000000018626451
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.22299999999968956,
+    "p50": 0.20000000018626451,
+    "p95": 0.39999999990686774,
+    "p99": 0.6999999997206032,
+    "max": 1
+   }
+  },
+  {
+   "id": "blackhole-baseline",
+   "build": "baseline",
+   "scene": "blackhole",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.06333333332402011,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.39999999990686774
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.7890000000006209,
+    "p50": 0.7000000001862645,
+    "p95": 1.1999999997206032,
+    "p99": 1.6999999997206032,
+    "max": 1.7000000001862645
+   }
+  },
+  {
+   "id": "blackhole-candidate",
+   "build": "candidate",
+   "scene": "blackhole",
+   "params": {
+    "spinEpochSeconds": 850132800
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.057666666672254605,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.7773333333324021,
+    "p50": 0.7000000001862645,
+    "p95": 1.099999999627471,
+    "p99": 1.6000000000931323,
+    "max": 1.8000000002793968
+   }
+  },
+  {
+   "id": "blackhole-window-baseline",
+   "build": "baseline",
+   "scene": "blackhole",
+   "params": {
+    "spinEpochSeconds": 851220000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.0590000000068297,
+    "p50": 0.09999999962747097,
+    "p95": 0.10000000009313226,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.785333333335196,
+    "p50": 0.7000000001862645,
+    "p95": 1.1000000000931323,
+    "p99": 1.7000000001862645,
+    "max": 1.7999999998137355
+   }
+  },
+  {
+   "id": "blackhole-window-candidate",
+   "build": "candidate",
+   "scene": "blackhole",
+   "params": {
+    "spinEpochSeconds": 851220000
+   },
+   "note": "",
+   "info": {
+    "width": 2560,
+    "height": 1440,
+    "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+   },
+   "angle": "d3d11",
+   "cpu": {
+    "n": 300,
+    "mean": 0.06033333333519598,
+    "p50": 0.09999999962747097,
+    "p95": 0.19999999972060323,
+    "p99": 0.20000000018626451,
+    "max": 0.3000000002793968
+   },
+   "total": {
+    "n": 300,
+    "mean": 0.8163333333330229,
+    "p50": 0.7999999998137355,
+    "p95": 1.2999999998137355,
+    "p99": 1.6999999997206032,
+    "max": 2
+   }
+  }
+ ]
+}

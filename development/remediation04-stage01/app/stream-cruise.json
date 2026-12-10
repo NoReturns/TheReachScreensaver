@@ -1,0 +1,245 @@
+{
+ "scenario": "stream-cruise",
+ "token": 219,
+ "arrival": false,
+ "builds": {
+  "baseline": {
+   "url": "/index.html?reach=1&reachAstronomicalPilot=1&reachTimingProfile=screensaver-power&reachAstronomicalToken=219",
+   "log": [
+    {
+     "at": 0,
+     "inspect": {
+      "phase": {
+       "kind": "departure",
+       "sourceId": "galaxy:g0",
+       "nextId": "l-v16-magellanic-stream",
+       "offset": [
+        40399099342627290,
+        104266350680658400,
+        -343677918477432800
+       ],
+       "orientation": [
+        -0.49830390064560554,
+        0.8527366580633099,
+        0.09754895768337984,
+        0.12254638081672728
+       ],
+       "up": [
+        -0.8737525493059751,
+        0.4843548469125213,
+        0.04423646520301511
+       ],
+       "orbitRate": 0,
+       "radialSpeed": 0,
+       "endRadius": 2777130000000000000,
+       "elapsed": 0.10010000000000001,
+       "duration": 10
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 0,
+     "seek": {
+      "kind": "cruise",
+      "elapsed": 0,
+      "duration": 1133.86805809083
+     }
+    },
+    {
+     "at": 0.01,
+     "inspect": {
+      "phase": {
+       "kind": "cruise",
+       "elapsed": 0,
+       "duration": 1133.86805809083
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 0.01,
+     "shot": "stream-cruise-baseline-00.png"
+    },
+    {
+     "at": 1.19,
+     "shot": "stream-cruise-baseline-01.png"
+    },
+    {
+     "at": 2.38,
+     "shot": "stream-cruise-baseline-02.png"
+    },
+    {
+     "at": 3.35,
+     "shot": "stream-cruise-baseline-03.png"
+    },
+    {
+     "at": 4.81,
+     "shot": "stream-cruise-baseline-04.png"
+    },
+    {
+     "at": 7.23,
+     "shot": "stream-cruise-baseline-05.png"
+    },
+    {
+     "at": 7.65,
+     "inspect": {
+      "phase": {
+       "kind": "cruise",
+       "elapsed": 7.200199999999995,
+       "duration": 1133.86805809083
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 7.65,
+     "reload": true
+    },
+    {
+     "at": 9.64,
+     "inspect": {
+      "phase": {
+       "kind": "cruise",
+       "elapsed": 7.504700000000088,
+       "duration": 1133.86805809083
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 9.64,
+     "shot": "stream-cruise-baseline-06.png"
+    },
+    {
+     "at": 11.15,
+     "shot": "stream-cruise-baseline-07.png"
+    }
+   ],
+   "errors": []
+  },
+  "candidate": {
+   "url": "/index.html?reach=1&reachAstronomicalPilot=1&reachTimingProfile=screensaver-power&reachAstronomicalToken=219",
+   "log": [
+    {
+     "at": 0,
+     "inspect": {
+      "phase": {
+       "kind": "departure",
+       "sourceId": "galaxy:g0",
+       "nextId": "l-v16-magellanic-stream",
+       "offset": [
+        40399099342627290,
+        104266350680658400,
+        -343677918477432800
+       ],
+       "orientation": [
+        -0.49830390064560554,
+        0.8527366580633099,
+        0.09754895768337984,
+        0.12254638081672728
+       ],
+       "up": [
+        -0.8737525493059751,
+        0.4843548469125213,
+        0.04423646520301511
+       ],
+       "orbitRate": 0,
+       "radialSpeed": 0,
+       "endRadius": 2777130000000000000,
+       "elapsed": 0.11530000000013962,
+       "duration": 10
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 0,
+     "seek": {
+      "kind": "cruise",
+      "elapsed": 0,
+      "duration": 1133.86805809083
+     }
+    },
+    {
+     "at": 0,
+     "inspect": {
+      "phase": {
+       "kind": "cruise",
+       "elapsed": 0,
+       "duration": 1133.86805809083
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 0,
+     "shot": "stream-cruise-candidate-00.png"
+    },
+    {
+     "at": 1.26,
+     "shot": "stream-cruise-candidate-01.png"
+    },
+    {
+     "at": 2.13,
+     "shot": "stream-cruise-candidate-02.png"
+    },
+    {
+     "at": 3.1,
+     "shot": "stream-cruise-candidate-03.png"
+    },
+    {
+     "at": 4.54,
+     "shot": "stream-cruise-candidate-04.png"
+    },
+    {
+     "at": 6.99,
+     "shot": "stream-cruise-candidate-05.png"
+    },
+    {
+     "at": 7.46,
+     "inspect": {
+      "phase": {
+       "kind": "cruise",
+       "elapsed": 6.961299999999998,
+       "duration": 1133.86805809083
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 7.46,
+     "reload": true
+    },
+    {
+     "at": 9.64,
+     "inspect": {
+      "phase": {
+       "kind": "cruise",
+       "elapsed": 7.2615000000000895,
+       "duration": 1133.86805809083
+      },
+      "profile": "screensaver-power",
+      "revision": "audit03-defaults-1"
+     }
+    },
+    {
+     "at": 9.65,
+     "shot": "stream-cruise-candidate-06.png"
+    },
+    {
+     "at": 11.14,
+     "shot": "stream-cruise-candidate-07.png"
+    }
+   ],
+   "errors": []
+  }
+ }
+}
