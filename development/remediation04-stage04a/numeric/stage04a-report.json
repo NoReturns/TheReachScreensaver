@@ -1,0 +1,1606 @@
+{
+ "registry": {
+  "revisions": 143,
+  "candidates": [
+   "comet-67p@2",
+   "alpha-binary@2",
+   "alpha-binary@3",
+   "sagittarius-a@2"
+  ]
+ },
+ "tourRecovery": {
+  "worstRelative": 6.173757763624498e-16,
+  "rigDegreesPerSecond": 0.2,
+  "plans": {
+   "90": [
+    "overview:90.0"
+   ],
+   "150": [
+    "to-a:42.0",
+    "alpha-a:50.0",
+    "to-overview:42.0",
+    "overview:16.0"
+   ],
+   "302": [
+    "to-a:42.0",
+    "alpha-a:65.0",
+    "cross-to-b:72.0",
+    "alpha-b:65.0",
+    "to-overview:42.0",
+    "overview:16.0"
+   ],
+   "420": [
+    "to-a:42.0",
+    "alpha-a:124.0",
+    "cross-to-b:72.0",
+    "alpha-b:124.0",
+    "to-overview:42.0",
+    "overview:16.0"
+   ],
+   "600": [
+    "to-a:42.0",
+    "alpha-a:214.0",
+    "cross-to-b:72.0",
+    "alpha-b:214.0",
+    "to-overview:42.0",
+    "overview:16.0"
+   ],
+   "1800": [
+    "to-a:42.0",
+    "alpha-a:139.0",
+    "cross-to-b:72.0",
+    "alpha-b:139.0",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:139.0",
+    "cross-to-b:72.0",
+    "alpha-b:139.0",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:139.0",
+    "cross-to-b:72.0",
+    "alpha-b:139.0",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:139.0",
+    "cross-to-b:72.0",
+    "alpha-b:139.0",
+    "to-overview:42.0",
+    "overview:16.0"
+   ],
+   "3512": [
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0",
+    "to-a:42.0",
+    "alpha-a:109.1",
+    "cross-to-b:72.0",
+    "alpha-b:109.1",
+    "to-overview:42.0",
+    "overview:16.0"
+   ]
+  }
+ },
+ "alphaR3": {
+  "outbound|178": {
+   "key": "alpha-binary@3",
+   "direction": "outbound",
+   "budget": 178,
+   "dwell": 90,
+   "plan": [
+    [
+     "overview",
+     90
+    ]
+   ],
+   "join": {
+    "positionRel": 1.556420152634318e-7,
+    "orientationDeg": 0.000006154855953967437
+   },
+   "maxCameraRateDegPerS": 0.20000000006974444,
+   "maxRateStepDegPerS": 0,
+   "endRateDegPerS": 0.0016666666783232832,
+   "departureJoin": {
+    "orientationDeg": 1.9892439250642595e-10,
+    "positionRel": 0.00007898060443994474
+   },
+   "restores": 5,
+   "views": {
+    "overview": {
+     "t": 45.000001,
+     "aOffAxisDeg": 13.201031369131497,
+     "bOffAxisDeg": 15.464652410110151,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.008822978930006869,
+     "bRadiusDeg": 0.006162736614463452,
+     "aDistanceRadiiA": 6493.926846482848,
+     "separationKm": 2750939908.8904796,
+     "baryDistanceSeparations": 1.9560776385136303,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "l-v17-luhman16",
+      "routeIndex": 51,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  },
+  "outbound|360": {
+   "key": "alpha-binary@3",
+   "direction": "outbound",
+   "budget": 360,
+   "dwell": 272,
+   "plan": [
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     50
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     50
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ]
+   ],
+   "join": {
+    "positionRel": 1.556420130884491e-7,
+    "orientationDeg": 0.000006154855953967437
+   },
+   "maxCameraRateDegPerS": 5.336739143818087,
+   "maxRateStepDegPerS": 0.13271770159187857,
+   "endRateDegPerS": 0.001666666678429042,
+   "departureJoin": {
+    "orientationDeg": 1.989245547623108e-10,
+    "positionRel": 0.00007898060443184098
+   },
+   "restores": 11,
+   "views": {
+    "to-a": {
+     "t": 21.000000999999997,
+     "aOffAxisDeg": 13.37778857731559,
+     "bOffAxisDeg": 69.14316060589998,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.12369694371594409,
+     "bRadiusDeg": 0.01240211798666934,
+     "aDistanceRadiiA": 463.1951469495668,
+     "separationKm": 2750940034.5025024,
+     "baryDistanceSeparations": 0.479040981642329,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-a": {
+     "t": 67.000001,
+     "aOffAxisDeg": 0,
+     "bOffAxisDeg": 25.937970435836178,
+     "aSide": -1,
+     "bSide": -1,
+     "aRadiusDeg": 7.180755781458214,
+     "bRadiusDeg": 0.012479858329610578,
+     "aDistanceRadiiA": 8.000000000000075,
+     "separationKm": 2750939793.746123,
+     "baryDistanceSeparations": 0.4610569320901624,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "cross-to-b": {
+     "t": 128.000001,
+     "aOffAxisDeg": 12.804266835184665,
+     "bOffAxisDeg": 12.804265295389083,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007857297124696187,
+     "bRadiusDeg": 0.005543909756219874,
+     "aDistanceRadiiA": 7292.046970272076,
+     "separationKm": 2750939474.48222,
+     "baryDistanceSeparations": 2.2003851720812584,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-b": {
+     "t": 189.000001,
+     "aOffAxisDeg": 25.93797042147031,
+     "bOffAxisDeg": 0,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.017687514293575554,
+     "bRadiusDeg": 5.0598804214504804,
+     "aDistanceRadiiA": 3239.3347913183984,
+     "separationKm": 2750939155.2183056,
+     "baryDistanceSeparations": 0.5433947066460942,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "to-overview": {
+     "t": 235.000001,
+     "aOffAxisDeg": 67.36889187781215,
+     "bOffAxisDeg": 12.898775103048434,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.017471871654860697,
+     "bRadiusDeg": 0.07139437512624636,
+     "aDistanceRadiiA": 3279.315549752579,
+     "separationKm": 2750938914.4619093,
+     "baryDistanceSeparations": 0.5682061961609639,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "overview": {
+     "t": 264.000001,
+     "aOffAxisDeg": 11.780710633145851,
+     "bOffAxisDeg": 13.819577845407501,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007887945278092504,
+     "bRadiusDeg": 0.005520714291701236,
+     "aDistanceRadiiA": 7263.714145330322,
+     "separationKm": 2750938762.6807003,
+     "baryDistanceSeparations": 2.1999999999999966,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "l-v17-luhman16",
+      "routeIndex": 51,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  },
+  "outbound|554": {
+   "key": "alpha-binary@3",
+   "direction": "outbound",
+   "budget": 554,
+   "dwell": 466,
+   "plan": [
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     147
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     147
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ]
+   ],
+   "join": {
+    "positionRel": 1.556420130884491e-7,
+    "orientationDeg": 0.000006154855953967437
+   },
+   "maxCameraRateDegPerS": 5.33673907901547,
+   "maxRateStepDegPerS": 0.13271769871982153,
+   "endRateDegPerS": 0.001666666678483555,
+   "departureJoin": {
+    "orientationDeg": 1.9877345991682222e-10,
+    "positionRel": 0.00007898060443953958
+   },
+   "restores": 11,
+   "views": {
+    "to-a": {
+     "t": 21.000000999999997,
+     "aOffAxisDeg": 13.37778857731559,
+     "bOffAxisDeg": 69.14316060589998,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.12369694371594409,
+     "bRadiusDeg": 0.01240211798666934,
+     "aDistanceRadiiA": 463.1951469495668,
+     "separationKm": 2750940034.5025024,
+     "baryDistanceSeparations": 0.479040981642329,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-a": {
+     "t": 115.500001,
+     "aOffAxisDeg": 0,
+     "bOffAxisDeg": 25.93797043012516,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 7.180755781458296,
+     "bRadiusDeg": 0.012479859478623073,
+     "aDistanceRadiiA": 7.999999999999985,
+     "separationKm": 2750939539.905152,
+     "baryDistanceSeparations": 0.4610569322956744,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "cross-to-b": {
+     "t": 225.000001,
+     "aOffAxisDeg": 12.804266835184665,
+     "bOffAxisDeg": 12.804265295389024,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007857298574749488,
+     "bRadiusDeg": 0.005543910779340738,
+     "aDistanceRadiiA": 7292.045624535164,
+     "separationKm": 2750938966.8002567,
+     "baryDistanceSeparations": 2.200385172081251,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-b": {
+     "t": 334.500001,
+     "aOffAxisDeg": 25.937970404337204,
+     "bOffAxisDeg": 0,
+     "aSide": 1,
+     "bSide": 1,
+     "aRadiusDeg": 0.01768751917901211,
+     "bRadiusDeg": 5.059880421450398,
+     "aDistanceRadiiA": 3239.333896587829,
+     "separationKm": 2750938393.695332,
+     "baryDistanceSeparations": 0.5433947072625243,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "to-overview": {
+     "t": 429.000001,
+     "aOffAxisDeg": 67.36889060293188,
+     "bOffAxisDeg": 12.898773317384954,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.01747187794160842,
+     "bRadiusDeg": 0.07139439176166851,
+     "aDistanceRadiiA": 3279.314369786178,
+     "separationKm": 2750937899.0979166,
+     "baryDistanceSeparations": 0.5682062086284936,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "overview": {
+     "t": 458.000001,
+     "aOffAxisDeg": 11.780710633145882,
+     "bOffAxisDeg": 13.819577845407476,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.00788794818951273,
+     "bRadiusDeg": 0.005520716329382614,
+     "aDistanceRadiiA": 7263.7114643132,
+     "separationKm": 2750937747.3166895,
+     "baryDistanceSeparations": 2.199999999999997,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "l-v17-luhman16",
+      "routeIndex": 51,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  },
+  "outbound|1800": {
+   "key": "alpha-binary@3",
+   "direction": "outbound",
+   "budget": 1800,
+   "dwell": 1712,
+   "plan": [
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ],
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ],
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ],
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ]
+   ],
+   "join": {
+    "positionRel": 1.556420130884491e-7,
+    "orientationDeg": 0.000006154855953967437
+   },
+   "maxCameraRateDegPerS": 5.336739352797234,
+   "maxRateStepDegPerS": 0.13271770155631413,
+   "endRateDegPerS": 0.001666666678371898,
+   "departureJoin": {
+    "orientationDeg": 1.9876113612437028e-10,
+    "positionRel": 0.00007898060443950151
+   },
+   "restores": 29,
+   "views": {
+    "to-a": {
+     "t": 21.00000100000011,
+     "aOffAxisDeg": 13.377788577315341,
+     "bOffAxisDeg": 69.14316060589992,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.12369694371594776,
+     "bRadiusDeg": 0.012402117986669334,
+     "aDistanceRadiiA": 463.195146949553,
+     "separationKm": 2750940034.5025024,
+     "baryDistanceSeparations": 0.4790409816423291,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-a": {
+     "t": 106.00000100000011,
+     "aOffAxisDeg": 0,
+     "bOffAxisDeg": 25.93797043124378,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 7.1807557814583065,
+     "bRadiusDeg": 0.012479859253558755,
+     "aDistanceRadiiA": 7.999999999999972,
+     "separationKm": 2750939589.6265798,
+     "baryDistanceSeparations": 0.4610569322554194,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "cross-to-b": {
+     "t": 206.0000010000001,
+     "aOffAxisDeg": 12.804266835184752,
+     "bOffAxisDeg": 12.804265295388939,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007857298290718353,
+     "bRadiusDeg": 0.005543910578935599,
+     "aDistanceRadiiA": 7292.045888133148,
+     "separationKm": 2750939066.2431173,
+     "baryDistanceSeparations": 2.2003851720812544,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-b": {
+     "t": 306.0000010000001,
+     "aOffAxisDeg": 25.93797040769318,
+     "bOffAxisDeg": 0,
+     "aSide": 1,
+     "bSide": 1,
+     "aRadiusDeg": 0.01768751822207068,
+     "bRadiusDeg": 5.059880421450435,
+     "aDistanceRadiiA": 3239.3340718443383,
+     "separationKm": 2750938542.859631,
+     "baryDistanceSeparations": 0.5433947071417802,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "to-overview": {
+     "t": 391.0000010000001,
+     "aOffAxisDeg": 67.36889085265072,
+     "bOffAxisDeg": 12.898773667154362,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.017471876710183215,
+     "bRadiusDeg": 0.07139438850318064,
+     "aDistanceRadiiA": 3279.314600913624,
+     "separationKm": 2750938097.9836545,
+     "baryDistanceSeparations": 0.5682062061863995,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "overview": {
+     "t": 420.0000010000001,
+     "aOffAxisDeg": 11.780710633145821,
+     "bOffAxisDeg": 13.81957784540745,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.00788794761923435,
+     "bRadiusDeg": 0.005520715930249016,
+     "aDistanceRadiiA": 7263.711989460903,
+     "separationKm": 2750937946.20243,
+     "baryDistanceSeparations": 2.199999999999998,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "l-v17-luhman16",
+      "routeIndex": 51,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  },
+  "inbound|178": {
+   "key": "alpha-binary@3",
+   "direction": "inbound",
+   "budget": 178,
+   "dwell": 90,
+   "plan": [
+    [
+     "overview",
+     90
+    ]
+   ],
+   "join": {
+    "positionRel": 4.5670904103440757e-7,
+    "orientationDeg": 0.00001693602467138132
+   },
+   "maxCameraRateDegPerS": 0.20000000000485052,
+   "maxRateStepDegPerS": 0,
+   "endRateDegPerS": 0.0016666666783785912,
+   "departureJoin": {
+    "orientationDeg": 1.9875990158840243e-10,
+    "positionRel": 0.00007898060444028037
+   },
+   "restores": 5,
+   "views": {
+    "overview": {
+     "t": 45.000001,
+     "aOffAxisDeg": 13.20103136913147,
+     "bOffAxisDeg": 15.464652410110173,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.00882297970260202,
+     "bRadiusDeg": 0.006162737154111166,
+     "aDistanceRadiiA": 6493.926277834101,
+     "separationKm": 2750939668.00102,
+     "baryDistanceSeparations": 1.9560776385136298,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "star:c64548",
+      "routeIndex": 49,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  },
+  "inbound|360": {
+   "key": "alpha-binary@3",
+   "direction": "inbound",
+   "budget": 360,
+   "dwell": 272,
+   "plan": [
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     50
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     50
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ]
+   ],
+   "join": {
+    "positionRel": 4.56709038862267e-7,
+    "orientationDeg": 0.00001693602467138132
+   },
+   "maxCameraRateDegPerS": 5.336739312801175,
+   "maxRateStepDegPerS": 0.13271769722475146,
+   "endRateDegPerS": 0.0016666666784097167,
+   "departureJoin": {
+    "orientationDeg": 1.9892490484102383e-10,
+    "positionRel": 0.00007898060443177935
+   },
+   "restores": 11,
+   "views": {
+    "to-a": {
+     "t": 21.000000999999997,
+     "aOffAxisDeg": 13.377788138255129,
+     "bOffAxisDeg": 69.14316035391367,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.1236969505619265,
+     "bRadiusDeg": 0.01240211905189481,
+     "aDistanceRadiiA": 463.19512131416593,
+     "separationKm": 2750939793.613043,
+     "baryDistanceSeparations": 0.4790409840222669,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-a": {
+     "t": 67.000001,
+     "aOffAxisDeg": 0,
+     "bOffAxisDeg": 25.93797043041654,
+     "aSide": -1,
+     "bSide": -1,
+     "aRadiusDeg": 7.180755781458237,
+     "bRadiusDeg": 0.01247985941999799,
+     "aDistanceRadiiA": 8.00000000000005,
+     "separationKm": 2750939552.856662,
+     "baryDistanceSeparations": 0.4610569322851888,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "cross-to-b": {
+     "t": 128.000001,
+     "aOffAxisDeg": 12.804266835184695,
+     "bOffAxisDeg": 12.804265295389053,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007857297812730372,
+     "bRadiusDeg": 0.00554391024167936,
+     "aDistanceRadiiA": 7292.0463317347985,
+     "separationKm": 2750939233.5927496,
+     "baryDistanceSeparations": 2.200385172081251,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-b": {
+     "t": 189.000001,
+     "aOffAxisDeg": 25.93797041605066,
+     "bOffAxisDeg": 0,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.017687515838965585,
+     "bRadiusDeg": 5.0598804214503685,
+     "aDistanceRadiiA": 3239.3345082919077,
+     "separationKm": 2750938914.328834,
+     "baryDistanceSeparations": 0.543394706841087,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "to-overview": {
+     "t": 235.000001,
+     "aOffAxisDeg": 67.36889157535391,
+     "bOffAxisDeg": 12.898774679409682,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.01747187314635636,
+     "bRadiusDeg": 0.07139437907290719,
+     "aDistanceRadiiA": 3279.3152698120866,
+     "separationKm": 2750938673.5724263,
+     "baryDistanceSeparations": 0.5682061991188155,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "overview": {
+     "t": 264.000001,
+     "aOffAxisDeg": 11.780710633145821,
+     "bOffAxisDeg": 13.819577845407476,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007887945968810602,
+     "bRadiusDeg": 0.0055207147751297,
+     "aDistanceRadiiA": 7263.713509273886,
+     "separationKm": 2750938521.791214,
+     "baryDistanceSeparations": 2.200000000000004,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "star:c64548",
+      "routeIndex": 49,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  },
+  "inbound|554": {
+   "key": "alpha-binary@3",
+   "direction": "inbound",
+   "budget": 554,
+   "dwell": 466,
+   "plan": [
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     147
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     147
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ]
+   ],
+   "join": {
+    "positionRel": 4.56709038862267e-7,
+    "orientationDeg": 0.00001693602467138132
+   },
+   "maxCameraRateDegPerS": 5.336739263848241,
+   "maxRateStepDegPerS": 0.1327177008241769,
+   "endRateDegPerS": 0.0016666666785203474,
+   "departureJoin": {
+    "orientationDeg": 1.989228423343788e-10,
+    "positionRel": 0.00007898060443206971
+   },
+   "restores": 11,
+   "views": {
+    "to-a": {
+     "t": 21.000000999999997,
+     "aOffAxisDeg": 13.377788138255129,
+     "bOffAxisDeg": 69.14316035391367,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.1236969505619265,
+     "bRadiusDeg": 0.01240211905189481,
+     "aDistanceRadiiA": 463.19512131416593,
+     "separationKm": 2750939793.613043,
+     "baryDistanceSeparations": 0.4790409840222669,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-a": {
+     "t": 115.500001,
+     "aOffAxisDeg": 0,
+     "bOffAxisDeg": 25.937970424705522,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 7.180755781458304,
+     "bRadiusDeg": 0.012479860569010733,
+     "aDistanceRadiiA": 7.999999999999976,
+     "separationKm": 2750939299.0156813,
+     "baryDistanceSeparations": 0.4610569324907008,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "cross-to-b": {
+     "t": 225.000001,
+     "aOffAxisDeg": 12.804266835184695,
+     "bOffAxisDeg": 12.804265295389053,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007857299262783909,
+     "bRadiusDeg": 0.005543911264800391,
+     "aDistanceRadiiA": 7292.044985997901,
+     "separationKm": 2750938725.9107804,
+     "baryDistanceSeparations": 2.200385172081252,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-b": {
+     "t": 334.500001,
+     "aOffAxisDeg": 25.93797039891758,
+     "bOffAxisDeg": 0,
+     "aSide": 1,
+     "bSide": 1,
+     "aRadiusDeg": 0.017687520724403088,
+     "bRadiusDeg": 5.0598804214504325,
+     "aDistanceRadiiA": 3239.3336135613213,
+     "separationKm": 2750938152.8058457,
+     "baryDistanceSeparations": 0.543394707457517,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "to-overview": {
+     "t": 429.000001,
+     "aOffAxisDeg": 67.36889030047348,
+     "bOffAxisDeg": 12.89877289374603,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.017471879433105297,
+     "bRadiusDeg": 0.07139439570833207,
+     "aDistanceRadiiA": 3279.3140898456595,
+     "separationKm": 2750937658.208411,
+     "baryDistanceSeparations": 0.5682062115863472,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "overview": {
+     "t": 458.000001,
+     "aOffAxisDeg": 11.780710633145851,
+     "bOffAxisDeg": 13.81957784540753,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007887948880231421,
+     "bRadiusDeg": 0.005520716812811493,
+     "aDistanceRadiiA": 7263.710828256689,
+     "separationKm": 2750937506.427181,
+     "baryDistanceSeparations": 2.1999999999999993,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "star:c64548",
+      "routeIndex": 49,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  },
+  "inbound|1800": {
+   "key": "alpha-binary@3",
+   "direction": "inbound",
+   "budget": 1800,
+   "dwell": 1712,
+   "plan": [
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ],
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ],
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ],
+    [
+     "to-a",
+     42
+    ],
+    [
+     "alpha-a",
+     128
+    ],
+    [
+     "cross-to-b",
+     72
+    ],
+    [
+     "alpha-b",
+     128
+    ],
+    [
+     "to-overview",
+     42
+    ],
+    [
+     "overview",
+     16
+    ]
+   ],
+   "join": {
+    "positionRel": 4.56709038862267e-7,
+    "orientationDeg": 0.00001693602467138132
+   },
+   "maxCameraRateDegPerS": 5.336739283337177,
+   "maxRateStepDegPerS": 0.13271770027990049,
+   "endRateDegPerS": 0.0016666666782121878,
+   "departureJoin": {
+    "orientationDeg": 1.9892189611962637e-10,
+    "positionRel": 0.00007898060443966407
+   },
+   "restores": 29,
+   "views": {
+    "to-a": {
+     "t": 21.00000100000011,
+     "aOffAxisDeg": 13.377788138254799,
+     "bOffAxisDeg": 69.14316035391364,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.12369695056193021,
+     "bRadiusDeg": 0.012402119051894795,
+     "aDistanceRadiiA": 463.1951213141521,
+     "separationKm": 2750939793.613043,
+     "baryDistanceSeparations": 0.47904098402226714,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-a": {
+     "t": 106.00000100000011,
+     "aOffAxisDeg": 0,
+     "bOffAxisDeg": 25.937970425824204,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 7.180755781458356,
+     "bRadiusDeg": 0.01247986034394635,
+     "aDistanceRadiiA": 7.9999999999999165,
+     "separationKm": 2750939348.7371144,
+     "baryDistanceSeparations": 0.4610569324504457,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "cross-to-b": {
+     "t": 206.0000010000001,
+     "aOffAxisDeg": 12.804266835184752,
+     "bOffAxisDeg": 12.804265295388996,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.00785729897875275,
+     "bRadiusDeg": 0.005543911064395235,
+     "aDistanceRadiiA": 7292.045249595862,
+     "separationKm": 2750938825.3536396,
+     "baryDistanceSeparations": 2.20038517208125,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "alpha-b": {
+     "t": 306.0000010000001,
+     "aOffAxisDeg": 25.937970402273557,
+     "bOffAxisDeg": 8.537736462515939e-7,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.01768751976746149,
+     "bRadiusDeg": 5.059880421450433,
+     "aDistanceRadiiA": 3239.3337888178307,
+     "separationKm": 2750938301.970144,
+     "baryDistanceSeparations": 0.5433947073367729,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "to-overview": {
+     "t": 391.0000010000001,
+     "aOffAxisDeg": 67.36889055019236,
+     "bOffAxisDeg": 12.898773243515507,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.01747187820167987,
+     "bRadiusDeg": 0.07139439244984373,
+     "aDistanceRadiiA": 3279.3143209731084,
+     "separationKm": 2750937857.094152,
+     "baryDistanceSeparations": 0.5682062091442528,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    },
+    "overview": {
+     "t": 420.0000010000001,
+     "aOffAxisDeg": 11.78071063314579,
+     "bOffAxisDeg": 13.819577845407476,
+     "aSide": 1,
+     "bSide": -1,
+     "aRadiusDeg": 0.007887948309952908,
+     "bRadiusDeg": 0.005520716413677799,
+     "aDistanceRadiiA": 7263.711353404426,
+     "separationKm": 2750937705.31293,
+     "baryDistanceSeparations": 2.200000000000003,
+     "radii": [
+      851119.38,
+      600528.24
+     ]
+    }
+   },
+   "samples": [],
+   "hud": {
+    "demonstration": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "SEQUENCE-END"
+    },
+    "countdown": {
+     "phase": "DEPART",
+     "destinationId": "alpha-centauri-ab",
+     "routeIndex": 50,
+     "secondsLeft": 0.0009999999999994458
+    },
+    "dwell": {
+     "activity": "OBSERVING",
+     "subjectId": "alpha-centauri-ab",
+     "until": "DEPARTURE"
+    },
+    "departure": {
+     "presentation": {
+      "activity": null,
+      "subjectId": "alpha-centauri-ab",
+      "until": null
+     },
+     "countdown": {
+      "phase": "CRUISE",
+      "destinationId": "star:c64548",
+      "routeIndex": 49,
+      "secondsLeft": 9.950998
+     }
+    }
+   }
+  }
+ },
+ "hud": {
+  "authoredVisit": [
+   {
+    "kind": "departure",
+    "id": "callisto",
+    "countdown": "CRUISE",
+    "activity": null,
+    "until": null,
+    "text": "CRUISE: COMET 67P 00:07"
+   },
+   {
+    "kind": "cruise",
+    "id": "comet-67p",
+    "countdown": "NEXT",
+    "activity": null,
+    "until": null,
+    "text": "NEXT: COMET 67P 10:21"
+   },
+   {
+    "kind": "demonstration",
+    "id": "comet-67p",
+    "countdown": "DEPART",
+    "activity": "OBSERVING",
+    "until": "DEPARTURE",
+    "text": "OBSERVING: COMET 67P · DEPARTS IN 00:52"
+   },
+   {
+    "kind": "departure",
+    "id": "comet-67p",
+    "countdown": "CRUISE",
+    "activity": null,
+    "until": null,
+    "text": "CRUISE: SATURN 00:10"
+   },
+   {
+    "kind": "cruise",
+    "id": "saturn",
+    "countdown": "NEXT",
+    "activity": null,
+    "until": null,
+    "text": "NEXT: SATURN 10:22"
+   }
+  ],
+  "ordinaryId": "parker",
+  "ordinaryVisit": [
+   {
+    "kind": "departure",
+    "id": "sun",
+    "countdown": "CRUISE",
+    "activity": null,
+    "until": null,
+    "text": "CRUISE: PARKER 00:10"
+   },
+   {
+    "kind": "cruise",
+    "id": "parker",
+    "countdown": "NEXT",
+    "activity": null,
+    "until": null,
+    "text": "NEXT: PARKER 10:05"
+   },
+   {
+    "kind": "dwell",
+    "id": "parker",
+    "countdown": "DEPART",
+    "activity": null,
+    "until": null,
+    "text": "DEPART: PARKER 07:58"
+   },
+   {
+    "kind": "departure",
+    "id": "parker",
+    "countdown": "CRUISE",
+    "activity": null,
+    "until": null,
+    "text": "CRUISE: MERCURY 00:10"
+   },
+   {
+    "kind": "cruise",
+    "id": "mercury",
+    "countdown": "NEXT",
+    "activity": null,
+    "until": null,
+    "text": "NEXT: MERCURY 10:06"
+   }
+  ]
+ },
+ "readiness": {
+  "comet": {
+   "cold restore, mesh absent": [
+    "eligible",
+    "resource-requested",
+    "framed"
+   ],
+   "cpu ready, program pending": [
+    "eligible",
+    "resource-requested",
+    "framed"
+   ],
+   "ready, not attached": [
+    "eligible",
+    "resource-requested",
+    "resource-ready",
+    "framed"
+   ],
+   "attached, not yet lit": [
+    "eligible",
+    "resource-requested",
+    "resource-ready",
+    "resource-attached",
+    "framed"
+   ],
+   "attached and visible": [
+    "eligible",
+    "resource-requested",
+    "resource-ready",
+    "resource-attached",
+    "visible",
+    "framed"
+   ],
+   "visible resource, not framed": [
+    "eligible",
+    "resource-requested",
+    "resource-ready",
+    "resource-attached"
+   ],
+   "no worker request at all": [
+    "eligible",
+    "framed"
+   ]
+  },
+  "alphaUnestablished": [
+   "resource-attached",
+   "visible"
+  ]
+ }
+}

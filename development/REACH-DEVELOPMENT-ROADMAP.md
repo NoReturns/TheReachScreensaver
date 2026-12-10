@@ -495,8 +495,8 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
    - Dwell compositions and demonstration-to-dwell joins.
    - Carried from the Stage 03 closeout:
      - Spatial recipe changes add a revision with its own camera module. Never
-       edit shared encounter pose code or shot tables. Keep the progress-0 pose,
-       or record the target recipe in cruise checkpoints (a contract change).
+       edit shared encounter pose code or shot tables. Pin the target recipe
+       when the incoming leg is established (Stage 04A-R).
      - Alpha Centauri sustained observation composition, and information-card and
        stellar-label placement, without falsifying sizes, distances or geometry.
      - 67P: decide between whole turns and a constant-rate revision. A constant
@@ -505,6 +505,34 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        director stage; keep the `countdown.phase` sync enum.
      - Readiness instrumentation: separate geometric framing, resource readiness
        and elapsed milestones. Instrumentation records only.
+   - **Stage 04A - foundation, inventory and pilot refinement** (isolated
+     development; provisionally accepted by Aster and committed locally,
+     December 10, 2026; no endpoint approval or promotion):
+     [Stage 04A report](REACH-V17-REMEDIATION-04-STAGE-04A.md) /
+     [evidence](remediation04-stage04a/README.md).
+     - 139-recipe inventory with batches: 04A (3 pilots), 04B (26 complex and
+       specialized), 04C (110 spatial, in 7 module families) and 04D
+       (consolidation).
+     - Real-director golden: 278/278 records identical to `3b946ea`.
+     - New candidate `alpha-binary@3` (binary tour) on channel `candidate-04a`.
+     - Observing HUD label derived from the director state; the countdown enum
+       and values are unchanged.
+     - Explicit observation readiness milestones. There is no false
+       resource-ready on a cold 67P restore.
+     - Returned as designs: 67P constant rate (`bodyTurn` field), cruise
+       target-recipe pinning, initial-scene readiness gate.
+     - The registry stays empty; revision 1 remains the default.
+     - Alpha `@3` passed numerical and restoration validation and is pending
+       visual acceptance. Alpha `@1`-`@3` remain independent definitions.
+     - Batches accepted: 04A pilots and foundations; 04B 26 complex (to be split
+       into dependency-based review batches); 04C 110 spatial in seven groups;
+       04D consolidation and endpoint approval reconciliation.
+     - The 31-file protected-state gap was closed by one recheck: 0 unreadable.
+   - Stage 04A-R (foundation extension, authorized): the 67P `bodyTurn`
+     persistence and `comet-67p@3`; incoming recipe pinning, which replaces the
+     progress-0 invariant as the long-term rule; an isolated initial-scene
+     readiness candidate.
+   - Stage 04B (not begun): the 26 complex and specialized recipes.
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

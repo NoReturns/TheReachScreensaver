@@ -1,0 +1,16 @@
+{
+ "checkedUtc": "2026-12-10T21:09:32+00:00",
+ "baseline": "artifacts\\v17-remediation04-stage03-closeout\\owner-closeout.json",
+ "baselineFiles": 11988,
+ "currentFiles": 11988,
+ "unreadable": 0,
+ "installedManifest": "105 / 105",
+ "windowsSelectionMatchesBaseline": true,
+ "changedPathsByArea": {
+  "production-profile-or-logs": 50
+ },
+ "installedOrRollbackChanged": 0,
+ "developmentMarkersInOwnerData": 0,
+ "latestChangedFileWriteUtc": "2026-12-10T21:05:30+00:00",
+ "developmentMarkerHits": []
+}

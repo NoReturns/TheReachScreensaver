@@ -1,0 +1,2288 @@
+{
+ "coldrestore-67p-outbound-stage03-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "before-reload",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:11"
+   },
+   {
+    "name": "restored-1.6s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:11"
+   },
+   {
+    "name": "restored-3.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:10"
+   },
+   {
+    "name": "restored-4.5s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:09"
+   },
+   {
+    "name": "restored-6.0s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:07"
+   },
+   {
+    "name": "restored-7.6s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:06"
+   },
+   {
+    "name": "restored-9.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:04"
+   },
+   {
+    "name": "restored-11.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:02"
+   },
+   {
+    "name": "restored-14.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 03:59"
+   }
+  ]
+ },
+ "coldrestore-67p-outbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "before-reload",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "restored-1.6s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "restored-3.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:10"
+   },
+   {
+    "name": "restored-4.6s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:09"
+   },
+   {
+    "name": "restored-6.0s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:07"
+   },
+   {
+    "name": "restored-7.6s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:06"
+   },
+   {
+    "name": "restored-9.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:04"
+   },
+   {
+    "name": "restored-11.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:02"
+   },
+   {
+    "name": "restored-14.1s",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 03:59"
+   }
+  ]
+ },
+ "confirm-sgra-inbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · SEQUENCE ENDS IN 02:16"
+   },
+   {
+    "name": "strong-lensing",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · SEQUENCE ENDS IN 01:08"
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · SEQUENCE ENDS IN 00:01"
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 06:58"
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 06:17"
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 00:42"
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 00:01"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: GALACTIC CENTRE RADIO ARC 00:08"
+   }
+  ]
+ },
+ "confirm-sgra-outbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · SEQUENCE ENDS IN 02:16"
+   },
+   {
+    "name": "strong-lensing",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · SEQUENCE ENDS IN 01:08"
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · SEQUENCE ENDS IN 00:01"
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 06:58"
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 06:17"
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 00:42"
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 00:01"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: MILKY WAY 00:08"
+   }
+  ]
+ },
+ "hud-67p-outbound-stage03-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: COMET 67P 05:21"
+   },
+   {
+    "name": "demonstration",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 00:31"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 04:12"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: COMET 67P 00:05"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: SATURN 00:09"
+   }
+  ]
+ },
+ "hud-67p-outbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: COMET 67P 05:21"
+   },
+   {
+    "name": "demonstration",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · SEQUENCE ENDS IN 00:31"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:12"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 00:05"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: SATURN 00:09"
+   }
+  ]
+ },
+ "hud-alpha-outbound-stage03-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: ALPHA CENTAURI A/B 06:24"
+   },
+   {
+    "name": "demonstration",
+    "phase": "binary",
+    "segment": null,
+    "hud": "OBSERVE ALPHA A 00:08"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: ALPHA CENTAURI A/B 03:53"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: ALPHA CENTAURI A/B 00:04"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: LUHMAN 16 00:08"
+   }
+  ]
+ },
+ "hud-alpha-outbound-stage04a-r3": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: ALPHA CENTAURI A/B 06:24"
+   },
+   {
+    "name": "demonstration",
+    "phase": "binary",
+    "segment": null,
+    "hud": "OBSERVE ALPHA A 00:08"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 03:53"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": "overview",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:04"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: LUHMAN 16 00:08"
+   }
+  ]
+ },
+ "hud-ordinary-outbound-stage03-r1": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: SIRIUS A 07:32"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: SIRIUS A 04:37"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: SIRIUS A 00:04"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: EPSILON ERIDANI 00:08"
+   }
+  ]
+ },
+ "hud-ordinary-outbound-stage04a-r1": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: SIRIUS A 07:32"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: SIRIUS A 04:37"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: SIRIUS A 00:04"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: EPSILON ERIDANI 00:08"
+   }
+  ]
+ },
+ "hud-sgra-outbound-stage03-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: SAGITTARIUS A* 08:29"
+   },
+   {
+    "name": "demonstration",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "DEPART: SAGITTARIUS A* 01:08"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: SAGITTARIUS A* 03:29"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "DEPART: SAGITTARIUS A* 00:04"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: MILKY WAY 00:08"
+   }
+  ]
+ },
+ "hud-sgra-outbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cruise",
+    "phase": "cruise",
+    "segment": null,
+    "hud": "NEXT: SAGITTARIUS A* 08:29"
+   },
+   {
+    "name": "demonstration",
+    "phase": "demonstration",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · SEQUENCE ENDS IN 01:08"
+   },
+   {
+    "name": "observation",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "observation-ending",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 00:04"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: MILKY WAY 00:08"
+   }
+  ]
+ },
+ "motion-67p-outbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "middle-000",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "middle-001",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "middle-002",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "middle-003",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "middle-004",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "middle-005",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "middle-006",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:11"
+   },
+   {
+    "name": "middle-007",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:10"
+   },
+   {
+    "name": "middle-008",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:10"
+   },
+   {
+    "name": "middle-009",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:10"
+   },
+   {
+    "name": "middle-010",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:10"
+   },
+   {
+    "name": "middle-011",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:09"
+   },
+   {
+    "name": "middle-012",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:09"
+   },
+   {
+    "name": "middle-013",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:09"
+   },
+   {
+    "name": "middle-014",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:09"
+   },
+   {
+    "name": "middle-015",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:08"
+   },
+   {
+    "name": "middle-016",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:08"
+   },
+   {
+    "name": "middle-017",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:08"
+   },
+   {
+    "name": "middle-018",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:08"
+   },
+   {
+    "name": "middle-019",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:07"
+   },
+   {
+    "name": "middle-020",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:07"
+   },
+   {
+    "name": "middle-021",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:07"
+   },
+   {
+    "name": "middle-022",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:07"
+   },
+   {
+    "name": "middle-023",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:06"
+   },
+   {
+    "name": "middle-024",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:06"
+   },
+   {
+    "name": "middle-025",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:06"
+   },
+   {
+    "name": "middle-026",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:06"
+   },
+   {
+    "name": "middle-027",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:05"
+   },
+   {
+    "name": "middle-028",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:05"
+   },
+   {
+    "name": "middle-029",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:05"
+   },
+   {
+    "name": "middle-030",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:05"
+   },
+   {
+    "name": "middle-031",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:04"
+   },
+   {
+    "name": "middle-032",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:04"
+   },
+   {
+    "name": "middle-033",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:04"
+   },
+   {
+    "name": "middle-034",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:04"
+   },
+   {
+    "name": "middle-035",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:03"
+   },
+   {
+    "name": "middle-036",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:03"
+   },
+   {
+    "name": "middle-037",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:03"
+   },
+   {
+    "name": "middle-038",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:03"
+   },
+   {
+    "name": "middle-039",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: COMET 67P · DEPARTS IN 04:02"
+   }
+  ]
+ },
+ "motion-alpha-outbound-stage04a-r3-a": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "alpha-a-000",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-001",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-002",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-003",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-004",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:50"
+   },
+   {
+    "name": "alpha-a-005",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:50"
+   },
+   {
+    "name": "alpha-a-006",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:50"
+   },
+   {
+    "name": "alpha-a-007",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:50"
+   },
+   {
+    "name": "alpha-a-008",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:49"
+   },
+   {
+    "name": "alpha-a-009",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:49"
+   },
+   {
+    "name": "alpha-a-010",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:49"
+   },
+   {
+    "name": "alpha-a-011",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:49"
+   },
+   {
+    "name": "alpha-a-012",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:48"
+   },
+   {
+    "name": "alpha-a-013",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:48"
+   },
+   {
+    "name": "alpha-a-014",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:48"
+   },
+   {
+    "name": "alpha-a-015",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:48"
+   },
+   {
+    "name": "alpha-a-016",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:47"
+   },
+   {
+    "name": "alpha-a-017",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:47"
+   },
+   {
+    "name": "alpha-a-018",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:47"
+   },
+   {
+    "name": "alpha-a-019",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:47"
+   },
+   {
+    "name": "alpha-a-020",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:46"
+   },
+   {
+    "name": "alpha-a-021",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:46"
+   },
+   {
+    "name": "alpha-a-022",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:46"
+   },
+   {
+    "name": "alpha-a-023",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:46"
+   },
+   {
+    "name": "alpha-a-024",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:45"
+   },
+   {
+    "name": "alpha-a-025",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:45"
+   },
+   {
+    "name": "alpha-a-026",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:45"
+   },
+   {
+    "name": "alpha-a-027",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:45"
+   },
+   {
+    "name": "alpha-a-028",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:44"
+   },
+   {
+    "name": "alpha-a-029",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:44"
+   },
+   {
+    "name": "alpha-a-030",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:44"
+   },
+   {
+    "name": "alpha-a-031",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:44"
+   },
+   {
+    "name": "alpha-a-032",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:43"
+   },
+   {
+    "name": "alpha-a-033",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:43"
+   },
+   {
+    "name": "alpha-a-034",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:43"
+   },
+   {
+    "name": "alpha-a-035",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:43"
+   },
+   {
+    "name": "alpha-a-036",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:42"
+   },
+   {
+    "name": "alpha-a-037",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:42"
+   },
+   {
+    "name": "alpha-a-038",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:42"
+   },
+   {
+    "name": "alpha-a-039",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:42"
+   }
+  ]
+ },
+ "motion-alpha-outbound-stage04a-r3-cross": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "cross-25-000",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-001",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-002",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-003",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-004",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-005",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-006",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-007",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-25-008",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:18"
+   },
+   {
+    "name": "cross-25-009",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:18"
+   },
+   {
+    "name": "cross-25-010",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:18"
+   },
+   {
+    "name": "cross-25-011",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:18"
+   },
+   {
+    "name": "cross-25-012",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:17"
+   },
+   {
+    "name": "cross-25-013",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:17"
+   },
+   {
+    "name": "cross-25-014",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:17"
+   },
+   {
+    "name": "cross-25-015",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:17"
+   },
+   {
+    "name": "cross-25-016",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:16"
+   },
+   {
+    "name": "cross-25-017",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:16"
+   },
+   {
+    "name": "cross-25-018",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:16"
+   },
+   {
+    "name": "cross-25-019",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:16"
+   },
+   {
+    "name": "cross-25-020",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:15"
+   },
+   {
+    "name": "cross-25-021",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:15"
+   },
+   {
+    "name": "cross-25-022",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:15"
+   },
+   {
+    "name": "cross-25-023",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:15"
+   },
+   {
+    "name": "cross-25-024",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:14"
+   },
+   {
+    "name": "cross-25-025",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:14"
+   },
+   {
+    "name": "cross-25-026",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:14"
+   },
+   {
+    "name": "cross-25-027",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:14"
+   },
+   {
+    "name": "cross-25-028",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:13"
+   },
+   {
+    "name": "cross-25-029",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:13"
+   },
+   {
+    "name": "cross-25-030",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:13"
+   },
+   {
+    "name": "cross-25-031",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:13"
+   },
+   {
+    "name": "cross-25-032",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:12"
+   },
+   {
+    "name": "cross-25-033",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:12"
+   },
+   {
+    "name": "cross-25-034",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:12"
+   },
+   {
+    "name": "cross-25-035",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:12"
+   },
+   {
+    "name": "cross-25-036",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:11"
+   },
+   {
+    "name": "cross-25-037",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:11"
+   },
+   {
+    "name": "cross-25-038",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:11"
+   },
+   {
+    "name": "cross-25-039",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:11"
+   },
+   {
+    "name": "cross-25-040",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:10"
+   },
+   {
+    "name": "cross-25-041",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:10"
+   },
+   {
+    "name": "cross-25-042",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:10"
+   },
+   {
+    "name": "cross-25-043",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:10"
+   },
+   {
+    "name": "cross-25-044",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:09"
+   },
+   {
+    "name": "cross-25-045",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:09"
+   },
+   {
+    "name": "cross-25-046",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:09"
+   },
+   {
+    "name": "cross-25-047",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:09"
+   },
+   {
+    "name": "cross-25-048",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:08"
+   },
+   {
+    "name": "cross-25-049",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:08"
+   },
+   {
+    "name": "cross-25-050",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:08"
+   },
+   {
+    "name": "cross-25-051",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:08"
+   },
+   {
+    "name": "cross-25-052",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:07"
+   },
+   {
+    "name": "cross-25-053",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:07"
+   },
+   {
+    "name": "cross-25-054",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:07"
+   },
+   {
+    "name": "cross-25-055",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:07"
+   },
+   {
+    "name": "cross-25-056",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:06"
+   },
+   {
+    "name": "cross-25-057",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:06"
+   },
+   {
+    "name": "cross-25-058",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:06"
+   },
+   {
+    "name": "cross-25-059",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:06"
+   },
+   {
+    "name": "cross-25-060",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:05"
+   },
+   {
+    "name": "cross-25-061",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:05"
+   },
+   {
+    "name": "cross-25-062",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:05"
+   },
+   {
+    "name": "cross-25-063",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:05"
+   }
+  ]
+ },
+ "motion-alpha-outbound-stage04a-r3-join": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "join-after-000",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:46"
+   },
+   {
+    "name": "join-after-001",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:46"
+   },
+   {
+    "name": "join-after-002",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:46"
+   },
+   {
+    "name": "join-after-003",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:46"
+   },
+   {
+    "name": "join-after-004",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:45"
+   },
+   {
+    "name": "join-after-005",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:45"
+   },
+   {
+    "name": "join-after-006",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:45"
+   },
+   {
+    "name": "join-after-007",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:45"
+   },
+   {
+    "name": "join-after-008",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:44"
+   },
+   {
+    "name": "join-after-009",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:44"
+   },
+   {
+    "name": "join-after-010",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:44"
+   },
+   {
+    "name": "join-after-011",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:44"
+   },
+   {
+    "name": "join-after-012",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:43"
+   },
+   {
+    "name": "join-after-013",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:43"
+   },
+   {
+    "name": "join-after-014",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:43"
+   },
+   {
+    "name": "join-after-015",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:43"
+   },
+   {
+    "name": "join-after-016",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:42"
+   },
+   {
+    "name": "join-after-017",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:42"
+   },
+   {
+    "name": "join-after-018",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:42"
+   },
+   {
+    "name": "join-after-019",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:42"
+   },
+   {
+    "name": "join-after-020",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:41"
+   },
+   {
+    "name": "join-after-021",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:41"
+   },
+   {
+    "name": "join-after-022",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:41"
+   },
+   {
+    "name": "join-after-023",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:41"
+   },
+   {
+    "name": "join-after-024",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:40"
+   },
+   {
+    "name": "join-after-025",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:40"
+   },
+   {
+    "name": "join-after-026",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:40"
+   },
+   {
+    "name": "join-after-027",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:40"
+   },
+   {
+    "name": "join-after-028",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:39"
+   },
+   {
+    "name": "join-after-029",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:39"
+   },
+   {
+    "name": "join-after-030",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:39"
+   },
+   {
+    "name": "join-after-031",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:39"
+   },
+   {
+    "name": "join-after-032",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:38"
+   },
+   {
+    "name": "join-after-033",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:38"
+   },
+   {
+    "name": "join-after-034",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:38"
+   },
+   {
+    "name": "join-after-035",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:38"
+   },
+   {
+    "name": "join-after-036",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:37"
+   },
+   {
+    "name": "join-after-037",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:37"
+   },
+   {
+    "name": "join-after-038",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:37"
+   },
+   {
+    "name": "join-after-039",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:37"
+   },
+   {
+    "name": "join-after-040",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:36"
+   },
+   {
+    "name": "join-after-041",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:36"
+   },
+   {
+    "name": "join-after-042",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:36"
+   },
+   {
+    "name": "join-after-043",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:36"
+   },
+   {
+    "name": "join-after-044",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:35"
+   },
+   {
+    "name": "join-after-045",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:35"
+   },
+   {
+    "name": "join-after-046",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:35"
+   },
+   {
+    "name": "join-after-047",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:35"
+   },
+   {
+    "name": "join-after-048",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:34"
+   },
+   {
+    "name": "join-after-049",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:34"
+   },
+   {
+    "name": "join-after-050",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:34"
+   },
+   {
+    "name": "join-after-051",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:34"
+   },
+   {
+    "name": "join-after-052",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:33"
+   },
+   {
+    "name": "join-after-053",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:33"
+   },
+   {
+    "name": "join-after-054",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:33"
+   },
+   {
+    "name": "join-after-055",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:33"
+   },
+   {
+    "name": "join-after-056",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:32"
+   },
+   {
+    "name": "join-after-057",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:32"
+   },
+   {
+    "name": "join-after-058",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:32"
+   },
+   {
+    "name": "join-after-059",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:32"
+   },
+   {
+    "name": "join-after-060",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:31"
+   },
+   {
+    "name": "join-after-061",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:31"
+   },
+   {
+    "name": "join-after-062",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:31"
+   },
+   {
+    "name": "join-after-063",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:31"
+   }
+  ]
+ },
+ "motion-sgra-outbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "middle-000",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-001",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-002",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-003",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-004",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-005",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-006",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-007",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:29"
+   },
+   {
+    "name": "middle-008",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:28"
+   },
+   {
+    "name": "middle-009",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:28"
+   },
+   {
+    "name": "middle-010",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:28"
+   },
+   {
+    "name": "middle-011",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:28"
+   },
+   {
+    "name": "middle-012",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:27"
+   },
+   {
+    "name": "middle-013",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:27"
+   },
+   {
+    "name": "middle-014",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:27"
+   },
+   {
+    "name": "middle-015",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:27"
+   },
+   {
+    "name": "middle-016",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:26"
+   },
+   {
+    "name": "middle-017",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:26"
+   },
+   {
+    "name": "middle-018",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:26"
+   },
+   {
+    "name": "middle-019",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:26"
+   },
+   {
+    "name": "middle-020",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:25"
+   },
+   {
+    "name": "middle-021",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:25"
+   },
+   {
+    "name": "middle-022",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:25"
+   },
+   {
+    "name": "middle-023",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:25"
+   },
+   {
+    "name": "middle-024",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:24"
+   },
+   {
+    "name": "middle-025",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:24"
+   },
+   {
+    "name": "middle-026",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:24"
+   },
+   {
+    "name": "middle-027",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:24"
+   },
+   {
+    "name": "middle-028",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:23"
+   },
+   {
+    "name": "middle-029",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:23"
+   },
+   {
+    "name": "middle-030",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:23"
+   },
+   {
+    "name": "middle-031",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:23"
+   },
+   {
+    "name": "middle-032",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:22"
+   },
+   {
+    "name": "middle-033",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:22"
+   },
+   {
+    "name": "middle-034",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:22"
+   },
+   {
+    "name": "middle-035",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:22"
+   },
+   {
+    "name": "middle-036",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:21"
+   },
+   {
+    "name": "middle-037",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:21"
+   },
+   {
+    "name": "middle-038",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:21"
+   },
+   {
+    "name": "middle-039",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: SAGITTARIUS A* · DEPARTS IN 03:21"
+   }
+  ]
+ },
+ "tour-alpha-inbound-stage04a-r3": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "demo-final",
+    "phase": "binary",
+    "segment": null,
+    "hud": "BINARY OVERVIEW 00:01"
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:46"
+   },
+   {
+    "name": "to-a",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:25"
+   },
+   {
+    "name": "alpha-a-early",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 06:50"
+   },
+   {
+    "name": "alpha-a",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-restored",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-late",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:45"
+   },
+   {
+    "name": "cross-25",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-50",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:01"
+   },
+   {
+    "name": "cross-50-restored",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:01"
+   },
+   {
+    "name": "cross-75",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 03:43"
+   },
+   {
+    "name": "alpha-b",
+    "phase": "dwell",
+    "segment": "alpha-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 02:12"
+   },
+   {
+    "name": "to-overview",
+    "phase": "dwell",
+    "segment": "to-overview",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:37"
+   },
+   {
+    "name": "overview",
+    "phase": "dwell",
+    "segment": "overview",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:08"
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "segment": "overview",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:01"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: PROXIMA CENTAURI 00:08"
+   }
+  ]
+ },
+ "tour-alpha-outbound-stage04a-r2": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "demo-final",
+    "phase": "binary",
+    "segment": null,
+    "hud": "BINARY OVERVIEW 00:01"
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:46"
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:00"
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 03:53"
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:47"
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "segment": null,
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:01"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: LUHMAN 16 00:08"
+   }
+  ]
+ },
+ "tour-alpha-outbound-stage04a-r3": {
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "captures": [
+   {
+    "name": "demo-final",
+    "phase": "binary",
+    "segment": null,
+    "hud": "BINARY OVERVIEW 00:01"
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:46"
+   },
+   {
+    "name": "to-a",
+    "phase": "dwell",
+    "segment": "to-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 07:25"
+   },
+   {
+    "name": "alpha-a-early",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 06:50"
+   },
+   {
+    "name": "alpha-a",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-restored",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 05:51"
+   },
+   {
+    "name": "alpha-a-late",
+    "phase": "dwell",
+    "segment": "alpha-a",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:45"
+   },
+   {
+    "name": "cross-25",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:19"
+   },
+   {
+    "name": "cross-50",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:01"
+   },
+   {
+    "name": "cross-50-restored",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 04:01"
+   },
+   {
+    "name": "cross-75",
+    "phase": "dwell",
+    "segment": "cross-to-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 03:44"
+   },
+   {
+    "name": "alpha-b",
+    "phase": "dwell",
+    "segment": "alpha-b",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 02:12"
+   },
+   {
+    "name": "to-overview",
+    "phase": "dwell",
+    "segment": "to-overview",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:38"
+   },
+   {
+    "name": "overview",
+    "phase": "dwell",
+    "segment": "overview",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:09"
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "segment": "overview",
+    "hud": "OBSERVING: ALPHA CENTAURI A/B · DEPARTS IN 00:01"
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "segment": null,
+    "hud": "CRUISE: LUHMAN 16 00:09"
+   }
+  ]
+ }
+}

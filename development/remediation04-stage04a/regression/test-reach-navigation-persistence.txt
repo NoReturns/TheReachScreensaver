@@ -1,0 +1,3 @@
+PASS horizon, six origin families, exact 1 km increments and 100,000 repeated voyages
+PASS 24 live captures, reconstructions and continuations in both directions
+exit 0

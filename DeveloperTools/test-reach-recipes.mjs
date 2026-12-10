@@ -36,17 +36,19 @@ for (const [destinationId, row] of authored) {
   assert.deepEqual(timing.timingRecipe(destinationId), { recipeId: id, revision: 1, seconds: row[2] }, destinationId + ' accepted channel');
   for (const [revision, def] of registry.get(id)) if (revision !== 1) candidates.push(def);
 }
-assert.deepEqual(candidates.map(recipes.recipeKey).sort(), ['alpha-binary@2', 'comet-67p@2', 'sagittarius-a@2']);
+// Stage 04A registers alpha-binary@3 beside the Stage 03 candidates; revision 2 stays executable.
+assert.deepEqual(candidates.map(recipes.recipeKey).sort(), ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'sagittarius-a@2']);
 for (const def of candidates) {
   const first = registry.get(def.recipeId).get(1);
   assert.equal(def.status, 'candidate');
   assert.equal(def.demonstrationSeconds, first.demonstrationSeconds, def.recipeId + ' demonstration unchanged');
   if (def.kind === 'alpha-binary') assert.equal(def.shots, first.shots, 'Alpha revision 2 shares the frozen revision 1 shot table');
   if (def.kind === 'sagittarius') assert.equal(def.sequence, first.sequence, 'Sgr A* revision 2 shares the frozen revision 1 segments');
-  assert.equal(timing.timingRecipe(def.destinationId, 'candidate').revision, 2);
+  if (def.revision === 2) assert.equal(timing.timingRecipe(def.destinationId, 'candidate').revision, 2);
+  else assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04a').revision, def.revision);
   assert.notEqual(def.observation.kind, 'hold');
 }
-assert.equal(recipes.recipeRevision({ recipeId: 'alpha-binary', revision: 3 }), undefined, 'unknown revision');
+assert.equal(recipes.recipeRevision({ recipeId: 'alpha-binary', revision: 99 }), undefined, 'unknown revision');
 assert.equal(recipes.recipeRevision({ recipeId: 'alpha-binary', revision: 1 }, 'sgra'), undefined, 'recipe of another destination');
 assert.equal(recipes.recipeRevision({ recipeId: 'alpha-binary', revision: 1.5 }), undefined, 'non-integer revision');
 // 67P revision 2 continues the demonstration's own held turn rate and ease length.

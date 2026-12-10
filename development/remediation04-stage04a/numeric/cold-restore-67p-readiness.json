@@ -1,0 +1,290 @@
+{
+ "coldrestore-67p-outbound-stage04a-r2": {
+  "errors": [],
+  "slowLinkCalls": 0,
+  "readiness": [
+   {
+    "subject": "irregular:comet67p",
+    "episode": 1,
+    "milestones": {
+     "requested": 1028.8999999985099,
+     "cpu-ready": 4688.69999999553,
+     "program-ready": 4880.29999999702,
+     "attached": 4903.79999999702,
+     "first-submit": 4903.79999999702,
+     "first-visible": 5071.79999999702,
+     "recognizable": 6103.79999999702
+    },
+    "notes": {
+     "buildMs": 3659.9,
+     "programMs": 190.7,
+     "programReason": "compiled",
+     "attachedRadiusPx": 138.928
+    },
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "episode": 2,
+    "milestones": {
+     "requested": 1033.6000000014901,
+     "program-ready": 1194.7999999970198
+    },
+    "notes": {
+     "waitMs": 161.2,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:comet-67p@2",
+    "episode": 3,
+    "milestones": {
+     "eligible": 1195.8999999985099,
+     "resource-requested": 1195.8999999985099,
+     "framed": 1195.8999999985099,
+     "midpoint": 1195.8999999985099,
+     "resource-ready": 4903.69999999553,
+     "resource-attached": 4937,
+     "visible": 5103.79999999702
+    },
+    "notes": {
+     "resources": "irregular:comet67p"
+    },
+    "samples": [
+     [
+      1196,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      2204,
+      7.37,
+      137.46,
+      0.502
+     ],
+     [
+      3237,
+      7.37,
+      137.46,
+      0.504
+     ],
+     [
+      4237,
+      7.37,
+      137.46,
+      0.506
+     ],
+     [
+      5237,
+      7.37,
+      137.46,
+      0.508
+     ],
+     [
+      6237,
+      7.37,
+      137.46,
+      0.51
+     ],
+     [
+      7237,
+      7.37,
+      137.46,
+      0.512
+     ],
+     [
+      8237,
+      7.37,
+      137.46,
+      0.514
+     ],
+     [
+      9237,
+      7.37,
+      137.46,
+      0.516
+     ],
+     [
+      10237,
+      7.37,
+      137.46,
+      0.518
+     ],
+     [
+      11237,
+      7.37,
+      137.46,
+      0.52
+     ],
+     [
+      12237,
+      7.37,
+      137.46,
+      0.522
+     ],
+     [
+      13237,
+      7.37,
+      137.46,
+      0.524
+     ],
+     [
+      14237,
+      7.37,
+      137.46,
+      0.526
+     ],
+     [
+      15237,
+      7.37,
+      137.46,
+      0.528
+     ]
+    ]
+   }
+  ]
+ },
+ "coldrestore-67p-outbound-stage03-r2": {
+  "errors": [],
+  "slowLinkCalls": 0,
+  "readiness": [
+   {
+    "subject": "irregular:comet67p",
+    "episode": 1,
+    "milestones": {
+     "requested": 1016.5,
+     "cpu-ready": 4636.60000000149,
+     "program-ready": 4821.39999999851,
+     "attached": 4838.79999999702,
+     "first-submit": 4838.79999999702,
+     "first-visible": 5005.5,
+     "recognizable": 6038.79999999702
+    },
+    "notes": {
+     "buildMs": 3620.2,
+     "programMs": 184,
+     "programReason": "compiled",
+     "attachedRadiusPx": 138.928
+    },
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "episode": 2,
+    "milestones": {
+     "requested": 1020.7999999970198,
+     "program-ready": 1176.2999999970198
+    },
+    "notes": {
+     "waitMs": 155.5,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:comet-67p@2",
+    "episode": 3,
+    "milestones": {
+     "eligible": 1176.7999999970198,
+     "recognizable": 1176.8999999985099,
+     "stable": 1176.8999999985099
+    },
+    "notes": {},
+    "samples": [
+     [
+      1177,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      2205,
+      7.37,
+      137.46,
+      0.502
+     ],
+     [
+      3205,
+      7.37,
+      137.46,
+      0.504
+     ],
+     [
+      4205,
+      7.37,
+      137.46,
+      0.506
+     ],
+     [
+      5206,
+      7.37,
+      137.46,
+      0.508
+     ],
+     [
+      6239,
+      7.37,
+      137.46,
+      0.51
+     ],
+     [
+      7272,
+      7.37,
+      137.46,
+      0.512
+     ],
+     [
+      8272,
+      7.37,
+      137.46,
+      0.514
+     ],
+     [
+      9272,
+      7.37,
+      137.46,
+      0.516
+     ],
+     [
+      10272,
+      7.37,
+      137.46,
+      0.518
+     ],
+     [
+      11272,
+      7.37,
+      137.46,
+      0.52
+     ],
+     [
+      12272,
+      7.37,
+      137.46,
+      0.522
+     ],
+     [
+      13272,
+      7.37,
+      137.46,
+      0.524
+     ],
+     [
+      14272,
+      7.37,
+      137.46,
+      0.526
+     ],
+     [
+      15272,
+      7.37,
+      137.46,
+      0.528
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,283 @@
+{
+  "profiles": {
+    "A": {
+      "total": [
+        133591,
+        290084,
+        446577
+      ],
+      "phases": {
+        "cruise": [
+          109860,
+          259935,
+          410010
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ],
+        "authored": [
+          11343,
+          11343,
+          11343
+        ],
+        "dwell": [
+          7030,
+          13070,
+          19110
+        ],
+        "flyby": [
+          504,
+          882,
+          1260
+        ]
+      },
+      "directedLegs": 498
+    },
+    "B": {
+      "total": [
+        133591,
+        276914,
+        420237
+      ],
+      "phases": {
+        "cruise": [
+          109860,
+          247000,
+          384140
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ],
+        "authored": [
+          11343,
+          11343,
+          11343
+        ],
+        "dwell": [
+          7030,
+          12905,
+          18780
+        ],
+        "flyby": [
+          504,
+          812,
+          1120
+        ]
+      },
+      "directedLegs": 498
+    },
+    "C": {
+      "total": [
+        134437,
+        255798.5,
+        377160
+      ],
+      "phases": {
+        "cruise": [
+          109860,
+          226977.5,
+          344095
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ],
+        "authored": [
+          11343,
+          11343,
+          11343
+        ],
+        "dwell": [
+          7760,
+          11762,
+          15764
+        ],
+        "flyby": [
+          620,
+          862,
+          1104
+        ]
+      },
+      "directedLegs": 498
+    },
+    "D": {
+      "total": [
+        105149,
+        155460,
+        205771
+      ],
+      "phases": {
+        "cruise": [
+          77546,
+          122057,
+          166568
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ],
+        "authored": [
+          11343,
+          11343,
+          11343
+        ],
+        "dwell": [
+          10684,
+          16253,
+          21822
+        ],
+        "flyby": [
+          722,
+          953,
+          1184
+        ]
+      },
+      "directedLegs": 498
+    },
+    "screensaver-log": {
+      "total": [
+        967370.2907216955,
+        986558.2907216955,
+        1005746.2907216955
+      ],
+      "phases": {
+        "cruise": [
+          888929.2907216955,
+          888929.2907216955,
+          888929.2907216955
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ],
+        "authored": [
+          11343,
+          11343,
+          11343
+        ],
+        "dwell": [
+          61740,
+          80550,
+          99360
+        ],
+        "flyby": [
+          504,
+          882,
+          1260
+        ]
+      },
+      "directedLegs": 498
+    },
+    "screensaver-power": {
+      "total": [
+        666006.7947741702,
+        685194.7947741702,
+        704382.7947741702
+      ],
+      "phases": {
+        "cruise": [
+          587565.7947741702,
+          587565.7947741702,
+          587565.7947741702
+        ],
+        "departure": [
+          4854,
+          4854,
+          4854
+        ],
+        "authored": [
+          11343,
+          11343,
+          11343
+        ],
+        "dwell": [
+          61740,
+          80550,
+          99360
+        ],
+        "flyby": [
+          504,
+          882,
+          1260
+        ]
+      },
+      "directedLegs": 498
+    }
+  },
+  "model": {},
+  "replay": {
+    "arrivals": 498,
+    "zero": [
+      106,
+      113,
+      138,
+      177,
+      188,
+      311,
+      322,
+      361,
+      386,
+      393
+    ],
+    "bases": {
+      "provisional": 262,
+      "compatibility": 20,
+      "evaluated": 216
+    },
+    "mileage": 2.838910461285725e+24,
+    "restorations": {
+      "dwell": 3,
+      "departure": 8,
+      "cruise": 8,
+      "flyby": 2,
+      "demonstration": 275,
+      "binary": 18
+    },
+    "boundaries": {
+      "dwell": 6,
+      "departure": 8,
+      "flyby": 2,
+      "demonstration": 275
+    },
+    "arrivalGeometry": {
+      "checked": 160,
+      "pointAnchors": 337,
+      "maxOffAxisDeg": 18.0984073458439,
+      "minDistanceRadii": 3.5999999996063763,
+      "maxDistanceRadii": 329725.35528427776
+    }
+  },
+  "configuration": {
+    "curves": 3,
+    "sha256Vectors": 2,
+    "invalidUpdates": 20
+  },
+  "syntheticEndpointFixtures": {
+    "comet-67p": {
+      "recipe": "comet-67p",
+      "demonstration": 52,
+      "budget": 366.95877879392356,
+      "dwell": 314.95877879392356
+    },
+    "alpha-centauri-ab": {
+      "recipe": "alpha-binary",
+      "demonstration": 88,
+      "budget": 311.46423805039376,
+      "dwell": 223.46423805039376
+    },
+    "sgra": {
+      "recipe": "sagittarius-a",
+      "demonstration": 136,
+      "budget": 490.03114230930805,
+      "dwell": 354.03114230930805
+    }
+  }
+}
+exit 0

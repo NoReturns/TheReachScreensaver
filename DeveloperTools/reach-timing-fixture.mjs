@@ -59,6 +59,10 @@ export async function directorFixture() {
       "  export * as sagittariusModule from './src/reach/ReachSagittariusPreview.ts';",
       ...(existsSync(resolve(web, 'src/reach/ReachRecipeRevisions.ts'))
         ? ["  export * as recipes from './src/reach/ReachRecipeRevisions.ts';"] : []),
+      // Stage 04A modules, present only in trees that have them.
+      ...[['alphaTour', 'src/reach/recipes/AlphaBinaryTourR3.ts'], ['observationReadiness', 'src/reach/ReachObservationReadiness.ts'],
+        ['countdownOverlay', 'src/reach/ReachCountdownOverlay.ts']]
+        .filter(([, path]) => existsSync(resolve(web, path))).map(([name, path]) => `  export * as ${name} from './${path}';`),
       '  export * as director',
     ].join('\n'))
     .replace('function make(saved, selected = route)', 'function make(saved, selected = route, timing)')

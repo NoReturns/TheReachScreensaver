@@ -1,0 +1,908 @@
+{
+ "registry": {
+  "recipes": 139,
+  "revisions": 143,
+  "candidates": [
+   {
+    "key": "comet-67p@2",
+    "observation": {
+     "kind": "body-turn",
+     "degreesPerSecond": 2.2715,
+     "rampSeconds": 7.28
+    }
+   },
+   {
+    "key": "alpha-binary@2",
+    "observation": {
+     "kind": "orbit",
+     "center": "camera-target",
+     "axis": "camera-up",
+     "degreesPerSecond": 0.06,
+     "rampSeconds": 12,
+     "maxDegrees": 24
+    }
+   },
+   {
+    "key": "alpha-binary@3",
+    "observation": {
+     "kind": "binary-tour",
+     "tour": "alpha-binary-tour-r3"
+    }
+   },
+   {
+    "key": "sagittarius-a@2",
+    "observation": {
+     "kind": "orbit",
+     "center": "destination",
+     "axis": "destination-pole",
+     "degreesPerSecond": -0.2,
+     "rampSeconds": 12
+    }
+   }
+  ]
+ },
+ "historicalOutput": {
+  "baseline": "Universe 3b946ea (git archive)",
+  "spatial": 137,
+  "executable": {
+   "alphaShotSeconds": [
+    9,
+    10,
+    8,
+    9,
+    14,
+    10,
+    8,
+    10,
+    10
+   ],
+   "alpha": {
+    "samples": 176,
+    "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+   },
+   "sagittarius": {
+    "samples": 273,
+    "duration": 136,
+    "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+   }
+  },
+  "director": {
+   "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+   "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+   "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+   "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+   "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+   "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+  }
+ },
+ "sequenceRestores": {
+  "comet-67p|outbound|accepted": 7,
+  "comet-67p|outbound|candidate": 7,
+  "comet-67p|inbound|accepted": 7,
+  "comet-67p|inbound|candidate": 7,
+  "alpha-centauri-ab|outbound|accepted": 12,
+  "alpha-centauri-ab|outbound|candidate": 12,
+  "alpha-centauri-ab|inbound|accepted": 12,
+  "alpha-centauri-ab|inbound|candidate": 12,
+  "sgra|outbound|accepted": 18,
+  "sgra|outbound|candidate": 18,
+  "sgra|inbound|accepted": 18,
+  "sgra|inbound|candidate": 18
+ },
+ "coexistence": {
+  "alpha": {
+   "revision1": [
+    {
+     "shot": "cross-to-b",
+     "seconds": 14
+    },
+    {
+     "shot": "approach-b",
+     "seconds": 10
+    },
+    {
+     "shot": "observe-b",
+     "seconds": 8
+    },
+    {
+     "shot": "retract-b",
+     "seconds": 10
+    },
+    {
+     "shot": "final-overview",
+     "seconds": 10
+    }
+   ],
+   "revision90": [
+    {
+     "shot": "cross-to-b",
+     "seconds": 13
+    },
+    {
+     "shot": "approach-b",
+     "seconds": 12
+    },
+    {
+     "shot": "observe-b",
+     "seconds": 7
+    },
+    {
+     "shot": "retract-b",
+     "seconds": 12
+    },
+    {
+     "shot": "final-overview",
+     "seconds": 9
+    }
+   ]
+  },
+  "sagittarius": {
+   "radiusRs": {
+    "revision1": 44.57059293386675,
+    "revision90": 100.92187500000009
+   },
+   "durations": [
+    136,
+    96
+   ]
+  }
+ },
+ "spatialCoexistence": {
+  "comet67p": {
+   "revision1": "accepted shared pose code",
+   "revision90": "test-synthetic-arc",
+   "samples": [
+    {
+     "progress": 0.3942307692307692,
+     "revision1Radii": 2.2497021317728274,
+     "revision90Radii": 7.0000000029296965,
+     "orientationDifferenceDeg": 155.46903631192163
+    },
+    {
+     "progress": 0.49038461538461536,
+     "revision1Radii": 2.1903958258596643,
+     "revision90Radii": 6.999999999124205,
+     "orientationDifferenceDeg": 157.28163545103675
+    },
+    {
+     "progress": 0.6826923076923077,
+     "revision1Radii": 2.719838849387739,
+     "revision90Radii": 7.00000000364803,
+     "orientationDifferenceDeg": 147.57751191972937
+    }
+   ],
+   "sharedEditShiftRevision1Rel": 0.5127936680147537,
+   "sharedEditShiftRevision90Rel": 0,
+   "departureStep": {
+    "positionRel": 0.00004563005751232191,
+    "orientationDeg": 0.0028846153845823327
+   }
+  }
+ },
+ "dwell": {
+  "comet-67p|outbound|r1": {
+   "key": "comet-67p@1",
+   "demonstration": 52,
+   "budget": 503.23375230655074,
+   "dwell": 451.23375230655074,
+   "join": {
+    "positionRel": 8.789424942121294e-9,
+    "orientationDeg": 7.155046728929833e-8,
+    "bodyDeg": 1.5733303515671347e-7
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0.0000013193259046187897
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.00035900258170798113,
+    "bodyDeg": 6.596678700065912e-8,
+    "bodyVsFinalDemonstrationDeg": 0.0005954342428490244
+   },
+   "totalCameraArcDeg": 0
+  },
+  "comet-67p|outbound|r2": {
+   "key": "comet-67p@2",
+   "demonstration": 52,
+   "budget": 481.5363463712856,
+   "dwell": 429.5363463712856,
+   "join": {
+    "positionRel": 8.789424942121294e-9,
+    "orientationDeg": 7.155046728929833e-8,
+    "bodyDeg": 1.573332202824025e-7
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0.01756820928017694
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 100.54945734496151,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 539.9974448696645,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 979.4454323943675,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.00035900258170798113,
+    "bodyDeg": 2.4163239804896395e-7,
+    "bodyVsFinalDemonstrationDeg": 0.0005668136462797415
+   },
+   "totalCameraArcDeg": 0
+  },
+  "comet-67p|inbound|r1": {
+   "key": "comet-67p@1",
+   "demonstration": 52,
+   "budget": 485.0004214094952,
+   "dwell": 433.0004214094952,
+   "join": {
+    "positionRel": 8.789424941784195e-9,
+    "orientationDeg": 7.155049566229077e-8,
+    "bodyDeg": 1.5733302139052623e-7
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0.0000013193263679391402
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 9.169013030533575,
+     "distanceRadii": 5.556977594262773
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 9.169013030533575,
+     "distanceRadii": 5.556977594262773
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 9.169013030533575,
+     "distanceRadii": 5.556977594262773
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.00035900258169421236,
+    "bodyDeg": 6.596668195238356e-8,
+    "bodyVsFinalDemonstrationDeg": 0.0005713830583764732
+   },
+   "totalCameraArcDeg": 0
+  },
+  "comet-67p|inbound|r2": {
+   "key": "comet-67p@2",
+   "demonstration": 52,
+   "budget": 491.2837208714336,
+   "dwell": 439.2837208714336,
+   "join": {
+    "positionRel": 8.789424941784195e-9,
+    "orientationDeg": 7.155049566229077e-8,
+    "bodyDeg": 1.5733320103790397e-7
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0.01717184451121758
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 100.71756522454525,
+     "distanceKm": 9.169013030533575,
+     "distanceRadii": 5.556977594262773
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 539.9975025215111,
+     "distanceKm": 9.169013030533575,
+     "distanceRadii": 5.556977594262773
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 979.2774398184771,
+     "distanceKm": 9.169013030533575,
+     "distanceRadii": 5.556977594262773
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.00035900258169421236,
+    "bodyDeg": 2.37668722693681e-7,
+    "bodyVsFinalDemonstrationDeg": 0.0005796712513111478
+   },
+   "totalCameraArcDeg": 0
+  },
+  "alpha-centauri-ab|outbound|r1": {
+   "key": "alpha-binary@1",
+   "demonstration": 88,
+   "budget": 388.15133408177644,
+   "dwell": 300.15133408177644,
+   "join": {
+    "positionRel": 1.0146242134703706e-8,
+    "orientationDeg": 2.248991783197473e-15,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060833,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060833,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060833,
+     "distanceRadii": null
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.00003590027665337025,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 0
+  },
+  "alpha-centauri-ab|outbound|r2": {
+   "key": "alpha-binary@2",
+   "demonstration": 88,
+   "budget": 307.7794271428138,
+   "dwell": 219.7794271428138,
+   "join": {
+    "positionRel": 1.0146242184716258e-8,
+    "orientationDeg": 2.8801147593558114e-14,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0.00025000499998571014,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0.9586166228568812,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060833,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 6.233322874284485,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060834,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 11.50802912571204,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060835,
+     "distanceRadii": null
+    }
+   ],
+   "endRateDegPerS": 0.0005049949751020853,
+   "departureJoin": {
+    "orientationDeg": 2.4999885271442586e-9,
+    "positionRel": 0.000035900276653404624,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 12.46676562606896
+  },
+  "alpha-centauri-ab|inbound|r1": {
+   "key": "alpha-binary@1",
+   "demonstration": 88,
+   "budget": 363.7324867397547,
+   "dwell": 275.7324867397547,
+   "join": {
+    "positionRel": 1.014624219785868e-8,
+    "orientationDeg": 1.799193426557978e-14,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401503845.637712,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401503845.637712,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401503845.637712,
+     "distanceRadii": null
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.00003590027665347148,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 0
+  },
+  "alpha-centauri-ab|inbound|r2": {
+   "key": "alpha-binary@2",
+   "demonstration": 88,
+   "budget": 430.30138730071485,
+   "dwell": 342.30138730071485,
+   "join": {
+    "positionRel": 1.0146242222863846e-8,
+    "orientationDeg": 1.799193426557978e-14,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0.00025000499999854823,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 1.6937483838042726,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401503845.637712,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 9.908981679021345,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401503845.637713,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 18.124214974238473,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401503845.637714,
+     "distanceRadii": null
+    }
+   ],
+   "endRateDegPerS": 0.0005049949749635993,
+   "departureJoin": {
+    "orientationDeg": 2.5000049701039787e-9,
+    "positionRel": 0.00003590027665349103,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 19.818083235542783
+  },
+  "sgra|outbound|r1": {
+   "key": "sagittarius-a@1",
+   "demonstration": 136,
+   "budget": 595.6768531445414,
+   "dwell": 459.6768531445414,
+   "join": {
+    "positionRel": 1.610683842625642e-8,
+    "orientationDeg": 9.316432314556074e-7,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448048,
+     "distanceRadii": 79.99999999999999
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448048,
+     "distanceRadii": 79.99999999999999
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448048,
+     "distanceRadii": 79.99999999999999
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.0003590027665336435,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 0
+  },
+  "sgra|outbound|r2": {
+   "key": "sagittarius-a@2",
+   "demonstration": 136,
+   "budget": 547.1055134246126,
+   "dwell": 411.1055134246126,
+   "join": {
+    "positionRel": 1.6106838434627658e-8,
+    "orientationDeg": 9.316432342020388e-7,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0.0008333499999843896,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 7.021910468492245,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448051,
+     "distanceRadii": 80.00000000000001
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 39.91035154246127,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.644805,
+     "distanceRadii": 80
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 72.79879261643029,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448048,
+     "distanceRadii": 79.99999999999999
+    }
+   ],
+   "endRateDegPerS": 0.0016833165833113884,
+   "departureJoin": {
+    "orientationDeg": 8.333338211898033e-9,
+    "positionRel": 0.0003590027665336046,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 79.82110267658919
+  },
+  "sgra|inbound|r1": {
+   "key": "sagittarius-a@1",
+   "demonstration": 136,
+   "budget": 506.1115737212822,
+   "dwell": 370.1115737212822,
+   "join": {
+    "positionRel": 1.610683842625642e-8,
+    "orientationDeg": 9.316432314556074e-7,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448048,
+     "distanceRadii": 79.99999999999999
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448048,
+     "distanceRadii": 79.99999999999999
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448048,
+     "distanceRadii": 79.99999999999999
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.0003590027665336435,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 0
+  },
+  "sgra|inbound|r2": {
+   "key": "sagittarius-a@2",
+   "demonstration": 136,
+   "budget": 542.4997872160748,
+   "dwell": 406.49978721607476,
+   "join": {
+    "positionRel": 1.6106838434627658e-8,
+    "orientationDeg": 9.316432342020388e-7,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0.0008333499999843896,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 6.929795944321492,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448051,
+     "distanceRadii": 80.00000000000001
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 39.44977892160746,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448042,
+     "distanceRadii": 79.99999999999994
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 71.96976189889347,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.644804,
+     "distanceRadii": 79.99999999999993
+    }
+   ],
+   "endRateDegPerS": 0.0016833165833773903,
+   "departureJoin": {
+    "orientationDeg": 8.333333722170563e-9,
+    "positionRel": 0.00035900276653362014,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 78.89995743488164
+  },
+  "comet-67p|outbound|r2|long": {
+   "key": "comet-67p@2",
+   "demonstration": 52,
+   "budget": 3600,
+   "dwell": 3548,
+   "join": {
+    "positionRel": 8.789424942121294e-9,
+    "orientationDeg": 7.155046728929833e-8,
+    "bodyDeg": 1.5733319779758268e-7
+   },
+   "startRate": {
+    "camera": 0,
+    "body": 0.015364491874900254
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 785.4841071646454,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 3959.9977654036475,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 0,
+     "bodyTurnDeg": 7134.511423642652,
+     "distanceKm": 9.169013030181917,
+     "distanceRadii": 5.556977594049647
+    }
+   ],
+   "endRateDegPerS": 0,
+   "departureJoin": {
+    "orientationDeg": 0,
+    "positionRel": 0.00035900258170798113,
+    "bodyDeg": 2.1959829034195022e-7,
+    "bodyVsFinalDemonstrationDeg": 0.0046804123847281
+   },
+   "totalCameraArcDeg": 0
+  },
+  "alpha-centauri-ab|outbound|r2|long": {
+   "key": "alpha-binary@2",
+   "demonstration": 88,
+   "budget": 3600,
+   "dwell": 3512,
+   "join": {
+    "positionRel": 1.0146242134703706e-8,
+    "orientationDeg": 2.8801147593558114e-14,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0.000028571999911097316,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 2.3670788640000233,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060833,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 11.999993149714665,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.06083,
+     "distanceRadii": null
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 21.63290743542878,
+     "bodyTurnDeg": 0,
+     "distanceKm": 4401504231.060836,
+     "distanceRadii": null
+    }
+   ],
+   "endRateDegPerS": 0.000057713711463014704,
+   "departureJoin": {
+    "orientationDeg": 2.8571522029864883e-10,
+    "positionRel": 0.000035900276653554854,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 23.999999999714444
+  },
+  "sgra|outbound|r2|long": {
+   "key": "sagittarius-a@2",
+   "demonstration": 136,
+   "budget": 3600,
+   "dwell": 3464,
+   "join": {
+    "positionRel": 1.6106838434627658e-8,
+    "orientationDeg": 9.316432342020388e-7,
+    "bodyDeg": 0
+   },
+   "startRate": {
+    "camera": 0.0008333499999843896,
+    "body": 0
+   },
+   "samples": [
+    {
+     "fraction": 0.1,
+     "cameraArcDeg": 68.07980019999994,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448052,
+     "distanceRadii": 80.00000000000001
+    },
+    {
+     "fraction": 0.5,
+     "cameraArcDeg": 14.800199800000001,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448061,
+     "distanceRadii": 80.0000000000001
+    },
+    {
+     "fraction": 0.9,
+     "cameraArcDeg": 97.68019979999994,
+     "bodyTurnDeg": 0,
+     "distanceKm": 1015209628.6448054,
+     "distanceRadii": 80.00000000000004
+    }
+   ],
+   "endRateDegPerS": 0.001683316583001004,
+   "departureJoin": {
+    "orientationDeg": 8.33335902070483e-9,
+    "positionRel": 0.0003590027665340408,
+    "bodyDeg": 0,
+    "bodyVsFinalDemonstrationDeg": 0
+   },
+   "totalCameraArcDeg": 29.6000000083334
+  }
+ },
+ "reviewIsolation": {
+  "ordinaryKey": "the-reach:journey:development:v17-timing:v10:reach-comoving-chord-v1",
+  "reviewKey": "the-reach:journey:development:v17-timing-review:v10:reach-comoving-chord-v1",
+  "reviewDwellSeconds": 475.0869196858257
+ },
+ "followerSync": {
+  "observationTurnDeg": 134.81787426957288,
+  "sequence": 0
+ },
+ "timing": {
+  "packagedDefaultsUnchanged": true,
+  "catalogueUnchanged": true,
+  "profiles": [
+   "screensaver-power",
+   "screensaver-log",
+   "A",
+   "D",
+   "game-example"
+  ],
+  "powerTravel": {
+   "curve": "power",
+   "referenceKm": [
+    10000000,
+    1e+23
+   ],
+   "powerExponent": 0.12,
+   "boundsSeconds": [
+    600,
+    2700
+   ],
+   "variationFraction": 0
+  }
+ },
+ "approvedEndpoints": []
+}

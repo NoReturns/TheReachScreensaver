@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "revisions": 143,
+ "candidates": [
+  "comet-67p@2",
+  "alpha-binary@2",
+  "alpha-binary@3",
+  "sagittarius-a@2"
+ ],
+ "alphaRuns": 8,
+ "restores": 112,
+ "maxCameraRate": 5.336739352797234,
+ "ordinary": "parker"
+}
+exit 0
