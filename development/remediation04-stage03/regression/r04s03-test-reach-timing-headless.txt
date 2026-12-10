@@ -1,0 +1,2 @@
+PASS headless timing startup, live reload, seek, follower, isolation and last-known-valid restart
+exit 0

@@ -17,6 +17,20 @@ run, and Stage 03 has not started.
   lifecycle verification (section 14.1) and the final checkpoint. No substantive
   correctness defect was found.
 
+**Stage 02 acceptance clarifications** (Aster, recorded at Stage 03,
+REACH-V17-REMEDIATION-04-STAGE-03 section 2; the renderer is unchanged):
+- Stage 02 is accepted and closed at the isolated-development level.
+- The added 0.5–0.9 s cold-restore startup latency is provisionally acceptable.
+  Final startup acceptance is a Stage 06 owner visual decision.
+- The late readiness completion on a disposed engine is minor tracked technical debt.
+- Simultaneous physical-display cold startup remains unverified.
+- Seven Universe files match their accepted-receipt fingerprints directly. `Engine.ts`
+  has timestamp and build provenance but no original accepted fingerprint, because of
+  the corrected receipt-generation defect.
+- Sections 1 and 5 previously described the Stage 02 changes as uncommitted. They were
+  committed locally as Universe `3b946ea` and Screensaver `cdbd96b`; both sections
+  now say so. Nothing was pushed.
+
 Authorization: the owner and Aster authorized Stage 02 implementation in isolated
 development (assignment REACH-V17-REMEDIATION-04-STAGE-02). Stage 01 was accepted and
 closed.
@@ -41,8 +55,8 @@ in the same process. "Baseline" is the committed Stage 01 state (Universe `9819c
 
 | Repository | Branch | Start | End |
 | --- | --- | --- | --- |
-| Universe | `dev/2026-11-15-rendering-checkpoint` | `9819c91` (9819c91e2d6d90ec42dfb97932d8fc9f163dc8ae), clean | Uncommitted: 7 modified files and 1 new file (section 17) |
-| Screensaver | `dev/2026-11-15-host-checkpoint` | `fb285a6` (fb285a6fcf0af717bf03cd43f0f57e2e58795055), clean | Uncommitted: this report, roadmap, evidence and tooling (section 17) |
+| Universe | `dev/2026-11-15-rendering-checkpoint` | `9819c91` (9819c91e2d6d90ec42dfb97932d8fc9f163dc8ae), clean | Committed locally as `3b946ea` (3b946ea7a46aa66de1baa7989ac0648892319637): 7 modified files and 1 new file (section 17) |
+| Screensaver | `dev/2026-11-15-host-checkpoint` | `fb285a6` (fb285a6fcf0af717bf03cd43f0f57e2e58795055), clean | Committed locally as `cdbd96b` (cdbd96ba96dcc89345bccba1d8a93fdc2244dba6): this report, roadmap, evidence and tooling (section 17) |
 
 Not touched:
 - Installed V17 and the Windows screensaver selection.
@@ -160,7 +174,7 @@ slow call is labelled with its program's fragment length and first custom unifor
 
 ## 5. Implemented corrections
 
-Universe (uncommitted; inventory in section 17):
+Universe (committed locally as `3b946ea`; inventory in section 17):
 
 1. **`src/render/RenderReadiness.ts`** (new). Development-only milestone recorder:
    - Enabled only by `reachReadiness=1`.

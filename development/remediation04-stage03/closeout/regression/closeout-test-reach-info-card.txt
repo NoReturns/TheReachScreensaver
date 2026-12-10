@@ -1,0 +1,6 @@
+PASS 250 Earth distance entries, malformed value rejection, card layout, provenance and explorer controls
+PASS five migrated lens cards across 300 refreshes per metric
+PASS Cygnus and Horseshoe rendering across 300 refreshes per metric, shared catalogue integrity and V17 rows
+PASS all Stage 4B cards across 300 refreshes per metric and accepted control metadata
+PASS Stage 4C catalogue precedence, card immutability, and 300 paired R Aquarii refreshes
+exit 0

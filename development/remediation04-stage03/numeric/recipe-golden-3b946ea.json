@@ -1,0 +1,7197 @@
+{
+ "web": "Universe 3b946ea (git archive)",
+ "spatialRecipes": 137,
+ "spatial": {
+  "comet-67p": {
+   "encounter": "comet67p",
+   "seconds": 52,
+   "sha256": "4689c5be2d0253e9505e6f00dafa145368a9b3a7e50db1c67b9d76091282098c"
+  },
+  "halley": {
+   "encounter": "halley-coma",
+   "seconds": 24,
+   "sha256": "2d8f1444ba49ad1957ff6487c1704a2e2c67baf70bf328a50d0c3899cc6cf7cd"
+  },
+  "arrokoth": {
+   "encounter": "arrokoth",
+   "seconds": 48,
+   "sha256": "b21b95a2af490a3ed2374b778a9d3529d50661e3a35c7534dcba1d378c2c696d"
+  },
+  "l-v17-luhman16": {
+   "encounter": "luhman16",
+   "seconds": 44,
+   "sha256": "b3c1d8b9afefbaeff52b1cd10fe8ee1f35daa1353f733597df75d9eaa5bc7a27"
+  },
+  "l-v17-hr8799": {
+   "encounter": "hr8799",
+   "seconds": 48,
+   "sha256": "88035dffa990c72a390142241df7ba0056319ce07dcee8664dfd4cc81f6e547e"
+  },
+  "l-v16-mira": {
+   "encounter": "mira",
+   "seconds": 46,
+   "sha256": "561a5041667b8cd242a2e07528d105218c33b6629c517caa4256e0d777f73a26"
+  },
+  "l-v17-gworionis": {
+   "encounter": "gworionis",
+   "seconds": 50,
+   "sha256": "190959f34f1cd965e6cb54a02a07b7659f9e6642ca05c5245c2ead220bdbf6e5"
+  },
+  "l-v17-wasp121": {
+   "encounter": "wasp121",
+   "seconds": 48,
+   "sha256": "d4d7e2c8b9d744f9b1a815a3f5255c4afff0c1bc7ad0fe91682bca3d0529caf6"
+  },
+  "l-v17-pds70": {
+   "encounter": "pds70",
+   "seconds": 50,
+   "sha256": "406ea0e39e2babc38e82862f45aa08dd96380f355a138edf46c280ba7c7eec03"
+  },
+  "l-v16-ar-scorpii": {
+   "encounter": "ar-scorpii",
+   "seconds": 44,
+   "sha256": "2c18363226df3fe20a7d5de5bb758acc00456a8e7947d5482431931a7f59c8d7"
+  },
+  "l-v17-barnard68": {
+   "encounter": "barnard68",
+   "seconds": 46,
+   "sha256": "22021fd458ee08d10e821d20c0983aa5ef7691ddbb94cd28fcbbaf3294d7726f"
+  },
+  "l-v16-r-aquarii": {
+   "encounter": "r-aquarii",
+   "seconds": 44,
+   "sha256": "29c6a9f2d4f5779bd0c000ea3732d1ec39c716edc245d2a5cdf5b852cbc27b3c"
+  },
+  "l-v17-radcliffe": {
+   "encounter": "radcliffe",
+   "seconds": 56,
+   "sha256": "9866c6d28f05272bec46179d0206f22e645d3fa306180192a4a3ed2ee6da6787"
+  },
+  "l-v17-hh211": {
+   "encounter": "hh211",
+   "seconds": 52,
+   "sha256": "831aba731c47ad016f6662291e051466e83e7e640367f0375ac025019e0a4fca"
+  },
+  "l-v16-guitar-nebula": {
+   "encounter": "guitar-nebula",
+   "seconds": 42,
+   "sha256": "630356441834af5c55b4e048da226db7133335ccea420a6ff3fdf784720f4e94"
+  },
+  "l-v17-epsaur": {
+   "encounter": "epsaur",
+   "seconds": 52,
+   "sha256": "ad4de47516399cae5e2df0919f6903e4cedaabe09dadaa93d2edd613db3679a0"
+  },
+  "l-v16-spaghetti": {
+   "encounter": "spaghetti",
+   "seconds": 43,
+   "sha256": "dde5483912d08c7ae50356d4da95d5c029bf240b18f159113151f80a0ed13d32"
+  },
+  "l-v16-red-rectangle": {
+   "encounter": "red-rectangle",
+   "seconds": 44,
+   "sha256": "48b02757cab0bdb9a5e41bdf3104a68916d5c2fb5b6a28aab793f21152a4fa25"
+  },
+  "l-v16-double-pulsar": {
+   "encounter": "double-pulsar",
+   "seconds": 36,
+   "sha256": "4fcdc1eadbc2f3a94f123ebc7697538fd1954c83dc21da841f81f470b912b56a"
+  },
+  "l-v17-wr140": {
+   "encounter": "wr140",
+   "seconds": 48,
+   "sha256": "af36ca7b3ca122bf9edeeb7f50229afb5cde8f81438cb04eefdc1ca06c2236a8"
+  },
+  "l-v17-llpegasi": {
+   "encounter": "llpegasi",
+   "seconds": 46,
+   "sha256": "79e129e8d7645a6fe01b28e61ae2f4afbea57b97af022d80cad03ee97a3437d5"
+  },
+  "l-v13-boomerang": {
+   "encounter": "boomerang-outflow",
+   "seconds": 37,
+   "sha256": "61f3999008aa5349f9f73c91dbfb679af8807cbdb53c84064ec668a7fd9235aa"
+  },
+  "l-v16-sn1006": {
+   "encounter": "sn1006",
+   "seconds": 43,
+   "sha256": "b8c810076ea68d04702c7d51f1669c7dc10afab431f0b02e690b163ebc0e7e3b"
+  },
+  "l-v16-fleming1": {
+   "encounter": "fleming1",
+   "seconds": 43,
+   "sha256": "fe078fec3ec4638bf006d517b066175a43b6065b015997dd3683b1c84c839fcd"
+  },
+  "star:l3": {
+   "encounter": "eta-homunculus",
+   "seconds": 24,
+   "sha256": "33e6c1537a4771f53fd94ea71c8dd0971220ec713f287445416b2ea9f8fd16bf"
+  },
+  "l-v17-ss433": {
+   "encounter": "ss433",
+   "seconds": 56,
+   "sha256": "9bee5dba7ded4bc5c306cbc6715fbb41d50cad221069c3d084e0e939827bc371"
+  },
+  "l-v16-ck-vul": {
+   "encounter": "ck-vul",
+   "seconds": 34,
+   "sha256": "e202f69448ea39419fba08176a30e06ac4ec39035cf91dd5b664a6cbdfb01d8d"
+  },
+  "l-v17-pa30": {
+   "encounter": "pa30",
+   "seconds": 48,
+   "sha256": "b17125cd07fb024f6a70505192ae22cef4f0c13cfa8276a5b5aa918e087f22a2"
+  },
+  "l-v838-echo": {
+   "encounter": "v838-echo",
+   "seconds": 24,
+   "sha256": "322f02178fe3d4d4edc158d3036793f0fd8f6081b7eb86fe86cb9de22022b3ac"
+  },
+  "l-v17-africa": {
+   "encounter": "africa",
+   "seconds": 58,
+   "sha256": "c1a6d218fb2aa5992214fdbc0fe66c5d89a7520c059973aeb547ae0fe809107e"
+  },
+  "l-sgr-stream": {
+   "encounter": "sagittarius-stream",
+   "seconds": 24,
+   "sha256": "ef4cc121332d8ce8869a885d0b2373052ce4f4d99c66d4ef597136d76155f35f"
+  },
+  "l-v13-fermi": {
+   "encounter": "fermi-bubbles",
+   "seconds": 39,
+   "sha256": "88a6b146999b9014452ceba556e1f7073088bbfe6bffa660684351787b824126"
+  },
+  "l-v17-radioarc": {
+   "encounter": "radioarc",
+   "seconds": 50,
+   "sha256": "2b7386f90f03871114fc483ea3482d599bd70b2ef6ee63a9cf7d9c96f2704156"
+  },
+  "galaxy:g0": {
+   "encounter": "milky-way-exterior",
+   "seconds": 58,
+   "sha256": "8a1752e111c5daa5ef807bd22d6237ca6785e913183cac6b00904fb609c3a5d5"
+  },
+  "l-v16-magellanic-stream": {
+   "encounter": "magellanic-stream",
+   "seconds": 46,
+   "sha256": "5b299314713aa6f68d533e412adcc876d03b1e2dcdf940bc9321d21019320f26"
+  },
+  "l-v13-e0102": {
+   "encounter": "e0102-bands",
+   "seconds": 34,
+   "sha256": "3e724d793e85aa5bce24e6903f417fe83cc3874aed4e047c51fdafa023f7799c"
+  },
+  "l-v13-smcx1": {
+   "encounter": "smcx1-warp",
+   "seconds": 38,
+   "sha256": "e5ed261e9cb07213140203f261fabe0bf789dc0271f3dab89dbf88b57b9a5fc7"
+  },
+  "l-ngc602": {
+   "encounter": "ngc602-nursery",
+   "seconds": 24,
+   "sha256": "931f624b152ac896b9ebf13dc230ce357b0a95c388b8ca7f87e5c5b10bd65c37"
+  },
+  "l-v14-vfts352": {
+   "encounter": "vfts352-contact",
+   "seconds": 42,
+   "sha256": "15d451686044101b3ee19e7f2372983428c3d10597790c12ac436cdd253cea5b"
+  },
+  "l-sn1987a": {
+   "encounter": "sn1987a-shock",
+   "seconds": 24,
+   "sha256": "7c861a422ca5c1ac5015b4977ad6b766f5a9f8302e25a0984f46ddb5253e04b3"
+  },
+  "l-v16-snr0509": {
+   "encounter": "snr0509",
+   "seconds": 45,
+   "sha256": "522324debaf8fea856b98c4d3fd35d625b17e6ea5136ed0f8be2cd4c6835999d"
+  },
+  "l-v12-n49": {
+   "encounter": "n49-shock",
+   "seconds": 28,
+   "sha256": "98731e7d348f2f812bd09ce32e5ec5e59070f463348cba0ee949cb9eeb9d3547"
+  },
+  "l-v13-snr0540": {
+   "encounter": "snr0540-wind",
+   "seconds": 30,
+   "sha256": "f98ac6c3952d04817264c146a6e3dc0a43a8951dd885560ef137f9b6ecfbc854"
+  },
+  "l-v12-n44": {
+   "encounter": "n44-superbubble",
+   "seconds": 26,
+   "sha256": "3296e20df4bde02a3720a3d7776ef74cd9802116c744e89c04e8afd628caeb04"
+  },
+  "l-v13-hh1177": {
+   "encounter": "hh1177-disc",
+   "seconds": 36,
+   "sha256": "a11c43de88025c8d99afeff9d890ea4582ff94f2385b6c6b7e245684a277c0da"
+  },
+  "l-v13-fornax5": {
+   "encounter": "fornax5-nested",
+   "seconds": 36,
+   "sha256": "57ea2c9590b8b27f65fe90d26cc7b92727b8f3e8e390f7648451d87b535e80cb"
+  },
+  "l-v12-ngc6822": {
+   "encounter": "barnard-dust",
+   "seconds": 28,
+   "sha256": "6106275e9b6a457dba1d3b7b15bcdf8376ab1d31cba2e6f8992c5e9896a21fd9"
+  },
+  "l-v13-ngc185": {
+   "encounter": "ngc185-dust",
+   "seconds": 32,
+   "sha256": "6a1f48085c84fa32d6a365b22a132895542bc14b4f88a002bdb592b0aa642336"
+  },
+  "l-v12-m31nova": {
+   "encounter": "m31-recurrent-nova",
+   "seconds": 28,
+   "sha256": "8bc8b4ac77e74adf7a9753f40d8a886d4437bac201101a93fb0c5b9288fcb9c3"
+  },
+  "l-v13-sn1885a": {
+   "encounter": "sn1885-absorption",
+   "seconds": 34,
+   "sha256": "acdc9b845bcf4f7c784acf14dfc4669c56ca56464d7a8413077e40b18c79cc37"
+  },
+  "m33x7": {
+   "encounter": "m33-eclipse",
+   "seconds": 24,
+   "sha256": "0e16c9b3469115ba4f1df4fb675d74691d6d227dce8514cae2f12939422163e0"
+  },
+  "l-v12-wlm": {
+   "encounter": "wlm-sparse",
+   "seconds": 28,
+   "sha256": "7040b692a6a978d83ee833e2eb998a2c1185e5d1bb3b5a08b7ddae4f99de6a33"
+  },
+  "l-v13-ngc300ulx1": {
+   "encounter": "ngc300-ulx-funnel",
+   "seconds": 36,
+   "sha256": "c00cbd1f23f00885a9e8c2ef064cdcf3ffabb92ff6559ebfe601d626d6bb733e"
+  },
+  "l-v15-ngc55": {
+   "encounter": "ngc55-hii",
+   "seconds": 38,
+   "sha256": "ef8cb256ec9b3b7776ce18492be392d4c1654658c4f7170806de27c3e3bd8be2"
+  },
+  "l-v13-s26": {
+   "encounter": "s26-cocoon",
+   "seconds": 36,
+   "sha256": "f35cfa075a1b02319783af171fee02d4fabda1c464490b72b8ac24e772d2d57d"
+  },
+  "l-v13-ngc247": {
+   "encounter": "ngc247-void",
+   "seconds": 30,
+   "sha256": "3406e88b867fdd14673f205a35ecfb506baa6548b9c40db0b7071e2565df4612"
+  },
+  "l-v12-ic342": {
+   "encounter": "ic342-infrared",
+   "seconds": 34,
+   "sha256": "f39efd6a98a2dce4b3c54989afb7d195a1c78c0f15db9b588cca70e7ec4bb2d4"
+  },
+  "l-v15-ngc1569": {
+   "encounter": "ngc1569-clusters",
+   "seconds": 45,
+   "sha256": "3e4ef7099daa745e4166061e03c4e1b693e5635e9d8cc409ebc8638daa66735f"
+  },
+  "l-v13-mrk71": {
+   "encounter": "mrk71-channel",
+   "seconds": 36,
+   "sha256": "ff6464247b3aced9c8c106b1791831b9bc6e41a0c6919c6154fb73cf1ae95b75"
+  },
+  "l-v13-sn1993j": {
+   "encounter": "sn1993j-radio",
+   "seconds": 40,
+   "sha256": "deae6295dbfc950a6e53613c1408398060507aba72b455134c69ad89b81eeba7"
+  },
+  "galaxy:g20": {
+   "encounter": "m82-wind",
+   "seconds": 24,
+   "sha256": "04b4c2c6ea61e1eca1a87b3e0fff50d546880f71935b575168101be6d7f77aa4"
+  },
+  "l-v13-frb20200120e": {
+   "encounter": "frb-cluster",
+   "seconds": 38,
+   "sha256": "de89f4d2c1c770b25d1cb95fc0dda54a18d32eb4d5a353fe9b13138207e67f93"
+  },
+  "l-v15-holmberg2x1": {
+   "encounter": "holmberg2x1-knots",
+   "seconds": 39,
+   "sha256": "5c9576b6196f5d046c60dcc7981a181a494da2ff27d55fac82cc07e45b007e8c"
+  },
+  "l-v12-ngc4449": {
+   "encounter": "ngc4449-starburst",
+   "seconds": 32,
+   "sha256": "d94473130c3fb76eae368a64238e559e2f56b886c9d024010f81e59880eab478"
+  },
+  "l-v15-cloud9": {
+   "encounter": "cloud9-hi",
+   "seconds": 35,
+   "sha256": "e3d688ee66d673594f610786581783d353f6ffc73de3ac7fe01d92f8b78adced"
+  },
+  "l-v15-ngc4214": {
+   "encounter": "ngc4214-cavities",
+   "seconds": 45,
+   "sha256": "b5ec8118557b3f136257a7c89a053cad5776b3054aad83b74bcd1f2b841ffd21"
+  },
+  "l-v15-ngc4490": {
+   "encounter": "ngc4490-bridge",
+   "seconds": 38,
+   "sha256": "7c6467c3c341559ab1576fc2dcff2361f8c4e9339bec7f00520a798f637e8f94"
+  },
+  "l-v12-ngc5474": {
+   "encounter": "ngc5474-offset",
+   "seconds": 30,
+   "sha256": "6e340c06bc420a67dfe021a9d1e3800a9f695c2a7933d4faf777f6a39f63f457"
+  },
+  "l-v13-ngc4631": {
+   "encounter": "ngc4631-radio-halo",
+   "seconds": 37,
+   "sha256": "2d7927b0550c8336124af1c5948716979a11670f44115dc9042d9261dccb0ac2"
+  },
+  "l-v12-ngc5253": {
+   "encounter": "ngc5253-radio",
+   "seconds": 38,
+   "sha256": "970282ff8a1a682d85b55ba3b7d63f8214e2b8e0e7cd0d39a496b22a60b12f25"
+  },
+  "galaxy:g17": {
+   "encounter": "centaurus-outflow",
+   "seconds": 24,
+   "sha256": "8c2b3d8c66d671aaf9290ba11f8ccba858fb2d1801bf01be73a6a6a9a46fc4f4"
+  },
+  "l-v13-circinusmasers": {
+   "encounter": "circinus-masers",
+   "seconds": 39,
+   "sha256": "0486efab3ec63760339c449f2856a5c966acc0ea635d42b8b0652ec1a75e17a8"
+  },
+  "l-v12-ngc404": {
+   "encounter": "mirach-depth",
+   "seconds": 34,
+   "sha256": "61b64c10bcf21f30b8ac0fc8a8880f78f8c5b6e90e6babc047dca9da2288c410"
+  },
+  "l-v12-ngc6946": {
+   "encounter": "fireworks-history",
+   "seconds": 50,
+   "sha256": "e7c306d2ffcc548a9f2911cceabee7928b161692ab80140cdba1f1a7ab5ff2da"
+  },
+  "l-v15-n6946bh1": {
+   "encounter": "n6946bh1-fade",
+   "seconds": 49,
+   "sha256": "a370042d1530a6b460e2590d3dfa89082c20478ddaef2ac35014aca26771201b"
+  },
+  "l-v12-ngc4625": {
+   "encounter": "ngc4625-uv",
+   "seconds": 32,
+   "sha256": "1c6ddf9ad4c93093e998b6a095846bbf789eb24f54a6628a65c66a25b8ba6a7e"
+  },
+  "l-v13-ngc4522": {
+   "encounter": "ngc4522-stripping",
+   "seconds": 36,
+   "sha256": "c4831b81a4ed935cdbbba3eae0e0b2f7f21e2ae3d01e17f9eda552cbcf89763c"
+  },
+  "l-v12-m60ucd1": {
+   "encounter": "m60-ucd1",
+   "seconds": 36,
+   "sha256": "c81308dedc6a15e2d92d4fe4cd3d8797002e457109c818be8d42e2e7d56cc108"
+  },
+  "l-v13-ngc4550": {
+   "encounter": "ngc4550-counterrotation",
+   "seconds": 40,
+   "sha256": "fbb312b76f619bf0dfb0f1a835cc490ce0ef6dafb586f89d34aa54bd2feb7891"
+  },
+  "galaxy:g25": {
+   "encounter": "virgo-jet",
+   "seconds": 24,
+   "sha256": "44ed8387c711665d7944f2f314e696049dc5151bd7a09402bc6adc68ad965a3a"
+  },
+  "l-markarian-chain": {
+   "encounter": "markarian-chain",
+   "seconds": 24,
+   "sha256": "8d117af81d9b60d0c94362c239873618d327ca6518b715d161126eed3bcfde2b"
+  },
+  "l-v15-ic3418": {
+   "encounter": "ic3418-fireballs",
+   "seconds": 36,
+   "sha256": "2495fe51724e2d7eae43a64bae5b8086afad74b22c404d636a5a7c7807cc01ba"
+  },
+  "l-v13-m49": {
+   "encounter": "m49-shells",
+   "seconds": 38,
+   "sha256": "50fe61ff6b3670304e12ccbfd0491c2a1cfbb3d547dabd35012edeb59a60df71"
+  },
+  "l-v16-virgo-bridge": {
+   "encounter": "virgo-bridge",
+   "seconds": 34,
+   "sha256": "f36490e0caf51bed632384608a679cf338b32a115003bc6f90cdf399baed5ed2"
+  },
+  "l-v12-ngc4532": {
+   "encounter": "virgo-hydrogen",
+   "seconds": 38,
+   "sha256": "6b7654beb77cdaa66560988d66555a39956c7b380de5472bc8bf07f7b07af95a"
+  },
+  "galaxy:g54": {
+   "encounter": "antennae-tails",
+   "seconds": 24,
+   "sha256": "68124b05d8a801962f489de1e8323ae0a1d5703b6a923690471559b59be29243"
+  },
+  "l-v15-ngc4651": {
+   "encounter": "ngc4651-umbrella",
+   "seconds": 40,
+   "sha256": "2859c85c2a09661b3b9256aa025b08c4a3f45c2fa6e12192d3dc70daec11c150"
+  },
+  "l-v15-ngc3079": {
+   "encounter": "ngc3079-bubbles",
+   "seconds": 40,
+   "sha256": "a06734c168feb0178993d69f4be81c85bab0248d67772eb25021ea9aa98277e1"
+  },
+  "l-v12-m77": {
+   "encounter": "m77-cone",
+   "seconds": 28,
+   "sha256": "b4e6878c198633f8a5c8357ceb503deb9438e4aa0077ebe6d89d60acd8bbe832"
+  },
+  "l-v15-leda074886": {
+   "encounter": "leda074886-box",
+   "seconds": 42,
+   "sha256": "4b6e0e54a1e084c283ee386ad797947e32f683e373d73fab201d7e9f554481cc"
+  },
+  "l-v14-df2": {
+   "encounter": "ngc1052df2-clusters",
+   "seconds": 45,
+   "sha256": "a0fdbd0d16d4404a7bdee85343f62209824d8eb6020ddfcd3940833be6da696e"
+  },
+  "galaxy:g51": {
+   "encounter": "fornax-lobes",
+   "seconds": 24,
+   "sha256": "cb9cca38635ad06baa04de0901e290abbd4b9a613712197e404865a566a0e45b"
+  },
+  "l-v15-ngc3314": {
+   "encounter": "ngc3314-overlap",
+   "seconds": 38,
+   "sha256": "c05762532e56a8ad600aafc326cc1cd36bc652a73b99dad89d7d7bacc42b837e"
+  },
+  "l-ngc4650a": {
+   "encounter": "ngc4650a-polar-ring",
+   "seconds": 24,
+   "sha256": "e62830c771f43947eb1ed0f4b277a3e6b8328326bb252768c921d76024d476a1"
+  },
+  "l-v14-gw170817": {
+   "encounter": "gw170817-kilonova",
+   "seconds": 49,
+   "sha256": "8d1ac8fe3955adad533cae7af4524b2a2703a21c893db47b7367c80f898488fd"
+  },
+  "l-v16-ngc4622": {
+   "encounter": "ngc4622",
+   "seconds": 45,
+   "sha256": "577e33b3989d3ac9bf1ff00672850cf39811e0e494afffc89e52f254a24850bf"
+  },
+  "l-v14-ngc5291": {
+   "encounter": "ngc5291-debris",
+   "seconds": 48,
+   "sha256": "3b671280b975d7a300189404b83b2b3c06b6262907d4687b5fa3f3457fd728d5"
+  },
+  "l-v15-at2018cow": {
+   "encounter": "at2018cow-decay",
+   "seconds": 39,
+   "sha256": "d4e5061003977370ed2241b80652b27629c1f088feec8e95db9f679830a03019"
+  },
+  "l-v14-ngc6240": {
+   "encounter": "ngc6240-nuclei",
+   "seconds": 48,
+   "sha256": "1b1a81f25bc31d31e357e6a387a7f1ddb36306d5c6233051c3875d674a5f28de"
+  },
+  "l-v15-ngc4676": {
+   "encounter": "ngc4676-mice",
+   "seconds": 40,
+   "sha256": "8099cf9fa11719a767cb8a697c8e900de87191c66524bb5584df9bff4f593b14"
+  },
+  "l-v14-abell1367": {
+   "encounter": "abell1367-cloud",
+   "seconds": 42,
+   "sha256": "b066d28e086baad46f827650015c4da6661e43db8e173c8d48e33f0cdf25f718"
+  },
+  "l-v16-penguin-egg": {
+   "encounter": "penguin-egg",
+   "seconds": 44,
+   "sha256": "02a81236dea7d85466bca596995dcb4f2ef822bdfe22ea6dcc143eaebcd5a29a"
+  },
+  "l-v16-at2019qiz": {
+   "encounter": "at2019qiz",
+   "seconds": 36,
+   "sha256": "f65595c7c7d77090bc33dc4d23afa050479a5de69531afc84cf164849a8facfb"
+  },
+  "l-v17-threec75": {
+   "encounter": "threec75",
+   "seconds": 54,
+   "sha256": "791ea4b5aa3671fa82532e309e42990d873ce80f643197b21565e7e3f6cd5f8a"
+  },
+  "l-v14-ngc1275": {
+   "encounter": "perseus-filaments",
+   "seconds": 44,
+   "sha256": "df91b65ec323433020a33acd736b8939cfb7d0e83b7fbf35b539c97a6e410c09"
+  },
+  "l-v16-taffy": {
+   "encounter": "taffy",
+   "seconds": 44,
+   "sha256": "b7a930a81bfcc987f6a2133e9c6fb60b19796b24766a311bbb5e7fccb6ead086"
+  },
+  "l-v14-ugc3697": {
+   "encounter": "ugc3697-warp",
+   "seconds": 45,
+   "sha256": "2a3a14b6b4fc6eb1b63cfe2011da3fab43b476f166b9a4a0149021982023cad8"
+  },
+  "l-v15-am0644": {
+   "encounter": "am0644-ring",
+   "seconds": 40,
+   "sha256": "19fc267b87678c583d0bd6fdc6e13cfd0013a4983f7f4eb016aa32f56e36e15b"
+  },
+  "l-v15-pictora": {
+   "encounter": "pictora-hotspot",
+   "seconds": 44,
+   "sha256": "56825b8944283323a3234c1fb8e11f75bbdc8d07a57bf96b5e3c86c7468b80f9"
+  },
+  "l-v14-abell3376": {
+   "encounter": "abell3376-relics",
+   "seconds": 43,
+   "sha256": "983d40005b547fe7d1d1eabe4d957677ab8c8518578d462965bf4ca9b0611a02"
+  },
+  "l-v14-einsteincross": {
+   "encounter": "einstein-cross",
+   "seconds": 40,
+   "sha256": "89a33d8b1071823ecc9af80e3c0216ad132132fc275cd27773926a19d7a8cb10"
+  },
+  "l-v15-jo206": {
+   "encounter": "jo206-tendrils",
+   "seconds": 41,
+   "sha256": "f968e05b1d6eeca49aaf68811b9bb3efc2e8ad76b377892870c7a414f8b4a179"
+  },
+  "l-v14-bootes": {
+   "encounter": "bootes-void",
+   "seconds": 46,
+   "sha256": "a8078f44bafbdcf5260b1d0f9fcbabd0963edb5a037bd86b7479a43fb1faf5de"
+  },
+  "l-v14-sloan": {
+   "encounter": "sloan-wall",
+   "seconds": 46,
+   "sha256": "9e2bc5b727777a929961f8effe0edf6b60aff958e5a94863d492a44deb83f10e"
+  },
+  "l-v16-3c321": {
+   "encounter": "3c321",
+   "seconds": 45,
+   "sha256": "514a01fd96ccef707c688cdafe7e4ce6003d079c3be45cf5489fa0b1796bf16d"
+  },
+  "l-tadpole": {
+   "encounter": "tadpole-tail",
+   "seconds": 24,
+   "sha256": "c283fcc9b438857057980491e0606e7e4d21741e56d7f7f23e26f042d74870b2"
+  },
+  "l-v15-arp194": {
+   "encounter": "arp194-splash",
+   "seconds": 39,
+   "sha256": "e0cceb17529642620a477b414c2b621d1e1bce8d2010d47c66a519dbd9a9dadb"
+  },
+  "l-v14-hannysvoorwerp": {
+   "encounter": "voorwerp-echo",
+   "seconds": 43,
+   "sha256": "be6617331c291357ee7ff754bfd670e5e5695f2fb739e0757cc255f1910ce2d7"
+  },
+  "l-v16-3c236": {
+   "encounter": "3c236",
+   "seconds": 58,
+   "sha256": "8fc84f0b6ada1740bf2e94afa6fc493535baad52b709497a37d9d52799af6baa"
+  },
+  "l-v14-quipu": {
+   "encounter": "quipu-survey",
+   "seconds": 47,
+   "sha256": "d829197fadb99d0004bb878a3ecd57def306ea7058ee3d2fb171cdbb28fdefb7"
+  },
+  "l-v14-3c273": {
+   "encounter": "quasar-273",
+   "seconds": 47,
+   "sha256": "170bd186a832fb384a67d72bc7d6fe892afe5ea5720f6120fbceefe99774fe8c"
+  },
+  "l-v16-zigzag": {
+   "encounter": "zigzag",
+   "seconds": 30,
+   "sha256": "d07ea41d3bb048cb155882d5d202be50940a3d96e806044813e2ef383b69786f"
+  },
+  "l-v17-j1531": {
+   "encounter": "j1531",
+   "seconds": 52,
+   "sha256": "9ee2387939b9df5c7a2e7681ccd30d0e3d909a2c1849d3ceb15142f7cb30d185"
+  },
+  "l-v14-refsdal": {
+   "encounter": "refsdal-delay",
+   "seconds": 52,
+   "sha256": "5107e2510ada2b74adf256cd28be955f1eadfd72f83497147b137bcfbeac2744"
+  },
+  "l-v16-3c279": {
+   "encounter": "3c279",
+   "seconds": 42,
+   "sha256": "82f6a0f98ecb29534ae11aac2e6a65d1e60cfcd90bed5f9280e77bc2ad3dd236"
+  },
+  "l-v14-sunburst": {
+   "encounter": "sunburst-arcs",
+   "seconds": 48,
+   "sha256": "a15158b5c28b16c64b1ba256016b2018dd752adbf3b087325ba903fd3c2fba41"
+  },
+  "l-v14-bullet": {
+   "encounter": "bullet-cluster",
+   "seconds": 45,
+   "sha256": "31ae8ce21f805db0bd0b6cb4c5c8d8a849e11bda7650e4c95f0ffd76caf8f1db"
+  },
+  "l-v14-at2022tsd": {
+   "encounter": "at2022tsd-flares",
+   "seconds": 54,
+   "sha256": "8b04fa0eb05e702842701033ada6d7b7737ec581586b5ae40a2fdb2f3480f17a"
+  },
+  "l-v16-dragon-arc": {
+   "encounter": "dragon-arc",
+   "seconds": 42,
+   "sha256": "815d12ba932cb2a35d6fb221d11394855ce62a4c8e924688012822321e15d56e"
+  },
+  "l-v15-rbh1": {
+   "encounter": "rbh1-wake",
+   "seconds": 46,
+   "sha256": "f434a986ca0d79e52ac4cd212498342687f67084361a6a9b4b2b40d03239d4f6"
+  },
+  "l-v14-j0313": {
+   "encounter": "j0313-shell",
+   "seconds": 49,
+   "sha256": "af21aa0ec0e355a839c02be811649aaed9580dd621d3a0d5db6cd9c24e5f1d0e"
+  },
+  "l-v17-slug": {
+   "encounter": "slug",
+   "seconds": 54,
+   "sha256": "5edf77f06c154979de7c8b042c6ea1e43075e1e7f5f1c6febba12da482b0f957"
+  },
+  "l-v15-orc1": {
+   "encounter": "orc1-radio",
+   "seconds": 44,
+   "sha256": "beb7c196b68987ec22616732b07878069134ff5ba7ab9d74b8cda3d21482f578"
+  },
+  "l-v15-infinity": {
+   "encounter": "infinity-rings",
+   "seconds": 48,
+   "sha256": "3fd71777a770c03d789e559489236b2d1fda776b2d8865f17fc8abb34d24d864"
+  },
+  "l-v15-at2022cmc": {
+   "encounter": "at2022cmc-beamed",
+   "seconds": 40,
+   "sha256": "3364eb9d3c54d27543963b171b841c3d46416ab97cec74899bd90bd9780eca24"
+  },
+  "l-hoag": {
+   "encounter": "hoag-ring",
+   "seconds": 24,
+   "sha256": "c1fbc19bcdffee58c616fe13113952761443763809e33ba6de2da8c77df50cdf"
+  },
+  "l-v14-herculesa": {
+   "encounter": "hercules-rings",
+   "seconds": 45,
+   "sha256": "bc3d7529cad715f31e552ecf01765561ee88d235d995cef0aa942195aae3006e"
+  }
+ },
+ "executable": {
+  "alphaShotSeconds": [
+   9,
+   10,
+   8,
+   9,
+   14,
+   10,
+   8,
+   10,
+   10
+  ],
+  "alpha": {
+   "samples": 176,
+   "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+  },
+  "sagittarius": {
+   "samples": 273,
+   "duration": 136,
+   "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+  }
+ },
+ "director": {
+  "comet-67p|outbound": {
+   "samples": [
+    {
+     "t": 0,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      7.02791041881,
+      -1.66907288879,
+      -6.12164974213
+     ],
+     "quaternion": [
+      -0.181675090009,
+      0.870057994383,
+      -0.242904408961,
+      0.388575213038
+     ],
+     "body": [
+      -0.13952763421,
+      0.776412972208,
+      -0.386261908842,
+      0.478034176243
+     ]
+    },
+    {
+     "t": 2,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      6.8128457889,
+      -1.65999518335,
+      -5.96265769005
+     ],
+     "quaternion": [
+      -0.179703482226,
+      0.870852524777,
+      -0.244210033877,
+      0.386890162603
+     ],
+     "body": [
+      -0.137422120875,
+      0.779004663328,
+      -0.387015999185,
+      0.473799020243
+     ]
+    },
+    {
+     "t": 4,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      6.25183666497,
+      -1.64113172144,
+      -5.56275749207
+     ],
+     "quaternion": [
+      -0.173623721158,
+      0.873479237764,
+      -0.247918192352,
+      0.381346816622
+     ],
+     "body": [
+      -0.13108139743,
+      0.786640802001,
+      -0.389209314095,
+      0.461009789154
+     ]
+    },
+    {
+     "t": 6,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      5.48396864533,
+      -1.61490879953,
+      -5.02574288845
+     ],
+     "quaternion": [
+      -0.163370870056,
+      0.877941257584,
+      -0.253945663678,
+      0.371538298092
+     ],
+     "body": [
+      -0.120436627931,
+      0.798900163263,
+      -0.39263372446,
+      0.439422696509
+     ]
+    },
+    {
+     "t": 8,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.65502823889,
+      -1.57886809111,
+      -4.44959759712
+     ],
+     "quaternion": [
+      -0.149254445186,
+      0.883910115535,
+      -0.262124246124,
+      0.357375010096
+     ],
+     "body": [
+      -0.105665853613,
+      0.814777717109,
+      -0.396863893937,
+      0.409232267512
+     ]
+    },
+    {
+     "t": 10,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.94096139818,
+      -1.51244460046,
+      -3.90966236591
+     ],
+     "quaternion": [
+      -0.134938706689,
+      0.889143993129,
+      -0.271277613272,
+      0.34296204084
+     ],
+     "body": [
+      -0.0898535451535,
+      0.830357009579,
+      -0.400740019656,
+      0.376617861648
+     ]
+    },
+    {
+     "t": 12,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.40824135393,
+      -1.45685110241,
+      -3.55163502693
+     ],
+     "quaternion": [
+      -0.119711531181,
+      0.89571069091,
+      -0.278642717095,
+      0.325161104227
+     ],
+     "body": [
+      -0.073900034788,
+      0.844631423184,
+      -0.403986395549,
+      0.34341161314
+     ]
+    },
+    {
+     "t": 14,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.9577024281,
+      -1.42233714461,
+      -3.34621024132
+     ],
+     "quaternion": [
+      -0.0994994928889,
+      0.905656389294,
+      -0.284638950807,
+      0.29810572475
+     ],
+     "body": [
+      -0.0578303929364,
+      0.85757852615,
+      -0.406597920043,
+      0.309665704521
+     ]
+    },
+    {
+     "t": 16,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.55610334873,
+      -1.37879440188,
+      -3.20913541317
+     ],
+     "quaternion": [
+      -0.0759979291123,
+      0.916987403607,
+      -0.289007771054,
+      0.264259199776
+     ],
+     "body": [
+      -0.0416698725149,
+      0.869177972527,
+      -0.408570489212,
+      0.275433166382
+     ]
+    },
+    {
+     "t": 18,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.22786070406,
+      -1.30503415316,
+      -3.09365570545
+     ],
+     "quaternion": [
+      -0.053762967535,
+      0.927278190006,
+      -0.290251198265,
+      0.230258427785
+     ],
+     "body": [
+      -0.0254438692525,
+      0.879411534166,
+      -0.409901003229,
+      0.240767794035
+     ]
+    },
+    {
+     "t": 20,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.01263225079,
+      -1.18995164335,
+      -2.95895779133
+     ],
+     "quaternion": [
+      -0.0389314701491,
+      0.934717985006,
+      -0.287065165727,
+      0.205864566558
+     ],
+     "body": [
+      -0.0091778817822,
+      0.88826312936,
+      -0.410587371234,
+      0.20572406298
+     ]
+    },
+    {
+     "t": 22,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      1.96322797239,
+      -1.03475182503,
+      -2.77281665802
+     ],
+     "quaternion": [
+      -0.0400737746142,
+      0.937435120422,
+      -0.278891397301,
+      0.204521578565
+     ],
+     "body": [
+      0.00710252842892,
+      0.895718848116,
+      -0.410628514622,
+      0.170357043293
+     ]
+    },
+    {
+     "t": 24,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.17985699326,
+      -0.900329820812,
+      -2.58460891247
+     ],
+     "quaternion": [
+      -0.0661148293784,
+      0.929913767549,
+      -0.270553330676,
+      0.240187654802
+     ],
+     "body": [
+      0.0233717772491,
+      0.901766974016,
+      -0.410024368738,
+      0.134722313088
+     ]
+    },
+    {
+     "t": 26,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.60884409398,
+      -0.828317150474,
+      -2.45488476753
+     ],
+     "quaternion": [
+      -0.106850703401,
+      0.909606965134,
+      -0.267940686774,
+      0.299008168005
+     ],
+     "body": [
+      0.0396042980861,
+      0.906398002628,
+      -0.408775882977,
+      0.0988758711762
+     ]
+    },
+    {
+     "t": 28,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.11629081517,
+      -0.797351591289,
+      -2.37869083881
+     ],
+     "quaternion": [
+      -0.145024986065,
+      0.882478460837,
+      -0.269772646926,
+      0.356962517005
+     ],
+     "body": [
+      0.0557745820649,
+      0.909604656443,
+      -0.406885019294,
+      0.062874049069
+     ]
+    },
+    {
+     "t": 30,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.58305796981,
+      -0.758692167699,
+      -2.3232562542
+     ],
+     "quaternion": [
+      -0.175007596548,
+      0.856405471767,
+      -0.27074062394,
+      0.403288387666
+     ],
+     "body": [
+      0.0718572181133,
+      0.911381896309,
+      -0.40435474912,
+      0.0267734224514
+     ]
+    },
+    {
+     "t": 32,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.91206778586,
+      -0.639730483294,
+      -2.22964572906
+     ],
+     "quaternion": [
+      -0.202353118358,
+      0.832710342596,
+      -0.266344308589,
+      0.441256626134
+     ],
+     "body": [
+      0.087826932895,
+      0.911726929351,
+      -0.40118904869,
+      -0.00936927772344
+     ]
+    },
+    {
+     "t": 34,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.06603499502,
+      -0.357181377709,
+      -2.01051807404
+     ],
+     "quaternion": [
+      -0.237987880835,
+      0.802988137547,
+      -0.254626159485,
+      0.483463895695
+     ],
+     "body": [
+      0.103658630526,
+      0.910639213362,
+      -0.3973928928,
+      -0.0454972543849
+     ]
+    },
+    {
+     "t": 36,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.15423645824,
+      0.0845447704196,
+      -1.65353691578
+     ],
+     "quaternion": [
+      -0.285263631895,
+      0.755711977607,
+      -0.240016513486,
+      0.538438613468
+     ],
+     "body": [
+      0.119327432012,
+      0.908120457651,
+      -0.392972246985,
+      -0.0815537336001
+     ]
+    },
+    {
+     "t": 38,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.29293891788,
+      0.617358677089,
+      -1.23289132118
+     ],
+     "quaternion": [
+      -0.332487172307,
+      0.692605583734,
+      -0.228416851946,
+      0.597976192986
+     ],
+     "body": [
+      0.134808714343,
+      0.904174620362,
+      -0.387934058144,
+      -0.117482053792
+     ]
+    },
+    {
+     "t": 40,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.56275737286,
+      1.15734303743,
+      -0.844736456871
+     ],
+     "quaternion": [
+      -0.364850739055,
+      0.632231241399,
+      -0.222111452628,
+      0.646400880431
+     ],
+     "body": [
+      0.150078149192,
+      0.898807902247,
+      -0.382286243626,
+      -0.153225754781
+     ]
+    },
+    {
+     "t": 42,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      5.00689669698,
+      1.61938804388,
+      -0.597132444382
+     ],
+     "quaternion": [
+      -0.379906188648,
+      0.595080278992,
+      -0.219273667992,
+      0.673401669071
+     ],
+     "body": [
+      0.16511174114,
+      0.892028736928,
+      -0.376037678788,
+      -0.188728666511
+     ]
+    },
+    {
+     "t": 44,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      5.69062858075,
+      2.15681797266,
+      -0.43378174305
+     ],
+     "quaternion": [
+      -0.390936902042,
+      0.570610347385,
+      -0.215371009304,
+      0.689338449841
+     ],
+     "body": [
+      0.179885865392,
+      0.883847777643,
+      -0.369198183044,
+      -0.223934997318
+     ]
+    },
+    {
+     "t": 46,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      6.55384535342,
+      2.73504948616,
+      -0.329587459564
+     ],
+     "quaternion": [
+      -0.398021950296,
+      0.556451770329,
+      -0.212263051989,
+      0.697770987603
+     ],
+     "body": [
+      0.193569861687,
+      0.874852944503,
+      -0.362211169868,
+      -0.256838670304
+     ]
+    },
+    {
+     "t": 48,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      7.41228260845,
+      3.27481441945,
+      -0.258593797684
+     ],
+     "quaternion": [
+      -0.40242971226,
+      0.548419480066,
+      -0.210132303678,
+      0.702232736011
+     ],
+     "body": [
+      0.203359272371,
+      0.867536260761,
+      -0.356806991623,
+      -0.280561247028
+     ]
+    },
+    {
+     "t": 50,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      8.06732798368,
+      3.67651780695,
+      -0.216202974319
+     ],
+     "quaternion": [
+      -0.404986332055,
+      0.544236316787,
+      -0.208813429557,
+      0.704407448836
+     ],
+     "body": [
+      0.209161018657,
+      0.862837177141,
+      -0.353437252147,
+      -0.294696085507
+     ]
+    },
+    {
+     "t": 52,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      8.3252280876,
+      3.83683548868,
+      -0.200176596642
+     ],
+     "quaternion": [
+      -0.405982974901,
+      0.54272726312,
+      -0.208281237856,
+      0.705155208386
+     ],
+     "body": [
+      0.211082610404,
+      0.861219573632,
+      -0.352292995269,
+      -0.299390419123
+     ]
+    },
+    {
+     "t": 54,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      12.6543466896,
+      5.83198994398,
+      -0.304268479347
+     ],
+     "quaternion": [
+      -0.405982974901,
+      0.54272726312,
+      -0.208281237856,
+      0.705155208386
+     ],
+     "body": [
+      0.211082618515,
+      0.861219566739,
+      -0.352292990409,
+      -0.29939043895
+     ]
+    },
+    {
+     "t": 56,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      22.97762952,
+      10.5896659493,
+      -0.552487373352
+     ],
+     "quaternion": [
+      -0.409134185954,
+      0.505529876414,
+      -0.180337019227,
+      0.737920945246
+     ],
+     "body": [
+      0.211082626625,
+      0.861219559847,
+      -0.35229298555,
+      -0.299390458777
+     ]
+    }
+   ],
+   "sha256": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f"
+  },
+  "comet-67p|inbound": {
+   "samples": [
+    {
+     "t": 0,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      7.02790991962,
+      -1.66907329112,
+      -6.12165021896
+     ],
+     "quaternion": [
+      -0.181675064668,
+      0.870058014598,
+      -0.24290441046,
+      0.388575178687
+     ],
+     "body": [
+      -0.139527615957,
+      0.776412994797,
+      -0.386261915436,
+      0.478034139554
+     ]
+    },
+    {
+     "t": 2,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      6.81284530461,
+      -1.65999557078,
+      -5.96265816689
+     ],
+     "quaternion": [
+      -0.17970345691,
+      0.87085254488,
+      -0.244210035373,
+      0.386890128168
+     ],
+     "body": [
+      -0.137422102587,
+      0.779004685717,
+      -0.387016005679,
+      0.473798983431
+     ]
+    },
+    {
+     "t": 4,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      6.25183620304,
+      -1.64113207161,
+      -5.5627579689
+     ],
+     "quaternion": [
+      -0.173623695908,
+      0.873479257509,
+      -0.247918193828,
+      0.381346781932
+     ],
+     "body": [
+      -0.131081379038,
+      0.786640823786,
+      -0.389209320289,
+      0.461009751982
+     ]
+    },
+    {
+     "t": 6,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      5.48396822065,
+      -1.614909105,
+      -5.02574324608
+     ],
+     "quaternion": [
+      -0.16337084491,
+      0.87794127671,
+      -0.253945665103,
+      0.371538262979
+     ],
+     "body": [
+      -0.120436609377,
+      0.798900184028,
+      -0.392633730151,
+      0.439422658757
+     ]
+    },
+    {
+     "t": 8,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.65502785146,
+      -1.57886835188,
+      -4.44959783554
+     ],
+     "quaternion": [
+      -0.149254420191,
+      0.883910133788,
+      -0.262124247457,
+      0.357374974411
+     ],
+     "body": [
+      -0.10566583486,
+      0.814777736447,
+      -0.39686389893,
+      0.409232229009
+     ]
+    },
+    {
+     "t": 10,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.94096104801,
+      -1.51244481653,
+      -3.90966260433
+     ],
+     "quaternion": [
+      -0.134938681904,
+      0.8891440105,
+      -0.271277614516,
+      0.342962004571
+     ],
+     "body": [
+      -0.0898535262165,
+      0.830357027376,
+      -0.400740023902,
+      0.376617822409
+     ]
+    },
+    {
+     "t": 12,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.40824103355,
+      -1.45685128868,
+      -3.55163526535
+     ],
+     "quaternion": [
+      -0.119711506527,
+      0.895710707249,
+      -0.278642718152,
+      0.325161067387
+     ],
+     "body": [
+      -0.0739000156976,
+      0.844631439412,
+      -0.403986399042,
+      0.343411573227
+     ]
+    },
+    {
+     "t": 14,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.95770212263,
+      -1.42233730108,
+      -3.34621047974
+     ],
+     "quaternion": [
+      -0.0994994682737,
+      0.90565640413,
+      -0.284638951487,
+      0.298105687246
+     ],
+     "body": [
+      -0.0578303737226,
+      0.857578540783,
+      -0.406597922776,
+      0.309665663996
+     ]
+    },
+    {
+     "t": 16,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.55610305816,
+      -1.37879453599,
+      -3.20913553238
+     ],
+     "quaternion": [
+      -0.0759979044854,
+      0.9169874166,
+      -0.289007771216,
+      0.264259161596
+     ],
+     "body": [
+      -0.0416698532079,
+      0.869177985543,
+      -0.408570491182,
+      0.275433125309
+     ]
+    },
+    {
+     "t": 18,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.22786041349,
+      -1.30503426492,
+      -3.09365582466
+     ],
+     "quaternion": [
+      -0.0537629428358,
+      0.927278201173,
+      -0.290251197871,
+      0.230258389079
+     ],
+     "body": [
+      -0.0254438498826,
+      0.879411545544,
+      -0.409901004431,
+      0.240767752479
+     ]
+    },
+    {
+     "t": 20,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.01263198256,
+      -1.18995174021,
+      -2.95895802975
+     ],
+     "quaternion": [
+      -0.0389314452683,
+      0.934717994872,
+      -0.287065164899,
+      0.205864527622
+     ],
+     "body": [
+      -0.00917786237992,
+      0.888263139081,
+      -0.410587371668,
+      0.205724021006
+     ]
+    },
+    {
+     "t": 22,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      1.96322772652,
+      -1.03475192189,
+      -2.77281677723
+     ],
+     "quaternion": [
+      -0.040073749393,
+      0.937435130227,
+      -0.278891396371,
+      0.204521539836
+     ],
+     "body": [
+      0.00710254783315,
+      0.895718856166,
+      -0.410628514286,
+      0.170357000966
+     ]
+    },
+    {
+     "t": 24,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.17985676974,
+      -0.90032993257,
+      -2.58460903168
+     ],
+     "quaternion": [
+      -0.0661148038994,
+      0.929913779312,
+      -0.270553330221,
+      0.240187616785
+     ],
+     "body": [
+      0.0233717966247,
+      0.901766980382,
+      -0.410024367634,
+      0.134722270475
+     ]
+    },
+    {
+     "t": 26,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      2.60884388536,
+      -0.828317299485,
+      -2.45488488674
+     ],
+     "quaternion": [
+      -0.106850678119,
+      0.909606980132,
+      -0.267940687228,
+      0.299008131009
+     ],
+     "body": [
+      0.0396043174028,
+      0.906398007301,
+      -0.408775881106,
+      0.0988758283444
+     ]
+    },
+    {
+     "t": 28,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.11629060656,
+      -0.797351770103,
+      -2.37869107723
+     ],
+     "quaternion": [
+      -0.145024961363,
+      0.882478478985,
+      -0.269772648387,
+      0.35696248107
+     ],
+     "body": [
+      0.0557746012922,
+      0.909604659414,
+      -0.406885016659,
+      0.0628740060856
+     ]
+    },
+    {
+     "t": 30,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.58305777609,
+      -0.758692383766,
+      -2.32325649261
+     ],
+     "quaternion": [
+      -0.175007572445,
+      0.856405492412,
+      -0.270740626256,
+      0.40328835273
+     ],
+     "body": [
+      0.071857237221,
+      0.911381897574,
+      -0.404354745724,
+      0.026773379384
+     ]
+    },
+    {
+     "t": 32,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      3.91206760705,
+      -0.639730721712,
+      -2.22964596748
+     ],
+     "quaternion": [
+      -0.202353094665,
+      0.832710365345,
+      -0.266344311535,
+      0.441256592289
+     ],
+     "body": [
+      0.0878269518532,
+      0.911726928908,
+      -0.40118904454,
+      -0.00936932080707
+     ]
+    },
+    {
+     "t": 34,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.06603483856,
+      -0.357181631029,
+      -2.01051831245
+     ],
+     "quaternion": [
+      -0.2379878575,
+      0.802988162769,
+      -0.254626162991,
+      0.483463863444
+     ],
+     "body": [
+      0.103658649305,
+      0.910639211212,
+      -0.397392887902,
+      -0.0454972974171
+     ]
+    },
+    {
+     "t": 36,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.15423635393,
+      0.0845445096493,
+      -1.6535371542
+     ],
+     "quaternion": [
+      -0.285263609344,
+      0.755712006083,
+      -0.240016517757,
+      0.538438583545
+     ],
+     "body": [
+      0.119327450582,
+      0.908120453798,
+      -0.392972241346,
+      -0.0815537765133
+     ]
+    },
+    {
+     "t": 38,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.29293888062,
+      0.617358401418,
+      -1.2328915596
+     ],
+     "quaternion": [
+      -0.33248715115,
+      0.692605615627,
+      -0.228416857257,
+      0.597976165782
+     ],
+     "body": [
+      0.134808732675,
+      0.90417461481,
+      -0.387934051773,
+      -0.117482096519
+     ]
+    },
+    {
+     "t": 40,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      4.56275739521,
+      1.15734273195,
+      -0.84473669529
+     ],
+     "quaternion": [
+      -0.364850719443,
+      0.632231275883,
+      -0.222111459039,
+      0.646400855569
+     ],
+     "body": [
+      0.150078167257,
+      0.898807895006,
+      -0.382286236534,
+      -0.153225797254
+     ]
+    },
+    {
+     "t": 42,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      5.00689677149,
+      1.6193877086,
+      -0.59713280201
+     ],
+     "quaternion": [
+      -0.37990617004,
+      0.595080314823,
+      -0.219273675135,
+      0.673401645579
+     ],
+     "body": [
+      0.16511175891,
+      0.89202872801,
+      -0.376037670986,
+      -0.188728708664
+     ]
+    },
+    {
+     "t": 44,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      5.69062870741,
+      2.15681758523,
+      -0.433782100677
+     ],
+     "quaternion": [
+      -0.390936884045,
+      0.57061038407,
+      -0.21537101683,
+      0.689338427331
+     ],
+     "body": [
+      0.179885882838,
+      0.883847767061,
+      -0.369198174544,
+      -0.223935039085
+     ]
+    },
+    {
+     "t": 46,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      6.55384552479,
+      2.73504903913,
+      -0.329587817192
+     ],
+     "quaternion": [
+      -0.398021932631,
+      0.5564518075,
+      -0.212263059688,
+      0.697770965694
+     ],
+     "body": [
+      0.193569878803,
+      0.874852932366,
+      -0.362211160721,
+      -0.256838711645
+     ]
+    },
+    {
+     "t": 48,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      7.41228282452,
+      3.27481391281,
+      -0.258594155312
+     ],
+     "quaternion": [
+      -0.402429694774,
+      0.548419517514,
+      -0.210132311451,
+      0.70223271446
+     ],
+     "body": [
+      0.203359289232,
+      0.867536247503,
+      -0.356806982014,
+      -0.280561288024
+     ]
+    },
+    {
+     "t": 50,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "comet-67p",
+      "revision": 1
+     },
+     "offset": [
+      8.06732822955,
+      3.6765172556,
+      -0.216203451157
+     ],
+     "quaternion": [
+      -0.404986314657,
+      0.544236354383,
+      -0.208813437356,
+      0.70440742748
+     ],
+     "body": [
+      0.209161035359,
+      0.862837163215,
+      -0.353437242263,
+      -0.29469612628
+     ]
+    },
+    {
+     "t": 52,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      8.32522834092,
+      3.83683491498,
+      -0.200177073479
+     ],
+     "quaternion": [
+      -0.405982957534,
+      0.542727300769,
+      -0.20828124566,
+      0.705155187103
+     ],
+     "body": [
+      0.211082627052,
+      0.861219559484,
+      -0.352292985294,
+      -0.29939045982
+     ]
+    },
+    {
+     "t": 54,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      12.654347077,
+      5.83198907226,
+      -0.304269194603
+     ],
+     "quaternion": [
+      -0.405982957534,
+      0.542727300769,
+      -0.20828124566,
+      0.705155187103
+     ],
+     "body": [
+      0.211082635162,
+      0.861219552592,
+      -0.352292980435,
+      -0.299390479647
+     ]
+    },
+    {
+     "t": 56,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      22.9776302204,
+      10.5896643624,
+      -0.552488684654
+     ],
+     "quaternion": [
+      -0.39032636086,
+      0.531402012733,
+      -0.209329158679,
+      0.722107011604
+     ],
+     "body": [
+      0.211082643273,
+      0.861219545699,
+      -0.352292975575,
+      -0.299390499474
+     ]
+    }
+   ],
+   "sha256": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d"
+  },
+  "alpha-centauri-ab|outbound": {
+   "samples": [
+    {
+     "t": 0,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937211707.91,
+      -1040975665.31,
+      1669739503.38
+     ],
+     "quaternion": [
+      0.0900432919292,
+      0.549740124147,
+      -0.0797089408999,
+      0.826634433243
+     ],
+     "body": null
+    },
+    {
+     "t": 2,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937211707.91,
+      -1040975665.31,
+      1669739503.38
+     ],
+     "quaternion": [
+      0.0900432919292,
+      0.549740124147,
+      -0.0797089408999,
+      0.826634433243
+     ],
+     "body": null
+    },
+    {
+     "t": 4,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937211707.91,
+      -1040975665.31,
+      1669739503.38
+     ],
+     "quaternion": [
+      0.0900432919292,
+      0.549740124147,
+      -0.0797089408999,
+      0.826634433243
+     ],
+     "body": null
+    },
+    {
+     "t": 6,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937211707.91,
+      -1040975665.31,
+      1669739503.38
+     ],
+     "quaternion": [
+      0.0900432919292,
+      0.549740124147,
+      -0.0797089408999,
+      0.826634433243
+     ],
+     "body": null
+    },
+    {
+     "t": 8,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937211707.91,
+      -1040975665.31,
+      1669739503.38
+     ],
+     "quaternion": [
+      0.0900432919292,
+      0.549740124147,
+      -0.0797089408999,
+      0.826634433243
+     ],
+     "body": null
+    },
+    {
+     "t": 9,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937211707.91,
+      -1040975665.31,
+      1669739503.38
+     ],
+     "quaternion": [
+      0.0900432919292,
+      0.549740124147,
+      -0.0797089408999,
+      0.826634433243
+     ],
+     "body": null
+    },
+    {
+     "t": 11,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3095307750.62,
+      -895789428.417,
+      2540445162.26
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 13,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      2240091797.53,
+      -648249853.127,
+      1837931280.91
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 15,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1219350186.17,
+      -352799401.225,
+      999446979.12
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 17,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      364134247.668,
+      -105259838.878,
+      296933109.678
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 19,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      5495307.78384,
+      -1452927.47312,
+      2330520.9582
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 21,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      5495307.78384,
+      -1452927.47312,
+      2330520.9582
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 23,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      5495307.78384,
+      -1452927.47312,
+      2330520.9582
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 25,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      5495307.78384,
+      -1452927.47312,
+      2330520.9582
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 27,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      5495307.78384,
+      -1452927.47312,
+      2330520.9582
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 29,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      501678145.003,
+      -132640788.872,
+      212758134.247
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 31,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1645055981.04,
+      -434943250.443,
+      697656544.828
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 33,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      2917872808.4,
+      -771468629.814,
+      1237449111.28
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 35,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3802372627.45,
+      -1005325246.7,
+      1612559195.54
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 36,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937204911.14,
+      -1040974119.69,
+      1669740608.37
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 38,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      4932100531.25,
+      -1126159872.97,
+      -729304853.66
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 40,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      4781637903.11,
+      -1113276852.65,
+      -366486248.23
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 42,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      4575903296.06,
+      -1095661283.04,
+      129612655.946
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 44,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      4351744696.69,
+      -1076468191.2,
+      670138322.891
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 46,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      4146010091.32,
+      -1058852606.81,
+      1166237218.18
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 48,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3995547465.94,
+      -1045969562.12,
+      1529055808.95
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 50,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937204806.28,
+      -1040974091.97,
+      1669740563.89
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 52,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3528138737.38,
+      -932819398.324,
+      1496258552.63
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 54,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      2552673522.16,
+      -674912058.825,
+      1082570690.64
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 56,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1388408598.63,
+      -367087172.587,
+      588814214.767
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 58,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      412943398.993,
+      -109179837.207,
+      175126359.389
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 60,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3877349.7458,
+      -1025148.76148,
+      1644356.45833
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 62,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3877349.7458,
+      -1025148.76148,
+      1644356.45833
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 64,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3877349.7458,
+      -1025148.76148,
+      1644356.45833
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 66,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3877349.7458,
+      -1025148.76148,
+      1644356.45833
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 68,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3877349.7458,
+      -1025148.76148,
+      1644356.45833
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 70,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      412943389.645,
+      -109179834.735,
+      175126355.424
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 72,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1388408556.44,
+      -367087161.433,
+      588814196.876
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 74,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      2552673425.09,
+      -674912033.158,
+      1082570649.47
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 76,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3528138576.3,
+      -932819355.737,
+      1496258484.32
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 78,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3937204596.54,
+      -1040974036.51,
+      1669740474.95
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 80,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3426502621.66,
+      -997246106.919,
+      2901223562.4
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 82,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3567857614.17,
+      -1009349361.6,
+      2560366624.39
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 84,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3736571639.58,
+      -1023795189.66,
+      2153537381.36
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 86,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      3877926630.91,
+      -1035898454.75,
+      1812680449.62
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 88,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      3937204521.64,
+      -1040974016.71,
+      1669740443.18
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 90,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      4141939156.77,
+      -1095104665.58,
+      1756566946.23
+     ],
+     "quaternion": [
+      0.0900432586699,
+      0.549739779233,
+      -0.07970897847,
+      0.826634662622
+     ],
+     "body": null
+    },
+    {
+     "t": 92,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      4630152517.45,
+      -1224185443.65,
+      1963614761.18
+     ],
+     "quaternion": [
+      0.0692245096986,
+      0.544086269844,
+      -0.0726096160422,
+      0.833010169135
+     ],
+     "body": null
+    }
+   ],
+   "sha256": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a"
+  },
+  "alpha-centauri-ab|inbound": {
+   "samples": [
+    {
+     "t": 0,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359829186.66,
+      -4125468106.36,
+      710404014.828
+     ],
+     "quaternion": [
+      0.467558599202,
+      0.447983185889,
+      -0.328449059242,
+      0.687619980044
+     ],
+     "body": null
+    },
+    {
+     "t": 2,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359829186.66,
+      -4125468106.36,
+      710404014.828
+     ],
+     "quaternion": [
+      0.467558599202,
+      0.447983185889,
+      -0.328449059242,
+      0.687619980044
+     ],
+     "body": null
+    },
+    {
+     "t": 4,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359829186.66,
+      -4125468106.36,
+      710404014.828
+     ],
+     "quaternion": [
+      0.467558599202,
+      0.447983185889,
+      -0.328449059242,
+      0.687619980044
+     ],
+     "body": null
+    },
+    {
+     "t": 6,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359829186.66,
+      -4125468106.36,
+      710404014.828
+     ],
+     "quaternion": [
+      0.467558599202,
+      0.447983185889,
+      -0.328449059242,
+      0.687619980044
+     ],
+     "body": null
+    },
+    {
+     "t": 8,
+     "kind": "binary",
+     "shot": "establish",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359829186.66,
+      -4125468106.36,
+      710404014.828
+     ],
+     "quaternion": [
+      0.467558599202,
+      0.447983185889,
+      -0.328449059242,
+      0.687619980044
+     ],
+     "body": null
+    },
+    {
+     "t": 9,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359829186.66,
+      -4125468106.36,
+      710404014.828
+     ],
+     "quaternion": [
+      0.467558599202,
+      0.447983185889,
+      -0.328449059242,
+      0.687619980044
+     ],
+     "body": null
+    },
+    {
+     "t": 11,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      785599411.636,
+      -3659938029.98,
+      1680748171.66
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 13,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      568682042.095,
+      -2648513202.73,
+      1215815530.43
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 15,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      309780668.567,
+      -1441328748.85,
+      660895931.98
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 17,
+     "kind": "binary",
+     "shot": "approach-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      92863303.4058,
+      -429903946.746,
+      195963298.869
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 19,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1897957.34678,
+      -5758065.56339,
+      991550.65193
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 21,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1897957.34678,
+      -5758065.56339,
+      991550.65193
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 23,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1897957.34678,
+      -5758065.56339,
+      991550.65193
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 25,
+     "kind": "binary",
+     "shot": "observe-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1897957.34678,
+      -5758065.56339,
+      991550.65193
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 27,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1897957.34678,
+      -5758065.56339,
+      991550.65193
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 29,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      173268482.113,
+      -525665806.857,
+      90520725.7104
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 31,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      568165776.156,
+      -1723714073.73,
+      296827084.501
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 33,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1007768421.14,
+      -3057390436.86,
+      526488878.512
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 35,
+     "kind": "binary",
+     "shot": "retract-a",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1313255001.44,
+      -3984182475.2,
+      686084360.66
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 36,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359823075.7,
+      -4125461743.27,
+      710412939.209
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 38,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      2354718659.98,
+      -4210647886.82,
+      -1688632277.35
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 40,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      2204256048.55,
+      -4197764793.97,
+      -1325813704.84
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 42,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1998521460.74,
+      -4180149129.48,
+      -829714847.019
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 44,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1774362881.47,
+      -4160955935.34,
+      -289189230.908
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 46,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1568628295.34,
+      -4143340256.08,
+      206909618.027
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 48,
+     "kind": "binary",
+     "shot": "cross-to-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1418165686.67,
+      -4130457138.85,
+      569728175.876
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 50,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359823039.48,
+      -4125461633.39,
+      710412920.287
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 52,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1218540710.4,
+      -3696836134.93,
+      636602733.905
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 54,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      881636703.872,
+      -2674729204.32,
+      460593832.613
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 56,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      479525473.99,
+      -1454795137.11,
+      250518694.299
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 58,
+     "kind": "binary",
+     "shot": "approach-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      142621472.846,
+      -432688222.834,
+      74509795.8177
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 60,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1339150.54908,
+      -4062744.96838,
+      699612.982464
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 62,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1339150.54908,
+      -4062744.96838,
+      699612.982464
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 64,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1339150.54908,
+      -4062744.96838,
+      699612.982464
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 66,
+     "kind": "binary",
+     "shot": "observe-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1339150.54908,
+      -4062744.96838,
+      699612.982464
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 68,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1339150.54908,
+      -4062744.96838,
+      699612.982464
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 70,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      142621469.617,
+      -432688213.039,
+      74509794.1309
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 72,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      479525459.419,
+      -1454795092.91,
+      250518686.687
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 74,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      881636670.344,
+      -2674729102.6,
+      460593815.097
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 76,
+     "kind": "binary",
+     "shot": "retract-b",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1218540654.77,
+      -3696835966.15,
+      636602704.842
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 78,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1359822967.05,
+      -4125461413.62,
+      710412882.444
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 80,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      849121025.386,
+      -4081733265.93,
+      1941895849.41
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 82,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      990476021.225,
+      -4093836566,
+      1601038949.41
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 84,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1159190048.7,
+      -4108282450.49,
+      1194209751.04
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 86,
+     "kind": "binary",
+     "shot": "final-overview",
+     "recipe": {
+      "recipeId": "alpha-binary",
+      "revision": 1
+     },
+     "offset": [
+      1300545043.36,
+      -4120385760.96,
+      853352857.304
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 88,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      1359822941.17,
+      -4125461335.14,
+      710412868.928
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 90,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      1430533734.12,
+      -4339985324.56,
+      747354338.113
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    },
+    {
+     "t": 92,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      1599151778.82,
+      -4851542530.12,
+      835445533.86
+     ],
+     "quaternion": [
+      0.467558196711,
+      0.447982343261,
+      -0.3284496322,
+      0.687620529015
+     ],
+     "body": null
+    }
+   ],
+   "sha256": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c"
+  },
+  "sgra|outbound": {
+   "samples": [
+    {
+     "t": 0,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 2,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 4,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 6,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -407323179.323,
+      864928277.352,
+      -329014233.227
+     ],
+     "quaternion": [
+      -0.754223531547,
+      -0.306353966862,
+      0.0315192900666,
+      0.579914343505
+     ],
+     "body": null
+    },
+    {
+     "t": 8,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -328612644.874,
+      838870789.75,
+      -392692641.829
+     ],
+     "quaternion": [
+      -0.786516755906,
+      -0.284910077647,
+      0.0141451822695,
+      0.547738581947
+     ],
+     "body": null
+    },
+    {
+     "t": 10,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -214513924.69,
+      774923141.654,
+      -484845521.849
+     ],
+     "quaternion": [
+      0.834616295311,
+      0.248203462557,
+      0.00934259029816,
+      -0.491653736671
+     ],
+     "body": null
+    },
+    {
+     "t": 12,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -108681463.771,
+      675938882.515,
+      -571594511.01
+     ],
+     "quaternion": [
+      0.882418244242,
+      0.204417759054,
+      0.028884550753,
+      -0.422749458593
+     ],
+     "body": null
+    },
+    {
+     "t": 14,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -37458799.2543,
+      570246212.674,
+      -631996089.57
+     ],
+     "quaternion": [
+      0.918644846756,
+      0.164183100473,
+      0.0398997959589,
+      -0.35713241428
+     ],
+     "body": null
+    },
+    {
+     "t": 16,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -4480943.13579,
+      498826275.551,
+      -661154246.404
+     ],
+     "quaternion": [
+      0.937999361168,
+      0.13889495893,
+      0.0436966681531,
+      -0.314572710235
+     ],
+     "body": null
+    },
+    {
+     "t": 18,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 20,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 22,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 24,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -6433527.47034,
+      511151573.474,
+      -618868744.841
+     ],
+     "quaternion": [
+      0.934044484623,
+      0.114263969991,
+      0.0368587661828,
+      -0.336371932929
+     ],
+     "body": null
+    },
+    {
+     "t": 26,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -3580663.06782,
+      556075941.539,
+      -503034559.092
+     ],
+     "quaternion": [
+      0.912013132685,
+      0.0604557772544,
+      0.0242259820994,
+      -0.404957092293
+     ],
+     "body": null
+    },
+    {
+     "t": 28,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      30707534.8516,
+      585476478.709,
+      -356810688.861
+     ],
+     "quaternion": [
+      0.871677597933,
+      -0.0110362119905,
+      0.0194659841891,
+      -0.489568629251
+     ],
+     "body": null
+    },
+    {
+     "t": 30,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      87381369.2922,
+      580671467.033,
+      -223140655.857
+     ],
+     "quaternion": [
+      -0.819054663529,
+      0.0822137306777,
+      -0.0279930110065,
+      0.567103828214
+     ],
+     "body": null
+    },
+    {
+     "t": 32,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      137935000.605,
+      554801922.057,
+      -132405800.904
+     ],
+     "quaternion": [
+      -0.771034434693,
+      0.135356853498,
+      -0.0434581381609,
+      0.620722009402
+     ],
+     "body": null
+    },
+    {
+     "t": 34,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 36,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 38,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 40,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      163844633.992,
+      536263394.92,
+      -93966872.2246
+     ],
+     "quaternion": [
+      -0.746025013907,
+      0.161503699774,
+      -0.0537699153633,
+      0.64379502156
+     ],
+     "body": null
+    },
+    {
+     "t": 42,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      200933011.003,
+      510291951.533,
+      -58026384.149
+     ],
+     "quaternion": [
+      -0.7161792542,
+      0.199239060672,
+      -0.069291170328,
+      0.665274233884
+     ],
+     "body": null
+    },
+    {
+     "t": 44,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      257190024.588,
+      457708020.702,
+      -8053054.48589
+     ],
+     "quaternion": [
+      -0.664471184724,
+      0.257189547162,
+      -0.0997456800034,
+      0.694537530176
+     ],
+     "body": null
+    },
+    {
+     "t": 46,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      311470180.029,
+      385332535.864,
+      36891139.4365
+     ],
+     "quaternion": [
+      -0.601767532623,
+      0.317412191023,
+      -0.141586544578,
+      0.719081767302
+     ],
+     "body": null
+    },
+    {
+     "t": 48,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      348457873.071,
+      312725229.527,
+      67526527.9615
+     ],
+     "quaternion": [
+      -0.543130954232,
+      0.365562251586,
+      -0.184790873975,
+      0.732956574202
+     ],
+     "body": null
+    },
+    {
+     "t": 50,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      365215678.887,
+      265205441.863,
+      82650307.7081
+     ],
+     "quaternion": [
+      -0.505744999239,
+      0.392632704157,
+      -0.214185981529,
+      0.737689582878
+     ],
+     "body": null
+    },
+    {
+     "t": 52,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 54,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 56,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 58,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      360392040.831,
+      238883548.937,
+      65982642.6523
+     ],
+     "quaternion": [
+      -0.502956929853,
+      0.414252273348,
+      -0.221605147126,
+      0.725479523836
+     ],
+     "body": null
+    },
+    {
+     "t": 60,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      339911317.366,
+      194214574.522,
+      24854181.3248
+     ],
+     "quaternion": [
+      -0.507760016249,
+      0.458802708651,
+      -0.22722733889,
+      0.692854657843
+     ],
+     "body": null
+    },
+    {
+     "t": 62,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      307887895.937,
+      144331058.056,
+      -17938244.106
+     ],
+     "quaternion": [
+      -0.510047955254,
+      0.515937220208,
+      -0.230358065867,
+      0.648532982689
+     ],
+     "body": null
+    },
+    {
+     "t": 64,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      272311040.427,
+      103487207.496,
+      -50056151.7551
+     ],
+     "quaternion": [
+      -0.507730491882,
+      0.571737462495,
+      -0.228832321827,
+      0.602463102671
+     ],
+     "body": null
+    },
+    {
+     "t": 66,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      243987915.758,
+      77863763.662,
+      -68436467.6827
+     ],
+     "quaternion": [
+      -0.502748039273,
+      0.613451361378,
+      -0.224561616548,
+      0.566121821346
+     ],
+     "body": null
+    },
+    {
+     "t": 68,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      232649672.047,
+      68935420.2843,
+      -74415722.8526
+     ],
+     "quaternion": [
+      -0.499967953371,
+      0.629788642377,
+      -0.222116418828,
+      0.551418722952
+     ],
+     "body": null
+    },
+    {
+     "t": 70,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      232649672.047,
+      68935420.2843,
+      -74415722.8526
+     ],
+     "quaternion": [
+      -0.499967953371,
+      0.629788642377,
+      -0.222116418828,
+      0.551418722952
+     ],
+     "body": null
+    },
+    {
+     "t": 72,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      232649672.047,
+      68935420.2843,
+      -74415722.8526
+     ],
+     "quaternion": [
+      -0.499967953371,
+      0.629788642377,
+      -0.222116418828,
+      0.551418722952
+     ],
+     "body": null
+    },
+    {
+     "t": 74,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      235656644.549,
+      71236110.0145,
+      -72899629.0321
+     ],
+     "quaternion": [
+      -0.500750426062,
+      0.625469875147,
+      -0.222806468151,
+      0.555332084281
+     ],
+     "body": null
+    },
+    {
+     "t": 76,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      256588394.074,
+      88638235.3666,
+      -60908036.102
+     ],
+     "quaternion": [
+      -0.5053050951,
+      0.595087008913,
+      -0.226784178182,
+      0.582329072961
+     ],
+     "body": null
+    },
+    {
+     "t": 78,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      289873690.973,
+      122220480.816,
+      -35698817.3846
+     ],
+     "quaternion": [
+      -0.509438506835,
+      0.544839298276,
+      -0.230148504591,
+      0.625023369677
+     ],
+     "body": null
+    },
+    {
+     "t": 80,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      324969762.106,
+      168839932.05,
+      2646854.23426
+     ],
+     "quaternion": [
+      -0.509437946922,
+      0.486681886662,
+      -0.229334614347,
+      0.671579745148
+     ],
+     "body": null
+    },
+    {
+     "t": 82,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      351855573.93,
+      218387662.187,
+      46798388.5736
+     ],
+     "quaternion": [
+      -0.505408946228,
+      0.434068859983,
+      -0.224446416385,
+      0.711174963028
+     ],
+     "body": null
+    },
+    {
+     "t": 84,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      365488718.013,
+      253035872.681,
+      79533022.7611
+     ],
+     "quaternion": [
+      -0.501056429561,
+      0.401103246494,
+      -0.219419854164,
+      0.734788110714
+     ],
+     "body": null
+    },
+    {
+     "t": 86,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 88,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 90,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 92,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      359140474.844,
+      284283299.361,
+      76958887.6512
+     ],
+     "quaternion": [
+      -0.520704649132,
+      0.382123892373,
+      -0.202257511597,
+      0.736165673101
+     ],
+     "body": null
+    },
+    {
+     "t": 94,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      332597673.448,
+      347489861.389,
+      54194520.4264
+     ],
+     "quaternion": [
+      -0.570880644123,
+      0.343679158435,
+      -0.163887716465,
+      0.727406861815
+     ],
+     "body": null
+    },
+    {
+     "t": 96,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      285795908.025,
+      423027346.676,
+      15874304.3315
+     ],
+     "quaternion": [
+      -0.633637684293,
+      0.288034072623,
+      -0.119712231559,
+      0.70796090264
+     ],
+     "body": null
+    },
+    {
+     "t": 98,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      227994694.079,
+      487212504.427,
+      -33408575.8398
+     ],
+     "quaternion": [
+      -0.692481801211,
+      0.226853992406,
+      -0.0827375832583,
+      0.67982403123
+     ],
+     "body": null
+    },
+    {
+     "t": 100,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      178728168.284,
+      526577018.84,
+      -79202039.2466
+     ],
+     "quaternion": [
+      -0.734362594237,
+      0.176676041359,
+      -0.0596317337462,
+      0.652641718652
+     ],
+     "body": null
+    },
+    {
+     "t": 102,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 104,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 106,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 108,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      153012712.563,
+      543854570.801,
+      -108013210.388
+     ],
+     "quaternion": [
+      -0.755797313245,
+      0.150538830785,
+      -0.0494358978751,
+      0.635346026759
+     ],
+     "body": null
+    },
+    {
+     "t": 110,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      115192291.283,
+      568528900.503,
+      -171236387.451
+     ],
+     "quaternion": [
+      -0.793100747177,
+      0.112023424964,
+      -0.0356549750387,
+      0.597637582354
+     ],
+     "body": null
+    },
+    {
+     "t": 112,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      57910952.9309,
+      587235399.899,
+      -286066324.914
+     ],
+     "quaternion": [
+      -0.84606577139,
+      0.0478315787358,
+      -0.0221992925146,
+      0.530463987439
+     ],
+     "body": null
+    },
+    {
+     "t": 114,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      9427165.01317,
+      574604683.543,
+      -430925568.519
+     ],
+     "quaternion": [
+      0.894032369269,
+      0.0258425141427,
+      0.0202548582832,
+      -0.446797524477
+     ],
+     "body": null
+    },
+    {
+     "t": 116,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -8129473.20875,
+      533343980.539,
+      -567456840.497
+     ],
+     "quaternion": [
+      0.92526120212,
+      0.0905906318065,
+      0.0303018609202,
+      -0.36710603714
+     ],
+     "body": null
+    },
+    {
+     "t": 118,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -2465516.89269,
+      494605903.125,
+      -652667260.071
+     ],
+     "quaternion": [
+      0.938974088478,
+      0.129709698927,
+      0.0420229882441,
+      -0.315811848465
+     ],
+     "body": null
+    },
+    {
+     "t": 120,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 122,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 124,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 126,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -16578066.0941,
+      527681681.361,
+      -650325021.469
+     ],
+     "quaternion": [
+      0.930587346009,
+      0.148979049432,
+      0.042464747428,
+      -0.331676317371
+     ],
+     "body": null
+    },
+    {
+     "t": 128,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -68059747.3218,
+      621445911.258,
+      -605727893.234
+     ],
+     "quaternion": [
+      0.902434733526,
+      0.183138007358,
+      0.0354902090283,
+      -0.388345808591
+     ],
+     "body": null
+    },
+    {
+     "t": 130,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -158355037.338,
+      728556428.602,
+      -530596661.262
+     ],
+     "quaternion": [
+      0.859404831694,
+      0.226574368049,
+      0.0200465126732,
+      -0.457914324228
+     ],
+     "body": null
+    },
+    {
+     "t": 132,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -273034097.07,
+      812079259.112,
+      -437527345.542
+     ],
+     "quaternion": [
+      -0.80967278974,
+      -0.26801909974,
+      0.00244048025614,
+      0.522101311802
+     ],
+     "body": null
+    },
+    {
+     "t": 134,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -375347009.591,
+      855900247.409,
+      -354934371.792
+     ],
+     "quaternion": [
+      -0.767295744204,
+      -0.297951529093,
+      0.0243497610606,
+      0.567352814722
+     ],
+     "body": null
+    },
+    {
+     "t": 136,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 138,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      -636993769.835,
+      1318962388.23,
+      -485584471.514
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 140,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      -1156646582.07,
+      2394958020.73,
+      -881719171.959
+     ],
+     "quaternion": [
+      -0.731121242607,
+      -0.30585438554,
+      0.0139021523671,
+      0.609689719131
+     ],
+     "body": null
+    }
+   ],
+   "sha256": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550"
+  },
+  "sgra|inbound": {
+   "samples": [
+    {
+     "t": 0,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 2,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 4,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 6,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -407323179.323,
+      864928277.352,
+      -329014233.227
+     ],
+     "quaternion": [
+      -0.754223531547,
+      -0.306353966862,
+      0.0315192900666,
+      0.579914343505
+     ],
+     "body": null
+    },
+    {
+     "t": 8,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -328612644.874,
+      838870789.75,
+      -392692641.829
+     ],
+     "quaternion": [
+      -0.786516755906,
+      -0.284910077647,
+      0.0141451822695,
+      0.547738581947
+     ],
+     "body": null
+    },
+    {
+     "t": 10,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -214513924.69,
+      774923141.654,
+      -484845521.849
+     ],
+     "quaternion": [
+      0.834616295311,
+      0.248203462557,
+      0.00934259029816,
+      -0.491653736671
+     ],
+     "body": null
+    },
+    {
+     "t": 12,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -108681463.771,
+      675938882.515,
+      -571594511.01
+     ],
+     "quaternion": [
+      0.882418244242,
+      0.204417759054,
+      0.028884550753,
+      -0.422749458593
+     ],
+     "body": null
+    },
+    {
+     "t": 14,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -37458799.2543,
+      570246212.674,
+      -631996089.57
+     ],
+     "quaternion": [
+      0.918644846756,
+      0.164183100473,
+      0.0398997959589,
+      -0.35713241428
+     ],
+     "body": null
+    },
+    {
+     "t": 16,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -4480943.13579,
+      498826275.551,
+      -661154246.404
+     ],
+     "quaternion": [
+      0.937999361168,
+      0.13889495893,
+      0.0436966681531,
+      -0.314572710235
+     ],
+     "body": null
+    },
+    {
+     "t": 18,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 20,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 22,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 24,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -6433527.47034,
+      511151573.474,
+      -618868744.841
+     ],
+     "quaternion": [
+      0.934044484623,
+      0.114263969991,
+      0.0368587661828,
+      -0.336371932929
+     ],
+     "body": null
+    },
+    {
+     "t": 26,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -3580663.06782,
+      556075941.539,
+      -503034559.092
+     ],
+     "quaternion": [
+      0.912013132685,
+      0.0604557772544,
+      0.0242259820994,
+      -0.404957092293
+     ],
+     "body": null
+    },
+    {
+     "t": 28,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      30707534.8516,
+      585476478.709,
+      -356810688.861
+     ],
+     "quaternion": [
+      0.871677597933,
+      -0.0110362119905,
+      0.0194659841891,
+      -0.489568629251
+     ],
+     "body": null
+    },
+    {
+     "t": 30,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      87381369.2922,
+      580671467.033,
+      -223140655.857
+     ],
+     "quaternion": [
+      -0.819054663529,
+      0.0822137306777,
+      -0.0279930110065,
+      0.567103828214
+     ],
+     "body": null
+    },
+    {
+     "t": 32,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      137935000.605,
+      554801922.057,
+      -132405800.904
+     ],
+     "quaternion": [
+      -0.771034434693,
+      0.135356853498,
+      -0.0434581381609,
+      0.620722009402
+     ],
+     "body": null
+    },
+    {
+     "t": 34,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 36,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 38,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 40,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      163844633.992,
+      536263394.92,
+      -93966872.2246
+     ],
+     "quaternion": [
+      -0.746025013907,
+      0.161503699774,
+      -0.0537699153633,
+      0.64379502156
+     ],
+     "body": null
+    },
+    {
+     "t": 42,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      200933011.003,
+      510291951.533,
+      -58026384.149
+     ],
+     "quaternion": [
+      -0.7161792542,
+      0.199239060672,
+      -0.069291170328,
+      0.665274233884
+     ],
+     "body": null
+    },
+    {
+     "t": 44,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      257190024.588,
+      457708020.702,
+      -8053054.48589
+     ],
+     "quaternion": [
+      -0.664471184724,
+      0.257189547162,
+      -0.0997456800034,
+      0.694537530176
+     ],
+     "body": null
+    },
+    {
+     "t": 46,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      311470180.029,
+      385332535.864,
+      36891139.4365
+     ],
+     "quaternion": [
+      -0.601767532623,
+      0.317412191023,
+      -0.141586544578,
+      0.719081767302
+     ],
+     "body": null
+    },
+    {
+     "t": 48,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      348457873.071,
+      312725229.527,
+      67526527.9615
+     ],
+     "quaternion": [
+      -0.543130954232,
+      0.365562251586,
+      -0.184790873975,
+      0.732956574202
+     ],
+     "body": null
+    },
+    {
+     "t": 50,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      365215678.887,
+      265205441.863,
+      82650307.7081
+     ],
+     "quaternion": [
+      -0.505744999239,
+      0.392632704157,
+      -0.214185981529,
+      0.737689582878
+     ],
+     "body": null
+    },
+    {
+     "t": 52,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 54,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 56,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 58,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      360392040.831,
+      238883548.937,
+      65982642.6523
+     ],
+     "quaternion": [
+      -0.502956929853,
+      0.414252273348,
+      -0.221605147126,
+      0.725479523836
+     ],
+     "body": null
+    },
+    {
+     "t": 60,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      339911317.366,
+      194214574.522,
+      24854181.3248
+     ],
+     "quaternion": [
+      -0.507760016249,
+      0.458802708651,
+      -0.22722733889,
+      0.692854657843
+     ],
+     "body": null
+    },
+    {
+     "t": 62,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      307887895.937,
+      144331058.056,
+      -17938244.106
+     ],
+     "quaternion": [
+      -0.510047955254,
+      0.515937220208,
+      -0.230358065867,
+      0.648532982689
+     ],
+     "body": null
+    },
+    {
+     "t": 64,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      272311040.427,
+      103487207.496,
+      -50056151.7551
+     ],
+     "quaternion": [
+      -0.507730491882,
+      0.571737462495,
+      -0.228832321827,
+      0.602463102671
+     ],
+     "body": null
+    },
+    {
+     "t": 66,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      243987915.758,
+      77863763.662,
+      -68436467.6827
+     ],
+     "quaternion": [
+      -0.502748039273,
+      0.613451361378,
+      -0.224561616548,
+      0.566121821346
+     ],
+     "body": null
+    },
+    {
+     "t": 68,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      232649672.047,
+      68935420.2843,
+      -74415722.8526
+     ],
+     "quaternion": [
+      -0.499967953371,
+      0.629788642377,
+      -0.222116418828,
+      0.551418722952
+     ],
+     "body": null
+    },
+    {
+     "t": 70,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      232649672.047,
+      68935420.2843,
+      -74415722.8526
+     ],
+     "quaternion": [
+      -0.499967953371,
+      0.629788642377,
+      -0.222116418828,
+      0.551418722952
+     ],
+     "body": null
+    },
+    {
+     "t": 72,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      232649672.047,
+      68935420.2843,
+      -74415722.8526
+     ],
+     "quaternion": [
+      -0.499967953371,
+      0.629788642377,
+      -0.222116418828,
+      0.551418722952
+     ],
+     "body": null
+    },
+    {
+     "t": 74,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      235656644.549,
+      71236110.0145,
+      -72899629.0321
+     ],
+     "quaternion": [
+      -0.500750426062,
+      0.625469875147,
+      -0.222806468151,
+      0.555332084281
+     ],
+     "body": null
+    },
+    {
+     "t": 76,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      256588394.074,
+      88638235.3666,
+      -60908036.102
+     ],
+     "quaternion": [
+      -0.5053050951,
+      0.595087008913,
+      -0.226784178182,
+      0.582329072961
+     ],
+     "body": null
+    },
+    {
+     "t": 78,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      289873690.973,
+      122220480.816,
+      -35698817.3846
+     ],
+     "quaternion": [
+      -0.509438506835,
+      0.544839298276,
+      -0.230148504591,
+      0.625023369677
+     ],
+     "body": null
+    },
+    {
+     "t": 80,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      324969762.106,
+      168839932.05,
+      2646854.23426
+     ],
+     "quaternion": [
+      -0.509437946922,
+      0.486681886662,
+      -0.229334614347,
+      0.671579745148
+     ],
+     "body": null
+    },
+    {
+     "t": 82,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      351855573.93,
+      218387662.187,
+      46798388.5736
+     ],
+     "quaternion": [
+      -0.505408946228,
+      0.434068859983,
+      -0.224446416385,
+      0.711174963028
+     ],
+     "body": null
+    },
+    {
+     "t": 84,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      365488718.013,
+      253035872.681,
+      79533022.7611
+     ],
+     "quaternion": [
+      -0.501056429561,
+      0.401103246494,
+      -0.219419854164,
+      0.734788110714
+     ],
+     "body": null
+    },
+    {
+     "t": 86,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 88,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 90,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      367214206.346,
+      258268147.372,
+      84605172.4468
+     ],
+     "quaternion": [
+      -0.50031516147,
+      0.396342482879,
+      -0.218569685326,
+      0.73812239373
+     ],
+     "body": null
+    },
+    {
+     "t": 92,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      359140474.844,
+      284283299.361,
+      76958887.6512
+     ],
+     "quaternion": [
+      -0.520704649132,
+      0.382123892373,
+      -0.202257511597,
+      0.736165673101
+     ],
+     "body": null
+    },
+    {
+     "t": 94,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      332597673.448,
+      347489861.389,
+      54194520.4264
+     ],
+     "quaternion": [
+      -0.570880644123,
+      0.343679158435,
+      -0.163887716465,
+      0.727406861815
+     ],
+     "body": null
+    },
+    {
+     "t": 96,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      285795908.025,
+      423027346.676,
+      15874304.3315
+     ],
+     "quaternion": [
+      -0.633637684293,
+      0.288034072623,
+      -0.119712231559,
+      0.70796090264
+     ],
+     "body": null
+    },
+    {
+     "t": 98,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      227994694.079,
+      487212504.427,
+      -33408575.8398
+     ],
+     "quaternion": [
+      -0.692481801211,
+      0.226853992406,
+      -0.0827375832583,
+      0.67982403123
+     ],
+     "body": null
+    },
+    {
+     "t": 100,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      178728168.284,
+      526577018.84,
+      -79202039.2466
+     ],
+     "quaternion": [
+      -0.734362594237,
+      0.176676041359,
+      -0.0596317337462,
+      0.652641718652
+     ],
+     "body": null
+    },
+    {
+     "t": 102,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 104,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 106,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      158440547.806,
+      539546108.373,
+      -99452893.4813
+     ],
+     "quaternion": [
+      -0.750167109019,
+      0.155972607436,
+      -0.0517554724487,
+      0.640502322672
+     ],
+     "body": null
+    },
+    {
+     "t": 108,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      153012712.563,
+      543854570.801,
+      -108013210.388
+     ],
+     "quaternion": [
+      -0.755797313245,
+      0.150538830785,
+      -0.0494358978751,
+      0.635346026759
+     ],
+     "body": null
+    },
+    {
+     "t": 110,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      115192291.283,
+      568528900.503,
+      -171236387.451
+     ],
+     "quaternion": [
+      -0.793100747177,
+      0.112023424964,
+      -0.0356549750387,
+      0.597637582354
+     ],
+     "body": null
+    },
+    {
+     "t": 112,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      57910952.9309,
+      587235399.899,
+      -286066324.914
+     ],
+     "quaternion": [
+      -0.84606577139,
+      0.0478315787358,
+      -0.0221992925146,
+      0.530463987439
+     ],
+     "body": null
+    },
+    {
+     "t": 114,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      9427165.01317,
+      574604683.543,
+      -430925568.519
+     ],
+     "quaternion": [
+      0.894032369269,
+      0.0258425141427,
+      0.0202548582832,
+      -0.446797524477
+     ],
+     "body": null
+    },
+    {
+     "t": 116,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -8129473.20875,
+      533343980.539,
+      -567456840.497
+     ],
+     "quaternion": [
+      0.92526120212,
+      0.0905906318065,
+      0.0303018609202,
+      -0.36710603714
+     ],
+     "body": null
+    },
+    {
+     "t": 118,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -2465516.89269,
+      494605903.125,
+      -652667260.071
+     ],
+     "quaternion": [
+      0.938974088478,
+      0.129709698927,
+      0.0420229882441,
+      -0.315811848465
+     ],
+     "body": null
+    },
+    {
+     "t": 120,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 122,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 124,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -442701.380033,
+      488276421.228,
+      -664813033.194
+     ],
+     "quaternion": [
+      0.940582188045,
+      0.135246390656,
+      0.0440508225666,
+      -0.308339239114
+     ],
+     "body": null
+    },
+    {
+     "t": 126,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -16578066.0941,
+      527681681.361,
+      -650325021.469
+     ],
+     "quaternion": [
+      0.930587346009,
+      0.148979049432,
+      0.042464747428,
+      -0.331676317371
+     ],
+     "body": null
+    },
+    {
+     "t": 128,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -68059747.3218,
+      621445911.258,
+      -605727893.234
+     ],
+     "quaternion": [
+      0.902434733526,
+      0.183138007358,
+      0.0354902090283,
+      -0.388345808591
+     ],
+     "body": null
+    },
+    {
+     "t": 130,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -158355037.338,
+      728556428.602,
+      -530596661.262
+     ],
+     "quaternion": [
+      0.859404831694,
+      0.226574368049,
+      0.0200465126732,
+      -0.457914324228
+     ],
+     "body": null
+    },
+    {
+     "t": 132,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -273034097.07,
+      812079259.112,
+      -437527345.542
+     ],
+     "quaternion": [
+      -0.80967278974,
+      -0.26801909974,
+      0.00244048025614,
+      0.522101311802
+     ],
+     "body": null
+    },
+    {
+     "t": 134,
+     "kind": "demonstration",
+     "shot": null,
+     "recipe": {
+      "recipeId": "sagittarius-a",
+      "revision": 1
+     },
+     "offset": [
+      -375347009.591,
+      855900247.409,
+      -354934371.792
+     ],
+     "quaternion": [
+      -0.767295744204,
+      -0.297951529093,
+      0.0243497610606,
+      0.567352814722
+     ],
+     "body": null
+    },
+    {
+     "t": 136,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      -419074848.576,
+      867738413.31,
+      -319463468.101
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 138,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      -636993769.835,
+      1318962388.23,
+      -485584471.514
+     ],
+     "quaternion": [
+      -0.749429137247,
+      -0.309345501881,
+      0.0341925879486,
+      0.58437333584
+     ],
+     "body": null
+    },
+    {
+     "t": 140,
+     "kind": "departure",
+     "shot": null,
+     "recipe": null,
+     "offset": [
+      -1156646582.07,
+      2394958020.73,
+      -881719171.959
+     ],
+     "quaternion": [
+      -0.748615297044,
+      -0.328124917346,
+      0.089875666924,
+      0.569061982691
+     ],
+     "body": null
+    }
+   ],
+   "sha256": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+  }
+ }
+}

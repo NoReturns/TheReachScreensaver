@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "registry": 142,
+ "sequenceRestores": 148,
+ "dwell": 15,
+ "coexistence": [
+  "alpha",
+  "sagittarius"
+ ],
+ "followerSync": {
+  "observationTurnDeg": 121.47983852257019,
+  "sequence": 0
+ }
+}
+exit 0

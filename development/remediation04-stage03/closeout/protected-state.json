@@ -1,0 +1,14 @@
+{
+ "checkedUtc": "2026-12-10T17:18:57+00:00",
+ "baseline": "artifacts\\v17-remediation04-stage03\\protected\\owner-stage03.json",
+ "baselineFiles": 11988,
+ "currentFiles": 11988,
+ "unreadable": 0,
+ "installedManifest": "105 / 105",
+ "windowsSelectionMatchesBaseline": true,
+ "changedPathsByArea": {},
+ "installedOrRollbackChanged": 0,
+ "developmentMarkersInOwnerData": 0,
+ "latestChangedFileWriteUtc": null,
+ "stage03MarkerHits": []
+}

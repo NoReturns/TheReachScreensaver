@@ -1,0 +1,76 @@
+{
+ "universeHead": "33ff71c3844e97312280d06c4bc751137a0eb4c2",
+ "universeBranch": "dev/2026-11-15-rendering-checkpoint",
+ "universeWorkingTreeClean": true,
+ "universeChangedSince3b946ea": {
+  "AGENTS.md": "ca1743771c4fcf8960eaaa0bc9e67a86cfed95fa6bf3e2871e39ebf0d4166324",
+  "src/main.ts": "2b299429b70c93490ebef3c567fe78b19800a8939a5f4cf7dc5e4be2201f10b8",
+  "src/reach/JourneyState.ts": "5953c5319dfe951f87aea5b5670658f9cf9f9d5dbd97de3633162665b76b1182",
+  "src/reach/ReachAlphaCentauri.ts": "3f8b5a6c051309a22ed971f2231d18623a981a57f9d640cd110190bff2c70063",
+  "src/reach/ReachExpeditionTiming.ts": "f1a886045f540d2ddc114d6d23e71fe96d36dd140008ab4d45d0720df5c84b89",
+  "src/reach/ReachPanorama.ts": "cd9ae43750d3f7826806783f95c81c2505a31819093ae4b12b2ee8fc836a47c7",
+  "src/reach/ReachRecipeRevisions.ts": "34953bce3355ac9dcf7f0b9e079f26b00229713cb8d97346a0015503de78f10c",
+  "src/reach/ReachSagittariusPreview.ts": "f10c5b9b7c713fc1bf2e3bdf440ae3e1376d0d9813117108a401e0ff1f6aba22",
+  "src/reach/ReachTimingDevelopment.ts": "193dafba4f53d1fd17e1ade535ca60fdf36a42c0e3bb199cb2f3dbeb57750f29",
+  "src/reach/ReachV17Stage3.ts": "4bb61bcde17ec55d6924b64a2379b576ec81f6dac67308fc1f29d55b78588d06",
+  "src/reach/ReachVoyageDirector.ts": "e47b573d66b9f33eeeb992561b6a80d6e684d98f2fa05ce91046e849b332361e"
+ },
+ "candidateBundle": {
+  "path": "artifacts/v17-remediation04-stage03/app-candidate/dist",
+  "files": 542,
+  "treeSha256": "d0abb4e68d5a757064e9024f1f098eaa96d57b1b669cc9c6787741a5cca0d837",
+  "scripts": {
+   "assets/basis_transcoder-o4Hde_L7.js": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
+   "assets/data-CgZlSIqx.js": "7b7b4743ae4a65588f3a6e76a74878ac37dbd7da2936af82e2abda40b13f3601",
+   "assets/data-NkJwjyqL.js": "d3abb91159e01ab3c7f29f0a2048f4c1381982950a63751632ac05b5f20cfb5d",
+   "assets/data-snFJgX6j.js": "14ff4ff484a1766ddb025d9f62918406aa166920a4cd85f1b0db702148badfe9",
+   "assets/data-SwDUTrU3.js": "a5e50f80cf600badeaeebb7a16edcf8649563d9b5b6af7966ac3c0b896fd8674",
+   "assets/draco_decoder-fzg4nYZr.js": "30e4d486fa020737af10e3c56197693e5b904bdc05b8bfa5d7b06751dec6da04",
+   "assets/draco_wasm_wrapper-DxJM36Ib.js": "e8049906ef3f8f75d3456c22a3f31bfdfe5b5b5bd09ccdec613b9e9a49d554d8",
+   "assets/draco_wasm_wrapper-fZCQGLGb.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+   "assets/index-CMheOSSx.js": "2c92220a2d7332917030783a26af29d88efc4eb0c3638d2b1e72147fb53a9a63",
+   "assets/ui-_0A62Nkx.js": "8618bce644d4accfd0d7dd0959d527f74c302844e509bbfcbc778df52fb098dd",
+   "assets/ui-_q2-UkIg.js": "2deb9aa435b7951ea4e8fdfa902ab8ca6c2285e0548c7176e416ec3dab379b49",
+   "assets/ui-B8U5Nh9N.js": "77a7c763e3f3a52f5bbbc10319f3a5ce9b37858ab036446df2e2d7399486b25d",
+   "assets/ui-SmuCF_Od.js": "9fca4bfeaa7dec62300c924f00fcf917f96aa1a221e88f8ccc622fdcbb9d97bb",
+   "assets/worker-DLl0KuU6.js": "6468c8cc1777e7c2f21c4d52c29eee662e3840d1f815bd8f336e8e6ebea163b3",
+   "basis/basis_transcoder.js": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1"
+  },
+  "cardText": {
+   "during this visit (Stage 03)": true,
+   "during the demonstration (closeout)": false
+  }
+ },
+ "captureArchive": {
+  "runs": 24,
+  "jpegs": 230,
+  "json": 24,
+  "reviewZipSha256": "6d10a56541a080126fda88832c2ef21bea1b22a0f085167b26181969cf15a7e3",
+  "runNames": [
+   "67p-inbound-baseline-r1",
+   "67p-inbound-candidate-r1",
+   "67p-inbound-candidate-r2",
+   "67p-outbound-baseline-r1",
+   "67p-outbound-candidate-r1",
+   "67p-outbound-candidate-r2",
+   "alpha-inbound-baseline-r1",
+   "alpha-inbound-candidate-r1",
+   "alpha-inbound-candidate-r2",
+   "alpha-outbound-baseline-r1",
+   "alpha-outbound-candidate-r1",
+   "alpha-outbound-candidate-r2",
+   "reveal-67p-inbound-candidate-r2",
+   "reveal-67p-outbound-candidate-r2",
+   "reveal-alpha-inbound-candidate-r2",
+   "reveal-alpha-outbound-candidate-r2",
+   "reveal-sgra-inbound-candidate-r2",
+   "reveal-sgra-outbound-candidate-r2",
+   "sgra-inbound-baseline-r1",
+   "sgra-inbound-candidate-r1",
+   "sgra-inbound-candidate-r2",
+   "sgra-outbound-baseline-r1",
+   "sgra-outbound-candidate-r1",
+   "sgra-outbound-candidate-r2"
+  ]
+ }
+}

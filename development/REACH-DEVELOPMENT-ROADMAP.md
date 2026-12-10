@@ -50,6 +50,18 @@ Effective December 5, 2026, after repeated fullscreen tests interrupted the owne
 
 This policy governs development tools and agents. It does not change ordinary Windows screensaver activation or production behavior. Both repositories' `AGENTS.md` files carry it.
 
+## Loading and preparation policy
+
+Recorded at the Remediation 04 Stage 03 closeout (December 10, 2026), from the owner's clarification:
+
+- Initial startup latency is secondary to smooth ongoing rendering. A loading screen or blank screensaver start of several seconds is acceptable, as Your Eyes in Space already does with its initial loading screen.
+- The Reach may prepare required resources before revealing its initial scene. Prefer that to visible rendering stalls, incomplete initial encounters or repeated synchronous loading during operation.
+- Departure and cruise provide asynchronous preparation opportunities. Normal arrival, observation and departure should stay smooth.
+- Do not sacrifice ongoing rendering continuity merely to reduce initial startup latency.
+- Loading and preparation must not corrupt journey state or introduce another timing authority. Any initial preparation wait must be bounded and recoverable.
+
+The additional Stage 02 startup latency is accepted as a design trade-off. Native presentation of the initial loading behavior is a Stage 06 validation item. A bounded initial-scene readiness gate (instead of revealing an incomplete encounter, such as 67P after a cold restore) is a future candidate. Both repositories' `AGENTS.md` files carry this policy.
+
 ## Visual acceptance for destination reviews
 
 Resolved physical bodies must have coherent, appropriately opaque surfaces
@@ -435,14 +447,64 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
      through the shared compile path from departure, reuse the single lensing
      program, and record readiness through `renderReadiness`.
 3. **Stage 03 - authored sequence pilot and historical recipe compatibility.**
-   - Revision-keyed executable recipe dispatch: the mandatory gate before any
-     recipe change.
-   - Pilot the Sagittarius A* and Alpha Centauri joins and one spatial
-     encounter.
+   Provisionally accepted by Aster at the architectural and isolated-development
+   level. Closed out and committed locally in both repositories (Universe
+   `33ff71c`); not pushed,
+   promoted or installed. [Stage 03 report](REACH-V17-REMEDIATION-04-STAGE-03.md) /
+   [Stage 03 closeout](REACH-V17-REMEDIATION-04-STAGE-03-CLOSEOUT.md).
+   - Closeout spatial gate (resolved with a small correction):
+     - A spatial revision previously froze only its encounter id and ran shared,
+       version-unaware pose code, so edits to that code would change revision 1.
+     - Spatial revisions may now carry their own executable camera. Revision 1 keeps
+       the accepted code, pinned by the golden fixture.
+     - A synthetic revision with a different camera coexists and restores
+       independently, and is unaffected by edits to the shared pose code.
+   - Gate A (passed): revision-keyed executable recipe dispatch, the mandatory
+     gate before any recipe change.
+     - Revision 1 of all 139 recipes is bit-identical to Universe `3b946ea`.
+     - Unknown revisions fail closed. Two executable revisions coexist without
+       inheritance.
+   - Gate B (passed): the authored sequence and observation contract.
+     - Continuous joins on the single voyage clock.
+     - Each demonstration keeps its duration.
+     - Observation compositions (`hold`, `orbit`, `body-turn`) are functions of
+       the dwell clock only.
+   - Pilots: revision 2 candidates for Comet 67P (continued nucleus rotation in
+     whole turns), Alpha Centauri (24° capped arc) and Sagittarius A* (polar turn
+     through the existing BlackHolePass). They are selectable only through the
+     development `candidate` channel. They dwell only under a synthetic review
+     approval on the separate review route.
+   - Production is unchanged: new visits use revision 1, and the approved-endpoint
+     registry is empty.
+   - Pilot dispositions (closeout):
+     - Comet 67P `comet-67p@2`: provisionally accepted candidate. Jets and
+       lighting follow the turned nucleus. The card now says "during the
+       demonstration". Whole-turn rounding varies the rate 0.88–1.32× in ordinary
+       dwells (up to 1.96× just above 86.5 s, zero turns below), so that limitation
+       is tracked.
+     - Alpha Centauri `alpha-binary@2`: accepted as the architectural pilot. The
+       observation composition is unapproved for production.
+     - Sagittarius A* `sagittarius-a@2`: provisionally accepted. The 0.2°/s polar
+       orbit is uncapped (about 690° per hour) at constant viewing inclination.
+   - Remaining: owner visual acceptance for production endpoints (Stage 04); the
+     inherited Stage 02 items (worker latency, native, three-monitor and
+     `test-reach-lens-pilot` fixtures) remain open.
 4. **Stage 04 - authored encounter remediation and endpoint approval.**
    - Approve endpoints one by one, with evidence and owner visual acceptance.
      The registry stays empty until then.
    - Dwell compositions and demonstration-to-dwell joins.
+   - Carried from the Stage 03 closeout:
+     - Spatial recipe changes add a revision with its own camera module. Never
+       edit shared encounter pose code or shot tables. Keep the progress-0 pose,
+       or record the target recipe in cruise checkpoints (a contract change).
+     - Alpha Centauri sustained observation composition, and information-card and
+       stellar-label placement, without falsifying sizes, distances or geometry.
+     - 67P: decide between whole turns and a constant-rate revision. A constant
+       rate needs a departure checkpoint field for the final turn.
+     - HUD: distinguish observing from departing. Derive a display label from the
+       director stage; keep the `countdown.phase` sync enum.
+     - Readiness instrumentation: separate geometric framing, resource readiness
+       and elapsed milestones. Instrumentation records only.
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -466,6 +528,11 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
      - owner acceptance of the startup trade (shorter first frame, longer time to
        the first completed frame);
      - `test-reach-lens-pilot` with the accepted V17 fixtures.
+     - native presentation of the initial loading behavior (loading policy);
+       the 67P cold-restore worker latency and a bounded initial-scene readiness
+       gate as a candidate;
+     - physical panorama followers for observation compositions (only the Node
+       `BroadcastChannel` contract test has run).
    - Ordinary-workload performance and memory acceptance, including per-display
      ephemeris residency (Stage 02 deferral).
    - Promotion decision.

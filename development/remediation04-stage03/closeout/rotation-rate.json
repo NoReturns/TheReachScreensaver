@@ -1,0 +1,204 @@
+{
+ "recipe": "comet-67p@2",
+ "demonstrationSeconds": 52,
+ "demonstrationHeldDegPerS": 2.2715,
+ "rampSeconds": 7.28,
+ "realRotationPeriodHours": 12.4041,
+ "demonstrationCompression": 281.8,
+ "zeroTurnsBelowDwellSeconds": 86.52,
+ "fastestRatio": {
+  "dwellSeconds": 86.52,
+  "ratio": 2
+ },
+ "rows": [
+  {
+   "budgetSeconds": 52,
+   "dwellSeconds": 0,
+   "turns": 0,
+   "unroundedTurns": 0,
+   "heldDegPerS": 0,
+   "ratioToDemonstration": 0,
+   "compression": 0
+  },
+  {
+   "budgetSeconds": 60,
+   "dwellSeconds": 8,
+   "turns": 0,
+   "unroundedTurns": 0.025,
+   "heldDegPerS": 0,
+   "ratioToDemonstration": 0,
+   "compression": 0
+  },
+  {
+   "budgetSeconds": 80,
+   "dwellSeconds": 28,
+   "turns": 0,
+   "unroundedTurns": 0.131,
+   "heldDegPerS": 0,
+   "ratioToDemonstration": 0,
+   "compression": 0
+  },
+  {
+   "budgetSeconds": 120,
+   "dwellSeconds": 68,
+   "turns": 0,
+   "unroundedTurns": 0.383,
+   "heldDegPerS": 0,
+   "ratioToDemonstration": 0,
+   "compression": 0
+  },
+  {
+   "budgetSeconds": 130,
+   "dwellSeconds": 78,
+   "turns": 0,
+   "unroundedTurns": 0.446,
+   "heldDegPerS": 0,
+   "ratioToDemonstration": 0,
+   "compression": 0
+  },
+  {
+   "budgetSeconds": 138,
+   "dwellSeconds": 86,
+   "turns": 0,
+   "unroundedTurns": 0.497,
+   "heldDegPerS": 0,
+   "ratioToDemonstration": 0,
+   "compression": 0
+  },
+  {
+   "budgetSeconds": 140,
+   "dwellSeconds": 88,
+   "turns": 1,
+   "unroundedTurns": 0.509,
+   "heldDegPerS": 4.4599,
+   "ratioToDemonstration": 1.963,
+   "compression": 553.2
+  },
+  {
+   "budgetSeconds": 180,
+   "dwellSeconds": 128,
+   "turns": 1,
+   "unroundedTurns": 0.762,
+   "heldDegPerS": 2.9821,
+   "ratioToDemonstration": 1.313,
+   "compression": 369.9
+  },
+  {
+   "budgetSeconds": 200,
+   "dwellSeconds": 148,
+   "turns": 1,
+   "unroundedTurns": 0.888,
+   "heldDegPerS": 2.5583,
+   "ratioToDemonstration": 1.126,
+   "compression": 317.3
+  },
+  {
+   "budgetSeconds": 240,
+   "dwellSeconds": 188,
+   "turns": 1,
+   "unroundedTurns": 1.14,
+   "heldDegPerS": 1.992,
+   "ratioToDemonstration": 0.877,
+   "compression": 247.1
+  },
+  {
+   "budgetSeconds": 300,
+   "dwellSeconds": 248,
+   "turns": 2,
+   "unroundedTurns": 1.519,
+   "heldDegPerS": 2.991,
+   "ratioToDemonstration": 1.317,
+   "compression": 371
+  },
+  {
+   "budgetSeconds": 330,
+   "dwellSeconds": 278,
+   "turns": 2,
+   "unroundedTurns": 1.708,
+   "heldDegPerS": 2.6596,
+   "ratioToDemonstration": 1.171,
+   "compression": 329.9
+  },
+  {
+   "budgetSeconds": 360,
+   "dwellSeconds": 308,
+   "turns": 2,
+   "unroundedTurns": 1.897,
+   "heldDegPerS": 2.3943,
+   "ratioToDemonstration": 1.054,
+   "compression": 297
+  },
+  {
+   "budgetSeconds": 420,
+   "dwellSeconds": 368,
+   "turns": 2,
+   "unroundedTurns": 2.276,
+   "heldDegPerS": 1.996,
+   "ratioToDemonstration": 0.879,
+   "compression": 247.6
+  },
+  {
+   "budgetSeconds": 459,
+   "dwellSeconds": 407,
+   "turns": 3,
+   "unroundedTurns": 2.522,
+   "heldDegPerS": 2.7019,
+   "ratioToDemonstration": 1.189,
+   "compression": 335.1
+  },
+  {
+   "budgetSeconds": 480,
+   "dwellSeconds": 428,
+   "turns": 3,
+   "unroundedTurns": 2.655,
+   "heldDegPerS": 2.567,
+   "ratioToDemonstration": 1.13,
+   "compression": 318.4
+  },
+  {
+   "budgetSeconds": 554,
+   "dwellSeconds": 502,
+   "turns": 3,
+   "unroundedTurns": 3.122,
+   "heldDegPerS": 2.1831,
+   "ratioToDemonstration": 0.961,
+   "compression": 270.8
+  },
+  {
+   "budgetSeconds": 600,
+   "dwellSeconds": 548,
+   "turns": 3,
+   "unroundedTurns": 3.412,
+   "heldDegPerS": 1.9973,
+   "ratioToDemonstration": 0.879,
+   "compression": 247.8
+  },
+  {
+   "budgetSeconds": 900,
+   "dwellSeconds": 848,
+   "turns": 5,
+   "unroundedTurns": 5.305,
+   "heldDegPerS": 2.141,
+   "ratioToDemonstration": 0.943,
+   "compression": 265.6
+  },
+  {
+   "budgetSeconds": 1800,
+   "dwellSeconds": 1748,
+   "turns": 11,
+   "unroundedTurns": 10.983,
+   "heldDegPerS": 2.2749,
+   "ratioToDemonstration": 1.002,
+   "compression": 282.2
+  },
+  {
+   "budgetSeconds": 3600,
+   "dwellSeconds": 3548,
+   "turns": 22,
+   "unroundedTurns": 22.341,
+   "heldDegPerS": 2.2368,
+   "ratioToDemonstration": 0.985,
+   "compression": 277.5
+  }
+ ]
+}

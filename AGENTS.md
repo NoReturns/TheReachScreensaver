@@ -83,6 +83,25 @@ force system-wide memory reclamation, reboot or modify Windows settings for this
 testing. A clean-desktop benchmark requires separate owner authorization and
 cannot replace the ordinary-workload acceptance case.
 
+## Loading and preparation policy
+
+The owner prefers smooth ongoing rendering to fast initial startup (recorded at
+the Remediation 04 Stage 03 closeout, 2026-12-10):
+
+- Initial startup latency is secondary to smooth ongoing rendering. A loading
+  screen or a blank screensaver start of several seconds is acceptable, as
+  Your Eyes in Space already does with its initial loading screen.
+- The Reach may prepare required resources before revealing its initial
+  scene. Prefer that to visible rendering stalls, incomplete initial
+  encounters or repeated synchronous loading during operation.
+- Use departure and cruise for asynchronous preparation. Keep normal arrival,
+  observation and departure smooth.
+- Do not sacrifice ongoing rendering continuity merely to reduce initial
+  startup latency.
+- Loading and preparation must not corrupt journey state or introduce another
+  timing authority. Any initial preparation wait must be bounded and
+  recoverable.
+
 Only the human owner may write to a remote. Agents must never run `git push`,
 `git push --tags`, remote merges, `gh release create` or upload, cloud deployment
 commands, or any other remote-write action. This rule has no implied exceptions.

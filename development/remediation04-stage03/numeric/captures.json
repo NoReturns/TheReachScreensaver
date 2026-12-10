@@ -1,0 +1,5622 @@
+{
+ "67p-inbound-baseline-r1": {
+  "mode": "capture",
+  "build": "baseline",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": null,
+  "startupLinks": null,
+  "links": 26,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0.083,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 26
+   },
+   {
+    "name": "departure",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": null,
+    "observationTurn": 0,
+    "links": 26
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1273,
+     "program-ready": 2738
+    },
+    "notes": {
+     "waitMs": 1464.3,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 2906
+    },
+    "notes": {},
+    "samples": []
+   }
+  ]
+ },
+ "67p-inbound-candidate-r1": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 26,
+  "links": 30,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "shot-1",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 11.44,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "shot-2",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 21.84,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "shot-3",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 32.24,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "shot-4",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 41.6,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51.9,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.428,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 30.8,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 154,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 277.2,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 307.9,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 30
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1224,
+     "program-ready": 2709
+    },
+    "notes": {
+     "waitMs": 1484.8,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 2875,
+     "cpu-ready": 6798,
+     "program-ready": 7000,
+     "attached": 7006,
+     "first-submit": 7006,
+     "first-visible": 7172,
+     "recognizable": 8206
+    },
+    "notes": {
+     "buildMs": 3923.8,
+     "programMs": 200.3,
+     "programReason": "compiled",
+     "attachedRadiusPx": 241.316
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:comet-67p@1",
+    "milestones": {
+     "eligible": 21406,
+     "recognizable": 21406,
+     "stable": 30539
+    },
+    "notes": {},
+    "samples": [
+     [
+      21406,
+      7.37,
+      137.46,
+      0.001
+     ],
+     [
+      22439,
+      7.37,
+      137.46,
+      0.001
+     ],
+     [
+      23472,
+      7.37,
+      137.46,
+      0.001
+     ],
+     [
+      24472,
+      7.37,
+      137.46,
+      0.1
+     ],
+     [
+      25472,
+      7.37,
+      137.46,
+      0.1
+     ],
+     [
+      26472,
+      7.37,
+      137.46,
+      0.1
+     ],
+     [
+      27472,
+      7.37,
+      137.46,
+      0.1
+     ],
+     [
+      28472,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      29472,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      30472,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      31472,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      32500,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      33500,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      34500,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      35500,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      36500,
+      7.37,
+      137.46,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "67p-inbound-candidate-r2": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 26,
+  "links": 29,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 26
+   },
+   {
+    "name": "shot-1",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 11.44,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "shot-2",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 21.84,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "shot-3",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 32.24,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "shot-4",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 41.6,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51.9,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.428,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0.03,
+    "links": 29
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 30.8,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 65.028,
+    "links": 29
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 154,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 360,
+    "links": 29
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 277.2,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 654.972,
+    "links": 29
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 307.9,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 719.998,
+    "links": 29
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1205,
+     "program-ready": 2702
+    },
+    "notes": {
+     "waitMs": 1496.8,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 2870,
+     "cpu-ready": 7330,
+     "program-ready": 7539,
+     "attached": 7571,
+     "first-submit": 7571,
+     "first-visible": 7736,
+     "recognizable": 8771
+    },
+    "notes": {
+     "buildMs": 4460.4,
+     "programMs": 208,
+     "programReason": "compiled",
+     "attachedRadiusPx": 241.316
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:comet-67p@2",
+    "milestones": {
+     "eligible": 21237,
+     "recognizable": 21237,
+     "stable": 30404
+    },
+    "notes": {},
+    "samples": [
+     [
+      21237,
+      7.37,
+      137.46,
+      0.001
+     ],
+     [
+      22270,
+      7.37,
+      137.46,
+      0.001
+     ],
+     [
+      23270,
+      7.37,
+      137.46,
+      0.001
+     ],
+     [
+      24270,
+      7.37,
+      137.46,
+      0.001
+     ],
+     [
+      25270,
+      7.37,
+      137.46,
+      0.1
+     ],
+     [
+      26270,
+      7.37,
+      137.46,
+      0.1
+     ],
+     [
+      27270,
+      7.37,
+      137.46,
+      0.1
+     ],
+     [
+      28270,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      29270,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      30271,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      31304,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      32337,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      33337,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      34337,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      35337,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      36337,
+      7.37,
+      137.46,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "67p-outbound-baseline-r1": {
+  "mode": "capture",
+  "build": "baseline",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": null,
+  "startupLinks": null,
+  "links": 27,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0.061,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "departure",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": null,
+    "observationTurn": 0,
+    "links": 27
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1323,
+     "program-ready": 2820
+    },
+    "notes": {
+     "waitMs": 1496.7,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 3214
+    },
+    "notes": {},
+    "samples": []
+   }
+  ]
+ },
+ "67p-outbound-candidate-r1": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 27,
+  "links": 29,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "shot-1",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 11.44,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "shot-2",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 21.84,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "shot-2-restored",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 22.057,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 26
+   },
+   {
+    "name": "shot-3",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 32.24,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "shot-4",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 41.6,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51.9,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.428,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 30.8,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 154,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "middle-restored",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 154.233,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 26
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 277.2,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 307.9,
+    "recipe": "comet-67p@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 1301,
+     "cpu-ready": 6963,
+     "program-ready": 6981,
+     "attached": 7004,
+     "first-submit": 7004,
+     "first-visible": 7172,
+     "recognizable": 8204
+    },
+    "notes": {
+     "buildMs": 5662,
+     "programMs": 16.9,
+     "programReason": "compiled",
+     "attachedRadiusPx": 138.928
+    },
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1306,
+     "program-ready": 1545
+    },
+    "notes": {
+     "waitMs": 238.8,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:comet-67p@1",
+    "milestones": {
+     "eligible": 1548,
+     "recognizable": 1548,
+     "stable": 1548
+    },
+    "notes": {},
+    "samples": [
+     [
+      1548,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      2571,
+      7.37,
+      137.46,
+      0.501
+     ],
+     [
+      3604,
+      7.37,
+      137.46,
+      0.501
+     ],
+     [
+      4604,
+      7.37,
+      137.46,
+      0.501
+     ],
+     [
+      5604,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      6604,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      7604,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      8604,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      9604,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      10604,
+      7.37,
+      137.46,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "67p-outbound-candidate-r2": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 27,
+  "links": 29,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "shot-1",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 11.44,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "shot-2",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 21.84,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 30
+   },
+   {
+    "name": "shot-2-restored",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 22.034,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 26
+   },
+   {
+    "name": "shot-3",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 32.24,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "shot-4",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 41.6,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51.9,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.428,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 0.03,
+    "links": 29
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 30.8,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 65.028,
+    "links": 29
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 154,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 360,
+    "links": 29
+   },
+   {
+    "name": "middle-restored",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 154.2,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 360.479,
+    "links": 26
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 277.2,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 654.972,
+    "links": 29
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 307.9,
+    "recipe": "comet-67p@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "comet-67p",
+     "revision": 2
+    },
+    "observationTurn": 719.998,
+    "links": 29
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 1298,
+     "cpu-ready": 6822,
+     "program-ready": 6834,
+     "attached": 6837,
+     "first-submit": 6837,
+     "first-visible": 7002,
+     "recognizable": 8037
+    },
+    "notes": {
+     "buildMs": 5523.9,
+     "programMs": 10.9,
+     "programReason": "compiled",
+     "attachedRadiusPx": 138.928
+    },
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1304,
+     "program-ready": 1512
+    },
+    "notes": {
+     "waitMs": 207.7,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:comet-67p@2",
+    "milestones": {
+     "eligible": 1513,
+     "recognizable": 1513,
+     "stable": 1513
+    },
+    "notes": {},
+    "samples": [
+     [
+      1513,
+      7.37,
+      137.46,
+      0.5
+     ],
+     [
+      2535,
+      7.37,
+      137.46,
+      0.501
+     ],
+     [
+      3535,
+      7.37,
+      137.46,
+      0.501
+     ],
+     [
+      4535,
+      7.37,
+      137.46,
+      0.501
+     ],
+     [
+      5535,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      6535,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      7535,
+      7.37,
+      137.46,
+      0.9
+     ],
+     [
+      8535,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      9535,
+      7.37,
+      137.46,
+      1
+     ],
+     [
+      10535,
+      7.37,
+      137.46,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "alpha-inbound-baseline-r1": {
+  "mode": "capture",
+  "build": "baseline",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": null,
+  "startupLinks": null,
+  "links": 28,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "binary",
+    "shot": "establish",
+    "elapsed": 0.033,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "approach-a",
+    "phase": "binary",
+    "shot": "approach-a",
+    "elapsed": 0.033,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "observe-a",
+    "phase": "binary",
+    "shot": "observe-a",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "retract-a",
+    "phase": "binary",
+    "shot": "retract-a",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "cross-to-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "approach-b",
+    "phase": "binary",
+    "shot": "approach-b",
+    "elapsed": 0.033,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "observe-b",
+    "phase": "binary",
+    "shot": "observe-b",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "retract-b",
+    "phase": "binary",
+    "shot": "retract-b",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "final-overview",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "departure",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 0.033,
+    "recipe": null,
+    "route": null,
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:luhman16",
+    "milestones": {
+     "requested": 1202,
+     "program-ready": 2528,
+     "eligible": 2614,
+     "attached": 2614,
+     "first-visible": 2615,
+     "recognizable": 2615,
+     "first-submit": 2672
+    },
+    "notes": {
+     "material": "prepared"
+    },
+    "samples": [
+     [
+      2615,
+      0,
+      137.69,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1211,
+     "program-ready": 2586
+    },
+    "notes": {
+     "waitMs": 1375.4,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2602,
+     "program-ready": 2738
+    },
+    "notes": {
+     "compileMs": 135.9
+    },
+    "samples": []
+   }
+  ]
+ },
+ "alpha-inbound-candidate-r1": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 28,
+  "links": 28,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "binary",
+    "shot": "establish",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "approach-a",
+    "phase": "binary",
+    "shot": "approach-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "observe-a",
+    "phase": "binary",
+    "shot": "observe-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "retract-a",
+    "phase": "binary",
+    "shot": "retract-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "cross-to-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "approach-b",
+    "phase": "binary",
+    "shot": "approach-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "observe-b",
+    "phase": "binary",
+    "shot": "observe-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "retract-b",
+    "phase": "binary",
+    "shot": "retract-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "final-overview",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "demo-final",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 9.9,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.378,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 27.2,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 136,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 244.8,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 271.9,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:luhman16",
+    "milestones": {
+     "requested": 1239,
+     "program-ready": 1673,
+     "eligible": 2638,
+     "attached": 2638,
+     "first-visible": 2639,
+     "recognizable": 2639,
+     "first-submit": 2683
+    },
+    "notes": {
+     "material": "prepared"
+    },
+    "samples": [
+     [
+      2639,
+      0,
+      137.69,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1249,
+     "program-ready": 2616
+    },
+    "notes": {
+     "waitMs": 1367,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2628,
+     "program-ready": 2748
+    },
+    "notes": {
+     "compileMs": 119.4
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:alpha-binary@1",
+    "milestones": {
+     "eligible": 33402,
+     "recognizable": 33402,
+     "stable": 39502
+    },
+    "notes": {},
+    "samples": [
+     [
+      33402,
+      0,
+      233.83,
+      0.001
+     ],
+     [
+      34435,
+      0,
+      233.83,
+      0.001
+     ],
+     [
+      35435,
+      0,
+      233.83,
+      0.001
+     ],
+     [
+      36435,
+      0,
+      233.83,
+      0.1
+     ],
+     [
+      37435,
+      0,
+      233.83,
+      0.1
+     ],
+     [
+      38435,
+      0,
+      233.83,
+      0.1
+     ],
+     [
+      39435,
+      0,
+      233.83,
+      0.1
+     ],
+     [
+      40435,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      41435,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      42435,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      43435,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      44435,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      45435,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      46435,
+      0,
+      233.83,
+      1
+     ],
+     [
+      47435,
+      0,
+      233.83,
+      1
+     ],
+     [
+      48435,
+      0,
+      233.83,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "alpha-inbound-candidate-r2": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 28,
+  "links": 28,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "binary",
+    "shot": "establish",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "approach-a",
+    "phase": "binary",
+    "shot": "approach-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "observe-a",
+    "phase": "binary",
+    "shot": "observe-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "retract-a",
+    "phase": "binary",
+    "shot": "retract-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "cross-to-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "approach-b",
+    "phase": "binary",
+    "shot": "approach-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "observe-b",
+    "phase": "binary",
+    "shot": "observe-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "retract-b",
+    "phase": "binary",
+    "shot": "retract-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "final-overview",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "demo-final",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 9.9,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.378,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 27.2,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 136,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 244.8,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 271.9,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:luhman16",
+    "milestones": {
+     "requested": 1217,
+     "program-ready": 1670,
+     "eligible": 2672,
+     "attached": 2672,
+     "first-visible": 2672,
+     "recognizable": 2672,
+     "first-submit": 2716
+    },
+    "notes": {
+     "material": "prepared"
+    },
+    "samples": [
+     [
+      2672,
+      0,
+      137.69,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1226,
+     "program-ready": 2651
+    },
+    "notes": {
+     "waitMs": 1424.5,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2662,
+     "program-ready": 2789
+    },
+    "notes": {
+     "compileMs": 127.2
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:alpha-binary@2",
+    "milestones": {
+     "eligible": 33402,
+     "recognizable": 33402,
+     "stable": 39535
+    },
+    "notes": {},
+    "samples": [
+     [
+      33402,
+      0,
+      233.83,
+      0.001
+     ],
+     [
+      34435,
+      0,
+      233.83,
+      0.001
+     ],
+     [
+      35435,
+      0,
+      233.83,
+      0.001
+     ],
+     [
+      36435,
+      0,
+      233.83,
+      0.001
+     ],
+     [
+      37435,
+      0,
+      233.83,
+      0.1
+     ],
+     [
+      38435,
+      0,
+      233.83,
+      0.1
+     ],
+     [
+      39435,
+      0,
+      233.83,
+      0.1
+     ],
+     [
+      40435,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      41435,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      42435,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      43435,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      44435,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      45435,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      46435,
+      0,
+      233.83,
+      1
+     ],
+     [
+      47435,
+      0,
+      233.83,
+      1
+     ],
+     [
+      48435,
+      0,
+      233.83,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "alpha-outbound-baseline-r1": {
+  "mode": "capture",
+  "build": "baseline",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": null,
+  "startupLinks": null,
+  "links": 25,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "binary",
+    "shot": "establish",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "approach-a",
+    "phase": "binary",
+    "shot": "approach-a",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "observe-a",
+    "phase": "binary",
+    "shot": "observe-a",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "retract-a",
+    "phase": "binary",
+    "shot": "retract-a",
+    "elapsed": 0.033,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "cross-to-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "approach-b",
+    "phase": "binary",
+    "shot": "approach-b",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "observe-b",
+    "phase": "binary",
+    "shot": "observe-b",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "retract-b",
+    "phase": "binary",
+    "shot": "retract-b",
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "final-overview",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 0.033,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "departure",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": null,
+    "observationTurn": 0,
+    "links": 25
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1180,
+     "program-ready": 2559
+    },
+    "notes": {
+     "waitMs": 1378.9,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2573,
+     "program-ready": 2698
+    },
+    "notes": {
+     "compileMs": 124.5
+    },
+    "samples": []
+   }
+  ]
+ },
+ "alpha-outbound-candidate-r1": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 25,
+  "links": 20,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "binary",
+    "shot": "establish",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "approach-a",
+    "phase": "binary",
+    "shot": "approach-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "observe-a",
+    "phase": "binary",
+    "shot": "observe-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "retract-a",
+    "phase": "binary",
+    "shot": "retract-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "cross-to-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "cross-to-b-restored",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0.2,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "approach-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 14,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "observe-b",
+    "phase": "binary",
+    "shot": "approach-b",
+    "elapsed": 9.999,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "retract-b",
+    "phase": "binary",
+    "shot": "observe-b",
+    "elapsed": 7.999,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "final-overview",
+    "phase": "binary",
+    "shot": "retract-b",
+    "elapsed": 9.999,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "demo-final",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 9.899,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.377,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 27.199,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 135.999,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle-restored",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 136.227,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 244.8,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 271.9,
+    "recipe": "alpha-binary@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1283,
+     "program-ready": 1507
+    },
+    "notes": {
+     "waitMs": 223.7,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:alpha-binary@1",
+    "milestones": {
+     "eligible": 1512,
+     "recognizable": 1512,
+     "stable": 1512
+    },
+    "notes": {},
+    "samples": [
+     [
+      1512,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      2535,
+      0,
+      233.83,
+      0.501
+     ],
+     [
+      3568,
+      0,
+      233.83,
+      0.501
+     ],
+     [
+      4568,
+      0,
+      233.83,
+      0.501
+     ],
+     [
+      5568,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      6568,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      7568,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      8568,
+      0,
+      233.83,
+      1
+     ],
+     [
+      9568,
+      0,
+      233.83,
+      1
+     ],
+     [
+      10568,
+      0,
+      233.83,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 10802,
+     "program-ready": 10803
+    },
+    "notes": {
+     "compileMs": 0.7
+    },
+    "samples": []
+   }
+  ]
+ },
+ "alpha-outbound-candidate-r2": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 25,
+  "links": 20,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "binary",
+    "shot": "establish",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "approach-a",
+    "phase": "binary",
+    "shot": "approach-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "observe-a",
+    "phase": "binary",
+    "shot": "observe-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "retract-a",
+    "phase": "binary",
+    "shot": "retract-a",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "cross-to-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 25
+   },
+   {
+    "name": "cross-to-b-restored",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 0.25,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "approach-b",
+    "phase": "binary",
+    "shot": "cross-to-b",
+    "elapsed": 14,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "observe-b",
+    "phase": "binary",
+    "shot": "approach-b",
+    "elapsed": 9.999,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "retract-b",
+    "phase": "binary",
+    "shot": "observe-b",
+    "elapsed": 7.999,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "final-overview",
+    "phase": "binary",
+    "shot": "retract-b",
+    "elapsed": 9.999,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "demo-final",
+    "phase": "binary",
+    "shot": "final-overview",
+    "elapsed": 9.899,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.377,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 27.199,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 135.999,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle-restored",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 136.249,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 244.8,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 271.9,
+    "recipe": "alpha-binary@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "alpha-binary",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1241,
+     "program-ready": 1462
+    },
+    "notes": {
+     "waitMs": 220.9,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:alpha-binary@2",
+    "milestones": {
+     "eligible": 1466,
+     "recognizable": 1466,
+     "stable": 1466
+    },
+    "notes": {},
+    "samples": [
+     [
+      1466,
+      0,
+      233.83,
+      0.5
+     ],
+     [
+      2469,
+      0,
+      233.83,
+      0.501
+     ],
+     [
+      3502,
+      0,
+      233.83,
+      0.501
+     ],
+     [
+      4502,
+      0,
+      233.83,
+      0.501
+     ],
+     [
+      5502,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      6502,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      7502,
+      0,
+      233.83,
+      0.9
+     ],
+     [
+      8502,
+      0,
+      233.83,
+      1
+     ],
+     [
+      9502,
+      0,
+      233.83,
+      1
+     ],
+     [
+      10503,
+      0,
+      233.83,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 10769,
+     "program-ready": 10770
+    },
+    "notes": {
+     "compileMs": 0.9
+    },
+    "samples": []
+   }
+  ]
+ },
+ "reveal-67p-inbound-candidate-r2": {
+  "mode": "reveal",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": null,
+  "links": 29,
+  "captures": [
+   {
+    "name": "reveal-check",
+    "phase": "cruise",
+    "shot": null,
+    "elapsed": 113.27,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   }
+  ],
+  "timeline": [
+   {
+    "t": 2779.5,
+    "kind": "departure",
+    "shot": null,
+    "elapsed": 0.2,
+    "duration": 10
+   },
+   {
+    "t": 12653.10000000149,
+    "kind": "cruise",
+    "shot": null,
+    "elapsed": 0,
+    "duration": 621.5200220513151
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1199,
+     "program-ready": 2619
+    },
+    "notes": {
+     "waitMs": 1419.4,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 12635,
+     "cpu-ready": 16209,
+     "program-ready": 16405,
+     "attached": 16435
+    },
+    "notes": {
+     "buildMs": 3573.7,
+     "programMs": 195.9,
+     "programReason": "compiled",
+     "attachedRadiusPx": 0
+    },
+    "samples": []
+   }
+  ]
+ },
+ "reveal-67p-outbound-candidate-r2": {
+  "mode": "reveal",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": null,
+  "links": 29,
+  "captures": [
+   {
+    "name": "reveal-check",
+    "phase": "cruise",
+    "shot": null,
+    "elapsed": 115.931,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   }
+  ],
+  "timeline": [
+   {
+    "t": 2705,
+    "kind": "departure",
+    "shot": null,
+    "elapsed": 0,
+    "duration": 7
+   },
+   {
+    "t": 9890.60000000149,
+    "kind": "cruise",
+    "shot": null,
+    "elapsed": 0.033299999999999275,
+    "duration": 620.402972398887
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1264,
+     "program-ready": 2704
+    },
+    "notes": {
+     "waitMs": 1440.6,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "irregular:comet67p",
+    "milestones": {
+     "requested": 9838,
+     "cpu-ready": 13300,
+     "program-ready": 13469,
+     "attached": 13471
+    },
+    "notes": {
+     "buildMs": 3461.8,
+     "programMs": 168.7,
+     "programReason": "compiled",
+     "attachedRadiusPx": 0
+    },
+    "samples": []
+   }
+  ]
+ },
+ "reveal-alpha-inbound-candidate-r2": {
+  "mode": "reveal",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": null,
+  "links": 28,
+  "captures": [
+   {
+    "name": "reveal-check",
+    "phase": "cruise",
+    "shot": null,
+    "elapsed": 113.297,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   }
+  ],
+  "timeline": [
+   {
+    "t": 2784.699999999255,
+    "kind": "departure",
+    "shot": null,
+    "elapsed": 0.2,
+    "duration": 10
+   },
+   {
+    "t": 12702.599999997765,
+    "kind": "cruise",
+    "shot": null,
+    "elapsed": 0.06670000000000073,
+    "duration": 729.6676633584331
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:luhman16",
+    "milestones": {
+     "requested": 1224,
+     "program-ready": 1664,
+     "eligible": 2674,
+     "attached": 2675,
+     "first-visible": 2675,
+     "recognizable": 2675,
+     "first-submit": 2718
+    },
+    "notes": {
+     "material": "prepared"
+    },
+    "samples": [
+     [
+      2675,
+      0,
+      128.32,
+      1
+     ],
+     [
+      3705,
+      0,
+      83.95,
+      1
+     ],
+     [
+      4705,
+      0,
+      46.61,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1234,
+     "program-ready": 2655
+    },
+    "notes": {
+     "waitMs": 1421.1,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2665,
+     "program-ready": 2780
+    },
+    "notes": {
+     "compileMs": 115.2
+    },
+    "samples": []
+   }
+  ]
+ },
+ "reveal-alpha-outbound-candidate-r2": {
+  "mode": "reveal",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": null,
+  "links": 25,
+  "captures": [
+   {
+    "name": "reveal-check",
+    "phase": "cruise",
+    "shot": null,
+    "elapsed": 113.269,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 25
+   }
+  ],
+  "timeline": [
+   {
+    "t": 2711,
+    "kind": "departure",
+    "shot": null,
+    "elapsed": 0.2,
+    "duration": 10
+   },
+   {
+    "t": 12508.400000002235,
+    "kind": "cruise",
+    "shot": null,
+    "elapsed": 0,
+    "duration": 683.6406250813263
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1162,
+     "program-ready": 2574
+    },
+    "notes": {
+     "waitMs": 1411.3,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2585,
+     "program-ready": 2704
+    },
+    "notes": {
+     "compileMs": 119.7
+    },
+    "samples": []
+   }
+  ]
+ },
+ "reveal-sgra-inbound-candidate-r2": {
+  "mode": "reveal",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": null,
+  "links": 29,
+  "captures": [
+   {
+    "name": "reveal-check",
+    "phase": "cruise",
+    "shot": null,
+    "elapsed": 18.1,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 29
+   }
+  ],
+  "timeline": [
+   {
+    "t": 2753.10000000149,
+    "kind": "departure",
+    "shot": null,
+    "elapsed": 0.2,
+    "duration": 10
+   },
+   {
+    "t": 12653.800000000745,
+    "kind": "cruise",
+    "shot": null,
+    "elapsed": 0.06670000000000073,
+    "duration": 39.5
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:milky-way-exterior",
+    "milestones": {
+     "requested": 1191,
+     "program-ready": 2094,
+     "eligible": 2802,
+     "attached": 2838,
+     "first-submit": 2840,
+     "first-visible": 2936,
+     "recognizable": 3269
+    },
+    "notes": {
+     "material": "prepared"
+    },
+    "samples": [
+     [
+      2838,
+      0,
+      1212.69,
+      0
+     ],
+     [
+      3869,
+      0,
+      153.95,
+      1
+     ],
+     [
+      4903,
+      0,
+      58.1,
+      0.138
+     ]
+    ]
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1199,
+     "program-ready": 2628
+    },
+    "notes": {
+     "waitMs": 1428.8,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 2642
+    },
+    "notes": {},
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 2642,
+     "program-ready": 2945
+    },
+    "notes": {
+     "compileCallMs": 0.3,
+     "compileMs": 302.5
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2642,
+     "program-ready": 2746
+    },
+    "notes": {
+     "compileMs": 103.4
+    },
+    "samples": []
+   }
+  ]
+ },
+ "reveal-sgra-outbound-candidate-r2": {
+  "mode": "reveal",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": null,
+  "links": 28,
+  "captures": [
+   {
+    "name": "reveal-check",
+    "phase": "cruise",
+    "shot": null,
+    "elapsed": 18.134,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   }
+  ],
+  "timeline": [
+   {
+    "t": 2642.5,
+    "kind": "departure",
+    "shot": null,
+    "elapsed": 0.20550000000000002,
+    "duration": 10
+   },
+   {
+    "t": 12485.300000000745,
+    "kind": "cruise",
+    "shot": null,
+    "elapsed": 0.03320000000000073,
+    "duration": 808.5351803822641
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:radioarc",
+    "milestones": {
+     "requested": 1139,
+     "program-ready": 2065,
+     "eligible": 2515,
+     "attached": 2517,
+     "first-visible": 2519,
+     "recognizable": 2519,
+     "first-submit": 2553
+    },
+    "notes": {
+     "material": "prepared"
+    },
+    "samples": [
+     [
+      2519,
+      0,
+      178.95,
+      1
+     ],
+     [
+      3537,
+      0,
+      107.01,
+      1
+     ],
+     [
+      4538,
+      0,
+      54.71,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1147,
+     "program-ready": 2479
+    },
+    "notes": {
+     "waitMs": 1331.8,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 2492
+    },
+    "notes": {},
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 2492,
+     "program-ready": 2786
+    },
+    "notes": {
+     "compileCallMs": 0.4,
+     "compileMs": 293.9
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2492,
+     "program-ready": 2632
+    },
+    "notes": {
+     "compileMs": 140
+    },
+    "samples": []
+   }
+  ]
+ },
+ "sgra-inbound-baseline-r1": {
+  "mode": "capture",
+  "build": "baseline",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": null,
+  "startupLinks": null,
+  "links": 27,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0.15,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "departure",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": null,
+    "observationTurn": 0,
+    "links": 27
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:milky-way-exterior",
+    "milestones": {
+     "requested": 1192,
+     "program-ready": 1887
+    },
+    "notes": {},
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1200,
+     "program-ready": 2611
+    },
+    "notes": {
+     "waitMs": 1410.7,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 2626,
+     "eligible": 2820,
+     "first-submit": 2970,
+     "first-visible": 2970,
+     "recognizable": 2970
+    },
+    "notes": {
+     "deferredFrames": 5
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 2626,
+     "program-ready": 2953
+    },
+    "notes": {
+     "compileCallMs": 0.4,
+     "compileMs": 326.8
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2627,
+     "program-ready": 2728
+    },
+    "notes": {
+     "compileMs": 101.8
+    },
+    "samples": []
+   }
+  ]
+ },
+ "sgra-inbound-candidate-r1": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 27,
+  "links": 27,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 17,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 34,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "strong-lensing",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 68,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "return-edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 85,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "return-oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 102,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "return-face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 119,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 135.9,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.311,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 22.4,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 112,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 201.6,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 223.9,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 27
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:milky-way-exterior",
+    "milestones": {
+     "requested": 1143,
+     "program-ready": 1770
+    },
+    "notes": {},
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1151,
+     "program-ready": 2506
+    },
+    "notes": {
+     "waitMs": 1355,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 2520,
+     "eligible": 2679,
+     "first-submit": 2870,
+     "first-visible": 2870,
+     "recognizable": 2870,
+     "stable": 2870
+    },
+    "notes": {
+     "deferredFrames": 6
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 2520,
+     "program-ready": 2857
+    },
+    "notes": {
+     "compileCallMs": 0.3,
+     "compileMs": 336.9
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2521,
+     "program-ready": 2616
+    },
+    "notes": {
+     "compileMs": 95.2
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:sagittarius-a@1",
+    "milestones": {
+     "eligible": 30137,
+     "recognizable": 30137,
+     "stable": 36237
+    },
+    "notes": {},
+    "samples": [
+     [
+      30137,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      31137,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      32137,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      33137,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      34137,
+      0,
+      133.75,
+      0.1
+     ],
+     [
+      35137,
+      0,
+      133.75,
+      0.1
+     ],
+     [
+      36137,
+      0,
+      133.75,
+      0.1
+     ],
+     [
+      37137,
+      0,
+      133.75,
+      0.5
+     ],
+     [
+      38138,
+      0,
+      133.75,
+      0.5
+     ],
+     [
+      39171,
+      0,
+      133.75,
+      0.5
+     ],
+     [
+      40204,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      41237,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      42237,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      43237,
+      0,
+      133.75,
+      1
+     ],
+     [
+      44238,
+      0,
+      133.75,
+      1
+     ],
+     [
+      45271,
+      0,
+      133.75,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "sgra-inbound-candidate-r2": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 27,
+  "links": 27,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 17,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 34,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "strong-lensing",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 68,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "return-edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 85,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "return-oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 102,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "return-face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 119,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 135.9,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.311,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 22.4,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 112,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 201.6,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 223.9,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 27
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 27
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:milky-way-exterior",
+    "milestones": {
+     "requested": 1210,
+     "program-ready": 1627
+    },
+    "notes": {},
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1218,
+     "program-ready": 2636
+    },
+    "notes": {
+     "waitMs": 1417.8,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 2651,
+     "eligible": 2851,
+     "first-submit": 3001,
+     "first-visible": 3001,
+     "recognizable": 3001,
+     "stable": 3001
+    },
+    "notes": {
+     "deferredFrames": 4
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 2651,
+     "program-ready": 2980
+    },
+    "notes": {
+     "compileCallMs": 0.3,
+     "compileMs": 328.6
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2651,
+     "program-ready": 2761
+    },
+    "notes": {
+     "compileMs": 109.1
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:sagittarius-a@2",
+    "milestones": {
+     "eligible": 30268,
+     "recognizable": 30268,
+     "stable": 36368
+    },
+    "notes": {},
+    "samples": [
+     [
+      30268,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      31301,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      32301,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      33301,
+      0,
+      133.75,
+      0.001
+     ],
+     [
+      34301,
+      0,
+      133.75,
+      0.1
+     ],
+     [
+      35301,
+      0,
+      133.75,
+      0.1
+     ],
+     [
+      36301,
+      0,
+      133.75,
+      0.1
+     ],
+     [
+      37301,
+      0,
+      133.75,
+      0.5
+     ],
+     [
+      38301,
+      0,
+      133.75,
+      0.5
+     ],
+     [
+      39301,
+      0,
+      133.75,
+      0.5
+     ],
+     [
+      40301,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      41302,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      42335,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      43368,
+      0,
+      133.75,
+      1
+     ],
+     [
+      44369,
+      0,
+      133.75,
+      1
+     ],
+     [
+      45402,
+      0,
+      133.75,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "sgra-outbound-baseline-r1": {
+  "mode": "capture",
+  "build": "baseline",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": null,
+  "startupLinks": null,
+  "links": 28,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0.1,
+    "recipe": null,
+    "route": null,
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "departure",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 0.067,
+    "recipe": null,
+    "route": null,
+    "saved": null,
+    "observationTurn": 0,
+    "links": 28
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "layer:radioarc",
+    "milestones": {
+     "requested": 1259,
+     "program-ready": 1701,
+     "eligible": 2731,
+     "attached": 2733,
+     "first-visible": 2736,
+     "recognizable": 2736,
+     "first-submit": 2781
+    },
+    "notes": {
+     "material": "prepared"
+    },
+    "samples": [
+     [
+      2736,
+      0,
+      178.95,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1268,
+     "program-ready": 2688
+    },
+    "notes": {
+     "waitMs": 1419.5,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 2702,
+     "eligible": 2934,
+     "first-submit": 3039,
+     "first-visible": 3039,
+     "recognizable": 3039
+    },
+    "notes": {
+     "deferredFrames": 4
+    },
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 2702,
+     "program-ready": 3022
+    },
+    "notes": {
+     "compileCallMs": 0.4,
+     "compileMs": 320.5
+    },
+    "samples": []
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 2702,
+     "program-ready": 2859
+    },
+    "notes": {
+     "compileMs": 156.7
+    },
+    "samples": []
+   }
+  ]
+ },
+ "sgra-outbound-candidate-r1": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 1,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 28,
+  "links": 20,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 17,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 34,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "strong-lensing",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 68,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "strong-lensing-restored",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 68.2,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "return-edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 85,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "return-oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 102,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "return-face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 119,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 135.9,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.311,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 22.4,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 112,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle-restored",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 112.233,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 201.6,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 223.9,
+    "recipe": "sagittarius-a@1",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 1
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 987,
+     "eligible": 1328,
+     "first-submit": 1328,
+     "first-visible": 1328,
+     "recognizable": 1328,
+     "stable": 1328
+    },
+    "notes": {},
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 987,
+     "program-ready": 1131
+    },
+    "notes": {
+     "compileCallMs": 0.9,
+     "compileMs": 144.2
+    },
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1128,
+     "program-ready": 1319
+    },
+    "notes": {
+     "waitMs": 191,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:sagittarius-a@1",
+    "milestones": {
+     "eligible": 1325,
+     "recognizable": 1325,
+     "stable": 1325
+    },
+    "notes": {},
+    "samples": [
+     [
+      1325,
+      0,
+      133.75,
+      0.501
+     ],
+     [
+      2337,
+      0,
+      133.75,
+      0.501
+     ],
+     [
+      3370,
+      0,
+      133.75,
+      0.501
+     ],
+     [
+      4370,
+      0,
+      133.75,
+      0.501
+     ],
+     [
+      5370,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      6370,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      7370,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      8370,
+      0,
+      133.75,
+      1
+     ],
+     [
+      9370,
+      0,
+      133.75,
+      1
+     ],
+     [
+      10370,
+      0,
+      133.75,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 10604,
+     "program-ready": 10604
+    },
+    "notes": {
+     "compileMs": 0.7
+    },
+    "samples": []
+   }
+  ]
+ },
+ "sgra-outbound-candidate-r2": {
+  "mode": "capture",
+  "build": "candidate",
+  "revision": 2,
+  "observationSeconds": 360,
+  "errors": 0,
+  "slowLinkCalls": 0,
+  "startupLinks": 28,
+  "links": 20,
+  "captures": [
+   {
+    "name": "demo-start",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 0,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 17,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 34,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 51,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "strong-lensing",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 68,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 28
+   },
+   {
+    "name": "strong-lensing-restored",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 68.2,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "return-edge-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 85,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "return-oblique",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 102,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "return-face-on",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 119,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "demo-final",
+    "phase": "demonstration",
+    "shot": null,
+    "elapsed": 135.9,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "join-after",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 0.311,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "early",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 22.4,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 112,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "middle-restored",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 112.2,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "late",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 201.6,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "dwell-final",
+    "phase": "dwell",
+    "shot": null,
+    "elapsed": 223.9,
+    "recipe": "sagittarius-a@2",
+    "route": "development:v17-timing-review",
+    "saved": {
+     "recipeId": "sagittarius-a",
+     "revision": 2
+    },
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-2s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 2,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   },
+   {
+    "name": "departure-6s",
+    "phase": "departure",
+    "shot": null,
+    "elapsed": 6,
+    "recipe": null,
+    "route": "development:v17-timing-review",
+    "saved": null,
+    "observationTurn": 0,
+    "links": 20
+   }
+  ],
+  "readiness": [
+   {
+    "subject": "lensing:sgra",
+    "milestones": {
+     "requested": 1005,
+     "eligible": 1299,
+     "first-submit": 1299,
+     "first-visible": 1299,
+     "recognizable": 1299,
+     "stable": 1299
+    },
+    "notes": {},
+    "samples": []
+   },
+   {
+    "subject": "lensing-program",
+    "milestones": {
+     "requested": 1005,
+     "program-ready": 1117
+    },
+    "notes": {
+     "compileCallMs": 0.7,
+     "compileMs": 112.6
+    },
+    "samples": []
+   },
+   {
+    "subject": "startup-programs",
+    "milestones": {
+     "requested": 1114,
+     "program-ready": 1295
+    },
+    "notes": {
+     "waitMs": 181.6,
+     "reason": "ready"
+    },
+    "samples": []
+   },
+   {
+    "subject": "observation:sagittarius-a@2",
+    "milestones": {
+     "eligible": 1297,
+     "recognizable": 1297,
+     "stable": 1297
+    },
+    "notes": {},
+    "samples": [
+     [
+      1297,
+      0,
+      133.75,
+      0.5
+     ],
+     [
+      2304,
+      0,
+      133.75,
+      0.501
+     ],
+     [
+      3337,
+      0,
+      133.75,
+      0.501
+     ],
+     [
+      4370,
+      0,
+      133.75,
+      0.501
+     ],
+     [
+      5370,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      6370,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      7370,
+      0,
+      133.75,
+      0.9
+     ],
+     [
+      8370,
+      0,
+      133.75,
+      1
+     ],
+     [
+      9370,
+      0,
+      133.75,
+      1
+     ],
+     [
+      10370,
+      0,
+      133.75,
+      1
+     ]
+    ]
+   },
+   {
+    "subject": "stellar-programs",
+    "milestones": {
+     "requested": 10604,
+     "program-ready": 10605
+    },
+    "notes": {
+     "compileMs": 0.9
+    },
+    "samples": []
+   }
+  ]
+ }
+}

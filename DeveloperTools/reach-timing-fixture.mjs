@@ -1,10 +1,11 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 export const host = resolve(import.meta.dirname, '..');
-export const web = resolve(host, '../Universe');
+// REACH_WEB_ROOT selects another Universe tree (for example an extracted accepted checkpoint).
+export const web = resolve(process.env.REACH_WEB_ROOT ?? resolve(host, '../Universe'));
 export const fixtures = resolve(host, 'artifacts/v17-audit03-refinement');
 export const read = path => JSON.parse(readFileSync(path, 'utf8'));
 export const accepted = () => read(resolve(fixtures, 'directed-legs.json'));
@@ -54,6 +55,10 @@ export async function directorFixture() {
       "  export * as nav from './src/reach/ReachNavigation.ts';",
       "  export * as timing from './src/reach/ReachExpeditionTiming.ts';",
       "  export * as panorama from './src/reach/ReachPanorama.ts';",
+      "  export * as alphaModule from './src/reach/ReachAlphaCentauri.ts';",
+      "  export * as sagittariusModule from './src/reach/ReachSagittariusPreview.ts';",
+      ...(existsSync(resolve(web, 'src/reach/ReachRecipeRevisions.ts'))
+        ? ["  export * as recipes from './src/reach/ReachRecipeRevisions.ts';"] : []),
       '  export * as director',
     ].join('\n'))
     .replace('function make(saved, selected = route)', 'function make(saved, selected = route, timing)')

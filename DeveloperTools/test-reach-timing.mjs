@@ -354,7 +354,7 @@ if (!process.argv.includes('--resolver-only')) {
         if (['departure', 'demonstration', 'dwell', 'flyby'].includes(phase.kind)) checkBoundary(run, saved, tag);
         if (saved.timing?.recipe) {
           const unknown = structuredClone(saved);
-          unknown.timing.recipe.revision++;
+          unknown.timing.recipe.revision = 999; // unregistered (Stage 03 registers revision 2 for three pilots)
           assert.equal(parse(unknown), null, tag + ' recipe revision rejected');
           unknown.timing.recipe.recipeId = 'unknown';
           assert.equal(parse(unknown), null, tag + ' recipe ID rejected');
