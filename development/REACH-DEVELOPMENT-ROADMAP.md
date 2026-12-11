@@ -667,6 +667,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        Cloud-9 stays with the timed-band cues. The six specialist V16 recipes remain pending.
        [Stage 04C-3 report](REACH-V17-REMEDIATION-04-STAGE-04C-3.md) /
        [review package](remediation04-stage04c-3/README.md).
+     - **Stage 04C-4 - V15 Stage 3 and 4 camera-led encounters** (Aster technical acceptance,
+       owner-native visual acceptance pending). Aster reviewed seven boards, 48 motion frames
+       and the technical validation. All seven compositions carry forward on cumulative
+       `candidate-04c-4`, including right-side cards for RBH-1, NGC 4214 and Infinity Galaxy
+       and the narrower Infinity Galaxy card. Stage 04C closed at 31 of 110 implemented,
+       31 technically accepted and 79 remaining. The Stage 04C-3 card timing distinction
+       was resolved against the existing demonstration, observation and departure contract.
+       Retain the encounter-specific Stage 06 checks in the report alongside roster-wide
+       artistic, native visual, physical panorama, camera smoothness and ordinary-workload
+       performance review. Cloud-9 stays with timed-band cues and the six specialist V16
+       recipes remain pending. The eight V12 camera-led landmark encounters are next.
+       [Stage 04C-4 report](REACH-V17-REMEDIATION-04-STAGE-04C-4.md) /
+       [review package](remediation04-stage04c-4/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

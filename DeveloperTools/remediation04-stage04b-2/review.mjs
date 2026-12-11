@@ -43,12 +43,13 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
+const fourthCameraBatch = batch === '04c-4';
 const cameraLed = batch.startsWith('04c-');
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
@@ -104,11 +105,21 @@ const thirdCameraSubjects = {
   ngc4490: { id: 'l-v15-ngc4490', beat: .50 },
   ngc4676: { id: 'l-v15-ngc4676', beat: .50 },
 };
+const fourthCameraSubjects = {
+  ngc3079: { id: 'l-v15-ngc3079', beat: .49 },
+  pictora: { id: 'l-v15-pictora', beat: .77 },
+  leda074886: { id: 'l-v15-leda074886', beat: .53 },
+  rbh1: { id: 'l-v15-rbh1', beat: .51 },
+  ngc4214: { id: 'l-v15-ngc4214', beat: .47 },
+  ngc1569: { id: 'l-v15-ngc1569', beat: .76 },
+  infinity: { id: 'l-v15-infinity', beat: .52 },
+};
 const catalogueProbe = args.includes('--catalogue-probe');
 const projectionProbe = args.includes('--projection-probe');
 if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
   throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
+  : fourthCameraBatch ? fourthCameraSubjects
   : thirdCameraBatch ? thirdCameraSubjects : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
 if (!['capture', 'motion', 'perf', 'preview', 'coldrestore'].includes(mode) || !selected)
@@ -119,7 +130,7 @@ if (dated || periodic || specialized || cameraLed) {
     resolve(root, 'DeveloperTools/list-destination-jumps.mjs'), resolve(root, '../Universe'),
   ], { encoding: 'utf8', maxBuffer: 8 << 20 }));
   const stop = planner.review.find(row => row.id === selected.id);
-  const variant = stop?.revisions.find(row => (catalogueProbe || thirdCameraBatch) && option('revision', '2') === '1' ? row.revision === 1
+  const variant = stop?.revisions.find(row => (catalogueProbe || thirdCameraBatch || fourthCameraBatch) && option('revision', '2') === '1' ? row.revision === 1
     : row.revision === 2 && row.channel === 'candidate-' + batch);
   if (!variant) throw new Error('Requested recipe missing from Planner discovery: ' + selected.id);
   subject = { ...selected, token: stop.token, recipeId: selected.id, demo: variant.demonstrationSeconds,
@@ -184,7 +195,7 @@ if (cameraLed) {
   POINTS.chronology = { ...beats, 'join-after': D + .1, 'clip-start': D + .1, 'dwell-view': D + W / 2,
     'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
-  if ((secondCameraBatch || thirdCameraBatch) && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
+  if ((secondCameraBatch || thirdCameraBatch || fourthCameraBatch) && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
   POINTS.catalogue = { ...Object.fromEntries([.01, .20, .40, .60, .80].map(value => ['demo-' + value, D * value])),
     ...POINTS.chronology, 'departure-5s': observationSeconds + 5 };
 }
@@ -228,7 +239,7 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
   ?? resolve(artifacts, specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
@@ -324,6 +335,7 @@ try {
     subjectSeconds: s.encounterSubject?.seconds ?? null, card: document.querySelector('#info')?.innerText ?? null,
     cardOpacity: Number(document.querySelector('#info')?.style.opacity),
     cardHidden: document.querySelector('#info')?.hidden ?? null,
+    ${fourthCameraBatch ? "cardSide: document.querySelector('#info')?.dataset.side ?? null," : ''}
     hud: document.getElementById('reach-countdown')?.textContent ?? null }; })()`);
   let index = 0;
   async function shot(name, extra = {}, wait = settle, withState = true) {

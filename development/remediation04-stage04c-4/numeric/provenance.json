@@ -1,0 +1,29 @@
+{
+  "universeSource": {
+    "src/main.ts": "baba6a6d6cbf4bdab86d17c8256538ce3cb2197ec73fe26b71e3afefd5e98f9a",
+    "src/reach/ReachRecipeRevisions.ts": "cc22c448766d65ca917d013a1c3b21d6afa75d011de234a75fdda1efabc7742d",
+    "src/reach/recipes/V17SubjectMotion.ts": "283210f24725932ebd00a6c04d85a1fe5fbf57204c1628fdcb5a6db2cc7fd39d",
+    "src/reach/recipes/CameraObservation04C4.ts": "d51efc8e68a5d5abf71e31ecd0dde9211bd3e7f9e8a62fbac8ebbf367380e237"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "195fc20e200caf414dbd485941f030f10828cce29f9cd83424a604a1b53e8da8",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "c9ce623c24479e6f8a69fe2caafb548cb4130127ac997beb6ab96bbc689d8661",
+    "DeveloperTools/test-reach-recipes.mjs": "6dc57e4295e26fe49483244ead4e6f96807c4f337d347a7d195cf7447e0c0508",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "74369b451fd7c8c89657d4b58f9ed2c5afce98379535d4b4d66e48f48df15277",
+    "DeveloperTools/remediation04-stage04c-4/package-review.py": "71db4de657835e43b963028d11d890be6d7ae90dab90d3e1f27fdf1afcb576a3"
+  },
+  "bundles": {
+    "review": {
+      "files": 542,
+      "manifestSha256": "3ce97d7256a7d9f641ce56d60d46be2e3b5469faed65bef19a7716d2c90a08c3"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "54d8ec7b07728be69b1b33f54de25fa23aec77fe96ea44f1748ac4ce9b3009b5"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "3ce97d7256a7d9f641ce56d60d46be2e3b5469faed65bef19a7716d2c90a08c3"
+    }
+  }
+}

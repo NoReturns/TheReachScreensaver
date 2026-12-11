@@ -1,0 +1,3314 @@
+{
+  "ngc3079": {
+    "runs": [
+      {
+        "label": "baseline-ngc3079-outbound-r1-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 19.6,
+                "duration": 40
+              },
+              "recipe": "l-v15-ngc3079@1",
+              "subjectSeconds": null,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 3079 00:10"
+            },
+            "visitSeconds": 19.6
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 39.9,
+                "duration": 40
+              },
+              "recipe": "l-v15-ngc3079@1",
+              "subjectSeconds": null,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 3079 00:10"
+            },
+            "visitSeconds": 39.9
+          },
+          {
+            "name": "dwell-view",
+            "file": "02-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 40,
+                "elapsed": 160,
+                "duration": 320
+              },
+              "recipe": "l-v15-ngc3079@1",
+              "subjectSeconds": null,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 3079 \u00b7 DEPARTS IN 02:40"
+            },
+            "visitSeconds": 200
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ngc4651-umbrella",
+            "episode": 1,
+            "milestones": {
+              "requested": 1321.699999999255,
+              "program-ready": 1879.9000000022352,
+              "eligible": 3226.5,
+              "attached": 3230.5,
+              "first-visible": 3230.800000000745,
+              "recognizable": 3230.800000000745,
+              "first-submit": 3270.400000002235
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3231,
+                0,
+                135.48,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:ngc3079-bubbles",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3501.10000000149,
+              "attached": 3506.699999999255,
+              "first-visible": 3506.800000000745,
+              "recognizable": 3506.800000000745,
+              "first-submit": 3507.900000002235
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3507,
+                8.06,
+                209.83,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc3079@1",
+            "episode": 4,
+            "milestones": {
+              "eligible": 4200.800000000745,
+              "midpoint": 4200.800000000745
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                4201,
+                180,
+                0,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chronology-ngc3079-outbound-r2-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 19.6,
+                "duration": 40
+              },
+              "recipe": "l-v15-ngc3079@2",
+              "subjectSeconds": null,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\nView\nReconstructed disc and X-ray bubble rims\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 3079 00:10"
+            },
+            "visitSeconds": 19.6
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 39.9,
+                "duration": 40
+              },
+              "recipe": "l-v15-ngc3079@2",
+              "subjectSeconds": null,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\nView\nReconstructed disc and X-ray bubble rims\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 3079 00:10"
+            },
+            "visitSeconds": 39.9
+          },
+          {
+            "name": "join-after",
+            "file": "02-join-after.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 40,
+                "elapsed": 0.10000000000002274,
+                "duration": 320
+              },
+              "recipe": "l-v15-ngc3079@2",
+              "subjectSeconds": 0.10000000000002274,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\nView\nReconstructed disc and X-ray bubble rims\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 3079 \u00b7 DEPARTS IN 05:20"
+            },
+            "visitSeconds": 40.1
+          },
+          {
+            "name": "dwell-view",
+            "file": "03-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 40,
+                "elapsed": 160.00000000000003,
+                "duration": 320
+              },
+              "recipe": "l-v15-ngc3079@2",
+              "subjectSeconds": 160.00000000000003,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\nView\nReconstructed disc and X-ray bubble rims\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 3079 \u00b7 DEPARTS IN 05:20"
+            },
+            "visitSeconds": 200
+          },
+          {
+            "name": "dwell-final",
+            "file": "04-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 40,
+                "elapsed": 319.9,
+                "duration": 320
+              },
+              "recipe": "l-v15-ngc3079@2",
+              "subjectSeconds": 319.9,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\nView\nReconstructed disc and X-ray bubble rims\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 3079 \u00b7 DEPARTS IN 05:20"
+            },
+            "visitSeconds": 359.9
+          },
+          {
+            "name": "departure-0s",
+            "file": "05-departure-0s.png",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v15-ngc3079",
+                "nextId": "l-v12-m77",
+                "offset": [
+                  690234884119986200,
+                  -963802162184323100,
+                  519685823903694850
+                ],
+                "orientation": [
+                  0.3425872879895306,
+                  0.4582343446353844,
+                  -0.3304763539325271,
+                  0.7506268147328746
+                ],
+                "up": [
+                  0.8100993485784064,
+                  0.546838659198883,
+                  0.21143917857958489
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 7766262789240117000,
+                "elapsed": 0.10000000000002274,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 320
+                }
+              },
+              "recipe": "l-v12-m77@1",
+              "subjectSeconds": 320.1,
+              "card": "\n        \n          \n            Nuclear superbubbles | X-ray false colour\n            NGC 3079\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance61.3 million light-yearsMeasurement interval51.2 million light-years to 73.4 million light-yearsViewReconstructed disc and X-ray bubble rims\n        Two outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "left",
+              "hud": "CRUISE: M77 IONIZATION CONE 00:10"
+            },
+            "visitSeconds": 360.1
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ngc4651-umbrella",
+            "episode": 1,
+            "milestones": {
+              "requested": 1374.3999999985099,
+              "program-ready": 1931.199999999255,
+              "eligible": 3263,
+              "attached": 3266.60000000149,
+              "first-visible": 3266.89999999851,
+              "recognizable": 3266.89999999851,
+              "first-submit": 3307.199999999255
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3267,
+                0,
+                135.48,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:ngc3079-bubbles",
+            "episode": 3,
+            "milestones": {
+              "requested": 3404.300000000745,
+              "program-ready": 3407.10000000149,
+              "eligible": 3459,
+              "attached": 3472.5,
+              "first-visible": 3472.60000000149,
+              "recognizable": 3472.60000000149,
+              "first-submit": 3474.199999999255
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3473,
+                8.06,
+                209.83,
+                1
+              ],
+              [
+                4502,
+                6.68,
+                138.78,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc3079@2",
+            "episode": 4,
+            "milestones": {
+              "eligible": 4133.800000000745,
+              "resource-requested": 4133.800000000745,
+              "resource-ready": 4133.800000000745,
+              "resource-attached": 4133.800000000745,
+              "midpoint": 4467
+            },
+            "notes": {
+              "resources": "layer:ngc3079-bubbles"
+            },
+            "samples": [
+              [
+                4134,
+                180,
+                0,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "endpoint-ngc3079-inbound-r2-b3600",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "card-clearance",
+            "file": "00-card-clearance.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 40,
+                "elapsed": 3552,
+                "duration": 3560
+              },
+              "recipe": "l-v15-ngc3079@2",
+              "subjectSeconds": 3552,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\nView\nReconstructed disc and X-ray bubble rims\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 3079 00:10"
+            },
+            "visitSeconds": 3592
+          },
+          {
+            "name": "dwell-final",
+            "file": "01-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 40,
+                "elapsed": 3559.9,
+                "duration": 3560
+              },
+              "recipe": "l-v15-ngc3079@2",
+              "subjectSeconds": 3559.9,
+              "card": "NUCLEAR SUPERBUBBLES | X-RAY FALSE COLOUR\nNGC 3079\nIllustrative encounter\nNavigation distance\n61.3 million light-years\nMeasurement interval\n51.2 million light-years to 73.4 million light-years\nView\nReconstructed disc and X-ray bubble rims\n\nTwo outflow cavities lie above and below the edge-on disc. Purple shows reconstructed X-ray rim emission. Chandra traced the upper bubble more clearly than the fainter lower one.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 3079 00:10"
+            },
+            "visitSeconds": 3599.9
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:m77-cone",
+            "episode": 1,
+            "milestones": {
+              "requested": 1482.199999999255,
+              "program-ready": 1992.199999999255,
+              "eligible": 3215.699999999255,
+              "attached": 3221.699999999255,
+              "first-visible": 3221.800000000745,
+              "recognizable": 3221.800000000745,
+              "first-submit": 3261.099999997765
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3222,
+                0,
+                227.28,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc3079@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3448,
+              "midpoint": 3448
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3448,
+                180,
+                0,
+                0.998
+              ]
+            ]
+          },
+          {
+            "subject": "layer:ngc3079-bubbles",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3450.5,
+              "attached": 3455.300000000745,
+              "first-visible": 3455.39999999851,
+              "recognizable": 3455.39999999851,
+              "first-submit": 3456.39999999851
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3455,
+                6.8,
+                138.78,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pictora": {
+    "runs": [
+      {
+        "label": "baseline-pictora-outbound-r1-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 33.88,
+                "duration": 44
+              },
+              "recipe": "l-v15-pictora@1",
+              "subjectSeconds": null,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: PICTOR A 00:10"
+            },
+            "visitSeconds": 33.88
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 43.9,
+                "duration": 44
+              },
+              "recipe": "l-v15-pictora@1",
+              "subjectSeconds": null,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: PICTOR A 00:10"
+            },
+            "visitSeconds": 43.9
+          },
+          {
+            "name": "dwell-view",
+            "file": "02-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 44,
+                "elapsed": 158,
+                "duration": 316
+              },
+              "recipe": "l-v15-pictora@1",
+              "subjectSeconds": null,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: PICTOR A \u00b7 DEPARTS IN 02:38"
+            },
+            "visitSeconds": 202
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:am0644-ring",
+            "episode": 1,
+            "milestones": {
+              "requested": 1383.3999999985099,
+              "program-ready": 1829.3999999985099,
+              "eligible": 3033.599999997765,
+              "attached": 3043.099999997765,
+              "first-visible": 3043.2999999970198,
+              "recognizable": 3043.2999999970198,
+              "first-submit": 3070
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3043,
+                0,
+                149.18,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:pictora-hotspot",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3184.5,
+              "attached": 3188.599999997765,
+              "first-visible": 3188.599999997765,
+              "first-submit": 3203.2999999970198,
+              "recognizable": 3503.199999999255
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3189,
+                18.74,
+                203.3,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-pictora@1",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3836.39999999851,
+              "midpoint": 3836.39999999851
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3836,
+                180,
+                0,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chronology-pictora-outbound-r2-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 33.88,
+                "duration": 44
+              },
+              "recipe": "l-v15-pictora@2",
+              "subjectSeconds": null,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nView\nReconstructed radio lobes and X-ray jet\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: PICTOR A 00:10"
+            },
+            "visitSeconds": 33.88
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 43.9,
+                "duration": 44
+              },
+              "recipe": "l-v15-pictora@2",
+              "subjectSeconds": null,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nView\nReconstructed radio lobes and X-ray jet\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: PICTOR A 00:10"
+            },
+            "visitSeconds": 43.9
+          },
+          {
+            "name": "join-after",
+            "file": "02-join-after.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 44,
+                "elapsed": 0.10000000000002274,
+                "duration": 316
+              },
+              "recipe": "l-v15-pictora@2",
+              "subjectSeconds": 0.10000000000002274,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nView\nReconstructed radio lobes and X-ray jet\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: PICTOR A \u00b7 DEPARTS IN 05:16"
+            },
+            "visitSeconds": 44.1
+          },
+          {
+            "name": "dwell-view",
+            "file": "03-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 44,
+                "elapsed": 158.00000000000003,
+                "duration": 316
+              },
+              "recipe": "l-v15-pictora@2",
+              "subjectSeconds": 158.00000000000003,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nView\nReconstructed radio lobes and X-ray jet\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: PICTOR A \u00b7 DEPARTS IN 05:16"
+            },
+            "visitSeconds": 202
+          },
+          {
+            "name": "dwell-final",
+            "file": "04-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 44,
+                "elapsed": 315.9,
+                "duration": 316
+              },
+              "recipe": "l-v15-pictora@2",
+              "subjectSeconds": 315.9,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nView\nReconstructed radio lobes and X-ray jet\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: PICTOR A \u00b7 DEPARTS IN 05:16"
+            },
+            "visitSeconds": 359.9
+          },
+          {
+            "name": "departure-0s",
+            "file": "05-departure-0s.png",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v15-pictora",
+                "nextId": "l-v14-abell3376",
+                "offset": [
+                  2187869751801806800,
+                  20759598896164372000,
+                  6362651880560525000
+                ],
+                "orientation": [
+                  -0.5425859920477509,
+                  -0.0009316067584879494,
+                  -0.07630666366608496,
+                  0.8365266680880871
+                ],
+                "up": [
+                  0.12867607177352183,
+                  0.399555468627418,
+                  -0.9076331285507708
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 130936313282497870000,
+                "elapsed": 0.10000000000002274,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 316
+                }
+              },
+              "recipe": "l-v14-abell3376@1",
+              "subjectSeconds": 316.1,
+              "card": "\n        \n          \n            Radio lobes and X-ray jet | False colour\n            Pictor A\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)485 million light-yearsLight-travel distance476 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sViewReconstructed radio lobes and X-ray jet\n        The radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "left",
+              "hud": "CRUISE: ABELL 3376 00:10"
+            },
+            "visitSeconds": 360.1
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:am0644-ring",
+            "episode": 1,
+            "milestones": {
+              "requested": 1314.4000000022352,
+              "program-ready": 1776.6000000014901,
+              "eligible": 2917.900000002235,
+              "attached": 2942.900000002235,
+              "first-visible": 2943.10000000149,
+              "recognizable": 2943.10000000149,
+              "first-submit": 2992
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2943,
+                0,
+                149.18,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:pictora-hotspot",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3123.7000000029802,
+              "attached": 3129.10000000149,
+              "first-visible": 3129.10000000149,
+              "first-submit": 3139,
+              "recognizable": 3472.2000000029802
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3129,
+                18.74,
+                203.3,
+                1
+              ],
+              [
+                4139,
+                7.38,
+                126.1,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-pictora@2",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3805.400000002235,
+              "midpoint": 4138.5
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3805,
+                180,
+                0,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "endpoint-pictora-inbound-r2-b3600",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "card-clearance",
+            "file": "00-card-clearance.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 44,
+                "elapsed": 3548,
+                "duration": 3556
+              },
+              "recipe": "l-v15-pictora@2",
+              "subjectSeconds": 3548,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nView\nReconstructed radio lobes and X-ray jet\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: PICTOR A 00:10"
+            },
+            "visitSeconds": 3592
+          },
+          {
+            "name": "dwell-final",
+            "file": "01-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 44,
+                "elapsed": 3555.9,
+                "duration": 3556
+              },
+              "recipe": "l-v15-pictora@2",
+              "subjectSeconds": 3555.9,
+              "card": "RADIO LOBES AND X-RAY JET | FALSE COLOUR\nPictor A\nIllustrative encounter\nNavigation (comoving)\n485 million light-years\nLight-travel distance\n476 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nView\nReconstructed radio lobes and X-ray jet\n\nThe radio galaxy is at redshift 0.035. A narrow jet leads toward a bright terminal hotspot roughly 800,000 light-years from the active nucleus. Teal marks radio lobes and violet traces the X-ray jet and hotspot in this schematic.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: PICTOR A 00:10"
+            },
+            "visitSeconds": 3599.9
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:abell3376-relics",
+            "episode": 1,
+            "milestones": {
+              "requested": 1529.8999999985099,
+              "program-ready": 1989.0999999977648,
+              "eligible": 3130.39999999851,
+              "attached": 3134.300000000745,
+              "first-visible": 3134.5,
+              "recognizable": 3134.5,
+              "first-submit": 3174.699999999255
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3135,
+                0,
+                153.96,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-pictora@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3342.199999999255,
+              "midpoint": 3342.199999999255
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3342,
+                180,
+                0,
+                0.998
+              ]
+            ]
+          },
+          {
+            "subject": "layer:pictora-hotspot",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3352,
+              "attached": 3355.800000000745,
+              "first-visible": 3355.800000000745,
+              "recognizable": 3355.800000000745,
+              "first-submit": 3357.199999999255
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3356,
+                7.37,
+                126.1,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "clip": {
+      "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+      "frames": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "leda074886": {
+    "runs": [
+      {
+        "label": "baseline-leda074886-outbound-r1-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 22.26,
+                "duration": 42
+              },
+              "recipe": "l-v15-leda074886@1",
+              "subjectSeconds": null,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: LEDA 074886 00:10"
+            },
+            "visitSeconds": 22.26
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 41.9,
+                "duration": 42
+              },
+              "recipe": "l-v15-leda074886@1",
+              "subjectSeconds": null,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: LEDA 074886 00:10"
+            },
+            "visitSeconds": 41.9
+          },
+          {
+            "name": "dwell-view",
+            "file": "02-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 42,
+                "elapsed": 159,
+                "duration": 318
+              },
+              "recipe": "l-v15-leda074886@1",
+              "subjectSeconds": null,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: LEDA 074886 \u00b7 DEPARTS IN 02:39"
+            },
+            "visitSeconds": 201
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:leda074886-box",
+            "episode": 2,
+            "milestones": {
+              "eligible": 3118.099999997765,
+              "attached": 3123.7999999970198,
+              "first-visible": 3124,
+              "recognizable": 3124,
+              "first-submit": 3125
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3124,
+                6.57,
+                207.81,
+                1
+              ],
+              [
+                4138,
+                6.5,
+                142.67,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-leda074886@1",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3871.599999997765,
+              "midpoint": 3871.599999997765
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3872,
+                180,
+                0,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chronology-leda074886-outbound-r2-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 22.26,
+                "duration": 42
+              },
+              "recipe": "l-v15-leda074886@2",
+              "subjectSeconds": null,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\nView\nReconstructed boxy envelope and tilted disc\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: LEDA 074886 00:10"
+            },
+            "visitSeconds": 22.26
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 41.9,
+                "duration": 42
+              },
+              "recipe": "l-v15-leda074886@2",
+              "subjectSeconds": null,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\nView\nReconstructed boxy envelope and tilted disc\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: LEDA 074886 00:10"
+            },
+            "visitSeconds": 41.9
+          },
+          {
+            "name": "join-after",
+            "file": "02-join-after.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 42,
+                "elapsed": 0.10000000000002274,
+                "duration": 318
+              },
+              "recipe": "l-v15-leda074886@2",
+              "subjectSeconds": 0.10000000000002274,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\nView\nReconstructed boxy envelope and tilted disc\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: LEDA 074886 \u00b7 DEPARTS IN 05:18"
+            },
+            "visitSeconds": 42.1
+          },
+          {
+            "name": "dwell-view",
+            "file": "03-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 42,
+                "elapsed": 159.00000000000003,
+                "duration": 318
+              },
+              "recipe": "l-v15-leda074886@2",
+              "subjectSeconds": 159.00000000000003,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\nView\nReconstructed boxy envelope and tilted disc\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: LEDA 074886 \u00b7 DEPARTS IN 05:18"
+            },
+            "visitSeconds": 201
+          },
+          {
+            "name": "dwell-final",
+            "file": "04-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 42,
+                "elapsed": 317.9,
+                "duration": 318
+              },
+              "recipe": "l-v15-leda074886@2",
+              "subjectSeconds": 317.9,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\nView\nReconstructed boxy envelope and tilted disc\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: LEDA 074886 \u00b7 DEPARTS IN 05:18"
+            },
+            "visitSeconds": 359.9
+          },
+          {
+            "name": "departure-0s",
+            "file": "05-departure-0s.png",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v15-leda074886",
+                "nextId": "l-v14-df2",
+                "offset": [
+                  -302720578643689500,
+                  458531176361623550,
+                  518812374486351900
+                ],
+                "orientation": [
+                  -0.27501022582662515,
+                  -0.2271245067331545,
+                  0.0016182228836577196,
+                  0.9342276036848349
+                ],
+                "up": [
+                  0.12189954680123631,
+                  0.8487335140909749,
+                  -0.5145793646741368
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 4534098285282753000,
+                "elapsed": 0.10000000000002274,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 318
+                }
+              },
+              "recipe": "l-v14-df2@1",
+              "subjectSeconds": 318.1,
+              "card": "\n        \n          \n            Emerald-cut dwarf | Optical reconstruction\n            LEDA 074886\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 68.5 million light-yearsDistance proxyNGC 1407 association and adopted distanceViewReconstructed boxy envelope and tilted disc\n        A soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 1052-DF2 00:10"
+            },
+            "visitSeconds": 360.1
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:leda074886-box",
+            "episode": 2,
+            "milestones": {
+              "requested": 3437.400000002235,
+              "eligible": 3471.900000002235,
+              "program-ready": 3735.5,
+              "attached": 3746.300000000745,
+              "first-visible": 3746.60000000149,
+              "recognizable": 3746.60000000149,
+              "first-submit": 3748
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3747,
+                6.57,
+                207.81,
+                1
+              ],
+              [
+                4770,
+                6.5,
+                142.67,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-leda074886@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 4169.900000002235,
+              "resource-requested": 4169.900000002235,
+              "resource-ready": 4169.900000002235,
+              "resource-attached": 4169.900000002235,
+              "midpoint": 4502.900000002235
+            },
+            "notes": {
+              "resources": "layer:leda074886-box"
+            },
+            "samples": [
+              [
+                4170,
+                180,
+                0,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "endpoint-leda074886-inbound-r2-b3600",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "card-clearance",
+            "file": "00-card-clearance.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 42,
+                "elapsed": 3550,
+                "duration": 3558
+              },
+              "recipe": "l-v15-leda074886@2",
+              "subjectSeconds": 3550,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\nView\nReconstructed boxy envelope and tilted disc\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: LEDA 074886 00:10"
+            },
+            "visitSeconds": 3592
+          },
+          {
+            "name": "dwell-final",
+            "file": "01-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 42,
+                "elapsed": 3557.9,
+                "duration": 3558
+              },
+              "recipe": "l-v15-leda074886@2",
+              "subjectSeconds": 3557.9,
+              "card": "EMERALD-CUT DWARF | OPTICAL RECONSTRUCTION\nLEDA 074886\nIllustrative encounter\nNavigation distance\nProvisional: 68.5 million light-years\nDistance proxy\nNGC 1407 association and adopted distance\nView\nReconstructed boxy envelope and tilted disc\n\nA soft, rectangular envelope of stars surrounds a narrow rotating disc seen nearly edge-on. The inner disc is tilted relative to the boxy outer light.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: LEDA 074886 00:10"
+            },
+            "visitSeconds": 3599.9
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ngc1052df2-clusters",
+            "episode": 1,
+            "milestones": {
+              "requested": 1150.5999999977648,
+              "program-ready": 1584.300000000745,
+              "eligible": 2755,
+              "attached": 2759,
+              "first-visible": 2759.099999997765,
+              "recognizable": 2759.099999997765,
+              "first-submit": 2791.5
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2759,
+                0,
+                140.37,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-leda074886@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 2961.199999999255,
+              "midpoint": 2961.199999999255
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                2961,
+                180,
+                0,
+                0.998
+              ]
+            ]
+          },
+          {
+            "subject": "layer:leda074886-box",
+            "episode": 4,
+            "milestones": {
+              "eligible": 2970.099999997765,
+              "attached": 2975.599999997765,
+              "first-visible": 2975.699999999255,
+              "recognizable": 2975.699999999255,
+              "first-submit": 2976.699999999255
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                2976,
+                6.48,
+                142.67,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "rbh1": {
+    "runs": [
+      {
+        "label": "baseline-rbh1-outbound-r1-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 23.46,
+                "duration": 46
+              },
+              "recipe": "l-v15-rbh1@1",
+              "subjectSeconds": null,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: RBH-1 00:10"
+            },
+            "visitSeconds": 23.46
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 45.9,
+                "duration": 46
+              },
+              "recipe": "l-v15-rbh1@1",
+              "subjectSeconds": null,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: RBH-1 00:10"
+            },
+            "visitSeconds": 45.9
+          },
+          {
+            "name": "dwell-view",
+            "file": "02-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 157,
+                "duration": 314
+              },
+              "recipe": "l-v15-rbh1@1",
+              "subjectSeconds": null,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: RBH-1 \u00b7 DEPARTS IN 02:37"
+            },
+            "visitSeconds": 203
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:dragon-arc",
+            "episode": 1,
+            "milestones": {
+              "requested": 1266.8999999985099,
+              "program-ready": 1715.1000000014901,
+              "eligible": 2796,
+              "attached": 2800.300000000745,
+              "first-visible": 2800.39999999851,
+              "recognizable": 2800.39999999851,
+              "first-submit": 2842.89999999851
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2800,
+                0,
+                134.02,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:rbh1-wake",
+            "episode": 3,
+            "milestones": {
+              "eligible": 2941.39999999851,
+              "attached": 2948.39999999851,
+              "first-visible": 2948.5,
+              "recognizable": 2948.5,
+              "first-submit": 2952.39999999851
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                2949,
+                6.83,
+                137.2,
+                1
+              ],
+              [
+                3969,
+                7.87,
+                137.2,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-rbh1@1",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3735.300000000745,
+              "midpoint": 3735.300000000745
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3735,
+                180,
+                0,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chronology-rbh1-outbound-r2-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 23.46,
+                "duration": 46
+              },
+              "recipe": "l-v15-rbh1@2",
+              "subjectSeconds": null,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\nView\nReconstructed emission streak and gas knot\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: RBH-1 00:10"
+            },
+            "visitSeconds": 23.46
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 45.9,
+                "duration": 46
+              },
+              "recipe": "l-v15-rbh1@2",
+              "subjectSeconds": null,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\nView\nReconstructed emission streak and gas knot\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: RBH-1 00:10"
+            },
+            "visitSeconds": 45.9
+          },
+          {
+            "name": "join-after",
+            "file": "02-join-after.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 0.10000000000002274,
+                "duration": 314
+              },
+              "recipe": "l-v15-rbh1@2",
+              "subjectSeconds": 0.10000000000002274,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\nView\nReconstructed emission streak and gas knot\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: RBH-1 \u00b7 DEPARTS IN 05:14"
+            },
+            "visitSeconds": 46.1
+          },
+          {
+            "name": "dwell-view",
+            "file": "03-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 157.00000000000003,
+                "duration": 314
+              },
+              "recipe": "l-v15-rbh1@2",
+              "subjectSeconds": 157.00000000000003,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\nView\nReconstructed emission streak and gas knot\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: RBH-1 \u00b7 DEPARTS IN 05:14"
+            },
+            "visitSeconds": 203
+          },
+          {
+            "name": "dwell-final",
+            "file": "04-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 313.9,
+                "duration": 314
+              },
+              "recipe": "l-v15-rbh1@2",
+              "subjectSeconds": 313.9,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\nView\nReconstructed emission streak and gas knot\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: RBH-1 \u00b7 DEPARTS IN 05:14"
+            },
+            "visitSeconds": 359.9
+          },
+          {
+            "name": "departure-0s",
+            "file": "05-departure-0s.png",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v15-rbh1",
+                "nextId": "l-v14-j0313",
+                "offset": [
+                  -2725964733348839400,
+                  2228812979795656700,
+                  2577677137486020600
+                ],
+                "orientation": [
+                  -0.23606688167836803,
+                  -0.36681852250560837,
+                  0.04770273915642992,
+                  0.8985772351881767
+                ],
+                "up": [
+                  0.08745821857535532,
+                  0.88399375210325,
+                  -0.4592451483097489
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 26182910003539940000,
+                "elapsed": 0.10000000000002274,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 314
+                }
+              },
+              "recipe": "l-v14-j0313@1",
+              "subjectSeconds": 314.1,
+              "card": "\n        \n          \n            Linear emission feature | H-alpha and [O III] in false colour\n            RBH-1\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)10.5 billion light-yearsLight-travel distance7.57 billion light-yearsRepresentative waypointHubble RBH-1 wake imaging fieldViewReconstructed emission streak and gas knot\n        The associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "right",
+              "hud": "CRUISE: J0313-1806 00:10"
+            },
+            "visitSeconds": 360.1
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:dragon-arc",
+            "episode": 1,
+            "milestones": {
+              "requested": 1227.199999999255,
+              "program-ready": 1653.7999999970198,
+              "eligible": 2860.89999999851,
+              "attached": 2864.5,
+              "first-visible": 2864.699999999255,
+              "recognizable": 2864.699999999255,
+              "first-submit": 2907.199999999255
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2865,
+                0,
+                134.02,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:rbh1-wake",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3015.7999999970198,
+              "attached": 3019.599999997765,
+              "first-visible": 3019.699999999255,
+              "recognizable": 3019.699999999255,
+              "first-submit": 3022.7999999970198
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3020,
+                8.37,
+                188.69,
+                1
+              ],
+              [
+                4035,
+                7.87,
+                137.2,
+                1
+              ],
+              [
+                5068,
+                7.87,
+                136.99,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-rbh1@2",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3767.7999999970198,
+              "midpoint": 4103.79999999702
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3768,
+                180,
+                0,
+                0
+              ],
+              [
+                4801,
+                180,
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "endpoint-rbh1-inbound-r2-b3600",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "card-clearance",
+            "file": "00-card-clearance.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 3546,
+                "duration": 3554
+              },
+              "recipe": "l-v15-rbh1@2",
+              "subjectSeconds": 3546,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\nView\nReconstructed emission streak and gas knot\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: RBH-1 00:10"
+            },
+            "visitSeconds": 3592
+          },
+          {
+            "name": "dwell-final",
+            "file": "01-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 3553.9,
+                "duration": 3554
+              },
+              "recipe": "l-v15-rbh1@2",
+              "subjectSeconds": 3553.9,
+              "card": "LINEAR EMISSION FEATURE | H-ALPHA AND [O III] IN FALSE COLOUR\nRBH-1\nIllustrative encounter\nNavigation (comoving)\n10.5 billion light-years\nLight-travel distance\n7.57 billion light-years\nRepresentative waypoint\nHubble RBH-1 wake imaging field\nView\nReconstructed emission streak and gas knot\n\nThe associated galaxy is at redshift 0.964. A 62 kpc emission streak ends in a bright gas knot. JWST kinematics support a bow shock from a runaway supermassive black hole. An edge-on star-forming galaxy is a competing explanation. The tip shows gas emission.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: RBH-1 00:10"
+            },
+            "visitSeconds": 3599.9
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:j0313-shell",
+            "episode": 1,
+            "milestones": {
+              "requested": 1225.5,
+              "program-ready": 1630.5999999977648,
+              "eligible": 2703.699999999255,
+              "attached": 2707.5,
+              "first-visible": 2707.699999999255,
+              "recognizable": 2707.699999999255,
+              "first-submit": 2757
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2708,
+                0,
+                128.33,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:rbh1-wake",
+            "episode": 3,
+            "milestones": {
+              "eligible": 2839.800000000745,
+              "attached": 2843.89999999851,
+              "first-visible": 2843.89999999851,
+              "recognizable": 2843.89999999851,
+              "first-submit": 2845
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                2844,
+                6.81,
+                137.2,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-rbh1@2",
+            "episode": 4,
+            "milestones": {
+              "eligible": 2967.599999997765,
+              "midpoint": 2967.599999997765
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                2967,
+                180,
+                0,
+                0.998
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "clip": {
+      "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+      "frames": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "ngc4214": {
+    "runs": [
+      {
+        "label": "baseline-ngc4214-outbound-r1-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 21.15,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc4214@1",
+              "subjectSeconds": null,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 4214 00:10"
+            },
+            "visitSeconds": 21.15
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 44.9,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc4214@1",
+              "subjectSeconds": null,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 4214 00:10"
+            },
+            "visitSeconds": 44.9
+          },
+          {
+            "name": "dwell-view",
+            "file": "02-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 157.5,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc4214@1",
+              "subjectSeconds": null,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 4214 \u00b7 DEPARTS IN 02:38"
+            },
+            "visitSeconds": 202.5
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ngc4214-cavities",
+            "episode": 2,
+            "milestones": {
+              "requested": 3003.89999999851,
+              "eligible": 3039,
+              "program-ready": 3295.699999999255,
+              "attached": 3313.10000000149,
+              "first-visible": 3313.300000000745,
+              "recognizable": 3313.300000000745,
+              "first-submit": 3314.699999999255
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3313,
+                9.33,
+                274.99,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc4214@1",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3736.300000000745,
+              "resource-requested": 3736.300000000745,
+              "resource-ready": 3736.300000000745,
+              "resource-attached": 3736.300000000745,
+              "midpoint": 3736.300000000745
+            },
+            "notes": {
+              "resources": "layer:ngc4214-cavities"
+            },
+            "samples": [
+              [
+                3736,
+                180,
+                0,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chronology-ngc4214-outbound-r2-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 21.15,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc4214@2",
+              "subjectSeconds": null,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\nView\nReconstructed cavities and ionized rims\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: NGC 4214 00:10"
+            },
+            "visitSeconds": 21.15
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 44.9,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc4214@2",
+              "subjectSeconds": null,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\nView\nReconstructed cavities and ionized rims\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: NGC 4214 00:10"
+            },
+            "visitSeconds": 44.9
+          },
+          {
+            "name": "join-after",
+            "file": "02-join-after.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 0.10000000000002274,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc4214@2",
+              "subjectSeconds": 0.10000000000002274,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\nView\nReconstructed cavities and ionized rims\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: NGC 4214 \u00b7 DEPARTS IN 05:15"
+            },
+            "visitSeconds": 45.1
+          },
+          {
+            "name": "dwell-view",
+            "file": "03-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 157.50000000000003,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc4214@2",
+              "subjectSeconds": 157.50000000000003,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\nView\nReconstructed cavities and ionized rims\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: NGC 4214 \u00b7 DEPARTS IN 05:15"
+            },
+            "visitSeconds": 202.5
+          },
+          {
+            "name": "dwell-final",
+            "file": "04-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 314.9,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc4214@2",
+              "subjectSeconds": 314.9,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\nView\nReconstructed cavities and ionized rims\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: NGC 4214 \u00b7 DEPARTS IN 05:15"
+            },
+            "visitSeconds": 359.9
+          },
+          {
+            "name": "departure-0s",
+            "file": "05-departure-0s.png",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v15-ngc4214",
+                "nextId": "l-v15-ngc4490",
+                "offset": [
+                  180652897194704900,
+                  -159450679568629760,
+                  -1847535203500032
+                ],
+                "orientation": [
+                  0.15462434199944383,
+                  0.6772298799941862,
+                  -0.39947037481412295,
+                  0.5982260627473224
+                ],
+                "up": [
+                  0.6873796281714266,
+                  0.6330294650142063,
+                  -0.35606592535475673
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 1445780919495896000,
+                "elapsed": 0.10000000000002274,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 315
+                }
+              },
+              "recipe": "l-v15-ngc4490@2",
+              "subjectSeconds": 315.1,
+              "card": "\n        \n          \n            Metal-poor dwarf | Stars and ionized gas in false colour\n            NGC 4214\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance9.2 million light-yearsMeasurement interval8.9 million light-years to 9.49 million light-yearsViewReconstructed cavities and ionized rims\n        Stellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "right",
+              "hud": "CRUISE: NGC 4485 / 4490 (COCOON) 00:10"
+            },
+            "visitSeconds": 360.1
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ngc4214-cavities",
+            "episode": 2,
+            "milestones": {
+              "eligible": 3171.300000000745,
+              "attached": 3176.89999999851,
+              "first-visible": 3177,
+              "recognizable": 3177,
+              "first-submit": 3177.60000000149
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3177,
+                9.33,
+                274.99,
+                1
+              ],
+              [
+                4203,
+                5.71,
+                149.22,
+                1
+              ],
+              [
+                5204,
+                5.71,
+                149,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc4214@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3902.5,
+              "midpoint": 4235.89999999851
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3902,
+                180,
+                0,
+                0
+              ],
+              [
+                4902,
+                180,
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "endpoint-ngc4214-inbound-r2-b3600",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "card-clearance",
+            "file": "00-card-clearance.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 3547,
+                "duration": 3555
+              },
+              "recipe": "l-v15-ngc4214@2",
+              "subjectSeconds": 3547,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\nView\nReconstructed cavities and ionized rims\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: NGC 4214 00:10"
+            },
+            "visitSeconds": 3592
+          },
+          {
+            "name": "dwell-final",
+            "file": "01-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 3554.9,
+                "duration": 3555
+              },
+              "recipe": "l-v15-ngc4214@2",
+              "subjectSeconds": 3554.9,
+              "card": "METAL-POOR DWARF | STARS AND IONIZED GAS IN FALSE COLOUR\nNGC 4214\nIllustrative encounter\nNavigation distance\n9.2 million light-years\nMeasurement interval\n8.9 million light-years to 9.49 million light-years\nView\nReconstructed cavities and ionized rims\n\nStellar winds carved cavities in the older complex. Bright ionized rims enclose dark interiors, while younger regions still glow as compact knots.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: NGC 4214 \u00b7 DEPARTS IN 00:01"
+            },
+            "visitSeconds": 3599.9
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ngc4490-bridge",
+            "episode": 1,
+            "milestones": {
+              "requested": 1118.9000000022352,
+              "program-ready": 2564.800000000745,
+              "eligible": 2768.300000000745,
+              "attached": 2773.5,
+              "first-visible": 2773.7000000029802,
+              "recognizable": 2773.7000000029802,
+              "first-submit": 2808.10000000149
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2774,
+                0,
+                145.12,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc4214@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3004.7000000029802,
+              "midpoint": 3004.800000000745
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3005,
+                180,
+                0,
+                0.998
+              ]
+            ]
+          },
+          {
+            "subject": "layer:ngc4214-cavities",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3015.7000000029802,
+              "attached": 3023.10000000149,
+              "first-visible": 3023.2000000029802,
+              "recognizable": 3023.300000000745,
+              "first-submit": 3024.7000000029802
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3023,
+                5.69,
+                149.22,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ngc1569": {
+    "runs": [
+      {
+        "label": "baseline-ngc1569-outbound-r1-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 34.2,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc1569@1",
+              "subjectSeconds": null,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 1569 00:10"
+            },
+            "visitSeconds": 34.2
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 44.9,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc1569@1",
+              "subjectSeconds": null,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 1569 00:10"
+            },
+            "visitSeconds": 44.9
+          },
+          {
+            "name": "dwell-view",
+            "file": "02-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 157.5,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc1569@1",
+              "subjectSeconds": null,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 1569 \u00b7 DEPARTS IN 02:38"
+            },
+            "visitSeconds": 202.5
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ic342-infrared",
+            "episode": 1,
+            "milestones": {
+              "requested": 1303.6000000014901,
+              "program-ready": 2612.199999999255,
+              "eligible": 2820.5,
+              "attached": 2827,
+              "first-visible": 2827.10000000149,
+              "recognizable": 2827.10000000149,
+              "first-submit": 2863.199999999255
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2827,
+                0,
+                94.33,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:ngc1569-clusters",
+            "episode": 3,
+            "milestones": {
+              "requested": 2997.5,
+              "program-ready": 2999,
+              "eligible": 3006.60000000149,
+              "attached": 3014.400000002235,
+              "first-visible": 3014.400000002235,
+              "recognizable": 3014.400000002235,
+              "first-submit": 3015.800000000745
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3014,
+                5.99,
+                143.27,
+                1
+              ],
+              [
+                4040,
+                6.66,
+                144.97,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc1569@1",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3771.900000002235,
+              "resource-requested": 3771.900000002235,
+              "resource-ready": 3771.900000002235,
+              "resource-attached": 3771.900000002235,
+              "midpoint": 3771.900000002235
+            },
+            "notes": {
+              "resources": "layer:ngc1569-clusters"
+            },
+            "samples": [
+              [
+                3772,
+                180,
+                0,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chronology-ngc1569-outbound-r2-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 34.2,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc1569@2",
+              "subjectSeconds": null,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\nView\nReconstructed star clusters and gas threads\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 1569 00:10"
+            },
+            "visitSeconds": 34.2
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 44.9,
+                "duration": 45
+              },
+              "recipe": "l-v15-ngc1569@2",
+              "subjectSeconds": null,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\nView\nReconstructed star clusters and gas threads\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 1569 \u00b7 SEQUENCE ENDS IN 00:01"
+            },
+            "visitSeconds": 44.9
+          },
+          {
+            "name": "join-after",
+            "file": "02-join-after.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 0.10000000000002274,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc1569@2",
+              "subjectSeconds": 0.10000000000002274,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\nView\nReconstructed star clusters and gas threads\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 1569 \u00b7 SEQUENCE ENDS IN 00:01"
+            },
+            "visitSeconds": 45.1
+          },
+          {
+            "name": "dwell-view",
+            "file": "03-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 157.50000000000003,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc1569@2",
+              "subjectSeconds": 157.50000000000003,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\nView\nReconstructed star clusters and gas threads\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 1569 \u00b7 SEQUENCE ENDS IN 00:01"
+            },
+            "visitSeconds": 202.5
+          },
+          {
+            "name": "dwell-final",
+            "file": "04-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 314.9,
+                "duration": 315
+              },
+              "recipe": "l-v15-ngc1569@2",
+              "subjectSeconds": 314.9,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\nView\nReconstructed star clusters and gas threads\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 1569 \u00b7 DEPARTS IN 00:01"
+            },
+            "visitSeconds": 359.9
+          },
+          {
+            "name": "departure-0s",
+            "file": "05-departure-0s.png",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v15-ngc1569",
+                "nextId": "l-v13-mrk71",
+                "offset": [
+                  1620646802006016,
+                  -106702659913334780,
+                  147220674842689540
+                ],
+                "orientation": [
+                  0.3589317935540232,
+                  -0.04432207786261401,
+                  0.16897087550343673,
+                  0.9168709637793285
+                ],
+                "up": [
+                  -0.3416661847494842,
+                  0.6852336216153883,
+                  0.6432099983726857
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 1090977728586557400,
+                "elapsed": 0.10000000000002274,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 315
+                }
+              },
+              "recipe": "l-v13-mrk71@1",
+              "subjectSeconds": 315.1,
+              "card": "\n        \n          \n            Disturbed starburst dwarf | Optical reconstruction\n            NGC 1569\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance9.65 million light-yearsMeasurement interval8.94 million light-years to 10.4 million light-yearsViewReconstructed star clusters and gas threads\n        The distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "left",
+              "hud": "OBSERVING: NGC 1569 \u00b7 DEPARTS IN 00:01"
+            },
+            "visitSeconds": 360.1
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:ic342-infrared",
+            "episode": 1,
+            "milestones": {
+              "requested": 1160.5999999977648,
+              "program-ready": 1626.2999999970198,
+              "eligible": 2725.199999999255,
+              "attached": 2729.599999997765,
+              "first-visible": 2729.699999999255,
+              "recognizable": 2729.699999999255,
+              "first-submit": 2757.89999999851
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2730,
+                0,
+                94.33,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:ngc1569-clusters",
+            "episode": 3,
+            "milestones": {
+              "eligible": 2881.7999999970198,
+              "attached": 2888.599999997765,
+              "first-visible": 2888.599999997765,
+              "recognizable": 2888.599999997765,
+              "first-submit": 2889.7999999970198
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                2889,
+                8.14,
+                298.17,
+                1
+              ],
+              [
+                3901,
+                6.66,
+                144.97,
+                1
+              ],
+              [
+                4934,
+                6.66,
+                144.75,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc1569@2",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3767.599999997765,
+              "midpoint": 4133.89999999851
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3767,
+                180,
+                0,
+                0
+              ],
+              [
+                4767,
+                180,
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "endpoint-ngc1569-inbound-r2-b3600",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "card-clearance",
+            "file": "00-card-clearance.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 3547,
+                "duration": 3555
+              },
+              "recipe": "l-v15-ngc1569@2",
+              "subjectSeconds": 3547,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\nView\nReconstructed star clusters and gas threads\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 1569 00:10"
+            },
+            "visitSeconds": 3592
+          },
+          {
+            "name": "dwell-final",
+            "file": "01-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 45,
+                "elapsed": 3554.9,
+                "duration": 3555
+              },
+              "recipe": "l-v15-ngc1569@2",
+              "subjectSeconds": 3554.9,
+              "card": "DISTURBED STARBURST DWARF | OPTICAL RECONSTRUCTION\nNGC 1569\nIllustrative encounter\nNavigation distance\n9.65 million light-years\nMeasurement interval\n8.94 million light-years to 10.4 million light-years\nView\nReconstructed star clusters and gas threads\n\nThe distorted stellar body gives way to a close pass of its massive young clusters. Two closely spaced components make up cluster A, with cluster B nearby. Scattered red gas threads trace stellar feedback.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: NGC 1569 00:10"
+            },
+            "visitSeconds": 3599.9
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:mrk71-channel",
+            "episode": 1,
+            "milestones": {
+              "requested": 1307.7999999970198,
+              "program-ready": 1782.5,
+              "eligible": 2800.7999999970198,
+              "attached": 2804.5,
+              "first-visible": 2804.599999997765,
+              "recognizable": 2804.599999997765,
+              "first-submit": 2832.7999999970198
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2805,
+                0,
+                212.34,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-ngc1569@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3012.199999999255,
+              "midpoint": 3012.199999999255
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3012,
+                180,
+                0,
+                0.998
+              ]
+            ]
+          },
+          {
+            "subject": "layer:ngc1569-clusters",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3023.2999999970198,
+              "attached": 3029.599999997765,
+              "first-visible": 3029.699999999255,
+              "recognizable": 3029.699999999255,
+              "first-submit": 3030.699999999255
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3030,
+                6.65,
+                144.97,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "infinity": {
+    "runs": [
+      {
+        "label": "baseline-infinity-outbound-r1-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 24.96,
+                "duration": 48
+              },
+              "recipe": "l-v15-infinity@1",
+              "subjectSeconds": null,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: INFINITY GALAXY (COSMIC OWL) 00:10"
+            },
+            "visitSeconds": 24.96
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 47.9,
+                "duration": 48
+              },
+              "recipe": "l-v15-infinity@1",
+              "subjectSeconds": null,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "CRUISE: INFINITY GALAXY (COSMIC OWL) 00:10"
+            },
+            "visitSeconds": 47.9
+          },
+          {
+            "name": "dwell-view",
+            "file": "02-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 48,
+                "elapsed": 156,
+                "duration": 312
+              },
+              "recipe": "l-v15-infinity@1",
+              "subjectSeconds": null,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "hud": "OBSERVING: INFINITY GALAXY (COSMIC OWL) \u00b7 DEPARTS IN 02:36"
+            },
+            "visitSeconds": 204
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:orc1-radio",
+            "episode": 1,
+            "milestones": {
+              "requested": 1221.199999999255,
+              "program-ready": 1817.0999999977648,
+              "eligible": 2906.89999999851,
+              "attached": 2911.5,
+              "first-visible": 2911.5,
+              "recognizable": 2911.599999997765,
+              "first-submit": 2951.39999999851
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2912,
+                0,
+                166.27,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:infinity-rings",
+            "episode": 3,
+            "milestones": {
+              "eligible": 3051.699999999255,
+              "attached": 3062.099999997765,
+              "first-visible": 3062.199999999255,
+              "recognizable": 3062.199999999255,
+              "first-submit": 3063.099999997765
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                3062,
+                7.19,
+                198.87,
+                1
+              ],
+              [
+                4072,
+                6.85,
+                136.93,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-infinity@1",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3804.7999999970198,
+              "midpoint": 3804.7999999970198
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                3805,
+                180,
+                0,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "chronology-infinity-outbound-r2-b360",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "demo-view",
+            "file": "00-demo-view.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 24.96,
+                "duration": 48
+              },
+              "recipe": "l-v15-infinity@2",
+              "subjectSeconds": null,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\nView\nReconstructed twin rings and merging front\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: INFINITY GALAXY (COSMIC OWL) 00:10"
+            },
+            "visitSeconds": 24.96
+          },
+          {
+            "name": "demo-final",
+            "file": "01-demo-final.png",
+            "state": {
+              "phase": {
+                "kind": "demonstration",
+                "elapsed": 47.9,
+                "duration": 48
+              },
+              "recipe": "l-v15-infinity@2",
+              "subjectSeconds": null,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\nView\nReconstructed twin rings and merging front\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: INFINITY GALAXY (COSMIC OWL) 00:10"
+            },
+            "visitSeconds": 47.9
+          },
+          {
+            "name": "join-after",
+            "file": "02-join-after.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 48,
+                "elapsed": 0.10000000000002274,
+                "duration": 312
+              },
+              "recipe": "l-v15-infinity@2",
+              "subjectSeconds": 0.10000000000002274,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\nView\nReconstructed twin rings and merging front\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: INFINITY GALAXY (COSMIC OWL) \u00b7 DEPARTS IN 05:12"
+            },
+            "visitSeconds": 48.1
+          },
+          {
+            "name": "dwell-view",
+            "file": "03-dwell-view.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 48,
+                "elapsed": 156.00000000000003,
+                "duration": 312
+              },
+              "recipe": "l-v15-infinity@2",
+              "subjectSeconds": 156.00000000000003,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\nView\nReconstructed twin rings and merging front\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: INFINITY GALAXY (COSMIC OWL) \u00b7 DEPARTS IN 05:12"
+            },
+            "visitSeconds": 204
+          },
+          {
+            "name": "dwell-final",
+            "file": "04-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 48,
+                "elapsed": 311.9,
+                "duration": 312
+              },
+              "recipe": "l-v15-infinity@2",
+              "subjectSeconds": 311.9,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\nView\nReconstructed twin rings and merging front\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: INFINITY GALAXY (COSMIC OWL) \u00b7 DEPARTS IN 05:12"
+            },
+            "visitSeconds": 359.9
+          },
+          {
+            "name": "departure-0s",
+            "file": "05-departure-0s.png",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v15-infinity",
+                "nextId": "l-v15-at2022cmc",
+                "offset": [
+                  1436158541177028600,
+                  263115709096132600,
+                  428168072851882000
+                ],
+                "orientation": [
+                  -0.13556179849354053,
+                  0.5577857244837247,
+                  -0.13396003548566013,
+                  0.8078073986068982
+                ],
+                "up": [
+                  0.06519894359584535,
+                  0.9273554153637548,
+                  -0.36845763847354784
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 9129289605091357000,
+                "elapsed": 0.10000000000002274,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 312
+                }
+              },
+              "recipe": "l-v15-at2022cmc@1",
+              "subjectSeconds": 312.1,
+              "card": "\n        \n          \n            Twin collisional rings | Near-infrared and gas in false colour\n            Infinity Galaxy (Cosmic Owl)\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)11.8 billion light-yearsLight-travel distance8.23 billion light-yearsRepresentative waypointInfinity Galaxy / Cosmic Owl catalogue fieldDistance proxyInfinity Galaxy / Cosmic Owl catalogue fieldViewReconstructed twin rings and merging front\n        The system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "right",
+              "hud": "CRUISE: AT2022CMC 00:10"
+            },
+            "visitSeconds": 360.1
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:orc1-radio",
+            "episode": 1,
+            "milestones": {
+              "requested": 1372.3999999985099,
+              "program-ready": 1947.0999999977648,
+              "eligible": 2953.699999999255,
+              "attached": 2958.5,
+              "first-visible": 2958.599999997765,
+              "recognizable": 2958.599999997765,
+              "first-submit": 3002.5
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2959,
+                0,
+                166.27,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "layer:infinity-rings",
+            "episode": 3,
+            "milestones": {
+              "requested": 3069.7999999970198,
+              "program-ready": 3071,
+              "eligible": 3119.199999999255,
+              "attached": 3129.39999999851,
+              "first-visible": 3129.5,
+              "recognizable": 3129.5,
+              "first-submit": 3130.699999999255
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                3129,
+                7.19,
+                198.87,
+                1
+              ],
+              [
+                4136,
+                6.85,
+                136.93,
+                1
+              ],
+              [
+                5136,
+                6.85,
+                136.72,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-infinity@2",
+            "episode": 4,
+            "milestones": {
+              "eligible": 3836,
+              "resource-requested": 3836,
+              "resource-ready": 3836,
+              "resource-attached": 3836,
+              "midpoint": 4202.39999999851
+            },
+            "notes": {
+              "resources": "layer:infinity-rings"
+            },
+            "samples": [
+              [
+                3836,
+                180,
+                0,
+                0
+              ],
+              [
+                4869,
+                180,
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "label": "endpoint-infinity-inbound-r2-b3600",
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-4\\app\\dist",
+        "captures": [
+          {
+            "name": "card-clearance",
+            "file": "00-card-clearance.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 48,
+                "elapsed": 3544,
+                "duration": 3552
+              },
+              "recipe": "l-v15-infinity@2",
+              "subjectSeconds": 3544,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\nView\nReconstructed twin rings and merging front\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "CRUISE: INFINITY GALAXY (COSMIC OWL) 00:10"
+            },
+            "visitSeconds": 3592
+          },
+          {
+            "name": "dwell-final",
+            "file": "01-dwell-final.png",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 48,
+                "elapsed": 3551.9,
+                "duration": 3552
+              },
+              "recipe": "l-v15-infinity@2",
+              "subjectSeconds": 3551.9,
+              "card": "TWIN COLLISIONAL RINGS | NEAR-INFRARED AND GAS IN FALSE COLOUR\nInfinity Galaxy (Cosmic Owl)\nIllustrative encounter\nNavigation (comoving)\n11.8 billion light-years\nLight-travel distance\n8.23 billion light-years\nRepresentative waypoint\nInfinity Galaxy / Cosmic Owl catalogue field\nDistance proxy\nInfinity Galaxy / Cosmic Owl catalogue field\nView\nReconstructed twin rings and merging front\n\nThe system is at redshift 1.14. Two bright nuclei sit inside stellar rings. Young stars and shocked gas light the merging front. Central activity is observed. Whether it comes from a third supermassive black hole, and how that object formed, remain open.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "right",
+              "hud": "OBSERVING: INFINITY GALAXY (COSMIC OWL) \u00b7 DEPARTS IN 00:01"
+            },
+            "visitSeconds": 3599.9
+          }
+        ],
+        "encounterReadiness": [
+          {
+            "subject": "layer:at2022cmc-beamed",
+            "episode": 1,
+            "milestones": {
+              "requested": 1110.8999999985099,
+              "program-ready": 1511.699999999255,
+              "eligible": 2709.199999999255,
+              "attached": 2712.199999999255,
+              "first-visible": 2712.300000000745,
+              "recognizable": 2712.300000000745,
+              "first-submit": 2756.10000000149
+            },
+            "notes": {
+              "material": "prepared"
+            },
+            "samples": [
+              [
+                2712,
+                0,
+                140.27,
+                1
+              ]
+            ]
+          },
+          {
+            "subject": "observation:l-v15-infinity@2",
+            "episode": 3,
+            "milestones": {
+              "eligible": 2964.300000000745,
+              "midpoint": 2964.300000000745
+            },
+            "notes": {
+              "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+              "resources": "none"
+            },
+            "samples": [
+              [
+                2964,
+                180,
+                0,
+                0.998
+              ]
+            ]
+          },
+          {
+            "subject": "layer:infinity-rings",
+            "episode": 4,
+            "milestones": {
+              "eligible": 2974.300000000745,
+              "attached": 2984.699999999255,
+              "first-visible": 2984.800000000745,
+              "recognizable": 2984.800000000745,
+              "first-submit": 2985.60000000149
+            },
+            "notes": {
+              "material": "unprepared"
+            },
+            "samples": [
+              [
+                2985,
+                6.84,
+                136.93,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

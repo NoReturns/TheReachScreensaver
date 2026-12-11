@@ -1,0 +1,1187 @@
+{
+  "visits": {
+    "l-v15-ngc3079": [
+      {
+        "direction": "outbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 0.21999999999999997,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 0.21999999999999997,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc3079-bubbles",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed disc and X-ray bubble rims"
+        ]
+      }
+    ],
+    "l-v15-pictora": [
+      {
+        "direction": "outbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 0.112,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 0.112,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:pictora-hotspot",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed radio lobes and X-ray jet"
+        ]
+      }
+    ],
+    "l-v15-leda074886": [
+      {
+        "direction": "outbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 0.126,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 0.126,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:leda074886-box",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed boxy envelope and tilted disc"
+        ]
+      }
+    ],
+    "l-v15-rbh1": [
+      {
+        "direction": "outbound",
+        "budget": 46,
+        "demo": 46,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 46,
+        "dwell": 14,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 0.077,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 46,
+        "dwell": 314,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 46,
+        "dwell": 554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 46,
+        "dwell": 1754,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 46,
+        "dwell": 3554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 46,
+        "demo": 46,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 46,
+        "dwell": 14,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 0.077,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 46,
+        "dwell": 314,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 46,
+        "dwell": 554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 46,
+        "dwell": 1754,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 46,
+        "dwell": 3554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:rbh1-wake",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed emission streak and gas knot"
+        ]
+      }
+    ],
+    "l-v15-ngc4214": [
+      {
+        "direction": "outbound",
+        "budget": 45,
+        "demo": 45,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 45,
+        "dwell": 15,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 0.16499999999999998,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 45,
+        "dwell": 315,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 45,
+        "dwell": 555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 45,
+        "dwell": 1755,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 45,
+        "dwell": 3555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 45,
+        "demo": 45,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 45,
+        "dwell": 15,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 0.16499999999999998,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 45,
+        "dwell": 315,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 45,
+        "dwell": 555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 45,
+        "dwell": 1755,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 45,
+        "dwell": 3555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc4214-cavities",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed cavities and ionized rims"
+        ]
+      }
+    ],
+    "l-v15-ngc1569": [
+      {
+        "direction": "outbound",
+        "budget": 45,
+        "demo": 45,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 45,
+        "dwell": 15,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 0.13499999999999998,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 45,
+        "dwell": 315,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 45,
+        "dwell": 555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 45,
+        "dwell": 1755,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 45,
+        "dwell": 3555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 45,
+        "demo": 45,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 45,
+        "dwell": 15,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 0.13499999999999998,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 45,
+        "dwell": 315,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 45,
+        "dwell": 555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 45,
+        "dwell": 1755,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 45,
+        "dwell": 3555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:ngc1569-clusters",
+        "observationArcDegrees": 2.5,
+        "terminalCard": [
+          "View",
+          "Reconstructed star clusters and gas threads"
+        ]
+      }
+    ],
+    "l-v15-infinity": [
+      {
+        "direction": "outbound",
+        "budget": 48,
+        "demo": 48,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 48,
+        "dwell": 12,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 0.084,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 48,
+        "dwell": 312,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 48,
+        "dwell": 552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 48,
+        "dwell": 1752,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 48,
+        "dwell": 3552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 48,
+        "demo": 48,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 48,
+        "dwell": 12,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 0.084,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 48,
+        "dwell": 312,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 48,
+        "dwell": 552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 48,
+        "dwell": 1752,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 48,
+        "dwell": 3552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c4:infinity-rings",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed twin rings and merging front"
+        ]
+      }
+    ]
+  },
+  "panorama": {
+    "followerFramesMatched": 14,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "l-v15-ngc3079": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.022,
+      "rampSeconds": 18,
+      "maxDegrees": 3
+    },
+    "l-v15-pictora": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.014,
+      "rampSeconds": 18,
+      "maxDegrees": 2
+    },
+    "l-v15-leda074886": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.014,
+      "rampSeconds": 18,
+      "maxDegrees": 2
+    },
+    "l-v15-rbh1": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.011,
+      "rampSeconds": 18,
+      "maxDegrees": 1.5
+    },
+    "l-v15-ngc4214": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.022,
+      "rampSeconds": 18,
+      "maxDegrees": 3
+    },
+    "l-v15-ngc1569": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.018,
+      "rampSeconds": 18,
+      "maxDegrees": 2.5
+    },
+    "l-v15-infinity": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.014,
+      "rampSeconds": 18,
+      "maxDegrees": 2
+    }
+  }
+}

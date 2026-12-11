@@ -1,0 +1,361 @@
+{
+  "checkpoints": {
+    "Universe": "d35d6178ebf0b04c9e2e09ec257bf3335f8f6d93",
+    "Screensaver": "d2589f41a0f02a6cdaa7d988a06a25fd316d7e26"
+  },
+  "builds": {
+    "typeScript": "passed",
+    "productionPackageMode": "passed",
+    "isolatedDhReview": "passed",
+    "plannerBundle": "identical to review bundle",
+    "advisory": "Vite large-chunk advisory"
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 full director golden",
+    "fullHashIdentical": 14,
+    "errors": 0,
+    "records": {
+      "l-v15-ngc1569|outbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "f69d33b8d7ebbcf15c0449653d04832dde9f74f39c2b755ba2e197bc3afc64d9",
+        "behaviourSha256": "0c1eeca6bd3aa9a25b609ff39a7fb40db3d9c7f11ec7abf65262fc1f43b41ac2",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc1569|inbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "7594a277308cde4764971a36bb1ea251962ab53ce2ac14267e667fcab77ec882",
+        "behaviourSha256": "e5f0f56f7a32a636c22afcd2ba33e3759c5f7df2043c6f5e025bd43db4f803fa",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc4214|outbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "54d72ecb7fe314148c328f65c524080004a70f978b7fb293e5cf4f2004bfd094",
+        "behaviourSha256": "9e5c3ab9b5b14706aa991be73df188d310519ea25afd744205df377d375b29a5",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc4214|inbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "bd503364fdb95868d2280e7ae088d83b085d9798398acf42a5c75a4a1c94fdd1",
+        "behaviourSha256": "0c3136da30f00696b3446e7f7f141bb85c421c66bd1b794127be8c4173c9d04c",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v15-ngc3079|outbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "ceb0f2448f57106b49677681a326a34f4c854931967a68f0a33a9653842cda56",
+        "behaviourSha256": "3ba6639a20024b567dd89ce8886d234da8604fc1e72aaf2ae6b7b92262de8048",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc3079|inbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "bb9070856335ff251fdf468e6c14b5a85ed9ab04ff71cd1948216a4353676f77",
+        "behaviourSha256": "38d5308c79c1d8c2afbb53a63289ac9812d8f29719ba2a8164144383e4ff625c",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-leda074886|outbound": {
+        "samples": 26,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "76df7fd7a28bbf1c114455a8e2e7c430bedbfb8285ed773af151cd90ef398df6",
+        "behaviourSha256": "d392780bcee08abce1429d471d7aa5b397f2f8408825c3375c5d7bda03644713",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-leda074886|inbound": {
+        "samples": 26,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "657d17869fa9d0e5d7e5785a40885abea1258ad50f21bfb9fe03b001fa8eec3f",
+        "behaviourSha256": "14d72046aabe496de3f6e1189690d61f92aecda476668391a0f2e6a91d59a28c",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v15-pictora|outbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "34c145de700ad42a83a170cab80acab10d8d3b5a51bfd90064830931aa532a09",
+        "behaviourSha256": "8701e0aed619d7f30931545bbd41a1dd521601dab38aeecdd16823692783ab1c",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-pictora|inbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "5a19bff9d3e30421b5da147f6f0ec05ce4ae7f1b86f83ebdc04fcb334f8f34df",
+        "behaviourSha256": "d8bf263daabd0925ad6415379a166062bae11ceceeb241e51eef77aa409c89bc",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-rbh1|outbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "e32c3a50e302da3344f3baded50bda7e6f55ae1b36c5e6ff09dc380c61a30d40",
+        "behaviourSha256": "176870573107ee1f36810490d3bb2727b03738a4933f3211dfa21ae0f9e150d0",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-rbh1|inbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "a15ff2ce3d02d20488f2cd90757b92f18b0b315891188bc695959b9b36cd6eef",
+        "behaviourSha256": "623c25fe859e3e15aa841d706f921e0f8c274518056423c33fddc304a3bc5655",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-infinity|outbound": {
+        "samples": 29,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "7813fa0d89c40a5b99af8be650e664b78f05911f5b55509c45af564d39530c66",
+        "behaviourSha256": "4855fb45e4f7d03d863ef9f3ad2e42b1adc7cda4106f3ff4e8206f4a2bec39a0",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-infinity|inbound": {
+        "samples": 29,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "a591d289d12f99ceea1b9b801f94dc95aa27f2c482081c3fbcee905044d9762e",
+        "behaviourSha256": "741a5b5d21901d51803d426d7461be509535a3a41243ec20841084ac3bb8c30d",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "registry": {
+    "authoredIdentities": 139,
+    "revisions": 201,
+    "approvedEndpoints": []
+  },
+  "visits": {
+    "count": 84,
+    "totalVisitSeconds": [
+      60,
+      360,
+      600,
+      1800,
+      3600
+    ],
+    "exactZeroDwell": true,
+    "directions": [
+      "outbound",
+      "inbound"
+    ],
+    "panoramaFramesMatched": 14
+  },
+  "planner": {
+    "verifiedPlans": 124,
+    "newPlans": 14,
+    "stageRecipes": [
+      {
+        "id": "l-v15-leda074886",
+        "token": "202",
+        "revisions": [
+          {
+            "key": "l-v15-leda074886@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 42
+          },
+          {
+            "key": "l-v15-leda074886@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-4",
+            "demonstrationSeconds": 42
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ngc4214",
+        "token": "205",
+        "revisions": [
+          {
+            "key": "l-v15-ngc4214@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 45
+          },
+          {
+            "key": "l-v15-ngc4214@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-4",
+            "demonstrationSeconds": 45
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ngc1569",
+        "token": "206",
+        "revisions": [
+          {
+            "key": "l-v15-ngc1569@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 45
+          },
+          {
+            "key": "l-v15-ngc1569@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-4",
+            "demonstrationSeconds": 45
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ngc3079",
+        "token": "197",
+        "revisions": [
+          {
+            "key": "l-v15-ngc3079@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 40
+          },
+          {
+            "key": "l-v15-ngc3079@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-4",
+            "demonstrationSeconds": 40
+          }
+        ]
+      },
+      {
+        "id": "l-v15-pictora",
+        "token": "198",
+        "revisions": [
+          {
+            "key": "l-v15-pictora@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 44
+          },
+          {
+            "key": "l-v15-pictora@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-4",
+            "demonstrationSeconds": 44
+          }
+        ]
+      },
+      {
+        "id": "l-v15-rbh1",
+        "token": "203",
+        "revisions": [
+          {
+            "key": "l-v15-rbh1@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 46
+          },
+          {
+            "key": "l-v15-rbh1@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-4",
+            "demonstrationSeconds": 46
+          }
+        ]
+      },
+      {
+        "id": "l-v15-infinity",
+        "token": "201",
+        "revisions": [
+          {
+            "key": "l-v15-infinity@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 48
+          },
+          {
+            "key": "l-v15-infinity@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-4",
+            "demonstrationSeconds": 48
+          }
+        ]
+      }
+    ]
+  },
+  "cataloguePreflight": {
+    "source": "src/galaxy/galaxies.ts",
+    "namedRows": 56,
+    "anglesFromAuthoredAnchors": {
+      "l-v15-ngc3079": {
+        "name": "M108",
+        "separationDegrees": 9.779
+      },
+      "l-v15-pictora": {
+        "name": "NGC 1365",
+        "separationDegrees": 22.11
+      },
+      "l-v15-infinity": {
+        "name": "Leo I",
+        "separationDegrees": 10.29
+      },
+      "l-v15-leda074886": {
+        "name": "NGC 1300",
+        "separationDegrees": 5.03
+      },
+      "l-v15-rbh1": {
+        "name": "M77",
+        "separationDegrees": 8.341
+      },
+      "l-v15-ngc4214": {
+        "name": "M94",
+        "separationDegrees": 8.371
+      },
+      "l-v15-ngc1569": {
+        "name": "NGC 2403",
+        "separationDegrees": 19.059
+      }
+    },
+    "duplicateNames": []
+  },
+  "roster": {
+    "total": 110,
+    "implemented": 31,
+    "technicallyAccepted": 24,
+    "atReview": 7,
+    "remaining": 79
+  }
+}

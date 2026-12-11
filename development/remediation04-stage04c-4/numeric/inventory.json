@@ -1,0 +1,47 @@
+{
+  "Universe": {
+    "baseCommit": "d35d6178ebf0b04c9e2e09ec257bf3335f8f6d93",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C4.ts"
+    ],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "d2589f41a0f02a6cdaa7d988a06a25fd316d7e26",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-4/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-4.md",
+      "development/remediation04-stage04c-4/README.md",
+      "development/remediation04-stage04c-4/numeric/browser-review.json",
+      "development/remediation04-stage04c-4/numeric/inventory.json",
+      "development/remediation04-stage04c-4/numeric/protected-state.json",
+      "development/remediation04-stage04c-4/numeric/provenance.json",
+      "development/remediation04-stage04c-4/numeric/timing.json",
+      "development/remediation04-stage04c-4/numeric/validation.json",
+      "development/remediation04-stage04c-4/visual-review/infinity-board.jpg",
+      "development/remediation04-stage04c-4/visual-review/leda074886-board.jpg",
+      "development/remediation04-stage04c-4/visual-review/ngc1569-board.jpg",
+      "development/remediation04-stage04c-4/visual-review/ngc3079-board.jpg",
+      "development/remediation04-stage04c-4/visual-review/ngc4214-board.jpg",
+      "development/remediation04-stage04c-4/visual-review/pictora-board.jpg",
+      "development/remediation04-stage04c-4/visual-review/pictora-motion.webp",
+      "development/remediation04-stage04c-4/visual-review/rbh1-board.jpg",
+      "development/remediation04-stage04c-4/visual-review/rbh1-motion.webp"
+    ],
+    "changedFileCount": 23
+  }
+}
