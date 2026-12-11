@@ -1,0 +1,3 @@
+{"hr8799":{"departure":{"oldReaderState":"refused","canWrite":false},"cruise":{"oldReaderState":"refused","canWrite":false}},"wr140":{"departure":{"oldReaderState":"refused","canWrite":false},"cruise":{"oldReaderState":"refused","canWrite":false}},"radcliffe":{"departure":{"oldReaderState":"refused","canWrite":false},"cruise":{"oldReaderState":"refused","canWrite":false}},"threec75":{"departure":{"oldReaderState":"refused","canWrite":false},"cruise":{"oldReaderState":"refused","canWrite":false}},"africa":{"departure":{"oldReaderState":"refused","canWrite":false},"cruise":{"oldReaderState":"refused","canWrite":false}},"hh211From04B2":{"oldReaderState":"parsed","canWrite":true}}
+PASS 04B-1 reader against 04B-2 checkpoints: no destructive rewrite
+exit 0

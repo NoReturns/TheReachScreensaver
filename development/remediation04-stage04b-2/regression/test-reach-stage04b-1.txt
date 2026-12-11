@@ -1,0 +1,2 @@
+PASS test-reach-stage04b-1 -> C:\Storage\Screensaver\artifacts\v17-remediation04-stage04b-2\stage04b-1-report.json
+exit 0

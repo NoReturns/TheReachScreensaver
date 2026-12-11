@@ -1,0 +1,1516 @@
+{
+ "registry": {
+  "l-v17-hr8799": {
+   "demonstrationSeconds": 48,
+   "motion": "v17-motion-04b2:hr8799",
+   "subject": "continue",
+   "period": null,
+   "card": [
+    "Motion shown",
+    "Modeled orbits sped up about 150 million times"
+   ],
+   "cardClass": "modeled",
+   "camera": null,
+   "reframe": null
+  },
+  "l-v17-wr140": {
+   "demonstrationSeconds": 48,
+   "motion": "v17-motion-04b2:wr140",
+   "subject": "cycle",
+   "period": 1,
+   "card": [
+    "Motion shown",
+    "Orbit and dust cycle sped up about 5 million times"
+   ],
+   "cardClass": "modeled",
+   "camera": null,
+   "reframe": {
+    "degrees": 12,
+    "seconds": 14
+   }
+  },
+  "l-v17-radcliffe": {
+   "demonstrationSeconds": 56,
+   "motion": "v17-motion-04b2:radcliffe",
+   "subject": "hold",
+   "period": null,
+   "card": null,
+   "cardClass": "modeled",
+   "camera": {
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "degreesPerSecond": 0.06,
+    "rampSeconds": 20,
+    "maxDegrees": 36
+   },
+   "reframe": {
+    "degrees": 6,
+    "seconds": 12
+   }
+  },
+  "l-v17-threec75": {
+   "demonstrationSeconds": 54,
+   "motion": "v17-motion-04b2:threec75",
+   "subject": "flow",
+   "period": 2,
+   "card": [
+    "Motion shown",
+    "Illustrative jet flow, about 1,900 years each second"
+   ],
+   "cardClass": "illustrative",
+   "camera": {
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "degreesPerSecond": 0.05,
+    "rampSeconds": 20,
+    "maxDegrees": 24
+   },
+   "reframe": null
+  },
+  "l-v17-africa": {
+   "demonstrationSeconds": 58,
+   "motion": "v17-motion-04b2:africa",
+   "subject": "hold",
+   "period": null,
+   "card": null,
+   "cardClass": "observed",
+   "camera": {
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "degreesPerSecond": 0.06,
+    "rampSeconds": 20,
+    "maxDegrees": 30
+   },
+   "reframe": {
+    "degrees": 6,
+    "seconds": 12
+   }
+  }
+ },
+ "layers": {
+  "hr8799": {
+   "subject": "continue",
+   "hr8799": {
+    "yearsPerSecond": 4.791666666666666,
+    "speedUp": 151213499.99999997,
+    "outerOrbitSeconds": 87.43580660869566,
+    "innerOrbitSeconds": 10.92938086956522,
+    "apsidalTurnDegPerSecond": -0.5989583333333333,
+    "representedYearsAtLongestDwell": 17019.999999999996,
+    "worstRadiusDeviation": 0,
+    "worstPlaneDeviation": 1.83883590700116e-16,
+    "shaderTurnArgumentFloat32UlpYearsAt86400s": 0.03125
+   }
+  },
+  "wr140": {
+   "subject": "cycle",
+   "wr140": {
+    "wrapMaxRadiusDifference": 5.933342706043732e-11,
+    "visibleShellsPerVertex": [
+     17,
+     18
+    ],
+    "instances": 18,
+    "orbitSeconds": 48,
+    "speedUp": 5211000
+   }
+  },
+  "radcliffe": {
+   "subject": "hold",
+   "hold": {
+    "acceptedRowShown": [
+     "Time shown",
+     "40 million years from now (model)"
+    ],
+    "endpointReachedAtProgress": 0.97
+   }
+  },
+  "threec75": {
+   "subject": "flow",
+   "threec75": {
+    "yearsPerSecond": 1851.851851851852,
+    "flowPeriodSeconds": 108,
+    "maxCopyDriftUnits": 0.1533005,
+    "clamp": 0.16
+   }
+  },
+  "africa": {
+   "subject": "hold",
+   "hold": {
+    "acceptedRowShown": [
+     "Year shown",
+     "2025 (observed)"
+    ],
+    "endpointReachedAtProgress": 0.8
+   }
+  }
+ },
+ "profiles": {
+  "hr8799": [
+   {
+    "dwell": 4,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 8,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 60,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 304,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 552,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 1752,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 3552,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 0
+   }
+  ],
+  "wr140": [
+   {
+    "dwell": 4,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 12
+   },
+   {
+    "dwell": 8,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 12
+   },
+   {
+    "dwell": 60,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 12
+   },
+   {
+    "dwell": 304,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 12
+   },
+   {
+    "dwell": 552,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 12
+   },
+   {
+    "dwell": 1752,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 12
+   },
+   {
+    "dwell": 3552,
+    "cameraTotalDeg": 0,
+    "cameraPeakDegPerS": 0,
+    "reframeDeg": 12
+   }
+  ],
+  "radcliffe": [
+   {
+    "dwell": 4,
+    "cameraTotalDeg": 0.12,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 8,
+    "cameraTotalDeg": 0.24,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 60,
+    "cameraTotalDeg": 2.4,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 304,
+    "cameraTotalDeg": 17.04,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 552,
+    "cameraTotalDeg": 31.92,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 1752,
+    "cameraTotalDeg": 36,
+    "cameraPeakDegPerS": 0.02079,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 3544,
+    "cameraTotalDeg": 36,
+    "cameraPeakDegPerS": 0.01022,
+    "reframeDeg": 6
+   }
+  ],
+  "threec75": [
+   {
+    "dwell": 4,
+    "cameraTotalDeg": 0.1,
+    "cameraPeakDegPerS": 0.05,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 8,
+    "cameraTotalDeg": 0.2,
+    "cameraPeakDegPerS": 0.05,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 60,
+    "cameraTotalDeg": 2,
+    "cameraPeakDegPerS": 0.05,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 304,
+    "cameraTotalDeg": 14.2,
+    "cameraPeakDegPerS": 0.05,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 552,
+    "cameraTotalDeg": 24,
+    "cameraPeakDegPerS": 0.04511,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 1752,
+    "cameraTotalDeg": 24,
+    "cameraPeakDegPerS": 0.01386,
+    "reframeDeg": 0
+   },
+   {
+    "dwell": 3546,
+    "cameraTotalDeg": 24,
+    "cameraPeakDegPerS": 0.00681,
+    "reframeDeg": 0
+   }
+  ],
+  "africa": [
+   {
+    "dwell": 4,
+    "cameraTotalDeg": 0.12,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 8,
+    "cameraTotalDeg": 0.24,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 60,
+    "cameraTotalDeg": 2.4,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 304,
+    "cameraTotalDeg": 17.04,
+    "cameraPeakDegPerS": 0.06,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 552,
+    "cameraTotalDeg": 30,
+    "cameraPeakDegPerS": 0.05639,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 1752,
+    "cameraTotalDeg": 30,
+    "cameraPeakDegPerS": 0.01732,
+    "reframeDeg": 6
+   },
+   {
+    "dwell": 3542,
+    "cameraTotalDeg": 30,
+    "cameraPeakDegPerS": 0.00852,
+    "reframeDeg": 6
+   }
+  ]
+ },
+ "historicalShader": {
+  "file": "src/reach/ReachV17Stage4Layers.ts",
+  "base": "f6963b2",
+  "editsRemovedEqualsBase": true,
+  "acceptedFlowMix": 0
+ },
+ "walks": {
+  "hr8799": [
+   {
+    "direction": "outbound",
+    "budget": 60,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 12,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8554932011097803e-14,
+     "orientationDeg": 3.287368517858694e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 1.25,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "outbound",
+    "budget": 360,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 312,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8554932011097803e-14,
+     "orientationDeg": 3.287368517858694e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 7.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 600,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 552,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8554932011097803e-14,
+     "orientationDeg": 3.287368517858694e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 12.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 1800,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 1752,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8554932011097803e-14,
+     "orientationDeg": 3.287368517858694e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 37.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 60,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 12,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8513138849199856e-14,
+     "orientationDeg": 3.2873543242775024e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 1.25,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "inbound",
+    "budget": 360,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 312,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8513138849199856e-14,
+     "orientationDeg": 3.2873543242775024e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 7.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 600,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 552,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8513138849199856e-14,
+     "orientationDeg": 3.2873543242775024e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 12.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 1800,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 1752,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.8513138849199856e-14,
+     "orientationDeg": 3.2873543242775024e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 37.5,
+    "cruiseRestore": null
+   }
+  ],
+  "wr140": [
+   {
+    "direction": "outbound",
+    "budget": 60,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 12,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.262878965786915e-14,
+     "orientationDeg": 7.875139300980139e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 2.4999872917396703e-9
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.49944,
+    "finalCameraDegPerS": 0.146111,
+    "subjectClockAtDeparture": 1.25,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "outbound",
+    "budget": 360,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 312,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.262878965786915e-14,
+     "orientationDeg": 7.875139300980139e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.27697,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 7.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 600,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 552,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.262878965786915e-14,
+     "orientationDeg": 7.875139300980139e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.27697,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 12.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 1800,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 1752,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.262878965786915e-14,
+     "orientationDeg": 7.875139300980139e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.27697,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 37.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 60,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 12,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.27760771434615e-14,
+     "orientationDeg": 7.874984669506424e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 2.49998742683655e-9
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.49944,
+    "finalCameraDegPerS": 0.146111,
+    "subjectClockAtDeparture": 1.25,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "inbound",
+    "budget": 360,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 312,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.27760771434615e-14,
+     "orientationDeg": 7.874984669506424e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.27697,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 7.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 600,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 552,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.27760771434615e-14,
+     "orientationDeg": 7.874984669506424e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.27697,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 12.5,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 1800,
+    "demonstrationSeconds": 48,
+    "dwellSeconds": 1752,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 6.27760771434615e-14,
+     "orientationDeg": 7.874984669506424e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 0,
+     "orientationDeg": 0
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 1.27697,
+    "finalCameraDegPerS": 0,
+    "subjectClockAtDeparture": 37.5,
+    "cruiseRestore": null
+   }
+  ],
+  "radcliffe": [
+   {
+    "direction": "outbound",
+    "budget": 60,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 4,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.968544211934918e-12,
+     "orientationDeg": 1.1399808611044226e-8
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 2.30817,
+    "finalCameraDegPerS": 0.364167,
+    "subjectClockAtDeparture": 1.071429,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "outbound",
+    "budget": 360,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 304,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.906606053366633e-13,
+     "orientationDeg": 1.4999918500002315e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76256,
+    "finalCameraDegPerS": 0.0075,
+    "subjectClockAtDeparture": 6.428571,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 600,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 544,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.8313792834664367e-13,
+     "orientationDeg": 1.499662275108315e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76256,
+    "finalCameraDegPerS": 0.0075,
+    "subjectClockAtDeparture": 10.714286,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 1800,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 1744,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 9.765711826604555e-14,
+     "orientationDeg": 5.2221877956414516e-12
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.74984,
+    "finalCameraDegPerS": 0.00261,
+    "subjectClockAtDeparture": 32.142857,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 60,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 4,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.968544211934918e-12,
+     "orientationDeg": 1.1399808611044226e-8
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 2.30817,
+    "finalCameraDegPerS": 0.364167,
+    "subjectClockAtDeparture": 1.071429,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "inbound",
+    "budget": 360,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 304,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.906606053366633e-13,
+     "orientationDeg": 1.4999918500002315e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76256,
+    "finalCameraDegPerS": 0.0075,
+    "subjectClockAtDeparture": 6.428571,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 600,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 544,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.8313792834664367e-13,
+     "orientationDeg": 1.499662275108315e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76256,
+    "finalCameraDegPerS": 0.0075,
+    "subjectClockAtDeparture": 10.714286,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 1800,
+    "demonstrationSeconds": 56,
+    "dwellSeconds": 1744,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 1.037823575915624e-10,
+     "orientationDeg": 8.21594265223962e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 9.765711826604555e-14,
+     "orientationDeg": 5.2221877956414516e-12
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.74984,
+    "finalCameraDegPerS": 0.00261,
+    "subjectClockAtDeparture": 32.142857,
+    "cruiseRestore": null
+   }
+  ],
+  "threec75": [
+   {
+    "direction": "outbound",
+    "budget": 60,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 6,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.8929354129459613e-15,
+     "orientationDeg": 8.33366277459714e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.04917,
+    "finalCameraDegPerS": 0.0025,
+    "subjectClockAtDeparture": 1.111111,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "outbound",
+    "budget": 360,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 306,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 4.000477894228804e-16,
+     "orientationDeg": 1.2497272467916182e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.05,
+    "finalCameraDegPerS": 0.00625,
+    "subjectClockAtDeparture": 6.666667,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 600,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 546,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 3.6579862593942373e-16,
+     "orientationDeg": 1.1404995121129399e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.04563,
+    "finalCameraDegPerS": 0.005703,
+    "subjectClockAtDeparture": 11.111111,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 1800,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 1746,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 8.997324217823695e-17,
+     "orientationDeg": 3.479813539329194e-12
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.0139,
+    "finalCameraDegPerS": 0.001738,
+    "subjectClockAtDeparture": 33.333333,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 60,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 6,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.8929354129459613e-15,
+     "orientationDeg": 8.33366277459714e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.04917,
+    "finalCameraDegPerS": 0.0025,
+    "subjectClockAtDeparture": 1.111111,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "inbound",
+    "budget": 360,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 306,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 4.000477894228804e-16,
+     "orientationDeg": 1.2497272467916182e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.05,
+    "finalCameraDegPerS": 0.00625,
+    "subjectClockAtDeparture": 6.666667,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 600,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 546,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 3.6579862593942373e-16,
+     "orientationDeg": 1.1404995121129399e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.04563,
+    "finalCameraDegPerS": 0.005703,
+    "subjectClockAtDeparture": 11.111111,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 1800,
+    "demonstrationSeconds": 54,
+    "dwellSeconds": 1746,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 4.782978848553754e-13,
+     "orientationDeg": 2.115646956401671e-9
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 8.997324217823695e-17,
+     "orientationDeg": 3.479813539329194e-12
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.0139,
+    "finalCameraDegPerS": 0.001738,
+    "subjectClockAtDeparture": 33.333333,
+    "cruiseRestore": null
+   }
+  ],
+  "africa": [
+   {
+    "direction": "outbound",
+    "budget": 60,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 2,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.7573138010420855e-14,
+     "orientationDeg": 4.529849161113693e-8
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 4.26333,
+    "finalCameraDegPerS": 0.723333,
+    "subjectClockAtDeparture": 1.034483,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "outbound",
+    "budget": 360,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 302,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 1.3581654486133839e-15,
+     "orientationDeg": 1.4998714207101353e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76256,
+    "finalCameraDegPerS": 0.0075,
+    "subjectClockAtDeparture": 6.206897,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 600,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 542,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 1.33484994884659e-15,
+     "orientationDeg": 1.4366233693135823e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76173,
+    "finalCameraDegPerS": 0.007184,
+    "subjectClockAtDeparture": 10.344828,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "outbound",
+    "budget": 1800,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 1742,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 4.1477489867771247e-16,
+     "orientationDeg": 4.354292326392646e-12
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.74872,
+    "finalCameraDegPerS": 0.002178,
+    "subjectClockAtDeparture": 31.034483,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 60,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 2,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 2.7573138010420855e-14,
+     "orientationDeg": 4.529849161113693e-8
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 4.26333,
+    "finalCameraDegPerS": 0.723333,
+    "subjectClockAtDeparture": 1.034483,
+    "cruiseRestore": [
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     },
+     {
+      "positionRel": 0,
+      "orientationDeg": 0
+     }
+    ]
+   },
+   {
+    "direction": "inbound",
+    "budget": 360,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 302,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 1.3581654486133839e-15,
+     "orientationDeg": 1.4998714207101353e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76256,
+    "finalCameraDegPerS": 0.0075,
+    "subjectClockAtDeparture": 6.206897,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 600,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 542,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 1.33484994884659e-15,
+     "orientationDeg": 1.4366233693135823e-11
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.76173,
+    "finalCameraDegPerS": 0.007184,
+    "subjectClockAtDeparture": 10.344828,
+    "cruiseRestore": null
+   },
+   {
+    "direction": "inbound",
+    "budget": 1800,
+    "demonstrationSeconds": 58,
+    "dwellSeconds": 1742,
+    "demoMaxDeltaDeg": 0,
+    "joinDemoToDwell": {
+     "positionRel": 8.293278268368015e-13,
+     "orientationDeg": 1.4743274542546622e-10
+    },
+    "joinDwellToDeparture": {
+     "positionRel": 4.1477489867771247e-16,
+     "orientationDeg": 4.354292326392646e-12
+    },
+    "cardAcrossJoin": [
+     1,
+     1
+    ],
+    "peakCameraDegPerS": 0.74872,
+    "finalCameraDegPerS": 0.002178,
+    "subjectClockAtDeparture": 31.034483,
+    "cruiseRestore": null
+   }
+  ]
+ },
+ "checkpoint": {
+  "rejected": [
+   "negative",
+   "tooLong",
+   "string",
+   "nan",
+   "revision1",
+   "revision99",
+   "extraField",
+   "notRecord",
+   "unavailable"
+  ]
+ },
+ "channelChange": {
+  "pinnedVisitKept": true
+ },
+ "panorama": "validated",
+ "bounds": [
+  {
+   "key": "l-v17-hr8799@2",
+   "maxBudget": 3600,
+   "maxDwell": 3552,
+   "zeroDwell": true,
+   "shortDwells": [
+    2,
+    30
+   ]
+  },
+  {
+   "key": "l-v17-wr140@2",
+   "maxBudget": 3600,
+   "maxDwell": 3552,
+   "zeroDwell": true,
+   "shortDwells": [
+    2,
+    30
+   ]
+  },
+  {
+   "key": "l-v17-radcliffe@2",
+   "maxBudget": 3600,
+   "maxDwell": 3544,
+   "zeroDwell": true,
+   "shortDwells": [
+    2,
+    30
+   ]
+  },
+  {
+   "key": "l-v17-threec75@2",
+   "maxBudget": 3600,
+   "maxDwell": 3546,
+   "zeroDwell": true,
+   "shortDwells": [
+    2,
+    30
+   ]
+  },
+  {
+   "key": "l-v17-africa@2",
+   "maxBudget": 3600,
+   "maxDwell": 3542,
+   "zeroDwell": true,
+   "shortDwells": [
+    2,
+    30
+   ]
+  }
+ ]
+}

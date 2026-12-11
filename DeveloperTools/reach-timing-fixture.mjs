@@ -67,7 +67,14 @@ export async function directorFixture() {
         ['subjectMotion', 'src/reach/recipes/V17SubjectMotionR2.ts'],
         ['subjectMotionLayers', 'src/reach/recipes/V17SubjectMotionR2Layers.ts'],
         ...(existsSync(resolve(web, 'src/reach/recipes/V17SubjectMotionR2.ts')) ? [['v17Stage2Layers', 'src/reach/ReachV17Stage2Layers.ts'],
-          ['v17Stage3Layers', 'src/reach/ReachV17Stage3Layers.ts']] : [])]
+          ['v17Stage3Layers', 'src/reach/ReachV17Stage3Layers.ts']] : []),
+        // Stage 04B-2 modules, present only in trees that have them.
+        ...(existsSync(resolve(web, 'src/reach/recipes/V17SubjectMotion04B2.ts')) ? [
+          ['subjectMotion04B2', 'src/reach/recipes/V17SubjectMotion04B2.ts'],
+          ['subjectMotion04B2Layers', 'src/reach/recipes/V17SubjectMotion04B2Layers.ts'],
+          ['subjectMotionResolver', 'src/reach/recipes/V17SubjectMotion.ts'],
+          ['v17Stage1Layers', 'src/reach/ReachV17Stage1Layers.ts'], ['v17Stage4Layers', 'src/reach/ReachV17Stage4Layers.ts'],
+          ['v17Stage4', 'src/reach/ReachV17Stage4.ts']] : [])]
         .filter(([, path]) => existsSync(resolve(web, path))).map(([name, path]) => `  export * as ${name} from './${path}';`),
       '  export * as director',
     ].join('\n'))

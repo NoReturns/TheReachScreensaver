@@ -1,0 +1,7 @@
+l-v17-hr8799 233 star:c83130 star:c19796 l-v17-hr8799@1 accepted, l-v17-hr8799@2 candidate-04b-2
+l-v17-wr140 241 l-m16 l-v17-llpegasi l-v17-wr140@1 accepted, l-v17-wr140@2 candidate-04b-2
+l-v17-radcliffe 239 l-v16-r-aquarii l-v17-hh211 l-v17-radcliffe@1 accepted, l-v17-radcliffe@2 candidate-04b-2
+l-v17-threec75 247 l-v16-at2019qiz l-v14-ngc1275 l-v17-threec75@1 accepted, l-v17-threec75@2 candidate-04b-2
+l-v17-africa 246 l-v838-echo l-sgr-stream l-v17-africa@1 accepted, l-v17-africa@2 candidate-04b-2
+maxObservation 3600
+exit 0

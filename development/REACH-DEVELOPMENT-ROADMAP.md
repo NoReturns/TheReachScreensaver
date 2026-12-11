@@ -586,8 +586,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        See report section 15 for the checkpoint inventory and focused checks,
        and use the [Destination Planner instructions](REACH-V17-REMEDIATION-04-STAGE-04B-1.md#corrections-and-planner-use)
        for isolated visual review.
-     - 04B-2 to 04B-5 not begun. The owner has ruled that model-based projections
-       are permissible in principle for 04B-2 (M08); that does not authorize it.
+     - **Stage 04B-2 - V17 encounters, second batch** (isolated development, December 11,
+       2026; Aster accepted for isolated development and checkpointed locally):
+       [Stage 04B-2 report](REACH-V17-REMEDIATION-04-STAGE-04B-2.md) /
+       [review package](remediation04-stage04b-2/README.md). Candidate revision 2 of
+       `l-v17-hr8799`, `l-v17-wr140`, `l-v17-radcliffe`, `l-v17-threec75` and
+       `l-v17-africa` on the cumulative channel `candidate-04b-2`: bounded periodic
+       orbits (HR 8799), a repeating dust-shell cycle (WR 140), blended illustrative
+       jet flow (3C 75), and held scientific endpoints with slow camera turns
+       (Radcliffe Wave at the 40 Myr display cutoff, Africa Nebula reconstructed at the 2025 observing epoch).
+       WR 140 revision 2 has a repeating-cycle Artistic row. Capture identities include phase and reject
+       collisions. Focused card, build, capture and Planner checks passed. The cumulative channel remains
+       development-only. Owner visual acceptance is pending. Report section 13 records the evidence provenance.
+     - 04B-3 to 04B-5 not begun.
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -628,6 +639,9 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
      - ordinary-workload memory acceptance;
      - lens-pilot fixture certification (`test-reach-lens-pilot` fixtures are
        still missing and the test is not counted as passed).
+   - Correlate Radcliffe arrival frame, CPU, GPU and workload timestamps if isolated spikes recur.
+     The old CPU cache fault did not reproduce in the short Stage 04B-2 closeout probe, and no material
+     candidate regression was demonstrated.
    - Promotion decision.
 
 ### Shared timing and animation follow-ups

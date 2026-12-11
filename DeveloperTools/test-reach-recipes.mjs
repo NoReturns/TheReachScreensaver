@@ -5,7 +5,7 @@
 // this process only and removed afterwards; the production approved-endpoint registry stays empty.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
@@ -37,16 +37,22 @@ for (const [destinationId, row] of authored) {
   for (const [revision, def] of registry.get(id)) if (revision !== 1) candidates.push(def);
 }
 // Stage 04A registers alpha-binary@3 and Stage 04A-R comet-67p@3 beside the Stage 03 candidates; revision 2 stays executable.
-// Stage 04B-1 registers revision 2 of six V17 layer encounters.
+// Stage 04B-1 registers revision 2 of six V17 layer encounters; Stage 04B-2 adds revision 2 of five more.
+const STAGE04B2 = ['l-v17-africa@2', 'l-v17-hr8799@2', 'l-v17-radcliffe@2', 'l-v17-threec75@2', 'l-v17-wr140@2'];
+const stage04b2 = existsSync(resolve(web, 'src/reach/recipes/V17SubjectMotion04B2.ts'));
 assert.deepEqual(candidates.map(recipes.recipeKey).sort(), ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'comet-67p@3',
-  'l-v17-epsaur@2', 'l-v17-gworionis@2', 'l-v17-hh211@2', 'l-v17-luhman16@2', 'l-v17-ss433@2', 'l-v17-wasp121@2', 'sagittarius-a@2']);
+  'l-v17-epsaur@2', 'l-v17-gworionis@2', 'l-v17-hh211@2', 'l-v17-luhman16@2', 'l-v17-ss433@2', 'l-v17-wasp121@2', 'sagittarius-a@2',
+  ...(stage04b2 ? STAGE04B2 : [])].sort());
 for (const def of candidates) {
   const first = registry.get(def.recipeId).get(1);
   assert.equal(def.status, 'candidate');
   assert.equal(def.demonstrationSeconds, first.demonstrationSeconds, def.recipeId + ' demonstration unchanged');
   if (def.kind === 'alpha-binary') assert.equal(def.shots, first.shots, 'Alpha revision 2 shares the frozen revision 1 shot table');
   if (def.kind === 'sagittarius') assert.equal(def.sequence, first.sequence, 'Sgr A* revision 2 shares the frozen revision 1 segments');
-  if (def.recipeId.startsWith('l-v17-')) assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04b-1').revision, 2, def.recipeId + ' on the 04B-1 channel');
+  if (STAGE04B2.includes(recipes.recipeKey(def))) {
+    assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04b-1').revision, 1, def.recipeId + ' not on the 04B-1 channel');
+    assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04b-2').revision, 2, def.recipeId + ' on the 04B-2 channel');
+  } else if (def.recipeId.startsWith('l-v17-')) assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04b-1').revision, 2, def.recipeId + ' on the 04B-1 channel');
   else if (def.revision === 2) assert.equal(timing.timingRecipe(def.destinationId, 'candidate').revision, 2);
   else assert.equal(timing.timingRecipe(def.destinationId, def.recipeId === 'comet-67p' ? 'candidate-04a-r' : 'candidate-04a').revision, def.revision);
   assert.notEqual(def.observation.kind, 'hold');

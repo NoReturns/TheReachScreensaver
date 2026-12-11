@@ -1,0 +1,16 @@
+{
+ "checkedUtc": "2026-12-11T11:50:05+00:00",
+ "baseline": "artifacts/v17-audit03-refinement/owner-after.json",
+ "baselineFiles": 11986,
+ "currentFiles": 11987,
+ "unreadable": 0,
+ "installedManifest": "105 / 105",
+ "windowsSelectionMatchesBaseline": true,
+ "changedPathsByArea": {
+  "production-profile-or-logs": 52
+ },
+ "installedOrRollbackChanged": 0,
+ "developmentMarkersInOwnerData": 0,
+ "latestChangedFileWriteUtc": "2026-12-11T10:50:53+00:00",
+ "developmentMarkerHits": []
+}

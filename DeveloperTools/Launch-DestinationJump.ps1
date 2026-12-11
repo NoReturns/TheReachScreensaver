@@ -151,7 +151,7 @@ try {
     $targets = $stops + @($devStops | Sort-Object name, id)
     if ($stops.Count -lt 2) { throw 'The production itinerary has fewer than two stops.' }
 } catch {
-    if (-not ($ValidateOnly -or $UiSelfTest -or $PSBoundParameters.ContainsKey('StagedToken'))) {
+    if (-not ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken'))) {
         [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'Destination Jump Testing') | Out-Null
     }
     throw
@@ -202,15 +202,17 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
 }
 
 if ($ReviewPlanSelfTest) {
-    $expected = 'alpha-binary@3','comet-67p@3','sagittarius-a@2','l-v17-luhman16@2','l-v17-gworionis@2',
-        'l-v17-wasp121@2','l-v17-hh211@2','l-v17-epsaur@2','l-v17-ss433@2'
+    $candidates = @($itinerary.review.revisions | Where-Object status -CEQ 'candidate')
+    if (!$candidates.Count) { throw 'The review itinerary discovered no candidate revisions.' }
     $roots = @()
-    foreach ($key in $expected) {
+    foreach ($candidate in $candidates) {
+        $key = $candidate.key
         $target = $itinerary.review | Where-Object { $key -cin $_.revisions.key }
         foreach ($direction in 'outbound','inbound') {
             $plan = New-RecipeReviewPlan $target $key $direction $itinerary.maxObservation
             if ($plan.Start.Arguments -cne "--reach-dev-astronomy /w $($target.token) $direction" -or
                 $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] -cne $key -or
+                $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] -cne $candidate.channel -or
                 $plan.Start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] -cne $plan.Root -or
                 $plan.Start.EnvironmentVariables.ContainsKey('WEBVIEW2_USER_DATA_FOLDER') -or
                 $plan.Root -in $roots -or (Test-Path -LiteralPath $plan.Root)) {
