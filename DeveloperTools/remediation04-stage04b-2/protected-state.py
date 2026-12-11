@@ -5,7 +5,7 @@ Fingerprints the installed package, rollback archives, owner data folders and Wi
 selection with the same method as the Audit 03 closeout and compares against a prior fingerprint:
 by default the Audit 03 closeout (owner-after.json); optionally the Stage 01 closeout full output.
 Nothing is written except the two output files named on the command line.
-Usage: python protected-state.py <full output json> <summary json> [baseline json]
+Usage: python protected-state.py <full output json> <summary json> [baseline json] [extra markers ...]
 """
 import hashlib, json, os, sys, winreg
 from datetime import datetime, timezone
@@ -58,6 +58,7 @@ MARKERS = [b'v17-timing-review', b'reachEndpointReview', b'reachRecipeChannel', 
            b'remediation04-stage04a-r', b'candidate-04a-r', b'reachInitialReadiness', b'r04s04a-r',
            b'remediation04-stage04b-1', b'candidate-04b-1', b'v17-motion-r2', b'r04s04b-1',
            b'remediation04-stage04b-2', b'candidate-04b-2', b'v17-motion-04b2', b'r04s04b-2']
+MARKERS.extend(marker.encode('ascii') for marker in sys.argv[4:])
 marker_hits = []
 for base in sorted(p for p in [*local.glob('TheReach*'), *(local / 'Programs').glob('TheReach*')] if p.is_dir()):
     for path in sorted(p for p in base.rglob('*') if p.is_file()):

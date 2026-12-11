@@ -54,8 +54,9 @@ for (const [i, id] of IDS.entries()) {
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, 'candidate-04b-1').revision), [3, 3, 2], 'channel carries the 04A-R pilots');
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, 'candidate-04a-r').revision), [3, 3, 2], '04A-R channel unchanged');
 // Stage 04B-2 later registers five more revision 2 candidates (its own test covers them).
-assert.equal([...registry.values()].reduce((n, m) => n + m.size, 0), 139 + 3 + 1 + 1 + 6 + (modules.subjectMotion04B2 ? 5 : 0),
-  'registry: 139 accepted + 5 earlier candidates + 6 new (+ 5 Stage 04B-2)');
+assert.equal([...registry.values()].reduce((n, m) => n + m.size, 0),
+  139 + 3 + 1 + 1 + 6 + (modules.subjectMotion04B2 ? 5 : 0) + Object.keys(modules.transient04B3?.TRANSIENT_OBSERVATIONS ?? {}).length,
+  'registry includes the executable revisions from each present batch');
 
 // ------------------------------------------------------------- B. Clock, camera and layer profiles (pure)
 report.profiles = {};

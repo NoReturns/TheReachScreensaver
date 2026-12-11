@@ -1,0 +1,28 @@
+{
+  "universeBase": "fb6fb7b988c8173873b59d6c4334274f1961e847",
+  "sourceInputs": [
+    "git diff HEAD",
+    "src/reach/recipes/TransientObservation04B3.ts"
+  ],
+  "bundles": {
+    "app-candidate": {
+      "source": "12d6c6d021a71d5818ebd8c1d90aa759261b0e9a4fc80b207c0c02e05b65c842",
+      "manifestSha256": "54db2fb75318e1d5959fe0455648327933cd96c456f615663e89d28e09381b3e",
+      "fileCount": 542,
+      "entry": {
+        "assets/index-CXWWW716.js": "789207a4428861787921425fd112e6efc9211c4ba6f59bfc200c852878887ccd"
+      }
+    },
+    "app-review-final": {
+      "source": "c5d68be68ff9f93a42add51c4a0b904122616532258179c1dc8830a6610ebaa1",
+      "manifestSha256": "810aa09ca8b2df3af2fdd80282026f972620db2f88824df5bc0a6106bc99ea10",
+      "fileCount": 542,
+      "entry": {
+        "assets/index-DWd3ZZT5.js": "e52ee4d2394f676ace612fceb9127c2a951f8784500afacf2c8a76f43f4d52b3"
+      }
+    }
+  },
+  "planner": {
+    "index-DSq2Ym6V.js": "9e02daf4c377c049690e6f39b9a0ccaba1cdfb3fdf0bf476f114fc9dc68bc5d9"
+  }
+}

@@ -598,7 +598,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        WR 140 revision 2 has a repeating-cycle Artistic row. Capture identities include phase and reject
        collisions. Focused card, build, capture and Planner checks passed. The cumulative channel remains
        development-only. Owner visual acceptance is pending. Report section 13 records the evidence provenance.
-     - 04B-3 to 04B-5 not begun.
+     - **Stage 04B-3 - dated transients** (Aster accepted technical completion for isolated development).
+       Six revision 2 candidates on cumulative `candidate-04b-3` hold the authored endpoint of each finite
+       historical sequence. V838 Monocerotis, SN 1987A and NGC 6946 have bounded viewpoint changes.
+       SN 1993J, Refsdal and AT 2019qiz hold their existing endpoint geometry. SN 1993J identifies the
+       radio bands and keeps its revised card clear of the shell. Refsdal uses the existing point-layer
+       resource path. The bounded historical goldens, 72 candidate visits and 44 Planner plans passed.
+       Aster accepted the SN 1987A, SN 1993J (including revised card placement), Supernova Refsdal and
+       AT 2019qiz boards. V838 Monocerotis and NGC 6946 were provisionally accepted, with terminal
+       light-echo contrast and flash visibility respectively for owner review. Owner visual acceptance
+       and production endpoint approval remain pending for all six.
+       [Stage 04B-3 report](REACH-V17-REMEDIATION-04-STAGE-04B-3.md) /
+       [review package](remediation04-stage04b-3/README.md).
+     - 04B-4 and 04B-5 not begun.
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

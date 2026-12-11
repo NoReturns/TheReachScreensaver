@@ -1,0 +1,9 @@
+l-v838-echo | token 119 | l-crabpsr / l-v17-africa | @1 accepted, @2 candidate-04b-3
+l-sn1987a | token 84 | l-v14-vfts352 / l-v16-snr0509 | @1 accepted, @2 candidate-04b-3
+l-v13-sn1993j | token 157 | galaxy:g19 / galaxy:g20 | @1 accepted, @2 candidate-04b-3
+l-v12-ngc6946 | token 139 | l-v12-ngc404 / l-v15-n6946bh1 | @1 accepted, @2 candidate-04b-3
+l-v14-refsdal | token 171 | galaxy:g57 / l-v16-3c279 | @1 accepted, @2 candidate-04b-3
+l-v16-at2019qiz | token 228 | l-v16-penguin-egg / l-v17-threec75 | @1 accepted, @2 candidate-04b-3
+22 discovered candidate revisions, including 16 retained revisions
+Maximum total observation budget: 3600 s
+exit 0

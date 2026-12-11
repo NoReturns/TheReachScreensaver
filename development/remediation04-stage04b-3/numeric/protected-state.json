@@ -1,0 +1,16 @@
+{
+ "checkedUtc": "2026-12-11T15:06:00+00:00",
+ "baseline": "artifacts\\v17-remediation04-stage04b-2\\closeout\\protected-state-full.json",
+ "baselineFiles": 11987,
+ "currentFiles": 11986,
+ "unreadable": 0,
+ "installedManifest": "105 / 105",
+ "windowsSelectionMatchesBaseline": true,
+ "changedPathsByArea": {
+  "production-profile-or-logs": 47
+ },
+ "installedOrRollbackChanged": 0,
+ "developmentMarkersInOwnerData": 0,
+ "latestChangedFileWriteUtc": "2026-12-11T15:01:44+00:00",
+ "developmentMarkerHits": []
+}

@@ -1,0 +1,1682 @@
+{
+  "v838": {
+    "chronology-v838-outbound-r1-b360": [
+      {
+        "name": "echo-early",
+        "visitSeconds": 4.800000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 4.800000000000001,
+          "duration": 24
+        },
+        "recipe": "l-v838-echo@1",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 0.96
+      },
+      {
+        "name": "echo-mid",
+        "visitSeconds": 13.440000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 13.440000000000001,
+          "duration": 24
+        },
+        "recipe": "l-v838-echo@1",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 23.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 23.9,
+          "duration": 24
+        },
+        "recipe": "l-v838-echo@1",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 24.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 0.5,
+          "duration": 336
+        },
+        "recipe": "l-v838-echo@1",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 0.1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 335.9,
+          "duration": 336
+        },
+        "recipe": "l-v838-echo@1",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v838-echo",
+          "nextId": "l-v17-africa",
+          "offset": [
+            26387587708624,
+            42441404497696,
+            81722397235808
+          ],
+          "orientation": [
+            -0.19416374626130367,
+            0.13629314534807593,
+            -0.029297260066080993,
+            0.9710130219114081
+          ],
+          "up": [
+            0.003969666679941857,
+            0.9228842203807932,
+            -0.38505708345463036
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 574752643480867,
+          "elapsed": 2,
+          "duration": 10
+        },
+        "recipe": "l-v17-africa@1",
+        "subjectSeconds": null,
+        "card": "\n        \n          \n            Stellar light echo\n            V838 Monocerotis\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.2 kpc (20,200 light-years)Measurement interval5.6 to 6.8 kpcRepresentative waypointV838 Monocerotis central eruptive star\n        As light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "chronology-v838-outbound-r2-b360": [
+      {
+        "name": "echo-early",
+        "visitSeconds": 4.800000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 4.800000000000001,
+          "duration": 24
+        },
+        "recipe": "l-v838-echo@2",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\nTime shown\n2002 outburst and reconstructed light echo\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 0.96
+      },
+      {
+        "name": "echo-mid",
+        "visitSeconds": 13.440000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 13.440000000000001,
+          "duration": 24
+        },
+        "recipe": "l-v838-echo@2",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\nTime shown\n2002 outburst and reconstructed light echo\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 23.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 23.9,
+          "duration": 24
+        },
+        "recipe": "l-v838-echo@2",
+        "subjectSeconds": null,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\nTime shown\n2002 outburst and reconstructed light echo\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 24.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 0.5,
+          "duration": 336
+        },
+        "recipe": "l-v838-echo@2",
+        "subjectSeconds": 0.5,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\nTime shown\n2002 outburst and reconstructed light echo\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 335.9,
+          "duration": 336
+        },
+        "recipe": "l-v838-echo@2",
+        "subjectSeconds": 335.9,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\nTime shown\n2002 outburst and reconstructed light echo\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v838-echo",
+          "nextId": "l-v17-africa",
+          "offset": [
+            44953141870672,
+            39326701880192,
+            74891610784864
+          ],
+          "orientation": [
+            -0.19120873676819994,
+            0.23505374619946706,
+            -0.05763535613216112,
+            0.9512450373613651
+          ],
+          "up": [
+            0.01976203322768004,
+            0.9202347694140564,
+            -0.39086753664658136
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 574752643480405,
+          "elapsed": 2,
+          "duration": 10,
+          "encounterMotion": {
+            "revision": 2,
+            "seconds": 336
+          }
+        },
+        "recipe": "l-v17-africa@2",
+        "subjectSeconds": 338,
+        "card": "\n        \n          \n            Stellar light echo\n            V838 Monocerotis\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.2 kpc (20,200 light-years)Measurement interval5.6 to 6.8 kpcRepresentative waypointV838 Monocerotis central eruptive starTime shown2002 outburst and reconstructed light echo\n        As light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "endpoint-v838-outbound-r2-b3600": [
+      {
+        "name": "dwell-final",
+        "visitSeconds": 3599.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 3575.9,
+          "duration": 3576
+        },
+        "recipe": "l-v838-echo@2",
+        "subjectSeconds": 3575.9,
+        "card": "STELLAR LIGHT ECHO\nV838 Monocerotis\nIllustrative encounter\nNavigation distance\n6.2 kpc (20,200 light-years)\nMeasurement interval\n5.6 to 6.8 kpc\nRepresentative waypoint\nV838 Monocerotis central eruptive star\nTime shown\n2002 outburst and reconstructed light echo\n\nAs light from the outburst reaches different parts of the dust, the illuminated pattern moves. This model compresses the time between observations.",
+        "cardOpacity": 0.02
+      }
+    ]
+  },
+  "sn1987a": {
+    "chronology-sn1987a-outbound-r1-b360": [
+      {
+        "name": "early-ring",
+        "visitSeconds": 3.12,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 3.120000000000001,
+          "duration": 24
+        },
+        "recipe": "l-sn1987a@1",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 0.624
+      },
+      {
+        "name": "ring-brightening",
+        "visitSeconds": 13.440000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 13.440000000000001,
+          "duration": 24
+        },
+        "recipe": "l-sn1987a@1",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 23.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 23.9,
+          "duration": 24
+        },
+        "recipe": "l-sn1987a@1",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 24.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 0.5,
+          "duration": 336
+        },
+        "recipe": "l-sn1987a@1",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 0.1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 335.9,
+          "duration": 336
+        },
+        "recipe": "l-sn1987a@1",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-sn1987a",
+          "nextId": "l-v16-snr0509",
+          "offset": [
+            -2132202323744,
+            56270994372096,
+            -2769477733984
+          ],
+          "orientation": [
+            -0.6914171300727323,
+            -0.05014825050130098,
+            -0.018631825631616,
+            0.7204723175023994
+          ],
+          "up": [
+            0.09619414806377796,
+            0.043190414631238856,
+            -0.9944250972105773
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 338276631836346.94,
+          "elapsed": 2,
+          "duration": 10
+        },
+        "recipe": "l-v16-snr0509@1",
+        "subjectSeconds": null,
+        "card": "\n        \n          \n            Supernova remnant\n            SN 1987A Shock Illumination\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance168,000 light-yearsMeasurement interval164,000 light-years to 172,000 light-years\n        Hot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "chronology-sn1987a-outbound-r2-b360": [
+      {
+        "name": "early-ring",
+        "visitSeconds": 3.12,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 3.120000000000001,
+          "duration": 24
+        },
+        "recipe": "l-sn1987a@2",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\nTime shown\nHistorical ring brightening, reconstructed\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 0.624
+      },
+      {
+        "name": "ring-brightening",
+        "visitSeconds": 13.440000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 13.440000000000001,
+          "duration": 24
+        },
+        "recipe": "l-sn1987a@2",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\nTime shown\nHistorical ring brightening, reconstructed\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 23.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 23.9,
+          "duration": 24
+        },
+        "recipe": "l-sn1987a@2",
+        "subjectSeconds": null,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\nTime shown\nHistorical ring brightening, reconstructed\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 24.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 0.5,
+          "duration": 336
+        },
+        "recipe": "l-sn1987a@2",
+        "subjectSeconds": 0.5,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\nTime shown\nHistorical ring brightening, reconstructed\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 335.9,
+          "duration": 336
+        },
+        "recipe": "l-sn1987a@2",
+        "subjectSeconds": 335.9,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\nTime shown\nHistorical ring brightening, reconstructed\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-sn1987a",
+          "nextId": "l-v16-snr0509",
+          "offset": [
+            -17500931502144,
+            53430700648448,
+            -4185537753472
+          ],
+          "orientation": [
+            -0.6878876167163397,
+            -0.14104024285803507,
+            0.08625578953101452,
+            0.7067377274740908
+          ],
+          "up": [
+            0.07211923169214961,
+            0.03874113108139087,
+            -0.99664333699808
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 338276631848035.5,
+          "elapsed": 2,
+          "duration": 10,
+          "encounterMotion": {
+            "revision": 2,
+            "seconds": 336
+          }
+        },
+        "recipe": "l-v16-snr0509@1",
+        "subjectSeconds": 338,
+        "card": "\n        \n          \n            Supernova remnant\n            SN 1987A Shock Illumination\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance168,000 light-yearsMeasurement interval164,000 light-years to 172,000 light-yearsTime shownHistorical ring brightening, reconstructed\n        Hot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "endpoint-sn1987a-outbound-r2-b3600": [
+      {
+        "name": "dwell-final",
+        "visitSeconds": 3599.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 24,
+          "elapsed": 3575.9,
+          "duration": 3576
+        },
+        "recipe": "l-sn1987a@2",
+        "subjectSeconds": 3575.9,
+        "card": "SUPERNOVA REMNANT\nSN 1987A Shock Illumination\nIllustrative encounter\nNavigation distance\n168,000 light-years\nMeasurement interval\n164,000 light-years to 172,000 light-years\nTime shown\nHistorical ring brightening, reconstructed\n\nHot spots brighten where the shock meets the equatorial ring. This time-compressed model illustrates illumination across decades.",
+        "cardOpacity": 0.02
+      }
+    ]
+  },
+  "sn1993j": {
+    "chronology-sn1993j-outbound-r1-b360": [
+      {
+        "name": "epoch-1993",
+        "visitSeconds": 5.6000000000000005,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 5.600000000000001,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@1",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n1993\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "epoch-1995",
+        "visitSeconds": 15.2,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 15.2,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@1",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n1995\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "epoch-1998",
+        "visitSeconds": 24,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 24,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@1",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n1998\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "epoch-2001",
+        "visitSeconds": 32.8,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 32.8,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@1",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 39.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 39.9,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@1",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 40.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 40,
+          "elapsed": 0.5,
+          "duration": 320
+        },
+        "recipe": "l-v13-sn1993j@1",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 0.1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 40,
+          "elapsed": 319.9,
+          "duration": 320
+        },
+        "recipe": "l-v13-sn1993j@1",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v13-sn1993j",
+          "nextId": "galaxy:g20",
+          "offset": [
+            2938214227968,
+            -6962005295104,
+            5227330945024
+          ],
+          "orientation": [
+            0.3531448425084688,
+            0.3214514825710564,
+            -0.3667979104507973,
+            0.7983839661788478
+          ],
+          "up": [
+            0.812729007436982,
+            0.4814960261971954,
+            0.328074895758283
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 55130698689048.266,
+          "elapsed": 2,
+          "duration": 10
+        },
+        "recipe": "galaxy:g20@1",
+        "subjectSeconds": null,
+        "card": "\n        \n          \n            Type IIb radio supernova remnant\n            SN 1993J\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance12.9 million light-yearsMeasurement interval12 million light-years to 13.9 million light-yearsRadio epoch2001\n        Radio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "chronology-sn1993j-outbound-r2-b360-tag-shell-card-final": [
+      {
+        "name": "epoch-1993",
+        "visitSeconds": 5.6000000000000005,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 5.600000000000001,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n1993 (8.4 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "epoch-1995",
+        "visitSeconds": 15.2,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 15.2,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n1995 (8.4 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "epoch-1998",
+        "visitSeconds": 24,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 24,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n1998 (8.4 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "epoch-2001",
+        "visitSeconds": 32.8,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 32.8,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001 (5 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 39.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 39.9,
+          "duration": 40
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": null,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001 (5 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 40.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 40,
+          "elapsed": 0.5,
+          "duration": 320
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": 0.5,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001 (5 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 40,
+          "elapsed": 319.9,
+          "duration": 320
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": 319.9,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001 (5 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v13-sn1993j",
+          "nextId": "galaxy:g20",
+          "offset": [
+            2938214227968,
+            -6962005295104,
+            5227330945024
+          ],
+          "orientation": [
+            0.3531448425084688,
+            0.3214514825710564,
+            -0.3667979104507973,
+            0.7983839661788478
+          ],
+          "up": [
+            0.812729007436982,
+            0.4814960261971954,
+            0.328074895758283
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 55130698689048.266,
+          "elapsed": 2,
+          "duration": 10,
+          "encounterMotion": {
+            "revision": 2,
+            "seconds": 320
+          }
+        },
+        "recipe": "galaxy:g20@1",
+        "subjectSeconds": 322,
+        "card": "\n        \n          \n            Type IIb radio supernova remnant\n            SN 1993J\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance12.9 million light-yearsMeasurement interval12 million light-years to 13.9 million light-yearsRadio epoch2001 (5 GHz)\n        Radio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "endpoint-sn1993j-outbound-r2-b3600-tag-shell-card-final": [
+      {
+        "name": "dwell-final",
+        "visitSeconds": 3599.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 40,
+          "elapsed": 3559.9,
+          "duration": 3560
+        },
+        "recipe": "l-v13-sn1993j@2",
+        "subjectSeconds": 3559.9,
+        "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001 (5 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+        "cardOpacity": 0.02
+      }
+    ]
+  },
+  "ngc6946": {
+    "chronology-ngc6946-outbound-r1-b360": [
+      {
+        "name": "sn-1980k",
+        "visitSeconds": 8,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 8,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@1",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 1980K\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sn-2002hh",
+        "visitSeconds": 18,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 18,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@1",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 2002hh\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sn-2004et",
+        "visitSeconds": 28.000000000000004,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 28.000000000000004,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@1",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 2004et\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sn-2017eaw",
+        "visitSeconds": 39,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 39,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@1",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 2017eaw\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 49.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 49.9,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@1",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nBetween recorded events\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 50.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 50,
+          "elapsed": 0.5,
+          "duration": 310
+        },
+        "recipe": "l-v12-ngc6946@1",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nBetween recorded events\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 0.1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 50,
+          "elapsed": 309.9,
+          "duration": 310
+        },
+        "recipe": "l-v12-ngc6946@1",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nBetween recorded events\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v12-ngc6946",
+          "nextId": "l-v15-n6946bh1",
+          "offset": [
+            -937420218203742200,
+            -1632029941711110100,
+            125080119609425400
+          ],
+          "orientation": [
+            -0.05151284199111175,
+            0.6570095782644784,
+            -0.6493799097196579,
+            -0.3794608992125804
+          ],
+          "up": [
+            -0.5605174301291814,
+            0.15130431992497548,
+            -0.8142034225507893
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 11317475141062527000,
+          "elapsed": 2,
+          "duration": 10
+        },
+        "recipe": "l-v15-n6946bh1@1",
+        "subjectSeconds": null,
+        "card": "\n        \n          \n            Spiral galaxy and historical supernovae\n            NGC 6946 (Fireworks Galaxy)\n            Compressed historical time\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance22.7 million light-yearsMeasurement interval21.5 million light-years to 24 million light-yearsSupernovaBetween recorded events\n        Compressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "chronology-ngc6946-outbound-r2-b360": [
+      {
+        "name": "sn-1980k",
+        "visitSeconds": 8,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 8,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 1980K\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sn-2002hh",
+        "visitSeconds": 18,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 18,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 2002hh\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sn-2004et",
+        "visitSeconds": 28.000000000000004,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 28.000000000000004,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 2004et\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sn-2017eaw",
+        "visitSeconds": 39,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 39,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nSN 2017eaw\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 49.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 49.9,
+          "duration": 50
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": null,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nFour selected events, 1980-2017\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 50.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 50,
+          "elapsed": 0.5,
+          "duration": 310
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": 0.5,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nFour selected events, 1980-2017\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 50,
+          "elapsed": 309.9,
+          "duration": 310
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": 309.9,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nFour selected events, 1980-2017\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v12-ngc6946",
+          "nextId": "l-v15-n6946bh1",
+          "offset": [
+            -1152000497231364100,
+            -1461870480795140000,
+            306191091018950140
+          ],
+          "orientation": [
+            0.0029086241791023886,
+            0.6212822388377719,
+            -0.6500518989405302,
+            -0.4375299398828854
+          ],
+          "up": [
+            -0.5652201834445505,
+            0.15484813717839094,
+            -0.8102766185934844
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 11317475141063592000,
+          "elapsed": 2,
+          "duration": 10,
+          "encounterMotion": {
+            "revision": 2,
+            "seconds": 310
+          }
+        },
+        "recipe": "l-v15-n6946bh1@1",
+        "subjectSeconds": 312,
+        "card": "\n        \n          \n            Spiral galaxy and historical supernovae\n            NGC 6946 (Fireworks Galaxy)\n            Compressed historical time\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance22.7 million light-yearsMeasurement interval21.5 million light-years to 24 million light-yearsSupernovaFour selected events, 1980-2017\n        Compressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "endpoint-ngc6946-outbound-r2-b3600": [
+      {
+        "name": "dwell-final",
+        "visitSeconds": 3599.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 50,
+          "elapsed": 3549.9,
+          "duration": 3550
+        },
+        "recipe": "l-v12-ngc6946@2",
+        "subjectSeconds": 3549.9,
+        "card": "SPIRAL GALAXY AND HISTORICAL SUPERNOVAE\nNGC 6946 (Fireworks Galaxy)\nCompressed historical time\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nSupernova\nFour selected events, 1980-2017\n\nCompressed historical time. Four recorded supernovae brighten in discovery order at their observed positions. Their appearance and durations are illustrative.",
+        "cardOpacity": 0.02
+      }
+    ]
+  },
+  "refsdal": {
+    "chronology-refsdal-outbound-r1-b360": [
+      {
+        "name": "before-quad",
+        "visitSeconds": 4.16,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 4.159999999999997,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@1",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 0.832
+      },
+      {
+        "name": "quad",
+        "visitSeconds": 14.040000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 14.04,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@1",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "before-sx",
+        "visitSeconds": 32.76,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 32.76,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@1",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sx",
+        "visitSeconds": 40.04,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 40.04,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@1",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 51.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 51.9,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@1",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 52.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 52,
+          "elapsed": 0.5,
+          "duration": 308
+        },
+        "recipe": "l-v14-refsdal@1",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 0.1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 52,
+          "elapsed": 307.9,
+          "duration": 308
+        },
+        "recipe": "l-v14-refsdal@1",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v14-refsdal",
+          "nextId": "l-v16-3c279",
+          "offset": [
+            6532433025609761000,
+            -2279902549133754400,
+            811068829112205300
+          ],
+          "orientation": [
+            0.012834745619510778,
+            0.6488684514494811,
+            -0.28092128777621794,
+            0.7070277449241904
+          ],
+          "up": [
+            0.41389441222499784,
+            0.8418369987580677,
+            -0.3464128794530206
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 41797426983900820000,
+          "elapsed": 2,
+          "duration": 10
+        },
+        "recipe": "l-v16-3c279@1",
+        "subjectSeconds": null,
+        "card": "\n        \n          \n            One explosion, five lensed images\n            Supernova Refsdal\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Foreground lens (navigation)6.62 billion lyForeground light travel5.35 billion lyBackground source (comoving)14.17 billion lyBackground light travel9.24 billion lyPlacementCluster centre represents the lens plane.\n        The explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "chronology-refsdal-outbound-r2-b360": [
+      {
+        "name": "before-quad",
+        "visitSeconds": 4.16,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 4.159999999999997,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 0.832
+      },
+      {
+        "name": "quad",
+        "visitSeconds": 14.040000000000001,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 14.04,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "before-sx",
+        "visitSeconds": 32.76,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 32.76,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "sx",
+        "visitSeconds": 40.04,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 40.04,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 51.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 51.9,
+          "duration": 52
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": null,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 52.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 52,
+          "elapsed": 0.5,
+          "duration": 308
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": 0.5,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 52,
+          "elapsed": 307.9,
+          "duration": 308
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": 307.9,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v14-refsdal",
+          "nextId": "l-v16-3c279",
+          "offset": [
+            6532433025609761000,
+            -2279902549133754400,
+            811068829112205300
+          ],
+          "orientation": [
+            0.012834745619510778,
+            0.6488684514494811,
+            -0.28092128777621794,
+            0.7070277449241904
+          ],
+          "up": [
+            0.41389441222499784,
+            0.8418369987580677,
+            -0.3464128794530206
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 41797426983900820000,
+          "elapsed": 2,
+          "duration": 10,
+          "encounterMotion": {
+            "revision": 2,
+            "seconds": 308
+          }
+        },
+        "recipe": "l-v16-3c279@1",
+        "subjectSeconds": 310,
+        "card": "\n        \n          \n            One explosion, five lensed images\n            Supernova Refsdal\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Foreground lens (navigation)6.62 billion lyForeground light travel5.35 billion lyBackground source (comoving)14.17 billion lyBackground light travel9.24 billion lyPlacementCluster centre represents the lens plane.Time shown2014-15 optical and near-infrared reconstruction\n        The explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "endpoint-refsdal-outbound-r2-b3600": [
+      {
+        "name": "dwell-final",
+        "visitSeconds": 3599.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 52,
+          "elapsed": 3547.9,
+          "duration": 3548
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": 3547.9,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 0.02
+      }
+    ]
+  },
+  "at2019qiz": {
+    "chronology-at2019qiz-outbound-r1-b360": [
+      {
+        "name": "rise",
+        "visitSeconds": 6.4799999999999995,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 6.48,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@1",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "peak",
+        "visitSeconds": 12.24,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 12.240000000000002,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@1",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "fading",
+        "visitSeconds": 23.76,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 23.760000000000005,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@1",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 35.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 35.9,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@1",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 36.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 36,
+          "elapsed": 0.5,
+          "duration": 324
+        },
+        "recipe": "l-v16-at2019qiz@1",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 0.1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 36,
+          "elapsed": 323.9,
+          "duration": 324
+        },
+        "recipe": "l-v16-at2019qiz@1",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v16-at2019qiz",
+          "nextId": "l-v17-threec75",
+          "offset": [
+            -156698925136347140,
+            560079427930423300,
+            701430698722197500
+          ],
+          "orientation": [
+            -0.2802150824609146,
+            -0.09951911683204678,
+            0.0012563612717994197,
+            0.9547637794254382
+          ],
+          "up": [
+            0.05337445858668485,
+            0.8429558582355553,
+            -0.5353284862931703
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 5467078523144515000,
+          "elapsed": 2,
+          "duration": 10
+        },
+        "recipe": "l-v17-threec75@1",
+        "subjectSeconds": null,
+        "card": "\n        \n          \n            Stellar tidal disruption | Reconstructed visible light\n            AT 2019qiz\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)211 million light-yearsLight-travel distance209 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sDistance proxy2MASX J04463790-1013349 absorption lines\n        The unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "chronology-at2019qiz-outbound-r2-b360": [
+      {
+        "name": "rise",
+        "visitSeconds": 6.4799999999999995,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 6.48,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@2",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\nTime shown\n2019 optical flare, reconstructed\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "peak",
+        "visitSeconds": 12.24,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 12.240000000000002,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@2",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\nTime shown\n2019 optical flare, reconstructed\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "fading",
+        "visitSeconds": 23.76,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 23.760000000000005,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@2",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\nTime shown\n2019 optical flare, reconstructed\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "demo-final",
+        "visitSeconds": 35.9,
+        "phase": {
+          "kind": "demonstration",
+          "elapsed": 35.9,
+          "duration": 36
+        },
+        "recipe": "l-v16-at2019qiz@2",
+        "subjectSeconds": null,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\nTime shown\n2019 optical flare, reconstructed\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "join-after",
+        "visitSeconds": 36.5,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 36,
+          "elapsed": 0.5,
+          "duration": 324
+        },
+        "recipe": "l-v16-at2019qiz@2",
+        "subjectSeconds": 0.5,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\nTime shown\n2019 optical flare, reconstructed\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "dwell-final",
+        "visitSeconds": 359.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 36,
+          "elapsed": 323.9,
+          "duration": 324
+        },
+        "recipe": "l-v16-at2019qiz@2",
+        "subjectSeconds": 323.9,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\nTime shown\n2019 optical flare, reconstructed\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 0.02
+      },
+      {
+        "name": "departure",
+        "visitSeconds": 362,
+        "phase": {
+          "kind": "departure",
+          "sourceId": "l-v16-at2019qiz",
+          "nextId": "l-v17-threec75",
+          "offset": [
+            -156698925136347140,
+            560079427930423300,
+            701430698722197500
+          ],
+          "orientation": [
+            -0.2802150824609146,
+            -0.09951911683204678,
+            0.0012563612717994197,
+            0.9547637794254382
+          ],
+          "up": [
+            0.05337445858668485,
+            0.8429558582355553,
+            -0.5353284862931703
+          ],
+          "orbitRate": 0,
+          "radialSpeed": 0,
+          "endRadius": 5467078523144515000,
+          "elapsed": 2,
+          "duration": 10,
+          "encounterMotion": {
+            "revision": 2,
+            "seconds": 324
+          }
+        },
+        "recipe": "l-v17-threec75@2",
+        "subjectSeconds": 326,
+        "card": "\n        \n          \n            Stellar tidal disruption | Reconstructed visible light\n            AT 2019qiz\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)211 million light-yearsLight-travel distance209 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sDistance proxy2MASX J04463790-1013349 absorption linesTime shown2019 optical flare, reconstructed\n        The unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.\n      ",
+        "cardOpacity": 0.02
+      }
+    ],
+    "endpoint-at2019qiz-outbound-r2-b3600": [
+      {
+        "name": "dwell-final",
+        "visitSeconds": 3599.9,
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 36,
+          "elapsed": 3563.9,
+          "duration": 3564
+        },
+        "recipe": "l-v16-at2019qiz@2",
+        "subjectSeconds": 3563.9,
+        "card": "STELLAR TIDAL DISRUPTION | RECONSTRUCTED VISIBLE LIGHT\nAT 2019qiz\nIllustrative encounter\nNavigation (comoving)\n211 million light-years\nLight-travel distance\n209 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nDistance proxy\n2MASX J04463790-1013349 absorption lines\nTime shown\n2019 optical flare, reconstructed\n\nThe unresolved flare marks the nucleus of its host galaxy. As a star was torn apart, an outflow reprocessed light into the ultraviolet and visible bands. The compressed sequence shows the flare rising, briefly cooling and then fading.",
+        "cardOpacity": 0.02
+      }
+    ]
+  },
+  "refsdal-cold-page-restore": {
+    "captures": [
+      {
+        "name": "before-reload",
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 52,
+          "elapsed": 154,
+          "duration": 308
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": 154,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      },
+      {
+        "name": "restored",
+        "phase": {
+          "kind": "dwell",
+          "completedDemonstration": 52,
+          "elapsed": 154.23900799999998,
+          "duration": 308
+        },
+        "recipe": "l-v14-refsdal@2",
+        "subjectSeconds": 154.23900799999998,
+        "card": "ONE EXPLOSION, FIVE LENSED IMAGES\nSupernova Refsdal\nIllustrative encounter\nForeground lens (navigation)\n6.62 billion ly\nForeground light travel\n5.35 billion ly\nBackground source (comoving)\n14.17 billion ly\nBackground light travel\n9.24 billion ly\nPlacement\nCluster centre represents the lens plane.\nTime shown\n2014-15 optical and near-infrared reconstruction\n\nThe explosion is at redshift 1.489. Four images appear around one galaxy in MACS J1149. The same explosion appears again elsewhere in the cluster about 376 days after the first image. The replay compresses the delays.",
+        "cardOpacity": 1
+      }
+    ],
+    "heldCruise": {
+      "subject": "layer:refsdal-delay",
+      "episode": 3,
+      "milestones": {
+        "requested": 2612.7999999988824,
+        "program-ready": 2613.89999999851
+      },
+      "notes": {},
+      "samples": []
+    },
+    "arrival": {
+      "subject": "layer:refsdal-delay",
+      "episode": 3,
+      "milestones": {
+        "requested": 2612.7999999988824,
+        "program-ready": 2613.89999999851,
+        "eligible": 2701.699999999255,
+        "attached": 2703.5,
+        "first-visible": 2703.5,
+        "recognizable": 2703.5,
+        "first-submit": 2703.89999999851
+      },
+      "notes": {
+        "material": "prepared"
+      },
+      "samples": [
+        [
+          2704,
+          4.25,
+          165.41,
+          1
+        ],
+        [
+          3735,
+          4.25,
+          165.41,
+          1
+        ]
+      ]
+    },
+    "layer": {
+      "subject": "layer:refsdal-delay",
+      "episode": 1,
+      "milestones": {
+        "requested": 1158.5,
+        "program-ready": 1365.800000000745,
+        "eligible": 1369.4000000003725,
+        "attached": 1371.300000000745,
+        "first-visible": 1371.4000000003725,
+        "recognizable": 1371.4000000003725,
+        "first-submit": 1408.7000000011176
+      },
+      "notes": {
+        "material": "prepared"
+      },
+      "samples": [
+        [
+          1371,
+          4.25,
+          165.41,
+          1
+        ],
+        [
+          2371,
+          4.25,
+          165.41,
+          1
+        ]
+      ]
+    },
+    "firstCompletedFrameMs": 1366.5,
+    "slowLinkCallsAfterFirstFrame": 0,
+    "initialScene": null,
+    "observation": [
+      {
+        "subject": "observation:l-v14-refsdal@2",
+        "milestones": {
+          "eligible": 1366.800000000745,
+          "resource-requested": 1366.800000000745,
+          "resource-ready": 1366.800000000745,
+          "midpoint": 1366.800000000745,
+          "resource-attached": 1429.0999999996275
+        }
+      }
+    ]
+  },
+  "sn1993j-inbound-narrow": [
+    {
+      "name": "join-after-000",
+      "phase": {
+        "kind": "dwell",
+        "completedDemonstration": 40,
+        "elapsed": 0.566599999999994,
+        "duration": 320
+      },
+      "recipe": "l-v13-sn1993j@2",
+      "subjectSeconds": 0.566599999999994,
+      "card": "TYPE IIB RADIO SUPERNOVA REMNANT\nSN 1993J\nIllustrative encounter\nNavigation distance\n12.9 million light-years\nMeasurement interval\n12 million light-years to 13.9 million light-years\nRadio epoch\n2001 (5 GHz)\n\nRadio interferometry resolved a growing shell. This false-color sequence shows four representative observing years at a common image scale. Faint outlines mark earlier radii.",
+      "cardOpacity": 1
+    }
+  ]
+}

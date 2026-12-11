@@ -1,0 +1,702 @@
+{
+  "visits": {
+    "l-v838-echo": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:v838-echo"
+      }
+    ],
+    "l-sn1987a": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1987a-shock"
+      }
+    ],
+    "l-v13-sn1993j": [
+      {
+        "direction": "outbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "inbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:sn1993j-radio"
+      }
+    ],
+    "l-v12-ngc6946": [
+      {
+        "direction": "outbound",
+        "budget": 50,
+        "demo": 50,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 50,
+        "dwell": 10,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 50,
+        "dwell": 310,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 50,
+        "dwell": 550,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 50,
+        "dwell": 1750,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 50,
+        "dwell": 3550,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "inbound",
+        "budget": 50,
+        "demo": 50,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 50,
+        "dwell": 10,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 50,
+        "dwell": 310,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 50,
+        "dwell": 550,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 50,
+        "dwell": 1750,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 50,
+        "dwell": 3550,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:fireworks-history"
+      }
+    ],
+    "l-v14-refsdal": [
+      {
+        "direction": "outbound",
+        "budget": 52,
+        "demo": 52,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 52,
+        "dwell": 8,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 52,
+        "dwell": 308,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 52,
+        "dwell": 548,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 52,
+        "dwell": 1748,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 52,
+        "dwell": 3548,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "inbound",
+        "budget": 52,
+        "demo": 52,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 52,
+        "dwell": 8,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 52,
+        "dwell": 308,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 52,
+        "dwell": 548,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 52,
+        "dwell": 1748,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 52,
+        "dwell": 3548,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:refsdal-delay"
+      }
+    ],
+    "l-v16-at2019qiz": [
+      {
+        "direction": "outbound",
+        "budget": 36,
+        "demo": 36,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 36,
+        "dwell": 24,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 36,
+        "dwell": 324,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 36,
+        "dwell": 564,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 36,
+        "dwell": 1764,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 36,
+        "dwell": 3564,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "inbound",
+        "budget": 36,
+        "demo": 36,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 36,
+        "dwell": 24,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 36,
+        "dwell": 324,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 36,
+        "dwell": 564,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 36,
+        "dwell": 1764,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 36,
+        "dwell": 3564,
+        "endpoint": 1,
+        "departureMotion": "transient-observation-04b3:at2019qiz"
+      }
+    ]
+  },
+  "chronology": {
+    "sn1993j": [
+      {
+        "year": "1993",
+        "start": 0,
+        "radius": 0.13562753036437247
+      },
+      {
+        "year": "1995",
+        "start": 0.24,
+        "radius": 0.4271255060728744
+      },
+      {
+        "year": "1998",
+        "start": 0.47,
+        "radius": 0.7570850202429149
+      },
+      {
+        "year": "2001",
+        "start": 0.7,
+        "radius": 1
+      }
+    ],
+    "ngc6946": [
+      {
+        "name": "SN 1980K",
+        "start": 6,
+        "ra": [
+          20,
+          35,
+          30.07
+        ],
+        "dec": [
+          60,
+          6,
+          23.7
+        ],
+        "placement": [
+          -0.8060634691705871,
+          -0.48344057662619544
+        ]
+      },
+      {
+        "name": "SN 2002hh",
+        "start": 16,
+        "ra": [
+          20,
+          34,
+          44.29
+        ],
+        "dec": [
+          60,
+          7,
+          19
+        ],
+        "placement": [
+          0.17169290334217596,
+          -0.32635643677434356
+        ]
+      },
+      {
+        "name": "SN 2004et",
+        "start": 26,
+        "ra": [
+          20,
+          35,
+          25.33
+        ],
+        "dec": [
+          60,
+          7,
+          17.7
+        ],
+        "placement": [
+          -0.7044988139706867,
+          -0.32938109740627786
+        ]
+      },
+      {
+        "name": "SN 2017eaw",
+        "start": 37,
+        "ra": [
+          20,
+          34,
+          44.238
+        ],
+        "dec": [
+          60,
+          11,
+          36
+        ],
+        "placement": [
+          0.17242818106536426,
+          0.4079296975280788
+        ]
+      }
+    ],
+    "refsdal": {
+      "cueStart": {
+        "s1": 0.13,
+        "s2": 0.16,
+        "s3": 0.154,
+        "s4": 0.191,
+        "sx": 0.681
+      },
+      "lens": 0.544,
+      "source": 1.4888,
+      "endpoint": "SX declining; earlier images faded"
+    }
+  }
+}

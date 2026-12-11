@@ -1,0 +1,2 @@
+{"out":"C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04b-3\\director-golden-current.json","walks":278,"errors":1,"seconds":57.409}
+exit 0

@@ -65,8 +65,10 @@ for (const e of STAGE04B1) {
 }
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, CHANNEL).revision), [3, 3, 2], 'channel carries the 04A-R pilots');
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, 'candidate-04b-1').revision), [3, 3, 2], '04B-1 channel unchanged');
-assert.equal([...registry.values()].reduce((n, m) => n + m.size, 0), 139 + 3 + 1 + 1 + 6 + 5, 'registry: 139 accepted + 11 earlier candidates + 5 new');
-assert.equal(recipes.RECIPE_CHANNELS.at(-1), CHANNEL);
+assert.equal([...registry.values()].reduce((n, m) => n + m.size, 0),
+  139 + 3 + 1 + 1 + 6 + 5 + Object.keys(modules.transient04B3?.TRANSIENT_OBSERVATIONS ?? {}).length,
+  'registry includes the executable revisions from each present batch');
+assert.equal(recipes.RECIPE_CHANNELS[recipes.RECIPE_CHANNELS.indexOf('candidate-04b-1') + 1], CHANNEL);
 
 // ------------------------------------------------ B. Layer equivalence and scientific horizon / accumulation
 const shared = () => ({ basis: { value: null }, center: { value: new Vector3() }, pxPerRad: { value: 1 }, skyRadius: { value: 1 }, opacity: { value: 1 } });

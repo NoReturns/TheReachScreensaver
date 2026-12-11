@@ -17,7 +17,7 @@
 // uses the isolated D-H timing bundle on http://reach-astronomy.example in a disposable Edge profile deleted on exit:
 // nothing touches the installed screensaver, owner WebView2 data or the owner journey. A dwell needs an approved
 // endpoint, so runs use the separate review route with a synthetic approval for the selected revision only.
-import { spawn } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { createReadStream, readFileSync } from 'node:fs';
 import { mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
@@ -26,7 +26,6 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { connect, evaluate, poll } from '../native/cdp.mjs';
 
 const root = resolve(import.meta.dirname, '../..');
-const artifacts = resolve(root, 'artifacts/v17-remediation04-stage04b-2');
 const edge = process.env.STAGE04A_EDGE ?? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const probe = readFileSync(resolve(root, 'DeveloperTools/remediation04-stage02/probe.js'), 'utf8');
 const defaults = JSON.parse(readFileSync(resolve(root, '../Universe/src/reach/ReachTimingDefaults.json'), 'utf8'));
@@ -43,30 +42,54 @@ const SUBJECTS = {
 };
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
+const batch = option('batch', '04b-2');
+if (!['04b-2', '04b-3'].includes(batch)) throw new Error('Unknown --batch');
+const dated = batch === '04b-3';
+const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
 const subjectName = args[1];
-const subject = SUBJECTS[subjectName];
-if (!['capture', 'motion', 'perf', 'preview'].includes(mode) || !subject)
-  throw new Error('usage: review.mjs capture|motion|perf|preview ' + Object.keys(SUBJECTS).join('|') + ' [options]');
+const datedSubjects = {
+  v838: { id: 'l-v838-echo', beats: { 'echo-early': .20, 'echo-mid': .56 } },
+  sn1987a: { id: 'l-sn1987a', beats: { 'early-ring': .13, 'ring-brightening': .56 } },
+  sn1993j: { id: 'l-v13-sn1993j', beats: { 'epoch-1993': .14, 'epoch-1995': .38, 'epoch-1998': .60, 'epoch-2001': .82 } },
+  ngc6946: { id: 'l-v12-ngc6946', beats: { 'sn-1980k': 8 / 50, 'sn-2002hh': 18 / 50, 'sn-2004et': 28 / 50, 'sn-2017eaw': 39 / 50 } },
+  refsdal: { id: 'l-v14-refsdal', beats: { 'before-quad': .08, quad: .27, 'before-sx': .63, sx: .77 } },
+  at2019qiz: { id: 'l-v16-at2019qiz', beats: { rise: .18, peak: .34, fading: .66 } },
+};
+const subjects = dated ? datedSubjects : SUBJECTS;
+const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
+if (!['capture', 'motion', 'perf', 'preview', 'coldrestore'].includes(mode) || !selected)
+  throw new Error('usage: review.mjs capture|motion|perf|preview|coldrestore ' + Object.keys(subjects).join('|') + ' [options]');
+let subject = selected;
+if (dated) {
+  const planner = JSON.parse(execFileSync(process.execPath, [
+    resolve(root, 'DeveloperTools/list-destination-jumps.mjs'), resolve(root, '../Universe'),
+  ], { encoding: 'utf8', maxBuffer: 8 << 20 }));
+  const stop = planner.review.find(row => row.id === selected.id);
+  const variant = stop?.revisions.find(row => row.revision === 2 && row.channel === 'candidate-04b-3');
+  if (!variant) throw new Error('Stage 04B-3 candidate missing from Planner discovery: ' + selected.id);
+  subject = { ...selected, token: stop.token, recipeId: selected.id, demo: variant.demonstrationSeconds,
+    shot: variant.demonstrationSeconds / 2 };
+}
 const direction = option('direction', 'outbound');
 const revision = Number(option('revision', '2'));
-const build = 'stage04b-2';
+const build = 'stage' + batch;
 const observationSeconds = Number(option('observation', '360'));
 const [WIDTH, HEIGHT] = (mode === 'embedded' ? '152x112' : option('size', '1280x720')).split('x').map(Number);
 const settle = Number(option('settle', '3000'));
 const set = option('set', 'tour');
 const at = option('at', 'join-after');
 const tag = option('tag', '');
-const readinessGate = false, worker = null;
+const readinessGate = mode === 'coldrestore', worker = null;
 const panorama = option('panorama', null);
-const channel = revision === 2 ? 'candidate-04b-2' : null;
+const channel = revision === 2 ? 'candidate-' + batch : null;
 if (!['outbound', 'inbound'].includes(direction) || ![1, 2].includes(revision)
   || !Number.isFinite(observationSeconds) || !(observationSeconds > 0)
   || (panorama !== null && !['primary', 'follower'].includes(panorama)))
   throw new Error('bad options: --revision 1|2; --direction outbound|inbound; --observation <seconds>; --panorama primary|follower');
 const recipeKey = subject.recipeId && subject.recipeId + '@' + revision;
 const dwell = subject.recipeId !== null;
-if (set !== 'tour' || !/^[a-z0-9-]*$/.test(tag)) throw new Error('Use --set tour and an optional lowercase slug for --tag');
+if (!/^[a-z0-9-]*$/.test(tag)) throw new Error('Use an optional lowercase slug for --tag');
 
 // Observation points, in seconds from the start of the visit (demonstration start).
 const D = subject.demo, W = observationSeconds - D;
@@ -75,13 +98,19 @@ const POINTS = {
     late: D + 0.9 * W, 'dwell-final': observationSeconds - 0.1, 'departure-0s': observationSeconds + 0.05,
     'departure-2s': observationSeconds + 2, 'departure-6s': observationSeconds + 6 },
 };
+if (dated) {
+  POINTS.chronology = { ...Object.fromEntries(Object.entries(subject.beats).map(([key, value]) => [key, value * D])),
+    'demo-final': D - .1, 'join-after': D + .5, 'dwell-final': observationSeconds - .1, departure: observationSeconds + 2 };
+  POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
+}
+if (!Object.hasOwn(POINTS, set)) throw new Error('Unknown capture set: ' + set);
 const pointAt = name => {
-  const all = { start: 0.2, ...POINTS.tour };
+  const all = { start: 0.2, ...POINTS.tour, ...POINTS.chronology };
   if (!Object.hasOwn(all, name)) throw new Error('--at must be one of: ' + Object.keys(all).join(', '));
   return all[name];
 };
 
-const timedCapture = mode === 'motion' || mode === 'preview';
+const timedCapture = ['motion', 'preview', 'coldrestore'].includes(mode);
 if (timedCapture) pointAt(at);
 const label = [mode === 'capture' ? set : mode, subjectName, direction, 'r' + revision, 'b' + observationSeconds,
   panorama, timedCapture && `at-${at}`, tag && `tag-${tag}`].filter(Boolean).join('-');
@@ -100,11 +129,12 @@ try {
 }
 
 const config = structuredClone(defaults);
-config.revision = 'r04s04b-2-review-' + subjectName + '-' + observationSeconds;
+config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationSeconds;
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env.STAGE04B2_DIST ?? 'artifacts/v17-remediation04-stage04b-2/app-candidate/dist');
+const dist = resolve(root, process.env[dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
+  ?? resolve(artifacts, dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
 let workerRequests = 0;
 const server = createServer(async (request, response) => {
@@ -174,6 +204,7 @@ try {
   }
   const state = () => js(`(() => { const s = __reachTiming.inspect(); return { phase: s.phase, recipe: s.recipe ?? null,
     subjectSeconds: s.encounterSubject?.seconds ?? null, card: document.querySelector('#info')?.innerText ?? null,
+    cardOpacity: Number(document.querySelector('#info')?.style.opacity),
     hud: document.getElementById('reach-countdown')?.textContent ?? null }; })()`);
   let index = 0;
   async function shot(name, extra = {}, wait = settle, withState = true) {
@@ -221,6 +252,8 @@ try {
       slowLinkCallsTotal: slow.length,
     };
   })()`);
+  const encounterReadiness = () => js(`window.__reachReadiness.snapshot().filter(x =>
+    x.subject.startsWith('layer:') || x.subject.startsWith('observation:') || x.subject === 'initial-scene')`);
 
   await cdp.call('Page.navigate', { url }, sessionId);
   await started();
@@ -234,6 +267,12 @@ try {
     await js('__reachTiming.seekNext()');
   }
   const cruise = (await js('__reachTiming.inspect().phase'));
+  if (mode === 'coldrestore' && subjectName === 'refsdal') {
+    // Render the held cruise long enough to exercise the same asynchronous prewarm as a live approach.
+    await poll(async () => (await encounterReadiness()).some(row =>
+      row.subject === 'layer:refsdal-delay' && row.milestones['program-ready'] !== undefined), 'Refsdal cruise preparation', 3000);
+    record.cruiseReadiness = await encounterReadiness();
+  }
   let clock = 0;
   const seekTo = async seconds => { if (seconds > clock) await js(`__reachTiming.seek(${seconds - clock})`); clock = Math.max(clock, seconds); };
   if (mode === 'perf') {
@@ -290,13 +329,23 @@ try {
         await shot(at + '-' + String(k).padStart(3, '0'), { realSeconds: (Date.now() - t0) / 1000 }, 0);
       }
       record.clip = { at, seconds, fps };
+    } else if (mode === 'coldrestore') {
+      await seekTo(pointAt(at));
+      await shot('before-reload');
+      record.initialVisitReadiness = await encounterReadiness();
+      await cdp.call('Page.reload', {}, sessionId);
+      await started();
+      await js('__reachTiming.hold(true)');
+      await shot('restored');
+      record.restoreStartup = await startupMetrics();
     } else {
-      for (const [name, t] of Object.entries(POINTS.tour).sort((a, b) => a[1] - b[1])) {
+      for (const [name, t] of Object.entries(POINTS[set]).sort((a, b) => a[1] - b[1])) {
         await seekTo(t);
         await shot(name, { visitSeconds: t });
       }
     }
   }
+  if (dated) record.encounterReadiness = await encounterReadiness();
   record.links = await js('window.__s2probe.links').catch(() => null);
 } finally {
   await writeFile(resolve(output, 'record.json'), JSON.stringify(record, null, 1));
