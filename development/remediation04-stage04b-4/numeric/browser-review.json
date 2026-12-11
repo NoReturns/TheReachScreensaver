@@ -1,0 +1,2881 @@
+{
+  "encounters": {
+    "double-pulsar": {
+      "runs": [
+        {
+          "run": "baseline-double-pulsar-outbound-r1-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2687.400000002235,
+            "startupReason": "ready",
+            "startupWaitMs": 1432.8,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2688.4,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:red-rectangle",
+              "episode": 1,
+              "milestones": {
+                "requested": 1245.300000000745,
+                "program-ready": 1943.300000000745,
+                "eligible": 2717.400000002235,
+                "attached": 2724.900000002235,
+                "first-visible": 2725,
+                "recognizable": 2725,
+                "first-submit": 2772.199999999255
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2725,
+                  0,
+                  133.74,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:double-pulsar",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2939.900000002235,
+                "attached": 2940.400000002235,
+                "first-visible": 2940.400000002235,
+                "recognizable": 2940.400000002235,
+                "first-submit": 2941.199999999255
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2940,
+                  6.91,
+                  299.92,
+                  1
+                ],
+                [
+                  3972,
+                  4.96,
+                  205.6,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-double-pulsar@1",
+              "episode": 4,
+              "milestones": {
+                "eligible": 4038.60000000149
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  4039,
+                  180,
+                  0,
+                  0.321
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 20.88,
+                  "duration": 36
+                },
+                "recipe": "l-v16-double-pulsar@1",
+                "subjectSeconds": null,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "CRUISE: DOUBLE PULSAR 00:10"
+              },
+              "visitSeconds": 20.88
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 35.9,
+                  "duration": 36
+                },
+                "recipe": "l-v16-double-pulsar@1",
+                "subjectSeconds": null,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 35.9
+            },
+            {
+              "name": "dwell-late",
+              "file": "02-dwell-late.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 36,
+                  "elapsed": 104,
+                  "duration": 324
+                },
+                "recipe": "l-v16-double-pulsar@1",
+                "subjectSeconds": null,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 140
+            }
+          ]
+        },
+        {
+          "run": "chronology-double-pulsar-outbound-r2-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2627.39999999851,
+            "startupReason": "ready",
+            "startupWaitMs": 1406.5,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2627.6,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:red-rectangle",
+              "episode": 1,
+              "milestones": {
+                "requested": 1209.199999999255,
+                "program-ready": 2480.2999999970198,
+                "eligible": 2658.7999999970198,
+                "attached": 2665,
+                "first-visible": 2665.099999997765,
+                "recognizable": 2665.099999997765,
+                "first-submit": 2712.7999999970198
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2665,
+                  0,
+                  133.74,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:double-pulsar",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2868.39999999851,
+                "attached": 2868.7999999970198,
+                "first-visible": 2868.89999999851,
+                "recognizable": 2868.89999999851,
+                "first-submit": 2869.699999999255
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2869,
+                  6.91,
+                  299.92,
+                  1
+                ],
+                [
+                  3873,
+                  4.96,
+                  205.6,
+                  1
+                ],
+                [
+                  4906,
+                  4.96,
+                  205.58,
+                  1
+                ],
+                [
+                  5939,
+                  4.96,
+                  205.58,
+                  1
+                ],
+                [
+                  6940,
+                  4.96,
+                  204.17,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-double-pulsar@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3972.099999997765,
+                "midpoint": 6272.099999997765
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3972,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  4972,
+                  180,
+                  0,
+                  0.042
+                ],
+                [
+                  5972,
+                  180,
+                  0,
+                  0.087
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 20.88,
+                  "duration": 36
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": null,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "CRUISE: DOUBLE PULSAR 00:10"
+              },
+              "visitSeconds": 20.88
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 35.9,
+                  "duration": 36
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": null,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 35.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 36,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 324
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 36.1
+            },
+            {
+              "name": "before-beat",
+              "file": "03-before-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 36,
+                  "elapsed": 13.680000000000007,
+                  "duration": 324
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 13.680000000000007,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 DEPARTS IN 05:11"
+              },
+              "visitSeconds": 49.67999999999999
+            },
+            {
+              "name": "observation-beat",
+              "file": "04-observation-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 36,
+                  "elapsed": 20.879999999999995,
+                  "duration": 324
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 20.879999999999995,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 DEPARTS IN 05:04"
+              },
+              "visitSeconds": 56.879999999999995
+            },
+            {
+              "name": "after-beat",
+              "file": "05-after-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 36,
+                  "elapsed": 28.079999999999984,
+                  "duration": 324
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 28.079999999999984,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 DEPARTS IN 05:04"
+              },
+              "visitSeconds": 64.08
+            },
+            {
+              "name": "dwell-final",
+              "file": "06-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 36,
+                  "elapsed": 323.9,
+                  "duration": 324
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 323.9,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "07-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-double-pulsar",
+                  "nextId": "l-lich",
+                  "offset": [
+                    1190000,
+                    2603460,
+                    1722142
+                  ],
+                  "orientation": [
+                    -0.40634482691458396,
+                    0.21182523280640259,
+                    0.004175939858954902,
+                    0.8888174806519978
+                  ],
+                  "up": [
+                    -0.17957147181129934,
+                    0.6697328863321024,
+                    -0.720563631802768
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 79120433.69999999,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 324
+                  }
+                },
+                "recipe": null,
+                "subjectSeconds": 324.1,
+                "card": "\n        \n          \n            PSR J0737-3039A/B | False-colour radio visualization\n            Double Pulsar\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance735 pc (2,400 light-years)Measurement interval675 to 795 pcRepresentative waypointPSR J0737-3039A, double pulsar systemMotionModeled 2.45 h orbit (36 s playback)\n        Two unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.\n      ",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1
+            }
+          ]
+        },
+        {
+          "run": "endpoint-double-pulsar-inbound-r2-b3600-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2617.89999999851,
+            "startupReason": "ready",
+            "startupWaitMs": 1352.5,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2618.3,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:double-pulsar",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2816.099999997765,
+                "attached": 2816.300000000745,
+                "first-visible": 2816.300000000745,
+                "recognizable": 2816.300000000745,
+                "first-submit": 2820.099999997765
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2816,
+                  4.96,
+                  205.58,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-double-pulsar@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3199.5,
+                "midpoint": 3199.5
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3199,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 36,
+                  "elapsed": 3563.9,
+                  "duration": 3564
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 3563.9,
+                "card": "PSR J0737-3039A/B | FALSE-COLOUR RADIO VISUALIZATION\nDouble Pulsar\nIllustrative encounter\nNavigation distance\n735 pc (2,400 light-years)\nMeasurement interval\n675 to 795 pc\nRepresentative waypoint\nPSR J0737-3039A, double pulsar system\nMotion\nModeled 2.45 h orbit (36 s playback)\n\nTwo unresolved neutron stars orbit every 2.45 hours. At conjunction, B's magnetosphere briefly absorbs radio pulses from A. The near-edge-on observed geometry and a time-compressed radio dip are shown here. The compact glows represent radio signals.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: DOUBLE PULSAR \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 3599.9
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "bundle": "app-candidate",
+        "first": 50.879999999999995,
+        "last": 62.54666666666666,
+        "frames": 36,
+        "visitStepSeconds": 0.3333333333333333,
+        "frameDurationMs": 110
+      }
+    },
+    "vfts352": {
+      "runs": [
+        {
+          "run": "baseline-vfts352-outbound-r1-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 1672.300000000745,
+            "startupReason": "ready",
+            "startupWaitMs": 447.6,
+            "initialScene": null,
+            "firstCompletedFrameMs": 1673.1,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:vfts352-contact",
+              "episode": 3,
+              "milestones": {
+                "requested": 1909.5,
+                "eligible": 1938.5,
+                "program-ready": 2181.400000002235,
+                "attached": 2202.199999999255,
+                "first-visible": 2207.10000000149,
+                "recognizable": 2207.10000000149,
+                "first-submit": 2217.800000000745
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2207,
+                  6.23,
+                  258.2,
+                  1
+                ],
+                [
+                  3234,
+                  3.04,
+                  216.63,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v14-vfts352@1",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3167.400000002235,
+                "resource-requested": 3167.400000002235,
+                "resource-ready": 3167.400000002235,
+                "resource-attached": 3167.400000002235
+              },
+              "notes": {
+                "resources": "layer:vfts352-contact"
+              },
+              "samples": [
+                [
+                  3167,
+                  180,
+                  0,
+                  0.308
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 31.47279305147744,
+                  "duration": 42
+                },
+                "recipe": "l-v14-vfts352@1",
+                "subjectSeconds": null,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: VFTS 352 \u00b7 SEQUENCE ENDS IN 00:11"
+              },
+              "visitSeconds": 31.47279305147744
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 41.9,
+                  "duration": 42
+                },
+                "recipe": "l-v14-vfts352@1",
+                "subjectSeconds": null,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: VFTS 352 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 41.9
+            },
+            {
+              "name": "dwell-late",
+              "file": "02-dwell-late.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 98,
+                  "duration": 318
+                },
+                "recipe": "l-v14-vfts352@1",
+                "subjectSeconds": null,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: VFTS 352 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 140
+            }
+          ]
+        },
+        {
+          "run": "chronology-vfts352-outbound-r2-b360-tag-composition",
+          "bundle": "app-final",
+          "startup": {
+            "initialLoadingMs": 1711.300000000745,
+            "startupReason": "ready",
+            "startupWaitMs": 533.2,
+            "initialScene": null,
+            "firstCompletedFrameMs": 1712,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:vfts352-contact",
+              "episode": 3,
+              "milestones": {
+                "requested": 1922.5999999977648,
+                "eligible": 1968.699999999255,
+                "program-ready": 2195.599999997765,
+                "attached": 2203.099999997765,
+                "first-visible": 2208,
+                "recognizable": 2208,
+                "first-submit": 2217.300000000745
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2208,
+                  6.23,
+                  258.2,
+                  1
+                ],
+                [
+                  3235,
+                  3.04,
+                  216.63,
+                  1
+                ],
+                [
+                  4235,
+                  3.04,
+                  216.63,
+                  1
+                ],
+                [
+                  5235,
+                  3.04,
+                  216.63,
+                  1
+                ],
+                [
+                  6235,
+                  3.04,
+                  216.3,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v14-vfts352@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3168.39999999851,
+                "resource-requested": 3168.39999999851,
+                "resource-ready": 3168.39999999851,
+                "resource-attached": 3168.39999999851,
+                "midpoint": 5601.699999999255
+              },
+              "notes": {
+                "resources": "layer:vfts352-contact"
+              },
+              "samples": [
+                [
+                  3168,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  4168,
+                  180,
+                  0,
+                  0.219
+                ],
+                [
+                  5168,
+                  180,
+                  0,
+                  0.346
+                ],
+                [
+                  6168,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 31.47279305147744,
+                  "duration": 42
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": null,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: VFTS 352 \u00b7 SEQUENCE ENDS IN 00:11"
+              },
+              "visitSeconds": 31.47279305147744
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 41.9,
+                  "duration": 42
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": null,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: VFTS 352 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 41.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 318
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: VFTS 352 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 42.1
+            },
+            {
+              "name": "before-beat",
+              "file": "03-before-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 69.744666177422,
+                  "duration": 318
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": 69.744666177422,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: VFTS 352 \u00b7 DEPARTS IN 04:09"
+              },
+              "visitSeconds": 111.74466617742199
+            },
+            {
+              "name": "observation-beat",
+              "file": "04-observation-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 89.81263445890812,
+                  "duration": 318
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": 89.81263445890812,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: VFTS 352 \u00b7 DEPARTS IN 04:09"
+              },
+              "visitSeconds": 131.81263445890812
+            },
+            {
+              "name": "after-beat",
+              "file": "05-after-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 109.88060274039427,
+                  "duration": 318
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": 109.88060274039427,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: VFTS 352 \u00b7 DEPARTS IN 03:29"
+              },
+              "visitSeconds": 151.88060274039427
+            },
+            {
+              "name": "dwell-final",
+              "file": "06-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 317.9,
+                  "duration": 318
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": 317.9,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: VFTS 352 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "07-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v14-vfts352",
+                  "nextId": "l-sn1987a",
+                  "offset": [
+                    2666912,
+                    43821056,
+                    -4413168
+                  ],
+                  "orientation": [
+                    -0.7265387622888809,
+                    -0.0005253313463863649,
+                    -0.062241131648719084,
+                    0.6843005132613919
+                  ],
+                  "up": [
+                    0.08594662383876686,
+                    -0.06346506315434441,
+                    -0.9942763014421759
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 264740331.519804,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 318
+                  }
+                },
+                "recipe": "l-sn1987a@2",
+                "subjectSeconds": 318.1,
+                "card": "\n        \n          \n            Overcontact binary in 30 Doradus\n            VFTS 352\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceAbout 49.59 kpc (host proxy)Representative waypointVFTS 352 unresolved binaryMember depthUnresolved within Large Magellanic CloudMotionModeled synchronized 1.12 d orbit\n        Two hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "OBSERVING: VFTS 352 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1
+            }
+          ]
+        },
+        {
+          "run": "endpoint-vfts352-inbound-r2-b3600-tag-composition",
+          "bundle": "app-final",
+          "startup": {
+            "initialLoadingMs": 2552.199999999255,
+            "startupReason": "ready",
+            "startupWaitMs": 1360.2,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2555.2,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:sn1987a-shock",
+              "episode": 1,
+              "milestones": {
+                "requested": 1184.199999999255,
+                "program-ready": 1963.0999999977648,
+                "eligible": 2589.5,
+                "attached": 2591.099999997765,
+                "first-visible": 2591.2999999970198,
+                "recognizable": 2591.2999999970198,
+                "first-submit": 2631.7999999970198
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2591,
+                  0,
+                  257.91,
+                  0.912
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v14-vfts352@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2806.7999999970198,
+                "midpoint": 2806.89999999851
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2807,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:vfts352-contact",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2859.39999999851,
+                "attached": 2860.39999999851,
+                "first-visible": 2865.599999997765,
+                "recognizable": 2865.599999997765,
+                "first-submit": 2876
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2866,
+                  3.05,
+                  216.63,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 3557.9,
+                  "duration": 3558
+                },
+                "recipe": "l-v14-vfts352@2",
+                "subjectSeconds": 3557.9,
+                "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: VFTS 352 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "bundle": "app-final",
+        "first": 125.81263445890812,
+        "last": 137.47930112557478,
+        "frames": 36,
+        "visitStepSeconds": 0.3333333333333333,
+        "frameDurationMs": 110
+      }
+    },
+    "smcx1": {
+      "runs": [
+        {
+          "run": "baseline-smcx1-outbound-r1-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2637.199999999255,
+            "startupReason": "ready",
+            "startupWaitMs": 1400.6,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2637.4,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:smcx1-warp",
+              "episode": 2,
+              "milestones": {
+                "eligible": 2850.39999999851,
+                "attached": 2854.199999999255,
+                "first-visible": 2855.199999999255,
+                "recognizable": 2855.199999999255,
+                "first-submit": 2876
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2855,
+                  4.25,
+                  263.78,
+                  1
+                ],
+                [
+                  3871,
+                  3.32,
+                  188.11,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v13-smcx1@1",
+              "episode": 3,
+              "milestones": {
+                "eligible": 4004.099999997765
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  4004,
+                  180,
+                  0,
+                  0.317
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 15.200000000000003,
+                  "duration": 38
+                },
+                "recipe": "l-v13-smcx1@1",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "CRUISE: SMC X-1 00:10"
+              },
+              "visitSeconds": 15.200000000000001
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 37.9,
+                  "duration": 38
+                },
+                "recipe": "l-v13-smcx1@1",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: SMC X-1 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 37.9
+            },
+            {
+              "name": "dwell-late",
+              "file": "02-dwell-late.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 38,
+                  "elapsed": 102,
+                  "duration": 322
+                },
+                "recipe": "l-v13-smcx1@1",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: SMC X-1 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 140
+            }
+          ]
+        },
+        {
+          "run": "chronology-smcx1-outbound-r2-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2676.199999999255,
+            "startupReason": "ready",
+            "startupWaitMs": 1438.8,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2678.8,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:smcx1-warp",
+              "episode": 2,
+              "milestones": {
+                "eligible": 2916.099999997765,
+                "attached": 2920.199999999255,
+                "first-visible": 2921,
+                "recognizable": 2921,
+                "first-submit": 2932.39999999851
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2921,
+                  4.25,
+                  263.78,
+                  1
+                ],
+                [
+                  3935,
+                  3.32,
+                  188.11,
+                  1
+                ],
+                [
+                  4969,
+                  3.32,
+                  188.1,
+                  1
+                ],
+                [
+                  6001,
+                  3.32,
+                  188.1,
+                  1
+                ],
+                [
+                  7001,
+                  3.32,
+                  187.82,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v13-smcx1@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 4001.199999999255,
+                "midpoint": 6303.699999999255
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  4001,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  5001,
+                  180,
+                  0,
+                  0.067
+                ],
+                [
+                  6001,
+                  180,
+                  0,
+                  0.136
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 15.200000000000003,
+                  "duration": 38
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "CRUISE: SMC X-1 00:10"
+              },
+              "visitSeconds": 15.200000000000001
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 37.9,
+                  "duration": 38
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: SMC X-1 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 37.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 38,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 322
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: SMC X-1 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 38.1
+            },
+            {
+              "name": "before-beat",
+              "file": "03-before-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 38,
+                  "elapsed": 21.620658915874287,
+                  "duration": 322
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": 21.620658915874287,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: SMC X-1 \u00b7 DEPARTS IN 05:01"
+              },
+              "visitSeconds": 59.62065891587427
+            },
+            {
+              "name": "observation-beat",
+              "file": "04-observation-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 38,
+                  "elapsed": 32.725823644842876,
+                  "duration": 322
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": 32.725823644842876,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: SMC X-1 \u00b7 DEPARTS IN 05:01"
+              },
+              "visitSeconds": 70.72582364484285
+            },
+            {
+              "name": "after-beat",
+              "file": "05-after-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 38,
+                  "elapsed": 43.830988373811465,
+                  "duration": 322
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": 43.830988373811465,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: SMC X-1 \u00b7 DEPARTS IN 04:39"
+              },
+              "visitSeconds": 81.83098837381142
+            },
+            {
+              "name": "dwell-final",
+              "file": "06-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 38,
+                  "elapsed": 321.90000000000003,
+                  "duration": 322
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": 321.90000000000003,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: SMC X-1 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "07-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v13-smcx1",
+                  "nextId": "l-ngc602",
+                  "offset": [
+                    -26242944,
+                    142035968,
+                    -27815104
+                  ],
+                  "orientation": [
+                    -0.5911390901898681,
+                    -0.4914393183664618,
+                    -0.2795089273039714,
+                    0.5752536240393323
+                  ],
+                  "up": [
+                    0.9025950298512703,
+                    0.14485867121375653,
+                    -0.4053864544628615
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 882562847.4712377,
+                  "elapsed": 0.10000000000007958,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 322
+                  }
+                },
+                "recipe": "l-ngc602@1",
+                "subjectSeconds": 322.1000000000001,
+                "card": "\n        \n          \n            Eclipsing X-ray pulsar binary\n            SMC X-1\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceAbout 62.44 kpc (host proxy)Representative waypointSk 160 donor sightline for SMC X-1Member depthUnresolved within Small Magellanic CloudMotionModeled 3.89 d orbit and donor eclipse\n        A supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.\n      ",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: SMC X-1 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1
+            }
+          ]
+        },
+        {
+          "run": "endpoint-smcx1-inbound-r2-b3600-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2578.800000000745,
+            "startupReason": "ready",
+            "startupWaitMs": 1366.2,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2580.1,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:ngc602-nursery",
+              "episode": 1,
+              "milestones": {
+                "requested": 1204.8999999985099,
+                "program-ready": 1967.8999999985099,
+                "eligible": 2595.39999999851,
+                "attached": 2600.60000000149,
+                "first-visible": 2600.699999999255,
+                "recognizable": 2600.699999999255,
+                "first-submit": 2643.60000000149
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2601,
+                  0,
+                  308.22,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v13-smcx1@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2797.199999999255,
+                "midpoint": 2797.199999999255
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2797,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:smcx1-warp",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2840.89999999851,
+                "attached": 2846.300000000745,
+                "first-visible": 2847.5,
+                "recognizable": 2847.5,
+                "first-submit": 2858.39999999851
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2848,
+                  3.32,
+                  188.1,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 38,
+                  "elapsed": 3561.9,
+                  "duration": 3562
+                },
+                "recipe": "l-v13-smcx1@2",
+                "subjectSeconds": 3561.9,
+                "card": "ECLIPSING X-RAY PULSAR BINARY\nSMC X-1\nIllustrative encounter\nNavigation distance\nAbout 62.44 kpc (host proxy)\nRepresentative waypoint\nSk 160 donor sightline for SMC X-1\nMember depth\nUnresolved within Small Magellanic Cloud\nMotion\nModeled 3.89 d orbit and donor eclipse\n\nA supergiant eclipses the accreting neutron star. The bending disc also obscures the compact source as the viewing geometry changes. The eclipse and warp are compressed into a schematic sequence.",
+                "cardOpacity": 0.02,
+                "hud": "CRUISE: SMC X-1 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "bundle": "app-candidate",
+        "first": 64.72582364484285,
+        "last": 76.39249031150952,
+        "frames": 36,
+        "visitStepSeconds": 0.3333333333333333,
+        "frameDurationMs": 110
+      }
+    },
+    "m33x7": {
+      "runs": [
+        {
+          "run": "baseline-m33x7-outbound-r1-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2512.2000000029802,
+            "startupReason": "ready",
+            "startupWaitMs": 1388.9,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2513.2,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:m33-eclipse",
+              "episode": 2,
+              "milestones": {
+                "eligible": 2635.900000002235,
+                "attached": 2639.2000000029802,
+                "first-visible": 2640.10000000149,
+                "recognizable": 2640.10000000149,
+                "first-submit": 2649.60000000149
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2640,
+                  0,
+                  387.19,
+                  1
+                ],
+                [
+                  3669,
+                  4.42,
+                  341.71,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:m33x7@1",
+              "episode": 3,
+              "milestones": {
+                "eligible": 3869
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3869,
+                  180,
+                  0,
+                  0.345
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 12,
+                  "duration": 24
+                },
+                "recipe": "m33x7@1",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "CRUISE: M33 X-7 00:10"
+              },
+              "visitSeconds": 12
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 23.9,
+                  "duration": 24
+                },
+                "recipe": "m33x7@1",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: M33 X-7 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 23.9
+            },
+            {
+              "name": "dwell-late",
+              "file": "02-dwell-late.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 24,
+                  "elapsed": 116,
+                  "duration": 336
+                },
+                "recipe": "m33x7@1",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: M33 X-7 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 140
+            }
+          ]
+        },
+        {
+          "run": "chronology-m33x7-outbound-r2-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2489.800000000745,
+            "startupReason": "ready",
+            "startupWaitMs": 1351,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2490.4,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:m33-eclipse",
+              "episode": 2,
+              "milestones": {
+                "requested": 2602.800000000745,
+                "eligible": 2652.300000000745,
+                "program-ready": 2859.10000000149,
+                "attached": 2871.900000002235,
+                "first-visible": 2872.699999999255,
+                "recognizable": 2872.699999999255,
+                "first-submit": 2882
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2873,
+                  0,
+                  387.19,
+                  1
+                ],
+                [
+                  3902,
+                  4.42,
+                  341.7,
+                  1
+                ],
+                [
+                  4903,
+                  4.42,
+                  341.7,
+                  1
+                ],
+                [
+                  5935,
+                  4.42,
+                  341.7,
+                  1
+                ],
+                [
+                  6935,
+                  4.42,
+                  341.16,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:m33x7@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 3868.5,
+                "resource-requested": 3868.5,
+                "resource-ready": 3868.5,
+                "resource-attached": 3868.5,
+                "midpoint": 6271
+              },
+              "notes": {
+                "resources": "layer:m33-eclipse"
+              },
+              "samples": [
+                [
+                  3868,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  4868,
+                  180,
+                  0,
+                  0.054
+                ],
+                [
+                  5868,
+                  180,
+                  0,
+                  0.099
+                ],
+                [
+                  6868,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 12,
+                  "duration": 24
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "CRUISE: M33 X-7 00:10"
+              },
+              "visitSeconds": 12
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 23.9,
+                  "duration": 24
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": null,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: M33 X-7 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 23.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 24,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 336
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: M33 X-7 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 24.1
+            },
+            {
+              "name": "before-beat",
+              "file": "03-before-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 24,
+                  "elapsed": 18.159289474462014,
+                  "duration": 336
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": 18.159289474462014,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: M33 X-7 \u00b7 DEPARTS IN 05:18"
+              },
+              "visitSeconds": 42.159289474462014
+            },
+            {
+              "name": "observation-beat",
+              "file": "04-observation-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 24,
+                  "elapsed": 25.699111843077503,
+                  "duration": 336
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": 25.699111843077503,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: M33 X-7 \u00b7 DEPARTS IN 05:11"
+              },
+              "visitSeconds": 49.69911184307752
+            },
+            {
+              "name": "after-beat",
+              "file": "05-after-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 24,
+                  "elapsed": 33.23893421169299,
+                  "duration": 336
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": 33.23893421169299,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: M33 X-7 \u00b7 DEPARTS IN 05:11"
+              },
+              "visitSeconds": 57.23893421169302
+            },
+            {
+              "name": "dwell-final",
+              "file": "06-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 24,
+                  "elapsed": 335.8999999999999,
+                  "duration": 336
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": 335.8999999999999,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: M33 X-7 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "07-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "m33x7",
+                  "nextId": "l-v12-wlm",
+                  "offset": [
+                    -5745938432,
+                    -1949937664,
+                    3884283904
+                  ],
+                  "orientation": [
+                    0.03531856502393154,
+                    -0.5115083868343524,
+                    0.23506004404640593,
+                    0.8257472645160083
+                  ],
+                  "up": [
+                    -0.42433186117805505,
+                    0.886998749315104,
+                    -0.18214195096849337
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 43227377493.539665,
+                  "elapsed": 0.0999999999999659,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 336
+                  }
+                },
+                "recipe": "l-v12-wlm@1",
+                "subjectSeconds": 336.09999999999997,
+                "card": "\n        \n          \n            Eclipsing X-ray binary\n            M33 X-7\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceAbout 859 kpc (host proxy)Representative waypointM33 X-7 compact X-ray sightline for the binaryMember depthUnresolved within Triangulum (M33)MotionModeled 3.45 d orbit and donor eclipse\n        The blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.\n      ",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: M33 X-7 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1
+            }
+          ]
+        },
+        {
+          "run": "endpoint-m33x7-inbound-r2-b3600-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2383.7999999970198,
+            "startupReason": "ready",
+            "startupWaitMs": 1315.8,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2385.6,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:wlm-sparse",
+              "episode": 1,
+              "milestones": {
+                "requested": 1060.5,
+                "program-ready": 1807.3999999985099,
+                "eligible": 2396.7999999970198,
+                "attached": 2398.2999999970198,
+                "first-visible": 2398.39999999851,
+                "recognizable": 2398.39999999851,
+                "first-submit": 2423.199999999255
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2398,
+                  0,
+                  199.82,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:m33x7@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2571,
+                "midpoint": 2571
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2571,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:m33-eclipse",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2629.199999999255,
+                "attached": 2632.7999999970198,
+                "first-visible": 2633.5,
+                "recognizable": 2633.5,
+                "first-submit": 2658.5
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2634,
+                  4.42,
+                  341.7,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 24,
+                  "elapsed": 3575.9,
+                  "duration": 3576
+                },
+                "recipe": "m33x7@2",
+                "subjectSeconds": 3575.9,
+                "card": "ECLIPSING X-RAY BINARY\nM33 X-7\nIllustrative encounter\nNavigation distance\nAbout 859 kpc (host proxy)\nRepresentative waypoint\nM33 X-7 compact X-ray sightline for the binary\nMember depth\nUnresolved within Triangulum (M33)\nMotion\nModeled 3.45 d orbit and donor eclipse\n\nThe blue companion passes in front of the black hole\u2019s accretion emission. The orange disk represents the compact X-ray source in a time-compressed orbit.",
+                "cardOpacity": 0.02,
+                "hud": "CRUISE: M33 X-7 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "bundle": "app-candidate",
+        "first": 43.69911184307752,
+        "last": 55.36577850974418,
+        "frames": 36,
+        "visitStepSeconds": 0.3333333333333333,
+        "frameDurationMs": 110
+      }
+    },
+    "ngc4550": {
+      "runs": [
+        {
+          "run": "baseline-ngc4550-outbound-r1-b360-tag-final",
+          "bundle": "app-candidate",
+          "startup": {
+            "initialLoadingMs": 2410,
+            "startupReason": "ready",
+            "startupWaitMs": 1333.9,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2412.7,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:m60-ucd1",
+              "episode": 1,
+              "milestones": {
+                "requested": 1068.2999999970198,
+                "program-ready": 1837,
+                "eligible": 2419.599999997765,
+                "attached": 2422.5,
+                "first-visible": 2422.599999997765,
+                "first-submit": 2445.5
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2423,
+                  0,
+                  42.76,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:ngc4550-counterrotation",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2580.5,
+                "attached": 2584.099999997765,
+                "first-visible": 2584.099999997765,
+                "recognizable": 2584.099999997765,
+                "first-submit": 2606.39999999851
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2584,
+                  2.9,
+                  219.86,
+                  1
+                ],
+                [
+                  3603,
+                  2.63,
+                  191.02,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v13-ngc4550@1",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3701.699999999255
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3702,
+                  180,
+                  0,
+                  0.313
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 30.4,
+                  "duration": 40
+                },
+                "recipe": "l-v13-ngc4550@1",
+                "subjectSeconds": null,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "hud": "CRUISE: NGC 4550 00:10"
+              },
+              "visitSeconds": 30.4
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 39.9,
+                  "duration": 40
+                },
+                "recipe": "l-v13-ngc4550@1",
+                "subjectSeconds": null,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 0.02,
+                "hud": "OBSERVING: NGC 4550 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 39.9
+            },
+            {
+              "name": "dwell-late",
+              "file": "02-dwell-late.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 40,
+                  "elapsed": 100,
+                  "duration": 320
+                },
+                "recipe": "l-v13-ngc4550@1",
+                "subjectSeconds": null,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "hud": "OBSERVING: NGC 4550 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 140
+            }
+          ]
+        },
+        {
+          "run": "chronology-ngc4550-outbound-r2-b360-tag-recovered",
+          "bundle": "app-final",
+          "startup": {
+            "initialLoadingMs": 2522.0999999998603,
+            "startupReason": "ready",
+            "startupWaitMs": 1367.7,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2526.3,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:m60-ucd1",
+              "episode": 1,
+              "milestones": {
+                "requested": 1146.5,
+                "program-ready": 1529.5,
+                "eligible": 2533.399999999907,
+                "attached": 2536.5,
+                "first-visible": 2536.5,
+                "first-submit": 2560.5
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2537,
+                  0,
+                  42.76,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:ngc4550-counterrotation",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2637.7999999998137,
+                "attached": 2643,
+                "first-visible": 2643,
+                "recognizable": 2643,
+                "first-submit": 2644.0999999998603
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2643,
+                  2.9,
+                  219.86,
+                  1
+                ],
+                [
+                  3671,
+                  2.9,
+                  219.86,
+                  1
+                ],
+                [
+                  4673,
+                  2.63,
+                  191.02,
+                  1
+                ],
+                [
+                  5704,
+                  2.63,
+                  191.02,
+                  1
+                ],
+                [
+                  6704,
+                  2.63,
+                  191.02,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v13-ngc4550@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 4404.199999999953,
+                "midpoint": 6537.5
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  4404,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  5404,
+                  180,
+                  0,
+                  0.103
+                ],
+                [
+                  6404,
+                  180,
+                  0,
+                  0.159
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "demo-beat",
+              "file": "00-demo-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 30.4,
+                  "duration": 40
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": null,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: NGC 4550 \u00b7 SEQUENCE ENDS IN 00:10"
+              },
+              "visitSeconds": 30.4
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 39.9,
+                  "duration": 40
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": null,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: NGC 4550 \u00b7 SEQUENCE ENDS IN 00:10"
+              },
+              "visitSeconds": 39.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 40,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 320
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: NGC 4550 \u00b7 DEPARTS IN 05:20"
+              },
+              "visitSeconds": 40.1
+            },
+            {
+              "name": "before-beat",
+              "file": "03-before-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 40,
+                  "elapsed": 33,
+                  "duration": 320
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": 33,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: NGC 4550 \u00b7 DEPARTS IN 05:20"
+              },
+              "visitSeconds": 73
+            },
+            {
+              "name": "observation-beat",
+              "file": "04-observation-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 40,
+                  "elapsed": 42,
+                  "duration": 320
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": 42,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: NGC 4550 \u00b7 DEPARTS IN 04:38"
+              },
+              "visitSeconds": 82
+            },
+            {
+              "name": "after-beat",
+              "file": "05-after-beat.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 40,
+                  "elapsed": 51,
+                  "duration": 320
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": 51,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: NGC 4550 \u00b7 DEPARTS IN 04:38"
+              },
+              "visitSeconds": 91
+            },
+            {
+              "name": "dwell-final",
+              "file": "06-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 40,
+                  "elapsed": 319.9,
+                  "duration": 320
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": 319.9,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: NGC 4550 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "07-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v13-ngc4550",
+                  "nextId": "galaxy:g25",
+                  "offset": [
+                    834739146151952400,
+                    24305142784835584,
+                    -283698388103520260
+                  ],
+                  "orientation": [
+                    -0.16057899300242426,
+                    0.78662519812726,
+                    -0.12108306747280002,
+                    0.5837585763386727
+                  ],
+                  "up": [
+                    -0.11126440619793337,
+                    0.9191065555554095,
+                    -0.3779727125712812
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 5291799171348571000,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 320
+                  }
+                },
+                "recipe": "galaxy:g25@1",
+                "subjectSeconds": 320.1,
+                "card": "\n        \n          \n            Lenticular galaxy with counterrotating stellar discs\n            NGC 4550\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance49.2 million light-yearsMeasurement interval47.6 million light-years to 50.9 million light-yearsMotionIllustrative accelerated counter-rotation\n        Spectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "CRUISE: VIRGO A (M87) 00:10"
+              },
+              "visitSeconds": 360.1
+            }
+          ]
+        },
+        {
+          "run": "endpoint-ngc4550-inbound-r2-b3600-tag-recovered",
+          "bundle": "app-final",
+          "startup": {
+            "initialLoadingMs": 2530.5,
+            "startupReason": "ready",
+            "startupWaitMs": 1328.9,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2532.4,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "readiness": [
+            {
+              "subject": "layer:virgo-jet",
+              "episode": 1,
+              "milestones": {
+                "requested": 1194,
+                "program-ready": 1922,
+                "eligible": 2544.6999999999534,
+                "attached": 2549.7999999998137,
+                "first-visible": 2549.7999999998137,
+                "recognizable": 2549.7999999998137,
+                "first-submit": 2585
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2550,
+                  0,
+                  500.42,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v13-ngc4550@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2738.1999999999534,
+                "midpoint": 2738.1999999999534
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2738,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:ngc4550-counterrotation",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2760,
+                "attached": 2763.5,
+                "first-visible": 2763.5999999998603,
+                "recognizable": 2763.5999999998603,
+                "first-submit": 2768.399999999907
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2764,
+                  2.63,
+                  191.02,
+                  1
+                ]
+              ]
+            }
+          ],
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 40,
+                  "elapsed": 3559.9,
+                  "duration": 3560
+                },
+                "recipe": "l-v13-ngc4550@2",
+                "subjectSeconds": 3559.9,
+                "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: NGC 4550 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "bundle": "app-final",
+        "first": 76,
+        "last": 87.66666666666667,
+        "frames": 36,
+        "visitStepSeconds": 0.3333333333333333,
+        "frameDurationMs": 110
+      }
+    }
+  },
+  "coldRestore": {
+    "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04b-4\\app-final\\dist",
+    "captures": [
+      {
+        "name": "before-reload",
+        "file": "00-before-reload.jpg",
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 42,
+            "elapsed": 89.81263445890812,
+            "duration": 318
+          },
+          "recipe": "l-v14-vfts352@2",
+          "subjectSeconds": 89.81263445890812,
+          "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "OBSERVING: VFTS 352 \u00b7 DEPARTS IN 03:49"
+        }
+      },
+      {
+        "name": "restored",
+        "file": "01-restored.jpg",
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 42,
+            "elapsed": 90.01263445890811,
+            "duration": 318
+          },
+          "recipe": "l-v14-vfts352@2",
+          "subjectSeconds": 90.01263445890811,
+          "card": "OVERCONTACT BINARY IN 30 DORADUS\nVFTS 352\nIllustrative encounter\nNavigation distance\nAbout 49.59 kpc (host proxy)\nRepresentative waypoint\nVFTS 352 unresolved binary\nMember depth\nUnresolved within Large Magellanic Cloud\nMotion\nModeled synchronized 1.12 d orbit\n\nTwo hot O stars share a photosphere and orbit in 1.12 days. The modeled surface shows the contact waist and then turns through a grazing eclipse. The orbital phase is time-compressed.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "OBSERVING: VFTS 352 \u00b7 DEPARTS IN 03:48"
+        }
+      }
+    ],
+    "restoreStartup": {
+      "initialLoadingMs": 1530.8000000000466,
+      "startupReason": "ready",
+      "startupWaitMs": 209.9,
+      "initialScene": null,
+      "firstCompletedFrameMs": 1530.9,
+      "essentialReadyMs": null,
+      "irregular": [],
+      "lensing": [],
+      "lensingProgram": null,
+      "observation": [
+        {
+          "subject": "observation:l-v14-vfts352@2",
+          "milestones": {
+            "eligible": 1531.3999999999069,
+            "resource-requested": 1531.3999999999069,
+            "resource-ready": 1531.3999999999069,
+            "resource-attached": 1638.3000000000466
+          }
+        }
+      ],
+      "firstCompleteVisibleEncounterMs": null,
+      "inSession": {
+        "frames": 0,
+        "p50IntervalMs": null,
+        "p95IntervalMs": null,
+        "maxIntervalMs": null,
+        "over50ms": 0
+      },
+      "slowLinkCallsAfterFirstFrame": 0,
+      "slowLinkCallsTotal": 0
+    },
+    "encounterReadiness": [
+      {
+        "subject": "layer:vfts352-contact",
+        "episode": 1,
+        "milestones": {
+          "requested": 1315.6000000000931,
+          "program-ready": 1530.6999999999534,
+          "eligible": 1570.6000000000931,
+          "attached": 1571.5,
+          "first-visible": 1577.3000000000466,
+          "recognizable": 1577.3000000000466,
+          "first-submit": 1617.6000000000931
+        },
+        "notes": {
+          "material": "prepared"
+        },
+        "samples": [
+          [
+            1577,
+            3.05,
+            216.63,
+            1
+          ]
+        ]
+      },
+      {
+        "subject": "observation:l-v14-vfts352@2",
+        "episode": 3,
+        "milestones": {
+          "eligible": 1531.3999999999069,
+          "resource-requested": 1531.3999999999069,
+          "resource-ready": 1531.3999999999069,
+          "resource-attached": 1638.3000000000466
+        },
+        "notes": {
+          "resources": "layer:vfts352-contact"
+        },
+        "samples": [
+          [
+            1531,
+            180,
+            0,
+            0.283
+          ]
+        ]
+      }
+    ]
+  }
+}

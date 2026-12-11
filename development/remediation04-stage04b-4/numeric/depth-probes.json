@@ -1,0 +1,110 @@
+{
+  "vfts352": {
+    "frame": {
+      "kind": "dwell",
+      "completedDemonstration": 42,
+      "elapsed": 89.81263445890812,
+      "duration": 318
+    },
+    "probeDraws": 76,
+    "measurements": {
+      "background": {
+        "greenIncreasePixels": 0,
+        "bounds": null,
+        "maxGreenIncrease": 1
+      },
+      "foreground": {
+        "greenIncreasePixels": 56,
+        "bounds": [
+          533,
+          388,
+          542,
+          396
+        ],
+        "maxGreenIncrease": 55
+      },
+      "off-limb": {
+        "greenIncreasePixels": 250,
+        "bounds": [
+          357,
+          299,
+          376,
+          317
+        ],
+        "maxGreenIncrease": 229
+      }
+    }
+  },
+  "smcx1": {
+    "frame": {
+      "kind": "dwell",
+      "completedDemonstration": 38,
+      "elapsed": 32.725823644842876,
+      "duration": 322
+    },
+    "probeDraws": 81,
+    "measurements": {
+      "background": {
+        "greenIncreasePixels": 0,
+        "bounds": null,
+        "maxGreenIncrease": 0
+      },
+      "foreground": {
+        "greenIncreasePixels": 122,
+        "bounds": [
+          621,
+          397,
+          633,
+          409
+        ],
+        "maxGreenIncrease": 100
+      },
+      "off-limb": {
+        "greenIncreasePixels": 269,
+        "bounds": [
+          677,
+          553,
+          696,
+          571
+        ],
+        "maxGreenIncrease": 229
+      }
+    }
+  },
+  "m33x7": {
+    "frame": {
+      "kind": "dwell",
+      "completedDemonstration": 24,
+      "elapsed": 25.699111843077503,
+      "duration": 336
+    },
+    "probeDraws": 87,
+    "measurements": {
+      "background": {
+        "greenIncreasePixels": 0,
+        "bounds": null,
+        "maxGreenIncrease": 0
+      },
+      "foreground": {
+        "greenIncreasePixels": 118,
+        "bounds": [
+          446,
+          354,
+          458,
+          366
+        ],
+        "maxGreenIncrease": 98
+      },
+      "off-limb": {
+        "greenIncreasePixels": 267,
+        "bounds": [
+          712,
+          463,
+          730,
+          482
+        ],
+        "maxGreenIncrease": 226
+      }
+    }
+  }
+}

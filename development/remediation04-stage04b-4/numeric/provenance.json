@@ -1,0 +1,48 @@
+{
+  "universeBase": "ffe18000ef429926c10e1a31a1b828f8d458f642",
+  "initialUniverseFiles": {
+    "src/reach/ReachRecipeRevisions.ts": "8668ec973a247fbb5fb6c7794db62c52b196aaf86579a2c85d214f3a8c81bb90",
+    "src/reach/ReachStage1View.ts": "dba2b66163c5dbff2e981e294b9420e5df3369d62e37fb8791fd26ac516390de",
+    "src/reach/ReachV14ContactSurface.ts": "1d14ff09929240b5f7fc2a62324e6a5503aa4f3f1f19aa3e70148b28e58ee85b",
+    "src/reach/recipes/V17SubjectMotion.ts": "f981329e41822cba278a5f0e2b1bf81d3da4713b9a85bd1a8437fc1c408fc48b",
+    "src/reach/recipes/PeriodicObservation04B4.ts": "956d7cf77bce581d02e5f772d309a2db633cb89f20168a6b85c2aacbe0505dda"
+  },
+  "finalUniverseFiles": {
+    "src/main.ts": "2a3dbbf583dd6fe10fe284a6eb0652e0823a3239ea01426a0144fdd556398638",
+    "src/reach/ReachRecipeRevisions.ts": "8668ec973a247fbb5fb6c7794db62c52b196aaf86579a2c85d214f3a8c81bb90",
+    "src/reach/ReachStage1View.ts": "dba2b66163c5dbff2e981e294b9420e5df3369d62e37fb8791fd26ac516390de",
+    "src/reach/ReachV14ContactSurface.ts": "1d14ff09929240b5f7fc2a62324e6a5503aa4f3f1f19aa3e70148b28e58ee85b",
+    "src/reach/recipes/V17SubjectMotion.ts": "53fae494c816215ccade068f2be28ffe751187c62a3518037d489cee0fbb9c15",
+    "src/reach/recipes/PeriodicObservation04B4.ts": "3be0613bbe0f81b87a475fbf03b506a4ff906d00acf0fecdf9c659f3fcc78f0a"
+  },
+  "bundles": {
+    "app-candidate": {
+      "fileCount": 542,
+      "manifestSha256": "e15393d0e5e2d7b5d6b1012ea0b5fbe1d846b73bf0418e8d22b9a4df66ec27dd",
+      "entry": {
+        "assets/index-CZ7SDNXU.js": "903f2cdcf329c40d045754793710753e250459fed156d05877369ca07bb15eb4"
+      }
+    },
+    "app-final": {
+      "fileCount": 542,
+      "manifestSha256": "184062b6f8b0f6f20d60f801cf95144d252acb539b9c0a04209083b178eeb35e",
+      "entry": {
+        "assets/index-DjB0N13T.js": "da98f838866e6ff65122529b5c20b5515834f826fdff122bf32220483de94516"
+      }
+    },
+    "production-mode": {
+      "fileCount": 540,
+      "manifestSha256": "1a02c96e40a64610709a10a5ed5f2565b4c447fa029eefd471b21e20740aed46",
+      "entry": {
+        "assets/index-Ceehxr6i.js": "adedadf5544e90344aca953daacd588323ce0be0591e7c2db03bc2c5ab788d4b"
+      }
+    },
+    "planner": {
+      "fileCount": 542,
+      "manifestSha256": "ff16dced07c8733400014222001704c2bc087dda9a71e42ceafd5c986a515ae8",
+      "entry": {
+        "assets/index-DQTdTqDP.js": "a9fc45c5891fd286bfad875d78866c84259be1cfadc9cf2c3c351d77f73ff81f"
+      }
+    }
+  }
+}

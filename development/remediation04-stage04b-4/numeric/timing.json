@@ -1,0 +1,641 @@
+{
+  "visits": {
+    "l-v16-double-pulsar": [
+      {
+        "direction": "outbound",
+        "budget": 36,
+        "demo": 36,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.00694444444444442
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 36,
+        "dwell": 24,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0.6666666666666665,
+        "departurePhase": 0.6736111111111112
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 36,
+        "dwell": 324,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.006944444444444642
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 36,
+        "dwell": 564,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0.6666666666666643,
+        "departurePhase": 0.6736111111111107
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 36,
+        "dwell": 1764,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.0069444444444428655
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 36,
+        "dwell": 3564,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.0069444444444428655
+      },
+      {
+        "direction": "inbound",
+        "budget": 36,
+        "demo": 36,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.00694444444444442
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 36,
+        "dwell": 24,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0.6666666666666665,
+        "departurePhase": 0.6736111111111112
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 36,
+        "dwell": 324,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.006944444444444642
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 36,
+        "dwell": 564,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0.6666666666666643,
+        "departurePhase": 0.6736111111111107
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 36,
+        "dwell": 1764,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.0069444444444428655
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 36,
+        "dwell": 3564,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:double-pulsar",
+        "endpointPhase": 0,
+        "departurePhase": 0.0069444444444428655
+      }
+    ],
+    "l-v14-vfts352": [
+      {
+        "direction": "outbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 1,
+        "departurePhase": 1.005952380952381
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 1.4285714285714286,
+        "departurePhase": 1.4345238095238095
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 1.4042970423263808,
+        "departurePhase": 1.4102494232787621
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 2.340495070543969,
+        "departurePhase": 2.3464474514963487
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 2.243397525563775,
+        "departurePhase": 2.2493499065161617
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 2.0977512080934866,
+        "departurePhase": 2.1037035890458804
+      },
+      {
+        "direction": "inbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 1,
+        "departurePhase": 1.005952380952381
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 1.4285714285714286,
+        "departurePhase": 1.4345238095238095
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 1.4042970423263808,
+        "departurePhase": 1.4102494232787621
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 2.340495070543969,
+        "departurePhase": 2.3464474514963487
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 2.243397525563775,
+        "departurePhase": 2.2493499065161617
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:vfts352-contact",
+        "endpointPhase": 2.0977512080934866,
+        "departurePhase": 2.1037035890458804
+      }
+    ],
+    "l-v13-smcx1": [
+      {
+        "direction": "outbound",
+        "budget": 38,
+        "demo": 38,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 1,
+        "departurePhase": 1.006578947368421
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 38,
+        "dwell": 22,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 0.11774148303045107,
+        "departurePhase": 0.12432043039887208
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 38,
+        "dwell": 322,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 0.7064488981827055,
+        "departurePhase": 0.7130278455511267
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 38,
+        "dwell": 562,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 1.1774148303045098,
+        "departurePhase": 1.183993777672931
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 38,
+        "dwell": 1762,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 0.6098327201323315,
+        "departurePhase": 0.6164116675007492
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 38,
+        "dwell": 3562,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 1.219665440264663,
+        "departurePhase": 1.2262443876330735
+      },
+      {
+        "direction": "inbound",
+        "budget": 38,
+        "demo": 38,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 1,
+        "departurePhase": 1.006578947368421
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 38,
+        "dwell": 22,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 0.11774148303045107,
+        "departurePhase": 0.12432043039887208
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 38,
+        "dwell": 322,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 0.7064488981827055,
+        "departurePhase": 0.7130278455511267
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 38,
+        "dwell": 562,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 1.1774148303045098,
+        "departurePhase": 1.183993777672931
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 38,
+        "dwell": 1762,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 0.6098327201323315,
+        "departurePhase": 0.6164116675007492
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 38,
+        "dwell": 3562,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:smcx1-warp",
+        "endpointPhase": 1.219665440264663,
+        "departurePhase": 1.2262443876330735
+      }
+    ],
+    "m33x7": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 1,
+        "departurePhase": 1.0104166666666667
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 0.9292036732051034,
+        "departurePhase": 0.9396203398717704
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 0.862833058845931,
+        "departurePhase": 0.873249725512597
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 1.4380550980765516,
+        "departurePhase": 1.4484717647432195
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 1.1725726406398618,
+        "departurePhase": 1.1829893073065332
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 0.774348954484827,
+        "departurePhase": 0.7847656211514842
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 1,
+        "departurePhase": 1.0104166666666667
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 0.9292036732051034,
+        "departurePhase": 0.9396203398717704
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 0.862833058845931,
+        "departurePhase": 0.873249725512597
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 1.4380550980765516,
+        "departurePhase": 1.4484717647432195
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 1.1725726406398618,
+        "departurePhase": 1.1829893073065332
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:m33-eclipse",
+        "endpointPhase": 0.774348954484827,
+        "departurePhase": 0.7847656211514842
+      }
+    ],
+    "l-v13-ngc4550": [
+      {
+        "direction": "outbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 1,
+        "departurePhase": 1.00625
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 1.5,
+        "departurePhase": 1.50625
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 9,
+        "departurePhase": 9.00625
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 15,
+        "departurePhase": 15.00625
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 45,
+        "departurePhase": 45.00625
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 90,
+        "departurePhase": 90.00625
+      },
+      {
+        "direction": "inbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 1,
+        "departurePhase": 1.00625
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 1.5,
+        "departurePhase": 1.50625
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 9,
+        "departurePhase": 9.00625
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 15,
+        "departurePhase": 15.00625
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 45,
+        "departurePhase": 45.00625
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "periodic-observation-04b4:ngc4550-counterrotation",
+        "endpointPhase": 90,
+        "departurePhase": 90.00625
+      }
+    ]
+  },
+  "cycles": {
+    "l-v16-double-pulsar": {
+      "playbackSeconds": 36,
+      "demonstrationSeconds": 36,
+      "radiansPerDemo": 6.283185307179586
+    },
+    "l-v14-vfts352": {
+      "playbackSeconds": 100.33984140743067,
+      "demonstrationSeconds": 42,
+      "radiansPerDemo": 2.63
+    },
+    "l-v13-smcx1": {
+      "playbackSeconds": 55.52582364484285,
+      "demonstrationSeconds": 38,
+      "radiansPerDemo": 4.3
+    },
+    "m33x7": {
+      "playbackSeconds": 37.69911184307752,
+      "demonstrationSeconds": 24,
+      "radiansPerDemo": 4
+    },
+    "l-v13-ngc4550": {
+      "playbackSeconds": null,
+      "demonstrationSeconds": 40,
+      "radiansPerDemo": null
+    }
+  }
+}

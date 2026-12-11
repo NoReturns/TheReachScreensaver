@@ -43,8 +43,9 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
+const periodic = batch === '04b-4';
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
 const subjectName = args[1];
@@ -56,18 +57,25 @@ const datedSubjects = {
   refsdal: { id: 'l-v14-refsdal', beats: { 'before-quad': .08, quad: .27, 'before-sx': .63, sx: .77 } },
   at2019qiz: { id: 'l-v16-at2019qiz', beats: { rise: .18, peak: .34, fading: .66 } },
 };
-const subjects = dated ? datedSubjects : SUBJECTS;
+const periodicSubjects = {
+  'double-pulsar': { id: 'l-v16-double-pulsar', beat: .58, cycle: 36 },
+  vfts352: { id: 'l-v14-vfts352', beat: (Math.PI / 2 + .4) / 2.63, cycle: 42 * 2 * Math.PI / 2.63 },
+  smcx1: { id: 'l-v13-smcx1', beat: .4, cycle: 38 * 2 * Math.PI / 4.3 },
+  m33x7: { id: 'm33x7', beat: .5, cycle: 24 * 2 * Math.PI / 4 },
+  ngc4550: { id: 'l-v13-ngc4550', beat: .76, cycle: null },
+};
+const subjects = dated ? datedSubjects : periodic ? periodicSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
 if (!['capture', 'motion', 'perf', 'preview', 'coldrestore'].includes(mode) || !selected)
   throw new Error('usage: review.mjs capture|motion|perf|preview|coldrestore ' + Object.keys(subjects).join('|') + ' [options]');
 let subject = selected;
-if (dated) {
+if (dated || periodic) {
   const planner = JSON.parse(execFileSync(process.execPath, [
     resolve(root, 'DeveloperTools/list-destination-jumps.mjs'), resolve(root, '../Universe'),
   ], { encoding: 'utf8', maxBuffer: 8 << 20 }));
   const stop = planner.review.find(row => row.id === selected.id);
-  const variant = stop?.revisions.find(row => row.revision === 2 && row.channel === 'candidate-04b-3');
-  if (!variant) throw new Error('Stage 04B-3 candidate missing from Planner discovery: ' + selected.id);
+  const variant = stop?.revisions.find(row => row.revision === 2 && row.channel === 'candidate-' + batch);
+  if (!variant) throw new Error('Candidate missing from Planner discovery: ' + selected.id);
   subject = { ...selected, token: stop.token, recipeId: selected.id, demo: variant.demonstrationSeconds,
     shot: variant.demonstrationSeconds / 2 };
 }
@@ -79,6 +87,8 @@ const [WIDTH, HEIGHT] = (mode === 'embedded' ? '152x112' : option('size', '1280x
 const settle = Number(option('settle', '3000'));
 const set = option('set', 'tour');
 const at = option('at', 'join-after');
+const dwellOnly = args.includes('--dwell-only');
+if (dwellOnly && (!periodic || mode !== 'perf')) throw new Error('Dwell-only sampling requires Stage 04B-4 perf mode');
 const tag = option('tag', '');
 const readinessGate = mode === 'coldrestore', worker = null;
 const panorama = option('panorama', null);
@@ -103,6 +113,17 @@ if (dated) {
     'demo-final': D - .1, 'join-after': D + .5, 'dwell-final': observationSeconds - .1, departure: observationSeconds + 2 };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
 }
+if (periodic) {
+  const demonstrationBeat = D * subject.beat;
+  const observationBeat = subject.cycle ? demonstrationBeat + subject.cycle : D + 42;
+  const side = subject.cycle ? subject.cycle / 5 : 9;
+  POINTS.baseline = { 'demo-beat': demonstrationBeat, 'demo-final': D - .1, 'dwell-late': 140 };
+  POINTS.chronology = { 'demo-beat': demonstrationBeat, 'demo-final': D - .1, 'join-after': D + .1,
+    'before-beat': observationBeat - side, 'clip-start': observationBeat - 6, 'observation-beat': observationBeat,
+    'after-beat': observationBeat + side,
+    'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
+  POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
+}
 if (!Object.hasOwn(POINTS, set)) throw new Error('Unknown capture set: ' + set);
 const pointAt = name => {
   const all = { start: 0.2, ...POINTS.tour, ...POINTS.chronology };
@@ -112,8 +133,15 @@ const pointAt = name => {
 
 const timedCapture = ['motion', 'preview', 'coldrestore'].includes(mode);
 if (timedCapture) pointAt(at);
+const seekFrames = args.includes('--seek-frames');
+if (seekFrames && (!periodic || mode !== 'motion')) throw new Error('Deterministic clips require Stage 04B-4 motion mode');
+const depthProbe = args.includes('--depth-probe');
+if (depthProbe && (!periodic || mode !== 'capture' || !['vfts352', 'smcx1', 'm33x7'].includes(subjectName)))
+  throw new Error('Depth probe requires a Stage 04B-4 resolved binary capture');
 const label = [mode === 'capture' ? set : mode, subjectName, direction, 'r' + revision, 'b' + observationSeconds,
-  panorama, timedCapture && `at-${at}`, tag && `tag-${tag}`].filter(Boolean).join('-');
+  panorama, depthProbe && 'depth', seekFrames && 'seek', dwellOnly && 'dwell-only',
+  (timedCapture || depthProbe) && `at-${at}`,
+  tag && `tag-${tag}`].filter(Boolean).join('-');
 const reviewRoot = resolve(artifacts, 'review');
 const output = resolve(reviewRoot, label);
 if (args.includes('--print-output')) {
@@ -133,7 +161,7 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
+const dist = resolve(root, process.env[periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
   ?? resolve(artifacts, dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
 let workerRequests = 0;
@@ -192,6 +220,9 @@ try {
   await cdp.call('Runtime.enable', {}, sessionId);
   await cdp.call('Page.enable', {}, sessionId);
   await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: probe }, sessionId);
+  if (depthProbe) await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
+    source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04b-4/depth-probe.js'), 'utf8'),
+  }, sessionId);
   if (panoramaScript) await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: panoramaScript }, sessionId);
   if (!visible) await cdp.call('Emulation.setDeviceMetricsOverride', { width: WIDTH, height: HEIGHT, deviceScaleFactor: 1, mobile: false }, sessionId);
   const js = expression => evaluate(cdp, expression, sessionId);
@@ -205,6 +236,7 @@ try {
   const state = () => js(`(() => { const s = __reachTiming.inspect(); return { phase: s.phase, recipe: s.recipe ?? null,
     subjectSeconds: s.encounterSubject?.seconds ?? null, card: document.querySelector('#info')?.innerText ?? null,
     cardOpacity: Number(document.querySelector('#info')?.style.opacity),
+    cardHidden: document.querySelector('#info')?.hidden ?? null,
     hud: document.getElementById('reach-countdown')?.textContent ?? null }; })()`);
   let index = 0;
   async function shot(name, extra = {}, wait = settle, withState = true) {
@@ -300,15 +332,22 @@ try {
       console.log(label, name, JSON.stringify(s));
     };
     const seconds = Number(option('seconds', '12'));
-    // Arrival: the last seconds of the cruise into the demonstration start (layer preparation and attachment).
-    await js(`__reachTiming.seek(${Math.max(0, cruise.duration - cruise.elapsed - 6)})`);
-    await windowStats('arrival', seconds);
-    await js('__reachTiming.seekNext()');
-    clock = 0;
-    await seekTo(D * 0.25); await windowStats('demonstration', seconds);
-    await seekTo(D + Math.min(20, W * 0.2)); await windowStats('observation-early', seconds);
-    await seekTo(D + Math.max(W * 0.85, Math.min(W - seconds - 2, D + 40))); await windowStats('observation-late', seconds);
-    await seekTo(observationSeconds - 1); await windowStats('departure', Math.min(seconds, 9));
+    if (dwellOnly) {
+      await js('__reachTiming.seekNext()');
+      await seekTo(D + W / 2);
+      await delay(settle);
+      await windowStats('observation-middle', seconds);
+    } else {
+      // Arrival: the last seconds of the cruise into the demonstration start (layer preparation and attachment).
+      await js(`__reachTiming.seek(${Math.max(0, cruise.duration - cruise.elapsed - 6)})`);
+      await windowStats('arrival', seconds);
+      await js('__reachTiming.seekNext()');
+      clock = 0;
+      await seekTo(D * 0.25); await windowStats('demonstration', seconds);
+      await seekTo(D + Math.min(20, W * 0.2)); await windowStats('observation-early', seconds);
+      await seekTo(D + Math.max(W * 0.85, Math.min(W - seconds - 2, D + 40))); await windowStats('observation-late', seconds);
+      await seekTo(observationSeconds - 1); await windowStats('departure', Math.min(seconds, 9));
+    }
     const snap = await js('window.__reachReadiness.snapshot()');
     record.layerReadiness = snap.filter(x => x.subject.startsWith('layer:') || x.subject.startsWith('observation:'));
   } else {
@@ -322,13 +361,16 @@ try {
       const seconds = Number(option('seconds', '12')), fps = Number(option('fps', '4'));
       await seekTo(pointAt(at));
       await delay(settle);
-      await js('__reachTiming.hold(false)');
+      if (!seekFrames) await js('__reachTiming.hold(false)');
       const t0 = Date.now();
       for (let k = 0; k < seconds * fps; k++) {
-        await delay(Math.max(0, t0 + k * 1000 / fps - Date.now()));
-        await shot(at + '-' + String(k).padStart(3, '0'), { realSeconds: (Date.now() - t0) / 1000 }, 0);
+        const visitSeconds = pointAt(at) + k / fps;
+        if (seekFrames) await seekTo(visitSeconds);
+        else await delay(Math.max(0, t0 + k * 1000 / fps - Date.now()));
+        await shot(at + '-' + String(k).padStart(3, '0'),
+          seekFrames ? { visitSeconds } : { realSeconds: (Date.now() - t0) / 1000 }, 0, !seekFrames);
       }
-      record.clip = { at, seconds, fps };
+      record.clip = { at, seconds, fps, ...(seekFrames ? { deterministic: true } : {}) };
     } else if (mode === 'coldrestore') {
       await seekTo(pointAt(at));
       await shot('before-reload');
@@ -338,14 +380,22 @@ try {
       await js('__reachTiming.hold(true)');
       await shot('restored');
       record.restoreStartup = await startupMetrics();
+    } else if (depthProbe) {
+      await seekTo(pointAt(at));
+      for (const [mode, name] of ['control', 'background', 'foreground', 'off-limb'].entries()) {
+        await js(`window.__binaryDepthProbe.mode = ${mode}`);
+        await shot(name, { probeMode: mode });
+      }
+      record.depthProbeDraws = await js('window.__binaryDepthProbe.draws');
+      if (!record.depthProbeDraws) throw new Error('Binary depth probe did not draw');
     } else {
-      for (const [name, t] of Object.entries(POINTS[set]).sort((a, b) => a[1] - b[1])) {
+      for (const [name, t] of Object.entries(POINTS[set]).filter(([name]) => name !== 'clip-start').sort((a, b) => a[1] - b[1])) {
         await seekTo(t);
         await shot(name, { visitSeconds: t });
       }
     }
   }
-  if (dated) record.encounterReadiness = await encounterReadiness();
+  if (dated || periodic) record.encounterReadiness = await encounterReadiness();
   record.links = await js('window.__s2probe.links').catch(() => null);
 } finally {
   await writeFile(resolve(output, 'record.json'), JSON.stringify(record, null, 1));

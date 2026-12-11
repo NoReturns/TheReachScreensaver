@@ -610,7 +610,18 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        and production endpoint approval remain pending for all six.
        [Stage 04B-3 report](REACH-V17-REMEDIATION-04-STAGE-04B-3.md) /
        [review package](remediation04-stage04b-3/README.md).
-     - 04B-4 and 04B-5 not begun.
+     - **Stage 04B-4 - periodic and interacting systems** (Aster accepted technical completion for isolated development at report-review level).
+       Double Pulsar, VFTS 352, SMC X-1, M33 X-7 and NGC 4550 have revision 2 candidates
+       on cumulative `candidate-04b-4`. Their authored motion continues through dwell and
+       departure. The two binaries retain donor eclipses, VFTS 352 retains its common opaque
+       photosphere, and NGC 4550 opens the view onto the opposing stellar streams.
+       The checkpoint records historical executable revision protection, mid-cycle departure
+       persistence, resolved stellar opacity and depth probes, 60 deterministic candidate visits,
+       54 Destination Planner launch plans and protected-state verification. Owner visual
+       acceptance, production endpoint approval and Stage 06 certification remain pending.
+       [Stage 04B-4 report](REACH-V17-REMEDIATION-04-STAGE-04B-4.md) /
+       [review package](remediation04-stage04b-4/README.md).
+     - 04B-5 is unstarted.
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

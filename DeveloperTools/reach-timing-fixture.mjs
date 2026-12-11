@@ -64,6 +64,7 @@ export async function directorFixture() {
       ...[['alphaTour', 'src/reach/recipes/AlphaBinaryTourR3.ts'], ['observationReadiness', 'src/reach/ReachObservationReadiness.ts'],
         ['countdownOverlay', 'src/reach/ReachCountdownOverlay.ts'],
         ['transient04B3', 'src/reach/recipes/TransientObservation04B3.ts'],
+        ['periodic04B4', 'src/reach/recipes/PeriodicObservation04B4.ts'],
         ['radioSupernova', 'src/reach/ReachV13Stage2.ts'],
         ['lensAstronomy', 'src/reach/ReachLensAstronomy.ts'],
         // Stage 04B-1 modules, present only in trees that have them.

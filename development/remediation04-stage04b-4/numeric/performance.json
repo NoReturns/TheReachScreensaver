@@ -1,0 +1,79 @@
+{
+  "environment": "Headless Edge at 1280x720. Sequential four-second outbound midpoint dwell samples.",
+  "runs": [
+    {
+      "revision": 1,
+      "bundle": "app-final",
+      "window": {
+        "name": "observation-middle",
+        "seconds": 4,
+        "frames": 121,
+        "p50": 33.3,
+        "p95": 33.5,
+        "p99": 33.8,
+        "max": 35.4,
+        "over50": 0,
+        "over100": 0,
+        "slowLinkCalls": 0,
+        "gpu": {
+          "samples": 120,
+          "mean": 2.1,
+          "p50": 2.27,
+          "p95": 3.39,
+          "max": 3.81
+        },
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 40,
+            "elapsed": 164.03339999999977,
+            "duration": 320
+          },
+          "recipe": "l-v13-ngc4550@1",
+          "subjectSeconds": null,
+          "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "OBSERVING: NGC 4550 \u00c2\u00b7 DEPARTS IN 02:37"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "bundle": "app-final",
+      "window": {
+        "name": "observation-middle",
+        "seconds": 4,
+        "frames": 120,
+        "p50": 33.3,
+        "p95": 33.5,
+        "p99": 33.5,
+        "max": 33.7,
+        "over50": 0,
+        "over100": 0,
+        "slowLinkCalls": 0,
+        "gpu": {
+          "samples": 120,
+          "mean": 2.4,
+          "p50": 2.49,
+          "p95": 4.02,
+          "max": 5.52
+        },
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 40,
+            "elapsed": 164.00009999999978,
+            "duration": 320
+          },
+          "recipe": "l-v13-ngc4550@2",
+          "subjectSeconds": 164.00009999999978,
+          "card": "LENTICULAR GALAXY WITH COUNTERROTATING STELLAR DISCS\nNGC 4550\nIllustrative encounter\nNavigation distance\n49.2 million light-years\nMeasurement interval\n47.6 million light-years to 50.9 million light-years\nMotion\nIllustrative accelerated counter-rotation\n\nSpectroscopy separates two stellar populations orbiting in opposite directions in one overlapping disc. Spectral colors and accelerated motion illustrate the measured kinematics.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "OBSERVING: NGC 4550 \u00c2\u00b7 DEPARTS IN 02:37"
+        }
+      }
+    }
+  ]
+}
