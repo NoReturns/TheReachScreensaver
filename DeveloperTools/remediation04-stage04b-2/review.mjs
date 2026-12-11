@@ -43,9 +43,10 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
+const specialized = batch === '04b-5';
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
 const subjectName = args[1];
@@ -64,12 +65,18 @@ const periodicSubjects = {
   m33x7: { id: 'm33x7', beat: .5, cycle: 24 * 2 * Math.PI / 4 },
   ngc4550: { id: 'l-v13-ngc4550', beat: .76, cycle: null },
 };
-const subjects = dated ? datedSubjects : periodic ? periodicSubjects : SUBJECTS;
+const specializedSubjects = {
+  at2022tsd: { id: 'l-v14-at2022tsd', beats: { discovery: .05, 'day-27': .29, quiet: .45, 'day-100': .586, 'day-104': .805 }, clip: .23 },
+  gw170817: { id: 'l-v14-gw170817', beats: { blue: .19, red: .48, fading: .79 }, clip: .20 },
+  n6946bh1: { id: 'l-v15-n6946bh1', beats: { optical: .20, crossfade: .47, infrared: .71 }, clip: .22 },
+  orc1: { id: 'l-v15-orc1', beats: { ring: .51 } },
+};
+const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
 if (!['capture', 'motion', 'perf', 'preview', 'coldrestore'].includes(mode) || !selected)
   throw new Error('usage: review.mjs capture|motion|perf|preview|coldrestore ' + Object.keys(subjects).join('|') + ' [options]');
 let subject = selected;
-if (dated || periodic) {
+if (dated || periodic || specialized) {
   const planner = JSON.parse(execFileSync(process.execPath, [
     resolve(root, 'DeveloperTools/list-destination-jumps.mjs'), resolve(root, '../Universe'),
   ], { encoding: 'utf8', maxBuffer: 8 << 20 }));
@@ -124,6 +131,14 @@ if (periodic) {
     'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
 }
+if (specialized) {
+  const beats = Object.fromEntries(Object.entries(subject.beats).map(([key, value]) => [key, value * D]));
+  POINTS.baseline = { ...beats, 'demo-final': D - .1 };
+  POINTS.chronology = { ...beats, 'demo-final': D - .1, 'join-after': D + .1,
+    'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1,
+    'clip-start': (subject.clip ?? .5) * D };
+  POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
+}
 if (!Object.hasOwn(POINTS, set)) throw new Error('Unknown capture set: ' + set);
 const pointAt = name => {
   const all = { start: 0.2, ...POINTS.tour, ...POINTS.chronology };
@@ -134,7 +149,7 @@ const pointAt = name => {
 const timedCapture = ['motion', 'preview', 'coldrestore'].includes(mode);
 if (timedCapture) pointAt(at);
 const seekFrames = args.includes('--seek-frames');
-if (seekFrames && (!periodic || mode !== 'motion')) throw new Error('Deterministic clips require Stage 04B-4 motion mode');
+if (seekFrames && (!(periodic || specialized) || mode !== 'motion')) throw new Error('Deterministic clips require a supported motion batch');
 const depthProbe = args.includes('--depth-probe');
 if (depthProbe && (!periodic || mode !== 'capture' || !['vfts352', 'smcx1', 'm33x7'].includes(subjectName)))
   throw new Error('Depth probe requires a Stage 04B-4 resolved binary capture');
@@ -161,8 +176,8 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
-  ?? resolve(artifacts, dated ? 'app-review-final/dist' : 'app-candidate/dist'));
+const dist = resolve(root, process.env[specialized ? 'STAGE04B5_DIST' : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
+  ?? resolve(artifacts, specialized ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
 let workerRequests = 0;
 const server = createServer(async (request, response) => {
@@ -395,7 +410,7 @@ try {
       }
     }
   }
-  if (dated || periodic) record.encounterReadiness = await encounterReadiness();
+  if (dated || periodic || specialized) record.encounterReadiness = await encounterReadiness();
   record.links = await js('window.__s2probe.links').catch(() => null);
 } finally {
   await writeFile(resolve(output, 'record.json'), JSON.stringify(record, null, 1));

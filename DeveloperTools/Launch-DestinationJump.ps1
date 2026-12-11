@@ -3,6 +3,7 @@ param(
     [switch]$UiSelfTest,
     [switch]$ReviewPlanSelfTest,
     [string]$UniverseRepo,
+    [string]$RecipeHostRoot,
     [ValidateRange(0, 249)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
     [string]$AstronomicalPilotRoot,
@@ -16,7 +17,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 if ($AstronomicalPilotHost) {
-    if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or !$AstronomicalPilotRoot) {
+    if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or $RecipeHostRoot -or !$AstronomicalPilotRoot) {
         throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
     }
     if (($TimingMode -ne 'screensaver' -or $TimingArrival -or $ResetTimingJourney) -and !$TimingProfile) {
@@ -165,7 +166,7 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
     }
     $recipe = $authored[0].revisions | Where-Object key -CEQ $revision
     $reviewRoot = Join-Path $hostRepo 'artifacts\destination-jump'
-    $hostFolder = Join-Path $reviewRoot 'recipe-host'
+    $hostFolder = if ($RecipeHostRoot) { (Resolve-Path -LiteralPath $RecipeHostRoot).Path } else { Join-Path $reviewRoot 'recipe-host' }
     $runRoot = Join-Path $reviewRoot ('review-sessions\' + [Guid]::NewGuid().ToString('N'))
     foreach ($folder in @((Split-Path -Parent $reviewRoot), $reviewRoot, (Split-Path -Parent $runRoot))) {
         $item = Get-Item -LiteralPath $folder -ErrorAction SilentlyContinue

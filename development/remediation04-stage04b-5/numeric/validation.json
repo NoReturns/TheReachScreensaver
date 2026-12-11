@@ -1,0 +1,147 @@
+{
+  "builds": {
+    "typecheck": "passed in both npm build commands",
+    "production": "passed",
+    "isolatedWeb": "passed",
+    "planner": "matched isolated bundle manifest",
+    "advisory": "existing Vite large-chunk advisory"
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "records": 278,
+    "baselineRecords": 278,
+    "behaviourIdentical": 278,
+    "fullHashIdentical": 278,
+    "behaviourDifferences": [],
+    "errorsCurrent": 1,
+    "errorsIdentical": true
+  },
+  "registry": {
+    "authored": 139,
+    "revisions": 170,
+    "approvedEndpoints": []
+  },
+  "planner": {
+    "verifiedPlans": 62,
+    "newPlans": 8,
+    "stageRecipes": [
+      {
+        "id": "l-v15-n6946bh1",
+        "token": "204",
+        "revisions": [
+          {
+            "key": "l-v15-n6946bh1@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 49
+          },
+          {
+            "key": "l-v15-n6946bh1@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04b-5",
+            "demonstrationSeconds": 49
+          }
+        ]
+      },
+      {
+        "id": "l-v14-at2022tsd",
+        "token": "184",
+        "revisions": [
+          {
+            "key": "l-v14-at2022tsd@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 54
+          },
+          {
+            "key": "l-v14-at2022tsd@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04b-5",
+            "demonstrationSeconds": 54
+          }
+        ]
+      },
+      {
+        "id": "l-v15-orc1",
+        "token": "185",
+        "revisions": [
+          {
+            "key": "l-v15-orc1@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 44
+          },
+          {
+            "key": "l-v15-orc1@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04b-5",
+            "demonstrationSeconds": 44
+          }
+        ]
+      },
+      {
+        "id": "l-v14-gw170817",
+        "token": "180",
+        "revisions": [
+          {
+            "key": "l-v14-gw170817@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 49
+          },
+          {
+            "key": "l-v14-gw170817@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04b-5",
+            "demonstrationSeconds": 49
+          }
+        ]
+      }
+    ]
+  },
+  "sourceCheckpoints": {
+    "Universe": "e59bf44e9bdfdfa1edd0b889d11ee1b8d0e38575",
+    "Screensaver": "b145ccb2c9127416cc305330e63e5dd9d9b9ca17"
+  }
+}

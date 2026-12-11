@@ -1,0 +1,751 @@
+{
+  "visits": {
+    "l-v14-at2022tsd": [
+      {
+        "direction": "outbound",
+        "budget": 54,
+        "demo": 54,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 54,
+        "dwell": 6,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 54,
+        "dwell": 306,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 54,
+        "dwell": 546,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 54,
+        "dwell": 1746,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 54,
+        "dwell": 3546,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 54,
+        "demo": 54,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 54,
+        "dwell": 6,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 54,
+        "dwell": 306,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 54,
+        "dwell": 546,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 54,
+        "dwell": 1746,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 54,
+        "dwell": 3546,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:at2022tsd-flares",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "Quiet interval after selected flares"
+        ]
+      }
+    ],
+    "l-v14-gw170817": [
+      {
+        "direction": "outbound",
+        "budget": 49,
+        "demo": 49,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 49,
+        "dwell": 11,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 49,
+        "dwell": 311,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 49,
+        "dwell": 551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 49,
+        "dwell": 1751,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 49,
+        "dwell": 3551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 49,
+        "demo": 49,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 49,
+        "dwell": 11,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 49,
+        "dwell": 311,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 49,
+        "dwell": 551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 49,
+        "dwell": 1751,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 49,
+        "dwell": 3551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:gw170817-kilonova",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Optical epoch",
+          "About a week, reconstructed"
+        ]
+      }
+    ],
+    "l-v15-n6946bh1": [
+      {
+        "direction": "outbound",
+        "budget": 49,
+        "demo": 49,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 49,
+        "dwell": 11,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 49,
+        "dwell": 311,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 49,
+        "dwell": 551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 49,
+        "dwell": 1751,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 49,
+        "dwell": 3551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 49,
+        "demo": 49,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 49,
+        "dwell": 11,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 49,
+        "dwell": 311,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 49,
+        "dwell": 551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 49,
+        "dwell": 1751,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 49,
+        "dwell": 3551,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:n6946bh1-fade",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Time shown",
+          "2009 optical disappearance and later infrared source, reconstructed"
+        ]
+      }
+    ],
+    "l-v15-orc1": [
+      {
+        "direction": "outbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "specialized-observation-04b5:orc1-radio",
+        "observationArcDegrees": 8,
+        "terminalCard": [
+          "View",
+          "Schematic perspective on fixed radio emission"
+        ]
+      }
+    ]
+  },
+  "chronology": {
+    "at2022tsd": [
+      {
+        "progress": 0,
+        "original": 1,
+        "pulse": 0,
+        "label": "Discovery"
+      },
+      {
+        "progress": 0.24,
+        "original": 0,
+        "pulse": 0,
+        "label": "About day 27"
+      },
+      {
+        "progress": 0.29,
+        "original": 0,
+        "pulse": 0.7416198487095663,
+        "label": "About day 27"
+      },
+      {
+        "progress": 0.45,
+        "original": 0,
+        "pulse": 0,
+        "label": "About day 27"
+      },
+      {
+        "progress": 0.586,
+        "original": 0,
+        "pulse": 0.9055385138137416,
+        "label": "About day 100"
+      },
+      {
+        "progress": 0.72,
+        "original": 0,
+        "pulse": 0,
+        "label": "About day 100"
+      },
+      {
+        "progress": 0.805,
+        "original": 0,
+        "pulse": 0.33166247903553997,
+        "label": "About day 104"
+      },
+      {
+        "progress": 0.9,
+        "original": 0,
+        "pulse": 0,
+        "label": "About day 104"
+      },
+      {
+        "progress": 1,
+        "original": 0,
+        "pulse": 0,
+        "label": "About day 104"
+      }
+    ],
+    "gw170817": [
+      {
+        "progress": 0,
+        "blue": 1,
+        "red": 0.28,
+        "label": "First night"
+      },
+      {
+        "progress": 0.2,
+        "blue": 0.82,
+        "red": 0.45,
+        "label": "First night"
+      },
+      {
+        "progress": 0.42,
+        "blue": 0.26,
+        "red": 0.8,
+        "label": "Days 3-4"
+      },
+      {
+        "progress": 0.64,
+        "blue": 0.024,
+        "red": 0.52,
+        "label": "Days 3-4"
+      },
+      {
+        "progress": 0.83,
+        "blue": 0.004,
+        "red": 0.25,
+        "label": "About a week"
+      },
+      {
+        "progress": 1,
+        "blue": 0,
+        "red": 0.09,
+        "label": "About a week"
+      }
+    ],
+    "n6946bh1": {
+      "optical": [
+        1,
+        0.007
+      ],
+      "falseColorInfrared": [
+        0,
+        1
+      ]
+    },
+    "orc1": {
+      "emission": "static",
+      "maxCameraDegrees": 8
+    }
+  },
+  "panorama": {
+    "followerFramesMatched": 8,
+    "phase": "departure",
+    "visitBudget": 3600
+  }
+}

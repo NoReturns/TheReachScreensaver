@@ -1,0 +1,2371 @@
+{
+  "encounters": {
+    "at2022tsd": {
+      "runs": [
+        {
+          "label": "baseline-at2022tsd-outbound-r1-b360-tag-final",
+          "captures": [
+            {
+              "name": "discovery",
+              "file": "00-discovery.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 2.700000000000003,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@1",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nDiscovery\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 0.54,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:52"
+              },
+              "visitSeconds": 2.7
+            },
+            {
+              "name": "day-27",
+              "file": "01-day-27.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 15.659999999999997,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@1",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 27\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:52"
+              },
+              "visitSeconds": 15.659999999999998
+            },
+            {
+              "name": "quiet",
+              "file": "02-quiet.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 24.299999999999997,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@1",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 27\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:52"
+              },
+              "visitSeconds": 24.3
+            },
+            {
+              "name": "day-100",
+              "file": "03-day-100.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 31.643999999999995,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@1",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 100\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:23"
+              },
+              "visitSeconds": 31.644
+            },
+            {
+              "name": "day-104",
+              "file": "04-day-104.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.47,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@1",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 104\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:23"
+              },
+              "visitSeconds": 43.470000000000006
+            },
+            {
+              "name": "demo-final",
+              "file": "05-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 53.89999999999999,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@1",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 104\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 53.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2531.5999999996275,
+            "startupReason": "ready",
+            "startupWaitMs": 1452.2,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2534,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:bullet-cluster",
+              "episode": 1,
+              "milestones": {
+                "requested": 1071.7999999998137,
+                "program-ready": 1623.7999999998137,
+                "eligible": 2541.2999999998137,
+                "attached": 2544.7999999998137,
+                "first-visible": 2545,
+                "recognizable": 2545,
+                "first-submit": 2576.2999999998137
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2545,
+                  0,
+                  178.66,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:at2022tsd-flares",
+              "episode": 3,
+              "milestones": {
+                "eligible": 3203.0999999996275,
+                "attached": 3204.5,
+                "first-visible": 3204.5999999996275,
+                "recognizable": 3204.5999999996275,
+                "first-submit": 3205
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  3205,
+                  5.52,
+                  181.07,
+                  1
+                ],
+                [
+                  4234,
+                  15.62,
+                  2085.83,
+                  1
+                ],
+                [
+                  5235,
+                  13.65,
+                  2085.83,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chronology-at2022tsd-outbound-r2-b360-tag-final",
+          "captures": [
+            {
+              "name": "discovery",
+              "file": "00-discovery.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 2.700000000000003,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nDiscovery, reconstructed\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 0.54,
+                "cardHidden": false,
+                "hud": "CRUISE: AT2022TSD (TASMANIAN DEVIL) 00:10"
+              },
+              "visitSeconds": 2.7
+            },
+            {
+              "name": "day-27",
+              "file": "01-day-27.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 15.659999999999997,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 27, reconstructed\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: AT2022TSD (TASMANIAN DEVIL) 00:10"
+              },
+              "visitSeconds": 15.659999999999998
+            },
+            {
+              "name": "quiet",
+              "file": "02-quiet.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 24.299999999999997,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 27, reconstructed\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:30"
+              },
+              "visitSeconds": 24.3
+            },
+            {
+              "name": "day-100",
+              "file": "03-day-100.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 31.643999999999995,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 100, reconstructed\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:30"
+              },
+              "visitSeconds": 31.644
+            },
+            {
+              "name": "day-104",
+              "file": "04-day-104.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.47,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nAbout day 104, reconstructed\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:11"
+              },
+              "visitSeconds": 43.470000000000006
+            },
+            {
+              "name": "demo-final",
+              "file": "05-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 53.89999999999999,
+                  "duration": 54
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": null,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nQuiet interval after selected flares\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 SEQUENCE ENDS IN 00:11"
+              },
+              "visitSeconds": 53.9
+            },
+            {
+              "name": "join-after",
+              "file": "06-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 54,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 306
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nQuiet interval after selected flares\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 DEPARTS IN 05:06"
+              },
+              "visitSeconds": 54.1
+            },
+            {
+              "name": "dwell-final",
+              "file": "07-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 54,
+                  "elapsed": 305.9,
+                  "duration": 306
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": 305.9,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nQuiet interval after selected flares\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2022TSD (TASMANIAN DEVIL) \u00b7 DEPARTS IN 05:06"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "08-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v14-at2022tsd",
+                  "nextId": "l-v16-dragon-arc",
+                  "offset": [
+                    -345257596925509600,
+                    93384911285649400,
+                    338313806344093700
+                  ],
+                  "orientation": [
+                    -0.08745462757742214,
+                    -0.37250342080534027,
+                    0.11206756921484728,
+                    0.9170789221947526
+                  ],
+                  "up": [
+                    -0.14039531530138238,
+                    0.9595850960911396,
+                    -0.24389669698703126
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 2953924869107349000,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 306
+                  }
+                },
+                "recipe": "l-v16-dragon-arc@1",
+                "subjectSeconds": 306.1,
+                "card": "\n        \n          \n            Recurring optical flares\n            AT2022tsd (Tasmanian Devil)\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)3.37 billion light-yearsLight-travel distance3 billion light-yearsDistance proxyAT2022tsd host narrow emission linesOptical epochQuiet interval after selected flares\n        The host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "CRUISE: DRAGON ARC 00:10"
+              },
+              "visitSeconds": 360.1
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2456.5,
+            "startupReason": "ready",
+            "startupWaitMs": 1378.5,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2461.8,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:bullet-cluster",
+              "episode": 1,
+              "milestones": {
+                "requested": 1070.6000000000931,
+                "program-ready": 1451.5,
+                "eligible": 2469.2999999998137,
+                "attached": 2473.100000000093,
+                "first-visible": 2473.2000000001863,
+                "recognizable": 2473.2000000001863,
+                "first-submit": 2509.7000000001863
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2473,
+                  0,
+                  178.66,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:at2022tsd-flares",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2613.100000000093,
+                "attached": 2614.600000000093,
+                "first-visible": 2614.7000000001863,
+                "recognizable": 2614.7000000001863,
+                "first-submit": 2615
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2615,
+                  5.52,
+                  181.07,
+                  1
+                ],
+                [
+                  3634,
+                  15.62,
+                  2085.83,
+                  1
+                ],
+                [
+                  4636,
+                  13.65,
+                  2085.83,
+                  1
+                ],
+                [
+                  5668,
+                  6.57,
+                  205.65,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v14-at2022tsd@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 5301,
+                "midpoint": 5700.799999999814
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  5301,
+                  180,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-at2022tsd-inbound-r2-b3600-tag-final",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 54,
+                  "elapsed": 3545.9,
+                  "duration": 3546
+                },
+                "recipe": "l-v14-at2022tsd@2",
+                "subjectSeconds": 3545.9,
+                "card": "RECURRING OPTICAL FLARES\nAT2022tsd (Tasmanian Devil)\nIllustrative encounter\nNavigation (comoving)\n3.37 billion light-years\nLight-travel distance\n3 billion light-years\nDistance proxy\nAT2022tsd host narrow emission lines\nOptical epoch\nQuiet interval after selected flares\n\nThe host galaxy is at redshift 0.2564. After the initial blue transient faded, minute-scale optical flares returned at the same position. This sequence compresses the time between selected episodes and softens each pulse.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: AT2022TSD (TASMANIAN DEVIL) 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2353.399999999907,
+            "startupReason": "ready",
+            "startupWaitMs": 1317.5,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2354.6,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:dragon-arc",
+              "episode": 1,
+              "milestones": {
+                "requested": 1028.3999999999069,
+                "program-ready": 2077.1999999997206,
+                "eligible": 2363.5999999996275,
+                "attached": 2367.2999999998137,
+                "first-visible": 2367.399999999907,
+                "recognizable": 2367.399999999907,
+                "first-submit": 2412
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2367,
+                  0,
+                  134.02,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v14-at2022tsd@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2569,
+                "midpoint": 2569
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2569,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:at2022tsd-flares",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2578,
+                "attached": 2579.5,
+                "first-visible": 2579.5999999996275,
+                "recognizable": 2579.5999999996275,
+                "first-submit": 2579.899999999907
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2580,
+                  6.58,
+                  205.65,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "at": "clip-start",
+        "seconds": 36,
+        "fps": 1,
+        "deterministic": true,
+        "first": 12.42,
+        "last": 47.42,
+        "frameDurationMs": 180
+      }
+    },
+    "gw170817": {
+      "runs": [
+        {
+          "label": "baseline-gw170817-outbound-r1-b360-tag-final",
+          "captures": [
+            {
+              "name": "blue",
+              "file": "00-blue.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 9.310000000000002,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@1",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nFirst night\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: AT2017GFO / GW170817 00:10"
+              },
+              "visitSeconds": 9.31
+            },
+            {
+              "name": "red",
+              "file": "01-red.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 23.520000000000003,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@1",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nDays 3-4\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 SEQUENCE ENDS IN 00:26"
+              },
+              "visitSeconds": 23.52
+            },
+            {
+              "name": "fading",
+              "file": "02-fading.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 38.71000000000001,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@1",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nAbout a week\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 SEQUENCE ENDS IN 00:26"
+              },
+              "visitSeconds": 38.71
+            },
+            {
+              "name": "demo-final",
+              "file": "03-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 48.900000000000006,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@1",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nAbout a week\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 SEQUENCE ENDS IN 00:26"
+              },
+              "visitSeconds": 48.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2426,
+            "startupReason": "ready",
+            "startupWaitMs": 1387.5,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2426.6,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:ngc4650a-polar-ring",
+              "episode": 1,
+              "milestones": {
+                "requested": 1029.6000000000931,
+                "program-ready": 2317.100000000093,
+                "eligible": 2435.5,
+                "attached": 2443.3000000002794,
+                "first-visible": 2443.5,
+                "recognizable": 2443.5,
+                "first-submit": 2477.5
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2444,
+                  0,
+                  278.31,
+                  0.965
+                ]
+              ]
+            },
+            {
+              "subject": "layer:gw170817-kilonova",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2583.100000000093,
+                "attached": 2585.600000000093,
+                "first-visible": 2585.7000000001863,
+                "first-submit": 2586.4000000003725,
+                "recognizable": 4038.100000000093
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2586,
+                  18.06,
+                  1692.68,
+                  1
+                ],
+                [
+                  3605,
+                  14.68,
+                  1794.78,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chronology-gw170817-outbound-r2-b360-tag-final",
+          "captures": [
+            {
+              "name": "blue",
+              "file": "00-blue.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 9.310000000000002,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@2",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nFirst night, reconstructed\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: AT2017GFO / GW170817 00:10"
+              },
+              "visitSeconds": 9.31
+            },
+            {
+              "name": "red",
+              "file": "01-red.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 23.520000000000003,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@2",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nDays 3-4, reconstructed\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 SEQUENCE ENDS IN 00:26"
+              },
+              "visitSeconds": 23.52
+            },
+            {
+              "name": "fading",
+              "file": "02-fading.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 38.71000000000001,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@2",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nAbout a week, reconstructed\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 SEQUENCE ENDS IN 00:26"
+              },
+              "visitSeconds": 38.71
+            },
+            {
+              "name": "demo-final",
+              "file": "03-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 48.900000000000006,
+                  "duration": 49
+                },
+                "recipe": "l-v14-gw170817@2",
+                "subjectSeconds": null,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nAbout a week, reconstructed\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 SEQUENCE ENDS IN 00:26"
+              },
+              "visitSeconds": 48.9
+            },
+            {
+              "name": "join-after",
+              "file": "04-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 49,
+                  "elapsed": 0.09899999999998954,
+                  "duration": 311
+                },
+                "recipe": "l-v14-gw170817@2",
+                "subjectSeconds": 0.09899999999998954,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nAbout a week, reconstructed\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 DEPARTS IN 05:11"
+              },
+              "visitSeconds": 49.1
+            },
+            {
+              "name": "dwell-final",
+              "file": "05-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 49,
+                  "elapsed": 310.89899999999994,
+                  "duration": 311
+                },
+                "recipe": "l-v14-gw170817@2",
+                "subjectSeconds": 310.89899999999994,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nAbout a week, reconstructed\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 0.0202,
+                "cardHidden": false,
+                "hud": "OBSERVING: AT2017GFO / GW170817 \u00b7 DEPARTS IN 05:11"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "06-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v14-gw170817",
+                  "nextId": "l-v16-ngc4622",
+                  "offset": [
+                    325615266520891400,
+                    134576353868251140,
+                    -144771171363127300
+                  ],
+                  "orientation": [
+                    -0.22701053306907554,
+                    0.7865604593447973,
+                    -0.003005648618768908,
+                    0.5742645973306869
+                  ],
+                  "up": [
+                    -0.353662943146289,
+                    0.8969143679041494,
+                    -0.2654564734418904
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 2285478593054997500,
+                  "elapsed": 0.09899999999998954,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 311
+                  }
+                },
+                "recipe": "l-v16-ngc4622@1",
+                "subjectSeconds": 311.099,
+                "card": "\n        \n          \n            Kilonova in NGC 4993\n            AT2017gfo / GW170817\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance133 million light-yearsMeasurement interval125 million light-years to 140 million light-yearsDistance proxyNGC 4993 surface brightness fluctuationsOptical epochAbout a week, reconstructed\n        The optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.\n      ",
+                "cardOpacity": 0.0202,
+                "cardHidden": true,
+                "hud": "CRUISE: NGC 4622 00:10"
+              },
+              "visitSeconds": 360.1
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2416.2000000001863,
+            "startupReason": "ready",
+            "startupWaitMs": 1374,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2420,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:ngc4650a-polar-ring",
+              "episode": 1,
+              "milestones": {
+                "requested": 1034.6000000000931,
+                "program-ready": 2232.600000000093,
+                "eligible": 2428.7000000001863,
+                "attached": 2436.399999999907,
+                "first-visible": 2436.399999999907,
+                "recognizable": 2436.399999999907,
+                "first-submit": 2471.399999999907
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2436,
+                  0,
+                  278.31,
+                  0.965
+                ]
+              ]
+            },
+            {
+              "subject": "layer:gw170817-kilonova",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2581.8000000002794,
+                "attached": 2584,
+                "first-visible": 2584.2000000001863,
+                "first-submit": 2584.8000000002794,
+                "recognizable": 4036.899999999907
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2584,
+                  18.06,
+                  1692.68,
+                  1
+                ],
+                [
+                  3603,
+                  14.68,
+                  1794.78,
+                  1
+                ],
+                [
+                  4604,
+                  6.67,
+                  195.97,
+                  1
+                ],
+                [
+                  5637,
+                  6.67,
+                  195.68,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v14-gw170817@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 4470.200000000186,
+                "midpoint": 4903.300000000279
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  4470,
+                  180,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-gw170817-inbound-r2-b3600-tag-final",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 49,
+                  "elapsed": 3550.9,
+                  "duration": 3551
+                },
+                "recipe": "l-v14-gw170817@2",
+                "subjectSeconds": 3550.9,
+                "card": "KILONOVA IN NGC 4993\nAT2017gfo / GW170817\nIllustrative encounter\nNavigation distance\n133 million light-years\nMeasurement interval\n125 million light-years to 140 million light-years\nDistance proxy\nNGC 4993 surface brightness fluctuations\nOptical epoch\nAbout a week, reconstructed\n\nThe optical counterpart to a neutron-star merger appears off-center in its host galaxy. Its blue light fades first. Over the following days, redder emission dominates before the source dims.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: AT2017GFO / GW170817 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2465.600000000093,
+            "startupReason": "ready",
+            "startupWaitMs": 1411.4,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2467.6,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:ngc4622",
+              "episode": 1,
+              "milestones": {
+                "requested": 1047.2000000001863,
+                "program-ready": 1413.8000000002794,
+                "eligible": 2476.7000000001863,
+                "attached": 2485.2000000001863,
+                "first-visible": 2485.2000000001863,
+                "recognizable": 2485.2000000001863,
+                "first-submit": 2518.899999999907
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2485,
+                  0,
+                  128.69,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v14-gw170817@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2686.8000000002794,
+                "midpoint": 2686.899999999907
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2687,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:gw170817-kilonova",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2696.399999999907,
+                "attached": 2698.7000000001863,
+                "first-visible": 2698.8000000002794,
+                "recognizable": 2698.8000000002794,
+                "first-submit": 2699.8000000002794
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2699,
+                  6.67,
+                  195.97,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "at": "clip-start",
+        "seconds": 29,
+        "fps": 1,
+        "deterministic": true,
+        "first": 9.8,
+        "last": 37.8,
+        "frameDurationMs": 180
+      }
+    },
+    "n6946bh1": {
+      "runs": [
+        {
+          "label": "baseline-n6946bh1-outbound-r1-b360-tag-final",
+          "captures": [
+            {
+              "name": "optical",
+              "file": "00-optical.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 9.799999999999997,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@1",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: N6946-BH1 00:10"
+              },
+              "visitSeconds": 9.8
+            },
+            {
+              "name": "crossfade",
+              "file": "01-crossfade.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 23.029999999999994,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@1",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: N6946-BH1 00:10"
+              },
+              "visitSeconds": 23.029999999999998
+            },
+            {
+              "name": "infrared",
+              "file": "02-infrared.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 34.78999999999999,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@1",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: N6946-BH1 \u00b7 SEQUENCE ENDS IN 00:15"
+              },
+              "visitSeconds": 34.79
+            },
+            {
+              "name": "demo-final",
+              "file": "03-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 48.89999999999999,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@1",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: N6946-BH1 \u00b7 SEQUENCE ENDS IN 00:15"
+              },
+              "visitSeconds": 48.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2467.2000000001863,
+            "startupReason": "ready",
+            "startupWaitMs": 1422.1,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2469.5,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:fireworks-history",
+              "episode": 1,
+              "milestones": {
+                "requested": 1037.5,
+                "program-ready": 2213.2000000001863,
+                "eligible": 2477,
+                "attached": 2481.399999999907,
+                "first-visible": 2481.600000000093,
+                "recognizable": 2481.600000000093,
+                "first-submit": 2507.899999999907
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2482,
+                  0,
+                  181.44,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:n6946bh1-fade",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2612.5,
+                "attached": 2616.100000000093,
+                "first-visible": 2616.100000000093,
+                "recognizable": 2616.100000000093,
+                "first-submit": 2616.899999999907
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2616,
+                  7.7,
+                  198.95,
+                  1
+                ],
+                [
+                  3636,
+                  7.7,
+                  198.95,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chronology-n6946bh1-outbound-r2-b360-tag-final",
+          "captures": [
+            {
+              "name": "optical",
+              "file": "00-optical.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 9.799999999999997,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@2",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\nTime shown\n2009 optical disappearance and later infrared source, reconstructed\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: N6946-BH1 00:10"
+              },
+              "visitSeconds": 9.8
+            },
+            {
+              "name": "crossfade",
+              "file": "01-crossfade.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 23.029999999999994,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@2",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\nTime shown\n2009 optical disappearance and later infrared source, reconstructed\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: N6946-BH1 00:10"
+              },
+              "visitSeconds": 23.029999999999998
+            },
+            {
+              "name": "infrared",
+              "file": "02-infrared.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 34.78999999999999,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@2",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\nTime shown\n2009 optical disappearance and later infrared source, reconstructed\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: N6946-BH1 \u00b7 SEQUENCE ENDS IN 00:15"
+              },
+              "visitSeconds": 34.79
+            },
+            {
+              "name": "demo-final",
+              "file": "03-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 48.89999999999999,
+                  "duration": 49
+                },
+                "recipe": "l-v15-n6946bh1@2",
+                "subjectSeconds": null,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\nTime shown\n2009 optical disappearance and later infrared source, reconstructed\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: N6946-BH1 \u00b7 SEQUENCE ENDS IN 00:15"
+              },
+              "visitSeconds": 48.9
+            },
+            {
+              "name": "join-after",
+              "file": "04-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 49,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 311
+                },
+                "recipe": "l-v15-n6946bh1@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\nTime shown\n2009 optical disappearance and later infrared source, reconstructed\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: N6946-BH1 \u00b7 DEPARTS IN 05:11"
+              },
+              "visitSeconds": 49.1
+            },
+            {
+              "name": "dwell-final",
+              "file": "05-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 49,
+                  "elapsed": 310.9,
+                  "duration": 311
+                },
+                "recipe": "l-v15-n6946bh1@2",
+                "subjectSeconds": 310.9,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\nTime shown\n2009 optical disappearance and later infrared source, reconstructed\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: N6946-BH1 \u00b7 DEPARTS IN 05:11"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "06-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v15-n6946bh1",
+                  "nextId": "galaxy:g48",
+                  "offset": [
+                    -552343693411770400,
+                    -1144401733143494700,
+                    -11125988568562688
+                  ],
+                  "orientation": [
+                    -0.07311554757574629,
+                    0.6734287030589696,
+                    -0.6440233537055721,
+                    -0.35550220601402827
+                  ],
+                  "up": [
+                    -0.5563796626885298,
+                    0.15977607316905276,
+                    -0.81542214673706
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 7624634819021029000,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 311
+                  }
+                },
+                "recipe": null,
+                "subjectSeconds": 311.1,
+                "card": "\n        \n          \n            Optical white, infrared amber | Time compressed\n            N6946-BH1\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance22.7 million light-yearsMeasurement interval21.5 million light-years to 24 million light-yearsDistance proxyNGC 6946 host PGC 65001 (TRGB)Time shown2009 optical disappearance and later infrared source, reconstructed\n        The distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "CRUISE: NEEDLE GALAXY (NGC 4565) 00:10"
+              },
+              "visitSeconds": 360.1
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2493.7000000001863,
+            "startupReason": "ready",
+            "startupWaitMs": 1392.5,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2496.2,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:fireworks-history",
+              "episode": 1,
+              "milestones": {
+                "requested": 1092.6000000000931,
+                "program-ready": 2329,
+                "eligible": 2502.9000000003725,
+                "attached": 2507.9000000003725,
+                "first-visible": 2507.9000000003725,
+                "recognizable": 2507.9000000003725,
+                "first-submit": 2534.100000000093
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2508,
+                  0,
+                  181.44,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:n6946bh1-fade",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2615.5,
+                "attached": 2619.9000000003725,
+                "first-visible": 2619.9000000003725,
+                "recognizable": 2619.9000000003725,
+                "first-submit": 2621.3000000002794
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2620,
+                  7.7,
+                  198.95,
+                  1
+                ],
+                [
+                  3635,
+                  7.7,
+                  198.95,
+                  1
+                ],
+                [
+                  4637,
+                  6.05,
+                  133.77,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v15-n6946bh1@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 4368.5,
+                "midpoint": 4801.700000000186
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  4368,
+                  180,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-n6946bh1-inbound-r2-b3600-tag-final",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 49,
+                  "elapsed": 3550.9,
+                  "duration": 3551
+                },
+                "recipe": "l-v15-n6946bh1@2",
+                "subjectSeconds": 3550.9,
+                "card": "OPTICAL WHITE, INFRARED AMBER | TIME COMPRESSED\nN6946-BH1\nIllustrative encounter\nNavigation distance\n22.7 million light-years\nMeasurement interval\n21.5 million light-years to 24 million light-years\nDistance proxy\nNGC 6946 host PGC 65001 (TRGB)\nTime shown\n2009 optical disappearance and later infrared source, reconstructed\n\nThe distance is to the host, NGC 6946 (the Fireworks Galaxy). A star in a spiral arm faded from optical view. Amber represents a persistent infrared source, enlarged for visibility. The observations allow both a failed supernova and a dust-obscured stellar merger.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: N6946-BH1 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2442.899999999907,
+            "startupReason": "ready",
+            "startupWaitMs": 1366.3,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2444.4,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "observation:l-v15-n6946bh1@2",
+              "episode": 2,
+              "milestones": {
+                "eligible": 2640.399999999907,
+                "midpoint": 2640.399999999907
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2640,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:n6946bh1-fade",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2642.2999999998137,
+                "attached": 2645.2999999998137,
+                "first-visible": 2645.2999999998137,
+                "recognizable": 2645.2999999998137,
+                "first-submit": 2646.399999999907
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2645,
+                  6.06,
+                  133.77,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "at": "clip-start",
+        "seconds": 25,
+        "fps": 1,
+        "deterministic": true,
+        "first": 10.78,
+        "last": 34.78,
+        "frameDurationMs": 180
+      }
+    },
+    "orc1": {
+      "runs": [
+        {
+          "label": "baseline-orc1-outbound-r1-b360-tag-final",
+          "captures": [
+            {
+              "name": "ring",
+              "file": "00-ring.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22.44,
+                  "duration": 44
+                },
+                "recipe": "l-v15-orc1@1",
+                "subjectSeconds": null,
+                "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: ORC-1 (ORC J2103-6200) 00:10"
+              },
+              "visitSeconds": 22.44
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.9,
+                  "duration": 44
+                },
+                "recipe": "l-v15-orc1@1",
+                "subjectSeconds": null,
+                "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: ORC-1 (ORC J2103-6200) \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 43.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2432.600000000093,
+            "startupReason": "ready",
+            "startupWaitMs": 1371.8,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2435.7,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:slug",
+              "episode": 1,
+              "milestones": {
+                "requested": 1051.8999999999069,
+                "program-ready": 2366.399999999907,
+                "eligible": 2445.399999999907,
+                "attached": 2445.600000000093,
+                "first-visible": 2446.2999999998137,
+                "recognizable": 2446.2999999998137,
+                "first-submit": 2488.2999999998137
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2446,
+                  0,
+                  360.79,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:orc1-radio",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2581.1999999997206,
+                "attached": 2585.7999999998137,
+                "first-visible": 2585.899999999907,
+                "first-submit": 2586.899999999907,
+                "recognizable": 3036
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2586,
+                  13.64,
+                  219.46,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chronology-orc1-outbound-r2-b360-tag-final",
+          "captures": [
+            {
+              "name": "ring",
+              "file": "00-ring.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22.44,
+                  "duration": 44
+                },
+                "recipe": "l-v15-orc1@2",
+                "subjectSeconds": null,
+                "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\nView\nSchematic perspective on fixed radio emission\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: ORC-1 (ORC J2103-6200) 00:10"
+              },
+              "visitSeconds": 22.44
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.9,
+                  "duration": 44
+                },
+                "recipe": "l-v15-orc1@2",
+                "subjectSeconds": null,
+                "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\nView\nSchematic perspective on fixed radio emission\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: ORC-1 (ORC J2103-6200) \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 43.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 316
+                },
+                "recipe": "l-v15-orc1@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\nView\nSchematic perspective on fixed radio emission\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: ORC-1 (ORC J2103-6200) \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 44.1
+            },
+            {
+              "name": "dwell-final",
+              "file": "03-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 315.9,
+                  "duration": 316
+                },
+                "recipe": "l-v15-orc1@2",
+                "subjectSeconds": 315.9,
+                "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\nView\nSchematic perspective on fixed radio emission\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: ORC-1 (ORC J2103-6200) \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "04-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v15-orc1",
+                  "nextId": "l-v15-infinity",
+                  "offset": [
+                    -17176150464752780000,
+                    28517801525097005000,
+                    -15429317293225542000
+                  ],
+                  "orientation": [
+                    0.185920773851916,
+                    0.8123145744720176,
+                    0.3198646183428989,
+                    -0.45084933612350075
+                  ],
+                  "up": [
+                    0.5904738102526406,
+                    0.7262401835653126,
+                    0.3520168677503248
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 220155770551027170000,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 316
+                  }
+                },
+                "recipe": "l-v15-infinity@1",
+                "subjectSeconds": 316.1,
+                "card": "\n        \n          \n            1.284 GHz radio | False colour\n            ORC-1 (ORC J2103-6200)\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)6.7 billion light-yearsLight-travel distance5.39 billion light-yearsRepresentative waypointORC-1 measured radio-ring fieldDistance proxyCentral host galaxy of ORC J2103-6200ViewSchematic perspective on fixed radio emission\n        The central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "CRUISE: INFINITY GALAXY (COSMIC OWL) 00:10"
+              },
+              "visitSeconds": 360.1
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2695.1999999997206,
+            "startupReason": "ready",
+            "startupWaitMs": 1567.5,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2700.6,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:slug",
+              "episode": 1,
+              "milestones": {
+                "requested": 1119.5,
+                "program-ready": 1613.6999999997206,
+                "eligible": 2710.5,
+                "attached": 2710.600000000093,
+                "first-visible": 2711.5,
+                "recognizable": 2711.5,
+                "first-submit": 2765.1999999997206
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2712,
+                  0,
+                  360.79,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:orc1-radio",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2883,
+                "attached": 2887.6999999997206,
+                "first-visible": 2887.7999999998137,
+                "first-submit": 2888.600000000093,
+                "recognizable": 3334
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2888,
+                  13.64,
+                  219.46,
+                  1
+                ],
+                [
+                  3901,
+                  9.97,
+                  170.18,
+                  1
+                ],
+                [
+                  4934,
+                  9.97,
+                  169.92,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v15-orc1@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3767.2999999998137,
+                "midpoint": 4203.5
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3767,
+                  180,
+                  0,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-orc1-inbound-r2-b3600-tag-final",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 3555.9,
+                  "duration": 3556
+                },
+                "recipe": "l-v15-orc1@2",
+                "subjectSeconds": 3555.9,
+                "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\nView\nSchematic perspective on fixed radio emission\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: ORC-1 (ORC J2103-6200) 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "startup": {
+            "initialLoadingMs": 2504.100000000093,
+            "startupReason": "ready",
+            "startupWaitMs": 1392.2,
+            "initialScene": null,
+            "firstCompletedFrameMs": 2506.3,
+            "essentialReadyMs": null,
+            "irregular": [],
+            "lensing": [],
+            "lensingProgram": null,
+            "observation": [],
+            "firstCompleteVisibleEncounterMs": null,
+            "inSession": {
+              "frames": 0,
+              "p50IntervalMs": null,
+              "p95IntervalMs": null,
+              "maxIntervalMs": null,
+              "over50ms": 0
+            },
+            "slowLinkCallsAfterFirstFrame": 0,
+            "slowLinkCallsTotal": 0
+          },
+          "encounterReadiness": [
+            {
+              "subject": "layer:infinity-rings",
+              "episode": 1,
+              "milestones": {
+                "requested": 1103.7000000001863,
+                "program-ready": 2025.6000000000931,
+                "eligible": 2514.100000000093,
+                "attached": 2522.899999999907,
+                "first-visible": 2523,
+                "recognizable": 2523,
+                "first-submit": 2564
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2523,
+                  0,
+                  147.03,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:orc1-radio",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2637.5,
+                "attached": 2641.8000000002794,
+                "first-visible": 2641.8000000002794,
+                "first-submit": 2642.399999999907,
+                "recognizable": 2749.399999999907
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2642,
+                  13.07,
+                  166.52,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v15-orc1@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2740.7000000001863,
+                "midpoint": 2740.7000000001863
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2741,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "coldRestore": {
+    "label": "coldrestore-orc1-inbound-r2-b360-at-middle-tag-final",
+    "url": "http://reach-astronomy.example:64758/index.html?reach=1&reachReadiness=1&reachAstronomicalPilot=1&reachTimingProfile=screensaver-power&reachAstronomicalToken=185&reachAstronomicalDirection=inbound&reachEndpointReview=l-v15-orc1@2&reachRecipeChannel=candidate-04b-5&reachInitialReadiness=1",
+    "subject": "l-v15-orc1",
+    "direction": "inbound",
+    "revision": 2,
+    "build": "stage04b-5",
+    "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04b-5\\app\\dist",
+    "observationSeconds": 360,
+    "readinessGate": true,
+    "worker": null,
+    "panorama": null,
+    "captures": [
+      {
+        "name": "before-reload",
+        "file": "00-before-reload.jpg",
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 44,
+            "elapsed": 158,
+            "duration": 316
+          },
+          "recipe": "l-v15-orc1@2",
+          "subjectSeconds": 158,
+          "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\nView\nSchematic perspective on fixed radio emission\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "CRUISE: ORC-1 (ORC J2103-6200) 00:10"
+        }
+      },
+      {
+        "name": "restored",
+        "file": "01-restored.jpg",
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 44,
+            "elapsed": 158.255472,
+            "duration": 316
+          },
+          "recipe": "l-v15-orc1@2",
+          "subjectSeconds": 158.255472,
+          "card": "1.284 GHZ RADIO | FALSE COLOUR\nORC-1 (ORC J2103-6200)\nIllustrative encounter\nNavigation (comoving)\n6.7 billion light-years\nLight-travel distance\n5.39 billion light-years\nRepresentative waypoint\nORC-1 measured radio-ring field\nDistance proxy\nCentral host galaxy of ORC J2103-6200\nView\nSchematic perspective on fixed radio emission\n\nThe central host has a photometric redshift of about 0.55. The rim and faint interior arcs map radio emission across a ring about 520 kpc wide. The small central elliptical is the optical host. The shell and camera perspective are a schematic reconstruction.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "OBSERVING: ORC-1 (ORC J2103-6200) \u00b7 DEPARTS IN 02:38"
+        }
+      }
+    ],
+    "errors": [],
+    "startup": {
+      "initialLoadingMs": 2471.5,
+      "startupReason": "ready",
+      "startupWaitMs": 1398.6,
+      "initialScene": null,
+      "firstCompletedFrameMs": 2473.3,
+      "essentialReadyMs": null,
+      "irregular": [],
+      "lensing": [],
+      "lensingProgram": null,
+      "observation": [],
+      "firstCompleteVisibleEncounterMs": null,
+      "inSession": {
+        "frames": 0,
+        "p50IntervalMs": null,
+        "p95IntervalMs": null,
+        "maxIntervalMs": null,
+        "over50ms": 0
+      },
+      "slowLinkCallsAfterFirstFrame": 0,
+      "slowLinkCallsTotal": 0
+    },
+    "initialVisitReadiness": [
+      {
+        "subject": "layer:infinity-rings",
+        "episode": 1,
+        "milestones": {
+          "requested": 1064.3999999999069,
+          "program-ready": 2150.2999999998137,
+          "eligible": 2480.2000000001863,
+          "attached": 2489.600000000093,
+          "first-visible": 2489.600000000093,
+          "recognizable": 2489.600000000093,
+          "first-submit": 2530.899999999907
+        },
+        "notes": {
+          "material": "prepared"
+        },
+        "samples": [
+          [
+            2490,
+            0,
+            147.03,
+            1
+          ]
+        ]
+      },
+      {
+        "subject": "layer:orc1-radio",
+        "episode": 3,
+        "milestones": {
+          "requested": 2602,
+          "program-ready": 2603.399999999907,
+          "eligible": 2644.7000000001863,
+          "attached": 2649.2000000001863,
+          "first-visible": 2649.2000000001863,
+          "recognizable": 2649.2000000001863,
+          "first-submit": 2649.7999999998137
+        },
+        "notes": {
+          "material": "prepared"
+        },
+        "samples": [
+          [
+            2649,
+            10.17,
+            170.18,
+            1
+          ]
+        ]
+      },
+      {
+        "subject": "observation:l-v15-orc1@2",
+        "episode": 4,
+        "milestones": {
+          "eligible": 2634.600000000093,
+          "resource-requested": 2634.600000000093,
+          "resource-ready": 2634.600000000093,
+          "midpoint": 2634.600000000093,
+          "resource-attached": 2667.7999999998137
+        },
+        "notes": {
+          "resources": "layer:orc1-radio"
+        },
+        "samples": [
+          [
+            2634,
+            180,
+            0,
+            0.5
+          ]
+        ]
+      }
+    ],
+    "restoreStartup": {
+      "initialLoadingMs": 1099.2000000001863,
+      "startupReason": "ready",
+      "startupWaitMs": 149.4,
+      "initialScene": null,
+      "firstCompletedFrameMs": 1107,
+      "essentialReadyMs": null,
+      "irregular": [],
+      "lensing": [],
+      "lensingProgram": null,
+      "observation": [
+        {
+          "subject": "observation:l-v15-orc1@2",
+          "milestones": {
+            "eligible": 1107.2999999998137,
+            "resource-requested": 1107.2999999998137,
+            "resource-ready": 1107.2999999998137,
+            "midpoint": 1107.2999999998137,
+            "resource-attached": 1169.1000000000931
+          }
+        }
+      ],
+      "firstCompleteVisibleEncounterMs": null,
+      "inSession": {
+        "frames": 0,
+        "p50IntervalMs": null,
+        "p95IntervalMs": null,
+        "maxIntervalMs": null,
+        "over50ms": 0
+      },
+      "slowLinkCallsAfterFirstFrame": 0,
+      "slowLinkCallsTotal": 0
+    },
+    "encounterReadiness": [
+      {
+        "subject": "layer:orc1-radio",
+        "episode": 1,
+        "milestones": {
+          "requested": 945.1000000000931,
+          "program-ready": 1099.1000000000931,
+          "eligible": 1109.3999999999069,
+          "attached": 1113.2000000001863,
+          "first-visible": 1113.5,
+          "recognizable": 1113.5,
+          "first-submit": 1150.6000000000931
+        },
+        "notes": {
+          "material": "prepared"
+        },
+        "samples": [
+          [
+            1114,
+            10.17,
+            170.18,
+            1
+          ]
+        ]
+      },
+      {
+        "subject": "observation:l-v15-orc1@2",
+        "episode": 3,
+        "milestones": {
+          "eligible": 1107.2999999998137,
+          "resource-requested": 1107.2999999998137,
+          "resource-ready": 1107.2999999998137,
+          "midpoint": 1107.2999999998137,
+          "resource-attached": 1169.1000000000931
+        },
+        "notes": {
+          "resources": "layer:orc1-radio"
+        },
+        "samples": [
+          [
+            1107,
+            180,
+            0,
+            0.5
+          ]
+        ]
+      }
+    ],
+    "links": 25
+  }
+}

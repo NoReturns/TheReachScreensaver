@@ -1,0 +1,45 @@
+{
+  "universeBase": "e59bf44e9bdfdfa1edd0b889d11ee1b8d0e38575",
+  "universeSource": {
+    "src/reach/ReachRecipeRevisions.ts": "684dd8643b154c3ea1bb9e85078526b9e2348105d62b6d273793237f839c979a",
+    "src/reach/ReachV15Orc1.ts": "2fd8e05e20641a452b2e2ae68d2155be76366d6badb9572ee1a17222175a2087",
+    "src/reach/recipes/V17SubjectMotion.ts": "596f732f81162ac056f7707abeb6daef3ce73ce585592936804291c7c34cba28",
+    "src/ui/UI.ts": "66ee8e1fe4c6023aab63960ea0ff346f843c00197a00f448b905939b22ee5ae5",
+    "src/reach/recipes/SpecializedObservation04B5.ts": "5cea4b36b6a5d4f8021623b19b77945f69b322d8092670b08bd18735d8b9b00b"
+  },
+  "hostTooling": {
+    "DeveloperTools/Launch-DestinationJump.ps1": "38cc06267277ede70efa53665716b46e16f125662bbe84165892bcda3f8e838e",
+    "DeveloperTools/reach-timing-fixture.mjs": "cf7d8b5726555bcec5b3228fb9b8dcfe664aaef0d9e66da4d9f08d153165cfc7",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "f2f2ac52b017d2692f08dd0669a6fea446a4c9279d3a537d648ded5e2894427f",
+    "DeveloperTools/test-reach-recipes.mjs": "3f9eedf361fcfe4c26d7eb28d17dfad91e3bc7e8ef2bdfd31537a59e5ee6b696",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "0e6f6745d223c90ed4f533dfb57ce5e5b4ebffc26aa1c0912b3e152a28e89a2d",
+    "DeveloperTools/remediation04-stage04b-5/package-review.py": "0093a79907beb370c8da8c4d977bcb4055202ba4958766c6cb5629c97302edea"
+  },
+  "bundles": {
+    "review": {
+      "files": 542,
+      "manifestSha256": "df64b3f23767d15248035954ea96ba6b6299a54daae96fd8bbc3958208f761bf",
+      "entry": {
+        "assets/index-CQorB06k.js": "6cf5074a90643c6d88f7195b608c8bde19827157c4a1d39074b7103d6edf546d"
+      }
+    },
+    "production": {
+      "files": 540,
+      "manifestSha256": "e9ba77749857c0d89348c19e0d128040ee133303f613a1626aa66b2a94253b74",
+      "entry": {
+        "assets/index-BBdO_zkb.js": "9a62d4b26c30347295ca29368b4003ab57d39ac5301962d98cd321c562ed9b5c"
+      }
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "df64b3f23767d15248035954ea96ba6b6299a54daae96fd8bbc3958208f761bf",
+      "entry": {
+        "assets/index-CQorB06k.js": "6cf5074a90643c6d88f7195b608c8bde19827157c4a1d39074b7103d6edf546d"
+      }
+    }
+  },
+  "plannerHostBinary": {
+    "TheReachScreensaver.exe": "4d92404b9e16abf50d443342feb5a8b7e65c1cdf5f0464c167bb4f590c644406",
+    "TheReachScreensaver.dll": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6"
+  }
+}

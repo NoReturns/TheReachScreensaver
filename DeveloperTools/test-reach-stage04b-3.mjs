@@ -1,22 +1,27 @@
 // Dated or periodic recipes on the real D-H director. Synthetic approvals stay in process.
 import assert from 'node:assert/strict';
+import { randomUUID } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
+import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5'].includes(batch));
 const periodic = batch === '04b-4';
+const specialized = batch === '04b-5';
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4 } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
+  : specialized ? ['l-v14-at2022tsd', 'l-v14-gw170817', 'l-v15-n6946bh1', 'l-v15-orc1']
   : ['l-v838-echo', 'l-sn1987a', 'l-v13-sn1993j', 'l-v12-ngc6946', 'l-v14-refsdal', 'l-v16-at2019qiz'];
-const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS : transient04B3.TRANSIENT_OBSERVATIONS;
+const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
+  : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = periodic ? 'candidate-04b-3' : 'candidate-04b-2';
+const previous = specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
 const catalogue = read(resolve(web, 'src/reach/ReachTimingCatalogue.json'));
@@ -68,6 +73,7 @@ function restore(run, timer) {
 }
 
 const report = { visits: {}, ...(periodic ? { cycles: {} } : { chronology: {} }) };
+const panoramaFrames = [];
 const max = timing.REACH_TIMING_LIMITS.dwell;
 assert.equal(max, 3600);
 for (const id of ids) {
@@ -173,21 +179,29 @@ for (const id of ids) {
       near(pose(r), pose(outbound), key + ' outgoing restore');
       const state = subject(r);
       const frame = { sequence: 1, jd: 2461000, rate: 1, paused: false, starId: 'c0',
-        position: [0, 0, 0], orientation: [0, 0, 0, 1], referenceId: 'sun', targetId: 'x', destinationId: 'x',
+        position: r.camera.position.toArray(), orientation: r.camera.quaternion.toArray(), referenceId: 'sun', targetId: id, destinationId: id,
         phase: 'DEPART', secondsLeft: 1, compositionShiftX: 0, encounterProgress: 1,
         encounterMotion: state.motion, encounterSeconds: state.seconds };
       assert.ok(panorama.validFrame(frame));
       const row = { direction, budget, demo, dwell, endpoint: r.director.encounterProgress, departureMotion: state.motion };
-      if (periodic) {
+      if (periodic || specialized) {
         assert.ok(Math.abs(state.seconds - dwell - .25) < .001);
         for (const seconds of [undefined, -1, Infinity, 1e6 + 1])
           assert.equal(panorama.validFrame({ ...frame, encounterSeconds: seconds }), false);
         const invalid = snap(r);
         invalid.phase.encounterMotion.seconds = -1;
         assert.equal(journey.parseReachJourney(JSON.stringify(invalid), select(r.world), hasTarget(r)), null);
-        const progress = seconds => periodic04B4.periodicProgress(motion, seconds);
-        assert.equal(progress(state.seconds), progress(subject(outbound).seconds));
-        Object.assign(row, { endpointPhase: progress(dwell), departurePhase: progress(state.seconds) });
+        if (periodic) {
+          const progress = seconds => periodic04B4.periodicProgress(motion, seconds);
+          assert.equal(progress(state.seconds), progress(subject(outbound).seconds));
+          Object.assign(row, { endpointPhase: progress(dwell), departurePhase: progress(state.seconds) });
+        } else {
+          const angle = subjectMotionResolver.subjectCameraDegrees(motion, dwell, dwell);
+          assert.equal(subjectMotionResolver.subjectCameraDegrees(motion, 0, dwell), 0);
+          assert.ok(id === 'l-v15-orc1' && dwell ? angle > 0 && angle <= 8 : angle === 0);
+          Object.assign(row, { observationArcDegrees: angle, terminalCard: card(motion, 1) });
+          if (budget === max) panoramaFrames.push(frame);
+        }
       }
       rows.push(row);
     }
@@ -195,7 +209,45 @@ for (const id of ids) {
 }
 assert.equal(approvals.size, 0);
 
-if (!periodic) {
+if (specialized) {
+  // Send the actual departure pose, progress and subject clock through the production panorama transport.
+  const bounds = { x: 0, y: 0, width: 1280, height: 720 };
+  const desktop = { ...bounds, width: 2560 };
+  const contract = { schema: 1, sessionId: randomUUID().replaceAll('-', ''), isPrimaryDisplay: true,
+    monitorBounds: bounds, virtualDesktopBounds: desktop, viewportOffsetX: 0, viewportOffsetY: 0,
+    viewportWidth: 1280, viewportHeight: 720, totalPanoramaWidth: 2560, totalPanoramaHeight: 720, devicePixelRatio: 1 };
+  globalThis.window = new EventTarget();
+  try {
+    const primary = new panorama.ReachPanoramaSync(panorama.parseReachPanorama(contract));
+    const follower = new panorama.ReachPanoramaSync(panorama.parseReachPanorama({ ...contract, isPrimaryDisplay: false,
+      monitorBounds: { ...bounds, x: 1280 }, viewportOffsetX: 1280 }));
+    for (const [sequence, frame] of panoramaFrames.entries()) {
+      const { sequence: _, ...payload } = frame;
+      primary.publish(payload);
+      for (let tries = 0; follower.latest?.sequence !== sequence && tries < 50; tries++) await delay(10);
+      assert.deepEqual(follower.latest, { ...payload, sequence });
+    }
+    assert.equal(panoramaFrames.length, 8);
+    report.panorama = { followerFramesMatched: panoramaFrames.length, phase: 'departure', visitBudget: max };
+  } finally {
+    window.dispatchEvent(new Event('pagehide'));
+    delete globalThis.window;
+  }
+  const { reachV14FlareCue: flare, reachV14KilonovaCue: kilonova } = opticalTransients;
+  const flareBeats = [0, .24, .29, .45, .586, .72, .805, .90, 1].map(progress => ({ progress, ...flare(progress) }));
+  assert.equal(flareBeats[0].original, 1);
+  assert.ok(flareBeats[2].pulse > flareBeats[6].pulse && flareBeats[4].pulse > flareBeats[2].pulse);
+  for (const i of [1, 3, 5, 7, 8]) assert.equal(flareBeats[i].pulse, 0);
+  assert.equal(flareBeats[8].original, 0);
+  const kilonovaBeats = [0, .20, .42, .64, .83, 1].map(progress => ({ progress, ...kilonova(progress) }));
+  assert.ok(kilonovaBeats.every((beat, i) => i === 0 || beat.blue < kilonovaBeats[i - 1].blue));
+  assert.ok(kilonovaBeats.every((beat, i) => i < 3 || beat.red < kilonovaBeats[i - 1].red));
+  assert.deepEqual(kilonova(1), { blue: 0, red: .09, label: 'About a week' });
+  const view = readFileSync(resolve(web, 'src/reach/ReachStage1View.ts'), 'utf8');
+  assert.match(view, /effect == 52[^}]*smoothstep\(0\.20, 0\.58, progress\)[^}]*mix\(1\.0, 0\.007, fade\)[^}]*smoothstep\(0\.40, 0\.65, progress\)/);
+  report.chronology = { at2022tsd: flareBeats, gw170817: kilonovaBeats,
+    n6946bh1: { optical: [1, .007], falseColorInfrared: [0, 1] }, orc1: { emission: 'static', maxCameraDegrees: 8 } };
+} else if (!periodic) {
   const epochs = radioSupernova.SN1993J_EPOCHS;
   assert.deepEqual(epochs.map(epoch => epoch.year), ['1993', '1995', '1998', '2001']);
   assert.deepEqual(epochs.map(epoch => +(epoch.radius * 4.94).toFixed(2)), [.67, 2.11, 3.74, 4.94]);
@@ -224,4 +276,4 @@ if (!periodic) {
 mkdirSync(dirname(out), { recursive: true });
 writeFileSync(out, JSON.stringify(report, null, 2) + '\n');
 console.log(periodic ? 'PASS 60 periodic visits, cycles, restoration, cards and malformed states'
-  : 'PASS 72 chronological visits, restoration, cards, panorama and finite endpoint checks');
+  : `PASS ${specialized ? 48 : 72} chronological visits, restoration, cards, panorama and finite endpoint checks`);

@@ -621,7 +621,17 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        acceptance, production endpoint approval and Stage 06 certification remain pending.
        [Stage 04B-4 report](REACH-V17-REMEDIATION-04-STAGE-04B-4.md) /
        [review package](remediation04-stage04b-4/README.md).
-     - 04B-5 is unstarted.
+     - **Stage 04B-5 - specialized encounters** (Aster accepted technical completion for isolated development).
+       Cumulative `candidate-04b-5` retains the finite historical endpoints of AT2022tsd, AT2017gfo
+       and N6946-BH1. ORC 1 holds its radio morphology with a bounded change of sightline. This
+       completes implementation of the 26 specialized Stage 04B recipes. Owner-native visual acceptance,
+       production endpoint approval and ordinary-workload performance remain open. Stage 06 retains the
+       N6946-BH1 optical-to-infrared visibility check and the ORC 1 inner arcs, camera smoothness and
+       1.17 s cold resource attachment sample. The report reconciles
+       all 110 Stage 04C spatial recipes across seven existing module families and proposes a
+       camera-led V16 first batch. Stage 04C implementation is unstarted.
+       [Stage 04B-5 report](REACH-V17-REMEDIATION-04-STAGE-04B-5.md) /
+       [review package](remediation04-stage04b-5/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
