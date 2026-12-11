@@ -1,0 +1,2 @@
+{"records":278,"baselineRecords":278,"behaviourIdentical":278,"fullHashIdentical":1,"behaviourDifferences":0,"errorsCurrent":1,"errorsIdentical":true}
+exit 0

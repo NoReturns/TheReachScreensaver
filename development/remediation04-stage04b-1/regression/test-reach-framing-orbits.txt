@@ -1,0 +1,20 @@
+pioneer11 approach primary fraction 0.400
+pioneer11 observation primary fraction 0.400
+PASS pioneer11: primary and three-monitor approach/observation framing
+pioneer10 approach primary fraction 0.500
+pioneer10 observation primary fraction 0.500
+PASS pioneer10: primary and three-monitor approach/observation framing
+star:c29786 approach primary fraction 0.400
+star:c29786 observation primary fraction 0.400
+PASS star:c29786: primary and three-monitor approach/observation framing
+star:c109365 approach primary fraction 0.600
+star:c109365 observation primary fraction 0.600
+PASS star:c109365: primary and three-monitor approach/observation framing
+star:c15247 approach primary fraction 0.400
+star:c15247 observation primary fraction 0.400
+PASS star:c15247: primary and three-monitor approach/observation framing
+PASS Solar approach: 19 existing orbital lines active
+PASS Solar observation: 19 existing orbital lines active
+PASS Solar departure: 19 existing orbital lines active
+PASS panorama followers receive each shared composition shift
+exit 0

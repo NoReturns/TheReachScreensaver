@@ -62,6 +62,19 @@ Recorded at the Remediation 04 Stage 03 closeout (December 10, 2026), from the o
 
 The additional Stage 02 startup latency is accepted as a design trade-off. Native presentation of the initial loading behavior is a Stage 06 validation item. A bounded initial-scene readiness gate (instead of revealing an incomplete encounter, such as 67P after a cold restore) is a future candidate. Both repositories' `AGENTS.md` files carry this policy.
 
+## Dynamic encounter presentation principle
+
+Recorded as a permanent design principle at Remediation 04 Stage 04B-1 (December 10, 2026), from the owner's clarification:
+
+- The Reach is dynamic. Scientifically grounded motion, accelerated cycles, reconstructions, illustrative processes and supported projections are acceptable encounter presentation.
+- Each encounter distinguishes observed, reconstructed, modeled and illustrative motion, and says which in its card.
+- Navigation geometry stays independent of presentation clocks. Prefer animating the subject to arbitrary camera motion. Intentional stillness is allowed.
+- Cards stay brief: one concise motion or timescale entry, reusing existing card fields. No new HUD subsystem.
+- The permanent observational principle still holds: fixed navigation anchors and observed historical appearance, with no speculative evolutionary advancement, cosmological drift or distance-dependent aging. Model-based projections are permissible in principle (the 04B-2 policy ruling), but each needs its own authorized stage.
+- Visual acceptance uses the PowerShell Destination Planner where practical. Each review package provides exact isolated candidate-preview commands with revision selection and observation-duration overrides, and avoids excessive captures.
+
+Both repositories' `AGENTS.md` files carry this principle.
+
 ## Visual acceptance for destination reviews
 
 Resolved physical bodies must have coherent, appropriately opaque surfaces
@@ -554,10 +567,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        cold-restore limitation; the missing `test-reach-lens-pilot` fixtures
        (an outstanding certification obligation); native rollback and recovery
        confirmation (Stage 06).
-   - Stage 04B (not begun): the 26 complex and specialized recipes, proposed in
-     five batches (04B-1 to 04B-5, Stage 04A-R report section 14.7). The first
-     proposed batch, 04B-1, has six V17 layer recipes. It awaits owner and Aster
-     authorization; 04B-2 also needs an epoch-presentation policy ruling (M08).
+   - Stage 04B: the 26 complex and specialized recipes in five batches (04B-1 to
+     04B-5, Stage 04A-R report section 14.7).
+     - **Stage 04B-1 - V17 layer encounters** (isolated development, December 10,
+       2026; at the owner/Aster review gate, not committed):
+       [Stage 04B-1 report](REACH-V17-REMEDIATION-04-STAGE-04B-1.md) /
+       [review package](remediation04-stage04b-1/README.md). Candidate revision 2
+       of `l-v17-luhman16`, `l-v17-gworionis`, `l-v17-wasp121`, `l-v17-hh211`,
+       `l-v17-epsaur` and `l-v17-ss433` on channel `candidate-04b-1`: the subject
+       keeps moving at the demonstration rate through observation and departure
+       (Audit 04 M01 and M10), with per-encounter compositions. Revision 1 is
+       unchanged; the registry stays empty.
+     - 04B-2 to 04B-5 not begun. The owner has ruled that model-based projections
+       are permissible in principle for 04B-2 (M08); that does not authorize it.
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -588,6 +610,16 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        `BroadcastChannel` contract test has run).
    - Ordinary-workload performance and memory acceptance, including per-display
      ephemeris residency (Stage 02 deferral).
+   - Reconciliation at Stage 04B-1: initial-scene readiness is **implemented in
+     isolated development** (Stage 04A-R), pending native acceptance. Still
+     outstanding:
+     - physical follower readiness;
+     - native rollback and recovery;
+     - native observation of the 67P `bodyTurn` release;
+     - the Sagittarius A* departure cold-restore limitation;
+     - ordinary-workload memory acceptance;
+     - lens-pilot fixture certification (`test-reach-lens-pilot` fixtures are
+       still missing and the test is not counted as passed).
    - Promotion decision.
 
 ### Shared timing and animation follow-ups

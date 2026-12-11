@@ -102,6 +102,28 @@ the Remediation 04 Stage 03 closeout, 2026-12-10):
   timing authority. Any initial preparation wait must be bounded and
   recoverable.
 
+## Dynamic encounter presentation principle
+
+**Permanent design principle** (owner clarification recorded at Remediation 04
+Stage 04B-1, 2026-12-10):
+
+- The Reach is dynamic. Scientifically grounded motion, accelerated cycles,
+  reconstructions, illustrative processes and supported projections are
+  acceptable encounter presentation.
+- Distinguish observed, reconstructed, modeled and illustrative motion, and
+  say which on the card.
+- Keep navigation geometry independent of presentation clocks. Prefer subject
+  animation to arbitrary camera motion. Intentional stillness is allowed.
+- Keep cards brief: one concise motion or timescale entry, reusing existing
+  card fields. Do not add a HUD subsystem for it.
+- Fixed navigation anchors and observed historical appearance still apply;
+  speculative evolutionary advancement, cosmological drift and
+  distance-dependent aging remain prohibited. Model-based projections are
+  permissible in principle but need their own authorized stage.
+- For visual acceptance the owner prefers the PowerShell Destination Planner.
+  Provide exact isolated candidate-preview commands with revision selection
+  and observation-duration overrides, and avoid excessive captures.
+
 Only the human owner may write to a remote. Agents must never run `git push`,
 `git push --tags`, remote merges, `gh release create` or upload, cloud deployment
 commands, or any other remote-write action. This rule has no implied exceptions.

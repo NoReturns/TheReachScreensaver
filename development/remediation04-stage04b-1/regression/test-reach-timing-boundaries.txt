@@ -1,0 +1,65 @@
+{
+  "alpha": {
+    "shots": [
+      {
+        "shot": "establish",
+        "seconds": 9,
+        "next": "alpha-centauri-ab|outbound|binary|approach-a"
+      },
+      {
+        "shot": "approach-a",
+        "seconds": 10,
+        "next": "alpha-centauri-ab|outbound|binary|observe-a"
+      },
+      {
+        "shot": "observe-a",
+        "seconds": 8,
+        "next": "alpha-centauri-ab|outbound|binary|retract-a"
+      },
+      {
+        "shot": "retract-a",
+        "seconds": 9,
+        "next": "alpha-centauri-ab|outbound|binary|cross-to-b"
+      },
+      {
+        "shot": "cross-to-b",
+        "seconds": 14,
+        "next": "alpha-centauri-ab|outbound|binary|approach-b"
+      },
+      {
+        "shot": "approach-b",
+        "seconds": 10,
+        "next": "alpha-centauri-ab|outbound|binary|observe-b"
+      },
+      {
+        "shot": "observe-b",
+        "seconds": 8,
+        "next": "alpha-centauri-ab|outbound|binary|retract-b"
+      },
+      {
+        "shot": "retract-b",
+        "seconds": 10,
+        "next": "alpha-centauri-ab|outbound|binary|final-overview"
+      },
+      {
+        "shot": "final-overview",
+        "seconds": 10,
+        "next": "alpha-centauri-ab|outbound|departure|"
+      }
+    ],
+    "totalSeconds": 88,
+    "after": "alpha-centauri-ab|outbound|departure|"
+  },
+  "cruise": {
+    "leg": "l-v15-rbh1|l-v14-j0313",
+    "durationSeconds": 2700,
+    "scientificKm": 1.771029196755145e+23,
+    "rule": "profile curve",
+    "sequence": [
+      "l-v14-j0313|outbound|demonstration|",
+      "l-v14-j0313|outbound|departure|",
+      "l-v17-slug|outbound|cruise|"
+    ]
+  }
+}
+exit 0

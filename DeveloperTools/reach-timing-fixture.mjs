@@ -61,7 +61,12 @@ export async function directorFixture() {
         ? ["  export * as recipes from './src/reach/ReachRecipeRevisions.ts';"] : []),
       // Stage 04A modules, present only in trees that have them.
       ...[['alphaTour', 'src/reach/recipes/AlphaBinaryTourR3.ts'], ['observationReadiness', 'src/reach/ReachObservationReadiness.ts'],
-        ['countdownOverlay', 'src/reach/ReachCountdownOverlay.ts']]
+        ['countdownOverlay', 'src/reach/ReachCountdownOverlay.ts'],
+        // Stage 04B-1 modules, present only in trees that have them.
+        ['subjectMotion', 'src/reach/recipes/V17SubjectMotionR2.ts'],
+        ['subjectMotionLayers', 'src/reach/recipes/V17SubjectMotionR2Layers.ts'],
+        ...(existsSync(resolve(web, 'src/reach/recipes/V17SubjectMotionR2.ts')) ? [['v17Stage2Layers', 'src/reach/ReachV17Stage2Layers.ts'],
+          ['v17Stage3Layers', 'src/reach/ReachV17Stage3Layers.ts']] : [])]
         .filter(([, path]) => existsSync(resolve(web, path))).map(([name, path]) => `  export * as ${name} from './${path}';`),
       '  export * as director',
     ].join('\n'))

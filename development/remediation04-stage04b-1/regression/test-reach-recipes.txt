@@ -1,0 +1,47 @@
+{
+ "ok": true,
+ "registry": 150,
+ "sequenceRestores": 148,
+ "dwell": 15,
+ "coexistence": [
+  "alpha",
+  "sagittarius"
+ ],
+ "spatialCoexistence": {
+  "comet67p": {
+   "revision1": "accepted shared pose code",
+   "revision90": "test-synthetic-arc",
+   "samples": [
+    {
+     "progress": 0.3942307692307692,
+     "revision1Radii": 2.2497021317728274,
+     "revision90Radii": 7.0000000029296965,
+     "orientationDifferenceDeg": 155.46903631192163
+    },
+    {
+     "progress": 0.49038461538461536,
+     "revision1Radii": 2.1903958258596643,
+     "revision90Radii": 6.999999999124205,
+     "orientationDifferenceDeg": 157.28163545103675
+    },
+    {
+     "progress": 0.6826923076923077,
+     "revision1Radii": 2.719838849387739,
+     "revision90Radii": 7.00000000364803,
+     "orientationDifferenceDeg": 147.57751191972937
+    }
+   ],
+   "sharedEditShiftRevision1Rel": 0.5127936680147537,
+   "sharedEditShiftRevision90Rel": 0,
+   "departureStep": {
+    "positionRel": 0.00004563005751232191,
+    "orientationDeg": 0.0028846153845823327
+   }
+  }
+ },
+ "followerSync": {
+  "observationTurnDeg": 154.44154103839173,
+  "sequence": 0
+ }
+}
+exit 0

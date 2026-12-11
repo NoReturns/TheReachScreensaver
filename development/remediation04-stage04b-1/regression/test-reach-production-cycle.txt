@@ -1,0 +1,13 @@
+Legs 50 alpha-centauri-ab
+Legs 100 l-v838-echo
+Legs 150 l-v13-ngc300ulx1
+Legs 200 l-v15-n6946bh1
+Legs 250 l-hoag
+Legs 300 l-v12-ic342
+Legs 350 m33x7
+Legs 400 l-v16-ck-vul
+Legs 450 voyager1
+PASS 250 destinations, 498 directed legs, 2573 restorations
+PASS 14 checkpoints above 1e+25 km and 10000 accumulated trips
+PASS versioned storage, retained journeys and rejected checkpoints
+exit 0
