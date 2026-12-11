@@ -1,0 +1,47 @@
+{
+  "universeSource": {
+    "src/main.ts": "1317d5fde0f7a3a1cd01e4d2ae9906cb8c34fcd842a4b624e73aa160f3ce6a54",
+    "src/reach/ReachRecipeRevisions.ts": "c3aa16b968eb1b578befec9a70b79a9e1a7c857a15b58fb8bdb3d98df1e90726",
+    "src/reach/ReachVoyageDirector.ts": "189d5ee57765381aa490ad43d497b1c41a95acd98c05c5db141940d64cc78449",
+    "src/reach/recipes/V17SubjectMotion.ts": "54eec3a54ce4264e15e118284dbb57aa39d802fe34d4c95136d46451c8162a5f",
+    "src/reach/recipes/CameraObservation04C1.ts": "7f7e8ca7dba8927587fadb3ee5a34e9d1018fec7924877d01af9f9b9db4b407b"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "749faadb22c9af7441e657186573b3552aae8e557734c0ed202920958aea6b23",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "933bfbebb80dc853a197ef03c13d097cb063e03623fc0f078d85d583e84a02e7",
+    "DeveloperTools/test-reach-recipes.mjs": "f7444726fb66a159228745b5caf6cd00e466044c16c7fdb17cf0d69b341988d6",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "621f49a62cd8abb660cba9b35220bd095ba553da4d68134c2c2eb7861e7a59a7",
+    "DeveloperTools/remediation04-stage04c-1/catalogue-probe.js": "a47a5e6951eca17ea9794299d96ae4d62f38f2e5b1a73bde9ea1a9e82b0ee87b",
+    "DeveloperTools/remediation04-stage04c-1/package-review.py": "4e4f88a65fcc13b87d8fd206063b7e421374e4ac9c8f7feb89893aff7dfdacdd"
+  },
+  "bundles": {
+    "app/dist": {
+      "files": 542,
+      "manifestSha256": "7b81e5abdc802720966ddbc05bbb37df209c2e63bfc3ba3e0102b591de65a5f3",
+      "entry": {
+        "assets/index-ceZj79AN.js": "9f4a4a57fceeda96d63e12230f399cee8ffc25d5ee4030570170cfe3a304895f"
+      }
+    },
+    "app-final/dist": {
+      "files": 542,
+      "manifestSha256": "0ee9d68ed196cb40980a2383f95a8517679eca7ee6c972c73c44fef4f04d9c46",
+      "entry": {
+        "assets/index-BLiUy8F4.js": "2f943b49a37bbf9fa3dd321ac505bbc1086b490c4c4d4029603ea1cbb3c511f1"
+      }
+    },
+    "production-final": {
+      "files": 540,
+      "manifestSha256": "0a1518c5fce80786c02d5edb929a6b1f88093545bebc6533de78687a93105049",
+      "entry": {
+        "assets/index-BRNZbJxJ.js": "a29c362c3b0fd7389bac56eb936eb4c3bb990f1b782780ba94d3b3cbd821421e"
+      }
+    },
+    "recipe-host-final/dist": {
+      "files": 542,
+      "manifestSha256": "0ee9d68ed196cb40980a2383f95a8517679eca7ee6c972c73c44fef4f04d9c46",
+      "entry": {
+        "assets/index-BLiUy8F4.js": "2f943b49a37bbf9fa3dd321ac505bbc1086b490c4c4d4029603ea1cbb3c511f1"
+      }
+    }
+  }
+}

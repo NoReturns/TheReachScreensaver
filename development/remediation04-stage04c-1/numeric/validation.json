@@ -1,0 +1,164 @@
+{
+  "checkpoints": {
+    "universe": "88c3ab3cc22705a364c6ae584255d9c7700aca13",
+    "screensaver": "a0a1e6106589ee773ae686c2a8c6ed1c8b400343"
+  },
+  "builds": {
+    "typescript": "passed in both final web builds",
+    "productionMode": "passed",
+    "isolated": "passed",
+    "planner": "matches final isolated bundle",
+    "advisory": "existing Vite large-chunk advisory"
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "records": 10,
+    "fullHashIdentical": 10,
+    "errors": 0,
+    "baseline": "Stage 04B-5 director golden"
+  },
+  "registry": {
+    "authoredIdentities": 139,
+    "revisions": 175,
+    "approvedEndpoints": []
+  },
+  "planner": {
+    "verifiedPlans": 72,
+    "newPlans": 10,
+    "stageRecipes": [
+      {
+        "id": "l-v16-mira",
+        "token": "208",
+        "revisions": [
+          {
+            "key": "l-v16-mira@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 46
+          },
+          {
+            "key": "l-v16-mira@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-1",
+            "demonstrationSeconds": 46
+          }
+        ]
+      },
+      {
+        "id": "l-v16-red-rectangle",
+        "token": "209",
+        "revisions": [
+          {
+            "key": "l-v16-red-rectangle@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 44
+          },
+          {
+            "key": "l-v16-red-rectangle@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-1",
+            "demonstrationSeconds": 44
+          }
+        ]
+      },
+      {
+        "id": "l-v16-guitar-nebula",
+        "token": "213",
+        "revisions": [
+          {
+            "key": "l-v16-guitar-nebula@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 42
+          },
+          {
+            "key": "l-v16-guitar-nebula@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-1",
+            "demonstrationSeconds": 42
+          }
+        ]
+      },
+      {
+        "id": "l-v16-3c321",
+        "token": "222",
+        "revisions": [
+          {
+            "key": "l-v16-3c321@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 45
+          },
+          {
+            "key": "l-v16-3c321@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-1",
+            "demonstrationSeconds": 45
+          }
+        ]
+      },
+      {
+        "id": "l-v16-taffy",
+        "token": "226",
+        "revisions": [
+          {
+            "key": "l-v16-taffy@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 44
+          },
+          {
+            "key": "l-v16-taffy@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-1",
+            "demonstrationSeconds": 44
+          }
+        ]
+      }
+    ]
+  }
+}

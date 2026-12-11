@@ -43,10 +43,11 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
+const cameraLed = batch === '04c-1';
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
 const subjectName = args[1];
@@ -71,18 +72,28 @@ const specializedSubjects = {
   n6946bh1: { id: 'l-v15-n6946bh1', beats: { optical: .20, crossfade: .47, infrared: .71 }, clip: .22 },
   orc1: { id: 'l-v15-orc1', beats: { ring: .51 } },
 };
-const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects : SUBJECTS;
+const cameraLedSubjects = {
+  guitar: { id: 'l-v16-guitar-nebula', beat: .54 },
+  'red-rectangle': { id: 'l-v16-red-rectangle', beat: .50, hip: 30089 },
+  mira: { id: 'l-v16-mira', beat: .79, hip: 10826 },
+  taffy: { id: 'l-v16-taffy', beat: .50 },
+  '3c321': { id: 'l-v16-3c321', beat: .51 },
+};
+const catalogueProbe = args.includes('--catalogue-probe');
+const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
+  : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
 if (!['capture', 'motion', 'perf', 'preview', 'coldrestore'].includes(mode) || !selected)
   throw new Error('usage: review.mjs capture|motion|perf|preview|coldrestore ' + Object.keys(subjects).join('|') + ' [options]');
 let subject = selected;
-if (dated || periodic || specialized) {
+if (dated || periodic || specialized || cameraLed) {
   const planner = JSON.parse(execFileSync(process.execPath, [
     resolve(root, 'DeveloperTools/list-destination-jumps.mjs'), resolve(root, '../Universe'),
   ], { encoding: 'utf8', maxBuffer: 8 << 20 }));
   const stop = planner.review.find(row => row.id === selected.id);
-  const variant = stop?.revisions.find(row => row.revision === 2 && row.channel === 'candidate-' + batch);
-  if (!variant) throw new Error('Candidate missing from Planner discovery: ' + selected.id);
+  const variant = stop?.revisions.find(row => catalogueProbe && option('revision', '2') === '1' ? row.revision === 1
+    : row.revision === 2 && row.channel === 'candidate-' + batch);
+  if (!variant) throw new Error('Requested recipe missing from Planner discovery: ' + selected.id);
   subject = { ...selected, token: stop.token, recipeId: selected.id, demo: variant.demonstrationSeconds,
     shot: variant.demonstrationSeconds / 2 };
 }
@@ -139,6 +150,15 @@ if (specialized) {
     'clip-start': (subject.clip ?? .5) * D };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
 }
+if (cameraLed) {
+  const beats = { 'demo-view': D * subject.beat, 'demo-final': D - .1 };
+  POINTS.baseline = { ...beats, 'dwell-view': D + W / 2 };
+  POINTS.chronology = { ...beats, 'join-after': D + .1, 'clip-start': D + .1, 'dwell-view': D + W / 2,
+    'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
+  POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
+  POINTS.catalogue = { ...Object.fromEntries([.01, .20, .40, .60, .80].map(value => ['demo-' + value, D * value])),
+    ...POINTS.chronology, 'departure-5s': observationSeconds + 5 };
+}
 if (!Object.hasOwn(POINTS, set)) throw new Error('Unknown capture set: ' + set);
 const pointAt = name => {
   const all = { start: 0.2, ...POINTS.tour, ...POINTS.chronology };
@@ -149,12 +169,14 @@ const pointAt = name => {
 const timedCapture = ['motion', 'preview', 'coldrestore'].includes(mode);
 if (timedCapture) pointAt(at);
 const seekFrames = args.includes('--seek-frames');
-if (seekFrames && (!(periodic || specialized) || mode !== 'motion')) throw new Error('Deterministic clips require a supported motion batch');
+if (seekFrames && (!(periodic || specialized || cameraLed) || mode !== 'motion')) throw new Error('Deterministic clips require a supported motion batch');
+if (catalogueProbe && (!cameraLed || mode !== 'capture' || set !== 'catalogue' || !subject.hip))
+  throw new Error('Catalogue probe requires a Mira or Red Rectangle catalogue capture');
 const depthProbe = args.includes('--depth-probe');
 if (depthProbe && (!periodic || mode !== 'capture' || !['vfts352', 'smcx1', 'm33x7'].includes(subjectName)))
   throw new Error('Depth probe requires a Stage 04B-4 resolved binary capture');
 const label = [mode === 'capture' ? set : mode, subjectName, direction, 'r' + revision, 'b' + observationSeconds,
-  panorama, depthProbe && 'depth', seekFrames && 'seek', dwellOnly && 'dwell-only',
+  panorama, depthProbe && 'depth', catalogueProbe && 'hip-' + subject.hip, seekFrames && 'seek', dwellOnly && 'dwell-only',
   (timedCapture || depthProbe) && `at-${at}`,
   tag && `tag-${tag}`].filter(Boolean).join('-');
 const reviewRoot = resolve(artifacts, 'review');
@@ -176,8 +198,9 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[specialized ? 'STAGE04B5_DIST' : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
-  ?? resolve(artifacts, specialized ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
+const dist = resolve(root, process.env[cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+  : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
+  ?? resolve(artifacts, specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
 let workerRequests = 0;
 const server = createServer(async (request, response) => {
@@ -235,6 +258,22 @@ try {
   await cdp.call('Runtime.enable', {}, sessionId);
   await cdp.call('Page.enable', {}, sessionId);
   await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: probe }, sessionId);
+  if (catalogueProbe) {
+    const binary = readFileSync(resolve(dist, 'data/stars.bin'));
+    if (binary.toString('ascii', 0, 4) !== 'YEST') throw new Error('Unexpected star catalogue header');
+    const count = binary.readUInt32LE(8);
+    const indices = Array.from({ length: count }, (_, i) => i)
+      .filter(i => binary.readUInt32LE(12 + i * 24 + 16) === subject.hip);
+    if (indices.length !== 1) throw new Error('Expected one HIP source for ' + subject.hip);
+    const index = indices[0], offset = 12 + 24 * index;
+    const source = { index, hip: subject.hip, position: [0, 4, 8].map(field => binary.readFloatLE(offset + field)),
+      earthMagnitude: binary.readInt16LE(offset + 12) / 100 };
+    record.catalogueSource = source;
+    await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
+      source: `window.__catalogueSource = ${JSON.stringify(source)};\n`
+        + readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-1/catalogue-probe.js'), 'utf8'),
+    }, sessionId);
+  }
   if (depthProbe) await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
     source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04b-4/depth-probe.js'), 'utf8'),
   }, sessionId);
@@ -260,7 +299,9 @@ try {
     const { data } = await cdp.call('Page.captureScreenshot', { format: mode === 'capture' ? 'png' : 'jpeg', quality: 90 }, sessionId);
     const file = `${String(index++).padStart(2, '0')}-${name}.${mode === 'capture' ? 'png' : 'jpg'}`;
     await writeFile(resolve(output, file), Buffer.from(data, 'base64'));
-    record.captures.push({ name, file, state: withState ? await state().catch(() => null) : null, ...extra });
+    const catalogue = catalogueProbe ? await js('window.__catalogueProbe') : undefined;
+    if (catalogueProbe && !catalogue) throw new Error('Catalogue star draw not observed');
+    record.captures.push({ name, file, state: withState ? await state().catch(() => null) : null, ...extra, catalogue });
     const s = record.captures.at(-1).state;
     console.log(label, name, s?.phase?.kind ?? '', JSON.stringify(s?.hud ?? ''));
   }
@@ -314,6 +355,10 @@ try {
     await js('__reachTiming.seekNext()');
   }
   const cruise = (await js('__reachTiming.inspect().phase'));
+  if (catalogueProbe) {
+    await js(`__reachTiming.seek(${Math.max(0, cruise.duration - cruise.elapsed - .1)})`);
+    await shot('incoming-cruise');
+  }
   if (mode === 'coldrestore' && subjectName === 'refsdal') {
     // Render the held cruise long enough to exercise the same asynchronous prewarm as a live approach.
     await poll(async () => (await encounterReadiness()).some(row =>
@@ -410,7 +455,7 @@ try {
       }
     }
   }
-  if (dated || periodic || specialized) record.encounterReadiness = await encounterReadiness();
+  if (dated || periodic || specialized || cameraLed) record.encounterReadiness = await encounterReadiness();
   record.links = await js('window.__s2probe.links').catch(() => null);
 } finally {
   await writeFile(resolve(output, 'record.json'), JSON.stringify(record, null, 1));

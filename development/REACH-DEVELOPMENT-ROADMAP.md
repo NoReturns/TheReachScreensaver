@@ -629,9 +629,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        N6946-BH1 optical-to-infrared visibility check and the ORC 1 inner arcs, camera smoothness and
        1.17 s cold resource attachment sample. The report reconciles
        all 110 Stage 04C spatial recipes across seven existing module families and proposes a
-       camera-led V16 first batch. Stage 04C implementation is unstarted.
+       camera-led V16 first batch.
        [Stage 04B-5 report](REACH-V17-REMEDIATION-04-STAGE-04B-5.md) /
        [review package](remediation04-stage04b-5/README.md).
+     - **Stage 04C-1 - V16 Stage 1 camera-led encounters** (Aster accepted technical completion for isolated development).
+       Guitar Nebula, Red Rectangle, Mira, Taffy and 3C 321 have bounded observation camera arcs on
+       cumulative `candidate-04c-1`. Red Rectangle retains the existing catalogue mask. Mira reuses
+       it for the pinned candidate during incoming, observation and departure rendering. The five
+       historical executables remain available. Stage 06 retains native verification of Mira's HIP
+       10826 suppression and visibility of its amber head and full tail, especially in the close view.
+       Retain the existing Red Rectangle HIP 30089 evidence. Native camera smoothness, visual
+       acceptance and ordinary-workload performance remain open for all five.
+       [Stage 04C-1 report](REACH-V17-REMEDIATION-04-STAGE-04C-1.md) /
+       [review package](remediation04-stage04c-1/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -644,6 +654,8 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
    performance and physical display gates. Historical recipe compatibility
    stays mandatory before restoration-relevant recipe changes, and the
    approved-endpoint registry stays empty until Stage 04 approvals.
+   - Deferred artistic review of observation framing, apparent subject size and information-card
+     clearance across the candidate roster.
    - One consolidated native fullscreen and three-monitor session, with owner
      authorization.
    - Stage 02 gates:

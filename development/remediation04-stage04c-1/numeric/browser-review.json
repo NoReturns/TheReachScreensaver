@@ -1,0 +1,4070 @@
+{
+  "encounters": {
+    "guitar": {
+      "runs": [
+        {
+          "label": "baseline-guitar-outbound-r1-b360-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "demo-view",
+              "file": "00-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22.68,
+                  "duration": 42
+                },
+                "recipe": "l-v16-guitar-nebula@1",
+                "subjectSeconds": null,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: GUITAR NEBULA 00:10"
+              },
+              "visitSeconds": 22.68
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 41.9,
+                  "duration": 42
+                },
+                "recipe": "l-v16-guitar-nebula@1",
+                "subjectSeconds": null,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: GUITAR NEBULA \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 41.9
+            },
+            {
+              "name": "dwell-view",
+              "file": "02-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 159,
+                  "duration": 318
+                },
+                "recipe": "l-v16-guitar-nebula@1",
+                "subjectSeconds": null,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: GUITAR NEBULA \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 201
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:guitar-nebula",
+              "episode": 3,
+              "milestones": {
+                "requested": 3115.7000000001863,
+                "eligible": 3169.600000000559,
+                "program-ready": 3441.100000000559,
+                "attached": 3474.9000000003725,
+                "first-visible": 3475,
+                "recognizable": 3475,
+                "first-submit": 3475.9000000003725
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  3475,
+                  11.58,
+                  171.89,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-guitar-nebula@1",
+              "episode": 4,
+              "milestones": {
+                "eligible": 4002.4000000003725,
+                "resource-requested": 4002.4000000003725,
+                "resource-ready": 4002.4000000003725,
+                "resource-attached": 4002.4000000003725,
+                "midpoint": 4002.4000000003725
+              },
+              "notes": {
+                "resources": "layer:guitar-nebula"
+              },
+              "samples": [
+                [
+                  4002,
+                  180,
+                  0,
+                  0.5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chronology-guitar-outbound-r2-b360-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "demo-view",
+              "file": "00-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22.68,
+                  "duration": 42
+                },
+                "recipe": "l-v16-guitar-nebula@2",
+                "subjectSeconds": null,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\nView\nReconstructed bow and X-ray filament\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: GUITAR NEBULA 00:10"
+              },
+              "visitSeconds": 22.68
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 41.9,
+                  "duration": 42
+                },
+                "recipe": "l-v16-guitar-nebula@2",
+                "subjectSeconds": null,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\nView\nReconstructed bow and X-ray filament\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: GUITAR NEBULA 00:10"
+              },
+              "visitSeconds": 41.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 318
+                },
+                "recipe": "l-v16-guitar-nebula@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\nView\nReconstructed bow and X-ray filament\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: GUITAR NEBULA \u00b7 DEPARTS IN 05:18"
+              },
+              "visitSeconds": 42.1
+            },
+            {
+              "name": "dwell-view",
+              "file": "03-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 159.00000000000003,
+                  "duration": 318
+                },
+                "recipe": "l-v16-guitar-nebula@2",
+                "subjectSeconds": 159.00000000000003,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\nView\nReconstructed bow and X-ray filament\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: GUITAR NEBULA \u00b7 DEPARTS IN 05:18"
+              },
+              "visitSeconds": 201
+            },
+            {
+              "name": "dwell-final",
+              "file": "04-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 317.9,
+                  "duration": 318
+                },
+                "recipe": "l-v16-guitar-nebula@2",
+                "subjectSeconds": 317.9,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\nView\nReconstructed bow and X-ray filament\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: GUITAR NEBULA \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "05-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-guitar-nebula",
+                  "nextId": "l-v17-epsaur",
+                  "offset": [
+                    -38550208327906,
+                    -56358512579944,
+                    28769473619587
+                  ],
+                  "orientation": [
+                    0.13543316743813144,
+                    -0.5004320332342683,
+                    0.625136177661945,
+                    0.5834641348436976
+                  ],
+                  "up": [
+                    -0.8650392688148878,
+                    0.1817252330717764,
+                    -0.4676355451344697
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 444570570471195.1,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 318
+                  }
+                },
+                "recipe": "l-v17-epsaur@2",
+                "subjectSeconds": 318.1,
+                "card": "\n        \n          \n            Pulsar bow shock | H-alpha and X-ray false colour\n            Guitar Nebula\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance830 pc (2,710 light-years)Measurement interval730 to 1,000 pcRepresentative waypointPSR B2224+65 (Guitar pulsar)ViewReconstructed bow and X-ray filament\n        Past positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "OBSERVING: GUITAR NEBULA \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:guitar-nebula",
+              "episode": 3,
+              "milestones": {
+                "requested": 2726.5999999996275,
+                "eligible": 2770,
+                "program-ready": 3030.5,
+                "attached": 3043.5,
+                "first-visible": 3043.5999999996275,
+                "recognizable": 3043.5999999996275,
+                "first-submit": 3044.2999999998137
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  3044,
+                  11.58,
+                  171.89,
+                  1
+                ],
+                [
+                  4071,
+                  7.52,
+                  139,
+                  1
+                ],
+                [
+                  5103,
+                  7.52,
+                  138.79,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-guitar-nebula@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3569.5999999996275,
+                "resource-requested": 3569.5999999996275,
+                "resource-ready": 3569.5999999996275,
+                "resource-attached": 3569.5999999996275,
+                "midpoint": 3969.5
+              },
+              "notes": {
+                "resources": "layer:guitar-nebula"
+              },
+              "samples": [
+                [
+                  3569,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  4569,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-guitar-inbound-r2-b3600-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 42,
+                  "elapsed": 3557.9,
+                  "duration": 3558
+                },
+                "recipe": "l-v16-guitar-nebula@2",
+                "subjectSeconds": 3557.9,
+                "card": "PULSAR BOW SHOCK | H-ALPHA AND X-RAY FALSE COLOUR\nGuitar Nebula\nIllustrative encounter\nNavigation distance\n830 pc (2,710 light-years)\nMeasurement interval\n730 to 1,000 pc\nRepresentative waypoint\nPSR B2224+65 (Guitar pulsar)\nView\nReconstructed bow and X-ray filament\n\nPast positions of PSR B2224+65 trace the unequal hydrogen bubbles. Blue marks the narrow X-ray filament leaving the head obliquely. The depth of the emission is reconstructed.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: GUITAR NEBULA 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:epsaur",
+              "episode": 1,
+              "milestones": {
+                "requested": 1143.2999999998137,
+                "program-ready": 2222.399999999441,
+                "eligible": 2585.7999999998137,
+                "attached": 2586,
+                "first-visible": 2586.5999999996275,
+                "recognizable": 2586.5999999996275,
+                "first-submit": 2629.0999999996275
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2587,
+                  0,
+                  161.69,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-guitar-nebula@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2802.7000000001863,
+                "midpoint": 2802.7000000001863
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2803,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:guitar-nebula",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2845.5999999996275,
+                "attached": 2853,
+                "first-visible": 2853.0999999996275,
+                "recognizable": 2853.0999999996275,
+                "first-submit": 2854.5
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2853,
+                  7.54,
+                  139,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "red-rectangle": {
+      "runs": [
+        {
+          "label": "catalogue-red-rectangle-outbound-r1-b360-hip-30089-tag-preflight",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04b-5\\app\\dist",
+          "captures": [
+            {
+              "name": "incoming-cruise",
+              "file": "00-incoming-cruise.png",
+              "state": {
+                "phase": {
+                  "kind": "cruise",
+                  "elapsed": 887.8199307912288,
+                  "duration": 887.9199307912288
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+                "cardOpacity": 0,
+                "cardHidden": true,
+                "hud": "NEXT: RED RECTANGLE 00:01"
+              },
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141516462791513,
+                "distancePc": 503.82230931285534,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.016498653538803996,
+                  -0.14068798323680134
+                ],
+                "clipW": -982227584963.6675
+              }
+            },
+            {
+              "name": "demo-0.01",
+              "file": "01-demo-0.01.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 0.4399999999999977,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 0.088,
+                "cardHidden": false,
+                "hud": "NEXT: RED RECTANGLE 00:01"
+              },
+              "visitSeconds": 0.44,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141516292097474,
+                "distancePc": 503.8222697086397,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.016566033783127293,
+                  -0.1405805918112628
+                ],
+                "clipW": -982221218027.4644
+              }
+            },
+            {
+              "name": "demo-0.2",
+              "file": "02-demo-0.2.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 8.799999999999997,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "NEXT: RED RECTANGLE 00:01"
+              },
+              "visitSeconds": 8.8,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.14149149772427,
+                "distancePc": 503.81651698251187,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.028723468471269813,
+                  -0.12120166571933265
+                ],
+                "clipW": -980983455592.5481
+              }
+            },
+            {
+              "name": "demo-0.4",
+              "file": "03-demo-0.4.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 17.599999999999998,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:36"
+              },
+              "visitSeconds": 17.6,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141494125918697,
+                "distancePc": 503.8171267662503,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.13849334588798917,
+                  -0.17532291747837875
+                ],
+                "clipW": -995390221816.8247
+              }
+            },
+            {
+              "name": "demo-view",
+              "file": "04-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 21.999999999999996,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:36"
+              },
+              "visitSeconds": 22,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141495808572483,
+                "distancePc": 503.8175171696101,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.2132373515893162,
+                  -0.19916726201038448
+                ],
+                "clipW": -995655571260.6511
+              }
+            },
+            {
+              "name": "demo-0.6",
+              "file": "05-demo-0.6.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 26.399999999999995,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:18"
+              },
+              "visitSeconds": 26.4,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141494383794202,
+                "distancePc": 503.81718659758997,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.2981614805013437,
+                  -0.2409470088253626
+                ],
+                "clipW": -990513910986.7842
+              }
+            },
+            {
+              "name": "demo-0.8",
+              "file": "06-demo-0.8.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 35.2,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:18"
+              },
+              "visitSeconds": 35.2,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141494657850188,
+                "distancePc": 503.81725018307435,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.4697758084105565,
+                  -0.31775963882316743
+                ],
+                "clipW": -965847257152.0698
+              }
+            },
+            {
+              "name": "demo-final",
+              "file": "07-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.89999999999999,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:18"
+              },
+              "visitSeconds": 43.9,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141533626043268,
+                "distancePc": 503.82629152477296,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.47865597691630396,
+                  -0.3022736740595496
+                ],
+                "clipW": -965280526313.99
+              }
+            },
+            {
+              "name": "join-after",
+              "file": "08-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 316
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 05:16"
+              },
+              "visitSeconds": 44.1,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.14153362703261,
+                "distancePc": 503.82629175432095,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.478658415818237,
+                  -0.3022694614345273
+                ],
+                "clipW": -965280355264.1392
+              }
+            },
+            {
+              "name": "dwell-view",
+              "file": "09-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 158.00000000000003,
+                  "duration": 316
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 05:16"
+              },
+              "visitSeconds": 202,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.14153362703261,
+                "distancePc": 503.82629175432095,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.478658415818237,
+                  -0.3022694614345273
+                ],
+                "clipW": -965280355264.1392
+              }
+            },
+            {
+              "name": "dwell-final",
+              "file": "10-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 315.9,
+                  "duration": 316
+                },
+                "recipe": "l-v16-red-rectangle@1",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.14153362703261,
+                "distancePc": 503.82629175432095,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.478658415818237,
+                  -0.3022694614345273
+                ],
+                "clipW": -965280355264.1392
+              }
+            },
+            {
+              "name": "departure-0s",
+              "file": "11-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-red-rectangle",
+                  "nextId": "l-v16-double-pulsar",
+                  "offset": [
+                    1982169545466,
+                    3133985118056,
+                    5239019735088
+                  ],
+                  "orientation": [
+                    -0.2235922178010617,
+                    0.14710944483624566,
+                    -0.048052142458249285,
+                    0.962318202562929
+                  ],
+                  "up": [
+                    0.026697848658602294,
+                    0.8953950234879494,
+                    -0.4444715702832037
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 38511488130494.164,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10
+                },
+                "recipe": "l-v16-double-pulsar@1",
+                "subjectSeconds": null,
+                "card": "\n        \n          \n            Post-AGB binary outflow | Optical reconstruction\n            Red Rectangle\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 710 pc (2,320 light-years)Representative waypointHD 44179 central binary\n        An equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141534769199328,
+                "distancePc": 503.82655676057715,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.47865875364540245,
+                  -0.30226958164233364
+                ],
+                "clipW": -965280300635.3986
+              }
+            },
+            {
+              "name": "departure-5s",
+              "file": "12-departure-5s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-red-rectangle",
+                  "nextId": "l-v16-double-pulsar",
+                  "offset": [
+                    1982169545466,
+                    3133985118056,
+                    5239019735088
+                  ],
+                  "orientation": [
+                    -0.2235922178010617,
+                    0.14710944483624566,
+                    -0.048052142458249285,
+                    0.962318202562929
+                  ],
+                  "up": [
+                    0.026697848658602294,
+                    0.8953950234879494,
+                    -0.4444715702832037
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 38511488130494.164,
+                  "elapsed": 5,
+                  "duration": 10
+                },
+                "recipe": "l-v16-double-pulsar@1",
+                "subjectSeconds": null,
+                "card": "\n        \n          \n            Post-AGB binary outflow | Optical reconstruction\n            Red Rectangle\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 710 pc (2,320 light-years)Representative waypointHD 44179 central binary\n        An equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 365,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 8.817585901938388,
+                "distancePc": 434.0015514670364,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.6721813739930463,
+                  -0.23478778814812967
+                ],
+                "clipW": -926399627747.1057
+              }
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:red-rectangle",
+              "episode": 5,
+              "milestones": {
+                "requested": 1896.3000000002794,
+                "eligible": 2001.9000000003725,
+                "program-ready": 2159.3000000002794,
+                "attached": 2178.5,
+                "first-visible": 2178.600000000093,
+                "recognizable": 2178.600000000093,
+                "first-submit": 2180.3000000002794
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2179,
+                  5.34,
+                  133.94,
+                  1
+                ],
+                [
+                  3208,
+                  6.66,
+                  141.63,
+                  1
+                ],
+                [
+                  4239,
+                  6.56,
+                  140.17,
+                  1
+                ],
+                [
+                  5239,
+                  4.74,
+                  126.76,
+                  1
+                ],
+                [
+                  6267,
+                  4.74,
+                  126.76,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-red-rectangle@1",
+              "episode": 6,
+              "milestones": {
+                "eligible": 5205.800000000279,
+                "resource-requested": 5205.800000000279,
+                "resource-ready": 5205.800000000279,
+                "resource-attached": 5205.800000000279,
+                "midpoint": 5572.4000000003725
+              },
+              "notes": {
+                "resources": "layer:red-rectangle"
+              },
+              "samples": [
+                [
+                  5206,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  6234,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "catalogue-red-rectangle-outbound-r2-b360-hip-30089-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "incoming-cruise",
+              "file": "00-incoming-cruise.png",
+              "state": {
+                "phase": {
+                  "kind": "cruise",
+                  "elapsed": 887.8199307912288,
+                  "duration": 887.9199307912288
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+                "cardOpacity": 0,
+                "cardHidden": true,
+                "hud": "CRUISE: RED RECTANGLE 00:10"
+              },
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141516462791513,
+                "distancePc": 503.82230931285534,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.016498653538803996,
+                  -0.14068798323680134
+                ],
+                "clipW": -982227584963.6675
+              }
+            },
+            {
+              "name": "demo-0.01",
+              "file": "01-demo-0.01.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 0.4399999999999977,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 0.088,
+                "cardHidden": false,
+                "hud": "CRUISE: RED RECTANGLE 00:10"
+              },
+              "visitSeconds": 0.44,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141516292097474,
+                "distancePc": 503.8222697086397,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.016566033783127293,
+                  -0.1405805918112628
+                ],
+                "clipW": -982221218027.4644
+              }
+            },
+            {
+              "name": "demo-0.2",
+              "file": "02-demo-0.2.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 8.799999999999997,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:36"
+              },
+              "visitSeconds": 8.8,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.14149149772427,
+                "distancePc": 503.81651698251187,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.028723468471269813,
+                  -0.12120166571933265
+                ],
+                "clipW": -980983455592.5481
+              }
+            },
+            {
+              "name": "demo-0.4",
+              "file": "03-demo-0.4.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 17.599999999999998,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:36"
+              },
+              "visitSeconds": 17.6,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141494125918697,
+                "distancePc": 503.8171267662503,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.13849334588798917,
+                  -0.17532291747837875
+                ],
+                "clipW": -995390221816.8247
+              }
+            },
+            {
+              "name": "demo-view",
+              "file": "04-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 21.999999999999996,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:23"
+              },
+              "visitSeconds": 22,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141495808572483,
+                "distancePc": 503.8175171696101,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.2132373515893162,
+                  -0.19916726201038448
+                ],
+                "clipW": -995655571260.6511
+              }
+            },
+            {
+              "name": "demo-0.6",
+              "file": "05-demo-0.6.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 26.399999999999995,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:23"
+              },
+              "visitSeconds": 26.4,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141494383794202,
+                "distancePc": 503.81718659758997,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.2981614805013437,
+                  -0.2409470088253626
+                ],
+                "clipW": -990513910986.7842
+              }
+            },
+            {
+              "name": "demo-0.8",
+              "file": "06-demo-0.8.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 35.2,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:23"
+              },
+              "visitSeconds": 35.2,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141494657850188,
+                "distancePc": 503.81725018307435,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.4697758084105565,
+                  -0.31775963882316743
+                ],
+                "clipW": -965847257152.0698
+              }
+            },
+            {
+              "name": "demo-final",
+              "file": "07-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.89999999999999,
+                  "duration": 44
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": null,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 43.9,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141533626043268,
+                "distancePc": 503.82629152477296,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.47865597691630396,
+                  -0.3022736740595496
+                ],
+                "clipW": -965280526313.99
+              }
+            },
+            {
+              "name": "join-after",
+              "file": "08-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 316
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 44.1,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.14153362703261,
+                "distancePc": 503.82629175432095,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.47865847224231883,
+                  -0.30226946125420545
+                ],
+                "clipW": -965280360352.7402
+              }
+            },
+            {
+              "name": "dwell-view",
+              "file": "09-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 158.00000000000003,
+                  "duration": 316
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": 158.00000000000003,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 02:38"
+              },
+              "visitSeconds": 202,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 9.141529845721996,
+                "distancePc": 503.8254144131961,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.5124552090048673,
+                  -0.3022701556881314
+                ],
+                "clipW": -959164808526.7415
+              }
+            },
+            {
+              "name": "dwell-final",
+              "file": "10-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 315.9,
+                  "duration": 316
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": 315.9,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 02:38"
+              },
+              "visitSeconds": 359.9,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 8.81506787741487,
+                "distancePc": 433.49857792115773,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.5467091928544643,
+                  -0.302270798192537
+                ],
+                "clipW": -952390925418.5828
+              }
+            },
+            {
+              "name": "departure-0s",
+              "file": "11-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-red-rectangle",
+                  "nextId": "l-v16-double-pulsar",
+                  "offset": [
+                    2298440563723,
+                    3075619757988,
+                    5143531927680
+                  ],
+                  "orientation": [
+                    -0.22280733974584258,
+                    0.17118654704970865,
+                    -0.05734611577810644,
+                    0.9579997278025411
+                  ],
+                  "up": [
+                    0.03359188831507375,
+                    0.8941366247210896,
+                    -0.4465325087513848
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 38511488130468.97,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 316
+                  }
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 316.1,
+                "card": "\n        \n          \n            Post-AGB binary outflow | Optical reconstruction\n            Red Rectangle\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 710 pc (2,320 light-years)Representative waypointHD 44179 central binaryViewReconstructed walls, rungs and obscured waist\n        An equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "OBSERVING: RED RECTANGLE \u00b7 DEPARTS IN 02:38"
+              },
+              "visitSeconds": 360.1,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 8.815069346370432,
+                "distancePc": 433.49887117395684,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.5467096486879364,
+                  -0.30227092175329306
+                ],
+                "clipW": -952390844146.0815
+              }
+            },
+            {
+              "name": "departure-5s",
+              "file": "12-departure-5s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-red-rectangle",
+                  "nextId": "l-v16-double-pulsar",
+                  "offset": [
+                    2298440563723,
+                    3075619757988,
+                    5143531927680
+                  ],
+                  "orientation": [
+                    -0.22280733974584258,
+                    0.17118654704970865,
+                    -0.05734611577810644,
+                    0.9579997278025411
+                  ],
+                  "up": [
+                    0.03359188831507375,
+                    0.8941366247210896,
+                    -0.4465325087513848
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 38511488130468.97,
+                  "elapsed": 5,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 316
+                  }
+                },
+                "recipe": "l-v16-double-pulsar@2",
+                "subjectSeconds": 321,
+                "card": "\n        \n          \n            Post-AGB binary outflow | Optical reconstruction\n            Red Rectangle\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 710 pc (2,320 light-years)Representative waypointHD 44179 central binaryViewReconstructed walls, rungs and obscured waist\n        An equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "CRUISE: DOUBLE PULSAR 00:05"
+              },
+              "visitSeconds": 365,
+              "catalogue": {
+                "hip": 30089,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 8.817529195670785,
+                "distancePc": 433.9902180111429,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.7407510322645307,
+                  -0.2403057141590408
+                ],
+                "clipW": -907775301174.5554
+              }
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:red-rectangle",
+              "episode": 5,
+              "milestones": {
+                "requested": 2215.7999999998137,
+                "eligible": 2322.100000000559,
+                "program-ready": 2487.2999999998137,
+                "attached": 2507.7999999998137,
+                "first-visible": 2507.7999999998137,
+                "recognizable": 2507.7999999998137,
+                "first-submit": 2509.7000000001863
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2508,
+                  5.34,
+                  133.94,
+                  1
+                ],
+                [
+                  3535,
+                  6.66,
+                  141.63,
+                  1
+                ],
+                [
+                  4536,
+                  6.56,
+                  140.17,
+                  1
+                ],
+                [
+                  5568,
+                  4.74,
+                  126.76,
+                  1
+                ],
+                [
+                  6568,
+                  4.74,
+                  126.76,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-red-rectangle@2",
+              "episode": 6,
+              "milestones": {
+                "eligible": 5501.600000000559,
+                "resource-requested": 5501.600000000559,
+                "resource-ready": 5501.600000000559,
+                "resource-attached": 5501.600000000559,
+                "midpoint": 5870.200000000186
+              },
+              "notes": {
+                "resources": "layer:red-rectangle"
+              },
+              "samples": [
+                [
+                  5502,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  6535,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-red-rectangle-inbound-r2-b3600-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 3555.9,
+                  "duration": 3556
+                },
+                "recipe": "l-v16-red-rectangle@2",
+                "subjectSeconds": 3555.9,
+                "card": "POST-AGB BINARY OUTFLOW | OPTICAL RECONSTRUCTION\nRed Rectangle\nIllustrative encounter\nNavigation distance\nProvisional: 710 pc (2,320 light-years)\nRepresentative waypoint\nHD 44179 central binary\nView\nReconstructed walls, rungs and obscured waist\n\nAn equatorial dust disc hides the central binary. Warm scattered light traces the disc edges and forms an X above and below it. Bright rungs cross the lobes. The walls and waist are reconstructed in depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: RED RECTANGLE 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:double-pulsar",
+              "episode": 1,
+              "milestones": {
+                "requested": 1129.5,
+                "program-ready": 2373.7999999998137,
+                "eligible": 2520.5999999996275,
+                "attached": 2520.7000000001863,
+                "first-visible": 2520.899999999441,
+                "recognizable": 2520.899999999441,
+                "first-submit": 2564.7999999998137
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2521,
+                  0,
+                  205.27,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-red-rectangle@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2735.7999999998137,
+                "midpoint": 2735.7999999998137
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2736,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:red-rectangle",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2787.399999999441,
+                "attached": 2793.5,
+                "first-visible": 2793.5999999996275,
+                "recognizable": 2793.5999999996275,
+                "first-submit": 2795.0999999996275
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2794,
+                  4.73,
+                  126.76,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "mira": {
+      "runs": [
+        {
+          "label": "catalogue-mira-outbound-r1-b360-hip-10826-tag-final-control",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "incoming-cruise",
+              "file": "00-incoming-cruise.png",
+              "state": {
+                "phase": {
+                  "kind": "cruise",
+                  "elapsed": 832.8517612812219,
+                  "duration": 832.9517612812219
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+                "cardOpacity": 0,
+                "cardHidden": true,
+                "hud": "CRUISE: MIRA AND ITS ULTRAVIOLET WAKE 00:10"
+              },
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.502066314991278,
+                "distancePc": 93.02316205054838,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  -0.2300349082491131,
+                  0.5477193052032665
+                ],
+                "clipW": 952771047511.2297
+              }
+            },
+            {
+              "name": "demo-0.01",
+              "file": "01-demo-0.01.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 0.46000000000000085,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 0.092,
+                "cardHidden": false,
+                "hud": "CRUISE: MIRA AND ITS ULTRAVIOLET WAKE 00:10"
+              },
+              "visitSeconds": 0.46,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.501945747761148,
+                "distancePc": 93.01799724459408,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  -0.23001834854518438,
+                  0.5475073737105104
+                ],
+                "clipW": 952795135792.0514
+              }
+            },
+            {
+              "name": "demo-0.2",
+              "file": "02-demo-0.2.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 9.200000000000003,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:37"
+              },
+              "visitSeconds": 9.200000000000001,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.482419285347595,
+                "distancePc": 92.18530397253394,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  -0.22615897844913047,
+                  0.5067522901680974
+                ],
+                "clipW": 957391998098.7365
+              }
+            },
+            {
+              "name": "demo-0.4",
+              "file": "03-demo-0.4.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 18.400000000000006,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:37"
+              },
+              "visitSeconds": 18.400000000000002,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.473220411339971,
+                "distancePc": 91.79561108051324,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  -0.22058895720806662,
+                  0.4010728179254635
+                ],
+                "clipW": 967452030450.304
+              }
+            },
+            {
+              "name": "demo-0.6",
+              "file": "04-demo-0.6.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 27.6,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:19"
+              },
+              "visitSeconds": 27.599999999999998,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.464659211665051,
+                "distancePc": 91.43441220527544,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  -0.21063273080793957,
+                  0.3026891542065288
+                ],
+                "clipW": 975708727603.7704
+              }
+            },
+            {
+              "name": "demo-view",
+              "file": "05-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 36.34,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:19"
+              },
+              "visitSeconds": 36.34,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.449955153563067,
+                "distancePc": 90.81735845560728,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  -0.1507567547629476,
+                  0.34107018347446877
+                ],
+                "clipW": 980150120100.276
+              }
+            },
+            {
+              "name": "demo-0.8",
+              "file": "06-demo-0.8.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 36.80000000000001,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:19"
+              },
+              "visitSeconds": 36.800000000000004,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.450354721825661,
+                "distancePc": 90.83407111232522,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  -0.147249573143501,
+                  0.34197769822759194
+                ],
+                "clipW": 980424944398.9985
+              }
+            },
+            {
+              "name": "demo-final",
+              "file": "07-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 45.900000000000006,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 45.9,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.509881545492034,
+                "distancePc": 93.35855994458241,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  0.17328131069032585,
+                  0.42771006970886916
+                ],
+                "clipW": 971096666803.0795
+              }
+            },
+            {
+              "name": "join-after",
+              "file": "08-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 46,
+                  "elapsed": 0.09899999999998954,
+                  "duration": 314
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 0.0198,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 46.1,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.509900452930742,
+                "distancePc": 93.35937283952279,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  0.1733436008936277,
+                  0.42772573686964477
+                ],
+                "clipW": 971088531986.2993
+              }
+            },
+            {
+              "name": "dwell-view",
+              "file": "09-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 46,
+                  "elapsed": 156.999,
+                  "duration": 314
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 203,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.509900452930742,
+                "distancePc": 93.35937283952279,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  0.1733436008936277,
+                  0.42772573686964477
+                ],
+                "clipW": 971088531986.2993
+              }
+            },
+            {
+              "name": "dwell-final",
+              "file": "10-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 46,
+                  "elapsed": 313.899,
+                  "duration": 314
+                },
+                "recipe": "l-v16-mira@1",
+                "subjectSeconds": null,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 0.0202,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.509900452930742,
+                "distancePc": 93.35937283952279,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  0.1733436008936277,
+                  0.42772573686964477
+                ],
+                "clipW": 971088531986.2993
+              }
+            },
+            {
+              "name": "departure-0s",
+              "file": "11-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-mira",
+                  "nextId": "l-pleiades",
+                  "offset": [
+                    -142967425710248.5,
+                    87150701078844.88,
+                    129653772382540.5
+                  ],
+                  "orientation": [
+                    -0.23782337517388508,
+                    -0.3810914543578996,
+                    0.05210600008058829,
+                    0.8919048774347431
+                  ],
+                  "up": [
+                    0.08831772061965687,
+                    0.8814500139530065,
+                    -0.46394595927413024
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 1270598712185651.5,
+                  "elapsed": 0.09800000000004638,
+                  "duration": 10
+                },
+                "recipe": null,
+                "subjectSeconds": null,
+                "card": "\n        \n          \n            Evolved binary and bow shock | Ultraviolet false colour\n            Mira and its ultraviolet wake\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 91.7 pc (299 light-years)Measurement interval82.4 to 103 pcRepresentative waypointMira A (Omicron Ceti)\n        Mira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.\n      ",
+                "cardOpacity": 0.0202,
+                "cardHidden": true,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.5101200135365715,
+                "distancePc": 93.36881301324935,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  0.13706595484743936,
+                  0.4276750020844735
+                ],
+                "clipW": 971095448518.2449
+              }
+            },
+            {
+              "name": "departure-5s",
+              "file": "12-departure-5s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-mira",
+                  "nextId": "l-pleiades",
+                  "offset": [
+                    -142967425710248.5,
+                    87150701078844.88,
+                    129653772382540.5
+                  ],
+                  "orientation": [
+                    -0.23782337517388508,
+                    -0.3810914543578996,
+                    0.05210600008058829,
+                    0.8919048774347431
+                  ],
+                  "up": [
+                    0.08831772061965687,
+                    0.8814500139530065,
+                    -0.46394595927413024
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 1270598712185651.5,
+                  "elapsed": 4.998000000000024,
+                  "duration": 10
+                },
+                "recipe": null,
+                "subjectSeconds": null,
+                "card": "\n        \n          \n            Evolved binary and bow shock | Ultraviolet false colour\n            Mira and its ultraviolet wake\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 91.7 pc (299 light-years)Measurement interval82.4 to 103 pcRepresentative waypointMira A (Omicron Ceti)\n        Mira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.\n      ",
+                "cardOpacity": 0.0202,
+                "cardHidden": true,
+                "hud": "CRUISE: PLEIADES (M45) 00:06"
+              },
+              "visitSeconds": 365,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": false,
+                "masked": false,
+                "opacity": 1,
+                "magnitude": 6.86491906461284,
+                "distancePc": 109.94149744411344,
+                "inView": true,
+                "drawable": true,
+                "projectedVisible": true,
+                "ndc": [
+                  0.1711645487904424,
+                  0.21047080882637328
+                ],
+                "clipW": 977047227251.5686
+              }
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:mira",
+              "episode": 3,
+              "milestones": {
+                "requested": 3081.7000000001863,
+                "eligible": 3119.800000000745,
+                "program-ready": 3379.2000000001863,
+                "attached": 3406.2000000001863,
+                "first-visible": 3406.4000000003725,
+                "recognizable": 3406.4000000003725,
+                "first-submit": 3409.4000000003725
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  3406,
+                  5.83,
+                  141.06,
+                  1
+                ],
+                [
+                  4437,
+                  0.62,
+                  182.73,
+                  1
+                ],
+                [
+                  5471,
+                  16.36,
+                  228.47,
+                  1
+                ],
+                [
+                  6503,
+                  2.46,
+                  137.98,
+                  1
+                ],
+                [
+                  7536,
+                  2.46,
+                  137.78,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-mira@1",
+              "episode": 4,
+              "milestones": {
+                "eligible": 6135.600000000559,
+                "resource-requested": 6135.600000000559,
+                "resource-ready": 6135.600000000559,
+                "resource-attached": 6135.700000000186,
+                "midpoint": 6868.9000000003725
+              },
+              "notes": {
+                "resources": "layer:mira"
+              },
+              "samples": [
+                [
+                  6136,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  7170,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "catalogue-mira-outbound-r2-b360-hip-10826-tag-card-clear",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app-final\\dist",
+          "captures": [
+            {
+              "name": "incoming-cruise",
+              "file": "00-incoming-cruise.png",
+              "state": {
+                "phase": {
+                  "kind": "cruise",
+                  "elapsed": 832.8517612812219,
+                  "duration": 832.9517612812219
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+                "cardOpacity": 0,
+                "cardHidden": true,
+                "hud": "CRUISE: MIRA AND ITS ULTRAVIOLET WAKE 00:10"
+              },
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.502066314991278,
+                "distancePc": 93.02316205054838,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.5155419887627121,
+                  0.42447197508107176
+                ],
+                "clipW": -904678611984.0215
+              }
+            },
+            {
+              "name": "demo-0.01",
+              "file": "01-demo-0.01.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 0.46000000000000085,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 0.092,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:46"
+              },
+              "visitSeconds": 0.46,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.501945747761148,
+                "distancePc": 93.01799724459408,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.5149197954253715,
+                  0.42379212212814643
+                ],
+                "clipW": -904888221311.3472
+              }
+            },
+            {
+              "name": "demo-0.2",
+              "file": "02-demo-0.2.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 9.200000000000003,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:46"
+              },
+              "visitSeconds": 9.200000000000001,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.482419285347595,
+                "distancePc": 92.18530397253394,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.42333857182701207,
+                  0.31525933828788405
+                ],
+                "clipW": -934631238416.6958
+              }
+            },
+            {
+              "name": "demo-0.4",
+              "file": "03-demo-0.4.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 18.400000000000006,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:46"
+              },
+              "visitSeconds": 18.400000000000002,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.473220411339971,
+                "distancePc": 91.79561108051324,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.3288638963576727,
+                  0.15151304123658943
+                ],
+                "clipW": -962555212265.6785
+              }
+            },
+            {
+              "name": "demo-0.6",
+              "file": "04-demo-0.6.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 27.6,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:19"
+              },
+              "visitSeconds": 27.599999999999998,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.464659211665051,
+                "distancePc": 91.43441220527544,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.24010438310419552,
+                  0.012357978630190123
+                ],
+                "clipW": -980744802460.6858
+              }
+            },
+            {
+              "name": "demo-view",
+              "file": "05-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 36.34,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:19"
+              },
+              "visitSeconds": 36.34,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.449955153563067,
+                "distancePc": 90.81735845560728,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.0349053780058369,
+                  0.07537247297308908
+                ],
+                "clipW": -998965283396.9431
+              }
+            },
+            {
+              "name": "demo-0.8",
+              "file": "06-demo-0.8.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 36.80000000000001,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:10"
+              },
+              "visitSeconds": 36.800000000000004,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.450354721825661,
+                "distancePc": 90.83407111232522,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.03080123795530427,
+                  0.07700561681909333
+                ],
+                "clipW": -999030722497.4656
+              }
+            },
+            {
+              "name": "demo-final",
+              "file": "07-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 45.900000000000006,
+                  "duration": 46
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:10"
+              },
+              "visitSeconds": 45.9,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.509881545492034,
+                "distancePc": 93.35855994458241,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.42701538030031544,
+                  0.28856385248487
+                ],
+                "clipW": -935185436158.2589
+              }
+            },
+            {
+              "name": "join-after",
+              "file": "08-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 46,
+                  "elapsed": 0.09899999999998954,
+                  "duration": 314
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 0.09899999999998954,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 SEQUENCE ENDS IN 00:10"
+              },
+              "visitSeconds": 46.1,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.509900452131983,
+                "distancePc": 93.35937280518132,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.4271408748075111,
+                  0.2886325174328344
+                ],
+                "clipW": -935151795981.7479
+              }
+            },
+            {
+              "name": "dwell-view",
+              "file": "09-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 46,
+                  "elapsed": 156.999,
+                  "duration": 314
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 156.999,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 DEPARTS IN 05:14"
+              },
+              "visitSeconds": 203,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.508532241312961,
+                "distancePc": 93.30056705208446,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.5318482162288882,
+                  0.2910320823863697
+                ],
+                "clipW": -908037863779.1013
+              }
+            },
+            {
+              "name": "dwell-final",
+              "file": "10-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 46,
+                  "elapsed": 313.899,
+                  "duration": 314
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 313.899,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 0.0202,
+                "cardHidden": false,
+                "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 DEPARTS IN 05:14"
+              },
+              "visitSeconds": 359.9,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.506890984523473,
+                "distancePc": 93.23007463730532,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.6413036830973208,
+                  0.2940647218581128
+                ],
+                "clipW": -876572959000.1469
+              }
+            },
+            {
+              "name": "departure-0s",
+              "file": "11-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-mira",
+                  "nextId": "l-pleiades",
+                  "offset": [
+                    -128976183167410,
+                    91687183350149.12,
+                    140725387868196.25
+                  ],
+                  "orientation": [
+                    -0.24093850344325882,
+                    -0.3412357279050087,
+                    0.04421651623052385,
+                    0.9074975015128679
+                  ],
+                  "up": [
+                    0.08418089519600061,
+                    0.8799870745019172,
+                    -0.4674786899887066
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 1270598712185626,
+                  "elapsed": 0.09800000000004638,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 314
+                  }
+                },
+                "recipe": null,
+                "subjectSeconds": 314.09800000000007,
+                "card": "\n        \n          \n            Evolved binary and bow shock | Ultraviolet false colour\n            Mira and its ultraviolet wake\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 91.7 pc (299 light-years)Measurement interval82.4 to 103 pcRepresentative waypointMira A (Omicron Ceti)ViewReconstructed bow and ultraviolet wake\n        Mira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.\n      ",
+                "cardOpacity": 0.0202,
+                "cardHidden": true,
+                "hud": "CRUISE: PLEIADES (M45) 00:10"
+              },
+              "visitSeconds": 360.1,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.5071068448649605,
+                "distancePc": 93.23934285363795,
+                "inView": false,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  0.6031818020006978,
+                  0.2944795373342802
+                ],
+                "clipW": -876302150437.1929
+              }
+            },
+            {
+              "name": "departure-5s",
+              "file": "12-departure-5s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-mira",
+                  "nextId": "l-pleiades",
+                  "offset": [
+                    -128976183167410,
+                    91687183350149.12,
+                    140725387868196.25
+                  ],
+                  "orientation": [
+                    -0.24093850344325882,
+                    -0.3412357279050087,
+                    0.04421651623052385,
+                    0.9074975015128679
+                  ],
+                  "up": [
+                    0.08418089519600061,
+                    0.8799870745019172,
+                    -0.4674786899887066
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 1270598712185626,
+                  "elapsed": 4.998000000000024,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 314
+                  }
+                },
+                "recipe": null,
+                "subjectSeconds": 318.99800000000005,
+                "card": "\n        \n          \n            Evolved binary and bow shock | Ultraviolet false colour\n            Mira and its ultraviolet wake\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distanceProvisional: 91.7 pc (299 light-years)Measurement interval82.4 to 103 pcRepresentative waypointMira A (Omicron Ceti)ViewReconstructed bow and ultraviolet wake\n        Mira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.\n      ",
+                "cardOpacity": 0.0202,
+                "cardHidden": true,
+                "hud": "CRUISE: PLEIADES (M45) 00:10"
+              },
+              "visitSeconds": 365,
+              "catalogue": {
+                "hip": 10826,
+                "target": false,
+                "second": true,
+                "masked": false,
+                "opacity": 0,
+                "magnitude": 6.441798253906087,
+                "distancePc": 90.47685287403739,
+                "inView": true,
+                "drawable": false,
+                "projectedVisible": false,
+                "ndc": [
+                  -0.5917642342161764,
+                  -0.5114777515542939
+                ],
+                "clipW": 896113879873.5898
+              }
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:mira",
+              "episode": 3,
+              "milestones": {
+                "requested": 2691.7999999998137,
+                "eligible": 2727.899999999441,
+                "program-ready": 2966.2999999998137,
+                "attached": 2973,
+                "first-visible": 2973.199999999255,
+                "recognizable": 2973.199999999255,
+                "first-submit": 2976.2999999998137
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2973,
+                  5.83,
+                  141.06,
+                  1
+                ],
+                [
+                  4003,
+                  4.9,
+                  164.87,
+                  1
+                ],
+                [
+                  5036,
+                  16.52,
+                  229.48,
+                  1
+                ],
+                [
+                  6069,
+                  2.47,
+                  137.99,
+                  1
+                ],
+                [
+                  7070,
+                  2.46,
+                  137.98,
+                  1
+                ],
+                [
+                  8104,
+                  5.77,
+                  39.25,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-mira@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 6135.799999999814,
+                "resource-requested": 6135.799999999814,
+                "resource-ready": 6135.799999999814,
+                "resource-attached": 6135.799999999814,
+                "midpoint": 6972.0999999996275
+              },
+              "notes": {
+                "resources": "layer:mira"
+              },
+              "samples": [
+                [
+                  6136,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  7169,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-mira-inbound-r2-b3600-tag-card-clear",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app-final\\dist",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 46,
+                  "elapsed": 3553.9,
+                  "duration": 3554
+                },
+                "recipe": "l-v16-mira@2",
+                "subjectSeconds": 3553.9,
+                "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: MIRA AND ITS ULTRAVIOLET WAKE 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "observation:l-v16-mira@2",
+              "episode": 2,
+              "milestones": {
+                "eligible": 2642,
+                "midpoint": 2642
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2642,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:mira",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2666.100000000559,
+                "attached": 2668.7000000001863,
+                "first-visible": 2668.9000000003725,
+                "recognizable": 2668.9000000003725,
+                "first-submit": 2669.9000000003725
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2669,
+                  2.46,
+                  137.98,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "at": "clip-start",
+        "seconds": 260,
+        "fps": 0.1,
+        "deterministic": true,
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app-final\\dist",
+        "frameDurationMs": 180,
+        "frames": 26,
+        "visitStepSeconds": 10
+      }
+    },
+    "taffy": {
+      "runs": [
+        {
+          "label": "baseline-taffy-outbound-r1-b360-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "demo-view",
+              "file": "00-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22,
+                  "duration": 44
+                },
+                "recipe": "l-v16-taffy@1",
+                "subjectSeconds": null,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: TAFFY GALAXIES 00:10"
+              },
+              "visitSeconds": 22
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.9,
+                  "duration": 44
+                },
+                "recipe": "l-v16-taffy@1",
+                "subjectSeconds": null,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: TAFFY GALAXIES 00:10"
+              },
+              "visitSeconds": 43.9
+            },
+            {
+              "name": "dwell-view",
+              "file": "02-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 158,
+                  "duration": 316
+                },
+                "recipe": "l-v16-taffy@1",
+                "subjectSeconds": null,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: TAFFY GALAXIES \u00b7 DEPARTS IN 02:38"
+              },
+              "visitSeconds": 202
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:perseus-filaments",
+              "episode": 1,
+              "milestones": {
+                "requested": 1059.5,
+                "program-ready": 2271.7000000001863,
+                "eligible": 2466.9000000003725,
+                "attached": 2472.300000000745,
+                "first-visible": 2472.4000000003725,
+                "recognizable": 2472.4000000003725,
+                "first-submit": 2497.5
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2472,
+                  0,
+                  150.65,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:taffy",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2571.5,
+                "attached": 2577.800000000745,
+                "first-visible": 2577.800000000745,
+                "recognizable": 2577.800000000745,
+                "first-submit": 2578.9000000003725
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2578,
+                  1.51,
+                  138.23,
+                  1
+                ],
+                [
+                  3603,
+                  0.84,
+                  139.21,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-taffy@1",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3370.800000000745,
+                "midpoint": 3370.800000000745
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3371,
+                  180,
+                  0,
+                  0.5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chronology-taffy-outbound-r2-b360-tag-card-clear",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app-final\\dist",
+          "captures": [
+            {
+              "name": "demo-view",
+              "file": "00-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22,
+                  "duration": 44
+                },
+                "recipe": "l-v16-taffy@2",
+                "subjectSeconds": null,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\nView\nReconstructed discs and molecular bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: TAFFY GALAXIES 00:10"
+              },
+              "visitSeconds": 22
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 43.9,
+                  "duration": 44
+                },
+                "recipe": "l-v16-taffy@2",
+                "subjectSeconds": null,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\nView\nReconstructed discs and molecular bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: TAFFY GALAXIES 00:10"
+              },
+              "visitSeconds": 43.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 316
+                },
+                "recipe": "l-v16-taffy@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\nView\nReconstructed discs and molecular bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: TAFFY GALAXIES \u00b7 DEPARTS IN 05:16"
+              },
+              "visitSeconds": 44.1
+            },
+            {
+              "name": "dwell-view",
+              "file": "03-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 158.00000000000003,
+                  "duration": 316
+                },
+                "recipe": "l-v16-taffy@2",
+                "subjectSeconds": 158.00000000000003,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\nView\nReconstructed discs and molecular bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: TAFFY GALAXIES \u00b7 DEPARTS IN 05:16"
+              },
+              "visitSeconds": 202
+            },
+            {
+              "name": "dwell-final",
+              "file": "04-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 315.9,
+                  "duration": 316
+                },
+                "recipe": "l-v16-taffy@2",
+                "subjectSeconds": 315.9,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\nView\nReconstructed discs and molecular bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: TAFFY GALAXIES \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "05-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-taffy",
+                  "nextId": "galaxy:g56",
+                  "offset": [
+                    -2877705933367804000,
+                    -506936380557754400,
+                    1262623660049891300
+                  ],
+                  "orientation": [
+                    -0.06824460775649525,
+                    -0.5437568182597464,
+                    0.25909454541557225,
+                    0.7953245957746418
+                  ],
+                  "up": [
+                    -0.3379115876459966,
+                    0.8564253800961201,
+                    -0.390322081442721
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 19098853364337807000,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 316
+                  }
+                },
+                "recipe": null,
+                "subjectSeconds": 316.1,
+                "card": "\n        \n          \n            Galaxy collision | CO emission in false colour\n            Taffy Galaxies\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 203 million light-yearsLight-travel distance202 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointChandra Taffy Bridge extraction fieldDistance proxyUGC 12914 recession, adopted for the bridgeViewReconstructed discs and molecular bridge\n        Cold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "OBSERVING: TAFFY GALAXIES \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:perseus-filaments",
+              "episode": 1,
+              "milestones": {
+                "requested": 1047.7999999998137,
+                "program-ready": 1852.2000000001863,
+                "eligible": 2373.7999999998137,
+                "attached": 2377.7999999998137,
+                "first-visible": 2377.9000000003725,
+                "recognizable": 2377.9000000003725,
+                "first-submit": 2404.2999999998137
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2378,
+                  0,
+                  150.65,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:taffy",
+              "episode": 3,
+              "milestones": {
+                "requested": 2467.7999999998137,
+                "program-ready": 2468.7000000001863,
+                "eligible": 2513,
+                "attached": 2517.7000000001863,
+                "first-visible": 2517.7000000001863,
+                "recognizable": 2517.7000000001863,
+                "first-submit": 2518.4000000003725
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2518,
+                  0.82,
+                  223.76,
+                  1
+                ],
+                [
+                  3534,
+                  0.84,
+                  139.21,
+                  1
+                ],
+                [
+                  4567,
+                  0.84,
+                  139.21,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-taffy@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3367.4000000003725,
+                "resource-requested": 3367.4000000003725,
+                "resource-ready": 3367.4000000003725,
+                "resource-attached": 3367.4000000003725,
+                "midpoint": 3800.5999999996275
+              },
+              "notes": {
+                "resources": "layer:taffy"
+              },
+              "samples": [
+                [
+                  3367,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  4367,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-taffy-inbound-r2-b3600-tag-card-clear",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app-final\\dist",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 44,
+                  "elapsed": 3555.9,
+                  "duration": 3556
+                },
+                "recipe": "l-v16-taffy@2",
+                "subjectSeconds": 3555.9,
+                "card": "GALAXY COLLISION | CO EMISSION IN FALSE COLOUR\nTaffy Galaxies\nIllustrative encounter\nNavigation (comoving)\nProvisional: 203 million light-years\nLight-travel distance\n202 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nChandra Taffy Bridge extraction field\nDistance proxy\nUGC 12914 recession, adopted for the bridge\nView\nReconstructed discs and molecular bridge\n\nCold molecular gas forms a turbulent bridge between UGC 12914 and UGC 12915. The discs frame the bridge. Sparse bright knots represent the limited star formation seen between them.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: TAFFY GALAXIES 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:taffy",
+              "episode": 2,
+              "milestones": {
+                "eligible": 2538.5,
+                "attached": 2543.0999999996275,
+                "first-visible": 2543.2999999998137,
+                "recognizable": 2543.2999999998137,
+                "first-submit": 2544.399999999441
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2543,
+                  1.5,
+                  138.23,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-taffy@2",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2880.7999999998137,
+                "midpoint": 2880.7999999998137
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  2881,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "clip": {
+        "at": "clip-start",
+        "seconds": 260,
+        "fps": 0.1,
+        "deterministic": true,
+        "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app-final\\dist",
+        "frameDurationMs": 180,
+        "frames": 26,
+        "visitStepSeconds": 10
+      }
+    },
+    "3c321": {
+      "runs": [
+        {
+          "label": "baseline-3c321-outbound-r1-b360-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "demo-view",
+              "file": "00-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22.95,
+                  "duration": 45
+                },
+                "recipe": "l-v16-3c321@1",
+                "subjectSeconds": null,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: 3C 321 00:10"
+              },
+              "visitSeconds": 22.95
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 44.9,
+                  "duration": 45
+                },
+                "recipe": "l-v16-3c321@1",
+                "subjectSeconds": null,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: 3C 321 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 44.9
+            },
+            {
+              "name": "dwell-view",
+              "file": "02-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 45,
+                  "elapsed": 157.5,
+                  "duration": 315
+                },
+                "recipe": "l-v16-3c321@1",
+                "subjectSeconds": null,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: 3C 321 \u00b7 SEQUENCE ENDS IN 00:01"
+              },
+              "visitSeconds": 202.5
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:sloan-wall",
+              "episode": 1,
+              "milestones": {
+                "requested": 1092.7000000001863,
+                "program-ready": 1498.0999999996275,
+                "eligible": 2511.2999999998137,
+                "attached": 2514,
+                "first-visible": 2514,
+                "recognizable": 2514,
+                "first-submit": 2549.7000000001863
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2514,
+                  0,
+                  152.95,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:3c321",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2704.7000000001863,
+                "attached": 2709.7999999998137,
+                "first-visible": 2709.899999999441,
+                "recognizable": 2709.899999999441,
+                "first-submit": 2711.0999999996275
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2710,
+                  2.6,
+                  207.06,
+                  1
+                ],
+                [
+                  3738,
+                  2.47,
+                  134.02,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-3c321@1",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3537.5999999996275,
+                "midpoint": 3537.5999999996275
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3538,
+                  180,
+                  0,
+                  0.5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chronology-3c321-outbound-r2-b360-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "demo-view",
+              "file": "00-demo-view.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 22.95,
+                  "duration": 45
+                },
+                "recipe": "l-v16-3c321@2",
+                "subjectSeconds": null,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\nView\nReconstructed jet bend and companion\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: 3C 321 00:10"
+              },
+              "visitSeconds": 22.95
+            },
+            {
+              "name": "demo-final",
+              "file": "01-demo-final.png",
+              "state": {
+                "phase": {
+                  "kind": "demonstration",
+                  "elapsed": 44.9,
+                  "duration": 45
+                },
+                "recipe": "l-v16-3c321@2",
+                "subjectSeconds": null,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\nView\nReconstructed jet bend and companion\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "CRUISE: 3C 321 00:10"
+              },
+              "visitSeconds": 44.9
+            },
+            {
+              "name": "join-after",
+              "file": "02-join-after.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 45,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 315
+                },
+                "recipe": "l-v16-3c321@2",
+                "subjectSeconds": 0.10000000000002274,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\nView\nReconstructed jet bend and companion\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: 3C 321 \u00b7 DEPARTS IN 05:15"
+              },
+              "visitSeconds": 45.1
+            },
+            {
+              "name": "dwell-view",
+              "file": "03-dwell-view.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 45,
+                  "elapsed": 157.50000000000003,
+                  "duration": 315
+                },
+                "recipe": "l-v16-3c321@2",
+                "subjectSeconds": 157.50000000000003,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\nView\nReconstructed jet bend and companion\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 1,
+                "cardHidden": false,
+                "hud": "OBSERVING: 3C 321 \u00b7 DEPARTS IN 05:15"
+              },
+              "visitSeconds": 202.5
+            },
+            {
+              "name": "dwell-final",
+              "file": "04-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 45,
+                  "elapsed": 314.9,
+                  "duration": 315
+                },
+                "recipe": "l-v16-3c321@2",
+                "subjectSeconds": 314.9,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\nView\nReconstructed jet bend and companion\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "OBSERVING: 3C 321 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 359.9
+            },
+            {
+              "name": "departure-0s",
+              "file": "05-departure-0s.png",
+              "state": {
+                "phase": {
+                  "kind": "departure",
+                  "sourceId": "l-v16-3c321",
+                  "nextId": "l-tadpole",
+                  "offset": [
+                    680810373945753600,
+                    -1402316513004748800,
+                    -1471625084536881200
+                  ],
+                  "orientation": [
+                    0.050349381060783904,
+                    0.908238792862062,
+                    -0.3648458587035058,
+                    0.1986321584088588
+                  ],
+                  "up": [
+                    0.23639876295361845,
+                    0.7287048784273948,
+                    -0.6427323121098818
+                  ],
+                  "orbitRate": 0,
+                  "radialSpeed": 0,
+                  "endRadius": 12862514966553817000,
+                  "elapsed": 0.10000000000002274,
+                  "duration": 10,
+                  "encounterMotion": {
+                    "revision": 2,
+                    "seconds": 315
+                  }
+                },
+                "recipe": "l-tadpole@1",
+                "subjectSeconds": 315.1,
+                "card": "\n        \n          \n            Radio galaxy interaction | Radio and X-ray false colour\n            3C 321\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)1.32 billion light-yearsLight-travel distance1.26 billion light-yearsRepresentative waypoint3C 321 primary active nucleusViewReconstructed jet bend and companion\n        The active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.\n      ",
+                "cardOpacity": 0.02,
+                "cardHidden": true,
+                "hud": "OBSERVING: 3C 321 \u00b7 DEPARTS IN 00:01"
+              },
+              "visitSeconds": 360.1
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:sloan-wall",
+              "episode": 1,
+              "milestones": {
+                "requested": 1116.4000000003725,
+                "program-ready": 1539.7000000001863,
+                "eligible": 2553.100000000559,
+                "attached": 2556.2000000001863,
+                "first-visible": 2556.300000000745,
+                "recognizable": 2556.300000000745,
+                "first-submit": 2598
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2556,
+                  0,
+                  152.95,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:3c321",
+              "episode": 3,
+              "milestones": {
+                "eligible": 2672.2000000001863,
+                "attached": 2678.300000000745,
+                "first-visible": 2678.4000000003725,
+                "recognizable": 2678.4000000003725,
+                "first-submit": 2679.300000000745
+              },
+              "notes": {
+                "material": "unprepared"
+              },
+              "samples": [
+                [
+                  2678,
+                  2.6,
+                  207.06,
+                  1
+                ],
+                [
+                  3705,
+                  2.47,
+                  134.02,
+                  1
+                ],
+                [
+                  4706,
+                  2.47,
+                  133.82,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-3c321@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 3504.4000000003725,
+                "midpoint": 3904.300000000745
+              },
+              "notes": {
+                "unestablished": "resource-requested,resource-ready,resource-attached,visible",
+                "resources": "none"
+              },
+              "samples": [
+                [
+                  3504,
+                  180,
+                  0,
+                  0
+                ],
+                [
+                  4504,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "label": "endpoint-3c321-inbound-r2-b3600-tag-final",
+          "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app\\dist",
+          "captures": [
+            {
+              "name": "dwell-final",
+              "file": "00-dwell-final.png",
+              "state": {
+                "phase": {
+                  "kind": "dwell",
+                  "completedDemonstration": 45,
+                  "elapsed": 3554.9,
+                  "duration": 3555
+                },
+                "recipe": "l-v16-3c321@2",
+                "subjectSeconds": 3554.9,
+                "card": "RADIO GALAXY INTERACTION | RADIO AND X-RAY FALSE COLOUR\n3C 321\nIllustrative encounter\nNavigation (comoving)\n1.32 billion light-years\nLight-travel distance\n1.26 billion light-years\nRepresentative waypoint\n3C 321 primary active nucleus\nView\nReconstructed jet bend and companion\n\nThe active galaxy sends a narrow jet toward the edge of its companion. The jet flares and bends beyond that encounter. The compact region is shown here with schematic line-of-sight depth.",
+                "cardOpacity": 0.02,
+                "cardHidden": false,
+                "hud": "CRUISE: 3C 321 00:10"
+              },
+              "visitSeconds": 3599.9
+            }
+          ],
+          "encounterReadiness": [
+            {
+              "subject": "layer:tadpole-tail",
+              "episode": 1,
+              "milestones": {
+                "requested": 1016.2999999998137,
+                "program-ready": 2338.7000000001863,
+                "eligible": 2347,
+                "attached": 2353,
+                "first-visible": 2353.2999999998137,
+                "recognizable": 2353.2999999998137,
+                "first-submit": 2385.2000000001863
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2353,
+                  0,
+                  190.8,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "layer:3c321",
+              "episode": 3,
+              "milestones": {
+                "requested": 2480.5,
+                "program-ready": 2481.7000000001863,
+                "eligible": 2579.7000000001863,
+                "attached": 2584.2999999998137,
+                "first-visible": 2584.399999999441,
+                "recognizable": 2584.399999999441,
+                "first-submit": 2585.7999999998137
+              },
+              "notes": {
+                "material": "prepared"
+              },
+              "samples": [
+                [
+                  2584,
+                  2.48,
+                  134.02,
+                  1
+                ]
+              ]
+            },
+            {
+              "subject": "observation:l-v16-3c321@2",
+              "episode": 4,
+              "milestones": {
+                "eligible": 2579.2000000001863,
+                "resource-requested": 2579.2000000001863,
+                "resource-ready": 2579.2000000001863,
+                "midpoint": 2579.2000000001863,
+                "resource-attached": 2600.399999999441
+              },
+              "notes": {
+                "resources": "layer:3c321"
+              },
+              "samples": [
+                [
+                  2579,
+                  180,
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "coldRestore": {
+    "label": "coldrestore-mira-outbound-r2-b360-at-dwell-view-tag-card-clear",
+    "url": "http://reach-astronomy.example:49810/index.html?reach=1&reachReadiness=1&reachAstronomicalPilot=1&reachTimingProfile=screensaver-power&reachAstronomicalToken=208&reachAstronomicalDirection=outbound&reachEndpointReview=l-v16-mira@2&reachRecipeChannel=candidate-04c-1&reachInitialReadiness=1",
+    "subject": "l-v16-mira",
+    "direction": "outbound",
+    "revision": 2,
+    "build": "stage04c-1",
+    "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-1\\app-final\\dist",
+    "observationSeconds": 360,
+    "readinessGate": true,
+    "worker": null,
+    "panorama": null,
+    "captures": [
+      {
+        "name": "before-reload",
+        "file": "00-before-reload.jpg",
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 46,
+            "elapsed": 157,
+            "duration": 314
+          },
+          "recipe": "l-v16-mira@2",
+          "subjectSeconds": 157,
+          "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "CRUISE: MIRA AND ITS ULTRAVIOLET WAKE 00:10"
+        }
+      },
+      {
+        "name": "restored",
+        "file": "01-restored.jpg",
+        "state": {
+          "phase": {
+            "kind": "dwell",
+            "completedDemonstration": 46,
+            "elapsed": 157,
+            "duration": 314
+          },
+          "recipe": "l-v16-mira@2",
+          "subjectSeconds": 157,
+          "card": "EVOLVED BINARY AND BOW SHOCK | ULTRAVIOLET FALSE COLOUR\nMira and its ultraviolet wake\nIllustrative encounter\nNavigation distance\nProvisional: 91.7 pc (299 light-years)\nMeasurement interval\n82.4 to 103 pc\nRepresentative waypoint\nMira A (Omicron Ceti)\nView\nReconstructed bow and ultraviolet wake\n\nMira sheds material as it moves through interstellar gas. The ultraviolet wake is about 13 light-years long at the adopted distance. Faint gas and the stellar source use separate brightness scales.",
+          "cardOpacity": 1,
+          "cardHidden": false,
+          "hud": "OBSERVING: MIRA AND ITS ULTRAVIOLET WAKE \u00b7 DEPARTS IN 02:37"
+        }
+      }
+    ],
+    "errors": [],
+    "startup": {
+      "initialLoadingMs": 2385.9000000003725,
+      "startupReason": "ready",
+      "startupWaitMs": 1279,
+      "initialScene": null,
+      "firstCompletedFrameMs": 2387.2,
+      "essentialReadyMs": null,
+      "irregular": [],
+      "lensing": [],
+      "lensingProgram": null,
+      "observation": [],
+      "firstCompleteVisibleEncounterMs": null,
+      "inSession": {
+        "frames": 0,
+        "p50IntervalMs": null,
+        "p95IntervalMs": null,
+        "maxIntervalMs": null,
+        "over50ms": 0
+      },
+      "slowLinkCallsAfterFirstFrame": 0,
+      "slowLinkCallsTotal": 0
+    },
+    "initialVisitReadiness": [
+      {
+        "subject": "layer:mira",
+        "episode": 3,
+        "milestones": {
+          "requested": 2566.5,
+          "eligible": 2604.600000000559,
+          "program-ready": 2813.5,
+          "attached": 2840.600000000559,
+          "first-visible": 2840.600000000559,
+          "recognizable": 2840.600000000559,
+          "first-submit": 2841
+        },
+        "notes": {
+          "material": "prepared"
+        },
+        "samples": [
+          [
+            2841,
+            2.46,
+            137.98,
+            1
+          ]
+        ]
+      },
+      {
+        "subject": "observation:l-v16-mira@2",
+        "episode": 4,
+        "milestones": {
+          "eligible": 2604.2000000001863,
+          "resource-requested": 2604.2000000001863,
+          "midpoint": 2604.2000000001863,
+          "resource-ready": 2837.4000000003725,
+          "resource-attached": 2870.7000000001863
+        },
+        "notes": {
+          "resources": "layer:mira"
+        },
+        "samples": [
+          [
+            2604,
+            180,
+            0,
+            0.5
+          ]
+        ]
+      }
+    ],
+    "restoreStartup": {
+      "initialLoadingMs": 1728.2999999998137,
+      "startupReason": "ready",
+      "startupWaitMs": 620,
+      "initialScene": null,
+      "firstCompletedFrameMs": 1732.7,
+      "essentialReadyMs": null,
+      "irregular": [],
+      "lensing": [],
+      "lensingProgram": null,
+      "observation": [
+        {
+          "subject": "observation:l-v16-mira@2",
+          "milestones": {
+            "eligible": 1733.0999999996275,
+            "resource-requested": 1733.0999999996275,
+            "resource-ready": 1733.0999999996275,
+            "midpoint": 1733.0999999996275,
+            "resource-attached": 1825.5999999996275
+          }
+        }
+      ],
+      "firstCompleteVisibleEncounterMs": null,
+      "inSession": {
+        "frames": 0,
+        "p50IntervalMs": null,
+        "p95IntervalMs": null,
+        "maxIntervalMs": null,
+        "over50ms": 0
+      },
+      "slowLinkCallsAfterFirstFrame": 0,
+      "slowLinkCallsTotal": 0
+    },
+    "encounterReadiness": [
+      {
+        "subject": "layer:mira",
+        "episode": 1,
+        "milestones": {
+          "requested": 1101.9000000003725,
+          "program-ready": 1295.5999999996275,
+          "eligible": 1754.4000000003725,
+          "attached": 1758.7999999998137,
+          "first-visible": 1758.7999999998137,
+          "recognizable": 1758.7999999998137,
+          "first-submit": 1806.2999999998137
+        },
+        "notes": {
+          "material": "prepared"
+        },
+        "samples": [
+          [
+            1759,
+            2.46,
+            137.98,
+            1
+          ]
+        ]
+      },
+      {
+        "subject": "observation:l-v16-mira@2",
+        "episode": 3,
+        "milestones": {
+          "eligible": 1733.0999999996275,
+          "resource-requested": 1733.0999999996275,
+          "resource-ready": 1733.0999999996275,
+          "midpoint": 1733.0999999996275,
+          "resource-attached": 1825.5999999996275
+        },
+        "notes": {
+          "resources": "layer:mira"
+        },
+        "samples": [
+          [
+            1733,
+            180,
+            0,
+            0.5
+          ]
+        ]
+      }
+    ],
+    "links": 27
+  }
+}

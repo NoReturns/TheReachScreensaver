@@ -1,0 +1,851 @@
+{
+  "visits": {
+    "l-v16-guitar-nebula": [
+      {
+        "direction": "outbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 0.31500000000000006,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 0.31500000000000006,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:guitar-nebula",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and X-ray filament"
+        ]
+      }
+    ],
+    "l-v16-red-rectangle": [
+      {
+        "direction": "outbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 0.2,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 0.2,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:red-rectangle",
+        "observationArcDegrees": 3,
+        "terminalCard": [
+          "View",
+          "Reconstructed walls, rungs and obscured waist"
+        ]
+      }
+    ],
+    "l-v16-mira": [
+      {
+        "direction": "outbound",
+        "budget": 46,
+        "demo": 46,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 46,
+        "dwell": 14,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 0.24500000000000002,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 46,
+        "dwell": 314,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 46,
+        "dwell": 554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 46,
+        "dwell": 1754,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 46,
+        "dwell": 3554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 46,
+        "demo": 46,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 46,
+        "dwell": 14,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 0.24500000000000002,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 46,
+        "dwell": 314,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 46,
+        "dwell": 554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 46,
+        "dwell": 1754,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 46,
+        "dwell": 3554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:mira",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed bow and ultraviolet wake"
+        ]
+      }
+    ],
+    "l-v16-taffy": [
+      {
+        "direction": "outbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 0.36,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 0.36,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:taffy",
+        "observationArcDegrees": 7,
+        "terminalCard": [
+          "View",
+          "Reconstructed discs and molecular bridge"
+        ]
+      }
+    ],
+    "l-v16-3c321": [
+      {
+        "direction": "outbound",
+        "budget": 45,
+        "demo": 45,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 45,
+        "dwell": 15,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 0.2625,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 45,
+        "dwell": 315,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 45,
+        "dwell": 555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 45,
+        "dwell": 1755,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 45,
+        "dwell": 3555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 45,
+        "demo": 45,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 45,
+        "dwell": 15,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 0.2625,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 45,
+        "dwell": 315,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 45,
+        "dwell": 555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 45,
+        "dwell": 1755,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 45,
+        "dwell": 3555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c1:3c321",
+        "observationArcDegrees": 5,
+        "terminalCard": [
+          "View",
+          "Reconstructed jet bend and companion"
+        ]
+      }
+    ]
+  },
+  "panorama": {
+    "followerFramesMatched": 10,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "l-v16-guitar-nebula": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.035,
+      "rampSeconds": 18,
+      "maxDegrees": 5
+    },
+    "l-v16-red-rectangle": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.025,
+      "rampSeconds": 18,
+      "maxDegrees": 3
+    },
+    "l-v16-mira": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.035,
+      "rampSeconds": 18,
+      "maxDegrees": 5
+    },
+    "l-v16-taffy": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.045,
+      "rampSeconds": 18,
+      "maxDegrees": 7
+    },
+    "l-v16-3c321": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.035,
+      "rampSeconds": 18,
+      "maxDegrees": 5
+    }
+  }
+}

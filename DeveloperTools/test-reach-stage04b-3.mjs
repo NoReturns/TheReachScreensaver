@@ -7,21 +7,25 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
+const cameraLed = batch === '04c-1';
+const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1 } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
+  : cameraLed ? ['l-v16-guitar-nebula', 'l-v16-red-rectangle', 'l-v16-mira', 'l-v16-taffy', 'l-v16-3c321']
   : specialized ? ['l-v14-at2022tsd', 'l-v14-gw170817', 'l-v15-n6946bh1', 'l-v15-orc1']
   : ['l-v838-echo', 'l-sn1987a', 'l-v13-sn1993j', 'l-v12-ngc6946', 'l-v14-refsdal', 'l-v16-at2019qiz'];
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
-  : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS : transient04B3.TRANSIENT_OBSERVATIONS;
+  : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
+  : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
+const previous = cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
 const catalogue = read(resolve(web, 'src/reach/ReachTimingCatalogue.json'));
@@ -41,7 +45,7 @@ const snap = run => JSON.parse(JSON.stringify(run.director.capture()));
 const phase = run => snap(run).phase;
 const opacity = run => infoCard.reachInfoOpacity(run.director.observation);
 const subject = run => run.director.encounterSubject;
-const card = (motion, progress) => periodic ? motion.card : motion.card(progress);
+const card = (motion, progress) => typeof motion.card === 'function' ? motion.card(progress) : motion.card;
 const advance = (run, seconds) => {
   for (let left = seconds; left > 1e-9;) {
     const now = phase(run);
@@ -138,7 +142,14 @@ for (const id of ids) {
       for (const visit of [r, h]) advance(visit, demo / 2);
       near(pose(r), pose(h), key + ' historical demonstration');
       assert.ok(Math.abs(r.director.encounterProgress - h.director.encounterProgress) < 1e-9);
-      assert.equal(subject(r), null);
+      const earlySubject = cameraLed && id === 'l-v16-mira' ? { motion: motion.id, seconds: 0 } : null;
+      assert.deepEqual(subject(r), earlySubject);
+      assert.equal(subject(h), null);
+      if (earlySubject) {
+        const restored = restore(r, timer('accepted'));
+        assert.deepEqual(subject(restored), earlySubject);
+        near(pose(r), pose(restored), key + ' demonstration mask restore');
+      }
       assert.deepEqual(r.director.encounterMotionCard, card(motion, r.director.encounterProgress));
       assert.equal(h.director.encounterMotionCard, null);
       advance(r, demo / 2 - .0001);
@@ -163,6 +174,11 @@ for (const id of ids) {
         near(pose(r), pose(mid), key + ' late-dwell restore');
         assert.equal(r.director.encounterProgress, 1);
         assert.ok(opacity(r) < .06);
+        if (cameraLed) {
+          const actual = pose(r).orientation.angleTo(before.orientation) * 180 / Math.PI;
+          const expected = subjectMotionResolver.subjectCameraDegrees(motion, dwell - .1, dwell);
+          assert.ok(actual > 0 && Math.abs(actual - expected) < .01, `${key} camera arc: ${actual} vs ${expected}`);
+        }
         advance(r, .09);
         const last = pose(r);
         advance(r, .0101);
@@ -184,7 +200,7 @@ for (const id of ids) {
         encounterMotion: state.motion, encounterSeconds: state.seconds };
       assert.ok(panorama.validFrame(frame));
       const row = { direction, budget, demo, dwell, endpoint: r.director.encounterProgress, departureMotion: state.motion };
-      if (periodic || specialized) {
+      if (periodic || validateEndpointTransport) {
         assert.ok(Math.abs(state.seconds - dwell - .25) < .001);
         for (const seconds of [undefined, -1, Infinity, 1e6 + 1])
           assert.equal(panorama.validFrame({ ...frame, encounterSeconds: seconds }), false);
@@ -198,7 +214,7 @@ for (const id of ids) {
         } else {
           const angle = subjectMotionResolver.subjectCameraDegrees(motion, dwell, dwell);
           assert.equal(subjectMotionResolver.subjectCameraDegrees(motion, 0, dwell), 0);
-          assert.ok(id === 'l-v15-orc1' && dwell ? angle > 0 && angle <= 8 : angle === 0);
+          assert.ok(motion.camera && dwell ? angle > 0 && angle <= motion.camera.maxDegrees : angle === 0);
           Object.assign(row, { observationArcDegrees: angle, terminalCard: card(motion, 1) });
           if (budget === max) panoramaFrames.push(frame);
         }
@@ -209,7 +225,7 @@ for (const id of ids) {
 }
 assert.equal(approvals.size, 0);
 
-if (specialized) {
+if (validateEndpointTransport) {
   // Send the actual departure pose, progress and subject clock through the production panorama transport.
   const bounds = { x: 0, y: 0, width: 1280, height: 720 };
   const desktop = { ...bounds, width: 2560 };
@@ -227,12 +243,17 @@ if (specialized) {
       for (let tries = 0; follower.latest?.sequence !== sequence && tries < 50; tries++) await delay(10);
       assert.deepEqual(follower.latest, { ...payload, sequence });
     }
-    assert.equal(panoramaFrames.length, 8);
+    assert.equal(panoramaFrames.length, ids.length * 2);
     report.panorama = { followerFramesMatched: panoramaFrames.length, phase: 'departure', visitBudget: max };
   } finally {
     window.dispatchEvent(new Event('pagehide'));
     delete globalThis.window;
   }
+}
+if (cameraLed) {
+  report.cameraCompositions = Object.fromEntries(Object.entries(definitions).map(([id, motion]) => [id, motion.camera]));
+  delete report.chronology;
+} else if (specialized) {
   const { reachV14FlareCue: flare, reachV14KilonovaCue: kilonova } = opticalTransients;
   const flareBeats = [0, .24, .29, .45, .586, .72, .805, .90, 1].map(progress => ({ progress, ...flare(progress) }));
   assert.equal(flareBeats[0].original, 1);
@@ -275,5 +296,5 @@ if (specialized) {
 
 mkdirSync(dirname(out), { recursive: true });
 writeFileSync(out, JSON.stringify(report, null, 2) + '\n');
-console.log(periodic ? 'PASS 60 periodic visits, cycles, restoration, cards and malformed states'
+console.log(cameraLed ? 'PASS 60 camera-led visits, restoration, cards, bounded arcs and panorama' : periodic ? 'PASS 60 periodic visits, cycles, restoration, cards and malformed states'
   : `PASS ${specialized ? 48 : 72} chronological visits, restoration, cards, panorama and finite endpoint checks`);
