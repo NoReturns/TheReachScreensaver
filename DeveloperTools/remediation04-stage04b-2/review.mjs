@@ -43,13 +43,14 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
+const landmarkBatch = batch === '04c-5';
 const cameraLed = batch.startsWith('04c-');
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
@@ -114,11 +115,22 @@ const fourthCameraSubjects = {
   ngc1569: { id: 'l-v15-ngc1569', beat: .76 },
   infinity: { id: 'l-v15-infinity', beat: .52 },
 };
+const landmarkSubjects = {
+  n44: { id: 'l-v12-n44', beat: .5 },
+  m77: { id: 'l-v12-m77', beat: .52 },
+  wlm: { id: 'l-v12-wlm', beat: .55 },
+  m60ucd1: { id: 'l-v12-m60ucd1', beat: .56 },
+  n49: { id: 'l-v12-n49', beat: .57 },
+  ngc6822: { id: 'l-v12-ngc6822', beat: .53 },
+  ngc5474: { id: 'l-v12-ngc5474', beat: .6 },
+  ngc4449: { id: 'l-v12-ngc4449', beat: .54 },
+};
 const catalogueProbe = args.includes('--catalogue-probe');
 const projectionProbe = args.includes('--projection-probe');
 if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
   throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
+  : landmarkBatch ? landmarkSubjects
   : fourthCameraBatch ? fourthCameraSubjects
   : thirdCameraBatch ? thirdCameraSubjects : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
@@ -130,7 +142,7 @@ if (dated || periodic || specialized || cameraLed) {
     resolve(root, 'DeveloperTools/list-destination-jumps.mjs'), resolve(root, '../Universe'),
   ], { encoding: 'utf8', maxBuffer: 8 << 20 }));
   const stop = planner.review.find(row => row.id === selected.id);
-  const variant = stop?.revisions.find(row => (catalogueProbe || thirdCameraBatch || fourthCameraBatch) && option('revision', '2') === '1' ? row.revision === 1
+  const variant = stop?.revisions.find(row => (catalogueProbe || thirdCameraBatch || fourthCameraBatch || landmarkBatch) && option('revision', '2') === '1' ? row.revision === 1
     : row.revision === 2 && row.channel === 'candidate-' + batch);
   if (!variant) throw new Error('Requested recipe missing from Planner discovery: ' + selected.id);
   subject = { ...selected, token: stop.token, recipeId: selected.id, demo: variant.demonstrationSeconds,
@@ -195,7 +207,8 @@ if (cameraLed) {
   POINTS.chronology = { ...beats, 'join-after': D + .1, 'clip-start': D + .1, 'dwell-view': D + W / 2,
     'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
-  if ((secondCameraBatch || thirdCameraBatch || fourthCameraBatch) && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
+  if ((secondCameraBatch || thirdCameraBatch || fourthCameraBatch || landmarkBatch) && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
+  if (landmarkBatch) Object.assign(POINTS.endpoint, { 'departure-0s': observationSeconds + .1 });
   POINTS.catalogue = { ...Object.fromEntries([.01, .20, .40, .60, .80].map(value => ['demo-' + value, D * value])),
     ...POINTS.chronology, 'departure-5s': observationSeconds + 5 };
 }
@@ -239,9 +252,10 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
-  ?? resolve(artifacts, specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
+  ?? resolve(artifacts, landmarkBatch ? 'app-final/dist'
+    : specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
 let workerRequests = 0;
 const server = createServer(async (request, response) => {
@@ -321,6 +335,9 @@ try {
   if (projectionProbe) await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
     source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-3/projection-probe.js'), 'utf8'),
   }, sessionId);
+  if (landmarkBatch && revision === 2 && mode === 'capture') await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
+    source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-5/landmark-probe.js'), 'utf8'),
+  }, sessionId);
   if (panoramaScript) await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: panoramaScript }, sessionId);
   if (!visible) await cdp.call('Emulation.setDeviceMetricsOverride', { width: WIDTH, height: HEIGHT, deviceScaleFactor: 1, mobile: false }, sessionId);
   const js = expression => evaluate(cdp, expression, sessionId);
@@ -335,20 +352,35 @@ try {
     subjectSeconds: s.encounterSubject?.seconds ?? null, card: document.querySelector('#info')?.innerText ?? null,
     cardOpacity: Number(document.querySelector('#info')?.style.opacity),
     cardHidden: document.querySelector('#info')?.hidden ?? null,
-    ${fourthCameraBatch ? "cardSide: document.querySelector('#info')?.dataset.side ?? null," : ''}
+    ${fourthCameraBatch || landmarkBatch ? "cardSide: document.querySelector('#info')?.dataset.side ?? null," : ''}
+    ${landmarkBatch ? "cardRect: document.querySelector('#info')?.getBoundingClientRect().toJSON() ?? null," : ''}
     hud: document.getElementById('reach-countdown')?.textContent ?? null }; })()`);
   let index = 0;
+  const landmarkProbe = landmarkBatch && revision === 2 && mode === 'capture';
+  async function sampleLandmark() {
+    return js(`new Promise(resolve => {
+      __landmarkProbe.draws = [];
+      delete __landmarkProbe.catalogue;
+      const end = performance.now() + 1500;
+      function afterDraw() {
+        if (__landmarkProbe.catalogue || performance.now() >= end) resolve(__landmarkProbe);
+        else requestAnimationFrame(afterDraw);
+      }
+      requestAnimationFrame(afterDraw);
+    })`);
+  }
   async function shot(name, extra = {}, wait = settle, withState = true) {
     if (wait > 0) await delay(wait);
     if (projectionProbe) await js('window.__projectionProbe = {}');
     await js('new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => r(true))))');
+    const landmark = landmarkProbe ? await sampleLandmark() : undefined;
     const { data } = await cdp.call('Page.captureScreenshot', { format: mode === 'capture' ? 'png' : 'jpeg', quality: 90 }, sessionId);
     const file = `${String(index++).padStart(2, '0')}-${name}.${mode === 'capture' ? 'png' : 'jpg'}`;
     await writeFile(resolve(output, file), Buffer.from(data, 'base64'));
     const catalogue = catalogueProbe ? await js('window.__catalogueProbe') : undefined;
     if (catalogueProbe && !catalogue) throw new Error('Catalogue star draw not observed');
     const projection = projectionProbe ? await js('window.__projectionProbe') : undefined;
-    record.captures.push({ name, file, state: withState ? await state().catch(() => null) : null, ...extra, catalogue, projection });
+    record.captures.push({ name, file, state: withState ? await state().catch(() => null) : null, ...extra, catalogue, projection, landmark });
     const s = record.captures.at(-1).state;
     console.log(label, name, s?.phase?.kind ?? '', JSON.stringify(s?.hud ?? ''));
   }
@@ -499,6 +531,10 @@ try {
       for (const [name, t] of Object.entries(POINTS[set]).filter(([name]) => name !== 'clip-start').sort((a, b) => a[1] - b[1])) {
         await seekTo(t);
         await shot(name, { visitSeconds: t });
+      }
+      if (landmarkProbe && ['chronology', 'endpoint'].includes(set)) {
+        await js('__reachTiming.seekNext()');
+        record.landmarkAfterDeparture = { state: await state(), probe: await sampleLandmark() };
       }
     }
   }

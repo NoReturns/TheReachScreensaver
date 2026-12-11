@@ -1,0 +1,912 @@
+{
+  "n44": {
+    "checkpointRun": "baseline-n44-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-n44-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 16180,
+              "opacity": 1,
+              "progress": 0.5,
+              "hiddenGalaxy": 3
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 16180,
+              "opacity": 0.9931738972663879,
+              "progress": 0.9961538314819336,
+              "hiddenGalaxy": 3
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16180,
+              "opacity": 0.9931488633155823,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16180,
+              "opacity": 0.9931488633155823,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16180,
+              "opacity": 0.9931488633155823,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 16180,
+              "opacity": 0.9905751347541809,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": 3
+        },
+        "cardSide": "right",
+        "cardWidth": 320
+      },
+      "inbound": {
+        "label": "endpoint-n44-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 16180,
+              "opacity": 0.9931488633155823,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 16180,
+              "opacity": 0.9931488633155823,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 1,
+              "points": 16180,
+              "opacity": 0.9926235675811768,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": 3
+        },
+        "cardSide": "right",
+        "cardWidth": 320
+      }
+    },
+    "clip": {
+      "label": "motion-n44-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "m77": {
+    "checkpointRun": "baseline-m77-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-m77-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 15550,
+              "opacity": 1,
+              "progress": 0.5199999809265137,
+              "hiddenGalaxy": 38
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 15550,
+              "opacity": 0.9971363544464111,
+              "progress": 0.9964285492897034,
+              "hiddenGalaxy": 38
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 15550,
+              "opacity": 0.9971179366111755,
+              "progress": 1,
+              "hiddenGalaxy": 38
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 15550,
+              "opacity": 0.9971179366111755,
+              "progress": 1,
+              "hiddenGalaxy": 38
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 15550,
+              "opacity": 0.9971179366111755,
+              "progress": 1,
+              "hiddenGalaxy": 38
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 15550,
+              "opacity": 0.9967313408851624,
+              "progress": 1,
+              "hiddenGalaxy": 38
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": 38
+        },
+        "cardSide": "left",
+        "cardWidth": 376.46875,
+        "maxSameAnchorSpriteDistanceRadii": 0.2459
+      },
+      "inbound": {
+        "label": "endpoint-m77-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 15550,
+              "opacity": 0.9971179366111755,
+              "progress": 1,
+              "hiddenGalaxy": 38
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 15550,
+              "opacity": 0.9971179366111755,
+              "progress": 1,
+              "hiddenGalaxy": 38
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 1,
+              "points": 15550,
+              "opacity": 0.9967313408851624,
+              "progress": 1,
+              "hiddenGalaxy": 38
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": 38
+        },
+        "cardSide": "left",
+        "cardWidth": 377.265625,
+        "maxSameAnchorSpriteDistanceRadii": 0.2459
+      }
+    }
+  },
+  "wlm": {
+    "checkpointRun": "baseline-wlm-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-wlm-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 0.550000011920929,
+              "hiddenGalaxy": 9
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 0.9964285492897034,
+              "hiddenGalaxy": -1
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400,
+        "maxSameAnchorSpriteDistanceRadii": 4.6849
+      },
+      "inbound": {
+        "label": "endpoint-wlm-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 3613,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400,
+        "maxSameAnchorSpriteDistanceRadii": 4.6849
+      }
+    }
+  },
+  "m60ucd1": {
+    "checkpointRun": "baseline-m60ucd1-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-m60ucd1-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 0.5600000023841858,
+              "hiddenGalaxy": 27
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 0.9972222447395325,
+              "hiddenGalaxy": 27
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 27
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 27
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 27
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 27
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400,
+        "projectedCentres": {
+          "ucd1": [
+            899.91,
+            457.65,
+            true
+          ],
+          "authoredM60": [
+            700.22,
+            384.76,
+            true
+          ],
+          "catalogueDirection": [
+            914.04,
+            417.52,
+            true
+          ]
+        }
+      },
+      "inbound": {
+        "label": "endpoint-m60ucd1-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 27
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 27
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 16901,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 27
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400,
+        "projectedCentres": {
+          "ucd1": [
+            901.05,
+            458.24,
+            true
+          ],
+          "authoredM60": [
+            692.62,
+            384.96,
+            true
+          ],
+          "catalogueDirection": [
+            885.76,
+            418.16,
+            true
+          ]
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-m60ucd1-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "n49": {
+    "checkpointRun": "baseline-n49-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-n49-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 0.5699999928474426,
+              "hiddenGalaxy": 3
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 0.9964285492897034,
+              "hiddenGalaxy": 3
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": 3
+        },
+        "cardSide": "right",
+        "cardWidth": 400
+      },
+      "inbound": {
+        "label": "endpoint-n49-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 1,
+              "points": 17265,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": 3
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": 3
+        },
+        "cardSide": "right",
+        "cardWidth": 400
+      }
+    }
+  },
+  "ngc6822": {
+    "checkpointRun": "baseline-ngc6822-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-ngc6822-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 0.5299999713897705,
+              "hiddenGalaxy": -1
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 0.9964285492897034,
+              "hiddenGalaxy": -1
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400,
+        "maxSameAnchorSpriteDistanceRadii": 4.8633
+      },
+      "inbound": {
+        "label": "endpoint-ngc6822-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 16094,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400,
+        "maxSameAnchorSpriteDistanceRadii": 4.8633
+      }
+    }
+  },
+  "ngc5474": {
+    "checkpointRun": "baseline-ngc5474-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-ngc5474-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 0.6000000238418579,
+              "hiddenGalaxy": -1
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 0.996666669845581,
+              "hiddenGalaxy": -1
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 320,
+        "projectedCentres": {
+          "disc": [
+            815.66,
+            449.07,
+            true
+          ],
+          "offsetComponent": [
+            857.75,
+            392.53,
+            true
+          ],
+          "authoredM101": [
+            642.55,
+            319.24,
+            true
+          ],
+          "catalogueDirection": [
+            961.29,
+            509.22,
+            false
+          ]
+        }
+      },
+      "inbound": {
+        "label": "endpoint-ngc5474-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 1,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 1,
+              "points": 17400,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 320,
+        "projectedCentres": {
+          "disc": [
+            816.97,
+            450.19,
+            true
+          ],
+          "offsetComponent": [
+            871.63,
+            393.84,
+            true
+          ],
+          "authoredM101": [
+            472.64,
+            309.5,
+            true
+          ],
+          "catalogueDirection": [
+            622.8,
+            508.92,
+            false
+          ]
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-ngc5474-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "ngc4449": {
+    "checkpointRun": "baseline-ngc4449-outbound-r1-b360-tag-checkpoint",
+    "reviewRuns": {
+      "outbound": {
+        "label": "chronology-ngc4449-outbound-r2-b360-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "demo-view": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 0.5400000214576721,
+              "hiddenGalaxy": -1
+            },
+            "demo-final": {
+              "phase": "demonstration",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 0.996874988079071,
+              "hiddenGalaxy": -1
+            },
+            "join-after": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-view": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400
+      },
+      "inbound": {
+        "label": "endpoint-ngc4449-inbound-r2-b3600-tag-final",
+        "bundle": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-5\\app-final\\dist",
+        "lifecycle": {
+          "samples": {
+            "card-clearance": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "dwell-final": {
+              "phase": "dwell",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            },
+            "departure-0s": {
+              "phase": "departure",
+              "vao": 2,
+              "points": 20780,
+              "opacity": 1,
+              "progress": 1,
+              "hiddenGalaxy": -1
+            }
+          },
+          "releasedAtNextCruise": true,
+          "nextCruiseHiddenGalaxy": -1
+        },
+        "cardSide": "left",
+        "cardWidth": 400
+      }
+    }
+  }
+}

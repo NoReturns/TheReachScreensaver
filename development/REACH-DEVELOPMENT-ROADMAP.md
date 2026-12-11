@@ -680,6 +680,21 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        recipes remain pending. The eight V12 camera-led landmark encounters are next.
        [Stage 04C-4 report](REACH-V17-REMEDIATION-04-STAGE-04C-4.md) /
        [review package](remediation04-stage04c-4/README.md).
+     - **Stage 04C-5 - V12 landmarks** (Aster technical acceptance, owner-native visual
+       acceptance pending). Aster reviewed eight boards and sampled all three clips. N44, M77, WLM,
+       M60-UCD1, N49, Barnard's Galaxy, NGC 5474 and NGC 4449 retain their authored
+       endpoints and use bounded observation arcs on cumulative `candidate-04c-5`.
+       N44 uses the right-side card, NGC 5474 has a narrower left-side card, and
+       M60-UCD1 masks the duplicate catalogue sprite while its authored view is visible.
+       Stage 04C closed at 39 of 110 implemented, 39 technically accepted and 71 remaining.
+       The rapid deterministic seeks explain the stale countdown text in the clips.
+       Carry forward WLM visibility and M60-UCD1 masking continuity alongside the other
+       encounter-specific Stage 06 checks, along
+       with artistic, native, physical panorama, camera smoothness and ordinary-workload
+       review. Cloud-9 stays with timed-band cues and the six specialist V16 recipes
+       remain pending. The report recommends nine fixed-geometry V13 landmark holds.
+       [Stage 04C-5 report](REACH-V17-REMEDIATION-04-STAGE-04C-5.md) /
+       [review package](remediation04-stage04c-5/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

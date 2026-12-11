@@ -1,0 +1,55 @@
+{
+  "universeSource": {
+    "src/main.ts": "2b99dd51ebc4856507a3906326a7b504e66bb13d5e795a966751c9330d727d43",
+    "src/reach/ReachRecipeRevisions.ts": "3fa3147e488b7df8b11a6dbd0416f7d0590475827fb1c2d6267d85386529f224",
+    "src/reach/ReachVoyageDirector.ts": "95e86172c688ad48900bccbd14fbdf77d3ede92f4315061face5859112a32e57",
+    "src/reach/recipes/V17SubjectMotion.ts": "cd3d952a4b04496df3c6a4a5e4eac571ab362890ed1b3af06e481f49a2079ea3",
+    "src/reach/recipes/CameraObservation04C5.ts": "d14da1af9975b3dc5f47554636430ce685c5405f5e153220d4e3cecfbcf56c86"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "6e19473c1f109fb95afd970ef3ae6bf367e2476ec6c3c4745a7433c61cd34119",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "935f083b6a539c75a28f387768d1923cb945258a0158da5432cfda0df20ed61d",
+    "DeveloperTools/test-reach-recipes.mjs": "e8d5f081247c6148f810b6fd2cc508c61be448fd3bdb9da06da97cf1d6ed64f4",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "713c70d4569a86415652c950f3f1ceb7c59593236c36c24c5a536163feb9b0af",
+    "DeveloperTools/remediation04-stage04c-5/capture.py": "172d35c2b1cdaab02bd2fcabfd99805940b78e9a3b78b5790fc65f4778d1e5d3",
+    "DeveloperTools/remediation04-stage04c-5/landmark-probe.js": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+    "DeveloperTools/remediation04-stage04c-5/package-review.py": "2edc2698172724ab8bcf19caf7cc114f963e0e4bc17715928d16f9496e6888c6"
+  },
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "3ce97d7256a7d9f641ce56d60d46be2e3b5469faed65bef19a7716d2c90a08c3"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "d0d7bd5b337f5b18cd8c1445e6f60019eaf792b3a1176660e4af74a4284250f2"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "063a6f959ab7c1568a9388708d32623ce665b6de9e643aa8e3a4d26842e6725c"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "d0d7bd5b337f5b18cd8c1445e6f60019eaf792b3a1176660e4af74a4284250f2"
+    }
+  },
+  "candidateBuildIds": {
+    "review": "v17-remediation04-stage04c-5-review",
+    "production": "v17-remediation04-stage04c-5-production"
+  },
+  "reviewKernel": "artifacts/v17-audit01-consolidation/final-rebuilt-kernel",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "media": {
+    "m60ucd1-board.jpg": "3b1c2f9313173b62988f60a61c21ece70e3540f3a97cc84b22892ebbe97e5841",
+    "m60ucd1-motion.webp": "5f22e5b4bb3d44eb218adbe0b90eb4f4f2e395cddf40fba1379de5d0def76e20",
+    "m77-board.jpg": "1c8e18f63739aa2636bbe1c0d908a0e6a3ae44637a60e49d47853c9cb5d377d3",
+    "n44-board.jpg": "37961cfa19f85388a30230a26ca4be8375b52ddb5f9a6bef52e54d68fd10caa7",
+    "n44-motion.webp": "1f58bf218ded399329ac82775ee33edfefa817350da6d86497a219efc7f11d2a",
+    "n49-board.jpg": "5a12a6a9e4e7fff9ed5269551f694c57c2c1619c95054a93ee899add7053b6ac",
+    "ngc4449-board.jpg": "afd1809df741c031033da48549b0fa47ebb07181ddc540db51ea6e5473e9e7a3",
+    "ngc5474-board.jpg": "35184ebdedec3d3b333ba784342fb36801ae07447c7c017523252573c431072f",
+    "ngc5474-motion.webp": "9253fd9fe16ec60d466bf8369404b9cbbd13e4fb769378ebb09acefb312307d3",
+    "ngc6822-board.jpg": "6a3f6c85d6270035003059fcc60f6210d16b0ed9d7700da898027c926744ebca",
+    "wlm-board.jpg": "0d88ea21e2db47f56d9fb80e5a2329e076be3be914e555534adc784e9ed6c7ca"
+  }
+}
