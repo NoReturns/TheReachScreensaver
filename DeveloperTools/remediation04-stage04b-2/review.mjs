@@ -43,14 +43,15 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
-const landmarkBatch = batch === '04c-5';
+const v13LandmarkBatch = batch === '04c-6';
+const landmarkBatch = batch === '04c-5' || v13LandmarkBatch;
 const cameraLed = batch.startsWith('04c-');
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
@@ -125,12 +126,23 @@ const landmarkSubjects = {
   ngc5474: { id: 'l-v12-ngc5474', beat: .6 },
   ngc4449: { id: 'l-v12-ngc4449', beat: .54 },
 };
+const v13LandmarkSubjects = {
+  snr0540: { id: 'l-v13-snr0540', beat: .55 },
+  hh1177: { id: 'l-v13-hh1177', beat: .52 },
+  fornax5: { id: 'l-v13-fornax5', beat: .48 },
+  ngc185: { id: 'l-v13-ngc185', beat: .53 },
+  s26: { id: 'l-v13-s26', beat: .56 },
+  ngc247: { id: 'l-v13-ngc247', beat: .52 },
+  ngc4522: { id: 'l-v13-ngc4522', beat: .56 },
+  m49: { id: 'l-v13-m49', beat: .52 },
+  mrk71: { id: 'l-v13-mrk71', beat: .54 },
+};
 const catalogueProbe = args.includes('--catalogue-probe');
 const projectionProbe = args.includes('--projection-probe');
 if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
   throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
-  : landmarkBatch ? landmarkSubjects
+  : v13LandmarkBatch ? v13LandmarkSubjects : landmarkBatch ? landmarkSubjects
   : fourthCameraBatch ? fourthCameraSubjects
   : thirdCameraBatch ? thirdCameraSubjects : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
@@ -252,7 +264,7 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
   ?? resolve(artifacts, landmarkBatch ? 'app-final/dist'
     : specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
@@ -506,8 +518,11 @@ try {
         const visitSeconds = pointAt(at) + k / fps;
         if (seekFrames) await seekTo(visitSeconds);
         else await delay(Math.max(0, t0 + k * 1000 / fps - Date.now()));
+        // A deterministic seek does not advance the HUD's wall-clock throttle.
+        const waitForHud = v13LandmarkBatch && seekFrames;
         await shot(at + '-' + String(k).padStart(3, '0'),
-          seekFrames ? { visitSeconds } : { realSeconds: (Date.now() - t0) / 1000 }, 0, !seekFrames);
+          seekFrames ? { visitSeconds } : { realSeconds: (Date.now() - t0) / 1000 },
+          waitForHud ? 1100 : 0, waitForHud || !seekFrames);
       }
       record.clip = { at, seconds, fps, ...(seekFrames ? { deterministic: true } : {}) };
     } else if (mode === 'coldrestore') {

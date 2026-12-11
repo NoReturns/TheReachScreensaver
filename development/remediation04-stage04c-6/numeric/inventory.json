@@ -1,0 +1,51 @@
+{
+  "Universe": {
+    "baseCommit": "5f8cc60fe11b2a45baedc5e430b19ba1c4d1277b",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/ReachVoyageDirector.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C6.ts"
+    ],
+    "changedFileCount": 5
+  },
+  "Screensaver": {
+    "baseCommit": "f8d3b0a92b8759fb9a719d9bc1e65dd05d7367b9",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-6/capture.py",
+      "DeveloperTools/remediation04-stage04c-6/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-6.md",
+      "development/remediation04-stage04c-6/README.md",
+      "development/remediation04-stage04c-6/numeric/browser-review.json",
+      "development/remediation04-stage04c-6/numeric/inventory.json",
+      "development/remediation04-stage04c-6/numeric/protected-state.json",
+      "development/remediation04-stage04c-6/numeric/provenance.json",
+      "development/remediation04-stage04c-6/numeric/validation.json",
+      "development/remediation04-stage04c-6/visual-review/fornax5-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/fornax5-motion.webp",
+      "development/remediation04-stage04c-6/visual-review/hh1177-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/m49-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/m49-motion.webp",
+      "development/remediation04-stage04c-6/visual-review/mrk71-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/ngc185-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/ngc247-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/ngc4522-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/ngc4522-motion.webp",
+      "development/remediation04-stage04c-6/visual-review/s26-board.jpg",
+      "development/remediation04-stage04c-6/visual-review/snr0540-board.jpg"
+    ],
+    "changedFileCount": 26
+  }
+}

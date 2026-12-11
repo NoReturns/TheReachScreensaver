@@ -1,0 +1,1193 @@
+{
+  "snr0540": {
+    "historical": "baseline-snr0540-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-snr0540-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 0.550000011920929,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: SNR 0540 \u00b7 SEQUENCE ENDS IN 00:14",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 0.996666669845581,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: SNR 0540 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: SNR 0540 \u00b7 DEPARTS IN 05:30",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: SNR 0540 \u00b7 DEPARTS IN 02:45",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: SNR 0540 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "CRUISE: N44 SUPERBUBBLE 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 3
+      },
+      "inbound": {
+        "label": "endpoint-snr0540-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: SNR 0540 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: SNR 0540 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14901,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "CRUISE: WOH G64 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 3
+      }
+    }
+  },
+  "hh1177": {
+    "historical": "baseline-hh1177-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-hh1177-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 0.5199999809265137,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: HH 1177 \u00b7 SEQUENCE ENDS IN 00:18",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 0.9972222447395325,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: HH 1177 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: HH 1177 \u00b7 DEPARTS IN 05:24",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: HH 1177 \u00b7 DEPARTS IN 02:42",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: HH 1177 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "CRUISE: FORNAX 5 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 3
+      },
+      "inbound": {
+        "label": "endpoint-hh1177-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: HH 1177 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "OBSERVING: HH 1177 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16850,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 3,
+            "hud": "CRUISE: LMC X-3 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 3
+      }
+    }
+  },
+  "fornax5": {
+    "historical": "baseline-fornax5-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-fornax5-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 0.47999998927116394,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: FORNAX 5 \u00b7 SEQUENCE ENDS IN 00:19",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 0.9972222447395325,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: FORNAX 5 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: FORNAX 5 \u00b7 DEPARTS IN 05:24",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: FORNAX 5 \u00b7 DEPARTS IN 02:42",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: FORNAX 5 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: BARNARD'S GALAXY (NGC 6822) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-fornax5-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: FORNAX 5 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: FORNAX 5 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14501,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: HH 1177 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "projection": {
+      "outbound": {
+        "authoredAnchor": [
+          720.95,
+          289.16,
+          true
+        ],
+        "catalogueDirection": [
+          697.27,
+          37.96,
+          false
+        ],
+        "hiddenGalaxy": -1,
+        "authoredHost": [
+          473.45,
+          509.58,
+          true
+        ]
+      },
+      "inbound": {
+        "authoredAnchor": [
+          723.34,
+          285.63,
+          true
+        ],
+        "catalogueDirection": [
+          357.22,
+          30.19,
+          false
+        ],
+        "hiddenGalaxy": -1,
+        "authoredHost": [
+          433.96,
+          529.51,
+          true
+        ]
+      }
+    },
+    "clip": {
+      "label": "motion-fornax5-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "ngc185": {
+    "historical": "baseline-ngc185-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc185-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 0.5299999713897705,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 185 \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 0.996874988079071,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 185 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 185 \u00b7 DEPARTS IN 05:28",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 185 \u00b7 DEPARTS IN 02:44",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 185 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: ANDROMEDA (M31) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ngc185-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 185 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 185 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 19100,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: BARNARD'S GALAXY (NGC 6822) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    }
+  },
+  "s26": {
+    "historical": "baseline-s26-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-s26-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 0.5600000023841858,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: S26 \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 0.9972222447395325,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: S26 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: S26 \u00b7 DEPARTS IN 05:24",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: S26 \u00b7 DEPARTS IN 02:42",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: S26 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: SCULPTOR GALAXY (NGC 253) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-s26-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: S26 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: S26 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 19650,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 55 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    }
+  },
+  "ngc247": {
+    "historical": "baseline-ngc247-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc247-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 0.5199999809265137,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 247 \u00b7 SEQUENCE ENDS IN 00:15",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 0.996666669845581,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 247 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 247 \u00b7 DEPARTS IN 05:30",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 247 \u00b7 DEPARTS IN 02:45",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 247 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: IC 342 HIDDEN GALAXY 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ngc247-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 247 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 247 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 19235,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: SCULPTOR GALAXY (NGC 253) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    }
+  },
+  "ngc4522": {
+    "historical": "baseline-ngc4522-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc4522-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 0.5600000023841858,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4522 \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 0.9972222447395325,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4522 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4522 \u00b7 DEPARTS IN 05:24",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4522 \u00b7 DEPARTS IN 02:42",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4522 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: M60-UCD1 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ngc4522-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4522 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4522 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 22320,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 4625 ULTRAVIOLET DISC 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-ngc4522-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "m49": {
+    "historical": "baseline-m49-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-m49-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 0.5199999809265137,
+            "hiddenGalaxy": 26,
+            "hud": "OBSERVING: M49 \u00b7 SEQUENCE ENDS IN 00:19",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 0.9973683953285217,
+            "hiddenGalaxy": 26,
+            "hud": "OBSERVING: M49 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 26,
+            "hud": "OBSERVING: M49 \u00b7 DEPARTS IN 05:22",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 26,
+            "hud": "OBSERVING: M49 \u00b7 DEPARTS IN 02:41",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 26,
+            "hud": "OBSERVING: M49 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 26,
+            "hud": "CRUISE: VIRGO H-ALPHA BRIDGE 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-m49-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 26,
+            "hud": "OBSERVING: M49 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 26,
+            "hud": "OBSERVING: M49 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 22500,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": 26,
+            "hud": "CRUISE: IC 3418 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "projection": {
+      "outbound": {
+        "authoredAnchor": [
+          748.74,
+          405.93,
+          true
+        ],
+        "catalogueDirection": [
+          868.1,
+          360.39,
+          true
+        ],
+        "hiddenGalaxy": 26,
+        "catalogueDistanceRadii": 29.57
+      },
+      "inbound": {
+        "authoredAnchor": [
+          748.89,
+          405.99,
+          true
+        ],
+        "catalogueDirection": [
+          664.32,
+          360.44,
+          true
+        ],
+        "hiddenGalaxy": 26,
+        "catalogueDistanceRadii": 29.59
+      }
+    },
+    "projectionBeforeMask": {
+      "authoredAnchor": [
+        748.74,
+        405.93,
+        true
+      ],
+      "catalogueDirection": [
+        856.3,
+        360.37,
+        true
+      ],
+      "hiddenGalaxy": -1,
+      "catalogueDistanceRadii": 29.58
+    },
+    "matchedEntryImagePatchMeans": {
+      "before": {
+        "cataloguePatchRgb": [
+          24.433673469387756,
+          22.038265306122447,
+          19.084502551020407
+        ],
+        "authoredCorePatchRgb": [
+          192.92036011080333,
+          181.0602493074792,
+          163.69113573407202
+        ]
+      },
+      "after": {
+        "cataloguePatchRgb": [
+          15.27295918367347,
+          14.03188775510204,
+          12.634247448979592
+        ],
+        "authoredCorePatchRgb": [
+          192.92036011080333,
+          181.0602493074792,
+          163.69113573407202
+        ]
+      }
+    },
+    "clip": {
+      "label": "motion-m49-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "mrk71": {
+    "historical": "baseline-mrk71-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-mrk71-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 0.5400000214576721,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: MRK 71 \u00b7 SEQUENCE ENDS IN 00:17",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 0.9972222447395325,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: MRK 71 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: MRK 71 \u00b7 DEPARTS IN 05:24",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: MRK 71 \u00b7 DEPARTS IN 02:42",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: MRK 71 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: BODE'S GALAXY (M81) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-mrk71-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: MRK 71 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: MRK 71 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 16940,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 1569 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    }
+  }
+}

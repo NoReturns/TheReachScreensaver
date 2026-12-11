@@ -7,22 +7,25 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const landmarkBatch = batch === '04c-5';
+const v13LandmarkBatch = batch === '04c-6';
 const cameraLed = batch.startsWith('04c-');
 const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5 } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6 } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
   : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
     'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
+  : v13LandmarkBatch ? ['l-v13-snr0540', 'l-v13-hh1177', 'l-v13-fornax5', 'l-v13-ngc185',
+    'l-v13-s26', 'l-v13-ngc247', 'l-v13-ngc4522', 'l-v13-m49', 'l-v13-mrk71']
   : landmarkBatch ? ['l-v12-n44', 'l-v12-m77', 'l-v12-wlm', 'l-v12-m60ucd1',
     'l-v12-n49', 'l-v12-ngc6822', 'l-v12-ngc5474', 'l-v12-ngc4449']
   : fourthCameraBatch ? ['l-v15-ngc3079', 'l-v15-pictora', 'l-v15-leda074886', 'l-v15-rbh1',
@@ -35,13 +38,14 @@ const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', '
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
   : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
+  : v13LandmarkBatch ? camera04C6.CAMERA_OBSERVATIONS_04C6
   : landmarkBatch ? camera04C5.CAMERA_OBSERVATIONS_04C5
   : fourthCameraBatch ? camera04C4.CAMERA_OBSERVATIONS_04C4
   : thirdCameraBatch ? camera04C3.CAMERA_OBSERVATIONS_04C3
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
+const previous = v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
   : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
@@ -159,7 +163,8 @@ for (const id of ids) {
       for (const visit of [r, h]) advance(visit, demo / 2);
       near(pose(r), pose(h), key + ' historical demonstration');
       assert.ok(Math.abs(r.director.encounterProgress - h.director.encounterProgress) < 1e-9);
-      const earlySubject = cameraLed && (id === 'l-v16-mira' || landmarkBatch && id === 'l-v12-m60ucd1')
+      const earlySubject = cameraLed && (id === 'l-v16-mira' || landmarkBatch && id === 'l-v12-m60ucd1'
+        || v13LandmarkBatch && id === 'l-v13-m49')
         ? { motion: motion.id, seconds: 0 } : null;
       assert.deepEqual(subject(r), earlySubject);
       assert.equal(subject(h), null);
@@ -202,7 +207,7 @@ for (const id of ids) {
         advance(r, .0101);
         near(last, pose(r), key + ' departure join');
       }
-      if (landmarkBatch && !dwell) near(before, pose(r), key + ' zero-dwell endpoint join');
+      if ((landmarkBatch || v13LandmarkBatch) && !dwell) near(before, pose(r), key + ' zero-dwell endpoint join');
       assert.equal(phase(r).kind, 'departure');
       assert.equal(r.director.encounterProgress, 1);
       assert.equal(opacity(r), 0);

@@ -48,16 +48,20 @@ const STAGE04C2 = Object.keys(modules.camera04C2?.CAMERA_OBSERVATIONS_04C2 ?? {}
 const STAGE04C3 = Object.keys(modules.camera04C3?.CAMERA_OBSERVATIONS_04C3 ?? {}).map(id => id + '@2');
 const STAGE04C4 = Object.keys(modules.camera04C4?.CAMERA_OBSERVATIONS_04C4 ?? {}).map(id => id + '@2');
 const STAGE04C5 = Object.keys(modules.camera04C5?.CAMERA_OBSERVATIONS_04C5 ?? {}).map(id => id + '@2');
+const STAGE04C6 = Object.keys(modules.camera04C6?.CAMERA_OBSERVATIONS_04C6 ?? {}).map(id => id + '@2');
 assert.deepEqual(candidates.map(recipes.recipeKey).sort(), ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'comet-67p@3',
   'l-v17-epsaur@2', 'l-v17-gworionis@2', 'l-v17-hh211@2', 'l-v17-luhman16@2', 'l-v17-ss433@2', 'l-v17-wasp121@2', 'sagittarius-a@2',
-  ...(stage04b2 ? STAGE04B2 : []), ...STAGE04B3, ...STAGE04B4, ...STAGE04B5, ...STAGE04C1, ...STAGE04C2, ...STAGE04C3, ...STAGE04C4, ...STAGE04C5].sort());
+  ...(stage04b2 ? STAGE04B2 : []), ...STAGE04B3, ...STAGE04B4, ...STAGE04B5, ...STAGE04C1, ...STAGE04C2, ...STAGE04C3, ...STAGE04C4, ...STAGE04C5, ...STAGE04C6].sort());
 for (const def of candidates) {
   const first = registry.get(def.recipeId).get(1);
   assert.equal(def.status, 'candidate');
   assert.equal(def.demonstrationSeconds, first.demonstrationSeconds, def.recipeId + ' demonstration unchanged');
   if (def.kind === 'alpha-binary') assert.equal(def.shots, first.shots, 'Alpha revision 2 shares the frozen revision 1 shot table');
   if (def.kind === 'sagittarius') assert.equal(def.sequence, first.sequence, 'Sgr A* revision 2 shares the frozen revision 1 segments');
-  if (STAGE04C5.includes(recipes.recipeKey(def))) {
+  if (STAGE04C6.includes(recipes.recipeKey(def))) {
+    assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-5').revision, 1);
+    assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-6').revision, 2);
+  } else if (STAGE04C5.includes(recipes.recipeKey(def))) {
     assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-4').revision, 1);
     assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-5').revision, 2);
   } else if (STAGE04C4.includes(recipes.recipeKey(def))) {

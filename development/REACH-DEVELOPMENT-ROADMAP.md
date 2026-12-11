@@ -695,6 +695,17 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        remain pending. The report recommends nine fixed-geometry V13 landmark holds.
        [Stage 04C-5 report](REACH-V17-REMEDIATION-04-STAGE-04C-5.md) /
        [review package](remediation04-stage04c-5/README.md).
+     - **Stage 04C-6 - V13 landmarks** (isolated owner/Aster review). Nine V13
+       landmarks use bounded arcs from their authored endpoints on cumulative
+       `candidate-04c-6`. SNR 0540, HH 1177 and NGC 4522 move their cards right,
+       NGC 247 uses a narrower left card, and M49 masks a duplicate catalogue
+       sprite while the authored scene is visible. Fornax 5 retains its scale
+       handoff and offset host context. The review harness lets the HUD refresh
+       after each seek. Stage 04C totals are 48 of 110 implemented, 39 technically
+       accepted, nine awaiting review and 62 remaining. Carry forward all Stage 06
+       obligations, including WLM visibility and M60-UCD1 masking continuity.
+       [Stage 04C-6 report](REACH-V17-REMEDIATION-04-STAGE-04C-6.md) /
+       [review package](remediation04-stage04c-6/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
