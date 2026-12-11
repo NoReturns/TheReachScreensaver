@@ -43,11 +43,12 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
-const cameraLed = batch === '04c-1';
+const secondCameraBatch = batch === '04c-2';
+const cameraLed = batch === '04c-1' || secondCameraBatch;
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
 const subjectName = args[1];
@@ -79,9 +80,21 @@ const cameraLedSubjects = {
   taffy: { id: 'l-v16-taffy', beat: .50 },
   '3c321': { id: 'l-v16-3c321', beat: .51 },
 };
+const secondCameraSubjects = {
+  'penguin-egg': { id: 'l-v16-penguin-egg', beat: .50 },
+  snr0509: { id: 'l-v16-snr0509', beat: .49 },
+  'r-aquarii': { id: 'l-v16-r-aquarii', beat: .52, hip: 117054 },
+  'magellanic-stream': { id: 'l-v16-magellanic-stream', beat: .48 },
+  spaghetti: { id: 'l-v16-spaghetti', beat: .49 },
+  fleming1: { id: 'l-v16-fleming1', beat: .49 },
+  sn1006: { id: 'l-v16-sn1006', beat: .49 },
+  ngc4622: { id: 'l-v16-ngc4622', beat: .50 },
+  'virgo-bridge': { id: 'l-v16-virgo-bridge', beat: .50 },
+  'ck-vul': { id: 'l-v16-ck-vul', beat: .52 },
+};
 const catalogueProbe = args.includes('--catalogue-probe');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
-  : cameraLed ? cameraLedSubjects : SUBJECTS;
+  : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
 if (!['capture', 'motion', 'perf', 'preview', 'coldrestore'].includes(mode) || !selected)
   throw new Error('usage: review.mjs capture|motion|perf|preview|coldrestore ' + Object.keys(subjects).join('|') + ' [options]');
@@ -156,6 +169,7 @@ if (cameraLed) {
   POINTS.chronology = { ...beats, 'join-after': D + .1, 'clip-start': D + .1, 'dwell-view': D + W / 2,
     'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
+  if (secondCameraBatch && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
   POINTS.catalogue = { ...Object.fromEntries([.01, .20, .40, .60, .80].map(value => ['demo-' + value, D * value])),
     ...POINTS.chronology, 'departure-5s': observationSeconds + 5 };
 }
@@ -171,7 +185,7 @@ if (timedCapture) pointAt(at);
 const seekFrames = args.includes('--seek-frames');
 if (seekFrames && (!(periodic || specialized || cameraLed) || mode !== 'motion')) throw new Error('Deterministic clips require a supported motion batch');
 if (catalogueProbe && (!cameraLed || mode !== 'capture' || set !== 'catalogue' || !subject.hip))
-  throw new Error('Catalogue probe requires a Mira or Red Rectangle catalogue capture');
+  throw new Error('Catalogue probe requires a supported subject and the catalogue capture set');
 const depthProbe = args.includes('--depth-probe');
 if (depthProbe && (!periodic || mode !== 'capture' || !['vfts352', 'smcx1', 'm33x7'].includes(subjectName)))
   throw new Error('Depth probe requires a Stage 04B-4 resolved binary capture');
@@ -198,7 +212,7 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
   ?? resolve(artifacts, specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.

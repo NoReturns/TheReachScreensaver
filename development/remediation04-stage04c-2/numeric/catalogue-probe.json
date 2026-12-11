@@ -1,0 +1,1058 @@
+[
+  {
+    "direction": "outbound",
+    "revision": 1,
+    "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-2\\app\\dist",
+    "source": {
+      "index": 106572,
+      "hip": 117054,
+      "position": [
+        348.6327819824219,
+        -77.8260269165039,
+        60.60576629638672
+      ],
+      "earthMagnitude": 8.69
+    },
+    "samples": [
+      {
+        "name": "incoming-cruise",
+        "phase": "cruise",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.078137129581295,
+        "distancePc": 433.2295308499899,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.13540694152735566,
+          -0.11996846715877171
+        ],
+        "clipW": 992226650839.2448
+      },
+      {
+        "name": "demo-0.01",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.078133000649862,
+        "distancePc": 433.2287070894304,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.13557697268067168,
+          -0.12006392130702859
+        ],
+        "clipW": 992208793560.5162
+      },
+      {
+        "name": "demo-0.2",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077463794498437,
+        "distancePc": 433.09521488142906,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.16836101035237264,
+          -0.13836015596302823
+        ],
+        "clipW": 988384392175.3514
+      },
+      {
+        "name": "demo-0.4",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077231268500094,
+        "distancePc": 433.0488405848616,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.044712198191408155,
+          -0.16781910298670966
+        ],
+        "clipW": 996272043074.2648
+      },
+      {
+        "name": "demo-view",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077113661979022,
+        "distancePc": 433.02538737945366,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.03021904500424215,
+          -0.18450261072032909
+        ],
+        "clipW": 996009221938.6759
+      },
+      {
+        "name": "demo-0.6",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.07716181702662,
+        "distancePc": 433.03499035173394,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.08076322836257913,
+          -0.17061957048758863
+        ],
+        "clipW": 994637172114.9429
+      },
+      {
+        "name": "demo-0.8",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077347163531217,
+        "distancePc": 433.071953725961,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.21721845875036278,
+          -0.12587262111730432
+        ],
+        "clipW": 982532957761.8663
+      },
+      {
+        "name": "demo-final",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077942705974644,
+        "distancePc": 433.1907432159156,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.24147087715425794,
+          -0.053725792108525953
+        ],
+        "clipW": 980251495072.4355
+      },
+      {
+        "name": "join-after",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077942890198546,
+        "distancePc": 433.19077996705806,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.24147677813410057,
+          -0.05370831666434796
+        ],
+        "clipW": 980250740167.814
+      },
+      {
+        "name": "dwell-view",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077942890198546,
+        "distancePc": 433.19077996705806,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.24147677813410057,
+          -0.05370831666434796
+        ],
+        "clipW": 980250740167.814
+      },
+      {
+        "name": "dwell-final",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077942890198546,
+        "distancePc": 433.19077996705806,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.24147677813410057,
+          -0.05370831666434796
+        ],
+        "clipW": 980250740167.814
+      },
+      {
+        "name": "departure-0s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077948688699314,
+        "distancePc": 433.19193672153176,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.24147458642768455,
+          -0.053709550172927056
+        ],
+        "clipW": 980251070011.2067
+      },
+      {
+        "name": "departure-5s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": false,
+        "masked": false,
+        "opacity": 1,
+        "magnitude": 9.087661539422022,
+        "distancePc": 435.1339151873373,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.5111518409468825,
+          0.5879015318361884
+        ],
+        "clipW": 892746693015.221
+      }
+    ]
+  },
+  {
+    "direction": "outbound",
+    "revision": 2,
+    "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-2\\app\\dist",
+    "source": {
+      "index": 106572,
+      "hip": 117054,
+      "position": [
+        348.6327819824219,
+        -77.8260269165039,
+        60.60576629638672
+      ],
+      "earthMagnitude": 8.69
+    },
+    "samples": [
+      {
+        "name": "incoming-cruise",
+        "phase": "cruise",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.078137129581295,
+        "distancePc": 433.2295308499899,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.13540694152735566,
+          -0.11996846715877171
+        ],
+        "clipW": 992226650839.2448
+      },
+      {
+        "name": "demo-0.01",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.078133000649862,
+        "distancePc": 433.2287070894304,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.13557697268067168,
+          -0.12006392130702859
+        ],
+        "clipW": 992208793560.5162
+      },
+      {
+        "name": "demo-0.2",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077463794498437,
+        "distancePc": 433.09521488142906,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.16836101035237264,
+          -0.13836015596302823
+        ],
+        "clipW": 988384392175.3514
+      },
+      {
+        "name": "demo-0.4",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077231268500094,
+        "distancePc": 433.0488405848616,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.044712198191408155,
+          -0.16781910298670966
+        ],
+        "clipW": 996272043074.2648
+      },
+      {
+        "name": "demo-view",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077113661979022,
+        "distancePc": 433.02538737945366,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.03021904500424215,
+          -0.18450261072032909
+        ],
+        "clipW": 996009221938.6759
+      },
+      {
+        "name": "demo-0.6",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.07716181702662,
+        "distancePc": 433.03499035173394,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.08076322836257913,
+          -0.17061957048758863
+        ],
+        "clipW": 994637172114.9429
+      },
+      {
+        "name": "demo-0.8",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077347163531217,
+        "distancePc": 433.071953725961,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.21721845875036278,
+          -0.12587262111730432
+        ],
+        "clipW": 982532957761.8663
+      },
+      {
+        "name": "demo-final",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077942705974644,
+        "distancePc": 433.1907432159156,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.24147087715425794,
+          -0.053725792108525953
+        ],
+        "clipW": 980251495072.4355
+      },
+      {
+        "name": "join-after",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077942890198546,
+        "distancePc": 433.19077996705806,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.24147686779904146,
+          -0.05370831726614269
+        ],
+        "clipW": 980250729184.2316
+      },
+      {
+        "name": "dwell-view",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077904779844836,
+        "distancePc": 433.18317733351506,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.28535482354007524,
+          -0.05371578818425242
+        ],
+        "clipW": 972853530189.4268
+      },
+      {
+        "name": "dwell-final",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.07786188888804,
+        "distancePc": 433.1746211771617,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.32996138573609063,
+          -0.053724545003027806
+        ],
+        "clipW": 964284245658.2671
+      },
+      {
+        "name": "departure-0s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 9.077867592393567,
+        "distancePc": 433.17575893837835,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.3299584301388563,
+          -0.05372579588122474
+        ],
+        "clipW": 964284854958.1644
+      },
+      {
+        "name": "departure-5s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": false,
+        "masked": false,
+        "opacity": 1,
+        "magnitude": 9.087380610551115,
+        "distancePc": 435.077624454867,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.6034919791262419,
+          0.6160715268182785
+        ],
+        "clipW": 866192521517.4407
+      }
+    ]
+  },
+  {
+    "direction": "inbound",
+    "revision": 1,
+    "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-2\\app\\dist",
+    "source": {
+      "index": 106572,
+      "hip": 117054,
+      "position": [
+        348.6327819824219,
+        -77.8260269165039,
+        60.60576629638672
+      ],
+      "earthMagnitude": 8.69
+    },
+    "samples": [
+      {
+        "name": "incoming-cruise",
+        "phase": "cruise",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.6444527017177,
+        "distancePc": 354.7980030940034,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.17277492764101823,
+          -0.12034201822155516
+        ],
+        "clipW": 988374142965.3794
+      },
+      {
+        "name": "demo-0.01",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64444745508671,
+        "distancePc": 354.7971458452806,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.17278909600115183,
+          -0.12043995949857005
+        ],
+        "clipW": 988370066121.5923
+      },
+      {
+        "name": "demo-0.2",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64360034173744,
+        "distancePc": 354.65876288431184,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.17550583634957984,
+          -0.13932737325409517
+        ],
+        "clipW": 987542134792.8601
+      },
+      {
+        "name": "demo-0.4",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643319489543202,
+        "distancePc": 354.612895273848,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.056484499800148934,
+          -0.1681359336813672
+        ],
+        "clipW": 995856090463.507
+      },
+      {
+        "name": "demo-view",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643178000860386,
+        "distancePc": 354.58979017858195,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.014509090836273922,
+          -0.18435992143145188
+        ],
+        "clipW": 996253547072.6289
+      },
+      {
+        "name": "demo-0.6",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643257402511525,
+        "distancePc": 354.60275627912074,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.062417679018965354,
+          -0.17021912532883277
+        ],
+        "clipW": 995541120246.2522
+      },
+      {
+        "name": "demo-0.8",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643549523868675,
+        "distancePc": 354.6504630820675,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.18793358570759336,
+          -0.12521510572158062
+        ],
+        "clipW": 986440150948.0905
+      },
+      {
+        "name": "demo-final",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64436413958148,
+        "distancePc": 354.78353317571447,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.18210517539854007,
+          -0.053653244804626216
+        ],
+        "clipW": 988493686051.5227
+      },
+      {
+        "name": "join-after",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64436437670322,
+        "distancePc": 354.7835719175803,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.18210378160911667,
+          -0.05363581121506339
+        ],
+        "clipW": 988494050516.4451
+      },
+      {
+        "name": "dwell-view",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64436437670322,
+        "distancePc": 354.7835719175803,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.18210378160911667,
+          -0.05363581121506339
+        ],
+        "clipW": 988494050516.4451
+      },
+      {
+        "name": "dwell-final",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64436437670322,
+        "distancePc": 354.7835719175803,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.18210378160911667,
+          -0.05363581121506339
+        ],
+        "clipW": 988494050516.4451
+      },
+      {
+        "name": "departure-0s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.644372039515051,
+        "distancePc": 354.78482389966285,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.1458401652418838,
+          -0.05363705806449475
+        ],
+        "clipW": 988494252248.1204
+      },
+      {
+        "name": "departure-5s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": false,
+        "masked": false,
+        "opacity": 1,
+        "magnitude": 8.65718435452476,
+        "distancePc": 356.88434473137244,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.37888609345548574,
+          -0.031192550645187802
+        ],
+        "clipW": 937594804168.8364
+      }
+    ]
+  },
+  {
+    "direction": "inbound",
+    "revision": 2,
+    "dist": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-2\\app\\dist",
+    "source": {
+      "index": 106572,
+      "hip": 117054,
+      "position": [
+        348.6327819824219,
+        -77.8260269165039,
+        60.60576629638672
+      ],
+      "earthMagnitude": 8.69
+    },
+    "samples": [
+      {
+        "name": "incoming-cruise",
+        "phase": "cruise",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.6444527017177,
+        "distancePc": 354.7980030940034,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.17277492764101823,
+          -0.12034201822155516
+        ],
+        "clipW": 988374142965.3794
+      },
+      {
+        "name": "demo-0.01",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64444745508671,
+        "distancePc": 354.7971458452806,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.17278909600115183,
+          -0.12043995949857005
+        ],
+        "clipW": 988370066121.5923
+      },
+      {
+        "name": "demo-0.2",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64360034173744,
+        "distancePc": 354.65876288431184,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.17550583634957984,
+          -0.13932737325409517
+        ],
+        "clipW": 987542134792.8601
+      },
+      {
+        "name": "demo-0.4",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643319489543202,
+        "distancePc": 354.612895273848,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          0.056484499800148934,
+          -0.1681359336813672
+        ],
+        "clipW": 995856090463.507
+      },
+      {
+        "name": "demo-view",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643178000860386,
+        "distancePc": 354.58979017858195,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.014509090836273922,
+          -0.18435992143145188
+        ],
+        "clipW": 996253547072.6289
+      },
+      {
+        "name": "demo-0.6",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643257402511525,
+        "distancePc": 354.60275627912074,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.062417679018965354,
+          -0.17021912532883277
+        ],
+        "clipW": 995541120246.2522
+      },
+      {
+        "name": "demo-0.8",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.643549523868675,
+        "distancePc": 354.6504630820675,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.18793358570759336,
+          -0.12521510572158062
+        ],
+        "clipW": 986440150948.0905
+      },
+      {
+        "name": "demo-final",
+        "phase": "demonstration",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64436413958148,
+        "distancePc": 354.78353317571447,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.18210517539854007,
+          -0.053653244804626216
+        ],
+        "clipW": 988493686051.5227
+      },
+      {
+        "name": "join-after",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.644364377031645,
+        "distancePc": 354.7835719712398,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.1821037125960859,
+          -0.0536358114712267
+        ],
+        "clipW": 988494045795.4219
+      },
+      {
+        "name": "dwell-view",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.644394646576664,
+        "distancePc": 354.78851756120304,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.13948152083767737,
+          -0.053631340485336125
+        ],
+        "clipW": 993074822845.8029
+      },
+      {
+        "name": "dwell-final",
+        "phase": "dwell",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.64441863195573,
+        "distancePc": 354.79243646159665,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.09720104250858198,
+          -0.05362807197855982
+        ],
+        "clipW": 996459717478.8344
+      },
+      {
+        "name": "departure-0s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": true,
+        "masked": false,
+        "opacity": 0,
+        "magnitude": 8.644426375425853,
+        "distancePc": 354.7937016536007,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.05824247046637437,
+          -0.053629316618419805
+        ],
+        "clipW": 996459719738.303
+      },
+      {
+        "name": "departure-5s",
+        "phase": "departure",
+        "hip": 117054,
+        "target": false,
+        "second": false,
+        "masked": false,
+        "opacity": 1,
+        "magnitude": 8.657372010719406,
+        "distancePc": 356.9151876063058,
+        "inView": true,
+        "drawable": false,
+        "projectedVisible": false,
+        "ndc": [
+          -0.29480522312088747,
+          -0.028682295472361133
+        ],
+        "clipW": 957513816991.7511
+      }
+    ]
+  }
+]

@@ -642,6 +642,18 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        acceptance and ordinary-workload performance remain open for all five.
        [Stage 04C-1 report](REACH-V17-REMEDIATION-04-STAGE-04C-1.md) /
        [review package](remediation04-stage04c-1/README.md).
+     - **Stage 04C-2 - V16 five-shot spatial encounters** (Aster accepted all ten technically).
+       Ten additional fixed-morphology V16 scenes use bounded observation camera arcs on
+       `candidate-04c-2`. All ten revisions and four revised card placements carry forward.
+       Stage 04C progress at this checkpoint is 15 of 110 implemented and technically accepted,
+       with 95 remaining. Owner-native visual acceptance remains pending. Stage 06 retains SNR
+       0509-67.5 and Spaghetti Nebula filament and shell visibility, both SN 1006 limbs against
+       the galactic background, Magellanic Stream extent and wide-context composition (1.19 s
+       headless cold attachment), NGC 4622 subject size and inner-arm visibility, and Virgo
+       H-alpha Bridge endpoint visibility, bridge contrast and existing M86 masking. Retain the
+       direct R Aquarii HIP 117054 probe and the code and rendered-context evidence for M86.
+       [Stage 04C-2 report](REACH-V17-REMEDIATION-04-STAGE-04C-2.md) /
+       [review package](remediation04-stage04c-2/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

@@ -1,0 +1,279 @@
+{
+  "checkpoints": {
+    "universe": "f87c21cf14a0fdd9b896914b45025af1bc9b7e96",
+    "screensaver": "ac0741707db0fa8b94365908d3c7a44a24359e73"
+  },
+  "builds": {
+    "typescript": "passed in both final builds",
+    "productionMode": "passed",
+    "isolated": "passed",
+    "planner": "matches final isolated bundle",
+    "advisory": "existing Vite large-chunk advisory"
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "records": 20,
+    "fullHashIdentical": 20,
+    "errors": 0,
+    "baseline": "Stage 04B-5 full director golden"
+  },
+  "registry": {
+    "authoredIdentities": 139,
+    "revisions": 185,
+    "approvedEndpoints": []
+  },
+  "planner": {
+    "verifiedPlans": 92,
+    "newPlans": 20,
+    "stageRecipes": [
+      {
+        "id": "l-v16-r-aquarii",
+        "token": "211",
+        "revisions": [
+          {
+            "key": "l-v16-r-aquarii@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 44
+          },
+          {
+            "key": "l-v16-r-aquarii@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 44
+          }
+        ]
+      },
+      {
+        "id": "l-v16-spaghetti",
+        "token": "212",
+        "revisions": [
+          {
+            "key": "l-v16-spaghetti@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 43
+          },
+          {
+            "key": "l-v16-spaghetti@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 43
+          }
+        ]
+      },
+      {
+        "id": "l-v16-fleming1",
+        "token": "214",
+        "revisions": [
+          {
+            "key": "l-v16-fleming1@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 43
+          },
+          {
+            "key": "l-v16-fleming1@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 43
+          }
+        ]
+      },
+      {
+        "id": "l-v16-sn1006",
+        "token": "215",
+        "revisions": [
+          {
+            "key": "l-v16-sn1006@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 43
+          },
+          {
+            "key": "l-v16-sn1006@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 43
+          }
+        ]
+      },
+      {
+        "id": "l-v16-ck-vul",
+        "token": "216",
+        "revisions": [
+          {
+            "key": "l-v16-ck-vul@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 34
+          },
+          {
+            "key": "l-v16-ck-vul@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 34
+          }
+        ]
+      },
+      {
+        "id": "l-v16-snr0509",
+        "token": "218",
+        "revisions": [
+          {
+            "key": "l-v16-snr0509@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 45
+          },
+          {
+            "key": "l-v16-snr0509@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 45
+          }
+        ]
+      },
+      {
+        "id": "l-v16-magellanic-stream",
+        "token": "219",
+        "revisions": [
+          {
+            "key": "l-v16-magellanic-stream@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 46
+          },
+          {
+            "key": "l-v16-magellanic-stream@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 46
+          }
+        ]
+      },
+      {
+        "id": "l-v16-virgo-bridge",
+        "token": "220",
+        "revisions": [
+          {
+            "key": "l-v16-virgo-bridge@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 34
+          },
+          {
+            "key": "l-v16-virgo-bridge@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 34
+          }
+        ]
+      },
+      {
+        "id": "l-v16-ngc4622",
+        "token": "221",
+        "revisions": [
+          {
+            "key": "l-v16-ngc4622@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 45
+          },
+          {
+            "key": "l-v16-ngc4622@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 45
+          }
+        ]
+      },
+      {
+        "id": "l-v16-penguin-egg",
+        "token": "227",
+        "revisions": [
+          {
+            "key": "l-v16-penguin-egg@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 44
+          },
+          {
+            "key": "l-v16-penguin-egg@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-2",
+            "demonstrationSeconds": 44
+          }
+        ]
+      }
+    ]
+  },
+  "roster": {
+    "total": 110,
+    "technicallyAccepted": 5,
+    "awaitingReview": 10,
+    "remaining": 95,
+    "remainingByFamily": {
+      "Stage 1-3": 13,
+      "V17": 8,
+      "V16": 6,
+      "V13": 17,
+      "V12": 14,
+      "V15": 20,
+      "V14": 17
+    }
+  }
+}

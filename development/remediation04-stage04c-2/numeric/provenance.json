@@ -1,0 +1,57 @@
+{
+  "initialUniverseSource": {
+    "src/reach/ReachRecipeRevisions.ts": "698c46aa8675589d3901aa9a24fa1f08b3198ffd4e75de00d27a255d8bd51c54",
+    "src/reach/recipes/V17SubjectMotion.ts": "6e0b5d9dfe108b88b9dd9540b1809a7e905010e1f3d2b956d8455a3f8cf8b9c5",
+    "src/reach/recipes/CameraObservation04C2.ts": "a63c974a4ad65e5d17e5a4db740ef2d34410baf1de06e7b992268d3cf59becc1"
+  },
+  "universeSource": {
+    "src/main.ts": "a2204bd933532f8ba0edcd402028419a3539d1d999d1cdae7904cd625bb2784a",
+    "src/reach/ReachRecipeRevisions.ts": "698c46aa8675589d3901aa9a24fa1f08b3198ffd4e75de00d27a255d8bd51c54",
+    "src/reach/recipes/V17SubjectMotion.ts": "6e0b5d9dfe108b88b9dd9540b1809a7e905010e1f3d2b956d8455a3f8cf8b9c5",
+    "src/reach/recipes/CameraObservation04C2.ts": "a63c974a4ad65e5d17e5a4db740ef2d34410baf1de06e7b992268d3cf59becc1"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "84273a1e50fe6aea1954b505094c2e9d4709c4fb5176e82260fb38274dc62800",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "7bfcf6b64becd637ea07dc016c61d1ffba167bb5704ff1785835cbba920bb288",
+    "DeveloperTools/test-reach-recipes.mjs": "96428d7f6f58637d6a86138595c3052efc999e9f3eca6d0801e4389453e2ab62",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "1b06dc36783a854d1ae7d069d96f96970fca4c2de4ccd0facede394a24f10fca",
+    "DeveloperTools/remediation04-stage04c-2/package-review.py": "a08be2aa40f3a3490c38077c558e0fb3b0489d41f69c6af46b9535786f371111"
+  },
+  "bundles": {
+    "app/dist": {
+      "files": 542,
+      "manifestSha256": "2f1988219e251c9e47880a28ad40bfc28b863ed7e33007dea2f2ba862129dbe1",
+      "entry": {
+        "assets/index-DcJDSoZG.js": "2d4307392db959f2ef1546690f684aa3ebfe10c82def1bbee82bfcfcd42214be"
+      }
+    },
+    "app-final/dist": {
+      "files": 542,
+      "manifestSha256": "efb5d29fd390a78e1294067befd52551c4bc09792dd472c989fb019b790a473c",
+      "entry": {
+        "assets/index-BS5s7uFj.js": "c5f9562a93a5af606060a979f5b38adcf3b86e9ea1ad11681b80e40b059b71dc"
+      }
+    },
+    "production": {
+      "files": 540,
+      "manifestSha256": "5352b7a7e82dca3a8473f05c021d1e1cdd052de9ffaadbd87e99a83bd5865024",
+      "entry": {
+        "assets/index-C_4cHKVi.js": "3f8f076e94863b4a877a469d8b01d9e5c5d5b824ed654b4c84add1c3df5a6aac"
+      }
+    },
+    "production-final": {
+      "files": 540,
+      "manifestSha256": "ed3575a398bcfcb8c5678e411e4c52c2ca9f47d07a4a1e48e5cfe185d15962ab",
+      "entry": {
+        "assets/index-XSpCXq8z.js": "48bff6ad860c82b1c90f8119921c4d88d9c36ca07c08363c1cbf40357c7fc2d6"
+      }
+    },
+    "recipe-host/dist": {
+      "files": 542,
+      "manifestSha256": "efb5d29fd390a78e1294067befd52551c4bc09792dd472c989fb019b790a473c",
+      "entry": {
+        "assets/index-BS5s7uFj.js": "c5f9562a93a5af606060a979f5b38adcf3b86e9ea1ad11681b80e40b059b71dc"
+      }
+    }
+  }
+}

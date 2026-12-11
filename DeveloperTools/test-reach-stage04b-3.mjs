@@ -7,25 +7,30 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
-const cameraLed = batch === '04c-1';
+const secondCameraBatch = batch === '04c-2';
+const cameraLed = batch === '04c-1' || secondCameraBatch;
 const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1 } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2 } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
+  : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
+    'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
   : cameraLed ? ['l-v16-guitar-nebula', 'l-v16-red-rectangle', 'l-v16-mira', 'l-v16-taffy', 'l-v16-3c321']
   : specialized ? ['l-v14-at2022tsd', 'l-v14-gw170817', 'l-v15-n6946bh1', 'l-v15-orc1']
   : ['l-v838-echo', 'l-sn1987a', 'l-v13-sn1993j', 'l-v12-ngc6946', 'l-v14-refsdal', 'l-v16-at2019qiz'];
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
+  : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
+const previous = secondCameraBatch ? 'candidate-04c-1'
+  : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
 const catalogue = read(resolve(web, 'src/reach/ReachTimingCatalogue.json'));
@@ -296,5 +301,5 @@ if (cameraLed) {
 
 mkdirSync(dirname(out), { recursive: true });
 writeFileSync(out, JSON.stringify(report, null, 2) + '\n');
-console.log(cameraLed ? 'PASS 60 camera-led visits, restoration, cards, bounded arcs and panorama' : periodic ? 'PASS 60 periodic visits, cycles, restoration, cards and malformed states'
+console.log(cameraLed ? `PASS ${ids.length * 12} camera-led visits, restoration, cards, bounded arcs and panorama` : periodic ? 'PASS 60 periodic visits, cycles, restoration, cards and malformed states'
   : `PASS ${specialized ? 48 : 72} chronological visits, restoration, cards, panorama and finite endpoint checks`);

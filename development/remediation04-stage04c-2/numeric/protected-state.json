@@ -1,0 +1,25 @@
+{
+  "checkedUtc": "2026-12-11T19:59:56+00:00",
+  "baseline": "artifacts\\v17-remediation04-stage04c-2\\protected-before-full.json",
+  "baselineFiles": 11986,
+  "currentFiles": 11989,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {
+    "production-profile-or-logs": 44
+  },
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": "2026-12-11T19:57:39+00:00",
+  "developmentMarkerHits": [],
+  "productionPlaybackEvidence": {
+    "localTimeZone": "America/Toronto",
+    "installedFullscreenStart": "2026-12-11T12:52:52",
+    "nativeMouseExitAndPagehideCheckpoint": "2026-12-11T14:57:39",
+    "launchArguments": "/s",
+    "navigation": "https://reach.example/index.html?reach=1&panorama=1",
+    "profileFilesOrLogsChanged": 44,
+    "reviewPlayback": "Headless Edge with disposable profiles and loopback-only review origin"
+  }
+}
