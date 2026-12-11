@@ -1,0 +1,3212 @@
+{
+  "ngc3314": [
+    {
+      "label": "catalogue-ngc3314-outbound-r1-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1843.200242641478,
+              "duration": 1843.300242641478
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.440000076958043,
+              0.11000014228874377,
+              5.400000159152222
+            ]
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:38"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.4405139103962057,
+              0.11023365759153947,
+              5.394627078766755
+            ]
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:38"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.5385599619527,
+              0.15479991500824042,
+              4.36959996611975
+            ]
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:38"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.08000002568637399,
+              0.22999999938562965,
+              4.049999861154081
+            ]
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 20.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:18"
+          },
+          "visitSeconds": 20.900000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.7100000545359677,
+              0.2999999993766558,
+              3.849999946475816
+            ]
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:18"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.750758857151169,
+              0.3026296743815351,
+              3.8828701506496
+            ]
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:18"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.9864470053270935,
+              0.3162718631635677,
+              4.14660142300348
+            ]
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.02,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:01"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.3002806242138476,
+              0.24003126309876244,
+              5.099610290300413
+            ]
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.0198,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:01"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.3000001033380748,
+              0.23999994761377774,
+              5.10000017118301
+            ]
+          },
+          "foregroundDustRadius": 0.645783946845783
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:01"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.3000001033380748,
+              0.23999994761377774,
+              5.10000017118301
+            ]
+          },
+          "foregroundDustRadius": 0.645783946845783
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:01"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.3000001033380748,
+              0.23999994761377774,
+              5.10000017118301
+            ]
+          },
+          "foregroundDustRadius": 0.645783946845783
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "l-ngc4650a",
+              "offset": [
+                1891271836816900000,
+                1286630777386696700,
+                64609565333782530
+              ],
+              "orientation": [
+                -0.3277719640372051,
+                0.6115352287457588,
+                -0.02427290165736607,
+                0.7197228840596895
+              ],
+              "up": [
+                -0.36594868043720435,
+                0.7839527316726501,
+                -0.5014974354762536
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091832273000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10
+            },
+            "recipe": "l-ngc4650a@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleus\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 4650A POLAR-RING GALAXY 00:10"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.3004294548562214,
+              0.24034344998075774,
+              5.107299242677532
+            ]
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "l-ngc4650a",
+              "offset": [
+                1891271836816900000,
+                1286630777386696700,
+                64609565333782530
+              ],
+              "orientation": [
+                -0.3277719640372051,
+                0.6115352287457588,
+                -0.02427290165736607,
+                0.7197228840596895
+              ],
+              "up": [
+                -0.36594868043720435,
+                0.7839527316726501,
+                -0.5014974354762536
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091832273000,
+              "elapsed": 4.998000000000024,
+              "duration": 10
+            },
+            "recipe": "l-ngc4650a@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleus\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 4650A POLAR-RING GALAXY 00:10"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              1.0495501611402744,
+              0.839639937523522,
+              17.842349592562677
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "catalogue-ngc3314-outbound-r2-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1843.200242641478,
+              "duration": 1843.300242641478
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.440000076958043,
+              0.11000014228874377,
+              5.400000159152222
+            ]
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:38"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.4405139103962057,
+              0.11023365759153947,
+              5.394627078766755
+            ]
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:38"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.5385599619527,
+              0.15479991500824042,
+              4.36959996611975
+            ]
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:38"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.08000002568637399,
+              0.22999999938562965,
+              4.049999861154081
+            ]
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 20.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:18"
+          },
+          "visitSeconds": 20.900000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.7100000545359677,
+              0.2999999993766558,
+              3.849999946475816
+            ]
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:18"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.750758857151169,
+              0.3026296743815351,
+              3.8828701506496
+            ]
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:18"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.9864470053270935,
+              0.3162718631635677,
+              4.14660142300348
+            ]
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:01"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.3002806242138476,
+              0.24003126309876244,
+              5.099610290300413
+            ]
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 0.09899999999998954,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:01"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.30000018007313045,
+              0.23999999257389337,
+              5.100000162021923
+            ]
+          },
+          "foregroundDustRadius": 0.6457839692539858
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 160.999,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:01"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.355613182790929,
+              0.23999991465281578,
+              5.0964243414350054
+            ]
+          },
+          "foregroundDustRadius": 0.6565843117458752
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 321.899,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 00:01"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.4111844638204962,
+              0.24000003795854563,
+              5.092241943249966
+            ]
+          },
+          "foregroundDustRadius": 0.6675028878233024
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "l-ngc4650a",
+              "offset": [
+                1905978317748437000,
+                1266208604095119400,
+                21557763603693570
+              ],
+              "orientation": [
+                -0.32800629103059536,
+                0.6190484292835187,
+                -0.02844544113281568,
+                0.7130089565529456
+              ],
+              "up": [
+                -0.3655398499136112,
+                0.7832054598462238,
+                -0.5029610579281458
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091825953000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": "l-ngc4650a@1",
+            "subjectSeconds": 322.09800000000007,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleusViewReconstructed overlap and foreground dust\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 00:01"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.41177307293566656,
+              0.24034350955772688,
+              5.099530038394676
+            ]
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "l-ngc4650a",
+              "offset": [
+                1905978317748437000,
+                1266208604095119400,
+                21557763603693570
+              ],
+              "orientation": [
+                -0.32800629103059536,
+                0.6190484292835187,
+                -0.02844544113281568,
+                0.7130089565529456
+              ],
+              "up": [
+                -0.3655398499136112,
+                0.7832054598462238,
+                -0.5029610579281458
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091825953000,
+              "elapsed": 4.998000000000024,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": "l-ngc4650a@1",
+            "subjectSeconds": 326.99800000000005,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleusViewReconstructed overlap and foreground dust\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 00:01"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              1.4385294655960408,
+              0.8396396947069515,
+              17.815208456671865
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "catalogue-ngc3314-inbound-r1-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1728.9877632201442,
+              "duration": 1729.087763220144
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.4400000374547073,
+              0.10999990942993199,
+              5.400000291954298
+            ]
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.4405139947316119,
+              0.11023361638879026,
+              5.394627424372435
+            ]
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.5385600554204828,
+              0.15479999686817258,
+              4.369599977387903
+            ]
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.07999997754308197,
+              0.23000000328978842,
+              4.049999861682439
+            ]
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 20.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 20.900000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.7100000604334582,
+              0.3000001079964889,
+              3.84999995482596
+            ]
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.7507588460889423,
+              0.3026295963934622,
+              3.8828699709893937
+            ]
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.9864468521390108,
+              0.3162717556595709,
+              4.146601479263579
+            ]
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.02,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.30028066806922027,
+              0.24003128912800875,
+              5.099610168380854
+            ]
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.0198,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.2999999287259385,
+              0.23999996949931912,
+              5.100000041585723
+            ]
+          },
+          "foregroundDustRadius": 0.5394302472913747
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.2999999287259385,
+              0.23999996949931912,
+              5.100000041585723
+            ]
+          },
+          "foregroundDustRadius": 0.5394302472913747
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@1",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.2999999287259385,
+              0.23999996949931912,
+              5.100000041585723
+            ]
+          },
+          "foregroundDustRadius": 0.5394302472913747
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "galaxy:g51",
+              "offset": [
+                1796390211687284700,
+                1386524372396277800,
+                295016416650362900
+              ],
+              "orientation": [
+                -0.325634977673518,
+                0.5700038813469009,
+                -0.0020110673162467402,
+                0.7543562766844888
+              ],
+              "up": [
+                -0.3681922798467419,
+                0.7879156338476341,
+                -0.49358221098388455
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091832160000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10
+            },
+            "recipe": "galaxy:g51@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleus\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: FORNAX A (NGC 1316) 00:10"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.3004293513844942,
+              0.24034354585098683,
+              5.107298880647374
+            ]
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "galaxy:g51",
+              "offset": [
+                1796390211687284700,
+                1386524372396277800,
+                295016416650362900
+              ],
+              "orientation": [
+                -0.325634977673518,
+                0.5700038813469009,
+                -0.0020110673162467402,
+                0.7543562766844888
+              ],
+              "up": [
+                -0.3681922798467419,
+                0.7879156338476341,
+                -0.49358221098388455
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091832160000,
+              "elapsed": 4.998000000000024,
+              "duration": 10
+            },
+            "recipe": "galaxy:g51@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleus\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: FORNAX A (NGC 1316) 00:10"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -1.0495499007027433,
+              0.8396397977161172,
+              17.84234953030029
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "catalogue-ngc3314-inbound-r2-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1728.9877632201442,
+              "duration": 1729.087763220144
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.4400000374547073,
+              0.10999990942993199,
+              5.400000291954298
+            ]
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.4405139947316119,
+              0.11023361638879026,
+              5.394627424372435
+            ]
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              0.5385600554204828,
+              0.15479999686817258,
+              4.369599977387903
+            ]
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.07999997754308197,
+              0.23000000328978842,
+              4.049999861682439
+            ]
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 20.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 20.900000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.7100000604334582,
+              0.3000001079964889,
+              3.84999995482596
+            ]
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.7507588460889423,
+              0.3026295963934622,
+              3.8828699709893937
+            ]
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.9864468521390108,
+              0.3162717556595709,
+              4.146601479263579
+            ]
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": null,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.30028066806922027,
+              0.24003128912800875,
+              5.099610168380854
+            ]
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 0.09899999999998954,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.29999987756923474,
+              0.23999999947272954,
+              5.100000035478331
+            ]
+          },
+          "foregroundDustRadius": 0.539430262505283
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 160.999,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.2443512675881152,
+              0.24000008295030284,
+              5.102968759397317
+            ]
+          },
+          "foregroundDustRadius": 0.548322378601592
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 321.899,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 3314 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.18867281711243322,
+              0.24000007875633855,
+              5.105330729868861
+            ]
+          },
+          "foregroundDustRadius": 0.5574576360557288
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "galaxy:g51",
+              "offset": [
+                1815971104830128000,
+                1369302754740535300,
+                252509853807738880
+              ],
+              "orientation": [
+                -0.326079896707888,
+                0.5778956262418937,
+                -0.0061955274805795876,
+                0.7481110623247729
+              ],
+              "up": [
+                -0.36761040693547653,
+                0.787267032804421,
+                -0.49504869232435744
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091832136000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": "galaxy:g51@1",
+            "subjectSeconds": 322.09800000000007,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleusViewReconstructed overlap and foreground dust\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: FORNAX A (NGC 1316) 00:10"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.1889427094231877,
+              0.24034358602510153,
+              5.1126374495920235
+            ]
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc3314",
+              "nextId": "galaxy:g51",
+              "offset": [
+                1815971104830128000,
+                1369302754740535300,
+                252509853807738880
+              ],
+              "orientation": [
+                -0.326079896707888,
+                0.5778956262418937,
+                -0.0061955274805795876,
+                0.7481110623247729
+              ],
+              "up": [
+                -0.36761040693547653,
+                0.787267032804421,
+                -0.49504869232435744
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 13730043091832136000,
+              "elapsed": 4.998000000000024,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": "galaxy:g51@1",
+            "subjectSeconds": 326.99800000000005,
+            "card": "\n        \n          \n            Overlapping spiral galaxies\n            NGC 3314\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 132 million light-yearsLight-travel distance131 million light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointNGC 3314A foreground galaxy nucleusViewReconstructed overlap and foreground dust\n        Two unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: FORNAX A (NGC 1316) 00:10"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.6600713405598526,
+              0.8396401744128354,
+              17.861000193740406
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "endpoint-ngc3314-inbound-r2-b3600-projection",
+      "samples": [
+        {
+          "name": "card-clearance",
+          "file": "00-card-clearance.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 3554,
+              "duration": 3562
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 3554,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "visitSeconds": 3592,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.18872854996344302,
+              0.2400000607501518,
+              5.105328596346055
+            ]
+          },
+          "foregroundDustRadius": 0.5574483732615877
+        },
+        {
+          "name": "dwell-final",
+          "file": "01-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 3561.9,
+              "duration": 3562
+            },
+            "recipe": "l-v15-ngc3314@2",
+            "subjectSeconds": 3561.9,
+            "card": "OVERLAPPING SPIRAL GALAXIES\nNGC 3314\nIllustrative encounter\nNavigation (comoving)\nProvisional: 132 million light-years\nLight-travel distance\n131 million light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nNGC 3314A foreground galaxy nucleus\nView\nReconstructed overlap and foreground dust\n\nTwo unrelated spiral galaxies align from Earth. Dust in the foreground disc silhouettes the farther galaxy. The viewing pass compresses their depth to illustrate parallax.",
+            "cardOpacity": 0.02,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 3314 00:10"
+          },
+          "visitSeconds": 3599.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            },
+            "overlapObserver": [
+              -0.18867276595572946,
+              0.24000010872974897,
+              5.105330723761469
+            ]
+          },
+          "foregroundDustRadius": 0.5574576512432259
+        }
+      ]
+    }
+  ],
+  "ngc55": [
+    {
+      "label": "catalogue-ngc55-outbound-r1-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1264.5718958263387,
+              "duration": 1264.6718958263386
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 19.760000000000005,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 19.76,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.02,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.0198,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "l-v13-s26",
+              "offset": [
+                -687197945904693200,
+                706783722015707100,
+                -98876004513490940
+              ],
+              "orientation": [
+                -0.35440098784683677,
+                -0.6157376831257426,
+                -0.11789423917854497,
+                0.6938068850628688
+              ],
+              "up": [
+                0.6000277560112177,
+                0.7210017763633966,
+                -0.34658783951109606
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748442871000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10
+            },
+            "recipe": "l-v13-s26@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-years\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: S26 00:10"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "l-v13-s26",
+              "offset": [
+                -687197945904693200,
+                706783722015707100,
+                -98876004513490940
+              ],
+              "orientation": [
+                -0.35440098784683677,
+                -0.6157376831257426,
+                -0.11789423917854497,
+                0.6938068850628688
+              ],
+              "up": [
+                0.6000277560112177,
+                0.7210017763633966,
+                -0.34658783951109606
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748442871000,
+              "elapsed": 4.998000000000024,
+              "duration": 10
+            },
+            "recipe": "l-v13-s26@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-years\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: S26 00:10"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "catalogue-ngc55-outbound-r2-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1264.5718958263387,
+              "duration": 1264.6718958263386
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 19.760000000000005,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 19.76,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 0.09899999999998954,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 160.999,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 321.899,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "l-v13-s26",
+              "offset": [
+                -678820339838255100,
+                719260781509324800,
+                -58545582541133820
+              ],
+              "orientation": [
+                -0.35120478277868,
+                -0.6007801934109863,
+                -0.12620194905617657,
+                0.7069592829950396
+              ],
+              "up": [
+                0.6004330334839398,
+                0.7214565372156048,
+                -0.3449357001096621
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748443027000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": "l-v13-s26@1",
+            "subjectSeconds": 322.09800000000007,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-yearsViewReconstructed disc and extraplanar H II regions\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: S26 00:10"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "l-v13-s26",
+              "offset": [
+                -678820339838255100,
+                719260781509324800,
+                -58545582541133820
+              ],
+              "orientation": [
+                -0.35120478277868,
+                -0.6007801934109863,
+                -0.12620194905617657,
+                0.7069592829950396
+              ],
+              "up": [
+                0.6004330334839398,
+                0.7214565372156048,
+                -0.3449357001096621
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748443027000,
+              "elapsed": 4.998000000000024,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": "l-v13-s26@1",
+            "subjectSeconds": 326.99800000000005,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-yearsViewReconstructed disc and extraplanar H II regions\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: S26 00:10"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "catalogue-ngc55-inbound-r1-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1420.192887464469,
+              "duration": 1420.292887464469
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 19.760000000000005,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 19.76,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.02,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.0198,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@1",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "galaxy:g16",
+              "offset": [
+                -706081714468184000,
+                591355720342065200,
+                -365113318495701000
+              ],
+              "orientation": [
+                -0.3713524231493079,
+                -0.70890163399025,
+                -0.0602159922313422,
+                0.5965985965678147
+              ],
+              "up": [
+                0.5983542320258806,
+                0.7169428242014646,
+                -0.3577222383955833
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748442865000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10
+            },
+            "recipe": null,
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-years\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 300 00:10"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "galaxy:g16",
+              "offset": [
+                -706081714468184000,
+                591355720342065200,
+                -365113318495701000
+              ],
+              "orientation": [
+                -0.3713524231493079,
+                -0.70890163399025,
+                -0.0602159922313422,
+                0.5965985965678147
+              ],
+              "up": [
+                0.5983542320258806,
+                0.7169428242014646,
+                -0.3577222383955833
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748442865000,
+              "elapsed": 4.998000000000024,
+              "duration": 10
+            },
+            "recipe": null,
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-years\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 300 00:10"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "catalogue-ngc55-inbound-r2-b360-projection",
+      "samples": [
+        {
+          "name": "incoming-cruise",
+          "file": "00-incoming-cruise.png",
+          "state": {
+            "phase": {
+              "kind": "cruise",
+              "elapsed": 1420.192887464469,
+              "duration": 1420.292887464469
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "\n        \n          \n            \n            \n            \n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        \n        \n      ",
+            "cardOpacity": 0,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.01",
+          "file": "01-demo-0.01.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 0.38000000000000256,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.076,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "visitSeconds": 0.38,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.2",
+          "file": "02-demo-0.2.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 7.600000000000001,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 7.6000000000000005,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.4",
+          "file": "03-demo-0.4.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 15.200000000000003,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 15.200000000000001,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-view",
+          "file": "04-demo-view.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 19.760000000000005,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:31"
+          },
+          "visitSeconds": 19.76,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.6",
+          "file": "05-demo-0.6.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 22.800000000000004,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 22.8,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-0.8",
+          "file": "06-demo-0.8.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 30.400000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 30.400000000000002,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "demo-final",
+          "file": "07-demo-final.png",
+          "state": {
+            "phase": {
+              "kind": "demonstration",
+              "elapsed": 37.900000000000006,
+              "duration": 38
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": null,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 SEQUENCE ENDS IN 00:16"
+          },
+          "visitSeconds": 37.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "join-after",
+          "file": "08-join-after.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 0.09899999999998954,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 0.09899999999998954,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 38.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-view",
+          "file": "09-dwell-view.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 160.999,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 160.999,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 199,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-final",
+          "file": "10-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 321.899,
+              "duration": 322
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 321.899,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.0202,
+            "cardHidden": false,
+            "hud": "OBSERVING: NGC 55 \u00b7 DEPARTS IN 05:22"
+          },
+          "visitSeconds": 359.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-0s",
+          "file": "11-departure-0s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "galaxy:g16",
+              "offset": [
+                -707495536810868700,
+                611551378025771000,
+                -327132523999180800
+              ],
+              "orientation": [
+                -0.3693184609876764,
+                -0.6960607523985304,
+                -0.06882867582968336,
+                0.6118544898320339
+              ],
+              "up": [
+                0.5983624403306693,
+                0.717732975514453,
+                -0.3561204372971255
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748442978000,
+              "elapsed": 0.09800000000004638,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": null,
+            "subjectSeconds": 322.09800000000007,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-yearsViewReconstructed disc and extraplanar H II regions\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 300 00:10"
+          },
+          "visitSeconds": 360.1,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "departure-5s",
+          "file": "12-departure-5s.png",
+          "state": {
+            "phase": {
+              "kind": "departure",
+              "sourceId": "l-v15-ngc55",
+              "nextId": "galaxy:g16",
+              "offset": [
+                -707495536810868700,
+                611551378025771000,
+                -327132523999180800
+              ],
+              "orientation": [
+                -0.3693184609876764,
+                -0.6960607523985304,
+                -0.06882867582968336,
+                0.6118544898320339
+              ],
+              "up": [
+                0.5983624403306693,
+                0.717732975514453,
+                -0.3561204372971255
+              ],
+              "orbitRate": 0,
+              "radialSpeed": 0,
+              "endRadius": 5944424748442978000,
+              "elapsed": 4.998000000000024,
+              "duration": 10,
+              "encounterMotion": {
+                "revision": 2,
+                "seconds": 322
+              }
+            },
+            "recipe": null,
+            "subjectSeconds": 326.99800000000005,
+            "card": "\n        \n          \n            Edge-on galaxy with extraplanar H II regions\n            NGC 55\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation distance6.46 million light-yearsMeasurement interval6.39 million light-years to 6.52 million light-yearsViewReconstructed disc and extraplanar H II regions\n        Two compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.\n      ",
+            "cardOpacity": 0.0202,
+            "cardHidden": true,
+            "hud": "CRUISE: NGC 300 00:10"
+          },
+          "visitSeconds": 365,
+          "projection": {
+            "galaxyDraws": {
+              "110058": -1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "endpoint-ngc55-inbound-r2-b3600-projection",
+      "samples": [
+        {
+          "name": "card-clearance",
+          "file": "00-card-clearance.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 3554,
+              "duration": 3562
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 3554,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 1,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "visitSeconds": 3592,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        },
+        {
+          "name": "dwell-final",
+          "file": "01-dwell-final.png",
+          "state": {
+            "phase": {
+              "kind": "dwell",
+              "completedDemonstration": 38,
+              "elapsed": 3561.9,
+              "duration": 3562
+            },
+            "recipe": "l-v15-ngc55@2",
+            "subjectSeconds": 3561.9,
+            "card": "EDGE-ON GALAXY WITH EXTRAPLANAR H II REGIONS\nNGC 55\nIllustrative encounter\nNavigation distance\n6.46 million light-years\nMeasurement interval\n6.39 million light-years to 6.52 million light-years\nView\nReconstructed disc and extraplanar H II regions\n\nTwo compact hydrogen-emitting regions lie about 0.8 and 1.5 kpc above the disc in projection. The schematic emphasizes the halo regions and their surrounding filaments.",
+            "cardOpacity": 0.02,
+            "cardHidden": false,
+            "hud": "CRUISE: NGC 55 00:10"
+          },
+          "visitSeconds": 3599.9,
+          "projection": {
+            "galaxyDraws": {
+              "110058": 15
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

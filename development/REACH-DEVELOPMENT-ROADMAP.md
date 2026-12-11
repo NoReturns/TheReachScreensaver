@@ -654,6 +654,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        direct R Aquarii HIP 117054 probe and the code and rendered-context evidence for M86.
        [Stage 04C-2 report](REACH-V17-REMEDIATION-04-STAGE-04C-2.md) /
        [review package](remediation04-stage04c-2/README.md).
+     - **Stage 04C-3 - V15 Stage 1 and 2 camera-led encounters** (Aster technical acceptance,
+       owner-native visual acceptance pending).
+       Nine V15 encounters use bounded post-demonstration camera arcs on cumulative
+       `candidate-04c-3`. NGC 55 reuses its catalogue distance mask. NGC 3314 uses a
+       1.25-degree observation cap to preserve the projected overlap. Stage 04C totals are
+       24 of 110 implemented, 24 technically accepted and 86 remaining. At Stage 06, confirm
+       NGC 3314 alignment in native and physical panorama views, retain NGC 55 sprite-mask
+       evidence and check its emission-region prominence, inspect JO206's trailing structure
+       and background contrast, and keep both Mice Galaxies tails in frame. Check native camera
+       smoothness, visual acceptance and ordinary-workload performance for all nine.
+       Cloud-9 stays with the timed-band cues. The six specialist V16 recipes remain pending.
+       [Stage 04C-3 report](REACH-V17-REMEDIATION-04-STAGE-04C-3.md) /
+       [review package](remediation04-stage04c-3/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -666,8 +679,9 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
    performance and physical display gates. Historical recipe compatibility
    stays mandatory before restoration-relevant recipe changes, and the
    approved-endpoint registry stays empty until Stage 04 approvals.
-   - Deferred artistic review of observation framing, apparent subject size and information-card
-     clearance across the candidate roster.
+   - Deferred artistic review of observation framing, apparent subject size, information-card
+     clearance, subject-to-background contrast and prominence of defining astronomical features
+     across the candidate roster.
    - One consolidated native fullscreen and three-monitor session, with owner
      authorization.
    - Stage 02 gates:

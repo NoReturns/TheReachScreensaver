@@ -43,12 +43,13 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
-const cameraLed = batch === '04c-1' || secondCameraBatch;
+const thirdCameraBatch = batch === '04c-3';
+const cameraLed = batch.startsWith('04c-');
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
 const subjectName = args[1];
@@ -92,9 +93,23 @@ const secondCameraSubjects = {
   'virgo-bridge': { id: 'l-v16-virgo-bridge', beat: .50 },
   'ck-vul': { id: 'l-v16-ck-vul', beat: .52 },
 };
+const thirdCameraSubjects = {
+  ngc3314: { id: 'l-v15-ngc3314', beat: .55 },
+  ngc4651: { id: 'l-v15-ngc4651', beat: .58 },
+  ngc55: { id: 'l-v15-ngc55', beat: .52 },
+  am0644: { id: 'l-v15-am0644', beat: .55 },
+  arp194: { id: 'l-v15-arp194', beat: .50 },
+  jo206: { id: 'l-v15-jo206', beat: .50 },
+  ic3418: { id: 'l-v15-ic3418', beat: .50 },
+  ngc4490: { id: 'l-v15-ngc4490', beat: .50 },
+  ngc4676: { id: 'l-v15-ngc4676', beat: .50 },
+};
 const catalogueProbe = args.includes('--catalogue-probe');
+const projectionProbe = args.includes('--projection-probe');
+if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
+  throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
-  : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
+  : thirdCameraBatch ? thirdCameraSubjects : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
 if (!['capture', 'motion', 'perf', 'preview', 'coldrestore'].includes(mode) || !selected)
   throw new Error('usage: review.mjs capture|motion|perf|preview|coldrestore ' + Object.keys(subjects).join('|') + ' [options]');
@@ -104,7 +119,7 @@ if (dated || periodic || specialized || cameraLed) {
     resolve(root, 'DeveloperTools/list-destination-jumps.mjs'), resolve(root, '../Universe'),
   ], { encoding: 'utf8', maxBuffer: 8 << 20 }));
   const stop = planner.review.find(row => row.id === selected.id);
-  const variant = stop?.revisions.find(row => catalogueProbe && option('revision', '2') === '1' ? row.revision === 1
+  const variant = stop?.revisions.find(row => (catalogueProbe || thirdCameraBatch) && option('revision', '2') === '1' ? row.revision === 1
     : row.revision === 2 && row.channel === 'candidate-' + batch);
   if (!variant) throw new Error('Requested recipe missing from Planner discovery: ' + selected.id);
   subject = { ...selected, token: stop.token, recipeId: selected.id, demo: variant.demonstrationSeconds,
@@ -169,7 +184,7 @@ if (cameraLed) {
   POINTS.chronology = { ...beats, 'join-after': D + .1, 'clip-start': D + .1, 'dwell-view': D + W / 2,
     'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
-  if (secondCameraBatch && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
+  if ((secondCameraBatch || thirdCameraBatch) && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
   POINTS.catalogue = { ...Object.fromEntries([.01, .20, .40, .60, .80].map(value => ['demo-' + value, D * value])),
     ...POINTS.chronology, 'departure-5s': observationSeconds + 5 };
 }
@@ -190,7 +205,8 @@ const depthProbe = args.includes('--depth-probe');
 if (depthProbe && (!periodic || mode !== 'capture' || !['vfts352', 'smcx1', 'm33x7'].includes(subjectName)))
   throw new Error('Depth probe requires a Stage 04B-4 resolved binary capture');
 const label = [mode === 'capture' ? set : mode, subjectName, direction, 'r' + revision, 'b' + observationSeconds,
-  panorama, depthProbe && 'depth', catalogueProbe && 'hip-' + subject.hip, seekFrames && 'seek', dwellOnly && 'dwell-only',
+  panorama, depthProbe && 'depth', catalogueProbe && 'hip-' + subject.hip, projectionProbe && 'projection',
+  seekFrames && 'seek', dwellOnly && 'dwell-only',
   (timedCapture || depthProbe) && `at-${at}`,
   tag && `tag-${tag}`].filter(Boolean).join('-');
 const reviewRoot = resolve(artifacts, 'review');
@@ -212,7 +228,7 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
   ?? resolve(artifacts, specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
@@ -291,6 +307,9 @@ try {
   if (depthProbe) await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
     source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04b-4/depth-probe.js'), 'utf8'),
   }, sessionId);
+  if (projectionProbe) await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
+    source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-3/projection-probe.js'), 'utf8'),
+  }, sessionId);
   if (panoramaScript) await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: panoramaScript }, sessionId);
   if (!visible) await cdp.call('Emulation.setDeviceMetricsOverride', { width: WIDTH, height: HEIGHT, deviceScaleFactor: 1, mobile: false }, sessionId);
   const js = expression => evaluate(cdp, expression, sessionId);
@@ -309,13 +328,15 @@ try {
   let index = 0;
   async function shot(name, extra = {}, wait = settle, withState = true) {
     if (wait > 0) await delay(wait);
+    if (projectionProbe) await js('window.__projectionProbe = {}');
     await js('new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => r(true))))');
     const { data } = await cdp.call('Page.captureScreenshot', { format: mode === 'capture' ? 'png' : 'jpeg', quality: 90 }, sessionId);
     const file = `${String(index++).padStart(2, '0')}-${name}.${mode === 'capture' ? 'png' : 'jpg'}`;
     await writeFile(resolve(output, file), Buffer.from(data, 'base64'));
     const catalogue = catalogueProbe ? await js('window.__catalogueProbe') : undefined;
     if (catalogueProbe && !catalogue) throw new Error('Catalogue star draw not observed');
-    record.captures.push({ name, file, state: withState ? await state().catch(() => null) : null, ...extra, catalogue });
+    const projection = projectionProbe ? await js('window.__projectionProbe') : undefined;
+    record.captures.push({ name, file, state: withState ? await state().catch(() => null) : null, ...extra, catalogue, projection });
     const s = record.captures.at(-1).state;
     console.log(label, name, s?.phase?.kind ?? '', JSON.stringify(s?.hud ?? ''));
   }
@@ -369,7 +390,7 @@ try {
     await js('__reachTiming.seekNext()');
   }
   const cruise = (await js('__reachTiming.inspect().phase'));
-  if (catalogueProbe) {
+  if (catalogueProbe || (projectionProbe && set === 'catalogue')) {
     await js(`__reachTiming.seek(${Math.max(0, cruise.duration - cruise.elapsed - .1)})`);
     await shot('incoming-cruise');
   }

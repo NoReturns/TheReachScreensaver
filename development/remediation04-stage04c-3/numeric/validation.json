@@ -1,0 +1,387 @@
+{
+  "checkpoints": {
+    "Universe": "fe454f55389a9c750e83ccfbbdbc2318387bab9d",
+    "Screensaver": "d96c679cc3ecae53c505d06e6a6576be6f284622"
+  },
+  "builds": {
+    "typeScript": "passed in both builds",
+    "productionMode": "passed",
+    "isolated": "passed",
+    "plannerBundle": "identical to the isolated build",
+    "advisory": "existing Vite large-chunk advisory"
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 full director golden",
+    "fullHashIdentical": 18,
+    "errors": 0,
+    "records": {
+      "l-v15-ngc55|outbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "37d37d401cad653179eef592bd161cb782c4c04ecaf225a9bf58271fe9e1ce54",
+        "behaviourSha256": "0837240873f2c60727642cd191a44b82d2ac0a283b3528ea9030a422e382e419",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc55|inbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "49507b532bacda19b6e139f60f3ba8519663daa2094238017c9e4d453b386b4f",
+        "behaviourSha256": "c743bdc5244acaa0c6f6461b29edf929a14640f9dc18d85487ff45a88ca9d869",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v15-ngc4490|outbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "b05d49f959316f391765f86717f9569b63d66edfe245fd0c84cbccdfdae5b74a",
+        "behaviourSha256": "a4f1e05bfa04e770b08e79cd1155b8bea82ceeff013766917a884a55dc65f22e",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v15-ngc4490|inbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "9e88a0da4d24b60eac787c9e9f697a1c177802d4ebc6116a28fc85c8d0e6b991",
+        "behaviourSha256": "4cdb29611836062db9599ef8387ddd2121a690aeae3ad68cd345e4f32a42c49c",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ic3418|outbound": {
+        "samples": 23,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "76663cb206708f73f23f2260d8dc8864ad03d58f5c14687afbe33bca606e3346",
+        "behaviourSha256": "3a19cb4b921088aa6b4a84ffac4e0efbca275596bc8fc73e0b920a62c2659daa",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ic3418|inbound": {
+        "samples": 23,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "61dd49d5d11dfe27d35dc26c2d1d4b25cdb5f2bd3cdca1911a1d48d912b3b22e",
+        "behaviourSha256": "a271bb6a2312844d7a81101dd9bba5b0a59ae7212b5ab14fb3bb04d7d5460b73",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc4651|outbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "998e262639eef300d2997ec8505fd6bb3850dc7a436acf60ebda9a9c39f1d91c",
+        "behaviourSha256": "2587ade78b5ab18e4f7410c8d3027820d85b3900081d1f1a71a12bde7992220d",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc4651|inbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "2c707621f7a4b04b2ebbf450297b699545799ea811e707dc17f5dc14f89ac37e",
+        "behaviourSha256": "b3664f3e75dcfd5c80b7be3d369cb72639f71f65ca8ac11213a5a0c5a1ffcf15",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc3314|outbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "36c7d3091d0e2782bf37cf754f931305570ee74836acfc77a11a6d6b23105962",
+        "behaviourSha256": "a2020691f33c49872488deb5a9ea253385f65080113fba69d670ded24e724f5b",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc3314|inbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "16913707ba27163a3c6ac1f33d16c72873b1228fc86ff443c154f0ccb5de5f6c",
+        "behaviourSha256": "fbbcd372325f78b465287c9ef83c0b2da6396ab74d810753db4ae7749ac82cf2",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc4676|outbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "34d543c7e8b9719fdfbf5118171a016ffcc7ff97c8b86d6baac233bc467fce02",
+        "behaviourSha256": "d40ead3a830960d0683625b436205138b21af8031bc7c720ef97527272d50d09",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-ngc4676|inbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "e88df47e5c5d01a4bfada60ade722a688cf728873f19540f32303ab298b35678",
+        "behaviourSha256": "3a205507ae206b5656afe3c587b93a4db642343876747b195684266daa630871",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-am0644|outbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "7f8088ef99595a2c38d66ac22d8b000fce06ddecf7a3684ee90759d50bb6b379",
+        "behaviourSha256": "50ca88b4f8cb1e8224c082b80764f7e92cde2e0cd23727cd5d3d2f9c58e3ff69",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-am0644|inbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "93b5a835373efee659f613d985c35e319bc781092b9359ab33e0976ee7a971bb",
+        "behaviourSha256": "ebb916ca4376305ba66029242dba29cf257ab5b68db95ca1cad1a67391b0342d",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-jo206|outbound": {
+        "samples": 26,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "fd98fb0dd6797264f65ca6e5db0aac68c33df042a6a3160779eab9d1c70265bd",
+        "behaviourSha256": "363550214dd939c887ff4a3cc40d7d7ca50d350985f8c5f1540697667cc3c829",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-jo206|inbound": {
+        "samples": 26,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "77629b72e989da671b0223645ef0b9b4b66da31960dd3f53ce408abc599f2012",
+        "behaviourSha256": "59ed6fb50c96645736e38db8761e0cf71ca705e498421a39c566a4200558fb65",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-arp194|outbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "10a800a0caf2a9872b7e5c9f497cf8aae14ee679a36c8f0b74dcd71b2717e74f",
+        "behaviourSha256": "5e57dcab7eafff14d1e7c02759cbc13d9b5d8f63dce7bde891233bea0d4a0c5e",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v15-arp194|inbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "b731249853bb96bf5763b8a6d3b1a68710c6f7a0a657831e3e522dff7ca30e77",
+        "behaviourSha256": "ea62608ec7e9ba7e4a787a2bd07dec440028a843ce660ac0c4f0a2939f959d8b",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "registry": {
+    "authoredIdentities": 139,
+    "revisions": 194,
+    "approvedEndpoints": []
+  },
+  "visits": {
+    "count": 108,
+    "totalVisitSeconds": [
+      60,
+      360,
+      600,
+      1800,
+      3600
+    ],
+    "exactZeroDwell": true,
+    "directions": [
+      "outbound",
+      "inbound"
+    ],
+    "panoramaFramesMatched": 18
+  },
+  "planner": {
+    "verifiedPlans": 110,
+    "newPlans": 18,
+    "stageRecipes": [
+      {
+        "id": "l-v15-ngc55",
+        "token": "189",
+        "revisions": [
+          {
+            "key": "l-v15-ngc55@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 38
+          },
+          {
+            "key": "l-v15-ngc55@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 38
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ngc4651",
+        "token": "188",
+        "revisions": [
+          {
+            "key": "l-v15-ngc4651@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 40
+          },
+          {
+            "key": "l-v15-ngc4651@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 40
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ic3418",
+        "token": "193",
+        "revisions": [
+          {
+            "key": "l-v15-ic3418@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 36
+          },
+          {
+            "key": "l-v15-ic3418@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 36
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ngc4490",
+        "token": "194",
+        "revisions": [
+          {
+            "key": "l-v15-ngc4490@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 38
+          },
+          {
+            "key": "l-v15-ngc4490@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 38
+          }
+        ]
+      },
+      {
+        "id": "l-v15-jo206",
+        "token": "192",
+        "revisions": [
+          {
+            "key": "l-v15-jo206@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 41
+          },
+          {
+            "key": "l-v15-jo206@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 41
+          }
+        ]
+      },
+      {
+        "id": "l-v15-am0644",
+        "token": "190",
+        "revisions": [
+          {
+            "key": "l-v15-am0644@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 40
+          },
+          {
+            "key": "l-v15-am0644@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 40
+          }
+        ]
+      },
+      {
+        "id": "l-v15-arp194",
+        "token": "191",
+        "revisions": [
+          {
+            "key": "l-v15-arp194@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 39
+          },
+          {
+            "key": "l-v15-arp194@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 39
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ngc4676",
+        "token": "195",
+        "revisions": [
+          {
+            "key": "l-v15-ngc4676@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 40
+          },
+          {
+            "key": "l-v15-ngc4676@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 40
+          }
+        ]
+      },
+      {
+        "id": "l-v15-ngc3314",
+        "token": "186",
+        "revisions": [
+          {
+            "key": "l-v15-ngc3314@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 38
+          },
+          {
+            "key": "l-v15-ngc3314@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-3",
+            "demonstrationSeconds": 38
+          }
+        ]
+      }
+    ]
+  }
+}
