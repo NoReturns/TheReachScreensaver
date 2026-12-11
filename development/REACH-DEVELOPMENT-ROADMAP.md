@@ -569,15 +569,23 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        confirmation (Stage 06).
    - Stage 04B: the 26 complex and specialized recipes in five batches (04B-1 to
      04B-5, Stage 04A-R report section 14.7).
-     - **Stage 04B-1 - V17 layer encounters** (isolated development, December 10,
-       2026; at the owner/Aster review gate, not committed):
+     - **Stage 04B-1 - V17 layer encounters** (isolated development, December 10-11,
+       2026; technically accepted by Aster, closed and checkpointed locally):
        [Stage 04B-1 report](REACH-V17-REMEDIATION-04-STAGE-04B-1.md) /
        [review package](remediation04-stage04b-1/README.md). Candidate revision 2
        of `l-v17-luhman16`, `l-v17-gworionis`, `l-v17-wasp121`, `l-v17-hh211`,
        `l-v17-epsaur` and `l-v17-ss433` on channel `candidate-04b-1`: the subject
        keeps moving at the demonstration rate through observation and departure
        (Audit 04 M01 and M10), with per-encounter compositions. Revision 1 is
-       unchanged; the registry stays empty.
+       unchanged and production endpoint approval remains pending. The accepted
+       closeout covers shared encounter-motion, historical HH 211 shader
+       equivalence, non-destructive 04A-R rollback, maximum-budget dwell and
+       the protected-state recheck. The 67P background streaks are existing
+       orbital overlays. Owner visual acceptance remains pending for the six
+       layer candidates and the corrected Alpha and 67P revision 3 card joins.
+       See report section 15 for the checkpoint inventory and focused checks,
+       and use the [Destination Planner instructions](REACH-V17-REMEDIATION-04-STAGE-04B-1.md#corrections-and-planner-use)
+       for isolated visual review.
      - 04B-2 to 04B-5 not begun. The owner has ruled that model-based projections
        are permissible in principle for 04B-2 (M08); that does not authorize it.
 5. **Stage 05 - ordinary encounter modernization.**

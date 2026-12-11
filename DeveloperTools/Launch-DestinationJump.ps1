@@ -1,6 +1,7 @@
 param(
     [switch]$ValidateOnly,
     [switch]$UiSelfTest,
+    [switch]$ReviewPlanSelfTest,
     [string]$UniverseRepo,
     [ValidateRange(0, 249)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
@@ -15,7 +16,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 if ($AstronomicalPilotHost) {
-    if ($ValidateOnly -or $UiSelfTest -or $UniverseRepo -or !$AstronomicalPilotRoot) {
+    if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or !$AstronomicalPilotRoot) {
         throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
     }
     if (($TimingMode -ne 'screensaver' -or $TimingArrival -or $ResetTimingJourney) -and !$TimingProfile) {
@@ -156,6 +157,90 @@ try {
     throw
 }
 
+function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budget) {
+    $authored = @($itinerary.review | Where-Object id -CEQ $target.id)
+    if ($authored.Count -ne 1 -or $revision -cnotin $authored[0].revisions.key -or
+        $direction -cnotin 'outbound','inbound' -or $budget -lt 1 -or $budget -gt $itinerary.maxObservation) {
+        throw 'Select an executable revision, approach direction and valid observation budget.'
+    }
+    $recipe = $authored[0].revisions | Where-Object key -CEQ $revision
+    $reviewRoot = Join-Path $hostRepo 'artifacts\destination-jump'
+    $hostFolder = Join-Path $reviewRoot 'recipe-host'
+    $runRoot = Join-Path $reviewRoot ('review-sessions\' + [Guid]::NewGuid().ToString('N'))
+    foreach ($folder in @((Split-Path -Parent $reviewRoot), $reviewRoot, (Split-Path -Parent $runRoot))) {
+        $item = Get-Item -LiteralPath $folder -ErrorAction SilentlyContinue
+        if ($item -and ($item.Attributes -band [IO.FileAttributes]::ReparsePoint)) {
+            throw 'Review storage must be a local directory under artifacts without junctions.'
+        }
+    }
+    $start = [Diagnostics.ProcessStartInfo]::new((Join-Path $hostFolder 'TheReachScreensaver.exe'))
+    $start.UseShellExecute = $false
+    $start.WorkingDirectory = $hostFolder
+    $start.Arguments = "--reach-dev-astronomy /w $($authored[0].token) $direction"
+    foreach ($key in @($start.EnvironmentVariables.Keys)) {
+        if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
+    }
+    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $runRoot
+    $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = 'screensaver-power'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] = '1'
+    $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = $recipe.channel
+    $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = $recipe.key
+    $config = Get-Content -LiteralPath (Join-Path $universeRepo 'src/reach/ReachTimingDefaults.json') -Raw | ConvertFrom-Json
+    $config | Add-Member -NotePropertyName revision -NotePropertyValue "planner-$($target.id)-$budget" -Force
+    foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
+        if (!$set.destinationOverrides) {
+            $set | Add-Member -NotePropertyName destinationOverrides -NotePropertyValue ([pscustomobject]@{}) -Force
+        }
+        $override = $set.destinationOverrides.PSObject.Properties[$target.id]
+        if (!$override) {
+            $set.destinationOverrides | Add-Member -NotePropertyName $target.id -NotePropertyValue ([pscustomobject]@{})
+        }
+        $set.destinationOverrides.PSObject.Properties[$target.id].Value |
+            Add-Member -NotePropertyName observationSeconds -NotePropertyValue @($budget, $budget) -Force
+    }
+    [pscustomobject]@{ Start = $start; Root = $runRoot; Config = ($config | ConvertTo-Json -Depth 60 -Compress); Recipe = $recipe }
+}
+
+if ($ReviewPlanSelfTest) {
+    $expected = 'alpha-binary@3','comet-67p@3','sagittarius-a@2','l-v17-luhman16@2','l-v17-gworionis@2',
+        'l-v17-wasp121@2','l-v17-hh211@2','l-v17-epsaur@2','l-v17-ss433@2'
+    $roots = @()
+    foreach ($key in $expected) {
+        $target = $itinerary.review | Where-Object { $key -cin $_.revisions.key }
+        foreach ($direction in 'outbound','inbound') {
+            $plan = New-RecipeReviewPlan $target $key $direction $itinerary.maxObservation
+            if ($plan.Start.Arguments -cne "--reach-dev-astronomy /w $($target.token) $direction" -or
+                $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] -cne $key -or
+                $plan.Start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] -cne $plan.Root -or
+                $plan.Start.EnvironmentVariables.ContainsKey('WEBVIEW2_USER_DATA_FOLDER') -or
+                $plan.Root -in $roots -or (Test-Path -LiteralPath $plan.Root)) {
+                throw "Unexpected isolated launch plan for $key $direction."
+            }
+            $roots += $plan.Root
+            $config = $plan.Config | ConvertFrom-Json
+            if ($config.ruleSets.expedition.destinationOverrides.PSObject.Properties[$target.id].Value.observationSeconds[1] -ne $itinerary.maxObservation) {
+                throw "Missing observation override for $key."
+            }
+        }
+    }
+    $target = $itinerary.review | Where-Object id -CEQ 'comet-67p'
+    $null = New-RecipeReviewPlan $target 'comet-67p@1' 'outbound' 1
+    $galaxy = $itinerary.review | Where-Object id -CEQ 'galaxy:g17'
+    if ($galaxy) {
+        $plan = New-RecipeReviewPlan $galaxy 'galaxy:g17@1' 'outbound' 360
+        if ($plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] -cne 'galaxy:g17@1') {
+            throw 'The planner lost the namespace of a recipe key.'
+        }
+    }
+    foreach ($invalid in @(@('comet-67p@99','outbound',360), @('comet-67p@3','other',360), @('comet-67p@3','inbound',3601))) {
+        $rejected = $false
+        try { $null = New-RecipeReviewPlan $target $invalid[0] $invalid[1] $invalid[2] } catch { $rejected = $true }
+        if (!$rejected) { throw 'Unexpectedly accepted an invalid recipe review plan.' }
+    }
+    Write-Output "PASS $($roots.Count) candidate review plans, accepted revision, isolation, and rejection paths"
+    return
+}
+
 if ($ValidateOnly) {
     Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Selected jump package: $jumpBuild. Package available: $stageReady."
     return
@@ -164,7 +249,7 @@ if ($ValidateOnly) {
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
 $form.Text = 'The Reach - Destination Jump Testing'
-$form.ClientSize = [System.Drawing.Size]::new(560, 490)
+$form.ClientSize = [System.Drawing.Size]::new(560, 606)
 $form.StartPosition = 'CenterScreen'
 $form.FormBorderStyle = 'FixedDialog'
 $form.MaximizeBox = $false
@@ -262,8 +347,64 @@ $status.Text = if ($stageReady) {
 } else {
     'Production route entries and development previews. Preview tests return to FROM after observation. Fullscreen exits on input.'
 }
-$status.SetBounds(20, 405, 520, 70)
+$status.SetBounds(20, 541, 520, 60)
 $form.Controls.Add($status)
+
+Add-Label 'DEV RECIPE' 402
+Add-Label 'APPROACH FROM' 440
+Add-Label 'OBSERVATION (s)' 478
+$recipeBox = [System.Windows.Forms.ComboBox]::new()
+$approachBox = [System.Windows.Forms.ComboBox]::new()
+foreach ($box in @($recipeBox, $approachBox)) {
+    $box.DropDownStyle = 'DropDownList'
+    $box.SetBounds(178, $(if ($box -eq $recipeBox) { 398 } else { 436 }), 360, 29)
+    $form.Controls.Add($box)
+}
+$observation = [System.Windows.Forms.NumericUpDown]::new()
+$observation.SetBounds(178, 474, 90, 28)
+$observation.Minimum = 1
+$observation.Maximum = [Math]::Max(360, [int]$itinerary.maxObservation)
+$observation.Value = 360
+$form.Controls.Add($observation)
+$reviewLaunch = [System.Windows.Forms.Button]::new()
+$reviewLaunch.Text = 'Preview recipe'
+$reviewLaunch.SetBounds(280, 474, 150, 30)
+$form.Controls.Add($reviewLaunch)
+
+function Refresh-RecipeReview {
+    $recipeBox.Items.Clear()
+    $approachBox.Items.Clear()
+    $target = $itinerary.review | Where-Object id -CEQ $targets[$toBox.SelectedIndex].id
+    $reviewLaunch.Enabled = $recipeBox.Enabled = $approachBox.Enabled = $observation.Enabled = [bool]$target
+    if (!$target) { return }
+    foreach ($recipe in $target.revisions) {
+        [void]$recipeBox.Items.Add("$($recipe.key) - $($recipe.status) ($($recipe.channel))")
+    }
+    foreach ($direction in 'outbound','inbound') {
+        $source = $itinerary.stops | Where-Object id -CEQ $target.$direction
+        [void]$approachBox.Items.Add("$($source.name) ($direction)")
+    }
+    $recipeBox.SelectedIndex = 0
+    $approachBox.SelectedIndex = 0
+}
+$toBox.Add_SelectedIndexChanged({ Refresh-RecipeReview })
+Refresh-RecipeReview
+$reviewLaunch.Add_Click({
+    try {
+        $target = $itinerary.review | Where-Object id -CEQ $targets[$toBox.SelectedIndex].id
+        $plan = New-RecipeReviewPlan $target $target.revisions[$recipeBox.SelectedIndex].key @('outbound','inbound')[$approachBox.SelectedIndex] $observation.Value
+        if (!(Test-Path -LiteralPath $plan.Start.FileName -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $plan.Start.WorkingDirectory 'dist/index.html') -PathType Leaf)) {
+            throw 'Build the isolated recipe-host and timing bundle first.'
+        }
+        [void][IO.Directory]::CreateDirectory($plan.Root)
+        [IO.File]::WriteAllText((Join-Path $plan.Root 'timing-profiles.json'), $plan.Config)
+        $process = [Diagnostics.Process]::Start($plan.Start)
+        if ($null -eq $process) { throw 'Windows did not start the isolated recipe host.' }
+        $process.Dispose()
+        $status.Text = "DEV $($plan.Recipe.key) ($($plan.Recipe.channel)). Budget $($observation.Value) s, including $($plan.Recipe.demonstrationSeconds) s demonstration."
+    } catch { $status.Text = $_.Exception.Message }
+})
 
 $testExecutable = Join-Path $hostRepo 'artifacts\destination-jump\host\TheReachScreensaver.exe'
 $v15Root = Join-Path $hostRepo 'artifacts\v15-consolidation'
@@ -467,6 +608,17 @@ if ($UiSelfTest) {
     try {
         if ($fromStops[$fromBox.SelectedIndex].id -cne 'earth' -or $targets[$toBox.SelectedIndex].id -cne 'moon') {
             throw 'Earth and Moon defaults were lost while sorting.'
+        }
+        $reviewTarget = $itinerary.review | Where-Object id -CEQ 'comet-67p'
+        if ($reviewTarget) {
+            $moonIndex = $toBox.SelectedIndex
+            $toBox.SelectedIndex = [array]::IndexOf([string[]]$targets.id, $reviewTarget.id)
+            if (!$reviewLaunch.Enabled -or $recipeBox.Items.Count -ne $reviewTarget.revisions.Count -or
+                $recipeBox.Items[0] -cnotmatch '^comet-67p@1 ' -or
+                $approachBox.Items.Count -ne 2 -or $approachBox.Items[1] -cnotmatch '\(inbound\)$') {
+                throw 'Selecting a review destination failed to populate its revisions or approaches.'
+            }
+            $toBox.SelectedIndex = $moonIndex
         }
         if (@($targets.id | Sort-Object -Unique).Count -ne $targets.Count) { throw 'Duplicate TO destinations.' }
         $expectedFrom = @($stops | Where-Object fromSupported | Sort-Object name, id)

@@ -81,11 +81,24 @@ internal static class Program
                 || timingProfile is null && (timingReset || timingArrival || timingMode != "screensaver")
                 || timingArrival && !token.HasValue || timingReset && token.HasValue)
                 return 1;
+            var reviewChannel = Environment.GetEnvironmentVariable("REACH_DEV_RECIPE_CHANNEL");
+            var reviewRecipe = Environment.GetEnvironmentVariable("REACH_DEV_RECIPE_REVIEW");
+            if (reviewChannel is not null || reviewRecipe is not null)
+            {
+                if (timingProfile is null || timingMode != "screensaver" || !timingArrival || timingReset
+                    || args[1] != "/w" || reviewChannel is null || reviewRecipe is null
+                    || !System.Text.RegularExpressions.Regex.IsMatch(reviewChannel, @"\A[a-z0-9-]{1,64}\z")
+                    || !System.Text.RegularExpressions.Regex.IsMatch(reviewRecipe, @"\A[a-z0-9:-]{1,96}@[1-9][0-9]{0,8}\z")
+                    || !File.Exists(Path.Combine(root, "timing-profiles.json"))
+                    || Path.Exists(Path.Combine(root, "WebView2TimingPilot")))
+                    return 1;
+            }
             if (timingReset)
                 JourneyReset.Schedule(root, @"Local\TheReachTimingPilotReset", timingMode);
             var test = new ReachDevTest("astronomical-pilot", ToIndex: token, StagedRoot: root,
                 AstronomicalPilot: true, AstronomicalInbound: token.HasValue && args[3] == "inbound",
-                TimingProfile: timingProfile, TimingMode: timingMode, TimingArrival: timingArrival);
+                TimingProfile: timingProfile, TimingMode: timingMode, TimingArrival: timingArrival,
+                ReviewChannel: reviewChannel, ReviewRecipe: reviewRecipe);
             Log.Initialize(Path.Combine(root, timingProfile is null ? "AstronomicalPilot" : "TimingPilot"));
             return args[1] == "/s" ? RunScreensaver(test) : ReachWebApplication.Run(fullscreen: false, test: test);
         }

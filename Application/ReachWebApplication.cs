@@ -15,7 +15,8 @@ namespace TheReachScreensaver.Application;
 internal sealed record ReachDevTest(string PreviewId, int? FromIndex = null, int? ToIndex = null,
     int? CruiseSeconds = null, string? Queue = null, string? StagedRoot = null,
     bool AstronomicalPilot = false, bool AstronomicalInbound = false,
-    string? TimingProfile = null, string TimingMode = "screensaver", bool TimingArrival = false)
+    string? TimingProfile = null, string TimingMode = "screensaver", bool TimingArrival = false,
+    string? ReviewChannel = null, string? ReviewRecipe = null)
 {
     public string? StagedProfile => StagedRoot is null ? null : Path.Combine(StagedRoot,
         TimingProfile is not null ? "WebView2TimingPilot" : AstronomicalPilot ? "WebView2AstronomicalPilot" : "WebView2");
@@ -519,7 +520,9 @@ internal static class ReachWebApplication
             _verifiedAssets = verifiedAssets;
             foreach (var asset in verifiedAssets)
                 _assetUrls.Add($"https://{AssetHost}/{asset.LocalRelativePath}");
-            Text = "The Reach - WebView2 prototype";
+            Text = test?.ReviewRecipe is { } recipe
+                ? $"The Reach - DEV {recipe} ({test.ReviewChannel})"
+                : "The Reach - WebView2 prototype";
             BackColor = System.Drawing.Color.Black;
             StartPosition = System.Windows.Forms.FormStartPosition.Manual;
             if (fullscreen)
@@ -941,6 +944,9 @@ internal static class ReachWebApplication
                         + (_test.TimingProfile is { } profileId
                             ? $"&reachTimingProfile={Uri.EscapeDataString(profileId)}&reachTimingMode={_test.TimingMode}" : "")
                         + (_test.TimingArrival ? "&reachTimingArrival=1" : "")
+                        + (_test.ReviewRecipe is { } reviewRecipe
+                            ? $"&reachRecipeChannel={Uri.EscapeDataString(_test.ReviewChannel!)}&reachEndpointReview={Uri.EscapeDataString(reviewRecipe)}&reachInitialReadiness=1"
+                            : "")
                     : StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
                     + "&reachTestStart=departure"
                     + (_test.StagedRoot is not null ? $"&reachStagedJump={JourneyReset.ItineraryVersion}" : "")

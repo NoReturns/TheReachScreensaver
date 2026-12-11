@@ -1,13 +1,15 @@
 # Reach V17 Remediation 04 Stage 04B-1 - V17 layer encounters: sustained subject motion
 
 [Roadmap](REACH-DEVELOPMENT-ROADMAP.md) / [Stage 04A-R](REACH-V17-REMEDIATION-04-STAGE-04A-R.md) /
-[Review package](remediation04-stage04b-1/README.md)
+[Review package](remediation04-stage04b-1/README.md) / [Destination Planner instructions](#corrections-and-planner-use)
 
-Isolated development, December 10, 2026.
-- **Stopped at the owner/Aster review gate. Nothing is committed** in either repository.
-- Nothing was pushed, packaged, installed or promoted. No native fullscreen session ran.
-- No endpoint approval and no default recipe promotion: the approved-endpoint registry is empty, and revision 1
-  remains the default for all six recipes.
+Isolated development, December 10, 2026. Independent technical closeout, December 11, 2026 (section 15).
+- The original implementation and review package were committed locally before the independent review. Its starting
+  revisions were Universe `78d3a80` and Screensaver `b43c185`, both with clean working trees and empty indexes.
+- Aster accepted the technical closeout for isolated development on December 11, 2026. Stage 04B-1 is
+  technically closed and checkpointed locally in Universe and Screensaver.
+- Production endpoint approval remains pending. The approved-endpoint registry is empty, and revision 1 remains
+  the default for all six recipes. Owner visual acceptance remains pending.
 - Stage 04B-2 has not begun.
 
 Baseline: Universe `88f6971b11e25faefead4f46bf5e95f9a318c5d9`, Screensaver `6c87d08a06e48b0b7ca34d174e526cc36fc2605e`.
@@ -15,7 +17,8 @@ Owner visual acceptance of `alpha-binary@3` and `comet-67p@3` is still pending a
 
 ## 1. Executive disposition
 
-Stage 04B-1 is complete at isolated-development level and awaits review.
+Stage 04B-1 is technically closed for isolated development. Section 15 records the independent findings,
+validation and Aster acceptance.
 
 - **Six candidate revisions (implemented).** `l-v17-luhman16@2`, `l-v17-gworionis@2`, `l-v17-wasp121@2`,
   `l-v17-hh211@2`, `l-v17-epsaur@2` and `l-v17-ss433@2`. They are on the new review channel `candidate-04b-1`, which
@@ -52,19 +55,16 @@ Stage 04B-1 is complete at isolated-development level and awaits review.
     edit (HH 211's `shock` uniform) is behaviour preserving (section 3).
 - **Validation.** `test-reach-stage04b-1` passes across 48 walks (six encounters, both directions, budgets of 60,
   360, 600 and 1800 s). The bounded regression campaign passes, except the known lens-pilot fixture gap (section 7).
-- **Open.**
-  - Owner visual acceptance of the six candidates.
-  - Whether to extend the Destination Planner for candidate revisions (section 12).
-  - The card-fade join defect, which affects the 04A-R candidates in the same way but was not changed (section 11).
+- **Open.** Owner visual acceptance of the six candidates and the corrected 04A-R candidate cards.
 
 ## 2. Starting and ending states
 
-| Repository | Start | End (working tree, uncommitted) |
+| Repository | Start of implementation | Local commit before independent closeout |
 | --- | --- | --- |
-| Universe | `88f6971` on `dev/2026-11-15-rendering-checkpoint` | 9 modified files, 2 new files (section 13) |
-| Screensaver | `6c87d08` on `dev/2026-11-15-host-checkpoint` | 4 modified files, new test, tooling and package (section 13) |
+| Universe | `88f6971` on `dev/2026-11-15-rendering-checkpoint` | `78d3a80` (11 files) |
+| Screensaver | `6c87d08` on `dev/2026-11-15-host-checkpoint` | `b43c185` (54 files, including the review package) |
 
-The 04A-R infrastructure was reused unchanged:
+The 04A-R foundation supplied:
 - recipe pinning at departure commitment;
 - revision-specific executable definitions;
 - the voyage clock;
@@ -73,7 +73,10 @@ The 04A-R infrastructure was reused unchanged:
 - the readiness instrumentation (`layer:<encounter>` subjects were already declared);
 - the panorama sync frame.
 
-Two contracts gained an optional field each (sections 3 and 5). No new shared infrastructure was added.
+Stage 04B-1 extends shared infrastructure. It adds the `encounter-motion` composition and layer dispatch, the
+director's continued subject and observation presentation, the optional departure checkpoint field, and the
+optional panorama motion pair (sections 3 and 5). It reuses the existing recipe pin, preparation, voyage clock
+and checkpoint/panorama schemas.
 
 ## 3. Recipe revisions and the `encounter-motion` composition
 
@@ -201,8 +204,9 @@ For `encounter-motion` visits only, the director's `observation` view now does t
   demonstration's end.
 - During the dwell, it counts elapsed time from the start of the demonstration, so the card does not fade in again.
 
-Revision 1 and every other recipe are unaffected; the director golden confirms this (section 7). The same defect
-exists for the 04A-R candidates (`alpha-binary@3`, `comet-67p@3`). They were not changed (section 11).
+The independent closeout applies the same continuity behavior to `alpha-binary@3` and `comet-67p@3`. It checks
+whether the existing resolver will actually allocate dwell, and bounds the fade by the dwell length for short
+visits. Historical executable revisions retain their card behavior.
 
 ## 7. Validation
 
@@ -360,17 +364,14 @@ closeout fingerprint.
 - **Native appearance unverified.** No native fullscreen session ran. Motion perceptibility on physical displays,
   panorama followers drawing the subject from the shared frame, and frame pacing outside headless Edge are Stage 06
   items.
-- **Card join defect in the 04A-R candidates.** `alpha-binary@3` and `comet-67p@3` still fade the card out and in
-  again at the join. The fix in section 6 is scoped to `encounter-motion`. Extending it to `binary-tour` and
-  `body-spin` is a one-line change, but it touches accepted candidates, so it was left for a decision.
 - **Short-budget reframes.** At the 60 s budget, HH 211's 10° reframe and Epsilon Aurigae's 6° reframe complete
   within an 8 s dwell. They stay from rest to rest but are noticeably quicker: peak 1.87°/s, against 1.24°/s at
   360 s and longer.
 - **Epsilon Aurigae's token.** Token 240 is not calibrated, so reviews start one stop earlier. This does not affect
   production routing.
-- **Long-dwell numerics.** The longest exercised dwell is 1756 s. The timing contract caps dwells at 3600 s, and the
-  `encounterMotion` validator accepts up to 86,400 s. The clocks are double precision in the director and float32 in
-  the shaders: about 41 progress units at 29 minutes, well inside float32 resolution for these terms.
+- **Long-dwell numerics.** The original campaign exercised up to 1756 s of dwell. The closeout covers the maximum
+  configurable observation budget and its resulting dwell (section 15). The checkpoint parser has a separate
+  86,400 s presentation-state bound.
 - **M12 on other hardware.** Headroom was measured at the 30 fps cap on one machine. GPU-time breakdowns per uniform
   remain unproven, as in Audit 04.
 
@@ -385,15 +386,14 @@ Made within scope:
 - The card fade at the join was corrected for `encounter-motion` only.
 - `validFrame` exported for testing.
 
-Open for the owner or Aster:
+Open after the technical checkpoint:
 1. Owner visual acceptance of each of the six candidates.
-2. Destination Planner: a development-only host pass-through of the recipe channel and review endpoint, so the
-   Planner can show candidate revisions. This would be shared native-host infrastructure, so it was not made.
-3. Whether to apply the card-join correction to `alpha-binary@3` and `comet-67p@3`.
-4. Authorization to commit Stage 04B-1 locally after review, and then for Stage 04B-2. The owner has ruled that
-   model-based projections are permissible in principle for 04B-2; that does not authorize it.
+2. Owner visual acceptance of the corrected Alpha Centauri and Comet 67P cards through the Destination Planner.
+3. Production endpoint approval.
+4. Separate authorization to begin Stage 04B-2. Model-based projections remain permissible in principle for
+   that stage.
 
-## 13. Change inventories (uncommitted)
+## 13. Original change inventories (before the independent closeout)
 
 Universe (base `88f6971`):
 
@@ -441,3 +441,149 @@ production-build check and run logs). `artifacts/` is ignored by Git.
     acceptance, and lens-pilot fixture certification.
 - Both repositories' `AGENTS.md` files carry the same principle as a "Dynamic encounter presentation principle"
   section.
+
+## 15. Independent technical closeout (December 11, 2026)
+
+### Architecture and rollback
+
+- **Proven by code and focused fixtures.** `ReachRecipeRevisions` keeps the historical revisions executable and
+  routes new visits through the selected channel. The frozen revision 2 definitions and
+  `V17SubjectMotionR2Layers` build on the accepted Stage 2/3 layer update functions. The accepted demonstration
+  and join stay coupled to those functions; future changes to shared layer math can affect both revisions.
+- **Proven by source comparison and uniform checks.** In `ReachV17Stage3Layers`, reversing the four HH 211
+  uniform edits reproduces the entire 04A-R source file. Both float uniforms initialize at zero and receive the
+  same progress on every accepted update. The bow-shock drift therefore evaluates identically, including the
+  first value, while a revision 2 update can override the shock clock. This checks the shader inputs and equation
+  directly. Physical GPU pixel parity remains unmeasured.
+- **Proven by code and focused fixtures.** `ReachVoyageDirector.beginDeparture` captures the outgoing revision
+  and dwell before clearing it and pinning the incoming leg. `capture` carries these facts independently.
+  `JourneyState.parseReachJourney` and director restoration require executable revisions, with the departure
+  motion resolved against the source stop. A missing pin uses the legacy channel-selection path. An unavailable
+  explicit pin is refused. A channel change leaves a pinned leg or visit intact. Dwell restores reconstruct the
+  subject from saved elapsed time. Departure advances from the held dwell length, zero for a zero-dwell visit.
+  Camera composition uses the existing elapsed time and saved pose. Preview entry seeks through the ordinary
+  director update path.
+- **Proven by code and frame validation.** The primary publishes the motion identifier and seconds with the same
+  camera frame. `ReachPanorama.validFrame` rejects partial pairs, malformed identifiers and negative, nonfinite or
+  excessive values. A syntactically valid unknown identifier is harmless at dispatch: the view uses the accepted
+  progress unless the motion definition exists and matches the drawn encounter. Followers reject stale sequences
+  and do not advance or save a voyage. Physical multi-monitor display remains a Stage 06 check.
+- **Executed Stage 04A-R rollback fixture.** The reader at Universe `88f6971` accepts a real inbound Luhman 16
+  departure with `encounterMotion` and an executable incoming Alpha revision 3 pin. The reader returns the
+  unknown field and allows saves. The older director ignores it and its next capture/write removes it. The
+  fixture compared the complete recapture with the original checkpoint minus that field and the current reader
+  reopened the rewritten checkpoint. The loss is continued subject presentation. The camera, phase, direction,
+  route, odometer and incoming pin survived. An inbound cruise pinning Luhman 16 revision 2, unavailable in
+  04A-R, is refused with the write guard closed and its bytes intact. No destructive journey rollback was found.
+  These recipes and their schema 2 checkpoints live on the isolated timing route and key. Installed native
+  rollback remains a Stage 06 check.
+
+### Corrections and planner use
+
+The director's existing card-continuity path covers Alpha and 67P revision 3. It uses the same dwell resolver as
+the transition without recording another timing decision. Zero-dwell demonstrations fade at departure and
+short positive dwells cap the fade to avoid an opacity jump. Earlier revisions retain their card behavior.
+
+Run the PowerShell Destination Planner from Screensaver:
+
+```powershell
+.\DeveloperTools\Launch-DestinationJump.ps1
+```
+
+Select **TO**, choose a historical or candidate **DEV RECIPE**, pick **APPROACH FROM**, set
+**OBSERVATION (s)** and click **Preview recipe**. The observation budget includes the complete authored
+demonstration. An allocation at or below that duration plays the full demonstration and goes straight to
+departure. The approach choices show the actual two adjacent D-H sources and their direction. The preview
+starts at the destination's demonstration, plays the dwell and departure, and shows the recipe and channel
+in the window title. It uses the existing bounded initial-scene readiness gate to prepare essential resources
+when starting at the destination. Close the window to finish. The original FROM, cruise duration, staged launch and queue
+controls remain available for ordinary planner use.
+
+The picker discovers revisions through the executable channel inventory. It includes Alpha and 67P revisions
+1-3, Sagittarius A* revisions 1-2 and both revisions of all six Stage 04B-1 encounters. Epsilon Aurigae's
+review selection uses the existing uncalibrated D-H compatibility geometry. The normal calibrated-token gate
+still applies to ordinary pilot launches. The review launch requires a matching recipe and destination, the
+isolated screensaver timing mode, the windowed host and a fresh timing profile. Each run has its own root
+under `artifacts/destination-jump/review-sessions`, kept locally. The existing review-only endpoint approval and
+checkpoint key are used. No default recipe or production approval changed.
+
+To rebuild the review host and bundle after source edits:
+
+```powershell
+dotnet build .\TheReachScreensaver.csproj -o .\artifacts\destination-jump\recipe-host
+node .\DeveloperTools\build-reach-timing-bundle.mjs .\artifacts\destination-jump\recipe-host
+```
+
+### Focused validation and evidence provenance
+
+| Check | Result |
+| --- | --- |
+| Independent rollback and HH 211 source equivalence | Passed with `DeveloperTools/remediation04-stage04b-1/closeout-rollback.mjs` against 04A-R Git source. |
+| Stage 04B-1 focused closeout | 24 control/candidate walks at 60 and 360 s, malformed-frame and missing-revision checks, 18 Alpha/67P card cases, and maximum-budget dwell restoration and zero-dwell departure for all six layer encounters. A 3,600 s total budget yielded 3,544 to 3,556 s of dwell, depending on the demonstration. 3,601 s overrides were rejected. |
+| Universe typecheck, information-card tests and isolated bundle | Passed. Vite reported its large-chunk advisory. |
+| Native host build and planner | Built with the WindowsBase and high-DPI manifest warnings. The planner fixture validated 18 candidate launch plans plus historical and namespaced selection, isolated roots and rejection paths. The invisible planner UI fixture passed, including revision and approach population. The built host rejected a reused profile before initializing WebView2. |
+| Headless review | Epsilon Aurigae r2, Alpha r3, Sagittarius A* r2 and 67P r1 reached demonstration, 360 s budget dwell and departure under the review-only checkpoint key. A mismatched revision/channel was rejected. The namespaced `galaxy:g17@1` recipe reached its demonstration. Two 67P r3 headless starts confirmed that the existing gate released on readiness with the nucleus drawable (3.70 and 5.35 s). |
+| 67P background lines | A same-scene headless comparison removed the slanting streaks when only `OrbitLines.update` visibility was suppressed. `OrbitLines.setSystem` constructs Solar System orbital paths and `main.ts` enables them with the existing settings. These are existing orbital overlays. No rendering patch was made for the lines. |
+
+The retained campaign finished on December 10 after the candidate bundle with the HH 211 shock uniform was
+built. The original log exits, numerical reports and the bundle's shader source agree with that sequence.
+The recipe golden matches the accepted baseline in both the retained campaign and the closeout rerun.
+Recomputing the director comparison from the two
+retained reports reproduced 278 of 278 behavior hashes and identical error records. Full hashes deliberately
+include the changed pin metadata and match in 1 of 278 records. There is no campaign-wide source digest in
+the retained logs, so clock times and matched contents establish provenance for the retained evidence rather
+than byte-level attestation of each command. The bounded closeout tests cover the new changes. The complete
+campaign, the contaminated HH 211 repeats and the original visual package were left intact. The lens-pilot test
+still requires its accepted replay and gallery fixtures in Stage 06.
+
+### Protected state
+
+The one-time read-only recheck on December 11 at 04:53 Toronto time found zero unreadable files, closing the
+31-file graphics-cache gap. All 105 installed manifest entries matched. The installed and rollback trees
+matched the Audit 03 baseline, as did Windows screensaver selection. Fifty differing paths were ordinary
+production WebView2 profile or log activity. The recheck found no development marker paths or bytes.
+The endpoint registry is empty in source and fixtures. Development review tests used in-memory or disposable
+storage. No native Reach process or junction was found in the checked development trees after the fixtures.
+Ignored local evidence is under `artifacts/v17-remediation04-stage04b-1` (including
+`closeout-owner-summary.json`, `closeout-focused.json` and the orbit comparison).
+
+### Exact local checkpoint inventory
+
+Universe checkpoint `f6963b2d7e4c6161d8a8aa8f7e38708603409459` on
+`dev/2026-11-15-rendering-checkpoint` (parent `78d3a80`), modified:
+
+- `src/main.ts`
+- `src/reach/ReachInfoCard.ts`
+- `src/reach/ReachVoyageDirector.ts`
+
+Screensaver checkpoint (the commit containing this reconciliation) on
+`dev/2026-11-15-host-checkpoint` (parent `b43c185`), modified:
+
+- `Application/ReachWebApplication.cs`
+- `DeveloperTools/Launch-DestinationJump.ps1`
+- `DeveloperTools/list-destination-jumps.mjs`
+- `DeveloperTools/reach-timing-fixture.mjs`
+- `DeveloperTools/test-reach-stage04b-1.mjs`
+- `Program.cs`
+- `development/REACH-DEVELOPMENT-ROADMAP.md`
+- `development/REACH-V17-REMEDIATION-04-STAGE-04B-1.md`
+- `development/remediation04-stage04b-1/README.md`
+
+Added in Screensaver: `DeveloperTools/remediation04-stage04b-1/closeout-rollback.mjs`. The isolated host,
+web bundle and local validation artifacts are ignored. The pre-checkpoint worktree inventories matched
+the independent closeout report exactly, with both indexes empty. The checkpoint used Git inventory and
+whitespace checks and retained the existing validation evidence.
+
+### Gate disposition
+
+Aster accepted the shared encounter-motion architecture, historical executable revision preservation,
+non-destructive rollback compatibility, the Alpha and 67P revision 3 card continuity corrections, the
+development-only Destination Planner, the focused validation including maximum-duration coverage, and the
+completed protected-state recheck. The 67P background streaks were traced to the existing orbital overlays,
+with no rendering defect confirmed.
+
+Owner visual acceptance of the six layer candidates and the corrected Alpha and 67P card joins remains pending.
+Production endpoint approval also remains pending. Stage 06 retains native fullscreen and physical panorama
+acceptance, native rollback and recovery, the 67P native `bodyTurn` release, the Sagittarius A* departure
+cold-restore limitation, ordinary-workload acceptance and the missing `test-reach-lens-pilot` fixtures.
+Stage 04B-2 remains unopened.

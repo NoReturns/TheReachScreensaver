@@ -55,6 +55,7 @@ export async function directorFixture() {
       "  export * as nav from './src/reach/ReachNavigation.ts';",
       "  export * as timing from './src/reach/ReachExpeditionTiming.ts';",
       "  export * as panorama from './src/reach/ReachPanorama.ts';",
+      "  export * as infoCard from './src/reach/ReachInfoCard.ts';",
       "  export * as alphaModule from './src/reach/ReachAlphaCentauri.ts';",
       "  export * as sagittariusModule from './src/reach/ReachSagittariusPreview.ts';",
       ...(existsSync(resolve(web, 'src/reach/ReachRecipeRevisions.ts'))

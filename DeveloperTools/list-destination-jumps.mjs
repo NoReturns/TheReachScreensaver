@@ -8,6 +8,12 @@ const v15Registry = resolve(dirname(fileURLToPath(import.meta.url)),
   '../artifacts/v15-consolidation/Universe/src/reach/ReachV15Preview.ts');
 const v15Export = existsSync(v15Registry)
   ? `export { REACH_V15_STOPS } from ${JSON.stringify(v15Registry.replaceAll('\\', '/'))};` : '';
+const reviewExports = [
+  ['ReachRecipeRevisions.ts', '* as recipes'], ['ReachAudit02Order.json', '{ default as reviewOrder }'],
+  ['ReachExpeditionTiming.ts', '{ REACH_TIMING_LIMITS }'],
+].filter(([file]) => existsSync(resolve(universe, 'src/reach', file)))
+  .map(([file, names]) => `export ${names} from ${JSON.stringify(resolve(universe, 'src/reach', file).replaceAll('\\', '/'))};`)
+  .join('\n');
 const { rolldown } = await import(pathToFileURL(resolve(universe, 'node_modules/rolldown/dist/index.mjs')));
 const THREE = await import(pathToFileURL(resolve(universe, 'node_modules/three/build/three.module.js')));
 const bundle = await rolldown({
@@ -23,6 +29,7 @@ const bundle = await rolldown({
         export { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute } from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
         export * as director from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
         export { destinationRef } from ${JSON.stringify(resolve(universe, 'src/reach/ReachDestinations.ts').replaceAll('\\', '/'))};
+        ${reviewExports}
         ${v15Export}`;
       if (id.endsWith('?raw')) return `export default ${JSON.stringify(readFileSync(id.slice(0, -4), 'utf8'))};`;
     },
@@ -62,4 +69,23 @@ for (const [stage, scoped] of director.REACH_SCOPED_PREVIEW_STOPS ?? []) {
   development.push(...scoped.map(stop => ({ id: stop.id, name: stop.label ?? stop.id,
     content: `V17 stage ${stage.at(-1)} DEV`, token: `${stage}:${stop.id}` })));
 }
-process.stdout.write(JSON.stringify({ version: REACH_PRODUCTION_ROUTE.version, stops, development }));
+const { recipes, reviewOrder, REACH_TIMING_LIMITS } = module.exports;
+const review = stops.flatMap(stop => {
+  if (!recipes || !reviewOrder || !REACH_TIMING_LIMITS) return [];
+  const index = reviewOrder.indexOf(stop.id);
+  if (index < 1 || index >= reviewOrder.length - 1) return [];
+  const revisions = new Map();
+  for (const channel of recipes.RECIPE_CHANNELS) {
+    const recipe = recipes.selectRecipe(stop.id, channel);
+    if (recipe && !revisions.has(recipe.revision)) {
+      revisions.set(recipe.revision, {
+        key: recipes.recipeKey(recipe), revision: recipe.revision, status: recipe.status,
+        channel, demonstrationSeconds: recipe.demonstrationSeconds,
+      });
+    }
+  }
+  return revisions.size ? [{ ...stop, outbound: reviewOrder[index - 1], inbound: reviewOrder[index + 1],
+    revisions: [...revisions.values()] }] : [];
+});
+process.stdout.write(JSON.stringify({ version: REACH_PRODUCTION_ROUTE.version, stops, development,
+  review, maxObservation: REACH_TIMING_LIMITS?.dwell ?? 0 }));

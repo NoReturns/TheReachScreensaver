@@ -2,6 +2,9 @@
 
 This is the ZIP-ready review package for [the Stage 04B-1 report](../REACH-V17-REMEDIATION-04-STAGE-04B-1.md).
 
+Aster accepted the isolated-development technical closeout. The stage is checkpointed locally. Owner visual
+acceptance and production endpoint approval remain pending. For owner review, see [Destination Planner](#destination-planner).
+
 How the material was produced:
 - Every image and clip was captured headlessly from the isolated Stage 04B-1 development build (`r04s04b-1`).
 - Captures ran in disposable Edge profiles under `artifacts/`. They used the D-H isolated timing route, the `screensaver-power` profile, and a per-run observation-budget override. Revision 2 runs also used synthetic in-process review approval of the `candidate-04b-1` channel.
@@ -107,4 +110,10 @@ node C:\Storage\Screensaver\DeveloperTools\remediation04-stage04b-1\review.mjs p
 
 ### Destination Planner
 
-The PowerShell Destination Planner (`DeveloperTools\Launch-DestinationJump.ps1`) launches the native development host. The host cannot select a recipe channel or approve a review endpoint. It passes only the destination token and the timing profile, so in the Planner these encounters always run revision 1. Supporting revision selection there needs a change to the native host (`Program.cs` and `ReachWebApplication.cs`): a development-only pass-through of `reachRecipeChannel` and `reachEndpointReview`, under the existing `--reach-dev-astronomy` gate. That is shared infrastructure outside Stage 04B-1, so it was not made. It is an open decision for the owner (report section 12). The commands above give the same isolated candidate view in a browser window.
+The December 11 closeout added windowed candidate playback to the PowerShell Destination Planner.
+From Screensaver, run `.\DeveloperTools\Launch-DestinationJump.ps1`. Select **TO**, **DEV RECIPE** and
+**APPROACH FROM**, set the total **OBSERVATION (s)**, and click **Preview recipe**. The window opens at
+the demonstration and identifies the active recipe and channel in its title. Each run uses a fresh
+isolated review journey. See [closeout instructions](../REACH-V17-REMEDIATION-04-STAGE-04B-1.md#corrections-and-planner-use)
+for the host and bundle build commands. The retained captures and browser commands above refer to the
+original review build.

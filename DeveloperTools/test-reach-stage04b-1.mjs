@@ -14,7 +14,7 @@ import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 const outPath = resolve(process.argv[2] || resolve(host, 'artifacts/v17-remediation04-stage04b-1/stage04b-1-report.json'));
 const quick = process.argv.includes('--quick');
 const { make, step, hasTarget, modules } = await directorFixture();
-const { pilot, solar, kernel, journey, timing, recipes, panorama, subjectMotion: M, subjectMotionLayers: ML,
+const { pilot, solar, kernel, journey, timing, recipes, panorama, infoCard, subjectMotion: M, subjectMotionLayers: ML,
   v17Stage2Layers: L2, v17Stage3Layers: L3 } = modules;
 const { Vector3, Quaternion } = await import(pathToFileURL(resolve(web, 'node_modules/three/build/three.module.js')));
 const report = {};
@@ -419,10 +419,79 @@ for (const [i, id] of IDS.entries()) {
     assert.ok(ok({ ...base, encounterMotion: 'v17-motion-r2:hh211', encounterSeconds: 12.5 }), 'subject clock frame valid');
     for (const [k, v] of Object.entries({ onlyMotion: { encounterMotion: 'v17-motion-r2:hh211' }, onlySeconds: { encounterSeconds: 1 },
       negative: { encounterMotion: 'v17-motion-r2:hh211', encounterSeconds: -1 }, badId: { encounterMotion: 'X Y', encounterSeconds: 1 },
-      infinite: { encounterMotion: 'v17-motion-r2:hh211', encounterSeconds: Infinity } }))
+      infinite: { encounterMotion: 'v17-motion-r2:hh211', encounterSeconds: Infinity },
+      tooLarge: { encounterMotion: 'v17-motion-r2:hh211', encounterSeconds: 1e6 + 1 } }))
       assert.ok(!ok({ ...base, ...v }), 'panorama ' + k + ' rejected');
     report.panorama = 'validated';
   } else report.panorama = 'validator not exported; contract covered by tsc only';
+}
+
+// Closeout: the card uses the real display opacity function at both joins, including short/absent dwells.
+report.closeoutCards = [];
+for (const id of ['alpha-centauri-ab', 'comet-67p']) {
+  for (const channel of ['accepted', 'candidate', 'candidate-04b-1']) {
+    const recipe = recipes.selectRecipe(id, channel);
+    const key = recipes.recipeKey(recipe);
+    const demo = recipe.demonstrationSeconds;
+    approvals.add(key);
+    try {
+      for (const dwell of [0, 2, 30]) {
+        const run = make(null, select, timer(channel, { [id]: demo + dwell }));
+        run.director.startAstronomicalApproach(id, 'outbound');
+        toPhase(run, [id === 'comet-67p' ? 'demonstration' : 'binary']);
+        advance(run, demo - 0.0001, 1);
+        const opacity = () => infoCard.reachInfoOpacity(run.director.observation);
+        const continuous = recipe.revision === 3 && dwell > 0;
+        assert.ok(continuous ? opacity() === 1 : opacity() < 0.001, key + ' end of demonstration');
+        advance(run, 0.0002);
+        if (dwell) {
+          assert.equal(capture(run).phase.kind, 'dwell');
+          assert.ok(continuous ? opacity() > 0.999 : opacity() < 0.001, key + ' dwell entry');
+          const phase = capture(run).phase;
+          advance(run, phase.duration - phase.elapsed - 0.1, 1);
+          assert.ok(opacity() < (continuous ? 0.06 : 0.25), key + ' actual departure fade');
+          advance(run, 0.11);
+        }
+        assert.equal(capture(run).phase.kind, 'departure', key + ' departs');
+        assert.equal(opacity(), 0, key + ' card hidden during departure');
+        report.closeoutCards.push({ key, dwell, continuous });
+      }
+    } finally { approvals.delete(key); }
+  }
+}
+
+report.closeoutBounds = [];
+for (const id of IDS) {
+  const recipe = recipes.selectRecipe(id, 'candidate-04b-1');
+  const budget = timing.REACH_TIMING_LIMITS.dwell;
+  const key = recipes.recipeKey(recipe);
+  const makeTimer = () => timer('candidate-04b-1', { [id]: budget });
+  assert.throws(() => timer('candidate-04b-1', { [id]: budget + 1 }), /observationSeconds/);
+  approvals.add(key);
+  try {
+    const run = make(null, select, makeTimer());
+    run.director.startAstronomicalApproach(id, 'outbound');
+    toPhase(run, ['dwell']);
+    const dwell = capture(run).phase.duration;
+    assert.equal(dwell, budget - recipe.demonstrationSeconds);
+    advance(run, dwell - 0.125, 60);
+    const restored = make(parse(capture(run), run), select, makeTimer());
+    near(poseDelta(pose(restored), pose(run)), key + ' maximum dwell restore');
+    assert.deepEqual(subject(restored), subject(run));
+    for (const visit of [run, restored]) advance(visit, 0.25);
+    near(poseDelta(pose(restored), pose(run)), key + ' maximum dwell departure');
+    assert.deepEqual(capture(restored).phase.encounterMotion, { revision: 2, seconds: dwell });
+    assert.deepEqual(subject(restored), subject(run));
+    const direct = make(null, select, timer('candidate-04b-1', { [id]: recipe.demonstrationSeconds }));
+    direct.director.startAstronomicalApproach(id, 'outbound');
+    toPhase(direct, ['demonstration']);
+    advance(direct, recipe.demonstrationSeconds - 0.1, 1);
+    assert.ok(infoCard.reachInfoOpacity(direct.director.observation) < 0.03, key + ' zero-dwell fade');
+    advance(direct, 0.11);
+    assert.equal(capture(direct).phase.kind, 'departure');
+    assert.deepEqual(capture(direct).phase.encounterMotion, { revision: 2, seconds: 0 });
+    report.closeoutBounds.push({ key, budget, dwell, zeroDwell: true });
+  } finally { approvals.delete(key); }
 }
 
 assert.equal(snapshot(), registryBefore, 'registry restored');
