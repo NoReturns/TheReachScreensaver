@@ -839,6 +839,23 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-15 report](REACH-V17-REMEDIATION-04-STAGE-04C-15.md) /
        [roster](remediation04-stage04c-15/numeric/roster.json) /
        [review package](remediation04-stage04c-15/README.md).
+     - **Stage 04C-16 - Remaining Stage 3 subjects** (Aster technically accepted).
+       Cumulative candidate-04c-16 adds Halley, Eta Carinae and NGC 602.
+       79 implemented, 79 technically accepted, 0 awaiting review, 31
+       remaining. Owner-native artistic acceptance pending. Zero production
+       endpoint approvals. A new baseline follows the recorded 04C-15
+       playback exception. The new comparison has 62 profile/log differences
+       and 31 unreadable paths. Exception accepted for isolated work.
+       Semantic continuity remains open before promotion.
+       Keep all Stage 06 obligations including priority
+       Fermi Bubbles and Hercules A contrast, the six galaxy checks above,
+       Halley tail alignment and physical-body limits, Eta lobe contrast
+       and Carina masking, NGC 602 depth, population and gas definition,
+       card clearance and native joins. Stage 04D requires a single
+       deduplicated Stage 06 checklist and floating-point assertion audit.
+       [Stage 04C-16 report](REACH-V17-REMEDIATION-04-STAGE-04C-16.md) /
+       [roster](remediation04-stage04c-16/numeric/roster.json) /
+       [review package](remediation04-stage04c-16/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -1276,3 +1293,17 @@ V13 expanded the autonomous voyage to 164 unique destinations and 326 directed r
 The Reach screensaver will supply the astronomical environment and rendering foundation for a future first-person idle and incremental space exploration game. After the curated expansion, research observed galaxy groups and clusters, local and neighbouring superclusters including Laniakea, cosmic filaments, walls and voids, and large-scale cosmic web populations. Deep-universe observations and the cosmic microwave background follow as a separate presentation area.
 
 This work needs a separately designed hierarchical spatial and rendering architecture. It will have its own design and review.
+
+## Protected state during isolated development
+
+Treat installed assets, rollback archives and historical journey records
+as immutable. Protect owner configuration and Windows settings separately.
+Unauthorized changes to either group block checkpoints. Ordinary production
+playback may change active checkpoints, WebView2 databases, caches, journals
+and logs without blocking isolated work. Check process provenance, profile
+isolation, protected paths and development markers. Use available safe
+read-only evidence for journey progression. Record locks and unresolved
+continuity for consolidated acceptance before promotion. Never claim
+identity from incomplete evidence. Do not repeatedly scan, poll or interfere
+with production to obtain matching hashes. Stop on suspected contamination,
+unexpected reset, corruption, unauthorized writes or isolation failure.

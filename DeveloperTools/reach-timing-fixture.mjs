@@ -81,6 +81,7 @@ export async function directorFixture() {
         ['camera04C13', 'src/reach/recipes/CameraObservation04C13.ts'],
         ['camera04C14', 'src/reach/recipes/CameraObservation04C14.ts'],
         ['camera04C15', 'src/reach/recipes/CameraObservation04C15.ts'],
+        ['camera04C16', 'src/reach/recipes/CameraObservation04C16.ts'],
         ['stage3Points', 'src/reach/ReachStage3Samples.ts'],
         ['stage3Generator', 'src/gen/SystemGenerator.ts'],
         ['stage3Galaxy', 'src/reach/ReachStage3.ts'],

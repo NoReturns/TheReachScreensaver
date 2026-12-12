@@ -1,0 +1,909 @@
+{
+  "checkpoints": {
+    "Universe": "0494462033bfbeea202d8de7905c62452732e2dd",
+    "Screensaver": "29d76035a192ed45d237bf244efe6c09c24bb90b"
+  },
+  "builds": {
+    "typeScript": "pass",
+    "offlinePackage": "pass",
+    "isolatedDH": "pass",
+    "advisory": "Vite chunk size"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 249,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 director-golden-current.json",
+    "validApproachesMatched": 6,
+    "records": {
+      "halley|outbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "32c72d7d84864c4a4ea279d9f2038304b732cfb4682dd5e8faf2e367b64de5a5",
+        "behaviourSha256": "11379e2137e46c9ac10ed9806a9f9e402f5e37d17e676b5d316edee62d0d9355",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "halley|inbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "8a0a4b17c848a554a4f81060fa6e708e5193d62108f39fe9b50ec3f9f8d13bb4",
+        "behaviourSha256": "963fba27c87e5675a4da73115dc211629642503ba711a51a32af6971fcdfc971",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "star:l3|outbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "73fdf028b48c7f96b0bd7e69c8c61fa9b65309c6e5174a678bc25a41b290afa9",
+        "behaviourSha256": "fea76a1f0204aadefb56b0cd38a1ef423ffd584b8274f2049125d731b287b1e5",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "star:l3|inbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "55d21cf5e16e4b834ca0bbab6853de1154356debf23e97e7667f37cb2e9d0c5d",
+        "behaviourSha256": "a5f22716348b539cac2da907f439e6d41a96f7454e6617349558dd19f593574b",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-ngc602|outbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "95b20ce0afd96f813c5dcc63142ba3b1b991ee9745a91c7359451ba3519b2149",
+        "behaviourSha256": "a663a8bf87bdc5769609563d03a87d533bb83fd212a04661bab7e6df8863d548",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-ngc602|inbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "75274b77382c6fc3ea2d07760d622f4ba374a45c3d3f4116f98649c0a0fdad10",
+        "behaviourSha256": "c6f4f42996646817d501f1d138afbef9e494f61b69d1942b0c3e84e37b4dd7c5",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "planner": {
+    "plansPassed": 219,
+    "unchangedStops": 250,
+    "targets": [
+      {
+        "index": 28,
+        "id": "halley",
+        "token": "28",
+        "content": "V17 production",
+        "name": "Halley",
+        "fromSupported": true,
+        "outbound": "iapetus",
+        "inbound": "uranus",
+        "revisions": [
+          {
+            "key": "halley@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 24
+          },
+          {
+            "key": "halley@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-16",
+            "demonstrationSeconds": 24
+          }
+        ]
+      },
+      {
+        "index": 76,
+        "id": "star:l3",
+        "token": "76",
+        "content": "V17 production",
+        "name": "Eta Carinae",
+        "fromSupported": true,
+        "outbound": "l-v16-fleming1",
+        "inbound": "l-carina",
+        "revisions": [
+          {
+            "key": "star:l3@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 24
+          },
+          {
+            "key": "star:l3@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-16",
+            "demonstrationSeconds": 24
+          }
+        ]
+      },
+      {
+        "index": 121,
+        "id": "l-ngc602",
+        "token": "121",
+        "content": "V17 production",
+        "name": "NGC 602",
+        "fromSupported": false,
+        "outbound": "l-v13-smcx1",
+        "inbound": "galaxy:g3",
+        "revisions": [
+          {
+            "key": "l-ngc602@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 24
+          },
+          {
+            "key": "l-ngc602@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-16",
+            "demonstrationSeconds": 24
+          }
+        ]
+      }
+    ]
+  },
+  "visits": {
+    "halley": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.09,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.09,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:halley-coma",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative active apparition"
+        ]
+      }
+    ],
+    "star:l3": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 0.126,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 0.126,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:eta-homunculus",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar shells"
+        ]
+      }
+    ],
+    "l-ngc602": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.108,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.108,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c16:ngc602-nursery",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Illustrative young stars and gas"
+        ]
+      }
+    ]
+  },
+  "halley": {
+    "orientation": [
+      {
+        "position": [
+          1,
+          2,
+          3
+        ],
+        "antiSolar": [
+          0.2672612419124244,
+          0.5345224838248488,
+          0.8017837257372732
+        ]
+      },
+      {
+        "position": [
+          3,
+          -2,
+          1
+        ],
+        "antiSolar": [
+          0.8017837257372732,
+          -0.5345224838248488,
+          0.2672612419124244
+        ]
+      },
+      {
+        "position": [
+          -2,
+          1,
+          -0.5
+        ],
+        "antiSolar": [
+          -0.8728715609439696,
+          0.4364357804719848,
+          -0.2182178902359924
+        ]
+      }
+    ],
+    "reversedPairs": 123,
+    "live": [
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "alignment": 1,
+        "nucleus": [
+          -2882235463.2213087,
+          -1472506128.375362,
+          -4101719517.3994207
+        ],
+        "distanceKm": 2399320.537688137,
+        "camera": [
+          -0.027400375045677102,
+          0.9019611401436248,
+          -0.23602417379277355,
+          0.3605660972742829
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "alignment": 1,
+        "nucleus": [
+          -2882235315.725957,
+          -1472506092.7449868,
+          -4101719544.635325
+        ],
+        "distanceKm": 2511803.791414587,
+        "camera": [
+          -0.027103563603941786,
+          0.9028988703618372,
+          -0.2362257883161535,
+          0.3581011081715569
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "alignment": 1,
+        "nucleus": [
+          -2882235197.7296305,
+          -1472506064.2406645,
+          -4101719566.4239864
+        ],
+        "distanceKm": 2511803.7914143656,
+        "camera": [
+          -0.027103563611682948,
+          0.9028988703639652,
+          -0.23622578830829238,
+          0.35810110817079155
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "alignment": 1,
+        "nucleus": [
+          -2882234607.7474236,
+          -1472505921.7187576,
+          -4101719675.3664684
+        ],
+        "distanceKm": 2511803.791415914,
+        "camera": [
+          -0.027103563650185857,
+          0.9028988703745497,
+          -0.2362257882691912,
+          0.3581011081669837
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "alignment": 0.9999999999999998,
+        "nucleus": [
+          -2882233722.7723017,
+          -1472505707.9349723,
+          -4101719838.7776146
+        ],
+        "distanceKm": 2511803.791414094,
+        "camera": [
+          -0.02710356370788357,
+          0.9028988703904112,
+          -0.2362257882105965,
+          0.35810110816127755
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "alignment": 1,
+        "nucleus": [
+          -2882235461.713745,
+          -1472506128.0111806,
+          -4101719517.677802
+        ],
+        "distanceKm": 1540317.668438859,
+        "camera": [
+          -0.16441937003184703,
+          0.7135154272289398,
+          -0.08923723576733947,
+          0.675202726310579
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "alignment": 1,
+        "nucleus": [
+          -2882235314.2183924,
+          -1472506092.3808053,
+          -4101719544.9137053
+        ],
+        "distanceKm": 1659578.9236767453,
+        "camera": [
+          -0.16391096631112628,
+          0.7153542575730323,
+          -0.08941188315066391,
+          0.673355030015029
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "alignment": 1,
+        "nucleus": [
+          -2882235196.222066,
+          -1472506063.8764832,
+          -4101719566.702367
+        ],
+        "distanceKm": 1659578.9236764244,
+        "camera": [
+          -0.16391096631504457,
+          0.7153542575742474,
+          -0.08941188314021044,
+          0.6733550300141724
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "alignment": 1,
+        "nucleus": [
+          -2882234606.2398567,
+          -1472505921.3545747,
+          -4101719675.6448445
+        ],
+        "distanceKm": 1659578.9236760358,
+        "camera": [
+          -0.16391096633453306,
+          0.7153542575802925,
+          -0.0894118830882161,
+          0.6733550300099106
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "alignment": 1,
+        "nucleus": [
+          -2882233721.26473,
+          -1472505707.5707872,
+          -4101719839.0559845
+        ],
+        "distanceKm": 1659578.9236750153,
+        "camera": [
+          -0.16391096636373717,
+          0.7153542575893501,
+          -0.08941188301030097,
+          0.6733550300035249
+        ]
+      }
+    ]
+  },
+  "panorama": {
+    "followerFramesMatched": 6,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "halley": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.005,
+      "rampSeconds": 18,
+      "maxDegrees": 0.7
+    },
+    "star:l3": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.007,
+      "rampSeconds": 18,
+      "maxDegrees": 1
+    },
+    "l-ngc602": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.006,
+      "rampSeconds": 18,
+      "maxDegrees": 0.8
+    }
+  }
+}

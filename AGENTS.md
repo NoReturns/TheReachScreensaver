@@ -140,3 +140,17 @@ Report changed files, executed validation and results, remaining risks, and
 unverified assumptions. Distinguish observed behavior from code findings
 and inference. README.md, BUILD_FROM_SOURCE.md, and packaging/INSTALL.md
 carry the detailed procedures.
+
+## Protected state during isolated development
+
+Treat installed assets, rollback archives and historical journey records
+as immutable. Protect owner configuration and Windows settings separately.
+Unauthorized changes to either group block checkpoints. Ordinary production
+playback may change active checkpoints, WebView2 databases, caches, journals
+and logs without blocking isolated work. Check process provenance, profile
+isolation, protected paths and development markers. Use available safe
+read-only evidence for journey progression. Record locks and unresolved
+continuity for consolidated acceptance before promotion. Never claim
+identity from incomplete evidence. Do not repeatedly scan, poll or interfere
+with production to obtain matching hashes. Stop on suspected contamination,
+unexpected reset, corruption, unauthorized writes or isolation failure.

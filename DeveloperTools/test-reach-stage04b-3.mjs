@@ -7,7 +7,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
@@ -15,6 +15,7 @@ const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const landmarkBatch = batch === '04c-5';
 const v13LandmarkBatch = batch === '04c-6';
+const stage3Batch = batch === '04c-16';
 const galaxyBatch = batch === '04c-15';
 const observingBatch = batch === '04c-14';
 const lensBatch = batch === '04c-13';
@@ -22,17 +23,18 @@ const radioBatch = batch === '04c-12';
 const gasBatch = batch === '04c-11';
 const morphologyBatch = batch === '04c-10';
 const spectralBatch = batch === '04c-9';
-const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch || galaxyBatch;
+const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch || galaxyBatch || stage3Batch;
 const surveyBatch = batch === '04c-7';
 const cameraLed = batch.startsWith('04c-');
 const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, camera04C15, v17Bands } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, camera04C15, camera04C16, v17Bands } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
   : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
     'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
+  : stage3Batch ? ['halley', 'star:l3', 'l-ngc602']
   : galaxyBatch ? ['galaxy:g17', 'galaxy:g25', 'galaxy:g51', 'galaxy:g54', 'l-tadpole', 'l-hoag']
   : observingBatch ? ['l-v17-barnard68', 'l-v17-radioarc']
   : lensBatch ? ['l-v14-einsteincross', 'l-v14-sunburst']
@@ -56,6 +58,7 @@ const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', '
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
   : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
+  : stage3Batch ? camera04C16.CAMERA_OBSERVATIONS_04C16
   : galaxyBatch ? camera04C15.CAMERA_OBSERVATIONS_04C15
   : observingBatch ? camera04C14.CAMERA_OBSERVATIONS_04C14
   : lensBatch ? camera04C13.CAMERA_OBSERVATIONS_04C13
@@ -72,7 +75,7 @@ const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = galaxyBatch ? 'candidate-04c-14' : observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
+const previous = stage3Batch ? 'candidate-04c-15' : galaxyBatch ? 'candidate-04c-14' : observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
   : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
@@ -132,6 +135,26 @@ if (observingBatch) {
   writeFileSync(resolve(dirname(out), 'strands.json'), JSON.stringify(strands.map(s => s.points.map(p => p.toArray()))));
 }
 const panoramaFrames = [], bandFrames = [];
+if (stage3Batch) {
+  const stage = modules.stage3Galaxy;
+  const center = make(null, select).camera.position.clone();
+  const orientation = [];
+  for (const position of [[1, 2, 3], [3, -2, 1], [-2, 1, -.5]]) {
+    center.set(...position);
+    const axes = stage.reachStage3Axes('halley-coma', center);
+    const sunToNucleus = center.clone().normalize();
+    assert.ok(axes.right.dot(sunToNucleus) > 1 - 1e-12);
+    assert.ok(Math.abs(axes.up.dot(axes.right)) < 1e-12);
+    assert.ok(axes.right.clone().cross(axes.up).distanceTo(axes.direction) < 1e-12);
+    orientation.push({ position, antiSolar: axes.right.toArray() });
+    for (let i = 0; i <= 40; i++) {
+      const path = (p, inbound) => stage.reachStage3Pose('halley-coma', center, 1, Math.PI / 3.6, p, inbound);
+      const a = path(i / 40, true), b = path(1 - i / 40, false);
+      for (const field of ['offset', 'aim', 'orientation']) assert.deepEqual(a[field].toArray(), b[field].toArray());
+    }
+  }
+  report.halley = { orientation, reversedPairs: 123, live: [] };
+}
 if (galaxyBatch) {
   const stage = modules.stage3Galaxy;
   const stops = stage.reachStage3Stops({}, {}).filter(stop => ids.includes(stop.id));
@@ -249,7 +272,7 @@ for (const id of ids) {
       const h = make(null, select, timer('accepted'));
       h.director.startAstronomicalApproach(id, direction);
       to(h, 'demonstration');
-      if (galaxyBatch && id === 'l-tadpole') {
+      if ((galaxyBatch && id === 'l-tadpole') || (stage3Batch && id === 'halley')) {
         for (const p of [.1, .4, .75, .95]) {
           advance(incoming, demo * p - phase(incoming).elapsed);
           const resumed = restore(incoming, timer(previous));
@@ -306,7 +329,7 @@ for (const id of ids) {
         assert.equal(r.director.encounterProgress, 1);
         assert.equal(opacity(r), 1);
         assert.deepEqual(r.director.encounterMotionCard, card(motion, 1));
-        if (galaxyBatch && motion.overview) {
+        if ((galaxyBatch || stage3Batch) && motion.overview) {
           const direct = restore(r, timer(previous));
           advance(r, 12 - first.elapsed);
           const during = restore(r, timer('accepted'));
@@ -316,6 +339,15 @@ for (const id of ids) {
           near(pose(r), pose(during), key + ' settling continuation');
           near(pose(r), pose(direct), key + ' partition-independent overview');
         } else advance(r, dwell / 2 - first.elapsed);
+        if (stage3Batch && id === 'halley') {
+          const nucleus = r.world.get('halley').position;
+          const antiSolar = nucleus.clone().sub(r.world.get('sun').position).normalize();
+          const axes = modules.stage3Galaxy.reachStage3Axes('halley-coma', nucleus);
+          const alignment = antiSolar.dot(axes.right);
+          assert.ok(alignment > 1 - 1e-10);
+          report.halley.live.push({ direction, budget, alignment, nucleus: nucleus.toArray(),
+            distanceKm: r.camera.position.distanceTo(nucleus), camera: r.camera.quaternion.toArray() });
+        }
         const mid = restore(r, timer('accepted'));
         assert.equal(snap(mid).timing.recipe.revision, 2);
         assert.deepEqual(subject(mid), subject(r));
@@ -366,7 +398,7 @@ for (const id of ids) {
         } else {
           const angle = subjectMotionResolver.subjectCameraDegrees(motion, dwell, dwell);
           assert.equal(subjectMotionResolver.subjectCameraDegrees(motion, 0, dwell), 0);
-          if (galaxyBatch && dwell) {
+          if ((galaxyBatch || stage3Batch) && dwell) {
             const travel = dwell - Math.min(18, dwell / 2);
             const target = Math.min(motion.camera.maxDegrees, motion.camera.degreesPerSecond * travel);
             assert.ok(angle > 0 && Math.abs(angle - target) <= Number.EPSILON * target);

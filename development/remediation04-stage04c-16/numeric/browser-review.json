@@ -1,0 +1,3066 @@
+{
+  "halley": {
+    "historical": "baseline-halley-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-halley-outbound-r2-b360-tag-right-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 1.4782313103932274,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 6.77199273628763e-08,
+            "nucleusRadii": [
+              -4802.398280767846,
+              -2453.8464141609156,
+              -6836.385652586688
+            ]
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 1.4997999541870664,
+            "progress": 0.5,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 5.303303229677136e-08,
+            "nucleusRadii": [
+              -4802.398263203194,
+              -2453.846386182789,
+              -6836.3858306044385
+            ],
+            "closePass": {
+              "viewportMarginPx": -860.170619996833,
+              "cardMarginPx": -127.91875688734945,
+              "centerPx": [
+                111.03132540709588,
+                419.43295910855613
+              ],
+              "extentPx": [
+                2242.543904752282,
+                864.7793514769752
+              ],
+              "offscreenPoints": 3579,
+              "cardCoveredPoints": 1210,
+              "nearestDepth": 0.9935388036017795,
+              "farthestDepth": 1.8719011361058862
+            }
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 1.7669064824978984,
+            "progress": 0.6399999856948853,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 1.7419120700946416e-08,
+            "nucleusRadii": [
+              -4802.397945347099,
+              -2453.8464427896533,
+              -6836.386344753828
+            ],
+            "closePass": {
+              "viewportMarginPx": -866.0433623443178,
+              "cardMarginPx": -127.8127340138135,
+              "centerPx": [
+                155.10731821990063,
+                405.0451983895368
+              ],
+              "extentPx": [
+                2157.5998737113587,
+                720.754765685356
+              ],
+              "offscreenPoints": 2679,
+              "cardCoveredPoints": 1198,
+              "nearestDepth": 1.2600031219383028,
+              "farthestDepth": 2.0888207229306905
+            }
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 3.0221478309828114,
+            "progress": 0.9958333373069763,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 4.6193630932051495e-08,
+            "nucleusRadii": [
+              -4802.39808478469,
+              -2453.8463073484604,
+              -6836.385679458549
+            ],
+            "closePass": {
+              "viewportMarginPx": -263.97384349450044,
+              "cardMarginPx": -127.93433962474364,
+              "centerPx": [
+                261.7708963133191,
+                392.48174710949763
+              ],
+              "extentPx": [
+                1365.7620131494934,
+                421.776769594608
+              ],
+              "offscreenPoints": 496,
+              "cardCoveredPoints": 1260,
+              "nearestDepth": 1.9080490815480347,
+              "farthestDepth": 3.2671034602404316
+            }
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 3.0225398904356857,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 05:36",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 2.6524748942333154e-08,
+            "nucleusRadii": [
+              -4802.398179794493,
+              -2453.8464209446083,
+              -6836.386126711193
+            ],
+            "features": {
+              "viewportMarginPx": -263.7804718158293,
+              "cardMarginPx": -127.95023728980505,
+              "centerPx": [
+                261.7773221362028,
+                392.4817595757406
+              ],
+              "extentPx": [
+                1365.5505572002012,
+                421.72615617027566
+              ],
+              "offscreenPoints": 495,
+              "cardCoveredPoints": 1259,
+              "nearestDepth": 1.9083415345442658,
+              "farthestDepth": 3.2674699710729604
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8669281005859375,
+            "effect": 4,
+            "centerDistance": 4.18633961706063,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 05:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 1.5654896052840612e-08,
+            "nucleusRadii": [
+              -4802.39787311627,
+              -2453.8462633462077,
+              -6836.385855369542
+            ],
+            "features": {
+              "viewportMarginPx": 40.97451804711774,
+              "cardMarginPx": 23.834852051687335,
+              "centerPx": [
+                112.54625950838502,
+                405.9252592114591
+              ],
+              "extentPx": [
+                927.1906299011949,
+                324.23177875945026
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.7463014558946224,
+              "farthestDepth": 4.10643282146025,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  157.399708717941,
+                  138.52407703555485
+                ],
+                "meanRGB": [
+                  148.5409756097561,
+                  164.75219512195122,
+                  156.60951219512197
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  850.5912353578756,
+                  75.74409755615596
+                ],
+                "meanRGB": [
+                  36.84045584045584,
+                  53.31880341880342,
+                  63.044444444444444
+                ],
+                "spanPx": 855.3865847142708
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  489.6237831491638,
+                  270.9557821922945
+                ],
+                "meanRGB": [
+                  76.68267195767196,
+                  70.57685185185186,
+                  57.8734126984127
+                ],
+                "spanPx": 510.05270706819596
+              }
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8669281005859375,
+            "effect": 4,
+            "centerDistance": 4.1863396148371494,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 02:48",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 1.5018022813212824e-08,
+            "nucleusRadii": [
+              -4802.397779644238,
+              -2453.8462810671717,
+              -6836.386114604075
+            ],
+            "features": {
+              "viewportMarginPx": 40.91495530708514,
+              "cardMarginPx": 22.00296837368046,
+              "centerPx": [
+                112.54624242199249,
+                405.92525924997597
+              ],
+              "extentPx": [
+                929.0820763192344,
+                325.33100392738004
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.7284731483762523,
+              "farthestDepth": 4.097547614083034,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  157.39454344040027,
+                  138.54019531123384
+                ],
+                "meanRGB": [
+                  148.5370731707317,
+                  164.72975609756097,
+                  156.66170731707317
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  852.470512267251,
+                  76.30456351954172
+                ],
+                "meanRGB": [
+                  36.53062678062678,
+                  53.02763532763533,
+                  62.78846153846154
+                ],
+                "spanPx": 857.2356475042673
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  489.82819626360833,
+                  272.0357513203752
+                ],
+                "meanRGB": [
+                  76.26732804232805,
+                  70.18306878306878,
+                  57.481613756613754
+                ],
+                "spanPx": 510.07533629243676
+              }
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8669281005859375,
+            "effect": 4,
+            "centerDistance": 4.186339586696686,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 3.20590224677168e-08,
+            "nucleusRadii": [
+              -4802.397413240313,
+              -2453.846185181683,
+              -6836.3858664838735
+            ],
+            "features": {
+              "viewportMarginPx": 40.85149396632154,
+              "cardMarginPx": 19.976312951246314,
+              "centerPx": [
+                112.54626552963508,
+                405.92526483686555
+              ],
+              "extentPx": [
+                931.1721930824322,
+                326.5614052149633
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.7086848824861334,
+              "farthestDepth": 4.087659476607843,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  157.38305788227984,
+                  138.55798140766422
+                ],
+                "meanRGB": [
+                  148.5929268292683,
+                  164.79658536585364,
+                  156.7119512195122
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  854.5500045091032,
+                  76.93607177878835
+                ],
+                "meanRGB": [
+                  36.57549857549858,
+                  52.997720797720795,
+                  62.68133903133903
+                ],
+                "spanPx": 859.2820305527323
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  490.0389889772964,
+                  273.2447639422686
+                ],
+                "meanRGB": [
+                  76.97407407407407,
+                  70.89642857142857,
+                  58.20145502645503
+                ],
+                "spanPx": 510.0836185931594
+              }
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8647199273109436,
+            "effect": 4,
+            "centerDistance": 4.192577339832896,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "CRUISE: URANUS 00:10",
+            "cardSide": "right",
+            "cardWidth": 0,
+            "antiSolarResidual": 6.32622315572579e-08,
+            "nucleusRadii": [
+              -4802.397444156739,
+              -2453.8462172960562,
+              -6836.38638702517
+            ]
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "inbound": {
+        "label": "endpoint-halley-inbound-r2-b3600-tag-right-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 2.765964952090815,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 1.8034852156661865e-08,
+            "nucleusRadii": [
+              -4802.397868669049,
+              -2453.8463365091247,
+              -6836.386293334335
+            ],
+            "features": {
+              "viewportMarginPx": 96.81390052162578,
+              "cardMarginPx": 78.14617041728877,
+              "centerPx": [
+                293.1951516034683,
+                398.78648954222945
+              ],
+              "extentPx": [
+                704.6527902856847,
+                397.4389275826855
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.3631841537265927,
+              "farthestDepth": 4.642428494777504,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  194.83314368192657,
+                  190.91066493657297
+                ],
+                "meanRGB": [
+                  167.86463414634147,
+                  184.27024390243903,
+                  176.2490243902439
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  609.3272415332112,
+                  87.3923602410502
+                ],
+                "meanRGB": [
+                  38.95071225071225,
+                  58.080341880341884,
+                  69.31809116809117
+                ],
+                "spanPx": 619.2906067459883
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  466.5556325897203,
+                  316.75281825751233
+                ],
+                "meanRGB": [
+                  88.5734126984127,
+                  81.12936507936507,
+                  66.3068783068783
+                ],
+                "spanPx": 480.92937451863185
+              }
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 2.7659647646923022,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 2.6287388172126095e-08,
+            "nucleusRadii": [
+              -4802.392337343258,
+              -2453.84499527595,
+              -6836.386817328833
+            ],
+            "features": {
+              "viewportMarginPx": 96.19739010765909,
+              "cardMarginPx": 71.0145617198325,
+              "centerPx": [
+                293.19514959235175,
+                398.78650238236986
+              ],
+              "extentPx": [
+                711.9285398163602,
+                398.0848702904654
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.3635067383322657,
+              "farthestDepth": 4.604862422720552,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  195.09288733438558,
+                  190.94463762506683
+                ],
+                "meanRGB": [
+                  167.60560975609755,
+                  184.09853658536585,
+                  175.9460975609756
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  616.3929710534776,
+                  86.88355134415298
+                ],
+                "meanRGB": [
+                  38.92336182336182,
+                  58.068091168091165,
+                  69.32606837606838
+                ],
+                "spanPx": 626.4883195954421
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  470.9403772967561,
+                  317.5563176406914
+                ],
+                "meanRGB": [
+                  88.41812169312169,
+                  81.01150793650794,
+                  66.23716931216931
+                ],
+                "spanPx": 485.2789152907651
+              }
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 2.765964824746035,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "antiSolarResidual": 2.6727600340152713e-08,
+            "nucleusRadii": [
+              -4802.392332098049,
+              -2453.8449898295758,
+              -6836.386802606486
+            ],
+            "features": {
+              "viewportMarginPx": 96.19707655549402,
+              "cardMarginPx": 71.01095329708653,
+              "centerPx": [
+                293.1951512860295,
+                398.7864926809732
+              ],
+              "extentPx": [
+                711.9322157918048,
+                398.0851870079848
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.36350691071649,
+              "farthestDepth": 4.604843457633176,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  195.0930115629257,
+                  190.94465104863633
+                ],
+                "meanRGB": [
+                  167.60341463414633,
+                  184.09975609756097,
+                  175.9441463414634
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  616.3965450341402,
+                  86.8832843938298
+                ],
+                "meanRGB": [
+                  38.92834757834758,
+                  58.064957264957265,
+                  69.32877492877493
+                ],
+                "spanPx": 626.4919593831231
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  470.942588862271,
+                  317.5567165595071
+                ],
+                "meanRGB": [
+                  88.44563492063492,
+                  81.02724867724868,
+                  66.24761904761905
+                ],
+                "spanPx": 485.28110604749855
+              }
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 4,
+            "centerDistance": 2.770086141968751,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "CRUISE: IAPETUS 00:10",
+            "cardSide": "right",
+            "cardWidth": 0,
+            "antiSolarResidual": 7.679031648069996e-09,
+            "nucleusRadii": [
+              -4802.392072931199,
+              -2453.844949072602,
+              -6836.386854302097
+            ]
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "wide": {
+        "label": "endpoint-halley-outbound-r2-b3600-tag-right-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8669281005859375,
+            "effect": 4,
+            "centerDistance": 4.186339720001808,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "antiSolarResidual": 3.5775318189688386e-08,
+            "nucleusRadii": [
+              -4802.397885099029,
+              -2453.846416530145,
+              -6836.385696841797
+            ],
+            "features": {
+              "viewportMarginPx": 150.14253729084209,
+              "cardMarginPx": 1476.0220122218652,
+              "centerPx": [
+                1136.5462551558685,
+                405.92525675853847
+              ],
+              "extentPx": [
+                926.9972746913413,
+                324.12016691925464
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.7481195526774513,
+              "farthestDepth": 4.107337622831169,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  157.39995605858599,
+                  138.52243023286997
+                ],
+                "meanRGB": [
+                  148.54536585365852,
+                  164.7621951219512,
+                  156.60243902439024
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  850.3992614608146,
+                  75.68738255527609
+                ],
+                "meanRGB": [
+                  36.65512820512821,
+                  53.063817663817666,
+                  62.76039886039886
+                ],
+                "spanPx": 855.1977115479094
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  489.6021581595867,
+                  270.84613314318534
+                ],
+                "meanRGB": [
+                  76.53902116402116,
+                  70.4186507936508,
+                  57.7031746031746
+                ],
+                "spanPx": 510.04958183423344
+              }
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8669281005859375,
+            "effect": 4,
+            "centerDistance": 4.186339764543809,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "antiSolarResidual": 3.281127535596666e-08,
+            "nucleusRadii": [
+              -4802.392199289467,
+              -2453.8448770746118,
+              -6836.3873691949575
+            ],
+            "features": {
+              "viewportMarginPx": 147.70480671240196,
+              "cardMarginPx": 1471.9782105427914,
+              "centerPx": [
+                1136.5462259830258,
+                405.9252678667103
+              ],
+              "extentPx": [
+                931.1702804610109,
+                326.56034394702067
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.7087030629081226,
+              "farthestDepth": 4.0876687140649715,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  157.38307271282952,
+                  138.5579604911307
+                ],
+                "meanRGB": [
+                  148.54658536585364,
+                  164.74170731707318,
+                  156.65853658536585
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  854.5480982954773,
+                  76.93554740096897
+                ],
+                "meanRGB": [
+                  36.55099715099715,
+                  52.97549857549858,
+                  62.66581196581197
+                ],
+                "spanPx": 859.280153186046
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  490.03876321022494,
+                  273.2437150158331
+                ],
+                "meanRGB": [
+                  76.95912698412698,
+                  70.86560846560846,
+                  58.173809523809524
+                ],
+                "spanPx": 510.08361728133633
+              }
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8669281005859375,
+            "effect": 4,
+            "centerDistance": 4.186339586696686,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HALLEY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "antiSolarResidual": 3.399218840515821e-08,
+            "nucleusRadii": [
+              -4802.392174613144,
+              -2453.844875524891,
+              -6836.387363234493
+            ],
+            "features": {
+              "viewportMarginPx": 147.70355358194053,
+              "cardMarginPx": 1471.97612751205,
+              "centerPx": [
+                1136.5462518460863,
+                405.92526483686555
+              ],
+              "extentPx": [
+                931.1723993499572,
+                326.56159781991676
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.708683140774807,
+              "farthestDepth": 4.08765868285529,
+              "coma": {
+                "points": 4100,
+                "extentPx": [
+                  157.38305805484265,
+                  138.55798380205414
+                ],
+                "meanRGB": [
+                  148.53975609756097,
+                  164.7378048780488,
+                  156.65463414634146
+                ]
+              },
+              "ion": {
+                "points": 7020,
+                "extentPx": [
+                  854.5502082552889,
+                  76.93619140089737
+                ],
+                "meanRGB": [
+                  36.55270655270655,
+                  52.96851851851852,
+                  62.66253561253561
+                ],
+                "spanPx": 859.282229960183
+              },
+              "dust": {
+                "points": 7560,
+                "extentPx": [
+                  490.03897091009367,
+                  273.24494475622674
+                ],
+                "meanRGB": [
+                  76.96150793650794,
+                  70.86534391534391,
+                  58.1707671957672
+                ],
+                "spanPx": 510.08363037467
+              }
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 0.8647199273109436,
+            "effect": 4,
+            "centerDistance": 4.192577369030759,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "CRUISE: URANUS 00:10",
+            "cardSide": "right",
+            "cardWidth": 0,
+            "antiSolarResidual": 1.5712493595718322e-08,
+            "nucleusRadii": [
+              -4802.392205648779,
+              -2453.844907639264,
+              -6836.38713540048
+            ]
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-halley-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 848,
+          "y": 198.6640625,
+          "width": 400,
+          "height": 322.671875,
+          "top": 198.6640625,
+          "right": 1248,
+          "bottom": 521.3359375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": -263.82300783159053,
+          "cardMarginPx": -161.31723173883,
+          "centerPx": [
+            261.78731772290064,
+            392.48083633665505
+          ],
+          "extentPx": [
+            1365.5837587283931,
+            421.73272075638886
+          ],
+          "offscreenPoints": 495,
+          "cardCoveredPoints": 2182,
+          "nearestDepth": 1.9082979483218108,
+          "farthestDepth": 3.2674263495839124
+        }
+      },
+      "inbound": {
+        "label": "endpoint-halley-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 848,
+          "y": 198.6640625,
+          "width": 400,
+          "height": 322.671875,
+          "top": 198.6640625,
+          "right": 1248,
+          "bottom": 521.3359375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": -59.649481360399584,
+          "cardMarginPx": -154.52316214367283,
+          "centerPx": [
+            433.50109968525817,
+            366.93188141945836
+          ],
+          "extentPx": [
+            927.5251020433371,
+            596.1959010984197
+          ],
+          "offscreenPoints": 42,
+          "cardCoveredPoints": 4756,
+          "nearestDepth": 1.2135067618765825,
+          "farthestDepth": 3.454862344266032
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-halley-outbound-r2-b360-seek-at-clip-start-tag-right-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "eta": {
+    "historical": "baseline-eta-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-eta-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.7369370060641462,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.320861967736612,
+            "progress": 0.5,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": 3.1331480946865353,
+              "cardMarginPx": -35.986381983916544,
+              "centerPx": [
+                620.016986159765,
+                393.1660305256729
+              ],
+              "extentPx": [
+                474.5810266829785,
+                658.8981531909659
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 68,
+              "nearestDepth": 1.6050876943880343,
+              "farthestDepth": 2.9844911164317605
+            }
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.417071501838524,
+            "progress": 0.6399999856948853,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": 21.774430133894462,
+              "cardMarginPx": -23.674259790760004,
+              "centerPx": [
+                620.8620706943647,
+                391.6580579758166
+              ],
+              "extentPx": [
+                448.8349982901478,
+                625.2179239950838
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 42,
+              "nearestDepth": 1.67052287579657,
+              "farthestDepth": 3.104788601765995
+            }
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9089662648791297,
+            "progress": 0.9958333373069763,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": 86.89232335857294,
+              "cardMarginPx": 22.70776924075085,
+              "centerPx": [
+                624.711879793446,
+                385.4663178338905
+              ],
+              "extentPx": [
+                347.1536247588083,
+                504.00698006903457
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.071200708415722,
+              "farthestDepth": 3.6568976963693096
+            }
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9091063432924558,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 05:36",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 86.90796166241694,
+              "cardMarginPx": 22.71820916250323,
+              "centerPx": [
+                624.7128449515561,
+                385.46489509329837
+              ],
+              "extentPx": [
+                347.13245494302504,
+                503.97886029609504
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0713236894466136,
+              "farthestDepth": 3.6570466228428815,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  218.44424832165805,
+                  205.24522351113723
+                ],
+                "meanRGB": [
+                  97.375,
+                  70.43578947368421,
+                  51.10921052631579
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  267.99477453649934,
+                  300.8291757754171
+                ],
+                "meanRGB": [
+                  104.475,
+                  78.92157894736842,
+                  61.22184210526316
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  19.638918754190854,
+                  21.60328741411621
+                ],
+                "meanRGB": [
+                  241.29736842105262,
+                  239.11052631578949,
+                  237.09736842105264
+                ]
+              },
+              "separationPx": 235.49410613940415
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.909106414048403,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 05:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 86.90063111855689,
+              "cardMarginPx": 22.73986040738623,
+              "centerPx": [
+                624.7128423142299,
+                385.4648802469882
+              ],
+              "extentPx": [
+                347.064992116452,
+                503.9759691626262
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.071152614528172,
+              "farthestDepth": 3.6570978825422746,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  218.41523047473288,
+                  205.23951739811025
+                ],
+                "meanRGB": [
+                  97.55381578947369,
+                  70.64592105263158,
+                  51.272894736842105
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  267.9781528462029,
+                  300.84101798780694
+                ],
+                "meanRGB": [
+                  104.565,
+                  78.94223684210526,
+                  61.22381578947368
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  19.65045588268208,
+                  21.604573118341648
+                ],
+                "meanRGB": [
+                  241.2921052631579,
+                  239.11052631578949,
+                  237.11052631578949
+                ]
+              },
+              "separationPx": 235.467312067258
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.909106352921885,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 02:48",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 86.8358519082464,
+              "cardMarginPx": 22.938873758782165,
+              "centerPx": [
+                624.7128442946403,
+                385.4648944205768
+              ],
+              "extentPx": [
+                346.44900986125253,
+                503.9496887338175
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.06964696990383,
+              "farthestDepth": 3.6575327354147986,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  218.1498250102619,
+                  205.18850055292808
+                ],
+                "meanRGB": [
+                  98.21368421052631,
+                  71.31631578947369,
+                  51.973026315789475
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  267.8185502047595,
+                  300.94613287213735
+                ],
+                "meanRGB": [
+                  104.33236842105264,
+                  78.60986842105264,
+                  60.77486842105263
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  19.75290612917638,
+                  21.616045865939725
+                ],
+                "meanRGB": [
+                  241.3921052631579,
+                  239.24473684210525,
+                  237.21842105263158
+                ]
+              },
+              "separationPx": 235.2289994682429
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9091063893433597,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 86.76506022751049,
+              "cardMarginPx": 23.171812288076865,
+              "centerPx": [
+                624.7128283486835,
+                385.46488393584946
+              ],
+              "extentPx": [
+                345.73632914686885,
+                503.9194322388238
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.068023807415563,
+              "farthestDepth": 3.6579695956711453,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  217.84176035186124,
+                  205.1316289174161
+                ],
+                "meanRGB": [
+                  98.22578947368422,
+                  71.25118421052632,
+                  51.89223684210526
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  267.61753386965347,
+                  301.06144559626654
+                ],
+                "meanRGB": [
+                  104.07157894736842,
+                  78.1828947368421,
+                  60.16263157894737
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  19.865394764913503,
+                  21.628753252208014
+                ],
+                "meanRGB": [
+                  241.35,
+                  239.2921052631579,
+                  237.28157894736842
+                ]
+              },
+              "separationPx": 234.96649671806463
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9134410067680907,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "CRUISE: CARINA NEBULA (NGC 3372) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "inbound": {
+        "label": "endpoint-eta-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9091063535298995,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 96.35735936999389,
+              "cardMarginPx": 17.452197183628755,
+              "centerPx": [
+                624.9044252898858,
+                387.03542621295253
+              ],
+              "extentPx": [
+                384.6271538286105,
+                503.48789663694777
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.2328569047804554,
+              "farthestDepth": 3.539681257593501,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  228.61264108097674,
+                  209.17229858309702
+                ],
+                "meanRGB": [
+                  90.53236842105264,
+                  63.217236842105265,
+                  43.71881578947369
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  274.39888523523757,
+                  291.5336091399736
+                ],
+                "meanRGB": [
+                  89.82157894736842,
+                  63.372368421052634,
+                  44.48855263157895
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  23.857439380834762,
+                  21.442278875491297
+                ],
+                "meanRGB": [
+                  240.58947368421053,
+                  238.28947368421052,
+                  236.2921052631579
+                ]
+              },
+              "separationPx": 256.1325034830869
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9091063125214194,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 96.08801586633568,
+              "cardMarginPx": 17.42102345269376,
+              "centerPx": [
+                624.9044284333652,
+                387.0354216665794
+              ],
+              "extentPx": [
+                384.5339528681512,
+                503.56041930034405
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.2273575245679282,
+              "farthestDepth": 3.5447792232973847,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  227.7471760234247,
+                  209.0328181518912
+                ],
+                "meanRGB": [
+                  90.66355263157895,
+                  63.32302631578948,
+                  43.773552631578944
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  274.86238239468344,
+                  291.855750966562
+                ],
+                "meanRGB": [
+                  90.21592105263159,
+                  63.53644736842105,
+                  44.54815789473684
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  23.72924572648742,
+                  21.45494557473205
+                ],
+                "meanRGB": [
+                  240.44210526315788,
+                  238.20526315789473,
+                  236.19736842105263
+                ]
+              },
+              "separationPx": 255.59767413921344
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.909106361444207,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 96.08791955655545,
+              "cardMarginPx": 17.42102330967117,
+              "centerPx": [
+                624.9044301610248,
+                387.0354407305445
+              ],
+              "extentPx": [
+                384.5338752158553,
+                503.56042204239645
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.227354889624866,
+              "farthestDepth": 3.5447818447091364,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  227.74672759598172,
+                  209.03273409724
+                ],
+                "meanRGB": [
+                  90.66171052631579,
+                  63.31644736842105,
+                  43.768157894736845
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  274.8625927497094,
+                  291.8558924137469
+                ],
+                "meanRGB": [
+                  90.21105263157895,
+                  63.53565789473684,
+                  44.54815789473684
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  23.72917972486482,
+                  21.45495040174643
+                ],
+                "meanRGB": [
+                  240.42105263157896,
+                  238.19473684210527,
+                  236.18157894736842
+                ]
+              },
+              "separationPx": 255.59738997282153
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.91344091666933,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "CRUISE: FLEMING 1 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "wide": {
+        "label": "endpoint-eta-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.909106348241509,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 86.90731534471118,
+              "cardMarginPx": 1302.7201016684564,
+              "centerPx": [
+                1904.712810969022,
+                385.4648939147989
+              ],
+              "extentPx": [
+                347.12644656907037,
+                503.97858308526236
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0713084364437337,
+              "farthestDepth": 3.6570513623925516,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  218.4416640362724,
+                  205.24470302208266
+                ],
+                "meanRGB": [
+                  97.35197368421052,
+                  70.42157894736842,
+                  51.08355263157895
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  267.99330532951035,
+                  300.8302249725889
+                ],
+                "meanRGB": [
+                  104.49368421052631,
+                  78.92052631578947,
+                  61.225394736842105
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  19.639951287004806,
+                  21.603401271947916
+                ],
+                "meanRGB": [
+                  241.27631578947367,
+                  239.07894736842104,
+                  237.07368421052632
+                ]
+              },
+              "separationPx": 235.49170318990582
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.909106435445396,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 86.7651547019183,
+              "cardMarginPx": 1303.1715986156921,
+              "centerPx": [
+                1904.7128505916992,
+                385.46489456618855
+              ],
+              "extentPx": [
+                345.7370519497201,
+                503.91944088867933
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.068025485699704,
+              "farthestDepth": 3.657969301584046,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  217.84207223339195,
+                  205.13167767561328
+                ],
+                "meanRGB": [
+                  98.22197368421052,
+                  71.24013157894737,
+                  51.87855263157895
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  267.6177439823348,
+                  301.0613174912321
+                ],
+                "meanRGB": [
+                  104.06171052631579,
+                  78.17421052631579,
+                  60.15171052631579
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  19.865282583810085,
+                  21.62873970841656
+                ],
+                "meanRGB": [
+                  241.3342105263158,
+                  239.26315789473685,
+                  237.23157894736843
+                ]
+              },
+              "separationPx": 234.96674776138093
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9091063893433597,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "OBSERVING: ETA CARINAE \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 86.76506611605961,
+              "cardMarginPx": 1303.1718103099872,
+              "centerPx": [
+                1904.7128281462658,
+                385.46488364389813
+              ],
+              "extentPx": [
+                345.7363325640215,
+                503.9194253088102
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0680238480517934,
+              "farthestDepth": 3.6579696245779845,
+              "lower": {
+                "points": 7600,
+                "extentPx": [
+                  217.84176401486752,
+                  205.13162817289913
+                ],
+                "meanRGB": [
+                  98.22197368421052,
+                  71.2453947368421,
+                  51.88263157894737
+                ]
+              },
+              "upper": {
+                "points": 7600,
+                "extentPx": [
+                  267.61753596365384,
+                  301.0614393953756
+                ],
+                "meanRGB": [
+                  104.06947368421052,
+                  78.17894736842105,
+                  60.15921052631579
+                ]
+              },
+              "source": {
+                "points": 380,
+                "extentPx": [
+                  19.86539502471487,
+                  21.628753024554328
+                ],
+                "meanRGB": [
+                  241.3342105263158,
+                  239.26842105263157,
+                  237.23157894736843
+                ]
+              },
+              "separationPx": 234.96649414594063
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 18680,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9134410067680907,
+            "progress": 1,
+            "galaxyHide": 0,
+            "landmarkHide": 3,
+            "hud": "CRUISE: CARINA NEBULA (NGC 3372) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-eta-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 32,
+          "y": 221.453125,
+          "width": 400,
+          "height": 277.09375,
+          "top": 221.453125,
+          "right": 432,
+          "bottom": 498.546875,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 86.90796166241694,
+          "cardMarginPx": 22.71820916250323,
+          "centerPx": [
+            624.7128449515561,
+            385.46489509329837
+          ],
+          "extentPx": [
+            347.13245494302504,
+            503.97886029609504
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 2.0713236894466136,
+          "farthestDepth": 3.6570466228428815
+        }
+      },
+      "inbound": {
+        "label": "endpoint-eta-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 221.453125,
+          "width": 400,
+          "height": 277.09375,
+          "top": 221.453125,
+          "right": 432,
+          "bottom": 498.546875,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 96.08801586633568,
+          "cardMarginPx": 17.42102345269376,
+          "centerPx": [
+            624.9044284333652,
+            387.0354216665794
+          ],
+          "extentPx": [
+            384.5339528681512,
+            503.56041930034405
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 2.2273575245679282,
+          "farthestDepth": 3.5447792232973847
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-eta-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "ngc602": {
+    "historical": "baseline-ngc602-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc602-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.5155024836070874,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 1.926084049827503,
+            "progress": 0.5,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "closePass": {
+              "viewportMarginPx": -651.3106364757289,
+              "cardMarginPx": -127.35217776118819,
+              "centerPx": [
+                599.9296745944671,
+                387.62335252229207
+              ],
+              "extentPx": [
+                1520.7314165536895,
+                1718.7788405764
+              ],
+              "offscreenPoints": 3218,
+              "cardCoveredPoints": 1748,
+              "nearestDepth": 0.81316123378274,
+              "farthestDepth": 2.567155882751839
+            }
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.0435362124920506,
+            "progress": 0.6399999856948853,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "closePass": {
+              "viewportMarginPx": -513.1840019148894,
+              "cardMarginPx": -127.91608026198605,
+              "centerPx": [
+                603.6095809196108,
+                387.20485367966785
+              ],
+              "extentPx": [
+                1398.1791101706667,
+                1547.5545741745777
+              ],
+              "offscreenPoints": 2560,
+              "cardCoveredPoints": 1687,
+              "nearestDepth": 1.0160162873556708,
+              "farthestDepth": 2.6610519025177277
+            }
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.694416204295774,
+            "progress": 0.9958333373069763,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "closePass": {
+              "viewportMarginPx": -175.56752720042618,
+              "cardMarginPx": -92.99900936121134,
+              "centerPx": [
+                617.9733561836227,
+                382.10485997307194
+              ],
+              "extentPx": [
+                938.8316320943989,
+                982.4199054541898
+              ],
+              "offscreenPoints": 674,
+              "cardCoveredPoints": 194,
+              "nearestDepth": 1.3903506964123147,
+              "farthestDepth": 3.591213805025122
+            }
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.6946586970410693,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 05:36",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": -175.4948347945683,
+              "cardMarginPx": -93.01284301189946,
+              "centerPx": [
+                617.9832311477671,
+                382.09994623774736
+              ],
+              "extentPx": [
+                938.7111372702748,
+                982.279381328131
+              ],
+              "offscreenPoints": 672,
+              "cardCoveredPoints": 194,
+              "nearestDepth": 1.3905342087491979,
+              "farthestDepth": 3.591528637335127
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.9801039695739746,
+            "effect": 0,
+            "centerDistance": 3.7514367636880657,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 05:11",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 29.024032596546718,
+              "cardMarginPx": 105.99445982095199,
+              "centerPx": [
+                713.0555621064739,
+                332.5075479944642
+              ],
+              "extentPx": [
+                669.6173112733841,
+                644.5371323245944
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.4299864655826573,
+              "farthestDepth": 4.632410650545477,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  669.6173112733841,
+                  644.5371323245944
+                ],
+                "meanRGB": [
+                  57.6275,
+                  40.00179487179487,
+                  31.789423076923075
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  285.37630979488574,
+                  264.9024245742309
+                ],
+                "meanRGB": [
+                  41.71666666666667,
+                  53.1,
+                  63.225
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  367.94597635808975,
+                  265.4288824750241
+                ],
+                "meanRGB": [
+                  18.612424242424243,
+                  34.7730303030303,
+                  46.52212121212121
+                ]
+              }
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.9801039695739746,
+            "effect": 0,
+            "centerDistance": 3.7514368003671823,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 02:48",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 28.768990542890887,
+              "cardMarginPx": 106.83161482073803,
+              "centerPx": [
+                713.0555568462096,
+                332.50754030951396
+              ],
+              "extentPx": [
+                668.1889270373335,
+                644.5786269169166
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.4255997086655885,
+              "farthestDepth": 4.640755848547637,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  668.1889270373335,
+                  644.5786269169166
+                ],
+                "meanRGB": [
+                  57.701410256410256,
+                  40.04294871794872,
+                  31.80647435897436
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  284.9530852932684,
+                  265.10481304529804
+                ],
+                "meanRGB": [
+                  42.13333333333333,
+                  53.5375,
+                  63.61666666666667
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  367.4677462683104,
+                  265.37940111047135
+                ],
+                "meanRGB": [
+                  18.88030303030303,
+                  35.016969696969696,
+                  46.74909090909091
+                ]
+              }
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.9801039695739746,
+            "effect": 0,
+            "centerDistance": 3.75143676166428,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 28.48922090667238,
+              "cardMarginPx": 107.7714669334207,
+              "centerPx": [
+                713.0555569957396,
+                332.5075441537888
+              ],
+              "extentPx": [
+                666.5662345881415,
+                644.6175851500856
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.4207781344294865,
+              "farthestDepth": 4.64999340498743,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  666.5662345881415,
+                  644.6175851500856
+                ],
+                "meanRGB": [
+                  57.870576923076925,
+                  40.203141025641024,
+                  31.983205128205128
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  284.469300373583,
+                  265.33009161439554
+                ],
+                "meanRGB": [
+                  43.1375,
+                  54.425,
+                  64.35
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  367.05904875371004,
+                  265.32437695582087
+                ],
+                "meanRGB": [
+                  18.82151515151515,
+                  34.93151515151515,
+                  46.60454545454545
+                ]
+              }
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.979236900806427,
+            "effect": 0,
+            "centerDistance": 3.7570263814795912,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "CRUISE: LARGE MAGELLANIC CLOUD 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 4
+      },
+      "inbound": {
+        "label": "endpoint-ngc602-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19140,
+            "opacity": 0.9747710227966309,
+            "effect": 0,
+            "centerDistance": 3.784235617018034,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 47.734794458584965,
+              "cardMarginPx": 91.74943783448737,
+              "centerPx": [
+                731.4738319014823,
+                317.2868221007034
+              ],
+              "extentPx": [
+                691.990870827895,
+                614.7607760512669
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.6577321602247497,
+              "farthestDepth": 4.726643766549107,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  691.990870827895,
+                  614.7607760512669
+                ],
+                "meanRGB": [
+                  63.688397435897436,
+                  46.54038461538462,
+                  38.647564102564104
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  276.1031767260604,
+                  265.00819209868484
+                ],
+                "meanRGB": [
+                  44.829166666666666,
+                  54.53333333333333,
+                  63.87916666666667
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  362.5314647881821,
+                  270.0507328617805
+                ],
+                "meanRGB": [
+                  28.26,
+                  42.845757575757574,
+                  53.99545454545454
+                ]
+              }
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19140,
+            "opacity": 0.9747710227966309,
+            "effect": 0,
+            "centerDistance": 3.7842358204167645,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 46.76476666404238,
+              "cardMarginPx": 91.44458942244137,
+              "centerPx": [
+                731.4738567705244,
+                317.2868635069678
+              ],
+              "extentPx": [
+                692.7514506476946,
+                615.7606373010242
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.6620809573063062,
+              "farthestDepth": 4.7154486675843295,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  692.7514506476946,
+                  615.7606373010242
+                ],
+                "meanRGB": [
+                  63.33064102564103,
+                  46.17897435897436,
+                  38.25
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  277.0492518010203,
+                  264.84537261131175
+                ],
+                "meanRGB": [
+                  49.45,
+                  60.375,
+                  70.48333333333333
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  363.6087954833647,
+                  269.78398488545474
+                ],
+                "meanRGB": [
+                  27.345454545454544,
+                  42.38515151515151,
+                  53.67757575757576
+                ]
+              }
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19140,
+            "opacity": 0.9747710227966309,
+            "effect": 0,
+            "centerDistance": 3.7842356141968065,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 46.76420799813516,
+              "cardMarginPx": 91.4444060770154,
+              "centerPx": [
+                731.4738294785716,
+                317.28682380870634
+              ],
+              "extentPx": [
+                692.751837522017,
+                615.7611910711138
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.662082987226347,
+              "farthestDepth": 4.715442801321216,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  692.751837522017,
+                  615.7611910711138
+                ],
+                "meanRGB": [
+                  63.33384615384615,
+                  46.18153846153846,
+                  38.25339743589743
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  277.0497308044587,
+                  264.8453083943559
+                ],
+                "meanRGB": [
+                  49.4375,
+                  60.37916666666667,
+                  70.45833333333333
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  363.609340090272,
+                  269.7838664159186
+                ],
+                "meanRGB": [
+                  27.34090909090909,
+                  42.38424242424242,
+                  53.67151515151515
+                ]
+              }
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 19140,
+            "opacity": 0.9737952351570129,
+            "effect": 0,
+            "centerDistance": 3.7898742598857025,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "CRUISE: SMC X-1 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 4
+      },
+      "wide": {
+        "label": "endpoint-ngc602-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.9801039695739746,
+            "effect": 0,
+            "centerDistance": 3.7514368160804175,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 29.050201945595752,
+              "cardMarginPx": 1301.9095813855809,
+              "centerPx": [
+                1993.055553143157,
+                332.50754821695733
+              ],
+              "extentPx": [
+                669.7612080718789,
+                644.5325552636292
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.4304361555409804,
+              "farthestDepth": 4.631558458721605,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  669.7612080718789,
+                  644.5325552636292
+                ],
+                "meanRGB": [
+                  57.61474358974359,
+                  39.99346153846154,
+                  31.793333333333333
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  285.4188060208173,
+                  264.881815047428
+                ],
+                "meanRGB": [
+                  41.833333333333336,
+                  53.12916666666667,
+                  63.19166666666667
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  367.9938684934416,
+                  265.4339222184181
+                ],
+                "meanRGB": [
+                  18.706060606060607,
+                  34.875454545454545,
+                  46.61272727272727
+                ]
+              }
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.9801039695739746,
+            "effect": 0,
+            "centerDistance": 3.751436772255362,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 28.48947639823193,
+              "cardMarginPx": 1303.7705154134612,
+              "centerPx": [
+                1993.0555594732612,
+                332.5075395111435
+              ],
+              "extentPx": [
+                666.5678976207598,
+                644.6175846744899
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.4207828454437825,
+              "farthestDepth": 4.649984067109797,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  666.5678976207598,
+                  644.6175846744899
+                ],
+                "meanRGB": [
+                  57.87871794871795,
+                  40.20871794871795,
+                  31.987371794871795
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  284.46979839527216,
+                  265.3298773655555
+                ],
+                "meanRGB": [
+                  43.1375,
+                  54.420833333333334,
+                  64.35416666666667
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  367.05933125304773,
+                  265.3244455523341
+                ],
+                "meanRGB": [
+                  18.811818181818182,
+                  34.916969696969694,
+                  46.589393939393936
+                ]
+              }
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.9801039695739746,
+            "effect": 0,
+            "centerDistance": 3.751436750011194,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "OBSERVING: NGC 602 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 28.48921891082917,
+              "cardMarginPx": 1303.7714601613775,
+              "centerPx": [
+                1993.055556726026,
+                332.5075441181837
+              ],
+              "extentPx": [
+                666.5662483060405,
+                644.6175886397324
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.4207781133086037,
+              "farthestDepth": 4.64999340880663,
+              "gas": {
+                "points": 15600,
+                "extentPx": [
+                  666.5662483060405,
+                  644.6175886397324
+                ],
+                "meanRGB": [
+                  57.87102564102564,
+                  40.20320512820513,
+                  31.983205128205128
+                ]
+              },
+              "stars": {
+                "points": 240,
+                "extentPx": [
+                  284.46930700391476,
+                  265.3300928935674
+                ],
+                "meanRGB": [
+                  43.141666666666666,
+                  54.420833333333334,
+                  64.35
+                ]
+              },
+              "blueField": {
+                "points": 3300,
+                "extentPx": [
+                  367.0590580952171,
+                  265.32437792806473
+                ],
+                "meanRGB": [
+                  18.82090909090909,
+                  34.93121212121212,
+                  46.60393939393939
+                ]
+              }
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 19140,
+            "opacity": 0.979236900806427,
+            "effect": 0,
+            "centerDistance": 3.7570263814795912,
+            "progress": 1,
+            "galaxyHide": 4,
+            "landmarkHide": 20,
+            "hud": "CRUISE: LARGE MAGELLANIC CLOUD 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 4
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-ngc602-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 32,
+          "y": 215.7578125,
+          "width": 295.625,
+          "height": 288.484375,
+          "top": 215.7578125,
+          "right": 327.625,
+          "bottom": 504.2421875,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": -175.511789808765,
+          "cardMarginPx": -111.14634360312601,
+          "centerPx": [
+            617.9763842724789,
+            382.1035168125898
+          ],
+          "extentPx": [
+            938.7309754291539,
+            982.3063103125542
+          ],
+          "offscreenPoints": 673,
+          "cardCoveredPoints": 600,
+          "nearestDepth": 1.3904802762969681,
+          "farthestDepth": 3.5914747048828977
+        }
+      },
+      "inbound": {
+        "label": "endpoint-ngc602-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 215.7578125,
+          "width": 296.03125,
+          "height": 288.484375,
+          "top": 215.7578125,
+          "right": 328.03125,
+          "bottom": 504.2421875,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": -207.11032575269678,
+          "cardMarginPx": -126.45602200511343,
+          "centerPx": [
+            618.3770327525114,
+            383.6283569951847
+          ],
+          "extentPx": [
+            1052.3733210276296,
+            934.3468353396808
+          ],
+          "offscreenPoints": 733,
+          "cardCoveredPoints": 1587,
+          "nearestDepth": 1.6020808713726542,
+          "farthestDepth": 3.655448581650678
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-ngc602-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  }
+}

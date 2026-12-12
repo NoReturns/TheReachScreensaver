@@ -1,0 +1,16 @@
+{
+  "checkedUtc": "2026-12-12T14:46:33+00:00",
+  "baseline": "artifacts/v17-remediation04-stage04c-15/final-full.json",
+  "baselineFiles": 11987,
+  "currentFiles": 11987,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {
+    "production-profile-or-logs": 39
+  },
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": "2026-12-12T14:37:58+00:00",
+  "developmentMarkerHits": []
+}

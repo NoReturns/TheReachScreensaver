@@ -1,0 +1,16 @@
+{
+  "checkedUtc": "2026-12-12T14:58:18+00:00",
+  "baseline": "artifacts/v17-remediation04-stage04c-16/before-full.json",
+  "baselineFiles": 11987,
+  "currentFiles": 11958,
+  "unreadable": 31,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {
+    "production-profile-or-logs": 62
+  },
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": "2026-12-12T14:54:18+00:00",
+  "developmentMarkerHits": []
+}

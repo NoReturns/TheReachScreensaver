@@ -1,0 +1,47 @@
+{
+  "Universe": {
+    "baseCommit": "0494462033bfbeea202d8de7905c62452732e2dd",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/ReachVoyageDirector.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C16.ts"
+    ],
+    "changedFileCount": 5
+  },
+  "Screensaver": {
+    "baseCommit": "29d76035a192ed45d237bf244efe6c09c24bb90b",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-16/capture.py",
+      "DeveloperTools/remediation04-stage04c-16/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-16.md",
+      "development/remediation04-stage04c-16/README.md",
+      "development/remediation04-stage04c-16/numeric/baseline.json",
+      "development/remediation04-stage04c-16/numeric/browser-review.json",
+      "development/remediation04-stage04c-16/numeric/inventory.json",
+      "development/remediation04-stage04c-16/numeric/protected-state.json",
+      "development/remediation04-stage04c-16/numeric/provenance.json",
+      "development/remediation04-stage04c-16/numeric/roster.json",
+      "development/remediation04-stage04c-16/numeric/validation.json",
+      "development/remediation04-stage04c-16/visual-review/eta-board.jpg",
+      "development/remediation04-stage04c-16/visual-review/eta-motion.webp",
+      "development/remediation04-stage04c-16/visual-review/halley-board.jpg",
+      "development/remediation04-stage04c-16/visual-review/halley-motion.webp",
+      "development/remediation04-stage04c-16/visual-review/ngc602-board.jpg",
+      "development/remediation04-stage04c-16/visual-review/ngc602-motion.webp"
+    ],
+    "changedFileCount": 22
+  }
+}
