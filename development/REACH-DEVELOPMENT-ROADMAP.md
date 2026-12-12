@@ -746,10 +746,24 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        Check E0102 band separation, pacing, shell return and late card clarity,
        NGC 4631 halo prominence, colors and disc clearance, revised cards,
        physical seams and smooth motion. Native artistic acceptance pending.
-       Recommend UGC 3697, NGC 5291 and NGC 6240 next. Stage 04C-10 has not begun.
+       Recommend UGC 3697, NGC 5291 and NGC 6240 next.
        [Stage 04C-9 report](REACH-V17-REMEDIATION-04-STAGE-04C-9.md) /
        [roster](remediation04-stage04c-9/numeric/roster.json) /
        [review package](remediation04-stage04c-9/README.md).
+     - **Stage 04C-10 - V14 galaxy morphology** (Aster technically accepted).
+       Isolated candidate-04c-10 preserves the UGC 3697 warp, NGC 5291
+       debris and companion, and NGC 6240 nuclei and merger context.
+       Of 110 recipes, 60 are implemented, 60 technically accepted, zero
+       awaiting technical review and 50 remaining. Zero production approvals.
+       Retain every earlier Stage 06 check including priority native Fermi
+       contrast. Check warped disc and faint outer hydrogen, diffuse debris,
+       detached condensations, host versus companion, dual nuclei, shocked
+       gas, merger clearance, right cards and physical panorama seams.
+       Owner-native artistic acceptance pending.
+       Recommend V14 extended gas structures next. Stage 04C-11 has not begun.
+       [Stage 04C-10 report](REACH-V17-REMEDIATION-04-STAGE-04C-10.md) /
+       [roster](remediation04-stage04c-10/numeric/roster.json) /
+       [review package](remediation04-stage04c-10/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

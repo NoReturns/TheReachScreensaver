@@ -1,0 +1,45 @@
+{
+  "universeSource": {
+    "src/main.ts": "a5b3225856b43d89bfd670caca7ddde236fc4bdf9c3118dfe8d9799b15f7fbe1",
+    "src/reach/ReachRecipeRevisions.ts": "7593169d20654b64dbccf0a8c1eceb1fc1f9741263cb0fbe3e6696e2cbccc792",
+    "src/reach/recipes/V17SubjectMotion.ts": "0d00005ed4abcea6d5fbd935bc93901f87214140ed8ce4151610ad3b1de487bb",
+    "src/reach/recipes/CameraObservation04C10.ts": "57bbf143891a4a3237a255bd567f5565fdfc36101336993dd118ce0aae5e5b61"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "a73f4118f9d7f9c7bbcb1ee6ef3a7371ef84adfe5c9fab72c88ceabeb47322ac",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "daf8d0884333e7c30da00373c296a61c639f3423411d06149291bcda9689bfde",
+    "DeveloperTools/test-reach-recipes.mjs": "01146fe0dc57e5445b213a0bc4dedcee428dbf0ba7428a8173ca8a04c2c0cc89",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "70263bb5642a4233b38de27c442c98166d685d0c11f915ad48a9243bf275d27f",
+    "DeveloperTools/remediation04-stage04c-10/capture.py": "f3b3e41da43219ed5cbecb6f7a39d0e30ce267cefcf5747349df132e18f8af44",
+    "DeveloperTools/remediation04-stage04c-10/package-review.py": "8ec6a10ae5d3f10fe97144f7abb3afc23077d40a6246dcfec9d4edd253ea1871"
+  },
+  "reusedLandmarkProbeSha256": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "9c8158089925e8527602c074d963f82679f6601eee643756bb6a45e3e62fa0fb"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "e1eadfce2f7ed99ecb4c0946820b324f6e313ec91a93f5c595e046a1d2abb4ab"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "7feeed3e03da9c6a150c0c461c2544bc011b198ae100665b5fc7db8b6cde626b"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "e1eadfce2f7ed99ecb4c0946820b324f6e313ec91a93f5c595e046a1d2abb4ab"
+    }
+  },
+  "archiveSha256": "cf7c6f15e761e1dcebe1bbf9c9cc40f4ebe62ba87eb9bbe5971e9a94442e7b23",
+  "media": {
+    "ngc5291-board.jpg": "d90b64579673032aecdba73e34dbbfedbb759c3f1b7e05cd6a55f5af24fe3c85",
+    "ngc5291-motion.webp": "1dafce39c376aeb187d40b0cbc19ba461876603ba7afc65093da092d7c9d107b",
+    "ngc6240-board.jpg": "4ce60d45c58336a0fab9dacb3da0321a46ad7e61487559a9500c6d864fce8f59",
+    "ngc6240-motion.webp": "bac07dd51f69f369a1bf4be3bed43e1ee566ec832d126f7fad15db48ac9acdc8",
+    "ugc3697-board.jpg": "b0af2cc3e5c66b99d9f698483e99ae1443e4e334c37bd4c9c95d9c9b0b720295",
+    "ugc3697-motion.webp": "039d7710fd8f0cca830e4740927c00d5ca0f5a3b87712e04ad9cdc06d23f3168"
+  }
+}
