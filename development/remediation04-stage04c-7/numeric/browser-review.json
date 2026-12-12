@@ -1,0 +1,252 @@
+{
+  "bootes": {
+    "historical": "baseline-bootes-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-bootes-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 0.5,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 0.997826099395752,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 DEPARTS IN 05:14",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 DEPARTS IN 02:37",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: SLOAN GREAT WALL 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-bootes-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 13902,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: JO206 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-bootes-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  },
+  "sloan": {
+    "historical": "baseline-sloan-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-sloan-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 0.5400000214576721,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 SEQUENCE ENDS IN 00:22",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 0.997826099395752,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 DEPARTS IN 05:14",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 DEPARTS IN 02:37",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: 3C 321 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-sloan-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 8691,
+            "opacity": 1,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: BO\u00d6TES VOID 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-sloan-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180
+    }
+  }
+}

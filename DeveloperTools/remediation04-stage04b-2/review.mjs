@@ -43,7 +43,7 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
@@ -51,7 +51,8 @@ const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const v13LandmarkBatch = batch === '04c-6';
-const landmarkBatch = batch === '04c-5' || v13LandmarkBatch;
+const surveyBatch = batch === '04c-7';
+const landmarkBatch = batch === '04c-5' || v13LandmarkBatch || surveyBatch;
 const cameraLed = batch.startsWith('04c-');
 const artifacts = resolve(root, 'artifacts/v17-remediation04-stage' + batch);
 const mode = args[0];
@@ -137,12 +138,16 @@ const v13LandmarkSubjects = {
   m49: { id: 'l-v13-m49', beat: .52 },
   mrk71: { id: 'l-v13-mrk71', beat: .54 },
 };
+const surveySubjects = {
+  bootes: { id: 'l-v14-bootes', beat: .50 },
+  sloan: { id: 'l-v14-sloan', beat: .54 },
+};
 const catalogueProbe = args.includes('--catalogue-probe');
 const projectionProbe = args.includes('--projection-probe');
 if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
   throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
-  : v13LandmarkBatch ? v13LandmarkSubjects : landmarkBatch ? landmarkSubjects
+  : surveyBatch ? surveySubjects : v13LandmarkBatch ? v13LandmarkSubjects : landmarkBatch ? landmarkSubjects
   : fourthCameraBatch ? fourthCameraSubjects
   : thirdCameraBatch ? thirdCameraSubjects : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
@@ -264,7 +269,7 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[surveyBatch ? 'STAGE04C7_DIST' : v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
   ?? resolve(artifacts, landmarkBatch ? 'app-final/dist'
     : specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
@@ -519,7 +524,7 @@ try {
         if (seekFrames) await seekTo(visitSeconds);
         else await delay(Math.max(0, t0 + k * 1000 / fps - Date.now()));
         // A deterministic seek does not advance the HUD's wall-clock throttle.
-        const waitForHud = v13LandmarkBatch && seekFrames;
+        const waitForHud = (v13LandmarkBatch || surveyBatch) && seekFrames;
         await shot(at + '-' + String(k).padStart(3, '0'),
           seekFrames ? { visitSeconds } : { realSeconds: (Date.now() - t0) / 1000 },
           waitForHud ? 1100 : 0, waitForHud || !seekFrames);

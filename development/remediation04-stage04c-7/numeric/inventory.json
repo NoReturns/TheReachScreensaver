@@ -1,0 +1,42 @@
+{
+  "Universe": {
+    "baseCommit": "bcfd8bfc72b9631cfbc0948fc819a9938ece66b4",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C7.ts"
+    ],
+    "changedFileCount": 3
+  },
+  "Screensaver": {
+    "baseCommit": "41a397f6d89c3a5b1a6a731fa9902b1102d9975f",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-7/capture.py",
+      "DeveloperTools/remediation04-stage04c-7/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-7.md",
+      "development/remediation04-stage04c-7/README.md",
+      "development/remediation04-stage04c-7/numeric/browser-review.json",
+      "development/remediation04-stage04c-7/numeric/inventory.json",
+      "development/remediation04-stage04c-7/numeric/protected-state.json",
+      "development/remediation04-stage04c-7/numeric/provenance.json",
+      "development/remediation04-stage04c-7/numeric/roster.json",
+      "development/remediation04-stage04c-7/numeric/validation.json",
+      "development/remediation04-stage04c-7/visual-review/bootes-board.jpg",
+      "development/remediation04-stage04c-7/visual-review/bootes-motion.webp",
+      "development/remediation04-stage04c-7/visual-review/sloan-board.jpg",
+      "development/remediation04-stage04c-7/visual-review/sloan-motion.webp"
+    ],
+    "changedFileCount": 19
+  }
+}

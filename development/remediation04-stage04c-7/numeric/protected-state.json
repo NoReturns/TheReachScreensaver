@@ -1,0 +1,46 @@
+{
+  "entryComparedToStage04C6": {
+    "checkedUtc": "2026-12-12T09:51:30+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-6\\protected-after-full.json",
+    "baselineFiles": 11986,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {
+      "production-profile-or-logs": 45
+    },
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": "2026-12-12T00:26:12+00:00",
+    "developmentMarkerHits": []
+  },
+  "exitComparedToEntry": {
+    "checkedUtc": "2026-12-12T09:57:30+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-6\\acceptance-full.json",
+    "baselineFiles": 11989,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "technicalAcceptance": {
+    "checkedUtc": "2026-12-12T10:06:18+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-7\\protected-after-full.json",
+    "baselineFiles": 11989,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  }
+}

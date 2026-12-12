@@ -1,0 +1,768 @@
+{
+  "checkpoints": {
+    "Universe": "bcfd8bfc72b9631cfbc0948fc819a9938ece66b4",
+    "Screensaver": "41a397f6d89c3a5b1a6a731fa9902b1102d9975f"
+  },
+  "builds": {
+    "typeScript": "passed",
+    "productionPackageMode": "passed",
+    "isolatedDhReview": "passed",
+    "advisory": "Existing Vite chunk-size advisory",
+    "plannerBundle": "byte-identical to review"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 220,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 D-H golden",
+    "exactRecordsMatched": 4,
+    "errors": 0,
+    "records": {
+      "l-v14-bootes|outbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "997757ef4c2258d3a6a7050b0075f74bd83d735722f4c9099a325a6a1fa42003",
+        "behaviourSha256": "cda77c45375152b092c42573b18a0f574895709463304a8c5eafb8047005b7e9",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-bootes|inbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "6ed5bed174fcb3f744633e45590198ba9a3634f76a23feb5fc058dff9f52e697",
+        "behaviourSha256": "51bf55c8f73ce4c902c025aa1164d9b99c3b0c6677e011c3ef5d27ba606561d6",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-sloan|outbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "7db8d67c3fe0907ff8ca3eb1d04246dd2db526ca6dec4cf7d678b0177abb9123",
+        "behaviourSha256": "80d813f26c778751f81636d08a12113a721a93f7c722923be0995885120cb7c5",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-sloan|inbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "be86c24f2368b6be45b505b3028eaeb056995b60bd0ab7bcce05b5955dc8e85d",
+        "behaviourSha256": "9ff663023410470ada4e7966f4d2afdc3c4ed78fc645d5fb40aae90266cba4bb",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "visitCount": 24,
+  "totalVisitSeconds": [
+    60,
+    360,
+    600,
+    1800,
+    3600
+  ],
+  "exactZeroDwell": true,
+  "panoramaFramesMatched": 4,
+  "timing": {
+    "visits": {
+      "l-v14-bootes": [
+        {
+          "direction": "outbound",
+          "budget": 46,
+          "demo": 46,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 46,
+          "dwell": 14,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 0.098,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 46,
+          "dwell": 314,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 46,
+          "dwell": 554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 46,
+          "dwell": 1754,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 46,
+          "dwell": 3554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 46,
+          "demo": 46,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 46,
+          "dwell": 14,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 0.098,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 46,
+          "dwell": 314,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 46,
+          "dwell": 554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 46,
+          "dwell": 1754,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 46,
+          "dwell": 3554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:bootes-void",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: sparse interior and populated rim"
+          ]
+        }
+      ],
+      "l-v14-sloan": [
+        {
+          "direction": "outbound",
+          "budget": 46,
+          "demo": 46,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 46,
+          "dwell": 14,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 0.098,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 46,
+          "dwell": 314,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 46,
+          "dwell": 554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 46,
+          "dwell": 1754,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 46,
+          "dwell": 3554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 46,
+          "demo": 46,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 46,
+          "dwell": 14,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 0.098,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 46,
+          "dwell": 314,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 46,
+          "dwell": 554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 46,
+          "dwell": 1754,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 46,
+          "dwell": 3554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c7:sloan-wall",
+          "observationArcDegrees": 2,
+          "terminalCard": [
+            "View",
+            "Illustrative survey: extended galaxy sheet"
+          ]
+        }
+      ]
+    },
+    "panorama": {
+      "followerFramesMatched": 4,
+      "phase": "departure",
+      "visitBudget": 3600
+    },
+    "cameraCompositions": {
+      "l-v14-bootes": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.014,
+        "rampSeconds": 18,
+        "maxDegrees": 2
+      },
+      "l-v14-sloan": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.014,
+        "rampSeconds": 18,
+        "maxDegrees": 2
+      }
+    }
+  },
+  "planner": {
+    "verifiedPlans": 162,
+    "newPlans": 4,
+    "stageRecipes": [
+      {
+        "index": 175,
+        "id": "l-v14-sloan",
+        "token": "175",
+        "content": "V17 production",
+        "name": "Sloan Great Wall",
+        "fromSupported": false,
+        "outbound": "l-v14-bootes",
+        "inbound": "l-v16-3c321",
+        "revisions": [
+          {
+            "key": "l-v14-sloan@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 46
+          },
+          {
+            "key": "l-v14-sloan@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-7",
+            "demonstrationSeconds": 46
+          }
+        ]
+      },
+      {
+        "index": 174,
+        "id": "l-v14-bootes",
+        "token": "174",
+        "content": "V17 production",
+        "name": "Bo\u00f6tes Void",
+        "fromSupported": false,
+        "outbound": "l-v15-jo206",
+        "inbound": "l-v14-sloan",
+        "revisions": [
+          {
+            "key": "l-v14-bootes@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 46
+          },
+          {
+            "key": "l-v14-bootes@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-7",
+            "demonstrationSeconds": 46
+          }
+        ]
+      }
+    ]
+  },
+  "browser": {
+    "boards": 2,
+    "clips": 2,
+    "hudClipSamplesMatched": 48,
+    "clipFramesVisuallySampled": [
+      0,
+      12,
+      23
+    ],
+    "wide": {
+      "bootes": {
+        "viewport": [
+          3840,
+          720
+        ],
+        "frames": [
+          {
+            "name": "card-clearance",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 3546,
+                "duration": 3554
+              },
+              "recipe": "l-v14-bootes@2",
+              "subjectSeconds": 3546,
+              "card": "GALAXY UNDERDENSITY\nBo\u00f6tes Void\nIllustrative encounter\nNavigation (comoving)\nProvisional: 714 million light-years\nLight-travel distance\n696 million light-years\nRepresentative waypoint\nKirshner et al. survey-fit centre\nDistance proxy\nsurvey-defined void recession coordinate\nView\nIllustrative survey: sparse interior and populated rim\n\nThe value estimates the distance to the void center. This schematic redshift survey starts outside a populated rim. A few galaxy tracers remain inside the void and the more populated far side stays in view. Depth and counts are illustrative.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "cardRect": {
+                "x": 32,
+                "y": 159.84375,
+                "width": 340,
+                "height": 400.3125,
+                "top": 159.84375,
+                "right": 372,
+                "bottom": 560.15625,
+                "left": 32
+              },
+              "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 DEPARTS IN 00:08"
+            },
+            "sha256": "7b68824cf721659ab7379e3bfa912621d032409677dc38df97e8dbbebbf4e393"
+          },
+          {
+            "name": "dwell-final",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 3553.9,
+                "duration": 3554
+              },
+              "recipe": "l-v14-bootes@2",
+              "subjectSeconds": 3553.9,
+              "card": "GALAXY UNDERDENSITY\nBo\u00f6tes Void\nIllustrative encounter\nNavigation (comoving)\nProvisional: 714 million light-years\nLight-travel distance\n696 million light-years\nRepresentative waypoint\nKirshner et al. survey-fit centre\nDistance proxy\nsurvey-defined void recession coordinate\nView\nIllustrative survey: sparse interior and populated rim\n\nThe value estimates the distance to the void center. This schematic redshift survey starts outside a populated rim. A few galaxy tracers remain inside the void and the more populated far side stays in view. Depth and counts are illustrative.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "cardRect": {
+                "x": 32,
+                "y": 159.84375,
+                "width": 340,
+                "height": 400.3125,
+                "top": 159.84375,
+                "right": 372,
+                "bottom": 560.15625,
+                "left": 32
+              },
+              "hud": "OBSERVING: BO\u00d6TES VOID \u00b7 DEPARTS IN 00:01"
+            },
+            "sha256": "cb74b018e32516761dfa325c02ff802f5297e05594c2b36c5295f518a6add588"
+          },
+          {
+            "name": "departure-0s",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v14-bootes",
+                "nextId": "l-v14-sloan",
+                "offset": [
+                  1.43626667121059e+21,
+                  -2.759023848767361e+21,
+                  -879703083495371800000
+                ],
+                "orientation": [
+                  0.11122312445567911,
+                  0.7750850546314203,
+                  -0.5186075291656856,
+                  0.3433930770501751
+                ],
+                "up": [
+                  0.528587233433201,
+                  0.437351294557958,
+                  -0.7275433882593623
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 1.939490330742364e+22,
+                "elapsed": 0.09999999999990905,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 3554
+                }
+              },
+              "recipe": "l-v14-sloan@2",
+              "subjectSeconds": 3554.1,
+              "card": "\n        \n          \n            Galaxy underdensity\n            Bo\u00f6tes Void\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)Provisional: 714 million light-yearsLight-travel distance696 million light-yearsRepresentative waypointKirshner et al. survey-fit centreDistance proxysurvey-defined void recession coordinateViewIllustrative survey: sparse interior and populated rim\n        The value estimates the distance to the void center. This schematic redshift survey starts outside a populated rim. A few galaxy tracers remain inside the void and the more populated far side stays in view. Depth and counts are illustrative.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "left",
+              "cardRect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0,
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "hud": "CRUISE: SLOAN GREAT WALL 00:10"
+            },
+            "sha256": "657de504602fc6026d45b9cc91b209eb22db62fb17684a5de7860f1188093626"
+          }
+        ],
+        "nativePanorama": false
+      },
+      "sloan": {
+        "viewport": [
+          3840,
+          720
+        ],
+        "frames": [
+          {
+            "name": "card-clearance",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 3546,
+                "duration": 3554
+              },
+              "recipe": "l-v14-sloan@2",
+              "subjectSeconds": 3546,
+              "card": "EXTENDED GALAXY OVERDENSITY\nSloan Great Wall\nIllustrative encounter\nNavigation (comoving)\n1.05 billion light-years\nLight-travel distance\n1.01 billion light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nAbell 1773 in the SCl 027 core\nDistance proxy\nAbell 1773 cluster\nView\nIllustrative survey: extended galaxy sheet\n\nThe value is representative of the wall near redshift 0.08. A long ridge of galaxies appears thin from its edge. The camera rises to show the wider sheet within a finite survey slice. This schematic uses illustrative galaxy positions.",
+              "cardOpacity": 1,
+              "cardHidden": false,
+              "cardSide": "left",
+              "cardRect": {
+                "x": 32,
+                "y": 165.1875,
+                "width": 340,
+                "height": 389.625,
+                "top": 165.1875,
+                "right": 372,
+                "bottom": 554.8125,
+                "left": 32
+              },
+              "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 DEPARTS IN 00:08"
+            },
+            "sha256": "db0a0d3acb03385516151847ce4853950a20dfffbd39e2003074c7e0cd3c92d1"
+          },
+          {
+            "name": "dwell-final",
+            "state": {
+              "phase": {
+                "kind": "dwell",
+                "completedDemonstration": 46,
+                "elapsed": 3553.9,
+                "duration": 3554
+              },
+              "recipe": "l-v14-sloan@2",
+              "subjectSeconds": 3553.9,
+              "card": "EXTENDED GALAXY OVERDENSITY\nSloan Great Wall\nIllustrative encounter\nNavigation (comoving)\n1.05 billion light-years\nLight-travel distance\n1.01 billion light-years\nDistance sensitivity\nPeculiar velocity scale 300 km/s\nRepresentative waypoint\nAbell 1773 in the SCl 027 core\nDistance proxy\nAbell 1773 cluster\nView\nIllustrative survey: extended galaxy sheet\n\nThe value is representative of the wall near redshift 0.08. A long ridge of galaxies appears thin from its edge. The camera rises to show the wider sheet within a finite survey slice. This schematic uses illustrative galaxy positions.",
+              "cardOpacity": 0.02,
+              "cardHidden": false,
+              "cardSide": "left",
+              "cardRect": {
+                "x": 32,
+                "y": 165.1875,
+                "width": 340,
+                "height": 389.625,
+                "top": 165.1875,
+                "right": 372,
+                "bottom": 554.8125,
+                "left": 32
+              },
+              "hud": "OBSERVING: SLOAN GREAT WALL \u00b7 DEPARTS IN 00:01"
+            },
+            "sha256": "c493c902ada8de9cd6e2715d7a72d78733c1625f8175d4e457db6a5ba70114c8"
+          },
+          {
+            "name": "departure-0s",
+            "state": {
+              "phase": {
+                "kind": "departure",
+                "sourceId": "l-v14-sloan",
+                "nextId": "l-v16-3c321",
+                "offset": [
+                  3.5172557076620074e+21,
+                  1.6237586365677088e+21,
+                  -1.1012926747096921e+21
+                ],
+                "orientation": [
+                  -0.2842444358354323,
+                  0.7428317470182078,
+                  0.01790721967173874,
+                  0.6058757527761796
+                ],
+                "up": [
+                  -0.4439906821011643,
+                  0.8377688643604498,
+                  -0.31782952052247304
+                ],
+                "orbitRate": 0,
+                "radialSpeed": 0,
+                "endRadius": 2.416482802790086e+22,
+                "elapsed": 0.09999999999990905,
+                "duration": 10,
+                "encounterMotion": {
+                  "revision": 2,
+                  "seconds": 3554
+                }
+              },
+              "recipe": "l-v16-3c321@2",
+              "subjectSeconds": 3554.1,
+              "card": "\n        \n          \n            Extended galaxy overdensity\n            Sloan Great Wall\n            Illustrative encounter\n          \n          \n            \u2304\n            \u2715\n          \n        \n        \n          Go\n          Center\n          Follow\n        \n        Navigation (comoving)1.05 billion light-yearsLight-travel distance1.01 billion light-yearsDistance sensitivityPeculiar velocity scale 300 km/sRepresentative waypointAbell 1773 in the SCl 027 coreDistance proxyAbell 1773 clusterViewIllustrative survey: extended galaxy sheet\n        The value is representative of the wall near redshift 0.08. A long ridge of galaxies appears thin from its edge. The camera rises to show the wider sheet within a finite survey slice. This schematic uses illustrative galaxy positions.\n      ",
+              "cardOpacity": 0.02,
+              "cardHidden": true,
+              "cardSide": "left",
+              "cardRect": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0,
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              },
+              "hud": "CRUISE: 3C 321 00:10"
+            },
+            "sha256": "39735e9235344f65c0fe96ce1b098252ca0d6553b4ab40cc4ef88027137b4fdf"
+          }
+        ],
+        "nativePanorama": false
+      }
+    },
+    "physicalPanoramaAcceptance": false
+  },
+  "sandboxRetries": {
+    "reviewBuild": "EPERM then passed outside sandbox",
+    "recipeFixture": "read-only git show EPERM then passed outside sandbox"
+  },
+  "roster": {
+    "total": 110,
+    "implemented": 50,
+    "technicallyAccepted": 48,
+    "awaitingTechnicalReview": 2,
+    "remaining": 60
+  },
+  "ownerNativeAcceptance": false,
+  "stage06Certified": false
+}

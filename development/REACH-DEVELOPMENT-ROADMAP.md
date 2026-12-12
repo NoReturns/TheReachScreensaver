@@ -710,6 +710,21 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        M49 sprite masking continuity. Bootes Void and Sloan Great Wall are next.
        [Stage 04C-6 report](REACH-V17-REMEDIATION-04-STAGE-04C-6.md) /
        [review package](remediation04-stage04c-6/README.md).
+     - **Stage 04C-7 - V14 camera-led survey views** (Aster technically accepted).
+       Bootes Void and Sloan Great Wall use bounded two-degree observation arcs
+       from their historical endpoints on cumulative `candidate-04c-7`. Existing
+       demonstrations, survey geometry and card placement are retained. The two
+       boards and two clips use the corrected HUD capture procedure; all 48 clip
+       samples matched the director countdown. Focused checks passed 24 visits,
+       four historical director records, four follower frames and 162 Planner plans.
+       Stage 04C totals are 50 of 110 implemented, 50 technically accepted, zero
+       awaiting technical review and 60 remaining. Carry forward every Stage 06
+       obligation, including WLM and Fornax 5 native visibility and M60-UCD1 and
+       M49 masking continuity; add Bootes rim contrast and depth, Sloan sheet extent
+       and prominence, both seam framings, smoothness and card readability. Recommend the four common V12 band-reveal cases next, keeping
+       Mirach/NGC 404 and the recurrent nova separate. Owner-native acceptance and Stage 06 certification remain pending.
+       [Stage 04C-7 report](REACH-V17-REMEDIATION-04-STAGE-04C-7.md) /
+       [review package](remediation04-stage04c-7/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

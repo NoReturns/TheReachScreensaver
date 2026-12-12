@@ -1,0 +1,41 @@
+{
+  "universeSource": {
+    "src/reach/ReachRecipeRevisions.ts": "a07b8e1743c975ed0d4398e856274d7cf50ba62ffc418a54a9d75ca095e8f958",
+    "src/reach/recipes/V17SubjectMotion.ts": "5d2cccf5719697a661b6fc7a76e34e68effac3ae47bfe6efa7e2f89290b5157b",
+    "src/reach/recipes/CameraObservation04C7.ts": "c2f886ee5c61b5b70f6dac1cde93c3d109c4ce8950abf3aafd28437c56b4ed6f"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "7775d818ff251acfe453b808083264b7b4590c4c9e167222cd2d874ebd2b9a1a",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "460e1f5239634a691c959a8ca39f7355b39199cde96cee013460d4c5b630f260",
+    "DeveloperTools/test-reach-recipes.mjs": "2de7f476e8dca617110a21df7531d745f0e467b33367c0312f6be58d4c9972e7",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "0db277364632f8cf7ef91d1f39332608271d0a641bc77a524a4a2f11170b7a57",
+    "DeveloperTools/remediation04-stage04c-7/capture.py": "9f636804a3d7d1aaa1e1c0bfc5da47ee5ada8f3c368f007302a3938f2c5c70a5",
+    "DeveloperTools/remediation04-stage04c-7/package-review.py": "bafffc5eef02a45fe5818b9eedab218db42db6e4dc036df10d35f34f45f98a2e"
+  },
+  "reusedLandmarkProbeSha256": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "c91bf7cfd9ca6e6d44402b905f02d10b69db5f0e2e1f7c30aa8b3764eecd6e8e"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "15987f85417801c0150f08462636be7f08b9a84a99d6858324dc9e5d46b6f13c"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "4ee60c4b59c3fe8b93906a880593efa4bf652caa5f1d44c232e15689fd931604"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "15987f85417801c0150f08462636be7f08b9a84a99d6858324dc9e5d46b6f13c"
+    }
+  },
+  "media": {
+    "bootes-board.jpg": "f9597c10216884939ac7f9b4ecd67f2417220189e870b6dbb7c0a98758a35491",
+    "bootes-motion.webp": "b155fe16382d075529d28d98c623b9132b18aadf36f2d8a0ecc421a886a1dec9",
+    "sloan-board.jpg": "30975d19f583d2e1097b59c766f4e1a68e928c1b50eb75a83a439b5c904ec6a9",
+    "sloan-motion.webp": "d6f14392772885ac0b6f3cf4d78ce5a40057fa448fcac0c2ce3aca9660c01138"
+  }
+}
