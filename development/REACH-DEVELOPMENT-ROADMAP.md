@@ -994,9 +994,16 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
      entries below. Initial readiness exists in isolation. The native
      gates and the confirmed Arrokoth geometry defect remain open.
 5. **Stage 05 - ordinary encounter modernization.**
+   - **05A irregular bodies - Aster accepted report intact.**
+     [Report and diagnostics](REACH-V17-REMEDIATION-04-STAGE-05A.md) /
+     [controlling register](remediation04-stage04d/acceptance.csv).
+     04D checkpoint 81340f6. Eight Arrokoth edges in seven patches.
+     67P also has 168 four-face edges. I08 remains open. Late attachment
+     reproduces the dark opening under accelerated seek. Native arrival,
+     restore and semantic continuity remain open. Classify 46 comet components. No repair.
    - Assessment sequence only. 05A irregular bodies (S2), 05B ordinary
      Solar views (S1), 05C framing (S3), 05D pacing and cards (S4/S5).
-     Only 05A assessment authorized. No automatic implementation.
+     05B S1 assessment only authorized next. No automatic implementation.
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
      aliasing, the landmark flash wrap every 1000 s, and late-cycle disk

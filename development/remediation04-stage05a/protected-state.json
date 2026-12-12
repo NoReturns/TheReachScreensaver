@@ -1,0 +1,40 @@
+{
+  "opening": {
+    "utc": "2026-12-12T21:42:36.313575+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04d\\final-full.json",
+    "matched": 10672,
+    "differences": [],
+    "desktopMatches": true,
+    "excluded": "EBWebView directories, logs directories and .log files. 04D unreadable paths remain unresolved.",
+    "priorUnreadable": 31
+  },
+  "summaryUtc": "2026-12-12T21:50:10.362779+00:00",
+  "closingMatches": 10672,
+  "closingDesktopMatches": true,
+  "profiles": [
+    {
+      "pid": 1880,
+      "profile": "edge-review-profile-WH7XqW",
+      "removed": true,
+      "dist": "04C-25 review-host/dist",
+      "revision": 2
+    },
+    {
+      "pid": 18532,
+      "profile": "edge-review-profile-sAwTHy",
+      "removed": true,
+      "dist": "04C-25 review-host/dist",
+      "revision": 2
+    }
+  ],
+  "productionLog": "reach-20261212.log",
+  "logMarkers": [
+    "remediation04-stage05a",
+    "candidate-04c-25",
+    "reachRecipeChannel",
+    "reachEndpointReview",
+    "v17-timing-review"
+  ],
+  "hits": [],
+  "scope": "Closing counts transcribed from completed hash and registry comparison before summary formatting error. Excludes mutable profile and log hashes. Marker check scoped to production host log. No semantic verification or full identity claim."
+}
