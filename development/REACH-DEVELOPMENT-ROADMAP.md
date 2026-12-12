@@ -978,7 +978,25 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-25 report](REACH-V17-REMEDIATION-04-STAGE-04C-25.md) /
        [roster](remediation04-stage04c-25/numeric/roster.json) /
        [review package](remediation04-stage04c-25/README.md).
+   - **Stage 04D - Aster accepted documents and registers intact.**
+     Stage 04C closed at 110/110. Universe 28fa0b4 and Screensaver 82a09ac.
+     All 139 authored recipes reconciled (3 pilots, 26 specialized, 110
+     spatial). Production approvals zero. Owner-native art, semantic
+     journey continuity and certification remain open. Retain the
+     31 unreadable paths. This grants no runtime or endpoint approval.
+     [Consolidation and evidence](REACH-V17-REMEDIATION-04-STAGE-04D.md) /
+     [recipes](remediation04-stage04d/recipes.csv) /
+     [mandatory Stage 06 register](remediation04-stage04d/acceptance.csv) /
+     [camera audit](remediation04-stage04d/CAMERA.md) /
+     [card assessment](remediation04-stage04d/CARDS.md) /
+     [proposed Stage 05 scope](remediation04-stage04d/STAGE05.md).
+     Use the register for current dispositions across the historical
+     entries below. Initial readiness exists in isolation. The native
+     gates and the confirmed Arrokoth geometry defect remain open.
 5. **Stage 05 - ordinary encounter modernization.**
+   - Assessment sequence only. 05A irregular bodies (S2), 05B ordinary
+     Solar views (S1), 05C framing (S3), 05D pacing and cards (S4/S5).
+     Only 05A assessment authorized. No automatic implementation.
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
      aliasing, the landmark flash wrap every 1000 s, and late-cycle disk

@@ -1,0 +1,44 @@
+{
+  "opening": {
+    "checkedUtc": "2026-12-12T21:25:58+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-25\\final-full.json",
+    "baselineFiles": 11990,
+    "currentFiles": 11990,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {
+      "production-profile-or-logs": 39
+    },
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": "2026-12-12T21:20:04+00:00",
+    "developmentMarkerHits": []
+  },
+  "closing": {
+    "checkedUtc": "2026-12-12T21:36:53+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04d\\start-full.json",
+    "baselineFiles": 11990,
+    "currentFiles": 11961,
+    "unreadable": 31,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {
+      "production-profile-or-logs": 62
+    },
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": "2026-12-12T21:33:33+00:00",
+    "developmentMarkerHits": []
+  },
+  "provenance": "No development host or browser launched. Production log reach-20261212.log records /s at 16:27:32 Toronto and three installed dist panorama navigations at 16:27:33. No matching host returned in process snapshots. Live PID not established.",
+  "limitations": "31 permission-denied paths in WebView2Prototype/EBWebView. Counts include unreadable baseline paths. No deletion inferred. No full identity or semantic continuity claim.",
+  "extraMarkers": [
+    "candidate-04c",
+    "candidate-04b",
+    "remediation04-stage04c",
+    "remediation04-stage04d",
+    "r04s04c",
+    "v17-motion-04c"
+  ]
+}

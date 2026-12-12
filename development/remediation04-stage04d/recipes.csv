@@ -1,0 +1,140 @@
+batch,report,token,destination,label,recipe,demoSeconds,historical,defaultRevision,preferredRevision,composition,firstChannel,technicalDisposition,ownerNative,productionEndpoint,review
+04A,04A-R,230,comet-67p,Comet 67P,comet-67p,52,@1 and superseded candidate @2,1,3,body-spin,candidate-04a-r,Gate B architecture accepted - constant rate preferred,pending,unapproved,V230
+04C,04C-16,28,halley,halley,halley,24,@1,1,2,encounter-motion,candidate-04c-16,Technically accepted in isolation,pending,unapproved,V28
+04C,04C-25,231,arrokoth,Arrokoth,arrokoth,48,@1,1,2,body-spin,candidate-04c-25,Technically accepted in isolation,pending,unapproved,V231
+04A,04A,48,alpha-centauri-ab,Alpha Centauri A/B,alpha-binary,88,@1 and superseded candidate @2,1,3,binary-tour,candidate-04a,Numerical and restore accepted provisionally - binary tour,pending,unapproved,V48
+04B,04B-1,232,l-v17-luhman16,Luhman 16,l-v17-luhman16,44,@1,1,2,encounter-motion,candidate-04b-1,Technically accepted in isolation,pending,unapproved,V232
+04C,04C-25,207,l-v16-ar-scorpii,AR Scorpii,l-v16-ar-scorpii,44,@1,1,2,encounter-motion,candidate-04c-25,Technically accepted in isolation,pending,unapproved,V207
+04B,04B-2,233,l-v17-hr8799,HR 8799,l-v17-hr8799,48,@1,1,2,encounter-motion,candidate-04b-2,Technically accepted in isolation,pending,unapproved,V233
+04C,04C-1,208,l-v16-mira,Mira and its ultraviolet wake,l-v16-mira,46,@1,1,2,encounter-motion,candidate-04c-1,Technically accepted in isolation,pending,unapproved,V208
+04C,04C-1,209,l-v16-red-rectangle,Red Rectangle,l-v16-red-rectangle,44,@1,1,2,encounter-motion,candidate-04c-1,Technically accepted in isolation,pending,unapproved,V209
+04B,04B-1,234,l-v17-gworionis,GW Orionis,l-v17-gworionis,50,@1,1,2,encounter-motion,candidate-04b-1,Technically accepted in isolation,pending,unapproved,V234
+04C,04C-14,235,l-v17-barnard68,Barnard 68,l-v17-barnard68,46,@1,1,2,encounter-motion,candidate-04c-14,Technically accepted in isolation,pending,unapproved,V235
+04C,04C-22,236,l-v17-pds70,PDS 70,l-v17-pds70,50,@1,1,2,encounter-motion,candidate-04c-22,Technically accepted in isolation,pending,unapproved,V236
+04B,04B-4,210,l-v16-double-pulsar,Double Pulsar,l-v16-double-pulsar,36,@1,1,2,encounter-motion,candidate-04b-4,Technically accepted in isolation,pending,unapproved,V210
+04B,04B-1,237,l-v17-wasp121,WASP-121 b,l-v17-wasp121,48,@1,1,2,encounter-motion,candidate-04b-1,Technically accepted in isolation,pending,unapproved,V237
+04C,04C-2,211,l-v16-r-aquarii,R Aquarii,l-v16-r-aquarii,44,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V211
+04B,04B-1,238,l-v17-hh211,HH 211,l-v17-hh211,52,@1,1,2,encounter-motion,candidate-04b-1,Technically accepted in isolation,pending,unapproved,V238
+04B,04B-2,239,l-v17-radcliffe,Radcliffe Wave,l-v17-radcliffe,56,@1,1,2,encounter-motion,candidate-04b-2,Technically accepted in isolation,pending,unapproved,V239
+04C,04C-2,212,l-v16-spaghetti,Spaghetti Nebula,l-v16-spaghetti,43,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V212
+04B,04B-1,240,l-v17-epsaur,Epsilon Aurigae,l-v17-epsaur,52,@1,1,2,encounter-motion,candidate-04b-1,Technically accepted in isolation,pending,unapproved,V240
+04C,04C-1,213,l-v16-guitar-nebula,Guitar Nebula,l-v16-guitar-nebula,42,@1,1,2,encounter-motion,candidate-04c-1,Technically accepted in isolation,pending,unapproved,V213
+04C,04C-20,144,l-v13-boomerang,Boomerang Nebula,l-v13-boomerang,37,@1,1,2,encounter-motion,candidate-04c-20,Technically accepted in isolation,pending,unapproved,V144
+04C,04C-2,214,l-v16-fleming1,Fleming 1,l-v16-fleming1,43,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V214
+04C,04C-2,215,l-v16-sn1006,SN 1006,l-v16-sn1006,43,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V215
+04B,04B-2,241,l-v17-wr140,WR 140,l-v17-wr140,48,@1,1,2,encounter-motion,candidate-04b-2,Technically accepted in isolation,pending,unapproved,V241
+04C,04C-2,216,l-v16-ck-vul,CK Vulpeculae,l-v16-ck-vul,34,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V216
+04C,04C-18,242,l-v17-pa30,Pa 30 / SN 1181,l-v17-pa30,48,@1,1,2,encounter-motion,candidate-04c-18,Technically accepted in isolation,pending,unapproved,V242
+04B,04B-3,119,l-v838-echo,V838 Monocerotis Light Echo,l-v838-echo,24,@1,1,2,encounter-motion,candidate-04b-3,Technically accepted in isolation - board provisional,pending,unapproved,V119
+04C,04C-16,76,star:l3,Eta Carinae,star:l3,24,@1,1,2,encounter-motion,candidate-04c-16,Technically accepted in isolation,pending,unapproved,V76
+04C,04C-18,243,l-v17-llpegasi,LL Pegasi,l-v17-llpegasi,46,@1,1,2,encounter-motion,candidate-04c-18,Technically accepted in isolation,pending,unapproved,V243
+04B,04B-1,244,l-v17-ss433,SS 433 and W50,l-v17-ss433,56,@1,1,2,encounter-motion,candidate-04b-1,Technically accepted in isolation,pending,unapproved,V244
+04A,04A,81,sgra,Sagittarius A*,sagittarius-a,136,@1,1,2,orbit,candidate,"Provisional pilot - polar orbit, cold departure open",pending,unapproved,V81
+04C,04C-14,245,l-v17-radioarc,Galactic Centre Radio Arc,l-v17-radioarc,50,@1,1,2,encounter-motion,candidate-04c-14,Technically accepted in isolation,pending,unapproved,V245
+04C,04C-9,145,l-v13-fermi,Fermi Bubbles,l-v13-fermi,39,@1,1,2,encounter-motion,candidate-04c-9,Technically accepted in isolation,pending,unapproved,V145
+04C,04C-17,120,l-sgr-stream,Sagittarius Dwarf and Tidal Stream,l-sgr-stream,24,@1,1,2,encounter-motion,candidate-04c-17,Technically accepted in isolation,pending,unapproved,V120
+04B,04B-2,246,l-v17-africa,Africa Nebula,l-v17-africa,58,@1,1,2,encounter-motion,candidate-04b-2,Technically accepted in isolation,pending,unapproved,V246
+04C,04C-23,217,galaxy:g0,Milky Way,galaxy:g0,58,@1,1,2,encounter-motion,candidate-04c-23,Technically accepted in isolation,pending,unapproved,V217
+04B,04B-4,164,l-v14-vfts352,VFTS 352,l-v14-vfts352,42,@1,1,2,encounter-motion,candidate-04b-4,Technically accepted in isolation,pending,unapproved,V164
+04B,04B-3,84,l-sn1987a,SN 1987A,l-sn1987a,24,@1,1,2,encounter-motion,candidate-04b-3,Technically accepted in isolation,pending,unapproved,V84
+04C,04C-2,218,l-v16-snr0509,SNR 0509-67.5,l-v16-snr0509,45,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V218
+04C,04C-5,129,l-v12-n49,N49 Shock Front,l-v12-n49,28,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V129
+04C,04C-6,146,l-v13-snr0540,SNR 0540,l-v13-snr0540,30,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V146
+04C,04C-5,130,l-v12-n44,N44 Superbubble,l-v12-n44,26,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V130
+04C,04C-6,147,l-v13-hh1177,HH 1177,l-v13-hh1177,36,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V147
+04C,04C-2,219,l-v16-magellanic-stream,Magellanic Stream,l-v16-magellanic-stream,46,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V219
+04C,04C-9,148,l-v13-e0102,E0102,l-v13-e0102,34,@1,1,2,encounter-motion,candidate-04c-9,Technically accepted in isolation,pending,unapproved,V148
+04B,04B-4,149,l-v13-smcx1,SMC X-1,l-v13-smcx1,38,@1,1,2,encounter-motion,candidate-04b-4,Technically accepted in isolation,pending,unapproved,V149
+04C,04C-16,121,l-ngc602,NGC 602,l-ngc602,24,@1,1,2,encounter-motion,candidate-04c-16,Technically accepted in isolation,pending,unapproved,V121
+04C,04C-6,150,l-v13-fornax5,Fornax 5,l-v13-fornax5,36,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V150
+04C,04C-5,131,l-v12-ngc6822,Barnard's Galaxy (NGC 6822),l-v12-ngc6822,28,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V131
+04C,04C-6,151,l-v13-ngc185,NGC 185,l-v13-ngc185,32,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V151
+04C,04C-23,132,l-v12-m31nova,M31N 2008-12a,l-v12-m31nova,28,@1,1,2,encounter-motion,candidate-04c-23,Technically accepted in isolation,pending,unapproved,V132
+04C,04C-23,152,l-v13-sn1885a,SN 1885A,l-v13-sn1885a,34,@1,1,2,encounter-motion,candidate-04c-23,Technically accepted in isolation,pending,unapproved,V152
+04B,04B-4,122,m33x7,M33 X-7,m33x7,24,@1,1,2,encounter-motion,candidate-04b-4,Technically accepted in isolation,pending,unapproved,V122
+04C,04C-5,133,l-v12-wlm,WLM,l-v12-wlm,28,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V133
+04C,04C-25,153,l-v13-ngc300ulx1,NGC 300 ULX-1,l-v13-ngc300ulx1,36,@1,1,2,encounter-motion,candidate-04c-25,Technically accepted in isolation,pending,unapproved,V153
+04C,04C-3,189,l-v15-ngc55,NGC 55,l-v15-ngc55,38,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V189
+04C,04C-6,155,l-v13-s26,S26,l-v13-s26,36,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V155
+04C,04C-6,154,l-v13-ngc247,NGC 247,l-v13-ngc247,30,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V154
+04C,04C-5,141,l-v12-m77,M77 Ionization Cone,l-v12-m77,28,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V141
+04C,04C-21,179,l-v14-df2,NGC 1052-DF2,l-v14-df2,45,@1,1,2,encounter-motion,candidate-04c-21,Technically accepted in isolation,pending,unapproved,V179
+04C,04C-4,202,l-v15-leda074886,LEDA 074886,l-v15-leda074886,42,@1,1,2,encounter-motion,candidate-04c-4,Technically accepted in isolation,pending,unapproved,V202
+04C,04C-15,124,galaxy:g51,Fornax A (NGC 1316),galaxy:g51,24,@1,1,2,encounter-motion,candidate-04c-15,Technically accepted in isolation,pending,unapproved,V124
+04C,04C-20,159,l-v13-circinusmasers,Circinus Water Masers,l-v13-circinusmasers,39,@1,1,2,encounter-motion,candidate-04c-20,Technically accepted in isolation,pending,unapproved,V159
+04C,04C-15,105,galaxy:g17,Centaurus A,galaxy:g17,24,@1,1,2,encounter-motion,candidate-04c-15,Technically accepted in isolation,pending,unapproved,V105
+04C,04C-8,137,l-v12-ngc5253,NGC 5253 Radio Supernebula,l-v12-ngc5253,38,@1,1,2,encounter-motion,candidate-04c-8,Technically accepted in isolation,pending,unapproved,V137
+04C,04C-15,123,galaxy:g54,Antennae Galaxies,galaxy:g54,24,@1,1,2,encounter-motion,candidate-04c-15,Technically accepted in isolation,pending,unapproved,V123
+04C,04C-6,161,l-v13-ngc4522,NGC 4522,l-v13-ngc4522,36,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V161
+04C,04C-3,188,l-v15-ngc4651,Umbrella Galaxy (NGC 4651),l-v15-ngc4651,40,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V188
+04C,04C-5,143,l-v12-m60ucd1,M60-UCD1,l-v12-m60ucd1,36,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V143
+04B,04B-4,163,l-v13-ngc4550,NGC 4550,l-v13-ngc4550,40,@1,1,2,encounter-motion,candidate-04b-4,Technically accepted in isolation,pending,unapproved,V163
+04C,04C-15,117,galaxy:g25,Virgo A (M87),galaxy:g25,24,@1,1,2,encounter-motion,candidate-04c-15,Technically accepted in isolation,pending,unapproved,V117
+04C,04C-17,128,l-markarian-chain,Markarian's Chain,l-markarian-chain,24,@1,1,2,encounter-motion,candidate-04c-17,Technically accepted in isolation,pending,unapproved,V128
+04C,04C-3,193,l-v15-ic3418,IC 3418,l-v15-ic3418,36,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V193
+04C,04C-6,162,l-v13-m49,M49,l-v13-m49,38,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V162
+04C,04C-2,220,l-v16-virgo-bridge,Virgo H-alpha Bridge,l-v16-virgo-bridge,34,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V220
+04C,04C-8,142,l-v12-ngc4532,NGC 4532 / DDO 137,l-v12-ngc4532,38,@1,1,2,encounter-motion,candidate-04c-8,Technically accepted in isolation,pending,unapproved,V142
+04C,04C-2,221,l-v16-ngc4622,NGC 4622,l-v16-ngc4622,45,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V221
+04C,04C-8,140,l-v12-ngc4625,NGC 4625 Ultraviolet Disc,l-v12-ngc4625,32,@1,1,2,encounter-motion,candidate-04c-8,Technically accepted in isolation,pending,unapproved,V140
+04C,04C-5,138,l-v12-ngc5474,NGC 5474,l-v12-ngc5474,30,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V138
+04C,04C-3,194,l-v15-ngc4490,NGC 4485 / 4490 (Cocoon),l-v15-ngc4490,38,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V194
+04C,04C-9,160,l-v13-ngc4631,NGC 4631,l-v13-ngc4631,37,@1,1,2,encounter-motion,candidate-04c-9,Technically accepted in isolation,pending,unapproved,V160
+04C,04C-21,187,l-v15-cloud9,Cloud-9,l-v15-cloud9,35,@1,1,2,encounter-motion,candidate-04c-21,Technically accepted in isolation,pending,unapproved,V187
+04C,04C-5,136,l-v12-ngc4449,NGC 4449,l-v12-ngc4449,32,@1,1,2,encounter-motion,candidate-04c-5,Technically accepted in isolation,pending,unapproved,V136
+04C,04C-4,205,l-v15-ngc4214,NGC 4214,l-v15-ngc4214,45,@1,1,2,encounter-motion,candidate-04c-4,Technically accepted in isolation,pending,unapproved,V205
+04C,04C-20,156,l-v13-frb20200120e,FRB 20200120E,l-v13-frb20200120e,38,@1,1,2,encounter-motion,candidate-04c-20,Technically accepted in isolation,pending,unapproved,V156
+04B,04B-3,157,l-v13-sn1993j,SN 1993J,l-v13-sn1993j,40,@1,1,2,encounter-motion,candidate-04b-3,Technically accepted in isolation,pending,unapproved,V157
+04C,04C-17,103,galaxy:g20,Cigar Galaxy (M82),galaxy:g20,24,@1,1,2,encounter-motion,candidate-04c-17,Technically accepted in isolation,pending,unapproved,V103
+04C,04C-19,199,l-v15-holmberg2x1,Holmberg II X-1,l-v15-holmberg2x1,39,@1,1,2,encounter-motion,candidate-04c-19,Technically accepted in isolation,pending,unapproved,V199
+04C,04C-6,158,l-v13-mrk71,Mrk 71,l-v13-mrk71,36,@1,1,2,encounter-motion,candidate-04c-6,Technically accepted in isolation,pending,unapproved,V158
+04C,04C-4,206,l-v15-ngc1569,NGC 1569,l-v15-ngc1569,45,@1,1,2,encounter-motion,candidate-04c-4,Technically accepted in isolation,pending,unapproved,V206
+04C,04C-8,134,l-v12-ic342,IC 342 Hidden Galaxy,l-v12-ic342,34,@1,1,2,encounter-motion,candidate-04c-8,Technically accepted in isolation,pending,unapproved,V134
+04C,04C-23,135,l-v12-ngc404,NGC 404 (Mirach's Ghost),l-v12-ngc404,34,@1,1,2,encounter-motion,candidate-04c-23,Technically accepted in isolation,pending,unapproved,V135
+04B,04B-5,204,l-v15-n6946bh1,N6946-BH1,l-v15-n6946bh1,49,@1,1,2,encounter-motion,candidate-04b-5,Technically accepted in isolation,pending,unapproved,V204
+04B,04B-3,139,l-v12-ngc6946,NGC 6946 (Fireworks Galaxy),l-v12-ngc6946,50,@1,1,2,encounter-motion,candidate-04b-3,Technically accepted in isolation - board provisional,pending,unapproved,V139
+04C,04C-4,197,l-v15-ngc3079,NGC 3079,l-v15-ngc3079,40,@1,1,2,encounter-motion,candidate-04c-4,Technically accepted in isolation,pending,unapproved,V197
+04C,04C-10,181,l-v14-ugc3697,Integral Sign Galaxy (UGC 3697),l-v14-ugc3697,45,@1,1,2,encounter-motion,candidate-04c-10,Technically accepted in isolation,pending,unapproved,V181
+04C,04C-11,173,l-v14-ngc1275,NGC 1275,l-v14-ngc1275,44,@1,1,2,encounter-motion,candidate-04c-11,Technically accepted in isolation,pending,unapproved,V173
+04B,04B-2,247,l-v17-threec75,3C 75,l-v17-threec75,54,@1,1,2,encounter-motion,candidate-04b-2,Technically accepted in isolation,pending,unapproved,V247
+04C,04C-3,192,l-v15-jo206,JO206,l-v15-jo206,41,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V192
+04C,04C-13,169,l-v14-einsteincross,Einstein Cross,l-v14-einsteincross,40,@1,1,2,encounter-motion,candidate-04c-13,Technically accepted in isolation,pending,unapproved,V169
+04C,04C-3,190,l-v15-am0644,AM 0644-741,l-v15-am0644,40,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V190
+04C,04C-4,198,l-v15-pictora,Pictor A,l-v15-pictora,44,@1,1,2,encounter-motion,candidate-04c-4,Technically accepted in isolation,pending,unapproved,V198
+04C,04C-1,222,l-v16-3c321,3C 321,l-v16-3c321,45,@1,1,2,encounter-motion,candidate-04c-1,Technically accepted in isolation,pending,unapproved,V222
+04C,04C-12,170,l-v14-abell3376,Abell 3376,l-v14-abell3376,43,@1,1,2,encounter-motion,candidate-04c-12,Technically accepted in isolation,pending,unapproved,V170
+04C,04C-21,166,l-v14-quipu,Quipu,l-v14-quipu,47,@1,1,2,encounter-motion,candidate-04c-21,Technically accepted in isolation,pending,unapproved,V166
+04B,04B-5,184,l-v14-at2022tsd,AT2022tsd (Tasmanian Devil),l-v14-at2022tsd,54,@1,1,2,encounter-motion,candidate-04b-5,Technically accepted in isolation,pending,unapproved,V184
+04C,04C-24,223,l-v16-dragon-arc,Dragon Arc,l-v16-dragon-arc,42,@1,1,2,encounter-motion,candidate-04c-24,Technically accepted in isolation,pending,unapproved,V223
+04C,04C-22,248,l-v17-slug,Slug Nebula,l-v17-slug,54,@1,1,2,encounter-motion,candidate-04c-22,Technically accepted in isolation,pending,unapproved,V248
+04C,04C-4,203,l-v15-rbh1,RBH-1,l-v15-rbh1,46,@1,1,2,encounter-motion,candidate-04c-4,Technically accepted in isolation,pending,unapproved,V203
+04C,04C-21,178,l-v14-j0313,J0313-1806,l-v14-j0313,49,@1,1,2,encounter-motion,candidate-04c-21,Technically accepted in isolation,pending,unapproved,V178
+04C,04C-21,167,l-v14-bullet,Bullet Cluster,l-v14-bullet,45,@1,1,2,encounter-motion,candidate-04c-21,Technically accepted in isolation,pending,unapproved,V167
+04B,04B-5,185,l-v15-orc1,ORC-1 (ORC J2103-6200),l-v15-orc1,44,@1,1,2,encounter-motion,candidate-04b-5,Technically accepted in isolation,pending,unapproved,V185
+04C,04C-13,172,l-v14-sunburst,Sunburst Arc,l-v14-sunburst,48,@1,1,2,encounter-motion,candidate-04c-13,Technically accepted in isolation,pending,unapproved,V172
+04C,04C-24,224,l-v16-zigzag,Einstein Zigzag,l-v16-zigzag,30,@1,1,2,encounter-motion,candidate-04c-24,Technically accepted in isolation,pending,unapproved,V224
+04C,04C-4,201,l-v15-infinity,Infinity Galaxy (Cosmic Owl),l-v15-infinity,48,@1,1,2,encounter-motion,candidate-04c-4,Technically accepted in isolation,pending,unapproved,V201
+04C,04C-19,196,l-v15-at2022cmc,AT2022cmc,l-v15-at2022cmc,40,@1,1,2,encounter-motion,candidate-04c-19,Technically accepted in isolation,pending,unapproved,V196
+04C,04C-24,225,l-v16-3c279,3C 279,l-v16-3c279,42,@1,1,2,encounter-motion,candidate-04c-24,Technically accepted in isolation,pending,unapproved,V225
+04B,04B-3,171,l-v14-refsdal,Supernova Refsdal,l-v14-refsdal,52,@1,1,2,encounter-motion,candidate-04b-3,Technically accepted in isolation,pending,unapproved,V171
+04C,04C-22,249,l-v17-j1531,SDSS J1531+3414,l-v17-j1531,52,@1,1,2,encounter-motion,candidate-04c-22,Technically accepted in isolation,pending,unapproved,V249
+04C,04C-12,177,l-v14-3c273,3C 273,l-v14-3c273,47,@1,1,2,encounter-motion,candidate-04c-12,Technically accepted in isolation,pending,unapproved,V177
+04C,04C-7,175,l-v14-sloan,Sloan Great Wall,l-v14-sloan,46,@1,1,2,encounter-motion,candidate-04c-7,Technically accepted in isolation,pending,unapproved,V175
+04C,04C-11,165,l-v14-hannysvoorwerp,Hanny's Voorwerp,l-v14-hannysvoorwerp,43,@1,1,2,encounter-motion,candidate-04c-11,Technically accepted in isolation,pending,unapproved,V165
+04C,04C-3,191,l-v15-arp194,Arp 194,l-v15-arp194,39,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V191
+04C,04C-1,226,l-v16-taffy,Taffy Galaxies,l-v16-taffy,44,@1,1,2,encounter-motion,candidate-04c-1,Technically accepted in isolation,pending,unapproved,V226
+04C,04C-3,195,l-v15-ngc4676,Mice Galaxies (NGC 4676),l-v15-ngc4676,40,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V195
+04C,04C-11,168,l-v14-abell1367,Abell 1367 orphan cloud,l-v14-abell1367,42,@1,1,2,encounter-motion,candidate-04c-11,Technically accepted in isolation,pending,unapproved,V168
+04C,04C-3,186,l-v15-ngc3314,NGC 3314,l-v15-ngc3314,38,@1,1,2,encounter-motion,candidate-04c-3,Technically accepted in isolation,pending,unapproved,V186
+04C,04C-2,227,l-v16-penguin-egg,Penguin and Egg,l-v16-penguin-egg,44,@1,1,2,encounter-motion,candidate-04c-2,Technically accepted in isolation,pending,unapproved,V227
+04B,04B-5,180,l-v14-gw170817,AT2017gfo / GW170817,l-v14-gw170817,49,@1,1,2,encounter-motion,candidate-04b-5,Technically accepted in isolation,pending,unapproved,V180
+04B,04B-3,228,l-v16-at2019qiz,AT 2019qiz,l-v16-at2019qiz,36,@1,1,2,encounter-motion,candidate-04b-3,Technically accepted in isolation,pending,unapproved,V228
+04C,04C-17,125,l-ngc4650a,NGC 4650A Polar-ring Galaxy,l-ngc4650a,24,@1,1,2,encounter-motion,candidate-04c-17,Technically accepted in isolation,pending,unapproved,V125
+04C,04C-10,182,l-v14-ngc5291,NGC 5291,l-v14-ngc5291,48,@1,1,2,encounter-motion,candidate-04c-10,Technically accepted in isolation,pending,unapproved,V182
+04C,04C-19,200,l-v15-at2018cow,AT2018cow,l-v15-at2018cow,39,@1,1,2,encounter-motion,candidate-04c-19,Technically accepted in isolation,pending,unapproved,V200
+04C,04C-10,183,l-v14-ngc6240,NGC 6240,l-v14-ngc6240,48,@1,1,2,encounter-motion,candidate-04c-10,Technically accepted in isolation,pending,unapproved,V183
+04C,04C-15,126,l-tadpole,Tadpole Galaxy,l-tadpole,24,@1,1,2,encounter-motion,candidate-04c-15,Technically accepted in isolation,pending,unapproved,V126
+04C,04C-24,229,l-v16-3c236,3C 236,l-v16-3c236,58,@1,1,2,encounter-motion,candidate-04c-24,Technically accepted in isolation,pending,unapproved,V229
+04C,04C-7,174,l-v14-bootes,Bootes Void,l-v14-bootes,46,@1,1,2,encounter-motion,candidate-04c-7,Technically accepted in isolation,pending,unapproved,V174
+04C,04C-15,127,l-hoag,Hoag's Object,l-hoag,24,@1,1,2,encounter-motion,candidate-04c-15,Technically accepted in isolation,pending,unapproved,V127
+04C,04C-12,176,l-v14-herculesa,Hercules A,l-v14-herculesa,45,@1,1,2,encounter-motion,candidate-04c-12,Technically accepted in isolation,pending,unapproved,V176
