@@ -734,9 +734,22 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        legibility, bridge and tail clearance, radio pullback, host prominence,
        transition wording, three right cards, panorama, seams and smoothness.
        Recommend V13 spectral views (E0102, Fermi Bubbles, NGC 4631) next.
-       Stage 04C-9 has not begun. No production approvals.
+       No production approvals.
        [Stage 04C-8 report](REACH-V17-REMEDIATION-04-STAGE-04C-8.md) /
        [review package](remediation04-stage04c-8/README.md).
+     - **Stage 04C-9 - V13 spectral views** (technically accepted by Aster).
+       Isolated `candidate-04c-9` returns E0102 to optical emphasis and
+       retains the illustrative Fermi lobes and schematic NGC 4631 halo.
+       Of 110 recipes, 57 are implemented, 57 technically accepted, zero
+       awaiting technical review and 53 remaining. Zero production approvals.
+       Carry all Stage 06 checks forward and prioritize native Fermi contrast.
+       Check E0102 band separation, pacing, shell return and late card clarity,
+       NGC 4631 halo prominence, colors and disc clearance, revised cards,
+       physical seams and smooth motion. Native artistic acceptance pending.
+       Recommend UGC 3697, NGC 5291 and NGC 6240 next. Stage 04C-10 has not begun.
+       [Stage 04C-9 report](REACH-V17-REMEDIATION-04-STAGE-04C-9.md) /
+       [roster](remediation04-stage04c-9/numeric/roster.json) /
+       [review package](remediation04-stage04c-9/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

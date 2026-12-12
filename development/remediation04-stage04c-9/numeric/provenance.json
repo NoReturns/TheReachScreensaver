@@ -1,0 +1,45 @@
+{
+  "universeSource": {
+    "src/main.ts": "e350148cde3130861cc8c8bd26ba01a0cf380127bb0ec287925cf96d881febd7",
+    "src/reach/ReachRecipeRevisions.ts": "5b00664711b8b2bbd084b8bd1c553385896ee9f33bb6e814887c0509f47803ee",
+    "src/reach/recipes/V17SubjectMotion.ts": "601d6a09cfce05e92a4af8f556375b09e097e5bd4121c57edc687dc65cda10aa",
+    "src/reach/recipes/CameraObservation04C9.ts": "474dfbd5eb39afbe271e19eae68af09fbcb90437521d4fce86e7874093495a66"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "fd474f4d1562144e473b7d2c8ba5453ab4813c2d9e11f828c239e5fb0c760b15",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "206caa1607a713c041525bdfecf5aed52bcb63ca70267b413ce40021ed16b241",
+    "DeveloperTools/test-reach-recipes.mjs": "03c6d657b4138c22b8c2b3d0cd93137488f1f096fd94d4c53eea5c50357d83a5",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "d2fe5e027deaf13b2ddb1e764b1910652a6d7ef4f96ececf13894992ab550d31",
+    "DeveloperTools/remediation04-stage04c-9/capture.py": "9147707dd0368932e24622cc682254e9ebb44873393ee80084ea04ba7b0ba21d",
+    "DeveloperTools/remediation04-stage04c-9/package-review.py": "ef4a7a5b12c3c26d498af757d1562947aa0e5611ec1ea2771488ee425c1685f6"
+  },
+  "reusedLandmarkProbeSha256": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "658f7ba553a5f9d7bea91aabc3308c2e6987a26c04f39fe95beacc3619130e1d"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "9c8158089925e8527602c074d963f82679f6601eee643756bb6a45e3e62fa0fb"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "5c581179a356eb4a2766acf68e46c61e3683e006ca74817d71d69286632ea33a"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "9c8158089925e8527602c074d963f82679f6601eee643756bb6a45e3e62fa0fb"
+    }
+  },
+  "archiveSha256": "48cedfba690e8b0d96395b28c0849e90c209ae21b164d9bc57c7ba950316821f",
+  "media": {
+    "e0102-board.jpg": "27809bf955b4e0ad3f3935c697e8dc5908d2ab5445c1c6afc7f60df3d82e6762",
+    "e0102-motion.webp": "c61700bff6c4decf6e6c34e1c00e14e2da284578fa00cb04085fc5a5df074d8e",
+    "fermi-board.jpg": "33fe80b0c31b0df197ff51259da9d9781889816c9344319e5ffd081d6442005a",
+    "fermi-motion.webp": "28b23739a36a51cc0da688878b4dac9c4baef7444a50d9a69c302ef221521f05",
+    "ngc4631-board.jpg": "b1f29f8c29b3809d6e0b05b377b613d31b13347880bd85eb374ccb0d19897de9",
+    "ngc4631-motion.webp": "581883ae0ddfac0e547aabc1250f25b12f0d4270985e80f7a70b314adadf94da"
+  }
+}
