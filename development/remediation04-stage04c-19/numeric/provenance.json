@@ -1,0 +1,48 @@
+{
+  "universeSource": {
+    "src/reach/ReachRecipeRevisions.ts": "cb8173b24e117b1c950d67f21c641715eaac19b034470811b21faa9465eecf53",
+    "src/reach/recipes/V17SubjectMotion.ts": "e335a217888500424bb36ea1cc00e81cf15edf93715a53a934638f1d6e8310c0",
+    "src/reach/recipes/CameraObservation04C19.ts": "1f78614917edf32c0cee520528fe874bf79709aa560e1323d1c206a7272e0e07"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "7aab8c1ab148ef3705751b56f2c9b5ba7349e9062dfe89d91ed22879c7680701",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "a05b2dc5c54c027de89cb30d40ae94cf4fe03abcd4fc8bcf3982bd639ebf8a19",
+    "DeveloperTools/test-reach-recipes.mjs": "d44045048e4988fe7f99fd8e14d6fcb63b14853824e87be65376a0ddedc0b7a9",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "9f9a68cb7e6546aeb0871db55a46bbeb12c8e1740511449615bb8d1e91fd7540",
+    "DeveloperTools/remediation04-stage04c-19/capture.py": "a89b9ba2e140022e04d5a112f5c88f849e763edca522df7601d1949dfeda69a3",
+    "DeveloperTools/remediation04-stage04c-19/package-review.py": "9b274f47633339c22f2b9a62fb56ff9891e3e8137ee8932b84348db25e790bb6"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "31b41b068ab07d47d4f0bd53892df558c749694317de3c31be802ff12e42ba4d"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "58b4c864bb038c700a4de9d4559d6909158d88d4f06280f5c8f58441d3ffa87d"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "6a216cdbfd02ee90b1c10e2008371ccc971332051dcd43c53ed086d08023760f"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "58b4c864bb038c700a4de9d4559d6909158d88d4f06280f5c8f58441d3ffa87d"
+    }
+  },
+  "captureBuilds": {
+    "allCandidates": "candidateReview",
+    "baseline": "checkpointReview"
+  },
+  "archiveSha256": "680635dea507b217f39f9937e2ec8a496db90f400f8293fa1d2752d9635e526b",
+  "media": {
+    "at2018cow-board.jpg": "33ef3c0b03553b9635429da951e8efd3be00cc4b424ddbfc861657f05baf9f4f",
+    "at2018cow-motion.webp": "74db1aba00b4afab00835738ecc8b75a1d4806baf1426bdae35884bb2d91fc2c",
+    "at2022cmc-board.jpg": "b083e7056f3de20bb4cf55fa4a6d8b37582e3f1de016bebe56483e7d2c749ebf",
+    "at2022cmc-motion.webp": "14f7c70b706fd0bf24f8ef2ff528143a672881885ad78222dcf95e1f959ab545",
+    "holmberg2x1-board.jpg": "6178f826b72093cdb0b7fd1b87d4391ba673f1d9f5b09befbfd79753c5a761d5",
+    "holmberg2x1-motion.webp": "99e9a1aa4bb76dd1998febc0fcd0dc2b4e99f3069ea1a594f3be72620760508b"
+  }
+}

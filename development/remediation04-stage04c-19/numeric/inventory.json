@@ -1,0 +1,44 @@
+{
+  "Universe": {
+    "baseCommit": "8b6c38b6a723e8458acc37a84407475e125f18e6",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C19.ts"
+    ],
+    "changedFileCount": 3
+  },
+  "Screensaver": {
+    "baseCommit": "fcaf58ed40e543a35eb6fcd7fdd8e0f96fe015d2",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-19/capture.py",
+      "DeveloperTools/remediation04-stage04c-19/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-19.md",
+      "development/remediation04-stage04c-19/README.md",
+      "development/remediation04-stage04c-19/numeric/browser-review.json",
+      "development/remediation04-stage04c-19/numeric/inventory.json",
+      "development/remediation04-stage04c-19/numeric/protected-state.json",
+      "development/remediation04-stage04c-19/numeric/provenance.json",
+      "development/remediation04-stage04c-19/numeric/roster.json",
+      "development/remediation04-stage04c-19/numeric/validation.json",
+      "development/remediation04-stage04c-19/visual-review/at2018cow-board.jpg",
+      "development/remediation04-stage04c-19/visual-review/at2018cow-motion.webp",
+      "development/remediation04-stage04c-19/visual-review/at2022cmc-board.jpg",
+      "development/remediation04-stage04c-19/visual-review/at2022cmc-motion.webp",
+      "development/remediation04-stage04c-19/visual-review/holmberg2x1-board.jpg",
+      "development/remediation04-stage04c-19/visual-review/holmberg2x1-motion.webp"
+    ],
+    "changedFileCount": 21
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "checkedUtc": "2026-12-12T16:15:51+00:00",
+  "baseline": "artifacts\\v17-remediation04-stage04c-18\\final-full.json",
+  "baselineFiles": 11986,
+  "currentFiles": 11988,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {
+    "production-profile-or-logs": 43
+  },
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": "2026-12-12T16:01:22+00:00",
+  "developmentMarkerHits": [],
+  "ownerSettingsMatch": true,
+  "immutableHistoricalValuesMatched": [
+    1,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "sampledLatestV17": {
+    "sequence": 40041,
+    "destination": "l-v14-sunburst",
+    "phase": "cruise",
+    "completedKm": 1.5195908797780214e+24,
+    "roundTrips": 0
+  },
+  "continuity": "Closing values only. Earlier semantic verification remains open.",
+  "headlessStageProfiles": [
+    15388,
+    19900
+  ]
+}

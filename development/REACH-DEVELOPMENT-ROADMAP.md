@@ -889,6 +889,18 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-18 report](REACH-V17-REMEDIATION-04-STAGE-04C-18.md) /
        [roster](remediation04-stage04c-18/numeric/roster.json) /
        [review package](remediation04-stage04c-18/README.md).
+     - **Stage 04C-19 - V15 Stage 3** (technically accepted intact).
+       Cumulative candidate-04c-19 adds Holmberg II X-1, AT2022cmc and AT2018cow.
+       88 implemented, 88 technically accepted, 0 awaiting review, 22 remaining.
+       Owner-native artistic acceptance pending. Zero production endpoints.
+       Retain all inherited obligations and earlier semantic verification.
+       Add central blending, radio knot contrast, jet orientation and taper,
+       priority late-entry AT2018cow visibility and 5-10 minute value,
+       historical-site annotation assessment only, host clearance and
+       closer settles through departure to the consolidated Stage 06 review.
+       [Stage 04C-19 report](REACH-V17-REMEDIATION-04-STAGE-04C-19.md) /
+       [roster](remediation04-stage04c-19/numeric/roster.json) /
+       [review package](remediation04-stage04c-19/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

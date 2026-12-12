@@ -1,0 +1,593 @@
+{
+  "checkpoints": {
+    "Universe": "8b6c38b6a723e8458acc37a84407475e125f18e6",
+    "Screensaver": "fcaf58ed40e543a35eb6fcd7fdd8e0f96fe015d2"
+  },
+  "builds": [
+    "npm run typecheck",
+    "REACH_PACKAGE=1 npm run build",
+    "isolated Stage 02 D-H app bundle"
+  ],
+  "planner": "PASS 237 candidate review plans, accepted revision, isolation, and rejection paths",
+  "registry": {
+    "recipes": 139,
+    "revisions": 258
+  },
+  "historical": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "approvedEndpoints": [],
+  "timing": {
+    "packagedDefaultsUnchanged": true,
+    "catalogueUnchanged": true,
+    "profiles": [
+      "screensaver-power",
+      "screensaver-log",
+      "A",
+      "D",
+      "game-example"
+    ],
+    "powerTravel": {
+      "curve": "power",
+      "referenceKm": [
+        10000000,
+        1e+23
+      ],
+      "powerExponent": 0.12,
+      "boundsSeconds": [
+        600,
+        2700
+      ],
+      "variationFraction": 0
+    }
+  },
+  "reviewIsolation": {
+    "ordinaryKey": "the-reach:journey:development:v17-timing:v10:reach-comoving-chord-v1",
+    "reviewKey": "the-reach:journey:development:v17-timing-review:v10:reach-comoving-chord-v1",
+    "reviewDwellSeconds": 486.24072431307286
+  },
+  "visits": {
+    "l-v15-holmberg2x1": [
+      {
+        "direction": "outbound",
+        "budget": 39,
+        "demo": 39,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 39,
+        "dwell": 21,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 0.18899999999999997,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 39,
+        "dwell": 321,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 39,
+        "dwell": 561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 39,
+        "dwell": 1761,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 39,
+        "dwell": 3561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 39,
+        "demo": 39,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 39,
+        "dwell": 21,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 0.18899999999999997,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 39,
+        "dwell": 321,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 39,
+        "dwell": 561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 39,
+        "dwell": 1761,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 39,
+        "dwell": 3561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:holmberg2x1-knots",
+        "observationArcDegrees": 2.4,
+        "terminalCard": [
+          "View",
+          "Illustrative radio spacing"
+        ]
+      }
+    ],
+    "l-v15-at2022cmc": [
+      {
+        "direction": "outbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 0.09,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 0.09,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2022cmc-beamed",
+        "observationArcDegrees": 1.2,
+        "terminalCard": [
+          "View",
+          "Schematic beamed jet"
+        ]
+      }
+    ],
+    "l-v15-at2018cow": [
+      {
+        "direction": "outbound",
+        "budget": 39,
+        "demo": 39,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 39,
+        "dwell": 21,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 0.1575,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 39,
+        "dwell": 321,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 39,
+        "dwell": 561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 39,
+        "dwell": 1761,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 39,
+        "dwell": 3561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 39,
+        "demo": 39,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 39,
+        "dwell": 21,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 0.1575,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 39,
+        "dwell": 321,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 39,
+        "dwell": 561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 39,
+        "dwell": 1761,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 39,
+        "dwell": 3561,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c19:at2018cow-decay",
+        "observationArcDegrees": 2,
+        "terminalCard": [
+          "View",
+          "Reconstructed decline ends"
+        ]
+      }
+    ]
+  },
+  "panorama": {
+    "followerFramesMatched": 6,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "l-v15-holmberg2x1": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.018,
+      "rampSeconds": 18,
+      "maxDegrees": 2.4
+    },
+    "l-v15-at2022cmc": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.009,
+      "rampSeconds": 18,
+      "maxDegrees": 1.2
+    },
+    "l-v15-at2018cow": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.015,
+      "rampSeconds": 18,
+      "maxDegrees": 2
+    }
+  }
+}
