@@ -1,0 +1,36 @@
+{
+  "checkedUtc": "2026-12-12T15:41:33+00:00",
+  "baseline": "artifacts\\v17-remediation04-stage04c-17\\final-full.json",
+  "baselineFiles": 11987,
+  "currentFiles": 11986,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {
+    "production-profile-or-logs": 40
+  },
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": "2026-12-12T15:35:30+00:00",
+  "developmentMarkerHits": [],
+  "ownerSettingsMatch": true,
+  "immutableHistoricalValuesMatched": [
+    1,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "sampledLatestV17": {
+    "sequence": 40002,
+    "destination": "l-v15-infinity",
+    "phase": "cruise",
+    "completedKm": 1.2939326958581106e+24,
+    "roundTrips": 0
+  },
+  "continuity": "Closing values only. Earlier semantic verification exception remains unresolved."
+}

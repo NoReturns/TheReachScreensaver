@@ -1,0 +1,484 @@
+{
+  "checkpoints": {
+    "Universe": "8c18641fa32647089e42706eb5b07890c516e72e",
+    "Screensaver": "6d9f0871a42189854f3a50f01c92e457ee815d92"
+  },
+  "builds": [
+    "tsc --noEmit",
+    "REACH_PACKAGE=1 npm run build",
+    "isolated D-H app bundle"
+  ],
+  "advisory": "Vite chunk size and external output directory",
+  "registry": {
+    "recipes": 139,
+    "revisions": 255
+  },
+  "approvedEndpoints": [],
+  "historical": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "isolation": {
+    "ordinaryKey": "the-reach:journey:development:v17-timing:v10:reach-comoving-chord-v1",
+    "reviewKey": "the-reach:journey:development:v17-timing-review:v10:reach-comoving-chord-v1",
+    "reviewDwellSeconds": 472.03511232696474
+  },
+  "director": {
+    "visits": {
+      "l-v17-llpegasi": [
+        {
+          "direction": "outbound",
+          "budget": 46,
+          "demo": 46,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 46,
+          "dwell": 14,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.042,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 46,
+          "dwell": 314,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 46,
+          "dwell": 554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 46,
+          "dwell": 1754,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8000000000000002,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 46,
+          "dwell": 3554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 46,
+          "demo": 46,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 46,
+          "dwell": 14,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.042,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 46,
+          "dwell": 314,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 46,
+          "dwell": 554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 46,
+          "dwell": 1754,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8000000000000002,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 46,
+          "dwell": 3554,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:llpegasi",
+          "observationArcDegrees": 0.8,
+          "terminalCard": [
+            "View",
+            "Reconstructed spiral shell"
+          ]
+        }
+      ],
+      "l-v17-pa30": [
+        {
+          "direction": "outbound",
+          "budget": 48,
+          "demo": 48,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 48,
+          "dwell": 12,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 0.10799999999999998,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 48,
+          "dwell": 312,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.4,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 48,
+          "dwell": 552,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.4,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 48,
+          "dwell": 1752,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.3999999999999995,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 48,
+          "dwell": 3552,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.4,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 48,
+          "demo": 48,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 48,
+          "dwell": 12,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 0.10799999999999998,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 48,
+          "dwell": 312,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.4,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 48,
+          "dwell": 552,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.4,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 48,
+          "dwell": 1752,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.3999999999999995,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 48,
+          "dwell": 3552,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c18:pa30",
+          "observationArcDegrees": 2.4,
+          "terminalCard": [
+            "View",
+            "Reconstructed filament depth"
+          ]
+        }
+      ]
+    },
+    "panorama": {
+      "followerFramesMatched": 4,
+      "phase": "departure",
+      "visitBudget": 3600
+    },
+    "cameraCompositions": {
+      "l-v17-llpegasi": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.006,
+        "rampSeconds": 18,
+        "maxDegrees": 0.8
+      },
+      "l-v17-pa30": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.018,
+        "rampSeconds": 18,
+        "maxDegrees": 2.4
+      }
+    }
+  },
+  "plannerSelfTest": 231,
+  "plannerTargets": [
+    {
+      "index": 242,
+      "id": "l-v17-pa30",
+      "token": "242",
+      "content": "V17 production",
+      "name": "Pa 30 / SN 1181",
+      "fromSupported": false,
+      "outbound": "cygx1",
+      "inbound": "l-casa",
+      "revisions": [
+        {
+          "key": "l-v17-pa30@1",
+          "revision": 1,
+          "status": "accepted",
+          "channel": "accepted",
+          "demonstrationSeconds": 48
+        },
+        {
+          "key": "l-v17-pa30@2",
+          "revision": 2,
+          "status": "candidate",
+          "channel": "candidate-04c-18",
+          "demonstrationSeconds": 48
+        }
+      ]
+    },
+    {
+      "index": 243,
+      "id": "l-v17-llpegasi",
+      "token": "243",
+      "content": "V17 production",
+      "name": "LL Pegasi",
+      "fromSupported": false,
+      "outbound": "l-v17-wr140",
+      "inbound": "l-v13-boomerang",
+      "revisions": [
+        {
+          "key": "l-v17-llpegasi@1",
+          "revision": 1,
+          "status": "accepted",
+          "channel": "accepted",
+          "demonstrationSeconds": 46
+        },
+        {
+          "key": "l-v17-llpegasi@2",
+          "revision": 2,
+          "status": "candidate",
+          "channel": "candidate-04c-18",
+          "demonstrationSeconds": 46
+        }
+      ]
+    }
+  ],
+  "sampledProcesses": [
+    {
+      "Name": "node.exe",
+      "ProcessId": 20720,
+      "ParentProcessId": 19832,
+      "CommandLine": "node C:\\Storage\\Screensaver\\DeveloperTools\\remediation04-stage04b-2\\review.mjs capture llpegasi --set baseline --revision 1 --direction outbound --batch 04c-18 --settle 1100 --tag checkpoint"
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 14988,
+      "ParentProcessId": 20720,
+      "CommandLine": "\"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe\" --headless=new --no-first-run --no-proxy-server --no-default-browser-check --disable-background-networking --disable-component-update --disable-extensions --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --use-angle=d3d11 --enable-gpu --ignore-gpu-blocklist --remote-debugging-port=0 \"--host-resolver-rules=MAP reach-astronomy.example 127.0.0.1\" --unsafely-treat-insecure-origin-as-secure=http://reach-astronomy.example:52249 --user-data-dir=C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-18\\edge-review-profile-WrZ7of about:blank"
+    },
+    {
+      "Name": "node.exe",
+      "ProcessId": 7432,
+      "ParentProcessId": 19832,
+      "CommandLine": "node C:\\Storage\\Screensaver\\DeveloperTools\\remediation04-stage04b-2\\review.mjs capture pa30 --set baseline --revision 1 --direction outbound --batch 04c-18 --settle 1100 --tag checkpoint"
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 16960,
+      "ParentProcessId": 7432,
+      "CommandLine": "\"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe\" --headless=new --no-first-run --no-proxy-server --no-default-browser-check --disable-background-networking --disable-component-update --disable-extensions --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --use-angle=d3d11 --enable-gpu --ignore-gpu-blocklist --remote-debugging-port=0 \"--host-resolver-rules=MAP reach-astronomy.example 127.0.0.1\" --unsafely-treat-insecure-origin-as-secure=http://reach-astronomy.example:52315 --user-data-dir=C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-18\\edge-review-profile-r212Of about:blank"
+    }
+  ]
+}

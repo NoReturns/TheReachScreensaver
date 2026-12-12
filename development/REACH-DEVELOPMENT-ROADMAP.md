@@ -872,6 +872,23 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-17 report](REACH-V17-REMEDIATION-04-STAGE-04C-17.md) /
        [roster](remediation04-stage04c-17/numeric/roster.json) /
        [review package](remediation04-stage04c-17/README.md).
+     - **Stage 04C-18 - Fine circumstellar structures** (technically accepted).
+       Cumulative candidate-04c-18 adds LL Pegasi and Pa 30 / SN 1181.
+       85 implemented, 85 technically accepted, 0 awaiting review, 25 remaining.
+       Stage 06 priority for both: compare sustained size at 5-10 minutes
+       with closer passes, inspect card obstruction and departure continuity.
+       Stage 04D cards must distinguish navigation from reconstruction
+       (LL Pegasi 1220 vs 1040 pc, Pa 30 about 2460 vs 2300 pc).
+       Preserve anchors and scene scales.
+       Owner-native artistic acceptance pending. Zero production endpoints.
+       Preserve all inherited checks, priority stream visibility under
+       ordinary lighting, spiral fork readability, faint shell and filament
+       extent, central-source separation, demonstration clearance and
+       earlier semantic journey verification. Keep the mandatory 04D
+       consolidated Stage 06 checklist and camera assertion audit above.
+       [Stage 04C-18 report](REACH-V17-REMEDIATION-04-STAGE-04C-18.md) /
+       [roster](remediation04-stage04c-18/numeric/roster.json) /
+       [review package](remediation04-stage04c-18/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

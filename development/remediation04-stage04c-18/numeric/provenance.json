@@ -1,0 +1,53 @@
+{
+  "universeSource": {
+    "src/main.ts": "992ae7920c885789568f2bd463dbf12e6f66b9e73cae814db11df2c3d858d744",
+    "src/reach/ReachRecipeRevisions.ts": "4319edc6f96de16908ca7baae4bace636803041c9a50f4d7a5d437896227e546",
+    "src/reach/recipes/V17SubjectMotion.ts": "bb2f4a4ed1fa34a95e364fedcb886c169305af68819013ca6b38416d24ec80da",
+    "src/reach/recipes/CameraObservation04C18.ts": "dba3391e0ebcf67a73139563a17fc548f6eb04cd23ba4236b6180ecc84c9acbb"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "745999ba8c5f20618f630274e8cfd53cba7825d0617591bd3d6408cd883041da",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "0382a28d5a0905041d6f20c6496543c1cee35373aa7ba5240bd605fb6b93d02d",
+    "DeveloperTools/test-reach-recipes.mjs": "4aaa1d92df59690e9646604b0ae8283938eecf9f642bba46267756e83d8d370c",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "54f45e40447bf50fe98f8e887842f006987c62ba47a1f88155cddf5c97d72460",
+    "DeveloperTools/remediation04-stage04c-18/capture.py": "dbcb700ce8a3379a83b4f0ac9bc842fcc5ebb0170b2406a04f55ea661782f55c",
+    "DeveloperTools/remediation04-stage04c-18/layers.js": "da8c7af465ead01aa828b6ac21e1097d46294d4814cb139dcc0853f0b4a789b5",
+    "DeveloperTools/remediation04-stage04c-18/package-review.py": "8629af024925657743d6f06f399353ecf28693aaab6402886280f9f5a1fb0247"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "c2af621007f92e2c8aaf11085d7ca8c94877be5821c09d9cdb83fd57162a5336"
+    },
+    "initial": {
+      "files": 542,
+      "manifestSha256": "3da1554cc1b81e6767cb3a3cbc4fccab1da6170aefbdafcfda6fcb33388f4755"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "31b41b068ab07d47d4f0bd53892df558c749694317de3c31be802ff12e42ba4d"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "e3e6b71f804d756f66d4e6e6c8e59d42e1b29e3aab0e8894489e8d6014d9156d"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "31b41b068ab07d47d4f0bd53892df558c749694317de3c31be802ff12e42ba4d"
+    }
+  },
+  "captureBuilds": {
+    "llpegasiAndInitialPa30": "initial",
+    "pa30": "candidateReview",
+    "baseline": "checkpointReview"
+  },
+  "archiveSha256": "559e9ad280c1c48fbd4b4e8199891e5e88e04f291ccacff4eb50ddde6b4317ea",
+  "media": {
+    "llpegasi-board.jpg": "a7bb9b6936ff9a116bc69c36b4c7c05694663a99ce0aedf09a252ca008c43632",
+    "llpegasi-motion.webp": "a91fab3808895495e323f83ca027e1ddf4bc710853011379b7c1f5e942549634",
+    "pa30-board.jpg": "d13a2ee8903b5305ee644ec7b6a34df614594763b87d8781546f71560907c070",
+    "pa30-motion.webp": "28999f8cf353a6c3f26a10b1bc690bad01979f5a21e011b07ab3a1ddba6bdfef"
+  }
+}

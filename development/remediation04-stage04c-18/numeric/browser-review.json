@@ -1,0 +1,3987 @@
+{
+  "llpegasi": {
+    "historical": "baseline-llpegasi-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-llpegasi-outbound-r2-b360-tag-final",
+        "released": true,
+        "frames": {
+          "demo-early": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              },
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.7088846451019237,
+              5.551816072225156
+            ],
+            "cardGap": 251.22554472146567,
+            "viewportGap": 96.85787255528271
+          },
+          "demo-view": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.46385687589645386,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 2479,
+            "behind": 0,
+            "depthRange": [
+              1.07052829895197,
+              2.9465836418159563
+            ],
+            "cardGap": 9.590341780184303,
+            "viewportGap": -174.17920884571276
+          },
+          "demo-reveal": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 197,
+            "frontOffscreen": 3528,
+            "behind": 0,
+            "depthRange": [
+              0.8182029633596758,
+              2.7366605108968622
+            ],
+            "cardGap": -56.536367518629106,
+            "viewportGap": -242.1970928092103
+          },
+          "demo-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.7335774898529053,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9568187983896066,
+              5.8284594597658685
+            ],
+            "cardGap": 257.902993266624,
+            "viewportGap": 108.39089756375506,
+            "center": [
+              768.0000914399275,
+              461.18398319403013
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              240.0
+            ],
+            "extent": [
+              293.51242870969645,
+              313.4157319358519
+            ],
+            "gain": 0.7335774898529053,
+            "spacingPx": [
+              27.005107127928895,
+              33.03470587057303,
+              39.18577912819839
+            ],
+            "forkGapsPx": [
+              8.772146321285721,
+              10.270820726925372
+            ],
+            "forkMedianGreen": [
+              174.0,
+              161.0
+            ],
+            "lastTurnMedianGreen": 47.0
+          },
+          "join-after": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.7337101101875305,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9573944327278117,
+              5.829033097221337
+            ],
+            "cardGap": 257.9200421466546,
+            "viewportGap": 108.40901018719319,
+            "center": [
+              767.9999847816111,
+              461.184802266465
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              240.0
+            ],
+            "extent": [
+              293.47606199807547,
+              313.37708458125354
+            ],
+            "gain": 0.7337101101875305,
+            "spacingPx": [
+              27.002735656467113,
+              33.031162266957516,
+              39.18044078603697
+            ],
+            "forkGapsPx": [
+              8.771191602403484,
+              10.269760747680236
+            ],
+            "forkMedianGreen": [
+              174.0,
+              161.0
+            ],
+            "lastTurnMedianGreen": 47.0
+          },
+          "dwell-view": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.715183436870575,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.957223400439895,
+              5.829188795520542
+            ],
+            "cardGap": 257.9011665284228,
+            "viewportGap": 108.40605049581609,
+            "center": [
+              767.9999908955806,
+              461.184790934896
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              240.0
+            ],
+            "extent": [
+              293.5010337339454,
+              313.36580917116316
+            ],
+            "gain": 0.715183436870575,
+            "spacingPx": [
+              26.917465214566178,
+              32.99648126074816,
+              39.18565214451553
+            ],
+            "forkGapsPx": [
+              8.770009105472255,
+              10.267164424115453
+            ],
+            "forkMedianGreen": [
+              173.0,
+              159.0
+            ],
+            "lastTurnMedianGreen": 46.0
+          },
+          "dwell-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.695988655090332,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.956856085831073,
+              5.829573222800722
+            ],
+            "cardGap": 257.88928621696334,
+            "viewportGap": 108.40308005737904,
+            "center": [
+              768.0000045615404,
+              461.1847952124217
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              240.0
+            ],
+            "extent": [
+              293.52653218230057,
+              313.3535297175892
+            ],
+            "gain": 0.695988655090332,
+            "spacingPx": [
+              26.82975802744314,
+              32.97854169630333,
+              39.19058857346782
+            ],
+            "forkGapsPx": [
+              8.768827831878541,
+              10.264569654099246
+            ],
+            "forkMedianGreen": [
+              171.0,
+              157.0
+            ],
+            "lastTurnMedianGreen": 45.0
+          },
+          "departure-0s": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.695988655090332,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9640637531899676,
+              5.836780890159616
+            ],
+            "cardGap": 519.3549329479999,
+            "viewportGap": 108.63985280890199
+          }
+        }
+      },
+      "inbound": {
+        "label": "endpoint-llpegasi-inbound-r2-b3600-tag-final",
+        "released": true,
+        "frames": {
+          "card-clearance": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.7686930894851685,
+                "opacity": 1
+              },
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9729737156353986,
+              5.81332015781519
+            ],
+            "cardGap": 253.22867790074838,
+            "viewportGap": 108.57259637458219,
+            "center": [
+              768.0000061560347,
+              461.1847589163509
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              241.0
+            ],
+            "extent": [
+              293.25048895091436,
+              312.07043054929767
+            ],
+            "gain": 0.7686930894851685,
+            "spacingPx": [
+              27.290207848429848,
+              32.459933967373075,
+              38.96115174751043
+            ],
+            "forkGapsPx": [
+              8.773259769414183,
+              10.436554776863257
+            ],
+            "forkMedianGreen": [
+              182.0,
+              167.0
+            ],
+            "lastTurnMedianGreen": 44.5
+          },
+          "dwell-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.7687099575996399,
+                "opacity": 1
+              },
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9729738185128447,
+              5.813320398851859
+            ],
+            "cardGap": 253.22920518592377,
+            "viewportGap": 108.57258375632694,
+            "center": [
+              767.9999911569914,
+              461.18477196299835
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              241.0
+            ],
+            "extent": [
+              293.2500288767509,
+              312.0704423107147
+            ],
+            "gain": 0.7687099575996399,
+            "spacingPx": [
+              27.290237278416956,
+              32.459930033607456,
+              38.96114531165142
+            ],
+            "forkGapsPx": [
+              8.773260314484322,
+              10.43655681326568
+            ],
+            "forkMedianGreen": [
+              182.0,
+              167.0
+            ],
+            "lastTurnMedianGreen": 44.5
+          },
+          "departure-0s": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.7687099575996399,
+                "opacity": 1
+              },
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9801814367801036,
+              5.820528017119118
+            ],
+            "cardGap": 512.2893108923658,
+            "viewportGap": 108.80757679161161
+          }
+        }
+      },
+      "wide": {
+        "label": "endpoint-llpegasi-outbound-r2-b3600-tag-panorama",
+        "released": true,
+        "frames": {
+          "card-clearance": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.6960082650184631,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9568561593541958,
+              5.8295725428338425
+            ],
+            "cardGap": 1793.8892832525262,
+            "viewportGap": 108.40308349446468,
+            "center": [
+              2304.000007432873,
+              461.18478166468213
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              240.0
+            ],
+            "extent": [
+              293.52652888473403,
+              313.35356970883896
+            ],
+            "gain": 0.6960082650184631,
+            "spacingPx": [
+              26.829850220500195,
+              32.97855674014083,
+              39.190587105770504
+            ],
+            "forkGapsPx": [
+              8.768829727058932,
+              10.264573062490665
+            ],
+            "forkMedianGreen": [
+              171.0,
+              157.0
+            ],
+            "lastTurnMedianGreen": 45.0
+          },
+          "dwell-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.695988655090332,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.956856085831073,
+              5.829573222800722
+            ],
+            "cardGap": 1793.8892866195156,
+            "viewportGap": 108.40308005737904,
+            "center": [
+              2304.0000083762375,
+              461.1847952124217
+            ],
+            "centerPeak": [
+              236.0,
+              241.0,
+              240.0
+            ],
+            "extent": [
+              293.5265394341286,
+              313.3535297175892
+            ],
+            "gain": 0.695988655090332,
+            "spacingPx": [
+              26.82975856375972,
+              32.97854209725492,
+              39.19058869619481
+            ],
+            "forkGapsPx": [
+              8.768827833038266,
+              10.26456965721239
+            ],
+            "forkMedianGreen": [
+              171.0,
+              157.0
+            ],
+            "lastTurnMedianGreen": 45.0
+          },
+          "departure-0s": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 224640,
+                "instances": 4,
+                "gain": 0.05000000074505806,
+                "opacity": 1
+              },
+              {
+                "indices": 3600,
+                "instances": 1,
+                "gain": 0.695988655090332,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 1103,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.9640637531899676,
+              5.836780890159616
+            ],
+            "cardGap": 1826.644293879028,
+            "viewportGap": 108.63985280890199
+          }
+        }
+      }
+    },
+    "geometry": {
+      "nearestHygPc": 130.06180409459017,
+      "nearestIndex": 105921,
+      "anchorPc": [
+        977.8351729839325,
+        352.0077204637527,
+        39.101701199150085
+      ],
+      "turns": 4.120000004315641,
+      "radiusArcsec": [
+        1.5569176399991087,
+        10.185590287008434
+      ],
+      "pitchArcsec": [
+        1.8379107140176587,
+        2.1631342009719776,
+        2.2316893551259955
+      ],
+      "joinErrorArcsec": [
+        -3.3864650890169656e-06,
+        -1.4248129351912553e-06
+      ]
+    },
+    "sequence": [
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7337101101875305,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573944327278117,
+          5.829033097221337
+        ],
+        "cardGap": 257.9200421466546,
+        "viewportGap": 108.40901018719319,
+        "center": [
+          767.9999847816111,
+          461.184802266465
+        ],
+        "centerPeak": [
+          234.0,
+          244.0,
+          243.0
+        ],
+        "extent": [
+          293.47606199807547,
+          313.37708458125354
+        ],
+        "gain": 0.7337101101875305,
+        "spacingPx": [
+          27.002735656467113,
+          33.031162266957516,
+          39.18044078603697
+        ],
+        "forkGapsPx": [
+          8.771191602403484,
+          10.269760747680236
+        ],
+        "forkMedianGreen": [
+          179.0,
+          162.5
+        ],
+        "lastTurnMedianGreen": 45.5
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7333617806434631,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573911268261415,
+          5.829036503482119
+        ],
+        "cardGap": 257.9196436878134,
+        "viewportGap": 108.40897115065434,
+        "center": [
+          768.0000074298148,
+          461.1847913634973
+        ],
+        "centerPeak": [
+          234.0,
+          244.0,
+          243.0
+        ],
+        "extent": [
+          293.47666685040974,
+          313.3768651579394
+        ],
+        "gain": 0.7333617806434631,
+        "spacingPx": [
+          27.001109516487386,
+          33.030588525717015,
+          39.180540854038824
+        ],
+        "forkGapsPx": [
+          8.7711685751217,
+          10.26971058991677
+        ],
+        "forkMedianGreen": [
+          178.0,
+          162.5
+        ],
+        "lastTurnMedianGreen": 46.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7323441505432129,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573813119088,
+          5.829045924207845
+        ],
+        "cardGap": 257.91842854555694,
+        "viewportGap": 108.40879595752551,
+        "center": [
+          768.0000192961595,
+          461.1848002839998
+        ],
+        "centerPeak": [
+          232.0,
+          242.0,
+          242.0
+        ],
+        "extent": [
+          293.478427846753,
+          313.37626108676943
+        ],
+        "gain": 0.7323441505432129,
+        "spacingPx": [
+          26.99636752436523,
+          33.02891639834603,
+          39.180839177268396
+        ],
+        "forkGapsPx": [
+          8.771102562042826,
+          10.269565639469153
+        ],
+        "forkMedianGreen": [
+          178.0,
+          162.5
+        ],
+        "lastTurnMedianGreen": 46.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7311102151870728,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.957369489806218,
+          5.829057020616223
+        ],
+        "cardGap": 257.91694546376925,
+        "viewportGap": 108.40861843629216,
+        "center": [
+          767.9999994417993,
+          461.1847726028555
+        ],
+        "centerPeak": [
+          232.0,
+          242.0,
+          242.0
+        ],
+        "extent": [
+          293.48051072117846,
+          313.3755329156965
+        ],
+        "gain": 0.7311102151870728,
+        "spacingPx": [
+          26.990627443464863,
+          33.026893863240545,
+          39.18119933328467
+        ],
+        "forkGapsPx": [
+          8.771022816175856,
+          10.269390353164548
+        ],
+        "forkMedianGreen": [
+          178.0,
+          162.5
+        ],
+        "lastTurnMedianGreen": 46.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7298731803894043,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573579192237647,
+          5.829068003519977
+        ],
+        "cardGap": 257.9155218269957,
+        "viewportGap": 108.40839158919152,
+        "center": [
+          768.0000060015743,
+          461.18480033692174
+        ],
+        "centerPeak": [
+          234.0,
+          244.0,
+          243.0
+        ],
+        "extent": [
+          293.4825264620323,
+          313.37478869756194
+        ],
+        "gain": 0.7298731803894043,
+        "spacingPx": [
+          26.984884345428632,
+          33.02486863307571,
+          39.181557380571945
+        ],
+        "forkGapsPx": [
+          8.770942794001153,
+          10.269214790166636
+        ],
+        "forkMedianGreen": [
+          178.0,
+          162.0
+        ],
+        "lastTurnMedianGreen": 45.5
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7286330461502075,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.957346293621627,
+          5.829078564347512
+        ],
+        "cardGap": 257.91410511105846,
+        "viewportGap": 108.40821454236766,
+        "center": [
+          767.9999964221222,
+          461.1847680171683
+        ],
+        "centerPeak": [
+          231.0,
+          241.0,
+          241.0
+        ],
+        "extent": [
+          293.4844904792269,
+          313.3740655997463
+        ],
+        "gain": 0.7286330461502075,
+        "spacingPx": [
+          26.979138562662975,
+          33.02284436277016,
+          39.18191642808246
+        ],
+        "forkGapsPx": [
+          8.770863378593944,
+          10.269039924976399
+        ],
+        "forkMedianGreen": [
+          177.0,
+          162.5
+        ],
+        "lastTurnMedianGreen": 45.5
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7273898124694824,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573353861405027,
+          5.829089523137809
+        ],
+        "cardGap": 257.9127684952383,
+        "viewportGap": 108.40800779112976,
+        "center": [
+          768.0000107448782,
+          461.1847833098236
+        ],
+        "centerPeak": [
+          231.0,
+          241.0,
+          241.0
+        ],
+        "extent": [
+          293.4863377524756,
+          313.37329707825506
+        ],
+        "gain": 0.7273898124694824,
+        "spacingPx": [
+          26.97338525236315,
+          33.02081441150712,
+          39.1822693211699
+        ],
+        "forkGapsPx": [
+          8.770782967169868,
+          10.268863910331751
+        ],
+        "forkMedianGreen": [
+          178.0,
+          161.5
+        ],
+        "lastTurnMedianGreen": 45.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7261435389518738,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573243395000612,
+          5.82909979218442
+        ],
+        "cardGap": 257.9114205375462,
+        "viewportGap": 108.40777418637481,
+        "center": [
+          768.0000036315796,
+          461.18481121914886
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.48816230783825,
+          313.37255001315117
+        ],
+        "gain": 0.7261435389518738,
+        "spacingPx": [
+          26.9676320476727,
+          33.017488517964196,
+          39.18262544502555
+        ],
+        "forkGapsPx": [
+          8.770703295746646,
+          10.268688742939549
+        ],
+        "forkMedianGreen": [
+          177.0,
+          162.0
+        ],
+        "lastTurnMedianGreen": 45.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.724894106388092,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573134534265195,
+          5.829109971986236
+        ],
+        "cardGap": 257.9101086508108,
+        "viewportGap": 108.40763190590872,
+        "center": [
+          767.9999923372765,
+          461.1847603267496
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.4899028052005,
+          313.37177809559114
+        ],
+        "gain": 0.724894106388092,
+        "spacingPx": [
+          26.961872684677807,
+          33.014002157996345,
+          39.182976587407
+        ],
+        "forkGapsPx": [
+          8.770622954152987,
+          10.268512791103692
+        ],
+        "forkMedianGreen": [
+          179.0,
+          162.5
+        ],
+        "lastTurnMedianGreen": 45.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7236416339874268,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9573025958813326,
+          5.829119721495957
+        ],
+        "cardGap": 257.90882658289524,
+        "viewportGap": 108.40742928543136,
+        "center": [
+          767.9999853797419,
+          461.18475160197494
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.4915885740875,
+          313.3710374114905
+        ],
+        "gain": 0.7236416339874268,
+        "spacingPx": [
+          26.956111532629965,
+          33.01051292265258,
+          39.183331095683485
+        ],
+        "forkGapsPx": [
+          8.77054365203046,
+          10.268338048139396
+        ],
+        "forkMedianGreen": [
+          178.5,
+          162.5
+        ],
+        "lastTurnMedianGreen": 45.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7223860621452332,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9572921174166678,
+          5.829129506478805
+        ],
+        "cardGap": 257.9076071306947,
+        "viewportGap": 108.40724375750221,
+        "center": [
+          767.9999990303355,
+          461.18473605189973
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.4931844370951,
+          313.3702721573832
+        ],
+        "gain": 0.7223860621452332,
+        "spacingPx": [
+          26.950344198431182,
+          33.00701697972761,
+          39.18368098961923
+        ],
+        "forkGapsPx": [
+          8.770463768164307,
+          10.268162616940074
+        ],
+        "forkMedianGreen": [
+          176.0,
+          162.0
+        ],
+        "lastTurnMedianGreen": 45.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7211273908615112,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9572821014758266,
+          5.829139318614168
+        ],
+        "cardGap": 257.90641211701393,
+        "viewportGap": 108.40696483866145,
+        "center": [
+          768.0000040065204,
+          461.18482117657817
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.4947119784721,
+          313.3694819031056
+        ],
+        "gain": 0.7211273908615112,
+        "spacingPx": [
+          26.944574345827988,
+          33.003514401504546,
+          39.184029234748934
+        ],
+        "forkGapsPx": [
+          8.770383491872941,
+          10.267986774299828
+        ],
+        "forkMedianGreen": [
+          176.0,
+          161.5
+        ],
+        "lastTurnMedianGreen": 45.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7198656797409058,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9572718120883894,
+          5.829148584042099
+        ],
+        "cardGap": 257.90523975402175,
+        "viewportGap": 108.40680986892846,
+        "center": [
+          768.0000081275871,
+          461.1847743555502
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.4961882798151,
+          313.36871247821597
+        ],
+        "gain": 0.7198656797409058,
+        "spacingPx": [
+          26.938800770312838,
+          33.001705175821535,
+          39.184377259826576
+        ],
+        "forkGapsPx": [
+          8.770303695500704,
+          10.267811464508865
+        ],
+        "forkMedianGreen": [
+          176.0,
+          162.0
+        ],
+        "lastTurnMedianGreen": 44.5
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7186009287834167,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9572617700556827,
+          5.829157569689533
+        ],
+        "cardGap": 257.90410342020834,
+        "viewportGap": 108.40659987075674,
+        "center": [
+          768.0000132624309,
+          461.184773500948
+        ],
+        "centerPeak": [
+          234.0,
+          244.0,
+          243.0
+        ],
+        "extent": [
+          293.4975928142286,
+          313.36795041490126
+        ],
+        "gain": 0.7186009287834167,
+        "spacingPx": [
+          26.933024022057218,
+          33.00029590247728,
+          39.18472657366388
+        ],
+        "forkGapsPx": [
+          8.770224371876848,
+          10.267636687517529
+        ],
+        "forkMedianGreen": [
+          176.5,
+          161.5
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7173330783843994,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9572522343801837,
+          5.829166786401558
+        ],
+        "cardGap": 257.9030049888007,
+        "viewportGap": 108.40640125908749,
+        "center": [
+          768.0000200739375,
+          461.18478258383186
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.49891679055565,
+          313.36714203159363
+        ],
+        "gain": 0.7173330783843994,
+        "spacingPx": [
+          26.927241952445428,
+          32.998879586550984,
+          39.18506906384745
+        ],
+        "forkGapsPx": [
+          8.770143925602506,
+          10.267460649057846
+        ],
+        "forkMedianGreen": [
+          176.0,
+          161.0
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7160621881484985,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.95724160875936,
+          5.829175488983975
+        ],
+        "cardGap": 257.90191444760603,
+        "viewportGap": 108.4061983382527,
+        "center": [
+          768.0000072553331,
+          461.1847862991724
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.50018476570926,
+          313.3663454557385
+        ],
+        "gain": 0.7160621881484985,
+        "spacingPx": [
+          26.921457608436558,
+          32.99746073237349,
+          39.18541377776725
+        ],
+        "forkGapsPx": [
+          8.770063914413292,
+          10.26728508561489
+        ],
+        "forkMedianGreen": [
+          175.5,
+          161.5
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7147881984710693,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9572152459315633,
+          5.829197207001675
+        ],
+        "cardGap": 257.9008511560362,
+        "viewportGap": 108.40596953349029,
+        "center": [
+          767.999997623296,
+          461.18480540080793
+        ],
+        "centerPeak": [
+          233.0,
+          243.0,
+          242.0
+        ],
+        "extent": [
+          293.5014005379395,
+          313.365571510119
+        ],
+        "gain": 0.7147881984710693,
+        "spacingPx": [
+          26.915670602298945,
+          32.9960408204435,
+          39.18575909907793
+        ],
+        "forkGapsPx": [
+          8.769984619884552,
+          10.267110375200918
+        ],
+        "forkMedianGreen": [
+          176.5,
+          161.0
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7135111689567566,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9571890780842898,
+          5.829224361980971
+        ],
+        "cardGap": 257.89982962711315,
+        "viewportGap": 108.40579652765769,
+        "center": [
+          767.9999916424306,
+          461.18477273642713
+        ],
+        "centerPeak": [
+          232.0,
+          242.0,
+          242.0
+        ],
+        "extent": [
+          293.50253440770757,
+          313.364782290027
+        ],
+        "gain": 0.7135111689567566,
+        "spacingPx": [
+          26.909878439840792,
+          32.99461595937569,
+          39.186102017012146
+        ],
+        "forkGapsPx": [
+          8.769904985819723,
+          10.266935228836436
+        ],
+        "forkMedianGreen": [
+          176.5,
+          160.5
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7122311592102051,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9571636015913407,
+          5.8292518450764605
+        ],
+        "cardGap": 257.898887962082,
+        "viewportGap": 108.40560878903784,
+        "center": [
+          768.0000200159097,
+          461.1847739008807
+        ],
+        "centerPeak": [
+          232.0,
+          242.0,
+          242.0
+        ],
+        "extent": [
+          293.5035741945853,
+          313.36394876088593
+        ],
+        "gain": 0.7122311592102051,
+        "spacingPx": [
+          26.904080553615124,
+          32.99318399690888,
+          39.186438658132715
+        ],
+        "forkGapsPx": [
+          8.769824383841591,
+          10.266759000795286
+        ],
+        "forkMedianGreen": [
+          176.5,
+          160.5
+        ],
+        "lastTurnMedianGreen": 45.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7109480500221252,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9571378471396987,
+          5.829278618077947
+        ],
+        "cardGap": 257.89790322739145,
+        "viewportGap": 108.40538669598641,
+        "center": [
+          767.9999956889434,
+          461.18478990357085
+        ],
+        "centerPeak": [
+          231.0,
+          242.0,
+          242.0
+        ],
+        "extent": [
+          293.5045919975513,
+          313.36315119197496
+        ],
+        "gain": 0.7109480500221252,
+        "spacingPx": [
+          26.89828278760612,
+          32.99175239795269,
+          39.18677999223905
+        ],
+        "forkGapsPx": [
+          8.769744825600311,
+          10.266583970513544
+        ],
+        "forkMedianGreen": [
+          176.5,
+          160.0
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7096619009971619,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9571122954033178,
+          5.829305230556562
+        ],
+        "cardGap": 257.897009049119,
+        "viewportGap": 108.4052031408985,
+        "center": [
+          768.0000148559508,
+          461.1847674122327
+        ],
+        "centerPeak": [
+          231.0,
+          241.0,
+          241.0
+        ],
+        "extent": [
+          293.5055116677669,
+          313.3623492089312
+        ],
+        "gain": 0.7096619009971619,
+        "spacingPx": [
+          26.89247896135753,
+          32.99031601228849,
+          39.187119055393666
+        ],
+        "forkGapsPx": [
+          8.769665312188264,
+          10.266408991221018
+        ],
+        "forkMedianGreen": [
+          175.5,
+          160.5
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7083727717399597,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9570871145073827,
+          5.829331866878221
+        ],
+        "cardGap": 257.89612470213524,
+        "viewportGap": 108.40498274058939,
+        "center": [
+          768.0000148561126,
+          461.18479298528814
+        ],
+        "centerPeak": [
+          231.0,
+          242.0,
+          242.0
+        ],
+        "extent": [
+          293.5063670352042,
+          313.3615197684324
+        ],
+        "gain": 0.7083727717399597,
+        "spacingPx": [
+          26.886671926732646,
+          32.98887417944846,
+          39.18745482619693
+        ],
+        "forkGapsPx": [
+          8.769585183609564,
+          10.266233322541032
+        ],
+        "forkMedianGreen": [
+          175.0,
+          160.5
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.7070805430412292,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9570616636861744,
+          5.829357805901683
+        ],
+        "cardGap": 257.895226487723,
+        "viewportGap": 108.40482139667324,
+        "center": [
+          767.9999853422078,
+          461.1847456811121
+        ],
+        "centerPeak": [
+          232.0,
+          242.0,
+          241.0
+        ],
+        "extent": [
+          293.50718958284426,
+          313.36071549230456
+        ],
+        "gain": 0.7070805430412292,
+        "spacingPx": [
+          26.880862639494215,
+          32.98743271263373,
+          39.187792578326935
+        ],
+        "forkGapsPx": [
+          8.769505759582804,
+          10.266058416969509
+        ],
+        "forkMedianGreen": [
+          176.5,
+          160.0
+        ],
+        "lastTurnMedianGreen": 44.0
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 224640,
+            "instances": 4,
+            "gain": 0.05000000074505806,
+            "opacity": 1
+          },
+          {
+            "indices": 3600,
+            "instances": 1,
+            "gain": 0.70578533411026,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 1103,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          3.9570368480062097,
+          5.829384012065872
+        ],
+        "cardGap": 257.8944358408902,
+        "viewportGap": 108.40460206365412,
+        "center": [
+          768.0000128682987,
+          461.18476423875643
+        ],
+        "centerPeak": [
+          232.0,
+          242.0,
+          241.0
+        ],
+        "extent": [
+          293.5079059740482,
+          313.3598886258815
+        ],
+        "gain": 0.70578533411026,
+        "spacingPx": [
+          26.8749714668161,
+          32.98598437935884,
+          39.188126744866224
+        ],
+        "forkGapsPx": [
+          8.76942597459372,
+          10.265883138760536
+        ],
+        "forkMedianGreen": [
+          174.5,
+          159.5
+        ],
+        "lastTurnMedianGreen": 43.5
+      }
+    ],
+    "clip": {
+      "label": "motion-llpegasi-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 46.1,
+          "hud": "05:14"
+        },
+        {
+          "visit": 56.1,
+          "hud": "05:04"
+        },
+        {
+          "visit": 66.1,
+          "hud": "04:54"
+        },
+        {
+          "visit": 76.1,
+          "hud": "04:44"
+        },
+        {
+          "visit": 86.1,
+          "hud": "04:34"
+        },
+        {
+          "visit": 96.1,
+          "hud": "04:24"
+        },
+        {
+          "visit": 106.1,
+          "hud": "04:14"
+        },
+        {
+          "visit": 116.1,
+          "hud": "04:04"
+        },
+        {
+          "visit": 126.1,
+          "hud": "03:54"
+        },
+        {
+          "visit": 136.1,
+          "hud": "03:44"
+        },
+        {
+          "visit": 146.1,
+          "hud": "03:34"
+        },
+        {
+          "visit": 156.1,
+          "hud": "03:24"
+        },
+        {
+          "visit": 166.1,
+          "hud": "03:14"
+        },
+        {
+          "visit": 176.1,
+          "hud": "03:04"
+        },
+        {
+          "visit": 186.1,
+          "hud": "02:54"
+        },
+        {
+          "visit": 196.1,
+          "hud": "02:44"
+        },
+        {
+          "visit": 206.1,
+          "hud": "02:34"
+        },
+        {
+          "visit": 216.1,
+          "hud": "02:24"
+        },
+        {
+          "visit": 226.1,
+          "hud": "02:14"
+        },
+        {
+          "visit": 236.1,
+          "hud": "02:04"
+        },
+        {
+          "visit": 246.1,
+          "hud": "01:54"
+        },
+        {
+          "visit": 256.1,
+          "hud": "01:44"
+        },
+        {
+          "visit": 266.1,
+          "hud": "01:34"
+        },
+        {
+          "visit": 276.1,
+          "hud": "01:24"
+        }
+      ]
+    }
+  },
+  "pa30": {
+    "historical": "baseline-pa30-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-pa30-outbound-r2-b360-tag-right-final",
+        "released": true,
+        "frames": {
+          "demo-early": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              3.505283668565613,
+              5.62351990982408
+            ],
+            "cardGap": 230.09963934507164,
+            "viewportGap": 71.41117228352823
+          },
+          "demo-view": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 382,
+            "frontOffscreen": 3095,
+            "behind": 0,
+            "depthRange": [
+              0.17876292606757724,
+              2.2615958339197455
+            ],
+            "cardGap": -159.77855147290484,
+            "viewportGap": -1222.8715085820768
+          },
+          "demo-reveal": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 390,
+            "frontOffscreen": 3950,
+            "behind": 1,
+            "depthRange": [
+              -0.012692794208069458,
+              2.112447799964618
+            ],
+            "cardGap": -158.28479417694984,
+            "viewportGap": -13292.78383090853
+          },
+          "demo-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.056134137227931,
+              6.175952084544687
+            ],
+            "cardGap": 255.3571644983832,
+            "viewportGap": 92.54958428121529,
+            "center": [
+              511.99995839395376,
+              464.9445816325891
+            ],
+            "centerPeak": [
+              128.0,
+              136.0,
+              145.0
+            ],
+            "extent": [
+              325.2997944961339,
+              321.42544240570885
+            ],
+            "nearestFilamentSamplePx": 1.647733085267206,
+            "longestPx": 37.65824591455853,
+            "medianRadialCos": 0.9991596862836173,
+            "outerCount": 47,
+            "outerMedianRedExcess": 28.0,
+            "redMidpointSamples": 629
+          },
+          "join-after": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.057042804672035,
+              6.176862557643253
+            ],
+            "cardGap": 255.38717742463916,
+            "viewportGap": 92.5821996716329,
+            "center": [
+              511.9999795053462,
+              464.9445465419124
+            ],
+            "centerPeak": [
+              128.0,
+              136.0,
+              145.0
+            ],
+            "extent": [
+              325.2398425865447,
+              321.3636093086164
+            ],
+            "nearestFilamentSamplePx": 1.6489930420712182,
+            "longestPx": 37.64992528218503,
+            "medianRadialCos": 0.999159682466668,
+            "outerCount": 47,
+            "outerMedianRedExcess": 28.0,
+            "redMidpointSamples": 630
+          },
+          "dwell-view": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.061207314394475,
+              6.176631035399015
+            ],
+            "cardGap": 255.59486108173235,
+            "viewportGap": 92.35213553542872,
+            "center": [
+              511.9999978789649,
+              464.94455691026434
+            ],
+            "centerPeak": [
+              129.0,
+              136.0,
+              145.0
+            ],
+            "extent": [
+              324.67018703289597,
+              321.6791214913403
+            ],
+            "nearestFilamentSamplePx": 1.8484182223121715,
+            "longestPx": 37.759520223211474,
+            "medianRadialCos": 0.9991525771119726,
+            "outerCount": 50,
+            "outerMedianRedExcess": 28.5,
+            "redMidpointSamples": 629
+          },
+          "dwell-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.065831416454451,
+              6.175933154145603
+            ],
+            "cardGap": 255.87915601067743,
+            "viewportGap": 92.13134532227821,
+            "center": [
+              511.99999807307404,
+              464.944561035251
+            ],
+            "centerPeak": [
+              128.0,
+              136.0,
+              145.0
+            ],
+            "extent": [
+              323.9539212343326,
+              321.9832631022111
+            ],
+            "nearestFilamentSamplePx": 3.2173746258004354,
+            "longestPx": 37.86623318293728,
+            "medianRadialCos": 0.9991542966872133,
+            "outerCount": 51,
+            "outerMedianRedExcess": 27.0,
+            "redMidpointSamples": 627
+          },
+          "departure-0s": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.073140462049851,
+              6.183242262708102
+            ],
+            "cardGap": 463.44971798427014,
+            "viewportGap": 92.3915179876002
+          }
+        }
+      },
+      "inbound": {
+        "label": "endpoint-pa30-inbound-r2-b3600-tag-right-final",
+        "released": true,
+        "frames": {
+          "card-clearance": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.052365767081384,
+              6.158050219419499
+            ],
+            "cardGap": 250.9158876567276,
+            "viewportGap": 91.80869578587908,
+            "center": [
+              511.99998469528686,
+              464.94453305042225
+            ],
+            "centerPeak": [
+              129.0,
+              137.0,
+              146.0
+            ],
+            "extent": [
+              330.11560056810845,
+              320.01095722035495
+            ],
+            "nearestFilamentSamplePx": 5.007305325624694,
+            "longestPx": 37.982951623774106,
+            "medianRadialCos": 0.9991491629818797,
+            "outerCount": 45,
+            "outerMedianRedExcess": 27.0,
+            "redMidpointSamples": 611
+          },
+          "dwell-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.052363067451498,
+              6.158052831057056
+            ],
+            "cardGap": 250.91574188172467,
+            "viewportGap": 91.80876431026616,
+            "center": [
+              511.9999956694544,
+              464.9445489644487
+            ],
+            "centerPeak": [
+              129.0,
+              137.0,
+              146.0
+            ],
+            "extent": [
+              330.1155295688238,
+              320.01100367904326
+            ],
+            "nearestFilamentSamplePx": 5.006514047062075,
+            "longestPx": 37.98298010930057,
+            "medianRadialCos": 0.9991491852768118,
+            "outerCount": 45,
+            "outerMedianRedExcess": 27.0,
+            "redMidpointSamples": 611
+          },
+          "departure-0s": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.077417132270907,
+              6.183106919774838
+            ],
+            "cardGap": 459.9261740419121,
+            "viewportGap": 92.64737160325649
+          }
+        }
+      },
+      "wide": {
+        "label": "endpoint-pa30-outbound-r2-b3600-tag-right-panorama",
+        "released": true,
+        "frames": {
+          "card-clearance": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.065826640431507,
+              6.175934247522847
+            ],
+            "cardGap": 1771.8788634643447,
+            "viewportGap": 92.13157080651786,
+            "center": [
+              1535.999966135787,
+              464.9445531142203
+            ],
+            "centerPeak": [
+              128.0,
+              136.0,
+              145.0
+            ],
+            "extent": [
+              323.9547156993824,
+              321.9829620032185
+            ],
+            "nearestFilamentSamplePx": 3.2152866716282107,
+            "longestPx": 37.866127125602674,
+            "medianRadialCos": 0.9991541342208815,
+            "outerCount": 51,
+            "outerMedianRedExcess": 27.0,
+            "redMidpointSamples": 628
+          },
+          "dwell-final": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.065831571114815,
+              6.175933371773066
+            ],
+            "cardGap": 1771.8791509287232,
+            "viewportGap": 92.1313674259203,
+            "center": [
+              1536.0000025143336,
+              464.9445423600095
+            ],
+            "centerPeak": [
+              128.0,
+              136.0,
+              145.0
+            ],
+            "extent": [
+              323.95392004872406,
+              321.98325640466857
+            ],
+            "nearestFilamentSamplePx": 3.2173746227135296,
+            "longestPx": 37.86623206823658,
+            "medianRadialCos": 0.9991542967201394,
+            "outerCount": 51,
+            "outerMedianRedExcess": 27.0,
+            "redMidpointSamples": 627
+          },
+          "departure-0s": {
+            "masks": [
+              0,
+              0,
+              -1
+            ],
+            "layers": [
+              {
+                "indices": 39024,
+                "instances": 1,
+                "gain": 1,
+                "opacity": 1
+              }
+            ],
+            "pointCount": 63,
+            "cardCovered": 0,
+            "frontOffscreen": 0,
+            "behind": 0,
+            "depthRange": [
+              4.073440815601218,
+              6.183542616259469
+            ],
+            "cardGap": 1704.6335543608661,
+            "viewportGap": 92.40218728855416
+          }
+        }
+      }
+    },
+    "geometry": {
+      "nearestHygPc": 1316.40327143841,
+      "nearestIndex": 504,
+      "anchorPc": [
+        856.5522990298509,
+        1869.0669028134823,
+        -1030.97376698761
+      ],
+      "pieces": 813,
+      "radiusArcsec": [
+        52.71504037114532,
+        90.95118590861348
+      ]
+    },
+    "outboundBeforeCard": {
+      "masks": [
+        0,
+        0,
+        -1
+      ],
+      "layers": [
+        {
+          "indices": 39024,
+          "instances": 1,
+          "gain": 1,
+          "opacity": 1
+        }
+      ],
+      "pointCount": 63,
+      "cardCovered": 61,
+      "frontOffscreen": 0,
+      "behind": 0,
+      "depthRange": [
+        4.057042804672035,
+        6.176862557643253
+      ],
+      "cardGap": -24.627020011183845,
+      "viewportGap": 92.5821996716329
+    },
+    "inboundBeforeCard": {
+      "masks": [
+        0,
+        0,
+        -1
+      ],
+      "layers": [
+        {
+          "indices": 39024,
+          "instances": 1,
+          "gain": 1,
+          "opacity": 1
+        }
+      ],
+      "pointCount": 63,
+      "cardCovered": 74,
+      "frontOffscreen": 0,
+      "behind": 0,
+      "depthRange": [
+        4.052365767081384,
+        6.158050219419499
+      ],
+      "cardGap": -25.03148822483604,
+      "viewportGap": 91.80869578587908
+    },
+    "sequence": [
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.057042804672035,
+          6.176862557643253
+        ],
+        "cardGap": 255.38717742463916,
+        "viewportGap": 92.5821996716329,
+        "center": [
+          511.9999795053462,
+          464.9445465419124
+        ],
+        "centerPeak": [
+          135.0,
+          136.0,
+          138.0
+        ],
+        "extent": [
+          325.2398425865447,
+          321.3636093086164
+        ],
+        "nearestFilamentSamplePx": 1.6489930420712182,
+        "longestPx": 37.64992528218503,
+        "medianRadialCos": 0.999159682466668,
+        "outerCount": 47,
+        "outerMedianRedExcess": 11.0,
+        "redMidpointSamples": 505
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.057118673333501,
+          6.176862367419916
+        ],
+        "cardGap": 255.39045315028102,
+        "viewportGap": 92.5776750011529,
+        "center": [
+          511.99998280614153,
+          464.94454773948974
+        ],
+        "centerPeak": [
+          134.0,
+          136.0,
+          135.0
+        ],
+        "extent": [
+          325.2302589329416,
+          321.3698049341996
+        ],
+        "nearestFilamentSamplePx": 1.6103492894257854,
+        "longestPx": 37.652062595413774,
+        "medianRadialCos": 0.9991592450527199,
+        "outerCount": 47,
+        "outerMedianRedExcess": 13.0,
+        "redMidpointSamples": 505
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.057341075910223,
+          6.176861221066881
+        ],
+        "cardGap": 255.4001883911393,
+        "viewportGap": 92.56448879875347,
+        "center": [
+          511.99999034812896,
+          464.9445582161213
+        ],
+        "centerPeak": [
+          135.0,
+          135.0,
+          137.0
+        ],
+        "extent": [
+          325.2019664091583,
+          321.38784068403294
+        ],
+        "nearestFilamentSamplePx": 1.5085220678637525,
+        "longestPx": 37.65829417275423,
+        "medianRadialCos": 0.9991579686884591,
+        "outerCount": 47,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 508
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.057612254058807,
+          6.1768579754365955
+        ],
+        "cardGap": 255.4122830659487,
+        "viewportGap": 92.54861145390339,
+        "center": [
+          512.0000094637635,
+          464.9445451220485
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          325.16709985513484,
+          321.4095984020902
+        ],
+        "nearestFilamentSamplePx": 1.4109766267022616,
+        "longestPx": 37.665818354959846,
+        "medianRadialCos": 0.9991564243954206,
+        "outerCount": 47,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 507
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.057885503592659,
+          6.176852487313353
+        ],
+        "cardGap": 255.4247654070224,
+        "viewportGap": 92.53276907274949,
+        "center": [
+          511.99999447315406,
+          464.944540242739
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          325.1315502412048,
+          321.4313030359019
+        ],
+        "nearestFilamentSamplePx": 1.3471774334907443,
+        "longestPx": 37.67333072020012,
+        "medianRadialCos": 0.999154879772985,
+        "outerCount": 47,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 501
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.058160833012746,
+          6.1768448520457655
+        ],
+        "cardGap": 255.43758937096175,
+        "viewportGap": 92.5169506446723,
+        "center": [
+          511.9999791561214,
+          464.94455218588075
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          325.0953417568829,
+          321.45295420318536
+        ],
+        "nearestFilamentSamplePx": 1.3220188435700344,
+        "longestPx": 37.680832651545174,
+        "medianRadialCos": 0.9991542081463325,
+        "outerCount": 47,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 508
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.058438187070908,
+          6.176834845162688
+        ],
+        "cardGap": 255.45074810684127,
+        "viewportGap": 92.50117416036153,
+        "center": [
+          511.9999754308043,
+          464.9445568435463
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          325.05846722842523,
+          321.4745719633233
+        ],
+        "nearestFilamentSamplePx": 1.337692763970624,
+        "longestPx": 37.688324063528064,
+        "medianRadialCos": 0.9991538050854185,
+        "outerCount": 48,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 515
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.058717806496465,
+          6.176822852735879
+        ],
+        "cardGap": 255.46419390752249,
+        "viewportGap": 92.4854618196274,
+        "center": [
+          512.0000437249864,
+          464.94454545301426
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          325.0208914551241,
+          321.4961269517246
+        ],
+        "nearestFilamentSamplePx": 1.3928130142546147,
+        "longestPx": 37.69580145342526,
+        "medianRadialCos": 0.9991533980795214,
+        "outerCount": 48,
+        "outerMedianRedExcess": 11.5,
+        "redMidpointSamples": 515
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.058999652224448,
+          6.17680886928504
+        ],
+        "cardGap": 255.478096148502,
+        "viewportGap": 92.46979802145222,
+        "center": [
+          512.0000168381567,
+          464.9445343376282
+        ],
+        "centerPeak": [
+          136.0,
+          136.0,
+          137.0
+        ],
+        "extent": [
+          324.9826225298541,
+          321.51761622654146
+        ],
+        "nearestFilamentSamplePx": 1.456512535355526,
+        "longestPx": 37.703265327821455,
+        "medianRadialCos": 0.99915326597915,
+        "outerCount": 48,
+        "outerMedianRedExcess": 11.5,
+        "redMidpointSamples": 514
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.059283379926856,
+          6.176792371555059
+        ],
+        "cardGap": 255.49234036182497,
+        "viewportGap": 92.45413387596523,
+        "center": [
+          511.9999785528068,
+          464.94454935090874
+        ],
+        "centerPeak": [
+          134.0,
+          135.0,
+          137.0
+        ],
+        "extent": [
+          324.943720722004,
+          321.53908443495897
+        ],
+        "nearestFilamentSamplePx": 1.5174307326666172,
+        "longestPx": 37.71072235154076,
+        "medianRadialCos": 0.9991525722354953,
+        "outerCount": 48,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 516
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.05956955227579,
+          6.176774101145146
+        ],
+        "cardGap": 255.50688780896144,
+        "viewportGap": 92.43854733556373,
+        "center": [
+          512.0000108585377,
+          464.9445455772358
+        ],
+        "centerPeak": [
+          137.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          324.9040956621078,
+          321.5604705365098
+        ],
+        "nearestFilamentSamplePx": 1.576616646671229,
+        "longestPx": 37.718161574523755,
+        "medianRadialCos": 0.9991521533533708,
+        "outerCount": 48,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 514
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.05985764291896,
+          6.176753435151244
+        ],
+        "cardGap": 255.5218143819891,
+        "viewportGap": 92.42299033530662,
+        "center": [
+          512.00000591509,
+          464.9445501177495
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          141.0
+        ],
+        "extent": [
+          324.86381309277886,
+          321.58181377266726
+        ],
+        "nearestFilamentSamplePx": 1.634802112817253,
+        "longestPx": 37.72558954543751,
+        "medianRadialCos": 0.9991565781401633,
+        "outerCount": 49,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 518
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.060147954618858,
+          6.176730763183492
+        ],
+        "cardGap": 255.53709708176143,
+        "viewportGap": 92.40750342420233,
+        "center": [
+          512.0000064220137,
+          464.9445342465386
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          141.0
+        ],
+        "extent": [
+          324.82283392474744,
+          321.6030909246666
+        ],
+        "nearestFilamentSamplePx": 1.6820470972626813,
+        "longestPx": 37.733002851109035,
+        "medianRadialCos": 0.999158129520176,
+        "outerCount": 49,
+        "outerMedianRedExcess": 13.0,
+        "redMidpointSamples": 517
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.060440370014108,
+          6.176705881032865
+        ],
+        "cardGap": 255.55272847990864,
+        "viewportGap": 92.39202624620214,
+        "center": [
+          512.000009247206,
+          464.9445403266916
+        ],
+        "centerPeak": [
+          135.0,
+          136.0,
+          140.0
+        ],
+        "extent": [
+          324.7811812911472,
+          321.62433509043143
+        ],
+        "nearestFilamentSamplePx": 1.7298019139817424,
+        "longestPx": 37.7404058365,
+        "medianRadialCos": 0.9991536806992614,
+        "outerCount": 49,
+        "outerMedianRedExcess": 13.0,
+        "redMidpointSamples": 515
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.060734858361831,
+          6.176678781837035
+        ],
+        "cardGap": 255.56873594960825,
+        "viewportGap": 92.37660379444435,
+        "center": [
+          511.9999869896985,
+          464.9445372271302
+        ],
+        "centerPeak": [
+          140.0,
+          140.0,
+          142.0
+        ],
+        "extent": [
+          324.73885795029685,
+          321.64552324539704
+        ],
+        "nearestFilamentSamplePx": 1.7794751720132642,
+        "longestPx": 37.7477961460329,
+        "medianRadialCos": 0.9991516106928222,
+        "outerCount": 49,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 515
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.061031273343947,
+          6.176649213022032
+        ],
+        "cardGap": 255.58503693876548,
+        "viewportGap": 92.3611881769931,
+        "center": [
+          512.0000149286362,
+          464.94455482393647
+        ],
+        "centerPeak": [
+          137.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          324.69587633340296,
+          321.6666869124152
+        ],
+        "nearestFilamentSamplePx": 1.8228305430523262,
+        "longestPx": 37.75517599816235,
+        "medianRadialCos": 0.9991518593443904,
+        "outerCount": 50,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 519
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.061330280744381,
+          6.176618101674231
+        ],
+        "cardGap": 255.60175903550294,
+        "viewportGap": 92.34585961256357,
+        "center": [
+          511.999990679738,
+          464.9445504144562
+        ],
+        "centerPeak": [
+          135.0,
+          136.0,
+          139.0
+        ],
+        "extent": [
+          324.6521852036053,
+          321.6877567349302
+        ],
+        "nearestFilamentSamplePx": 1.8630532824588406,
+        "longestPx": 37.76253768043037,
+        "medianRadialCos": 0.9991530752531772,
+        "outerCount": 50,
+        "outerMedianRedExcess": 12.5,
+        "redMidpointSamples": 522
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.061631058817148,
+          6.176584364745195
+        ],
+        "cardGap": 255.61877822978272,
+        "viewportGap": 92.33055506305789,
+        "center": [
+          512.0000131643055,
+          464.94455374201084
+        ],
+        "centerPeak": [
+          135.0,
+          136.0,
+          139.0
+        ],
+        "extent": [
+          324.60783521483114,
+          321.7087949911901
+        ],
+        "nearestFilamentSamplePx": 1.9083829385436961,
+        "longestPx": 37.76988778346144,
+        "medianRadialCos": 0.9991542865174033,
+        "outerCount": 50,
+        "outerMedianRedExcess": 12.0,
+        "redMidpointSamples": 524
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.0619342666952925,
+          6.176548873879749
+        ],
+        "cardGap": 255.63621190964784,
+        "viewportGap": 92.31530981621358,
+        "center": [
+          511.9999892472499,
+          464.94455524985653
+        ],
+        "centerPeak": [
+          137.0,
+          138.0,
+          142.0
+        ],
+        "extent": [
+          324.5627869915489,
+          321.7297512527331
+        ],
+        "nearestFilamentSamplePx": 1.9421075176225007,
+        "longestPx": 37.77722256549153,
+        "medianRadialCos": 0.9991554932800113,
+        "outerCount": 50,
+        "outerMedianRedExcess": 13.5,
+        "redMidpointSamples": 523
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.062239409223993,
+          6.176511003786633
+        ],
+        "cardGap": 255.6539632871063,
+        "viewportGap": 92.3001055696235,
+        "center": [
+          511.999997979098,
+          464.94454540604687
+        ],
+        "centerPeak": [
+          133.0,
+          134.0,
+          140.0
+        ],
+        "extent": [
+          324.51706467039867,
+          321.75068311607265
+        ],
+        "nearestFilamentSamplePx": 1.9906487109710806,
+        "longestPx": 37.78454538412999,
+        "medianRadialCos": 0.999156695396129,
+        "outerCount": 50,
+        "outerMedianRedExcess": 12.5,
+        "redMidpointSamples": 517
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.062546500060818,
+          6.176470695452197
+        ],
+        "cardGap": 255.67207079181787,
+        "viewportGap": 92.28491931428596,
+        "center": [
+          511.9999956474485,
+          464.944557858036
+        ],
+        "centerPeak": [
+          138.0,
+          139.0,
+          144.0
+        ],
+        "extent": [
+          324.47068516693287,
+          321.7715667845297
+        ],
+        "nearestFilamentSamplePx": 2.05295336080871,
+        "longestPx": 37.79185480452872,
+        "medianRadialCos": 0.9991526058886321,
+        "outerCount": 50,
+        "outerMedianRedExcess": 13.0,
+        "redMidpointSamples": 527
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.062856142627518,
+          6.176428818072945
+        ],
+        "cardGap": 255.69054251821206,
+        "viewportGap": 92.26983124163041,
+        "center": [
+          512.0000025104379,
+          464.9445337870628
+        ],
+        "centerPeak": [
+          136.0,
+          137.0,
+          139.0
+        ],
+        "extent": [
+          324.42359501103624,
+          321.7923625953991
+        ],
+        "nearestFilamentSamplePx": 2.1278165487524463,
+        "longestPx": 37.79914768341811,
+        "medianRadialCos": 0.9991527381611471,
+        "outerCount": 50,
+        "outerMedianRedExcess": 12.5,
+        "redMidpointSamples": 525
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.06316760468053,
+          6.176384373630561
+        ],
+        "cardGap": 255.70937791172196,
+        "viewportGap": 92.25473008061488,
+        "center": [
+          511.9999922643038,
+          464.944545721442
+        ],
+        "centerPeak": [
+          133.0,
+          137.0,
+          141.0
+        ],
+        "extent": [
+          324.3758430672855,
+          321.8131413968171
+        ],
+        "nearestFilamentSamplePx": 2.213956091935456,
+        "longestPx": 37.80642951083497,
+        "medianRadialCos": 0.9991507872103781,
+        "outerCount": 50,
+        "outerMedianRedExcess": 13.0,
+        "redMidpointSamples": 520
+      },
+      {
+        "masks": [
+          0,
+          0,
+          -1
+        ],
+        "layers": [
+          {
+            "indices": 39024,
+            "instances": 1,
+            "gain": 1,
+            "opacity": 1
+          }
+        ],
+        "pointCount": 63,
+        "cardCovered": 0,
+        "frontOffscreen": 0,
+        "behind": 0,
+        "depthRange": [
+          4.063481332633759,
+          6.176337987466057
+        ],
+        "cardGap": 255.72856169055558,
+        "viewportGap": 92.23969636225092,
+        "center": [
+          511.9999870212589,
+          464.9445438130026
+        ],
+        "centerPeak": [
+          168.0,
+          173.0,
+          179.0
+        ],
+        "extent": [
+          324.3274175259053,
+          321.83384921272165
+        ],
+        "nearestFilamentSamplePx": 2.310116430792312,
+        "longestPx": 37.81369603466722,
+        "medianRadialCos": 0.9991529911960575,
+        "outerCount": 51,
+        "outerMedianRedExcess": 13.0,
+        "redMidpointSamples": 531
+      }
+    ],
+    "clip": {
+      "label": "motion-pa30-outbound-r2-b360-seek-at-clip-start-tag-right-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 48.1,
+          "hud": "05:12"
+        },
+        {
+          "visit": 58.1,
+          "hud": "05:02"
+        },
+        {
+          "visit": 68.1,
+          "hud": "04:52"
+        },
+        {
+          "visit": 78.1,
+          "hud": "04:42"
+        },
+        {
+          "visit": 88.1,
+          "hud": "04:32"
+        },
+        {
+          "visit": 98.1,
+          "hud": "04:22"
+        },
+        {
+          "visit": 108.1,
+          "hud": "04:12"
+        },
+        {
+          "visit": 118.1,
+          "hud": "04:02"
+        },
+        {
+          "visit": 128.1,
+          "hud": "03:52"
+        },
+        {
+          "visit": 138.1,
+          "hud": "03:42"
+        },
+        {
+          "visit": 148.1,
+          "hud": "03:32"
+        },
+        {
+          "visit": 158.1,
+          "hud": "03:22"
+        },
+        {
+          "visit": 168.1,
+          "hud": "03:12"
+        },
+        {
+          "visit": 178.1,
+          "hud": "03:02"
+        },
+        {
+          "visit": 188.1,
+          "hud": "02:52"
+        },
+        {
+          "visit": 198.1,
+          "hud": "02:42"
+        },
+        {
+          "visit": 208.1,
+          "hud": "02:32"
+        },
+        {
+          "visit": 218.1,
+          "hud": "02:22"
+        },
+        {
+          "visit": 228.1,
+          "hud": "02:12"
+        },
+        {
+          "visit": 238.1,
+          "hud": "02:02"
+        },
+        {
+          "visit": 248.1,
+          "hud": "01:52"
+        },
+        {
+          "visit": 258.1,
+          "hud": "01:42"
+        },
+        {
+          "visit": 268.1,
+          "hud": "01:32"
+        },
+        {
+          "visit": 278.1,
+          "hud": "01:22"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Universe": {
+    "baseCommit": "8c18641fa32647089e42706eb5b07890c516e72e",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C18.ts"
+    ],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "6d9f0871a42189854f3a50f01c92e457ee815d92",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-18/capture.py",
+      "DeveloperTools/remediation04-stage04c-18/layers.js",
+      "DeveloperTools/remediation04-stage04c-18/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-18.md",
+      "development/remediation04-stage04c-18/README.md",
+      "development/remediation04-stage04c-18/numeric/browser-review.json",
+      "development/remediation04-stage04c-18/numeric/inventory.json",
+      "development/remediation04-stage04c-18/numeric/protected-state.json",
+      "development/remediation04-stage04c-18/numeric/provenance.json",
+      "development/remediation04-stage04c-18/numeric/roster.json",
+      "development/remediation04-stage04c-18/numeric/validation.json",
+      "development/remediation04-stage04c-18/visual-review/llpegasi-board.jpg",
+      "development/remediation04-stage04c-18/visual-review/llpegasi-motion.webp",
+      "development/remediation04-stage04c-18/visual-review/pa30-board.jpg",
+      "development/remediation04-stage04c-18/visual-review/pa30-motion.webp"
+    ],
+    "changedFileCount": 20
+  }
+}
