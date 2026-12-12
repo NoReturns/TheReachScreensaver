@@ -66,17 +66,21 @@ const STAGE04C20 = Object.keys(modules.camera04C20?.CAMERA_OBSERVATIONS_04C20 ??
 const STAGE04C21 = Object.keys(modules.camera04C21?.CAMERA_OBSERVATIONS_04C21 ?? {}).map(id => id + '@2');
 const STAGE04C22 = Object.keys(modules.camera04C22?.CAMERA_OBSERVATIONS_04C22 ?? {}).map(id => id + '@2');
 const STAGE04C23 = Object.keys(modules.camera04C23?.CAMERA_OBSERVATIONS_04C23 ?? {}).map(id => id + '@2');
+const STAGE04C25 = ['arrokoth@2', 'l-v16-ar-scorpii@2', 'l-v13-ngc300ulx1@2'];
 const STAGE04C24 = Object.keys(modules.camera04C24?.CAMERA_OBSERVATIONS_04C24 ?? {}).map(id => id + '@2');
 assert.deepEqual(candidates.map(recipes.recipeKey).sort(), ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'comet-67p@3',
   'l-v17-epsaur@2', 'l-v17-gworionis@2', 'l-v17-hh211@2', 'l-v17-luhman16@2', 'l-v17-ss433@2', 'l-v17-wasp121@2', 'sagittarius-a@2',
-  ...(stage04b2 ? STAGE04B2 : []), ...STAGE04B3, ...STAGE04B4, ...STAGE04B5, ...STAGE04C1, ...STAGE04C2, ...STAGE04C3, ...STAGE04C4, ...STAGE04C5, ...STAGE04C6, ...STAGE04C7, ...STAGE04C8, ...STAGE04C9, ...STAGE04C10, ...STAGE04C11, ...STAGE04C12, ...STAGE04C13, ...STAGE04C14, ...STAGE04C15, ...STAGE04C16, ...STAGE04C17, ...STAGE04C18, ...STAGE04C19, ...STAGE04C20, ...STAGE04C21, ...STAGE04C22, ...STAGE04C23, ...STAGE04C24].sort());
+  ...(stage04b2 ? STAGE04B2 : []), ...STAGE04B3, ...STAGE04B4, ...STAGE04B5, ...STAGE04C1, ...STAGE04C2, ...STAGE04C3, ...STAGE04C4, ...STAGE04C5, ...STAGE04C6, ...STAGE04C7, ...STAGE04C8, ...STAGE04C9, ...STAGE04C10, ...STAGE04C11, ...STAGE04C12, ...STAGE04C13, ...STAGE04C14, ...STAGE04C15, ...STAGE04C16, ...STAGE04C17, ...STAGE04C18, ...STAGE04C19, ...STAGE04C20, ...STAGE04C21, ...STAGE04C22, ...STAGE04C23, ...STAGE04C24, ...STAGE04C25].sort());
 for (const def of candidates) {
   const first = registry.get(def.recipeId).get(1);
   assert.equal(def.status, 'candidate');
   assert.equal(def.demonstrationSeconds, first.demonstrationSeconds, def.recipeId + ' demonstration unchanged');
   if (def.kind === 'alpha-binary') assert.equal(def.shots, first.shots, 'Alpha revision 2 shares the frozen revision 1 shot table');
   if (def.kind === 'sagittarius') assert.equal(def.sequence, first.sequence, 'Sgr A* revision 2 shares the frozen revision 1 segments');
-  if (STAGE04C24.includes(recipes.recipeKey(def))) {
+  if (STAGE04C25.includes(recipes.recipeKey(def))) {
+    assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-24').revision, 1);
+    assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-25').revision, 2);
+  } else if (STAGE04C24.includes(recipes.recipeKey(def))) {
     assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-23').revision, 1);
     assert.equal(timing.timingRecipe(def.destinationId, 'candidate-04c-24').revision, 2);
   } else if (STAGE04C23.includes(recipes.recipeKey(def))) {

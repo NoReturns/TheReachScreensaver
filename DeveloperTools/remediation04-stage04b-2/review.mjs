@@ -43,7 +43,7 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16', '04c-17', '04c-18', '04c-19', '04c-20', '04c-21', '04c-22', '04c-23', '04c-24'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16', '04c-17', '04c-18', '04c-19', '04c-20', '04c-21', '04c-22', '04c-23', '04c-24', '04c-25'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
@@ -51,10 +51,11 @@ const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const v13LandmarkBatch = batch === '04c-6';
+const finalBatch = batch === '04c-25';
 const scaleBatch = batch === '04c-24';
 const fieldBatch = batch === '04c-23';
 const oneSided = batch === '04c-22';
-const sharedShots = batch === '04c-21' || oneSided || fieldBatch || scaleBatch;
+const sharedShots = batch === '04c-21' || oneSided || fieldBatch || scaleBatch || finalBatch;
 const v13Stage4Batch = batch === '04c-20';
 const v15Batch = batch === '04c-19';
 const fineBatch = batch === '04c-18';
@@ -217,6 +218,8 @@ const projectionProbe = args.includes('--projection-probe');
 if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
   throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
+  : finalBatch ? { arrokoth: { id: 'arrokoth', beat: .5 }, arsco: { id: 'l-v16-ar-scorpii', beat: .5 },
+      ulx: { id: 'l-v13-ngc300ulx1', beat: .5 } }
   : scaleBatch ? { dragon: { id: 'l-v16-dragon-arc', beat: .48 }, zigzag: { id: 'l-v16-zigzag', beat: .53 },
       '3c236': { id: 'l-v16-3c236', beat: .57 }, '3c279': { id: 'l-v16-3c279', beat: .57 } }
   : fieldBatch ? { nova: { id: 'l-v12-m31nova', beat: .465 }, sn1885a: { id: 'l-v13-sn1885a', beat: .45 },
@@ -322,12 +325,17 @@ if (cameraLed) {
   POINTS.catalogue = { ...Object.fromEntries([.01, .20, .40, .60, .80].map(value => ['demo-' + value, D * value])),
     ...POINTS.chronology, 'departure-5s': observationSeconds + 5 };
 }
-if (oneSided || fieldBatch || scaleBatch) {
+if (oneSided || fieldBatch || scaleBatch || finalBatch) {
   POINTS.chronology['departure-5s'] = observationSeconds + 5;
   POINTS.chronology['settling'] = D + 12;
   if (subjectName === 'pds70') POINTS.coverage = { close: D * .72, terminal: D + 180 };
 }
 if (sharedShots) POINTS.identity = { transition: D * (subjectName === 'cloud9' ? .23 : .32), terminal: D + 30 };
+if (finalBatch) {
+  const period = subjectName === 'arsco' ? 8.8 : subjectName === 'ulx' ? 36 * Math.PI / 31 : 15.4453 * 6 * .86;
+  POINTS.identity = { early: D * .08, middle: D * .5, before: D - .01, after: D + .01,
+    quarter: D + period / 4, half: D + period / 2, cycle: D + period, terminal: D + 180 };
+}
 if (scaleBatch) {
   const sequence = { dragon: [.12, .475, .82], zigzag: [.1, .5, .95],
     '3c236': [.1, .3, .41, .57, .78, .88, .99], '3c279': [.1, .3, .4, .57, .78, .88, .99] };
@@ -378,7 +386,7 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[scaleBatch ? 'STAGE04C24_DIST' : fieldBatch ? 'STAGE04C23_DIST' : oneSided ? 'STAGE04C22_DIST' : sharedShots ? 'STAGE04C21_DIST' : v13Stage4Batch ? 'STAGE04C20_DIST' : v15Batch ? 'STAGE04C19_DIST' : fineBatch ? 'STAGE04C18_DIST' : legacyBatch ? 'STAGE04C17_DIST' : stage3Batch ? 'STAGE04C16_DIST' : galaxyBatch ? 'STAGE04C15_DIST' : observingBatch ? 'STAGE04C14_DIST' : lensBatch ? 'STAGE04C13_DIST' : radioBatch ? 'STAGE04C12_DIST' : gasBatch ? 'STAGE04C11_DIST' : morphologyBatch ? 'STAGE04C10_DIST' : spectralBatch ? 'STAGE04C9_DIST' : bandBatch ? 'STAGE04C8_DIST' : surveyBatch ? 'STAGE04C7_DIST' : v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[finalBatch ? 'STAGE04C25_DIST' : scaleBatch ? 'STAGE04C24_DIST' : fieldBatch ? 'STAGE04C23_DIST' : oneSided ? 'STAGE04C22_DIST' : sharedShots ? 'STAGE04C21_DIST' : v13Stage4Batch ? 'STAGE04C20_DIST' : v15Batch ? 'STAGE04C19_DIST' : fineBatch ? 'STAGE04C18_DIST' : legacyBatch ? 'STAGE04C17_DIST' : stage3Batch ? 'STAGE04C16_DIST' : galaxyBatch ? 'STAGE04C15_DIST' : observingBatch ? 'STAGE04C14_DIST' : lensBatch ? 'STAGE04C13_DIST' : radioBatch ? 'STAGE04C12_DIST' : gasBatch ? 'STAGE04C11_DIST' : morphologyBatch ? 'STAGE04C10_DIST' : spectralBatch ? 'STAGE04C9_DIST' : bandBatch ? 'STAGE04C8_DIST' : surveyBatch ? 'STAGE04C7_DIST' : v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
   ?? resolve(artifacts, sharedShots ? 'recipe-host/dist' : v13Stage4Batch ? 'app-right/dist' : v15Batch ? 'app-centered/dist' : fineBatch ? 'app-right/dist' : legacyBatch || stage3Batch || galaxyBatch || observingBatch || lensBatch || radioBatch || gasBatch || morphologyBatch || spectralBatch ? 'app-cards/dist' : bandBatch ? 'app-review/dist' : landmarkBatch ? 'app-final/dist'
     : specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
@@ -468,6 +476,7 @@ try {
     source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-5/landmark-probe.js'), 'utf8')
       + (sharedShots || v13Stage4Batch || v15Batch || fineBatch || legacyBatch || stage3Batch || galaxyBatch ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-15/masks.js'), 'utf8') : '')
       + (sharedShots && set === 'identity' ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-21/identity.js'), 'utf8') : '')
+      + (finalBatch ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-25/probe.js'), 'utf8') : '')
       + (scaleBatch && set === 'identity' ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-24/scale.js'), 'utf8') : '')
       + (fieldBatch && set === 'identity' ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-23/field.js'), 'utf8') : '')
       + (oneSided && set === 'coverage' ? 'window.__coverageTest = true;' : '')
@@ -496,6 +505,7 @@ try {
   async function sampleLandmark() {
     return js(`new Promise(resolve => {
       __landmarkProbe.draws = [];
+      ${finalBatch ? 'delete __landmarkProbe.surface; delete __landmarkProbe.emission;' : ''}
       if (__landmarkProbe.traces) __landmarkProbe.traces = [];
       delete __landmarkProbe.catalogue;
       ${sharedShots && set === 'identity' ? '__landmarkProbe.fields = []; delete __landmarkProbe.subject; delete __landmarkProbe.planes;' : ''}
@@ -582,6 +592,12 @@ try {
   if (catalogueProbe || (projectionProbe && set === 'catalogue')) {
     await js(`__reachTiming.seek(${Math.max(0, cruise.duration - cruise.elapsed - .1)})`);
     await shot('incoming-cruise');
+  }
+  if (finalBatch && subjectName === 'arrokoth' && tag.startsWith('prepared')) {
+    await js(`__reachTiming.seek(${Math.max(0, cruise.duration - cruise.elapsed - .1)})`);
+    const ready = () => js("window.__reachReadiness.snapshot().find(row => row.subject === 'irregular:arrokoth') ?? null");
+    await poll(async () => (await ready())?.milestones['program-ready'] !== undefined, 'Arrokoth preparation', 20000);
+    record.cruiseReadiness = await ready();
   }
   if (mode === 'coldrestore' && subjectName === 'refsdal') {
     // Render the held cruise long enough to exercise the same asynchronous prewarm as a live approach.

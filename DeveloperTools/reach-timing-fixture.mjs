@@ -91,6 +91,8 @@ export async function directorFixture() {
         ['fieldSamples', 'src/reach/ReachV16Stage2Samples.ts'], ['fieldRng', 'src/gen/SystemGenerator.ts'],
         ['fieldFrames', 'src/math/frames.ts'],
         ['camera04C23', 'src/reach/recipes/CameraObservation04C23.ts'],
+        ['irregularMesh', 'src/render/irregular/mesh.ts'], ['shapes', 'src/render/irregular/shapes.ts'],
+        ['funnelSamples', 'src/reach/ReachV13Stage3Samples.ts'],
         ['radioSamples', 'src/reach/ReachV16Stage3Samples.ts'],
         ['lensSamples', 'src/reach/ReachV16Stage4Samples.ts'],
         ['camera04C24', 'src/reach/recipes/CameraObservation04C24.ts'],

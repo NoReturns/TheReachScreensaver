@@ -1,0 +1,47 @@
+{
+  "Universe": {
+    "baseCommit": "4c99463331e0e66734329f19d44e6a10c1457449",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/ReachStage1View.ts",
+      "src/reach/ReachVoyageDirector.ts",
+      "src/reach/recipes/PeriodicObservation04B4.ts"
+    ],
+    "untracked": [],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "b2ab474d97d98b1f12b0a12fa08432a7bd93d67e",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-25/capture.py",
+      "DeveloperTools/remediation04-stage04c-25/geometry.mjs",
+      "DeveloperTools/remediation04-stage04c-25/package-review.py",
+      "DeveloperTools/remediation04-stage04c-25/probe.js",
+      "DeveloperTools/remediation04-stage04c-25/timing.mjs",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-25.md",
+      "development/remediation04-stage04c-25/README.md",
+      "development/remediation04-stage04c-25/numeric/browser-review.json",
+      "development/remediation04-stage04c-25/numeric/geometry.json",
+      "development/remediation04-stage04c-25/numeric/inventory.json",
+      "development/remediation04-stage04c-25/numeric/protected-state.json",
+      "development/remediation04-stage04c-25/numeric/provenance.json",
+      "development/remediation04-stage04c-25/numeric/roster.json",
+      "development/remediation04-stage04c-25/numeric/validation.json",
+      "development/remediation04-stage04c-25/visual-review/arrokoth-board.jpg",
+      "development/remediation04-stage04c-25/visual-review/arrokoth-motion.webp",
+      "development/remediation04-stage04c-25/visual-review/arsco-board.jpg",
+      "development/remediation04-stage04c-25/visual-review/arsco-motion.webp",
+      "development/remediation04-stage04c-25/visual-review/ulx-board.jpg",
+      "development/remediation04-stage04c-25/visual-review/ulx-motion.webp"
+    ],
+    "changedFileCount": 24
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "universeSource": {
+    "src/reach/ReachRecipeRevisions.ts": "dd920eedbb24c0ce37f6c6152545b1cdbad845263ac79c4fceb9f3bde0cfbec4",
+    "src/reach/ReachStage1View.ts": "71c65933f5f51b370c29a21ac00e044f4b9445074c252911783a848a2709e7a0",
+    "src/reach/ReachVoyageDirector.ts": "adda586fd9aba3fa8a1dd7e3de6b74cd339ae0911901677755d568ed48709c13",
+    "src/reach/recipes/PeriodicObservation04B4.ts": "b7edc01818f5da2ac90e19083e1ba6b5a34579f255d01538ef5e42d9e04ad5b4"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "ec9c6c8c72c74627d5e1aff2dca9a686071b181dc42bcea754718cfc9016fe3d",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "c29614b3dc5561c0eca4b4b3957e287dca958958a7c92392a8d3deec3fa2ae75",
+    "DeveloperTools/test-reach-recipes.mjs": "3f752378d73ad47407fb305faf3a5ff5fc821bf8fb440b19f62a6e7b9b465fd9",
+    "DeveloperTools/remediation04-stage04c-25/capture.py": "3f288fb22b9804999014cdd6bc261df298f527c719add857887dc13f2b6235a2",
+    "DeveloperTools/remediation04-stage04c-25/geometry.mjs": "da0ffd554ec45d03672359de7db5fcab76ea5c79e1a75908df5d3a1140e5e081",
+    "DeveloperTools/remediation04-stage04c-25/package-review.py": "b849f14de312bced64470df7d8ff2b2b8dbc8819f7f58dbab5097fd4b5db2e38",
+    "DeveloperTools/remediation04-stage04c-25/probe.js": "3ad147fc6233e4fcf9630979c96fc65ff18fb530bcc444b95e5ff3c1ed13fd25",
+    "DeveloperTools/remediation04-stage04c-25/timing.mjs": "f81ac4a302a2d328fcfbf5db898b4bc4074d6aa861ac5f40eef75bf8f2a38412"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "reusedIdentitySha256": "56d0c2d29ede5d8212353b808c2846e015c556797f204714d3453c865e4be11b",
+  "reusedMasksSha256": "6a1e9116257969d8b87ffd7cf3abc5ff9cd59a1df8c01791d7e959cd4038fb1f",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "8b4844c91dabe9bafa3c0e0bd0fd8f4cc81520b12e0ac31d89bbc55013df8e2e"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "8666ae157a86cdd0f1b6fe268b2bafce6d7912e98a3cba5c3a37aa304f6664cd"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "1905cf0ca0d75780c2c2cac039a74eb65c2a8ca64c9bf5deece5754ca0c312e7"
+    }
+  },
+  "captureBuilds": {
+    "allCandidates": "candidateReview",
+    "baseline": "checkpointReview"
+  },
+  "archiveSha256": "828c7f31bbe6751cb8c540a560281f249d355cb0661132dd76c375129a5557ac",
+  "media": {
+    "arrokoth-board.jpg": "8831f517e4c65bbe8bdd7cf78f516257b06f4cde24da686d942e61f29c433dbc",
+    "arrokoth-motion.webp": "c4cbdc1f7dcfdffe0fe81ec7e3b1e6c455ced06324ea7bea9d42abcdb0742e52",
+    "arsco-board.jpg": "c34cabb00c6cda81e4f8647c76b311ba45e91b5b428b75e8181ab7e6db2a1ead",
+    "arsco-motion.webp": "b49512e22e600664021125ec6e350faf65f69bbcd5a9cac04aa52cd51c865eb0",
+    "ulx-board.jpg": "b3cea866ca1337df986a73b211e5fc09dd92b2a9b4df9ad9d32511cc810f1718",
+    "ulx-motion.webp": "1add42d3db5777d7519d196ddb3387aa58dc9964d40043efb4678776435de1d1"
+  }
+}

@@ -966,6 +966,18 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-24 report](REACH-V17-REMEDIATION-04-STAGE-04C-24.md) /
        [roster](remediation04-stage04c-24/numeric/roster.json) /
        [review package](remediation04-stage04c-24/README.md).
+     - **Stage 04C-25 - final spatial candidates** (Aster accepted intact).
+       Candidate-04c-25 adds Arrokoth, AR Scorpii and NGC 300 ULX-1.
+       110 implemented, 110 technically accepted, 0 awaiting review, 0 remaining.
+       Retain all prior obligations and subject checks. Include moving
+       anchors in the camera audit. Stage 04C complete. Zero production approvals.
+       Semantic journey verification open. Owner-native acceptance pending.
+       Stage 05 must disposition eight confirmed non-manifold Arrokoth
+       edges with Halley and 67P. Prioritize native Arrokoth readiness,
+       dark opening and surface checks and AR Scorpii beat and identification.
+       [Stage 04C-25 report](REACH-V17-REMEDIATION-04-STAGE-04C-25.md) /
+       [roster](remediation04-stage04c-25/numeric/roster.json) /
+       [review package](remediation04-stage04c-25/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

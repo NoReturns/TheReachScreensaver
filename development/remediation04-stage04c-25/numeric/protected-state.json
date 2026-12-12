@@ -1,0 +1,36 @@
+{
+  "opening": {
+    "checkedUtc": "2026-12-12T21:01:22+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-24\\final-full.json",
+    "baselineFiles": 11990,
+    "currentFiles": 11990,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {
+      "production-profile-or-logs": 39
+    },
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": "2026-12-12T20:59:29+00:00",
+    "developmentMarkerHits": []
+  },
+  "closing": {
+    "checkedUtc": "2026-12-12T21:11:35+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-25\\start-full.json",
+    "baselineFiles": 11990,
+    "currentFiles": 11990,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "sampledHeadlessRoot": 26316,
+  "profile": "C:\\Storage\\Screensaver\\artifacts\\v17-remediation04-stage04c-25\\edge-review-profile-z1tykC",
+  "remainingStageProcesses": 0,
+  "semanticJourneyVerification": "open"
+}
