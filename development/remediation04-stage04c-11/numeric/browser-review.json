@@ -1,0 +1,1055 @@
+{
+  "ngc1275": {
+    "historical": "baseline-ngc1275-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc1275-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 4.930633254885126,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 SEQUENCE ENDS IN 00:41",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 4.26610256641812,
+            "progress": 0.3499999940395355,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 SEQUENCE ENDS IN 00:29",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 4.688292980899978,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.826236424767795,
+            "progress": 0.9977272748947144,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.8263625493354025,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 DEPARTS IN 05:16",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "acrossPx": 411.3182534843775,
+              "verticalPairPx": 350.9467256448593,
+              "nearestOuterSampleToHostPx": 161.71981556964008
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.826362515874485,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 DEPARTS IN 02:39",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "acrossPx": 410.86889645663234,
+              "verticalPairPx": 351.09228399431936,
+              "nearestOuterSampleToHostPx": 161.88435294620615
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.826362598901166,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "acrossPx": 410.37250045340437,
+              "verticalPairPx": 351.22888601821074,
+              "nearestOuterSampleToHostPx": 162.04451473885598
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.834701205105993,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: TAFFY GALAXIES 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ngc1275-inbound-r2-b3600-tag-cards",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.826362466896705,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "acrossPx": 412.41036478090973,
+              "verticalPairPx": 347.752465350973,
+              "nearestOuterSampleToHostPx": 158.7377545746001
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.82636248284035,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "acrossPx": 412.41064836089106,
+              "verticalPairPx": 347.7527266756642,
+              "nearestOuterSampleToHostPx": 158.737977850917
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.8350438482712494,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: 3C 75 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-ngc1275-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.826362686857096,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "acrossPx": 410.3730450871356,
+              "verticalPairPx": 351.2287637328572,
+              "nearestOuterSampleToHostPx": 162.04435973880317
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.826362504473483,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 1275 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "acrossPx": 410.37251380575714,
+              "verticalPairPx": 351.2288956130201,
+              "nearestOuterSampleToHostPx": 162.0445190817963
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 15080,
+            "opacity": 1,
+            "effect": 42,
+            "centerDistance": 5.835043689883458,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: TAFFY GALAXIES 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-ngc1275-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        },
+        {
+          "visit": 264.1,
+          "hud": "01:36"
+        },
+        {
+          "visit": 274.1,
+          "hud": "01:26"
+        }
+      ]
+    }
+  },
+  "hannysvoorwerp": {
+    "historical": "baseline-hannysvoorwerp-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-hannysvoorwerp-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 3.732863039192461,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 SEQUENCE ENDS IN 00:40",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 2.9545450128344033,
+            "progress": 0.41999998688697815,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 SEQUENCE ENDS IN 00:25",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 2.989959311772443,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127103010781555,
+            "progress": 0.9976744055747986,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127432577618497,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 DEPARTS IN 05:17",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "features": {
+              "hostToCavityPx": 242.2556519235838,
+              "cavityWidthPx": 56.58716021225576,
+              "hostToNorthernKnotPx": 171.36430308943665
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127432534709416,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 DEPARTS IN 02:39",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "features": {
+              "hostToCavityPx": 242.06296471410897,
+              "cavityWidthPx": 56.64488957744378,
+              "hostToNorthernKnotPx": 170.94187294261548
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127432651270913,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "features": {
+              "hostToCavityPx": 241.85937426714742,
+              "cavityWidthPx": 56.69804598763477,
+              "hostToNorthernKnotPx": 170.51209509997034
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.133582610363494,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: 3C 236 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-hannysvoorwerp-inbound-r2-b3600-tag-cards",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127432633138635,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "features": {
+              "hostToCavityPx": 243.3797735711034,
+              "cavityWidthPx": 53.633277705084495,
+              "hostToNorthernKnotPx": 179.51378704227523
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127432579799991,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "features": {
+              "hostToCavityPx": 243.3798782953527,
+              "cavityWidthPx": 53.633442943700416,
+              "hostToNorthernKnotPx": 179.51358337347602
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.133582479811601,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: ARP 194 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-hannysvoorwerp-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127432716642971,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "hostToCavityPx": 241.85958485835897,
+              "cavityWidthPx": 56.69799591476168,
+              "hostToNorthernKnotPx": 170.5125305008196
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.127432651270913,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HANNY'S VOORWERP \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "hostToCavityPx": 241.8593780351005,
+              "cavityWidthPx": 56.69804738692434,
+              "hostToNorthernKnotPx": 170.51209773912257
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14931,
+            "opacity": 1,
+            "effect": 33,
+            "centerDistance": 4.133582610363494,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: 3C 236 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-hannysvoorwerp-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 43.1,
+          "hud": "05:17"
+        },
+        {
+          "visit": 53.1,
+          "hud": "05:07"
+        },
+        {
+          "visit": 63.1,
+          "hud": "04:57"
+        },
+        {
+          "visit": 73.1,
+          "hud": "04:47"
+        },
+        {
+          "visit": 83.1,
+          "hud": "04:37"
+        },
+        {
+          "visit": 93.1,
+          "hud": "04:27"
+        },
+        {
+          "visit": 103.1,
+          "hud": "04:17"
+        },
+        {
+          "visit": 113.1,
+          "hud": "04:07"
+        },
+        {
+          "visit": 123.1,
+          "hud": "03:57"
+        },
+        {
+          "visit": 133.1,
+          "hud": "03:47"
+        },
+        {
+          "visit": 143.1,
+          "hud": "03:37"
+        },
+        {
+          "visit": 153.1,
+          "hud": "03:27"
+        },
+        {
+          "visit": 163.1,
+          "hud": "03:17"
+        },
+        {
+          "visit": 173.1,
+          "hud": "03:07"
+        },
+        {
+          "visit": 183.1,
+          "hud": "02:57"
+        },
+        {
+          "visit": 193.1,
+          "hud": "02:47"
+        },
+        {
+          "visit": 203.1,
+          "hud": "02:37"
+        },
+        {
+          "visit": 213.1,
+          "hud": "02:27"
+        },
+        {
+          "visit": 223.1,
+          "hud": "02:17"
+        },
+        {
+          "visit": 233.1,
+          "hud": "02:07"
+        },
+        {
+          "visit": 243.1,
+          "hud": "01:57"
+        },
+        {
+          "visit": 253.1,
+          "hud": "01:47"
+        },
+        {
+          "visit": 263.1,
+          "hud": "01:37"
+        },
+        {
+          "visit": 273.1,
+          "hud": "01:27"
+        }
+      ]
+    }
+  },
+  "abell1367": {
+    "historical": "baseline-abell1367-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-abell1367-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.430838298011261,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 SEQUENCE ENDS IN 00:39",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 3.5060661422475072,
+            "progress": 0.5699999928474426,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 SEQUENCE ENDS IN 00:19",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 3.575741879814751,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949034743312759,
+            "progress": 0.9976190328598022,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949545326826808,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 DEPARTS IN 05:18",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "xrayAxisPx": 329.69542815602875,
+              "branchZeroPx": 170.26964836859338,
+              "midpointOffsetPx": 40.784379130028945
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949545606214517,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 DEPARTS IN 02:39",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "xrayAxisPx": 329.6611837620604,
+              "branchZeroPx": 170.1143680930424,
+              "midpointOffsetPx": 40.808806898103136
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949545368596371,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "xrayAxisPx": 329.60144266654925,
+              "branchZeroPx": 169.9432333460581,
+              "midpointOffsetPx": 40.832550799147285
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.956920317520409,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: PENGUIN AND EGG 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-abell1367-inbound-r2-b3600-tag-cards",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949545609289342,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "xrayAxisPx": 324.12234095727683,
+              "branchZeroPx": 169.63831894999427,
+              "midpointOffsetPx": 40.10681099840622
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949545545454747,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "xrayAxisPx": 324.122872712256,
+              "branchZeroPx": 169.6385263649456,
+              "midpointOffsetPx": 40.1068472932376
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.956920309217173,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: MICE GALAXIES (NGC 4676) 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-abell1367-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949545620952193,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "xrayAxisPx": 329.6015230460909,
+              "branchZeroPx": 169.94341675801013,
+              "midpointOffsetPx": 40.83252781711567
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.949545365448205,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 1367 ORPHAN CLOUD \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "xrayAxisPx": 329.60145060307826,
+              "branchZeroPx": 169.94323736056424,
+              "midpointOffsetPx": 40.832550986989546
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 14272,
+            "opacity": 1,
+            "effect": 38,
+            "centerDistance": 4.956920317520409,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: PENGUIN AND EGG 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-abell1367-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 42.1,
+          "hud": "05:18"
+        },
+        {
+          "visit": 52.1,
+          "hud": "05:08"
+        },
+        {
+          "visit": 62.1,
+          "hud": "04:58"
+        },
+        {
+          "visit": 72.1,
+          "hud": "04:48"
+        },
+        {
+          "visit": 82.1,
+          "hud": "04:38"
+        },
+        {
+          "visit": 92.1,
+          "hud": "04:28"
+        },
+        {
+          "visit": 102.1,
+          "hud": "04:18"
+        },
+        {
+          "visit": 112.1,
+          "hud": "04:08"
+        },
+        {
+          "visit": 122.1,
+          "hud": "03:58"
+        },
+        {
+          "visit": 132.1,
+          "hud": "03:48"
+        },
+        {
+          "visit": 142.1,
+          "hud": "03:38"
+        },
+        {
+          "visit": 152.1,
+          "hud": "03:28"
+        },
+        {
+          "visit": 162.1,
+          "hud": "03:18"
+        },
+        {
+          "visit": 172.1,
+          "hud": "03:08"
+        },
+        {
+          "visit": 182.1,
+          "hud": "02:58"
+        },
+        {
+          "visit": 192.1,
+          "hud": "02:48"
+        },
+        {
+          "visit": 202.1,
+          "hud": "02:38"
+        },
+        {
+          "visit": 212.1,
+          "hud": "02:28"
+        },
+        {
+          "visit": 222.1,
+          "hud": "02:18"
+        },
+        {
+          "visit": 232.1,
+          "hud": "02:08"
+        },
+        {
+          "visit": 242.1,
+          "hud": "01:58"
+        },
+        {
+          "visit": 252.1,
+          "hud": "01:48"
+        },
+        {
+          "visit": 262.1,
+          "hud": "01:38"
+        },
+        {
+          "visit": 272.1,
+          "hud": "01:28"
+        }
+      ]
+    }
+  }
+}

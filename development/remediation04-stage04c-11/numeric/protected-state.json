@@ -1,0 +1,31 @@
+{
+  "entry": {
+    "checkedUtc": "2026-12-12T10:43:53+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-10\\protected-after-full.json",
+    "baselineFiles": 11989,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "exitComparedToEntry": {
+    "checkedUtc": "2026-12-12T10:50:16+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-10\\acceptance-full.json",
+    "baselineFiles": 11989,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "markerCoverage": "04C-9 through 04C-11 ASCII and UTF-16LE. Earlier scans retained for unchanged hashes."
+}

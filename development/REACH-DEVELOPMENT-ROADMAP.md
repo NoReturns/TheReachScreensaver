@@ -760,10 +760,21 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        detached condensations, host versus companion, dual nuclei, shocked
        gas, merger clearance, right cards and physical panorama seams.
        Owner-native artistic acceptance pending.
-       Recommend V14 extended gas structures next. Stage 04C-11 has not begun.
+       Aster accepted the submitted views and feature measurements intact.
        [Stage 04C-10 report](REACH-V17-REMEDIATION-04-STAGE-04C-10.md) /
        [roster](remediation04-stage04c-10/numeric/roster.json) /
        [review package](remediation04-stage04c-10/README.md).
+     - **Stage 04C-11 - V14 extended gas structures** (Aster technically accepted intact).
+       Isolated candidate-04c-11 retains NGC 1275 and its filaments,
+       IC 2497 with Hanny's Voorwerp and both gas phases in Abell 1367.
+       Of 110 recipes, 63 implemented, 63 technically accepted, zero
+       awaiting technical review and 47 remaining. Zero production approvals.
+       Carry every Stage 06 obligation forward. Check faint filament ends,
+       cloud separation, cluster context, right card and physical seams.
+       Retain Hanny's right card. Interrupted destination-jump test excluded.
+       [Stage 04C-11 report](REACH-V17-REMEDIATION-04-STAGE-04C-11.md) /
+       [roster](remediation04-stage04c-11/numeric/roster.json) /
+       [review package](remediation04-stage04c-11/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

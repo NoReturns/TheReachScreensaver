@@ -1,0 +1,45 @@
+{
+  "universeSource": {
+    "src/main.ts": "66b5820d9e7391e29a05333005801ed8d735f69a1bfe44994d09be62e7a7f702",
+    "src/reach/ReachRecipeRevisions.ts": "12df8d5f2d710ecd7ca97aa2a3ec61b279e2a078ef55417c8aad84a3c780115d",
+    "src/reach/recipes/V17SubjectMotion.ts": "8ea16fe7581d555e9f06736932fed3bbaed0961dc6a47d1fb8b73cdf3072769d",
+    "src/reach/recipes/CameraObservation04C11.ts": "991b4abd2bc975ee5cca9ee09d163fd90e50be5efc1e080e2d6c667acff88c69"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "41246793781cf6575bfadc4bf63c98bd3559358b850d7d094eee17f6531e6dab",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "655fb703a93cdb497de12bdfd534e5fe4f57b65ba9fe671173b3ecf47c05e2a0",
+    "DeveloperTools/test-reach-recipes.mjs": "fa05edfd06840e0005ec2009c7e873af00c40e3cfd5c846d3456c6d74e0f9449",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "eb3aeb3683eccc5a56f2d972eb63ca52d6d73d75d988ebbb40e02337df3876ae",
+    "DeveloperTools/remediation04-stage04c-11/capture.py": "be1f41cccec61d283aeaee670bfcdc8ee50579b88024ec2009e2fa25a489f781",
+    "DeveloperTools/remediation04-stage04c-11/package-review.py": "2cd87eba4fa1f22fc4bb92574305acd6229d7dbfb821d7a97e807b8553231565"
+  },
+  "reusedLandmarkProbeSha256": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "e1eadfce2f7ed99ecb4c0946820b324f6e313ec91a93f5c595e046a1d2abb4ab"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "9f4ae790431a228e38c3e164dcd287db01249831f0a2f6ae6d3448c60cfdb0d9"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "28563ef899aae1c4af47b3a9e174cbd14ebe21d5f78ad33d1e6602bec1871e7d"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "9f4ae790431a228e38c3e164dcd287db01249831f0a2f6ae6d3448c60cfdb0d9"
+    }
+  },
+  "archiveSha256": "2f22c0397be40f0a81cd3865facc30d7c60f32a70155d66283e16a2af3dd4e13",
+  "media": {
+    "abell1367-board.jpg": "674dd3d98c2f73fe96e078a54ec34502cc1bd53b4962213e5c50c7fb5d9a46a3",
+    "abell1367-motion.webp": "29049ea7c60519c00dfbb5af02df904f0d9abc34633f42023331c3c518332a18",
+    "hannysvoorwerp-board.jpg": "607c66e53e33180a24629e095dd608c1b392c9f1fd8d4d768ce89e28b24c0b60",
+    "hannysvoorwerp-motion.webp": "241c8e538e05345a88ae6f2c3896752032de83e21db7b6737efddba4c0537ac2",
+    "ngc1275-board.jpg": "20ee85a3bee8d758ed3c29fe15405f55ff8cea1253b0c54356806bbce80d481e",
+    "ngc1275-motion.webp": "efc849d6925a0e6f33f9fdfad723d3b08f2d6a97efd9e89b01662e3082c4f7e8"
+  }
+}

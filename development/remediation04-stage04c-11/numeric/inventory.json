@@ -1,0 +1,45 @@
+{
+  "Universe": {
+    "baseCommit": "a53b2545945dffcf03766a5fde9c82d6572662a2",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C11.ts"
+    ],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "14be2d4ab88d7cb1f74d5ebe37605f043a493c97",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-11/capture.py",
+      "DeveloperTools/remediation04-stage04c-11/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-11.md",
+      "development/remediation04-stage04c-11/README.md",
+      "development/remediation04-stage04c-11/numeric/browser-review.json",
+      "development/remediation04-stage04c-11/numeric/inventory.json",
+      "development/remediation04-stage04c-11/numeric/protected-state.json",
+      "development/remediation04-stage04c-11/numeric/provenance.json",
+      "development/remediation04-stage04c-11/numeric/roster.json",
+      "development/remediation04-stage04c-11/numeric/validation.json",
+      "development/remediation04-stage04c-11/visual-review/abell1367-board.jpg",
+      "development/remediation04-stage04c-11/visual-review/abell1367-motion.webp",
+      "development/remediation04-stage04c-11/visual-review/hannysvoorwerp-board.jpg",
+      "development/remediation04-stage04c-11/visual-review/hannysvoorwerp-motion.webp",
+      "development/remediation04-stage04c-11/visual-review/ngc1275-board.jpg",
+      "development/remediation04-stage04c-11/visual-review/ngc1275-motion.webp"
+    ],
+    "changedFileCount": 21
+  }
+}

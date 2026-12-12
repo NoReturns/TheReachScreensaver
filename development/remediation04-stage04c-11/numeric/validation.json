@@ -1,0 +1,696 @@
+{
+  "checkpoints": {
+    "Universe": "a53b2545945dffcf03766a5fde9c82d6572662a2",
+    "Screensaver": "14be2d4ab88d7cb1f74d5ebe37605f043a493c97"
+  },
+  "builds": {
+    "typeScript": "pass",
+    "offlinePackage": "pass",
+    "isolatedDH": "pass",
+    "advisory": "Vite chunk size and external output directory"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 233,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 director-golden-current.json",
+    "exactRecordsMatched": 6,
+    "records": {
+      "l-v14-abell1367|outbound": {
+        "samples": 26,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "1d318df44bac78242055ecdefd07a387cdb6986a1f6249151e1d96ec57561443",
+        "behaviourSha256": "ebc9a1811b0bf1644def89b8edd0a3208ef4329a9f1f18c7f5222aa2b0b61310",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-abell1367|inbound": {
+        "samples": 26,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "085d028443606eb255da620115ae82214419700f82ec8dba24ddd23d0e26ff9f",
+        "behaviourSha256": "de4895cf1a3399c32b087caf3260ad8460deb656448508229def6bad18bf234f",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-ngc1275|outbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "82608d5edd6780e9edab68b55683d4ed71927c018080b8071e56ac275db315fc",
+        "behaviourSha256": "a24a309e4f77eac771350a7c8a746628664313a611574ed7ecae337769695eb2",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-ngc1275|inbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "5e1f01f995b6c4eeb79dd0747a473267b68a058809644eeb48bb52184ba95589",
+        "behaviourSha256": "d35ac2e577c96a2c174826a6ef8ddd8b83d5c23c93d443eeae0db3b5429a06e8",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-hannysvoorwerp|outbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "422a0f16a3a2ba14e48589f03e1e87c68d656c0af4566ff8241e314f58f1e06e",
+        "behaviourSha256": "b07c0d49ecfea2228e2b037cc898ae9cc5aef486d3abcf82a28c02edd24742d6",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-hannysvoorwerp|inbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "a6ad261c37e817ec48fe90162795cbc2007a2d5bd8de581b3eac17c6182bb1b0",
+        "behaviourSha256": "1dd9eb937b20ba34737c944f1069628784eb82269368d0eac7aa8981830029ed",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "planner": {
+    "plansPassed": 188,
+    "unchangedStops": 250,
+    "targets": [
+      {
+        "index": 173,
+        "id": "l-v14-ngc1275",
+        "token": "173",
+        "content": "V17 production",
+        "name": "NGC 1275",
+        "fromSupported": false,
+        "outbound": "l-v17-threec75",
+        "inbound": "l-v16-taffy",
+        "revisions": [
+          {
+            "key": "l-v14-ngc1275@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 44
+          },
+          {
+            "key": "l-v14-ngc1275@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-11",
+            "demonstrationSeconds": 44
+          }
+        ]
+      },
+      {
+        "index": 165,
+        "id": "l-v14-hannysvoorwerp",
+        "token": "165",
+        "content": "V17 production",
+        "name": "Hanny's Voorwerp",
+        "fromSupported": false,
+        "outbound": "l-v15-arp194",
+        "inbound": "l-v16-3c236",
+        "revisions": [
+          {
+            "key": "l-v14-hannysvoorwerp@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 43
+          },
+          {
+            "key": "l-v14-hannysvoorwerp@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-11",
+            "demonstrationSeconds": 43
+          }
+        ]
+      },
+      {
+        "index": 168,
+        "id": "l-v14-abell1367",
+        "token": "168",
+        "content": "V17 production",
+        "name": "Abell 1367 orphan cloud",
+        "fromSupported": false,
+        "outbound": "l-v15-ngc4676",
+        "inbound": "l-v16-penguin-egg",
+        "revisions": [
+          {
+            "key": "l-v14-abell1367@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 42
+          },
+          {
+            "key": "l-v14-abell1367@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-11",
+            "demonstrationSeconds": 42
+          }
+        ]
+      }
+    ]
+  },
+  "visits": {
+    "l-v14-ngc1275": [
+      {
+        "direction": "outbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 0.088,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 44,
+        "demo": 44,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 44,
+        "dwell": 16,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 0.088,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 44,
+        "dwell": 316,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 44,
+        "dwell": 556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 44,
+        "dwell": 1756,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 44,
+        "dwell": 3556,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:perseus-filaments",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative optical filaments"
+        ]
+      }
+    ],
+    "l-v14-hannysvoorwerp": [
+      {
+        "direction": "outbound",
+        "budget": 43,
+        "demo": 43,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 43,
+        "dwell": 17,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 0.068,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 43,
+        "dwell": 317,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 43,
+        "dwell": 557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 43,
+        "dwell": 1757,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 43,
+        "dwell": 3557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 43,
+        "demo": 43,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 43,
+        "dwell": 17,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 0.068,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 43,
+        "dwell": 317,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 43,
+        "dwell": 557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 43,
+        "dwell": 1757,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 43,
+        "dwell": 3557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:voorwerp-echo",
+        "observationArcDegrees": 1,
+        "terminalCard": [
+          "View",
+          "Illustrative oxygen emission"
+        ]
+      }
+    ],
+    "l-v14-abell1367": [
+      {
+        "direction": "outbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 0.08099999999999999,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 42,
+        "demo": 42,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 42,
+        "dwell": 18,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 0.08099999999999999,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 42,
+        "dwell": 318,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 42,
+        "dwell": 558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 42,
+        "dwell": 1758,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 42,
+        "dwell": 3558,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c11:abell1367-cloud",
+        "observationArcDegrees": 1.25,
+        "terminalCard": [
+          "View",
+          "False-color H-alpha and X-rays"
+        ]
+      }
+    ]
+  },
+  "panorama": {
+    "followerFramesMatched": 6,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "l-v14-ngc1275": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.011,
+      "rampSeconds": 18,
+      "maxDegrees": 1.5
+    },
+    "l-v14-hannysvoorwerp": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.008,
+      "rampSeconds": 18,
+      "maxDegrees": 1
+    },
+    "l-v14-abell1367": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.009,
+      "rampSeconds": 18,
+      "maxDegrees": 1.25
+    }
+  }
+}
