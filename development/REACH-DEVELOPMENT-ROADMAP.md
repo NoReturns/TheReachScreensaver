@@ -901,10 +901,10 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-19 report](REACH-V17-REMEDIATION-04-STAGE-04C-19.md) /
        [roster](remediation04-stage04c-19/numeric/roster.json) /
        [review package](remediation04-stage04c-19/README.md).
-     - **Stage 04C-20 - remaining V13 Stage 4** (owner/Aster review).
+     - **Stage 04C-20 - remaining V13 Stage 4** (Aster technically accepted intact).
        Cumulative candidate-04c-20 adds Boomerang Nebula, Circinus Water
-       Masers and FRB 20200120E. 91 implemented, 88 technically accepted,
-       3 awaiting review, 19 remaining. Owner-native artistic acceptance
+       Masers and FRB 20200120E. 91 implemented, 91 technically accepted,
+       0 awaiting review, 19 remaining. Owner-native artistic acceptance
        pending. Zero production approvals. Carry the full inherited list and
        new contrast, clipping, localization, motion and seam checks into the
        single deduplicated Stage 06 checklist at 04D. Preserve earlier
