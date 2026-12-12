@@ -1,0 +1,1054 @@
+{
+  "checkpoints": {
+    "Universe": "8177f855f8f1ced536bec9dc21fa4aec83261f31",
+    "Screensaver": "0fab11b55168f1b0ff1c79a56b461eec5775ee3a"
+  },
+  "builds": {
+    "typeScript": "pass",
+    "offlinePackage": "pass",
+    "isolatedDH": "pass",
+    "advisory": "Vite chunk size"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 253,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 director-golden-current.json",
+    "validApproachesMatched": 8,
+    "records": {
+      "l-sgr-stream|outbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "ce87532879cdb80418411f0d01590158cb3300eedb0de072bc6aa0df776dd651",
+        "behaviourSha256": "018631eb76668909233af8222a85db000616a2ee32707f8991a21af5513a28b0",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-sgr-stream|inbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "d87b88b919a378046ff992597dac9967c9d9cf493574580559a45a4059fd673f",
+        "behaviourSha256": "f252cab45c3df6a4581f287caa39e4925c0f216c210705043345e9c40781ab0e",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "galaxy:g20|outbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "6b0a870460c42f620a0692311c136393f6bdf6ec209ab23a37c5a54d8736de74",
+        "behaviourSha256": "6cc58c2f5768e7ec718fcffb263e7144ae723862c3d14b44c53c032297a28285",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "galaxy:g20|inbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "94228ab78910f62dc120bd9e577b2871c7a60541fb5bcc7748205e810b7c77d8",
+        "behaviourSha256": "45f62278a53750b94a26b6aa9a64e671a8a965475aaacdfb44cfe1271adc8355",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-markarian-chain|outbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "5df9897745a5058dd1df2b560f09f61eff7a9ca17e39172c0ad10309eef4525f",
+        "behaviourSha256": "4a01ad7da965cac9dcb82d174b9c609fecff950a9d2421ec0cf3940ce9a9b1c7",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-markarian-chain|inbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "246c5f55fee4fe58356a1d59fbd6bb01f27d85e9affa5ba0c00ce6f97e45c54a",
+        "behaviourSha256": "3aa5048447409da71c4e7870046f0a101e381fef1013c9578fb013a2e2acbff8",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-ngc4650a|outbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "bb61946541e976fac355e3b063dd9d2eeca9ce7350dc8517336783aee541d4cd",
+        "behaviourSha256": "c6319199d132967ce00619286bc49526663fc4cf820235c98bea0eb39cea302b",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-ngc4650a|inbound": {
+        "samples": 17,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "32d62d92850a3d0d000b34b91615271bebd3e8ef9e24ccbea09415df6274bf32",
+        "behaviourSha256": "338c7f6166a9bd8625522f8af62d092956505d1fe35899dd3458cd44d4e4ce6a",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "planner": {
+    "plansPassed": 227,
+    "unchangedStops": 250,
+    "targets": [
+      {
+        "index": 120,
+        "id": "l-sgr-stream",
+        "token": "120",
+        "content": "V17 production",
+        "name": "Sagittarius Dwarf and Tidal Stream",
+        "fromSupported": false,
+        "outbound": "l-v17-africa",
+        "inbound": "l-v13-fermi",
+        "revisions": [
+          {
+            "key": "l-sgr-stream@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 24
+          },
+          {
+            "key": "l-sgr-stream@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-17",
+            "demonstrationSeconds": 24
+          }
+        ]
+      },
+      {
+        "index": 128,
+        "id": "l-markarian-chain",
+        "token": "128",
+        "content": "V17 production",
+        "name": "Markarian's Chain",
+        "fromSupported": false,
+        "outbound": "m87star",
+        "inbound": "l-v15-ic3418",
+        "revisions": [
+          {
+            "key": "l-markarian-chain@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 24
+          },
+          {
+            "key": "l-markarian-chain@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-17",
+            "demonstrationSeconds": 24
+          }
+        ]
+      },
+      {
+        "index": 103,
+        "id": "galaxy:g20",
+        "token": "103",
+        "content": "V17 production",
+        "name": "Cigar Galaxy (M82)",
+        "fromSupported": true,
+        "outbound": "l-v13-sn1993j",
+        "inbound": "l-v13-frb20200120e",
+        "revisions": [
+          {
+            "key": "galaxy:g20@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 24
+          },
+          {
+            "key": "galaxy:g20@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-17",
+            "demonstrationSeconds": 24
+          }
+        ]
+      },
+      {
+        "index": 125,
+        "id": "l-ngc4650a",
+        "token": "125",
+        "content": "V17 production",
+        "name": "NGC 4650A Polar-ring Galaxy",
+        "fromSupported": false,
+        "outbound": "l-v15-ngc3314",
+        "inbound": "l-v14-gw170817",
+        "revisions": [
+          {
+            "key": "l-ngc4650a@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 24
+          },
+          {
+            "key": "l-ngc4650a@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-17",
+            "demonstrationSeconds": 24
+          }
+        ]
+      }
+    ]
+  },
+  "processSample": [
+    {
+      "Name": "node.exe",
+      "ProcessId": 24424,
+      "ParentProcessId": 14580,
+      "CreationDate": "2026-12-12T10:09:09.752134-05:00",
+      "isolated": false,
+      "runner": true,
+      "ordinary": false
+    },
+    {
+      "Name": "node.exe",
+      "ProcessId": 5524,
+      "ParentProcessId": 14580,
+      "CreationDate": "2026-12-12T10:09:09.752458-05:00",
+      "isolated": false,
+      "runner": true,
+      "ordinary": false
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 5460,
+      "ParentProcessId": 5524,
+      "CreationDate": "2026-12-12T10:09:09.950291-05:00",
+      "isolated": true,
+      "runner": false,
+      "ordinary": false
+    },
+    {
+      "Name": "msedge.exe",
+      "ProcessId": 22596,
+      "ParentProcessId": 24424,
+      "CreationDate": "2026-12-12T10:09:09.950568-05:00",
+      "isolated": true,
+      "runner": false,
+      "ordinary": false
+    }
+  ],
+  "visits": {
+    "l-sgr-stream": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.08099999999999999,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.08099999999999999,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:sagittarius-stream",
+        "observationArcDegrees": 0.65,
+        "terminalCard": [
+          "View",
+          "Illustrative tidal debris"
+        ]
+      }
+    ],
+    "l-markarian-chain": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.07200000000000001,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.07200000000000001,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:markarian-chain",
+        "observationArcDegrees": 0.55,
+        "terminalCard": [
+          "View",
+          "Compressed galaxy field"
+        ]
+      }
+    ],
+    "galaxy:g20": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.108,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.108,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:m82-wind",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Reconstructed bipolar wind"
+        ]
+      }
+    ],
+    "l-ngc4650a": [
+      {
+        "direction": "outbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 0.14400000000000002,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 24,
+        "demo": 24,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 24,
+        "dwell": 36,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 0.14400000000000002,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 24,
+        "dwell": 336,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 24,
+        "dwell": 576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 24,
+        "dwell": 1776,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 24,
+        "dwell": 3576,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c17:ngc4650a-polar-ring",
+        "observationArcDegrees": 1.1,
+        "terminalCard": [
+          "View",
+          "Reconstructed inclined ring"
+        ]
+      }
+    ]
+  },
+  "milkyWayLegs": [
+    {
+      "direction": "outbound",
+      "id": "l-sgr-stream",
+      "next": "l-v13-fermi",
+      "pin": {
+        "recipeId": "l-sgr-stream",
+        "revision": 2
+      },
+      "incoming": {
+        "recipeId": "l-v13-fermi",
+        "revision": 2
+      }
+    },
+    {
+      "direction": "outbound",
+      "id": "l-v13-fermi",
+      "next": "l-v17-radioarc",
+      "pin": {
+        "recipeId": "l-v13-fermi",
+        "revision": 2
+      },
+      "incoming": {
+        "recipeId": "l-v17-radioarc",
+        "revision": 2
+      }
+    },
+    {
+      "direction": "outbound",
+      "id": "l-v17-radioarc",
+      "next": "sgra",
+      "pin": {
+        "recipeId": "l-v17-radioarc",
+        "revision": 2
+      },
+      "incoming": {
+        "recipeId": "sagittarius-a",
+        "revision": 2
+      }
+    },
+    {
+      "direction": "outbound",
+      "id": "sgra",
+      "next": "galaxy:g0",
+      "pin": {
+        "recipeId": "sagittarius-a",
+        "revision": 2
+      },
+      "incoming": {
+        "recipeId": "galaxy:g0",
+        "revision": 1
+      }
+    },
+    {
+      "direction": "inbound",
+      "id": "galaxy:g0",
+      "next": "sgra",
+      "pin": {
+        "recipeId": "galaxy:g0",
+        "revision": 1
+      },
+      "incoming": {
+        "recipeId": "sagittarius-a",
+        "revision": 2
+      }
+    },
+    {
+      "direction": "inbound",
+      "id": "sgra",
+      "next": "l-v17-radioarc",
+      "pin": {
+        "recipeId": "sagittarius-a",
+        "revision": 2
+      },
+      "incoming": {
+        "recipeId": "l-v17-radioarc",
+        "revision": 2
+      }
+    },
+    {
+      "direction": "inbound",
+      "id": "l-v17-radioarc",
+      "next": "l-v13-fermi",
+      "pin": {
+        "recipeId": "l-v17-radioarc",
+        "revision": 2
+      },
+      "incoming": {
+        "recipeId": "l-v13-fermi",
+        "revision": 2
+      }
+    },
+    {
+      "direction": "inbound",
+      "id": "l-v13-fermi",
+      "next": "l-sgr-stream",
+      "pin": {
+        "recipeId": "l-v13-fermi",
+        "revision": 2
+      },
+      "incoming": {
+        "recipeId": "l-sgr-stream",
+        "revision": 2
+      }
+    }
+  ],
+  "outgoingIdentity": {
+    "physical": "l-etacar",
+    "source": "star:l3",
+    "motion": "camera-observation-04c16:eta-homunculus",
+    "next": "l-carina"
+  },
+  "panorama": {
+    "followerFramesMatched": 8,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "l-sgr-stream": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.0045,
+      "rampSeconds": 18,
+      "maxDegrees": 0.65
+    },
+    "l-markarian-chain": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.004,
+      "rampSeconds": 18,
+      "maxDegrees": 0.55
+    },
+    "galaxy:g20": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.006,
+      "rampSeconds": 18,
+      "maxDegrees": 0.8
+    },
+    "l-ngc4650a": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.008,
+      "rampSeconds": 18,
+      "maxDegrees": 1.1
+    }
+  }
+}

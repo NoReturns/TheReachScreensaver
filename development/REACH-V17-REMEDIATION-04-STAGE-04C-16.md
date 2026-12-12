@@ -26,9 +26,10 @@ ReachVoyageDirector.updateObservationComposition takes the live destination
 center for the two body-based views without catalogue points and uses the
 600,000 km presentation radius for Halley's settling move. The first
 departure restoration test exposed an unavailable revision. Eta's departure
-body is l3 but its source recipe belongs to star:l3. restore now resolves
+body is l-etacar but its source recipe belongs to star:l3. restore now resolves
 the outgoing motion by current stop ID, consistent with JourneyState's
 destination check. The physical source ID and incoming pin stay separate.
+The 04C-17 regression corrected the physical ID example in this report.
 No checkpoint field or migration changed. main.ts narrows only the new
 Halley and NGC 602 motion cards. Eta retains its historical placement.
 

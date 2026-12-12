@@ -856,6 +856,22 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-16 report](REACH-V17-REMEDIATION-04-STAGE-04C-16.md) /
        [roster](remediation04-stage04c-16/numeric/roster.json) /
        [review package](remediation04-stage04c-16/README.md).
+     - **Stage 04C-17 - Legacy Stage 1 encounters** (Aster technically accepted intact).
+       Cumulative candidate-04c-17 adds Sagittarius Dwarf and Tidal Stream,
+       Markarian's Chain, M82 Galactic Wind and NGC 4650A. 83 implemented,
+       83 technically accepted, 0 awaiting review, 27 remaining.
+       Owner-native artistic acceptance pending. Zero production endpoints.
+       Retain the protected-state policy below and pre-promotion journey
+       verification. Stage 04D must consolidate one deduplicated Stage 06
+       checklist and audit accumulated camera-bound assertions without a
+       refactor. Preserve all prior obligations including priority Fermi
+       Bubbles and Hercules A contrast, 04C-16 native checks, the stream
+       and Milky Way joins, Chain membership and catalogue overlap, M82
+       outflow clearance and polar-ring separation. Stage 05 should assess
+       Halley against the 67P and Arrokoth irregular-body approach only.
+       [Stage 04C-17 report](REACH-V17-REMEDIATION-04-STAGE-04C-17.md) /
+       [roster](remediation04-stage04c-17/numeric/roster.json) /
+       [review package](remediation04-stage04c-17/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

@@ -1,0 +1,6423 @@
+{
+  "stream": {
+    "historical": "baseline-stream-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-stream-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 0.3739797239600169,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 99.9755859375
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 0.8364443087451666,
+            "progress": 0.5,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": -42374772.70813721,
+              "cardMarginPx": -158.94885945111537,
+              "centerPx": [
+                4408.331755129821,
+                -3650.837517768082
+              ],
+              "extentPx": [
+                13957706.685880559,
+                47345577.24974357
+              ],
+              "offscreenPoints": 16232,
+              "cardCoveredPoints": 652,
+              "nearestDepth": -0.2853172264472134,
+              "farthestDepth": 1.636156440155528
+            }
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 1.1492647980092006,
+            "progress": 0.6399999856948853,
+            "galaxyHide": 0,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": -1969.584002501983,
+              "cardMarginPx": -131.22701833188802,
+              "centerPx": [
+                -540.9741564213165,
+                1503.861626849045
+              ],
+              "extentPx": [
+                2289.2779634359786,
+                2544.081714814725
+              ],
+              "offscreenPoints": 15673,
+              "cardCoveredPoints": 1744,
+              "nearestDepth": 0.3657388843249202,
+              "farthestDepth": 1.7274588024538033
+            }
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.495390336978542,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": 58.93695020840505,
+              "cardMarginPx": 33.2148272361045,
+              "centerPx": [
+                438.94116723867404,
+                400.74121990737376
+              ],
+              "extentPx": [
+                404.65884266761316,
+                518.9071687347273
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.065289562581714,
+              "farthestDepth": 3.714929880447794
+            }
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069172657539,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 05:36",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.089496144370066,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 59.04006835519715,
+              "cardMarginPx": 33.2510462159637,
+              "centerPx": [
+                438.9749872874954,
+                400.6922889024416
+              ],
+              "extentPx": [
+                404.58256183338625,
+                518.8024013993069
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.065954234513749,
+              "farthestDepth": 3.7155622515120097,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  400.48292582760234,
+                  518.8024013993069
+                ],
+                "meanRGB": [
+                  15.505538461538462,
+                  23.10251282051282,
+                  28.830564102564104
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.469760588848146,
+                  133.45223482309245
+                ],
+                "meanRGB": [
+                  38.90114285714286,
+                  38.120285714285714,
+                  37.167142857142856
+                ]
+              },
+              "remnantPx": [
+                438.89636651792625,
+                400.566455016616
+              ]
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.4960692122749935,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 05:11",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.088793674690699,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 58.99861448679417,
+              "cardMarginPx": 33.18163883548959,
+              "centerPx": [
+                438.974968210012,
+                400.69230712998865
+              ],
+              "extentPx": [
+                404.6549211342767,
+                518.8856590082287
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.065594197497245,
+              "farthestDepth": 3.714651982607141,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  400.5584294227854,
+                  518.8856590082287
+                ],
+                "meanRGB": [
+                  15.572615384615384,
+                  23.191589743589745,
+                  28.92851282051282
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.4776172499175,
+                  133.45190331753065
+                ],
+                "meanRGB": [
+                  38.870285714285714,
+                  38.08114285714286,
+                  37.15257142857143
+                ]
+              },
+              "remnantPx": [
+                438.89642548555753,
+                400.56647013432286
+              ]
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.49606931023209,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 02:48",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.0825146219701525,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 58.627699659071595,
+              "cardMarginPx": 32.56468557216181,
+              "centerPx": [
+                438.97500082955327,
+                400.69229961145084
+              ],
+              "extentPx": [
+                405.2976030506826,
+                519.6306107934597
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.062382911808133,
+              "farthestDepth": 3.7065138320459394,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  401.2292705523019,
+                  519.6306107934597
+                ],
+                "meanRGB": [
+                  15.862717948717949,
+                  23.480666666666668,
+                  29.22902564102564
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.54697730885334,
+                  133.44888372448372
+                ],
+                "meanRGB": [
+                  39.005428571428574,
+                  38.32742857142857,
+                  37.462
+                ]
+              },
+              "remnantPx": [
+                438.897156347314,
+                400.56643719812377
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069112939228,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.075530682426034,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 58.21382108092496,
+              "cardMarginPx": 31.886093449781356,
+              "centerPx": [
+                438.9749722299757,
+                400.69226990278673
+              ],
+              "extentPx": [
+                406.0039524699764,
+                520.4610848096032
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.0588235691724908,
+              "farthestDepth": 3.7011922881183468,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  401.9670450025558,
+                  520.4610848096032
+                ],
+                "meanRGB": [
+                  15.776307692307693,
+                  23.35994871794872,
+                  29.101794871794873
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.622346336625355,
+                  133.4455248911092
+                ],
+                "meanRGB": [
+                  38.91314285714286,
+                  38.27257142857143,
+                  37.433142857142855
+                ]
+              },
+              "remnantPx": [
+                438.89790546099863,
+                400.5663841043726
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.5012784280678706,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: FERMI BUBBLES 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-stream-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069160552286,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.089433241244885,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 59.03635850095918,
+              "cardMarginPx": 33.24484164892192,
+              "centerPx": [
+                438.97497810650964,
+                400.6922908730259
+              ],
+              "extentPx": [
+                404.589039352316,
+                518.8098525739127
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.0659220431716343,
+              "farthestDepth": 3.7154809007545606,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  400.4896841910482,
+                  518.8098525739127
+                ],
+                "meanRGB": [
+                  15.508410256410256,
+                  23.112564102564104,
+                  28.837948717948716
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.47046535350762,
+                  133.4522084525796
+                ],
+                "meanRGB": [
+                  38.905142857142856,
+                  38.13057142857143,
+                  37.18085714285714
+                ]
+              },
+              "remnantPx": [
+                438.8963643057996,
+                400.5664566926416
+              ]
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069175342628,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.075537743569229,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 58.214230913599636,
+              "cardMarginPx": 31.886762420390824,
+              "centerPx": [
+                438.97497632064767,
+                400.6922713800782
+              ],
+              "extentPx": [
+                406.0032522697455,
+                520.4602690822021
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.0588270609907022,
+              "farthestDepth": 3.7011949026259763,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  401.9663133884925,
+                  520.4602690822021
+                ],
+                "meanRGB": [
+                  15.782564102564102,
+                  23.365589743589744,
+                  29.109692307692306
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.62227208191399,
+                  133.44553167142902
+                ],
+                "meanRGB": [
+                  38.913714285714285,
+                  38.27142857142857,
+                  37.432
+                ]
+              },
+              "remnantPx": [
+                438.897908775623,
+                400.5663856030867
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069112939228,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.07553068185783,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 58.213820676843625,
+              "cardMarginPx": 31.88608536737138,
+              "centerPx": [
+                438.9749831513501,
+                400.6922697770021
+              ],
+              "extentPx": [
+                406.0039495560982,
+                520.4610848421537
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.0588235762039107,
+              "farthestDepth": 3.701192290705766,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  401.9670421223205,
+                  520.4610848421537
+                ],
+                "meanRGB": [
+                  15.776358974358974,
+                  23.360153846153846,
+                  29.102
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.62234600087413,
+                  133.4455245146175
+                ],
+                "meanRGB": [
+                  38.91314285714286,
+                  38.273428571428575,
+                  37.433142857142855
+                ]
+              },
+              "remnantPx": [
+                438.89791638360924,
+                400.56638398193263
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.5012784280678706,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: AFRICA NEBULA 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-stream-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069160552286,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.089433241244885,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 59.03635850095918,
+              "cardMarginPx": 1258.1661133205164,
+              "centerPx": [
+                1718.9749731400118,
+                400.6922908730259
+              ],
+              "extentPx": [
+                404.5890493480399,
+                518.8098525739127
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.0659220431716343,
+              "farthestDepth": 3.7154809007545606,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  400.4896940854942,
+                  518.8098525739127
+                ],
+                "meanRGB": [
+                  15.508615384615384,
+                  23.112461538461538,
+                  28.83830769230769
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.47046677336516,
+                  133.4522084525796
+                ],
+                "meanRGB": [
+                  38.90057142857143,
+                  38.12714285714286,
+                  37.182
+                ]
+              },
+              "remnantPx": [
+                1718.8963593373603,
+                400.5664566926416
+              ]
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069175342628,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.075537743569229,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 58.214230913599636,
+              "cardMarginPx": 1258.109979630231,
+              "centerPx": [
+                1718.9749713541496,
+                400.6922713800782
+              ],
+              "extentPx": [
+                406.003262300409,
+                520.4602690822021
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.0588270609907022,
+              "farthestDepth": 3.7011949026259763,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  401.96632331941987,
+                  520.4602690822021
+                ],
+                "meanRGB": [
+                  15.782410256410257,
+                  23.365846153846153,
+                  29.109846153846153
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.622273505522344,
+                  133.44553167142902
+                ],
+                "meanRGB": [
+                  38.91342857142857,
+                  38.27457142857143,
+                  37.432857142857145
+                ]
+              },
+              "remnantPx": [
+                1718.8979038072177,
+                400.5663856030867
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.496069112939228,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: SAGITTARIUS DWARF AND TIDAL STREAM \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.44999998807907104
+              ],
+              "hostIndex": 0,
+              "distanceInRadii": 4.07553068185783,
+              "matchingCloudFades": [
+                0.44999998807907104
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 58.213820676843625,
+              "cardMarginPx": 1258.1099593968975,
+              "centerPx": [
+                1718.9749781848523,
+                400.6922697770021
+              ],
+              "extentPx": [
+                406.00395958677836,
+                520.4610848421537
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 3.0588235762039107,
+              "farthestDepth": 3.701192290705766,
+              "stream": {
+                "points": 19500,
+                "extentPx": [
+                  401.96705205326543,
+                  520.4610848421537
+                ],
+                "meanRGB": [
+                  15.77625641025641,
+                  23.360871794871795,
+                  29.10194871794872
+                ]
+              },
+              "remnant": {
+                "points": 3500,
+                "extentPx": [
+                  57.62234742448413,
+                  133.4455245146175
+                ],
+                "meanRGB": [
+                  38.91428571428571,
+                  38.27285714285714,
+                  37.431714285714285
+                ]
+              },
+              "remnantPx": [
+                1718.897911415206,
+                400.56638398193263
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 23000,
+            "opacity": 1,
+            "effect": 3,
+            "centerDistance": 3.5012784280678706,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: FERMI BUBBLES 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-stream-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 848,
+          "y": 199.9609375,
+          "width": 400,
+          "height": 320.078125,
+          "top": 199.9609375,
+          "right": 1248,
+          "bottom": 520.0390625,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": 59.04006835519715,
+          "cardMarginPx": 33.2510462159637,
+          "centerPx": [
+            438.9749872874954,
+            400.6922889024416
+          ],
+          "extentPx": [
+            404.58256183338625,
+            518.8024013993069
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 3.065954234513749,
+          "farthestDepth": 3.7155622515120097
+        }
+      },
+      "inbound": {
+        "label": "endpoint-stream-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 848,
+          "y": 199.9609375,
+          "width": 400,
+          "height": 320.078125,
+          "top": 199.9609375,
+          "right": 1248,
+          "bottom": 520.0390625,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": 58.214230913599636,
+          "cardMarginPx": 31.886762420390824,
+          "centerPx": [
+            438.97497632064767,
+            400.6922713800782
+          ],
+          "extentPx": [
+            406.0032522697455,
+            520.4602690822021
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 3.0588270609907022,
+          "farthestDepth": 3.7011949026259763
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-stream-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "chain": {
+    "historical": "baseline-chain-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-chain-outbound-r2-b360-tag-narrow-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.4664326120726057,
+            "progress": 0.07999999821186066,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 256
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.316067368813192,
+            "progress": 0.5,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "closePass": {
+              "viewportMarginPx": 146.73328156144544,
+              "cardMarginPx": -76.48771105697745,
+              "centerPx": [
+                639.9999993594896,
+                360.0000046858483
+              ],
+              "extentPx": [
+                774.5822446261723,
+                338.19189399210387
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 805,
+              "nearestDepth": 1.6768497793524193,
+              "farthestDepth": 3.0750941010602917
+            }
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.3438700051602464,
+            "progress": 0.6399999856948853,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "closePass": {
+              "viewportMarginPx": 158.38863597992543,
+              "cardMarginPx": -61.17150461862536,
+              "centerPx": [
+                640.0000245752703,
+                360.0000190227191
+              ],
+              "extentPx": [
+                787.9061585666799,
+                330.37221593762024
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 401,
+              "nearestDepth": 1.7665808213043563,
+              "farthestDepth": 2.9549024680378624
+            }
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.47758093312025,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "closePass": {
+              "viewportMarginPx": 183.14273291802704,
+              "cardMarginPx": -0.7880970377536869,
+              "centerPx": [
+                639.9999822883077,
+                359.9999971965949
+              ],
+              "extentPx": [
+                766.3366119428047,
+                310.28951597790035
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 1,
+              "nearestDepth": 1.9967363372830285,
+              "farthestDepth": 2.868858603245131
+            }
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.4776133822543858,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 05:36",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.024834152311086655,
+                0.0045617492869496346
+              ],
+              "nearestCataloguePx": [
+                179.72037588582845,
+                140.61922383201642,
+                168.1553087280091,
+                155.16599055885501,
+                163.1659019495007,
+                156.57550924675388,
+                100.31029030582626
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                25,
+                53,
+                53,
+                29,
+                29,
+                57
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 183.14895304588072,
+              "cardMarginPx": -0.7725869374314129,
+              "centerPx": [
+                640.0045222493383,
+                359.99870689848655
+              ],
+              "extentPx": [
+                766.3292359811287,
+                310.28525044334583
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 1,
+              "nearestDepth": 1.9967865211331262,
+              "farthestDepth": 2.8688529388426054
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.494667954723362,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 05:11",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.0020577670074999332,
+                0.014602506533265114,
+                0.005747782997786999
+              ],
+              "nearestCataloguePx": [
+                164.31463424398223,
+                119.62495063319494,
+                134.61218983392055,
+                159.4363577833361,
+                155.96462583899208,
+                119.00364201778065,
+                20.594953400689544
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                25,
+                53,
+                53,
+                29,
+                57,
+                57
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 143.33603433570124,
+              "cardMarginPx": 82.60562834705826,
+              "centerPx": [
+                727.2477958104837,
+                335.07206236000945
+              ],
+              "extentPx": [
+                766.0583373172406,
+                303.4717369246705
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.9970355722585513,
+              "farthestDepth": 2.8683213286977844,
+              "membersPx": [
+                [
+                  442.13317265185333,
+                  438.4844294889478
+                ],
+                [
+                  504.7226730043188,
+                  432.384830988728
+                ],
+                [
+                  644.6298910362245,
+                  330.4578954906809
+                ],
+                [
+                  709.545011667947,
+                  290.8319666981095
+                ],
+                [
+                  862.1794002546292,
+                  260.62202504366996
+                ],
+                [
+                  970.562714718624,
+                  239.3412377136496
+                ],
+                [
+                  1068.2536192406706,
+                  252.26630879468294
+                ]
+              ],
+              "adjacentPx": [
+                62.88601320035446,
+                173.0986130431156,
+                76.05384355379435,
+                155.59529926702453,
+                110.45277164284623,
+                98.54222591754962
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    142.79940834209714,
+                    119.3276914648954
+                  ],
+                  "meanRGB": [
+                    132.8,
+                    122.00981818181818,
+                    113.31381818181818
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.8611205561357,
+                    141.63530057010814
+                  ],
+                  "meanRGB": [
+                    152.25963636363636,
+                    141.79054545454545,
+                    133.3010909090909
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    75.06705303165108,
+                    55.13390744221732
+                  ],
+                  "meanRGB": [
+                    196.736,
+                    196.5069090909091,
+                    202.9858181818182
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    92.39764701398803,
+                    72.66078935277142
+                  ],
+                  "meanRGB": [
+                    187.048,
+                    186.5309090909091,
+                    192.75490909090908
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    64.81216750919589,
+                    84.75194331656675
+                  ],
+                  "meanRGB": [
+                    166.5141818181818,
+                    166.5509090909091,
+                    174.3309090909091
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    80.46042962589877,
+                    65.99124638153899
+                  ],
+                  "meanRGB": [
+                    163.9709090909091,
+                    153.99236363636365,
+                    146.36763636363636
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    133.04797466946934,
+                    97.39499355863214
+                  ],
+                  "meanRGB": [
+                    119.3610909090909,
+                    119.028,
+                    125.08618181818181
+                  ]
+                }
+              ]
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.4946680775231793,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 02:48",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.001850860076956451,
+                0.015119870193302631,
+                0.005692718550562859
+              ],
+              "nearestCataloguePx": [
+                164.76260662111534,
+                120.46466600854413,
+                135.9691872470311,
+                159.4156520907675,
+                156.6397667019033,
+                122.6859198142939,
+                23.81450098703834
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                25,
+                53,
+                53,
+                29,
+                57,
+                57
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 142.02508750995526,
+              "cardMarginPx": 83.28995717716134,
+              "centerPx": [
+                727.2477911557669,
+                335.0720767594006
+              ],
+              "extentPx": [
+                766.6849553128834,
+                303.6357297426781
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.9992664238702345,
+              "farthestDepth": 2.8635657463227435,
+              "membersPx": [
+                [
+                  442.5664005521296,
+                  438.3607474811962
+                ],
+                [
+                  504.3793247345598,
+                  432.29038869910147
+                ],
+                [
+                  644.4376561354298,
+                  330.47197425507517
+                ],
+                [
+                  709.3771593450319,
+                  290.84140225294055
+                ],
+                [
+                  862.567324155027,
+                  260.54317894170856
+                ],
+                [
+                  971.2895288799552,
+                  239.17234225413702
+                ],
+                [
+                  1069.3946092665767,
+                  252.0544008791647
+                ]
+              ],
+              "adjacentPx": [
+                62.110279758879045,
+                173.15693955106576,
+                76.07707482761344,
+                156.1576412806326,
+                110.80266450305274,
+                98.94722953213045
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    142.35679498982392,
+                    119.13463859185856
+                  ],
+                  "meanRGB": [
+                    133.69963636363636,
+                    122.87890909090909,
+                    114.13709090909092
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.5112240318137,
+                    141.45414783808013
+                  ],
+                  "meanRGB": [
+                    152.452,
+                    141.88836363636364,
+                    133.332
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    75.03052339817896,
+                    55.11251069595619
+                  ],
+                  "meanRGB": [
+                    196.96945454545454,
+                    196.72472727272728,
+                    203.12363636363636
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    92.40021318311392,
+                    72.62142825449698
+                  ],
+                  "meanRGB": [
+                    186.40872727272728,
+                    185.95636363636365,
+                    192.3309090909091
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    64.92707827624497,
+                    84.84159940564564
+                  ],
+                  "meanRGB": [
+                    166.93381818181817,
+                    166.9301818181818,
+                    174.692
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    80.60969462389494,
+                    66.06290033581988
+                  ],
+                  "meanRGB": [
+                    163.74036363636364,
+                    153.68727272727273,
+                    146.06145454545455
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    133.38779944850876,
+                    97.6398313319367
+                  ],
+                  "meanRGB": [
+                    119.98036363636363,
+                    119.49236363636363,
+                    125.23163636363637
+                  ]
+                }
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.4946680617599295,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.001627868041396141,
+                0.01569426618516445,
+                0.005631744861602783
+              ],
+              "nearestCataloguePx": [
+                165.258843311826,
+                121.40482393461158,
+                137.5353555614493,
+                159.45504913837516,
+                157.4038223687864,
+                126.8124943994426,
+                27.45074021977151
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                25,
+                53,
+                53,
+                29,
+                57,
+                57
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 140.56885608130256,
+              "cardMarginPx": 84.05507320798495,
+              "centerPx": [
+                727.247789321781,
+                335.0720659502019
+              ],
+              "extentPx": [
+                767.3760707107125,
+                303.81998697786327
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.001757057853211,
+              "farthestDepth": 2.8582693023660193,
+              "membersPx": [
+                [
+                  443.05244014926905,
+                  438.22373630893924
+                ],
+                [
+                  504.00421373465883,
+                  432.18540295991625
+                ],
+                [
+                  644.2260383606906,
+                  330.48762111321577
+                ],
+                [
+                  709.1909813582268,
+                  290.85192673248537
+                ],
+                [
+                  862.9966087736695,
+                  260.455191961999
+                ],
+                [
+                  972.0951576645796,
+                  238.98374845454506
+                ],
+                [
+                  1070.6617296127686,
+                  251.8175542318438
+                ]
+              ],
+              "adjacentPx": [
+                61.250144267899834,
+                173.21835622702545,
+                76.1014591694259,
+                156.78052337380836,
+                111.1913497372708,
+                99.39856979024871
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.86428878550748,
+                    118.92075352237742
+                  ],
+                  "meanRGB": [
+                    133.14436363636364,
+                    122.30727272727273,
+                    113.55127272727273
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.11922242902187,
+                    141.25259407623003
+                  ],
+                  "meanRGB": [
+                    151.59236363636364,
+                    140.95309090909092,
+                    132.31672727272726
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    74.98803964817739,
+                    55.08865126780603
+                  ],
+                  "meanRGB": [
+                    196.99672727272727,
+                    196.73963636363635,
+                    203.2341818181818
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    92.40080178518747,
+                    72.57763660522173
+                  ],
+                  "meanRGB": [
+                    186.488,
+                    185.9810909090909,
+                    192.3498181818182
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    65.0540489108912,
+                    84.94153874254172
+                  ],
+                  "meanRGB": [
+                    166.78872727272727,
+                    166.85963636363635,
+                    174.75454545454545
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    80.7750583804982,
+                    66.14831029410391
+                  ],
+                  "meanRGB": [
+                    163.53345454545453,
+                    153.52727272727273,
+                    145.92436363636364
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    133.76593417678282,
+                    97.91349578260241
+                  ],
+                  "meanRGB": [
+                    119.73163636363637,
+                    119.34727272727272,
+                    125.21927272727272
+                  ]
+                }
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.498385099702225,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: IC 3418 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-chain-inbound-r2-b3600-tag-narrow-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19250,
+            "opacity": 0.9999702572822571,
+            "effect": 0,
+            "centerDistance": 2.5094557613196886,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.01633678749203682
+              ],
+              "nearestCataloguePx": [
+                98.44774469577436,
+                40.58807589651329,
+                101.00807304386808,
+                154.4541827846282,
+                189.40336787524745,
+                232.179438065485,
+                254.1540994400218
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                29,
+                29,
+                29,
+                29,
+                29,
+                29
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 188.40184498576912,
+              "cardMarginPx": 94.59797711565597,
+              "centerPx": [
+                758.4077343974524,
+                322.60807844476926
+              ],
+              "extentPx": [
+                554.5324919774398,
+                311.1206576274272
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.6675209430763978,
+              "farthestDepth": 3.614617850313011,
+              "membersPx": [
+                [
+                  486.0517215018775,
+                  448.90954859425415
+                ],
+                [
+                  689.2066457299449,
+                  428.996045284595
+                ],
+                [
+                  734.8510538752131,
+                  314.5862177699356
+                ],
+                [
+                  773.1794131219092,
+                  277.03438673378093
+                ],
+                [
+                  805.5519417838133,
+                  259.5703142209248
+                ],
+                [
+                  853.5379998458732,
+                  249.41632168263908
+                ],
+                [
+                  891.6892665390684,
+                  266.8889013996917
+                ]
+              ],
+              "adjacentPx": [
+                204.12856451799092,
+                123.17881565783115,
+                53.658206611027396,
+                36.78280088166342,
+                49.04860174156798,
+                41.962008915971424
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    204.02179451613807,
+                    161.55727450297172
+                  ],
+                  "meanRGB": [
+                    130.09672727272726,
+                    119.8250909090909,
+                    112.08363636363636
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    177.46739568400494,
+                    164.07484880581183
+                  ],
+                  "meanRGB": [
+                    150.396,
+                    139.79636363636362,
+                    131.47163636363635
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    83.05898667280007,
+                    57.37660000960534
+                  ],
+                  "meanRGB": [
+                    201.08836363636362,
+                    200.66145454545455,
+                    206.7341818181818
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    89.77920475394512,
+                    78.88747906437499
+                  ],
+                  "meanRGB": [
+                    188.06763636363635,
+                    187.35963636363635,
+                    193.60836363636363
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    57.692736768288,
+                    73.33789558563399
+                  ],
+                  "meanRGB": [
+                    185.60618181818182,
+                    184.24872727272728,
+                    190.01636363636365
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    57.85196300292807,
+                    57.6381317824555
+                  ],
+                  "meanRGB": [
+                    179.628,
+                    169.8890909090909,
+                    162.6469090909091
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    90.15544539375924,
+                    72.17975245836482
+                  ],
+                  "meanRGB": [
+                    134.74472727272726,
+                    132.76763636363637,
+                    137.49672727272727
+                  ]
+                }
+              ]
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19250,
+            "opacity": 0.9999702572822571,
+            "effect": 0,
+            "centerDistance": 2.5094557868541463,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.016218770295381546
+              ],
+              "nearestCataloguePx": [
+                97.61523019384242,
+                38.08707250552963,
+                98.2709456782835,
+                151.96295105175395,
+                187.93699100940267,
+                231.18924038748622,
+                253.59272956122862
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                29,
+                29,
+                29,
+                29,
+                29,
+                29
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 189.1219199455336,
+              "cardMarginPx": 93.46290479862301,
+              "centerPx": [
+                758.407716473473,
+                322.6080966547624
+              ],
+              "extentPx": [
+                558.5570331318645,
+                310.5956860394318
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.6708208833433118,
+              "farthestDepth": 3.6060245258350347,
+              "membersPx": [
+                [
+                  484.53539655676144,
+                  448.5704115610153
+                ],
+                [
+                  686.3157522608498,
+                  428.90094335105306
+                ],
+                [
+                  733.8792417298437,
+                  314.60705458863146
+                ],
+                [
+                  772.7862716218879,
+                  277.028427589387
+                ],
+                [
+                  806.8122680115341,
+                  259.4875122658521
+                ],
+                [
+                  855.5557980412782,
+                  249.2479755049242
+                ],
+                [
+                  894.3395969335777,
+                  266.69336955751413
+                ]
+              ],
+              "adjacentPx": [
+                202.7367749761526,
+                123.79571292619102,
+                54.0916831145858,
+                38.28122438866919,
+                49.80742748666063,
+                42.52675428678366
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    203.30636517959948,
+                    160.8734189703079
+                  ],
+                  "meanRGB": [
+                    130.08509090909092,
+                    119.80945454545454,
+                    112.06727272727272
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    177.3580354517219,
+                    163.92406909179965
+                  ],
+                  "meanRGB": [
+                    150.39018181818182,
+                    139.73454545454547,
+                    131.3730909090909
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    83.11933254315124,
+                    57.376795664637484
+                  ],
+                  "meanRGB": [
+                    200.64836363636363,
+                    200.1930909090909,
+                    206.32181818181817
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    89.98870228545479,
+                    78.82879161010311
+                  ],
+                  "meanRGB": [
+                    187.45745454545454,
+                    186.82,
+                    193.08509090909092
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    57.804404994186484,
+                    73.44733996757716
+                  ],
+                  "meanRGB": [
+                    183.4189090909091,
+                    182.05672727272727,
+                    187.89963636363638
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    58.158795926262655,
+                    57.704134666332976
+                  ],
+                  "meanRGB": [
+                    178.78254545454544,
+                    169.1410909090909,
+                    161.97236363636364
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    90.58174009425284,
+                    72.37570628738135
+                  ],
+                  "meanRGB": [
+                    134.89563636363636,
+                    133.032,
+                    137.81927272727273
+                  ]
+                }
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 19250,
+            "opacity": 0.9999702572822571,
+            "effect": 0,
+            "centerDistance": 2.5094557189168314,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.01621871069073677
+              ],
+              "nearestCataloguePx": [
+                97.61475700900563,
+                38.08611677097623,
+                98.26954411644819,
+                151.9616589304959,
+                187.9362048333285,
+                231.18869730442742,
+                253.59241011067004
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                29,
+                29,
+                29,
+                29,
+                29,
+                29
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 189.12228215865173,
+              "cardMarginPx": 93.46235461182499,
+              "centerPx": [
+                758.4077254101019,
+                322.6080907008913
+              ],
+              "extentPx": [
+                558.5590390555044,
+                310.5954285391306
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.6708224964723608,
+              "farthestDepth": 3.606020151649878,
+              "membersPx": [
+                [
+                  484.5346537463353,
+                  448.5702376869134
+                ],
+                [
+                  686.3143177901037,
+                  428.9008902272803
+                ],
+                [
+                  733.8787652838747,
+                  314.60705820751804
+                ],
+                [
+                  772.7860840021951,
+                  277.0284173687403
+                ],
+                [
+                  806.8129074690293,
+                  259.48746433957723
+                ],
+                [
+                  855.5568166989882,
+                  249.2478848678255
+                ],
+                [
+                  894.3409325024185,
+                  266.6932658972455
+                ]
+              ],
+              "adjacentPx": [
+                202.7360748636113,
+                123.79602862430333,
+                54.09190047630811,
+                38.281976809125176,
+                49.80780736768882,
+                42.52703796310692
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    203.30600309521225,
+                    160.87308149462763
+                  ],
+                  "meanRGB": [
+                    130.09963636363636,
+                    119.824,
+                    112.08436363636363
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    177.35797476509777,
+                    163.92399728001726
+                  ],
+                  "meanRGB": [
+                    150.3989090909091,
+                    139.74036363636364,
+                    131.38763636363637
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    83.11936115935032,
+                    57.37679700334343
+                  ],
+                  "meanRGB": [
+                    200.64836363636363,
+                    200.188,
+                    206.32690909090908
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    89.9888051602777,
+                    78.82876422942579
+                  ],
+                  "meanRGB": [
+                    187.45563636363636,
+                    186.81563636363637,
+                    193.0861818181818
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    57.8044607171787,
+                    73.44739637790451
+                  ],
+                  "meanRGB": [
+                    183.42363636363638,
+                    182.06654545454546,
+                    187.90472727272729
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    58.158949473473854,
+                    57.704169065468676
+                  ],
+                  "meanRGB": [
+                    178.78581818181817,
+                    169.14727272727274,
+                    161.98363636363635
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    90.58195429019543,
+                    72.37580613683264
+                  ],
+                  "meanRGB": [
+                    134.85636363636362,
+                    132.984,
+                    137.7589090909091
+                  ]
+                }
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 19250,
+            "opacity": 0.9995825886726379,
+            "effect": 0,
+            "centerDistance": 2.535527994477207,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: M87* 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-chain-outbound-r2-b3600-tag-narrow-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.494667961602187,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.002079150639474392,
+                0.014549776911735535,
+                0.005753405392169952
+              ],
+              "nearestCataloguePx": [
+                164.26885494586713,
+                119.5396774087825,
+                134.4767222764182,
+                159.44143854308166,
+                155.89646087704043,
+                118.63001788660658,
+                20.27008154346387
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                25,
+                53,
+                53,
+                29,
+                57,
+                57
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 202.90702976836988,
+              "cardMarginPx": 1278.5360791114817,
+              "centerPx": [
+                2007.2477830878395,
+                335.0720642612295
+              ],
+              "extentPx": [
+                765.9942548639165,
+                303.4551105865977
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.9968088303979796,
+              "farthestDepth": 2.8688055244081765,
+              "membersPx": [
+                [
+                  1722.089215798174,
+                  438.49705702168234
+                ],
+                [
+                  1784.7579510320204,
+                  432.394456743509
+                ],
+                [
+                  1924.6495619915697,
+                  330.45646571803917
+                ],
+                [
+                  1989.5621212037906,
+                  290.83101303939435
+                ],
+                [
+                  2142.1397713894125,
+                  260.63004970332304
+                ],
+                [
+                  2250.4885397458715,
+                  239.3584148701277
+                ],
+                [
+                  2348.1372950251507,
+                  252.28784773765145
+                ]
+              ],
+              "adjacentPx": [
+                62.96516581384574,
+                173.09250946001873,
+                76.0514092142125,
+                155.53789738386183,
+                110.41710942077057,
+                98.5010134052861
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    142.8444925277663,
+                    119.34739419230965
+                  ],
+                  "meanRGB": [
+                    132.89272727272729,
+                    122.12872727272728,
+                    113.45745454545454
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.89663299950894,
+                    141.6537467842615
+                  ],
+                  "meanRGB": [
+                    152.05818181818182,
+                    141.536,
+                    133.04909090909092
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    75.07068852371185,
+                    55.13608242613094
+                  ],
+                  "meanRGB": [
+                    196.69927272727273,
+                    196.47345454545456,
+                    202.9589090909091
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    92.39728029280036,
+                    72.66479654970334
+                  ],
+                  "meanRGB": [
+                    186.98836363636363,
+                    186.48690909090908,
+                    192.72945454545456
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    64.80042458779235,
+                    84.7428180560656
+                  ],
+                  "meanRGB": [
+                    166.83563636363635,
+                    166.88763636363637,
+                    174.68509090909092
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    80.44519531638798,
+                    65.98395651329804
+                  ],
+                  "meanRGB": [
+                    163.95381818181818,
+                    153.96981818181817,
+                    146.34872727272727
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    133.01336931300148,
+                    97.3701127696643
+                  ],
+                  "meanRGB": [
+                    119.28036363636363,
+                    119.02872727272727,
+                    125.02872727272727
+                  ]
+                }
+              ]
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.494668027331128,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.0016280864365398884,
+                0.015693694353103638,
+                0.005631805397570133
+              ],
+              "nearestCataloguePx": [
+                165.258355226255,
+                121.40392960501569,
+                137.5337935084344,
+                159.4550086299288,
+                157.4031282872923,
+                126.80837391399925,
+                27.4470983501804
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                25,
+                53,
+                53,
+                29,
+                57,
+                57
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 202.12661245507724,
+              "cardMarginPx": 1280.0543025814727,
+              "centerPx": [
+                2007.2477822186784,
+                335.07206096173104
+              ],
+              "extentPx": [
+                767.375387953864,
+                303.81981047250446
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0017545136492303,
+              "farthestDepth": 2.858274496665131,
+              "membersPx": [
+                [
+                  1723.0519472430829,
+                  438.22387037308346
+                ],
+                [
+                  1784.0045748433454,
+                  432.185504587911
+                ],
+                [
+                  1924.2262398216792,
+                  330.4876001150237
+                ],
+                [
+                  1989.191158592584,
+                  290.85190956658
+                ],
+                [
+                  2142.9961763477572,
+                  260.45527264185046
+                ],
+                [
+                  2252.094351569811,
+                  238.98392891782893
+                ],
+                [
+                  2350.6604641296635,
+                  251.81778347949196
+                ]
+              ],
+              "adjacentPx": [
+                61.250997320303505,
+                173.21829898562274,
+                76.10143649210744,
+                156.7799063113732,
+                111.19096383293474,
+                99.39812054597138
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.86477926543648,
+                    118.92096894358536
+                  ],
+                  "meanRGB": [
+                    133.1290909090909,
+                    122.28836363636364,
+                    113.53745454545455
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.1196155137659,
+                    141.2527982102717
+                  ],
+                  "meanRGB": [
+                    151.59418181818182,
+                    140.95381818181818,
+                    132.3189090909091
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    74.9880831665796,
+                    55.08867697951439
+                  ],
+                  "meanRGB": [
+                    197.00327272727273,
+                    196.7418181818182,
+                    203.24
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    92.40080329012176,
+                    72.5776826049323
+                  ],
+                  "meanRGB": [
+                    186.48763636363637,
+                    185.98,
+                    192.35090909090908
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    65.05392322030457,
+                    84.94144222399086
+                  ],
+                  "meanRGB": [
+                    166.79236363636363,
+                    166.8618181818182,
+                    174.74581818181818
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    80.7748943889087,
+                    66.14822515965619
+                  ],
+                  "meanRGB": [
+                    163.53272727272727,
+                    153.53454545454545,
+                    145.90945454545454
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    133.76555832741496,
+                    97.91322626536004
+                  ],
+                  "meanRGB": [
+                    119.6749090909091,
+                    119.28981818181818,
+                    125.17018181818182
+                  ]
+                }
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.4946680617599295,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: MARKARIAN'S CHAIN \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.0016278676921501756,
+                0.0156942680478096,
+                0.005631744395941496
+              ],
+              "nearestCataloguePx": [
+                165.25884023027584,
+                121.40482164017178,
+                137.5353549059808,
+                159.4550483829868,
+                157.40382255106255,
+                126.81249942883801,
+                27.450741340809405
+              ],
+              "nearestCatalogueIndex": [
+                25,
+                25,
+                53,
+                53,
+                29,
+                57,
+                57
+              ]
+            },
+            "features": {
+              "viewportMarginPx": 202.12622780209347,
+              "cardMarginPx": 1280.0550720477227,
+              "centerPx": [
+                2007.2477908590217,
+                335.07206612685656
+              ],
+              "extentPx": [
+                767.3760882699808,
+                303.8199858014611
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0017570870194845,
+              "farthestDepth": 2.858269293203996,
+              "membersPx": [
+                [
+                  1723.052438841434,
+                  438.2237348952187
+                ],
+                [
+                  1784.0042125502468,
+                  432.1854018100639
+                ],
+                [
+                  1924.2260384312692,
+                  330.48762139577224
+                ],
+                [
+                  1989.1909825913262,
+                  290.8519272172062
+                ],
+                [
+                  2142.9966139589083,
+                  260.4551921017869
+                ],
+                [
+                  2252.0951666750298,
+                  238.98374816251314
+                ],
+                [
+                  2350.661742604505,
+                  251.8175536345804
+                ]
+              ],
+              "adjacentPx": [
+                61.2501443647083,
+                173.2183564019739,
+                76.10146005653336,
+                156.78052731783208,
+                111.19135357387155,
+                99.39857369880048
+              ],
+              "galaxies": [
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.86428879864275,
+                    118.92075121169012
+                  ],
+                  "meanRGB": [
+                    133.14436363636364,
+                    122.30654545454546,
+                    113.54981818181818
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    141.11922322220266,
+                    141.25259171489876
+                  ],
+                  "meanRGB": [
+                    151.59345454545453,
+                    140.9549090909091,
+                    132.31854545454544
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    74.98804079748038,
+                    55.08865079528999
+                  ],
+                  "meanRGB": [
+                    197.00363636363636,
+                    196.74290909090908,
+                    203.23636363636365
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    92.40080358424484,
+                    72.57763599998302
+                  ],
+                  "meanRGB": [
+                    186.4901818181818,
+                    185.98036363636365,
+                    192.35127272727271
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    65.05405109439334,
+                    84.94153889831335
+                  ],
+                  "meanRGB": [
+                    166.79090909090908,
+                    166.86072727272727,
+                    174.752
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    80.77506141338927,
+                    66.14831050369818
+                  ],
+                  "meanRGB": [
+                    163.53127272727272,
+                    153.5269090909091,
+                    145.92218181818183
+                  ]
+                },
+                {
+                  "points": 2750,
+                  "extentPx": [
+                    133.76594047858043,
+                    97.91349682392138
+                  ],
+                  "meanRGB": [
+                    119.72581818181818,
+                    119.34290909090909,
+                    125.22254545454545
+                  ]
+                }
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 19250,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.498385099702225,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: IC 3418 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-chain-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 32,
+          "y": 189.6171875,
+          "width": 295.828125,
+          "height": 340.765625,
+          "top": 189.6171875,
+          "right": 327.828125,
+          "bottom": 530.3828125,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 183.14738157671877,
+          "cardMarginPx": -40.60499047050422,
+          "centerPx": [
+            640.0000166309883,
+            360.0000041108741
+          ],
+          "extentPx": [
+            766.3292025973146,
+            310.28558201729226
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 270,
+          "nearestDepth": 1.9967866942331405,
+          "farthestDepth": 2.8688531119426197
+        }
+      },
+      "inbound": {
+        "label": "endpoint-chain-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 189.6171875,
+          "width": 295.828125,
+          "height": 340.765625,
+          "top": 189.6171875,
+          "right": 327.828125,
+          "bottom": 530.3828125,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 138.909517787955,
+          "cardMarginPx": -70.47790053437132,
+          "centerPx": [
+            640.0000078681944,
+            359.9999992750018
+          ],
+          "extentPx": [
+            635.3545771125528,
+            331.41924872256027
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 841,
+          "nearestDepth": 1.6708208295741747,
+          "farthestDepth": 3.6060244720658976
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-chain-outbound-r2-b360-seek-at-clip-start-tag-narrow-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "m82": {
+    "historical": "baseline-m82-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-m82-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.6456684880304504,
+            "progress": 0.07999999821186066,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "right",
+            "cardWidth": 400
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.650657435123138,
+            "progress": 0.5,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": -13.329887929957636,
+              "cardMarginPx": 146.12814887613217,
+              "centerPx": [
+                511.9999947159466,
+                428.1221316980904
+              ],
+              "extentPx": [
+                374.22450713626193,
+                577.6855256619879
+              ],
+              "offscreenPoints": 8,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.891554058940184,
+              "farthestDepth": 4.3740665896410444
+            }
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.6555733016165566,
+            "progress": 0.6399999856948853,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": -18.77412801892899,
+              "cardMarginPx": 145.8684100050075,
+              "centerPx": [
+                512.0000050718069,
+                432.54244779719517
+              ],
+              "extentPx": [
+                373.99299105212776,
+                577.2246229066826
+              ],
+              "offscreenPoints": 9,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.893280521025258,
+              "farthestDepth": 4.377279113822386
+            }
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.665601422269644,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "closePass": {
+              "viewportMarginPx": -26.150427554381167,
+              "cardMarginPx": 145.71811251071836,
+              "centerPx": [
+                511.99998504745963,
+                438.8503621469925
+              ],
+              "extentPx": [
+                373.2255969661235,
+                575.9022829502367
+              ],
+              "offscreenPoints": 18,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.898928732958046,
+              "farthestDepth": 4.38424456722878
+            }
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.665601887059061,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 05:36",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9497493505477905
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6656049806228364,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": -26.147457187372083,
+              "cardMarginPx": 145.71808053426707,
+              "centerPx": [
+                512.0000111690127,
+                438.84795550768604
+              ],
+              "extentPx": [
+                373.22542331665977,
+                575.9017046428577
+              ],
+              "offscreenPoints": 18,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.898930156915051,
+              "farthestDepth": 4.3842461433138835
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.647009647650425,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 05:11",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9505248069763184
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.64699849858522,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.92088175406627,
+              "cardMarginPx": 145.7033767607984,
+              "centerPx": [
+                512.000003277766,
+                371.10480687063625
+              ],
+              "extentPx": [
+                373.2174216377275,
+                571.0517469560143
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.898924101412585,
+              "farthestDepth": 4.3842417954887045,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.31014453605763,
+                  285.592530718202
+                ],
+                "meanRGB": [
+                  104.79278033794162,
+                  58.071274961597545,
+                  46.188479262672814
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  327.8874822242957,
+                  268.9511274969456
+                ],
+                "meanRGB": [
+                  112.31904761904762,
+                  63.57219662058372,
+                  50.748233486943164
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.2174216377275,
+                  64.00680844118676
+                ],
+                "meanRGB": [
+                  176.12914813547724,
+                  164.12606910708178,
+                  148.36178583646938
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.5589995884642,
+                  15.123218652005448
+                ],
+                "meanRGB": [
+                  206.15666666666667,
+                  195.6,
+                  178.56555555555556
+                ]
+              },
+              "separationPx": 180.09607346492425,
+              "windHeightPx": 571.0517469560143
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.6470096670759125,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 02:48",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9506881237030029
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.647012032540593,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.81851018933253,
+              "cardMarginPx": 145.57536826809906,
+              "centerPx": [
+                512.0000082169397,
+                371.10480286399036
+              ],
+              "extentPx": [
+                373.1387961225142,
+                571.2250241235315
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.8988837395598055,
+              "farthestDepth": 4.3841898813829125,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.49831895624516,
+                  285.7734368853959
+                ],
+                "meanRGB": [
+                  104.39324116743471,
+                  57.79431643625192,
+                  45.98771121351766
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  327.40259282565347,
+                  268.99209526297335
+                ],
+                "meanRGB": [
+                  112.10568356374807,
+                  63.39416282642089,
+                  50.59462365591398
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.1387961225142,
+                  63.943177183671196
+                ],
+                "meanRGB": [
+                  176.28771809784467,
+                  164.27266507013343,
+                  148.47570988710228
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.7477244676245,
+                  15.080362628252203
+                ],
+                "meanRGB": [
+                  206.40166666666667,
+                  195.83666666666667,
+                  178.80388888888888
+                ]
+              },
+              "separationPx": 180.07547906243306,
+              "windHeightPx": 571.2250241235315
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.647009665209119,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9508727788925171
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6470170583739043,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.71481698341461,
+              "cardMarginPx": 145.44040287640348,
+              "centerPx": [
+                511.99999564306825,
+                371.1048481799685
+              ],
+              "extentPx": [
+                373.0364532678726,
+                571.404325021063
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.898866770290634,
+              "farthestDepth": 4.3841030391892835,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.68770600449005,
+                  285.9761215016419
+                ],
+                "meanRGB": [
+                  104.23302611367127,
+                  57.674193548387095,
+                  45.89078341013825
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  326.8536321686533,
+                  269.0351532891387
+                ],
+                "meanRGB": [
+                  112.26267281105991,
+                  63.556221198156685,
+                  50.73118279569893
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.0364532678726,
+                  63.870835460531396
+                ],
+                "meanRGB": [
+                  176.0573041395826,
+                  164.02309271296613,
+                  148.21296613068765
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.9485553993806,
+                  15.19324097747591
+                ],
+                "meanRGB": [
+                  206.43944444444443,
+                  195.90333333333334,
+                  178.89277777777778
+                ]
+              },
+              "separationPx": 180.05159205619753,
+              "windHeightPx": 571.404325021063
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.65244386093694,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: FRB 20200120E 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-m82-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.6470096383350086,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9505082964897156
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6470219791814023,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.931773068113216,
+              "cardMarginPx": 145.7168015233367,
+              "centerPx": [
+                511.9999786637487,
+                371.10481639174196
+              ],
+              "extentPx": [
+                373.2247024121892,
+                571.0334761186364
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.898929538397474,
+              "farthestDepth": 4.384245683343268,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.2900086064206,
+                  285.57365291943364
+                ],
+                "meanRGB": [
+                  104.7663594470046,
+                  58.02826420890937,
+                  46.13778801843318
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  327.93640303669946,
+                  268.9468391701041
+                ],
+                "meanRGB": [
+                  112.26543778801843,
+                  63.50599078341014,
+                  50.6878648233487
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.2247024121892,
+                  64.01321810817103
+                ],
+                "meanRGB": [
+                  176.25692781388983,
+                  164.23349298665755,
+                  148.43807731782417
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.53933145071767,
+                  15.14910994591304
+                ],
+                "meanRGB": [
+                  205.985,
+                  195.43722222222223,
+                  178.37777777777777
+                ]
+              },
+              "separationPx": 180.09813004663567,
+              "windHeightPx": 571.0334761186364
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.647009656377059,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.950872540473938
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6470248416000586,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.71493340415907,
+              "cardMarginPx": 145.44053145861335,
+              "centerPx": [
+                511.99999372875453,
+                371.1048238179134
+              ],
+              "extentPx": [
+                373.0365722880725,
+                571.4041638248412
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.8988667160703914,
+              "farthestDepth": 4.384103059405027,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.6875367813209,
+                  285.9758987136484
+                ],
+                "meanRGB": [
+                  104.22488479262672,
+                  57.67373271889401,
+                  45.88878648233487
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  326.8541884878841,
+                  269.0351161138062
+                ],
+                "meanRGB": [
+                  112.26589861751152,
+                  63.55975422427036,
+                  50.73118279569893
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.0365722880725,
+                  63.870909429242545
+                ],
+                "meanRGB": [
+                  176.06277796784127,
+                  164.03404036948342,
+                  148.22545330140267
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.9483660731886,
+                  15.193129448822617
+                ],
+                "meanRGB": [
+                  206.43333333333334,
+                  195.9,
+                  178.8961111111111
+                ]
+              },
+              "separationPx": 180.05161974879343,
+              "windHeightPx": 571.4041638248412
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.64700962438495,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9508727788925171
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6470170583739043,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.714822352780175,
+              "cardMarginPx": 145.44041886499758,
+              "centerPx": [
+                511.99997516813426,
+                371.10483633318086
+              ],
+              "extentPx": [
+                373.0364608558383,
+                571.4043369277199
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.8988667008202915,
+              "farthestDepth": 4.38410295421786,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.6877145301336,
+                  285.9761278745654
+                ],
+                "meanRGB": [
+                  104.2331797235023,
+                  57.67342549923195,
+                  45.89078341013825
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  326.8536357445972,
+                  269.0351588202982
+                ],
+                "meanRGB": [
+                  112.26113671274962,
+                  63.556221198156685,
+                  50.73133640552995
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.0364608558383,
+                  63.87083659937929
+                ],
+                "meanRGB": [
+                  176.05627779678412,
+                  164.02223742730072,
+                  148.21296613068765
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.94856071793367,
+                  15.193240974974174
+                ],
+                "meanRGB": [
+                  206.43666666666667,
+                  195.90333333333334,
+                  178.89444444444445
+                ]
+              },
+              "separationPx": 180.05159576239103,
+              "windHeightPx": 571.4043369277199
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.65244386093694,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: SN 1993J 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-m82-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.6470096383350086,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9505082964897156
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6470219791814023,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.931773068113216,
+              "cardMarginPx": 1681.716800636922,
+              "centerPx": [
+                1535.9999748490511,
+                371.10481639174196
+              ],
+              "extentPx": [
+                373.22471163303,
+                571.0334761186364
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.898929538397474,
+              "farthestDepth": 4.384245683343268,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.2900171618162,
+                  285.57365291943364
+                ],
+                "meanRGB": [
+                  104.76605222734256,
+                  58.02764976958525,
+                  46.13901689708141
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  327.9364111386533,
+                  268.9468391701041
+                ],
+                "meanRGB": [
+                  112.2663594470046,
+                  63.50583717357911,
+                  50.68709677419355
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.22471163303,
+                  64.01321810817103
+                ],
+                "meanRGB": [
+                  176.25675675675674,
+                  164.2309271296613,
+                  148.4384194320903
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.5393364546278,
+                  15.14910994591304
+                ],
+                "meanRGB": [
+                  205.985,
+                  195.43333333333334,
+                  178.38166666666666
+                ]
+              },
+              "separationPx": 180.0981300734352,
+              "windHeightPx": 571.0334761186364
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.647009656377059,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.950872540473938
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6470248416000586,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.71493340415907,
+              "cardMarginPx": 1681.4405305653731,
+              "centerPx": [
+                1535.999989914057,
+                371.1048238179134
+              ],
+              "extentPx": [
+                373.0365815042653,
+                571.4041638248412
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.8988667160703914,
+              "farthestDepth": 4.384103059405027,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.6875453465377,
+                  285.9758987136484
+                ],
+                "meanRGB": [
+                  104.22457757296468,
+                  57.67311827956989,
+                  45.88909370199693
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  326.8541965631009,
+                  269.0351161138062
+                ],
+                "meanRGB": [
+                  112.2652841781874,
+                  63.559600614439326,
+                  50.73026113671275
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.0365815042653,
+                  63.870909429242545
+                ],
+                "meanRGB": [
+                  176.062264796442,
+                  164.03113239822102,
+                  148.22476907287034
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.94837108720458,
+                  15.193129448822617
+                ],
+                "meanRGB": [
+                  206.435,
+                  195.89944444444444,
+                  178.89388888888888
+                ]
+              },
+              "separationPx": 180.0516197714686,
+              "windHeightPx": 571.4041638248412
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.64700962438495,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CIGAR GALAXY (M82) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": [
+                0.9508727788925171
+              ],
+              "hostIndex": 20,
+              "distanceInRadii": 3.6470170583739043,
+              "matchingCloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 54.714822352780175,
+              "cardMarginPx": 1681.4404179717546,
+              "centerPx": [
+                1535.9999713534364,
+                371.10483633318086
+              ],
+              "extentPx": [
+                373.03647007202835,
+                571.4043369277199
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.8988667008202915,
+              "farthestDepth": 4.38410295421786,
+              "lower": {
+                "points": 6510,
+                "extentPx": [
+                  346.68772309535484,
+                  285.9761278745654
+                ],
+                "meanRGB": [
+                  104.23287250384024,
+                  57.67342549923195,
+                  45.89109062980031
+                ]
+              },
+              "upper": {
+                "points": 6510,
+                "extentPx": [
+                  326.85364381980025,
+                  269.0351588202982
+                ],
+                "meanRGB": [
+                  112.26129032258065,
+                  63.555299539170505,
+                  50.73118279569893
+                ]
+              },
+              "disc": {
+                "points": 5846,
+                "extentPx": [
+                  373.03647007202835,
+                  63.87083659937929
+                ],
+                "meanRGB": [
+                  176.05576462538488,
+                  164.01984262743755,
+                  148.2134793020869
+                ]
+              },
+              "launch": {
+                "points": 1800,
+                "extentPx": [
+                  202.9485657319542,
+                  15.193240974974174
+                ],
+                "meanRGB": [
+                  206.435,
+                  195.89888888888888,
+                  178.895
+                ]
+              },
+              "separationPx": 180.0515957850644,
+              "windHeightPx": 571.4043369277199
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20820,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.65244386093694,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: FRB 20200120E 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-m82-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 848,
+          "y": 241.5390625,
+          "width": 400,
+          "height": 236.921875,
+          "top": 241.5390625,
+          "right": 1248,
+          "bottom": 478.4609375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": -26.151677609778176,
+          "cardMarginPx": 145.718094792815,
+          "centerPx": [
+            512.0000004785234,
+            438.85148672252984
+          ],
+          "extentPx": [
+            373.2254168930893,
+            575.9019475475438
+          ],
+          "offscreenPoints": 18,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 2.8989302165427175,
+          "farthestDepth": 4.38424620294155
+        }
+      },
+      "inbound": {
+        "label": "endpoint-m82-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 848,
+          "y": 241.5390625,
+          "width": 400,
+          "height": 236.921875,
+          "top": 241.5390625,
+          "right": 1248,
+          "bottom": 478.4609375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": -26.54408607175037,
+          "cardMarginPx": 145.44051056326066,
+          "centerPx": [
+            512.0000133404546,
+            438.8514614604984
+          ],
+          "extentPx": [
+            373.03657382342436,
+            576.692865574528
+          ],
+          "offscreenPoints": 18,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 2.8988667054479054,
+          "farthestDepth": 4.384103048782541
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-m82-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "polar": {
+    "historical": "baseline-polar-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-polar-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.830749133238271,
+            "progress": 0.07999999821186066,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 329.828125
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.830749138131804,
+            "progress": 0.5,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "closePass": {
+              "viewportMarginPx": 62.66738837590299,
+              "cardMarginPx": 77.23402637295811,
+              "centerPx": [
+                640.0000011201028,
+                409.8233165019621
+              ],
+              "extentPx": [
+                477.73036429634345,
+                567.0897563452609
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.2135339909569236,
+              "farthestDepth": 3.452760013041586
+            }
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491156220754,
+            "progress": 0.6399999856948853,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "closePass": {
+              "viewportMarginPx": 88.69270994976137,
+              "cardMarginPx": 79.5293780095958,
+              "centerPx": [
+                640.0000051134713,
+                408.3428199868038
+              ],
+              "extentPx": [
+                476.92630100843417,
+                532.7505956819498
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.221840699074714,
+              "farthestDepth": 3.642990086575733
+            }
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491000458334,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "closePass": {
+              "viewportMarginPx": 87.56736238382975,
+              "cardMarginPx": 91.12772592604927,
+              "centerPx": [
+                640.0000398614111,
+                405.5269429241945
+              ],
+              "extentPx": [
+                426.5925456747774,
+                485.88460240018264
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.003244540515562,
+              "farthestDepth": 3.8726448121325863
+            }
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491588916642,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 05:36",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 87.56731995239846,
+              "cardMarginPx": 91.13010622738636,
+              "centerPx": [
+                639.9999746211483,
+                405.52637681474516
+              ],
+              "extentPx": [
+                426.57850829476774,
+                485.8767285869414
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0032120521211496,
+              "farthestDepth": 3.8726781426117753,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  384.1222109477761,
+                  198.26961136167222
+                ],
+                "meanRGB": [
+                  88.08666666666667,
+                  78.28709677419354,
+                  67.8736559139785
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  385.0803148828101,
+                  485.8767285869414
+                ],
+                "meanRGB": [
+                  45.56777777777778,
+                  63.489059829059826,
+                  78.52128205128206
+                ]
+              },
+              "hostDegrees": 8.391284530733003,
+              "ringDegrees": 72.95025357847992,
+              "projectedAxisDifference": 64.55896904774691,
+              "nearestRingCenterPx": 60.29020023656728,
+              "armReachBeyondHostPx": [
+                239.3120357219164,
+                48.295081503352776
+              ]
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307490507473796,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 05:11",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 87.56098790078617,
+              "cardMarginPx": 91.16906031199488,
+              "centerPx": [
+                639.9999812662841,
+                405.52637787438755
+              ],
+              "extentPx": [
+                426.3609121020673,
+                485.85468182264555
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.002736507166735,
+              "farthestDepth": 3.8729063989026415,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  384.06327455266313,
+                  198.2935670793383
+                ],
+                "meanRGB": [
+                  87.69709677419355,
+                  77.90322580645162,
+                  67.53
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  384.8119302285642,
+                  485.85468182264555
+                ],
+                "meanRGB": [
+                  45.47735042735043,
+                  63.42427350427351,
+                  78.45957264957265
+                ]
+              },
+              "hostDegrees": 8.401975749111529,
+              "ringDegrees": 72.94803495432146,
+              "projectedAxisDifference": 64.54605920520993,
+              "nearestRingCenterPx": 60.24029890941883,
+              "armReachBeyondHostPx": [
+                239.30877585637108,
+                48.25233888693617
+              ]
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.830749111183369,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 02:48",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 87.46813838619147,
+              "cardMarginPx": 91.52431698587532,
+              "centerPx": [
+                639.9999891889025,
+                405.5263872424055
+              ],
+              "extentPx": [
+                424.3918028233744,
+                485.6966502415045
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.9985120674861299,
+              "farthestDepth": 3.8749289548182775,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  383.52005322458865,
+                  198.4988756105032
+                ],
+                "meanRGB": [
+                  88.01741935483871,
+                  78.21494623655914,
+                  67.83
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  382.39165710478795,
+                  485.6966502415045
+                ],
+                "meanRGB": [
+                  45.64547008547009,
+                  63.6325641025641,
+                  78.66538461538461
+                ]
+              },
+              "hostDegrees": 8.497022023800469,
+              "ringDegrees": 72.9325118597299,
+              "projectedAxisDifference": 64.43548983592943,
+              "nearestRingCenterPx": 59.79278796516205,
+              "armReachBeyondHostPx": [
+                239.31852271906,
+                47.87925191194131
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307492352353267,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 87.35650567257927,
+              "cardMarginPx": 91.93406648078809,
+              "centerPx": [
+                640.0000068148572,
+                405.5263712092214
+              ],
+              "extentPx": [
+                422.1519347528353,
+                485.5352880642471
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.993867164256855,
+              "farthestDepth": 3.877137444357508,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  382.8818873247548,
+                  198.70884199016479
+                ],
+                "meanRGB": [
+                  88.20236559139785,
+                  78.48086021505377,
+                  68.17892473118279
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  379.6559357670221,
+                  485.5352880642471
+                ],
+                "meanRGB": [
+                  45.89880341880342,
+                  63.84034188034188,
+                  78.90264957264958
+                ]
+              },
+              "hostDegrees": 8.601580416810833,
+              "ringDegrees": 72.92392705074086,
+              "projectedAxisDifference": 64.32234663393002,
+              "nearestRingCenterPx": 59.29214753189108,
+              "armReachBeyondHostPx": [
+                239.34317743358605,
+                47.48326864049625
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.9653830528259277,
+            "effect": 0,
+            "centerDistance": 2.834966892240756,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: AT2017GFO / GW170817 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-polar-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491723231006,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 50.2373953998964,
+              "cardMarginPx": 81.1484408197312,
+              "centerPx": [
+                640.0000006839307,
+                405.5264048340646
+              ],
+              "extentPx": [
+                417.48149331600183,
+                573.7052000020208
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.09481934924129,
+              "farthestDepth": 3.4762256701204164,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  384.10691190012534,
+                  198.75005345344124
+                ],
+                "meanRGB": [
+                  89.49967741935484,
+                  79.95236559139785,
+                  69.84989247311827
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  371.2403400226033,
+                  573.7052000020208
+                ],
+                "meanRGB": [
+                  45.51247863247863,
+                  62.81384615384616,
+                  77.40196581196581
+                ]
+              },
+              "hostDegrees": 171.87016084427208,
+              "ringDegrees": 117.47417159842223,
+              "projectedAxisDifference": 54.39598924584985,
+              "nearestRingCenterPx": 41.646236694979045,
+              "armReachBeyondHostPx": [
+                229.47064828069364,
+                145.4844982678859
+              ]
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491511441056,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 52.57948458334624,
+              "cardMarginPx": 80.27935061370897,
+              "centerPx": [
+                639.9999995872951,
+                405.52639007179886
+              ],
+              "extentPx": [
+                420.9882687049334,
+                571.4648225454746
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0990012892516527,
+              "farthestDepth": 3.4788879887179935,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  385.3720220246397,
+                  197.7907267059403
+                ],
+                "meanRGB": [
+                  89.54053763440861,
+                  79.97376344086021,
+                  69.87139784946237
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  374.7188460394158,
+                  571.4648225454746
+                ],
+                "meanRGB": [
+                  45.67854700854701,
+                  62.87717948717949,
+                  77.44
+                ]
+              },
+              "hostDegrees": 172.08719029963362,
+              "ringDegrees": 117.85162887561228,
+              "projectedAxisDifference": 54.23556142402134,
+              "nearestRingCenterPx": 42.493896073392555,
+              "armReachBeyondHostPx": [
+                229.88261330955885,
+                143.7914825299755
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307490722490996,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 329.828125,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 52.58066574084603,
+              "cardMarginPx": 80.27893814067409,
+              "centerPx": [
+                639.9999983623358,
+                405.52638207847673
+              ],
+              "extentPx": [
+                420.9899880667224,
+                571.4637128768333
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0990033600460163,
+              "farthestDepth": 3.478889302090407,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  385.3726114405109,
+                  197.7904346698487
+                ],
+                "meanRGB": [
+                  89.53193548387097,
+                  79.96247311827958,
+                  69.86043010752688
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  374.72105864879666,
+                  571.4637128768333
+                ],
+                "meanRGB": [
+                  45.6957264957265,
+                  62.89623931623932,
+                  77.46547008547009
+                ]
+              },
+              "hostDegrees": 172.08729960146195,
+              "ringDegrees": 117.85181554516114,
+              "projectedAxisDifference": 54.235484056300805,
+              "nearestRingCenterPx": 42.49423821697191,
+              "armReachBeyondHostPx": [
+                229.8826280370145,
+                143.79065016997004
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.9653830528259277,
+            "effect": 0,
+            "centerDistance": 2.834966880153434,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: NGC 3314 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-polar-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491991764326,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 87.56674961433589,
+              "cardMarginPx": 1300.9616877520384,
+              "centerPx": [
+                1919.9999637848211,
+                405.5263734612353
+              ],
+              "extentPx": [
+                426.5591008294141,
+                485.87476087379616
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 2.0031695634177633,
+              "farthestDepth": 3.872698570263734,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  384.1169731917694,
+                  198.27176126768632
+                ],
+                "meanRGB": [
+                  88.0078494623656,
+                  78.2131182795699,
+                  67.80301075268817
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  385.0563647884553,
+                  485.87476087379616
+                ],
+                "meanRGB": [
+                  45.55051282051282,
+                  63.47162393162393,
+                  78.50341880341881
+                ]
+              },
+              "hostDegrees": 8.39223830684881,
+              "ringDegrees": 72.95005167199866,
+              "projectedAxisDifference": 64.55781336514985,
+              "nearestRingCenterPx": 60.2857451138791,
+              "armReachBeyondHostPx": [
+                239.3117424710657,
+                48.291257135044134
+              ]
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491903491675,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 87.35660258707902,
+              "cardMarginPx": 1301.7617297619645,
+              "centerPx": [
+                1919.9999686012743,
+                405.52636520218635
+              ],
+              "extentPx": [
+                422.1542061644159,
+                485.535454953485
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.9938717377141746,
+              "farthestDepth": 3.877135216872974,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  382.8825523898545,
+                  198.70864189955387
+                ],
+                "meanRGB": [
+                  88.19709677419355,
+                  78.47129032258064,
+                  68.16967741935484
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  379.65869446242505,
+                  485.535454953485
+                ],
+                "meanRGB": [
+                  45.89769230769231,
+                  63.836666666666666,
+                  78.89529914529915
+                ]
+              },
+              "hostDegrees": 8.601476440678738,
+              "ringDegrees": 72.9239330514349,
+              "projectedAxisDifference": 64.32245661075616,
+              "nearestRingCenterPx": 59.29265040423085,
+              "armReachBeyondHostPx": [
+                239.3431583961136,
+                47.48365465781751
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.966215193271637,
+            "effect": 0,
+            "centerDistance": 2.8307491657434007,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: NGC 4650A POLAR-RING GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "environment": {
+              "localHide": -1,
+              "sampleCount": 128,
+              "cloudFades": []
+            },
+            "features": {
+              "viewportMarginPx": 87.35648330477491,
+              "cardMarginPx": 1301.762156899158,
+              "centerPx": [
+                1919.9999812453018,
+                405.5263605961899
+              ],
+              "extentPx": [
+                422.1519483189186,
+                485.5353053031864
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nearestDepth": 1.9938670934424774,
+              "farthestDepth": 3.8771373809211904,
+              "host": {
+                "points": 9300,
+                "extentPx": [
+                  382.8819044288398,
+                  198.70884280331717
+                ],
+                "meanRGB": [
+                  88.20021505376344,
+                  78.47924731182796,
+                  68.17655913978494
+                ]
+              },
+              "ring": {
+                "points": 11700,
+                "extentPx": [
+                  379.65594597390555,
+                  485.5353053031864
+                ],
+                "meanRGB": [
+                  45.89786324786325,
+                  63.83982905982906,
+                  78.9002564102564
+                ]
+              },
+              "hostDegrees": 8.601579066089727,
+              "ringDegrees": 72.92392597922544,
+              "projectedAxisDifference": 64.32234691313572,
+              "nearestRingCenterPx": 59.2921485328015,
+              "armReachBeyondHostPx": [
+                239.34318920440242,
+                47.4832732954668
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 21000,
+            "opacity": 0.9653830528259277,
+            "effect": 0,
+            "centerDistance": 2.834966892240756,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: AT2017GFO / GW170817 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-polar-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 32,
+          "y": 189.6171875,
+          "width": 329.828125,
+          "height": 340.765625,
+          "top": 189.6171875,
+          "right": 361.828125,
+          "bottom": 530.3828125,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 87.56731995239846,
+          "cardMarginPx": 91.13010622738636,
+          "centerPx": [
+            639.9999746211483,
+            405.52637681474516
+          ],
+          "extentPx": [
+            426.57850829476774,
+            485.8767285869414
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 2.0032120521211496,
+          "farthestDepth": 3.8726781426117753
+        }
+      },
+      "inbound": {
+        "label": "endpoint-polar-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 189.6171875,
+          "width": 329.828125,
+          "height": 340.765625,
+          "top": 189.6171875,
+          "right": 361.828125,
+          "bottom": 530.3828125,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 52.57948458334624,
+          "cardMarginPx": 80.27935061370897,
+          "centerPx": [
+            639.9999995872951,
+            405.52639007179886
+          ],
+          "extentPx": [
+            420.9882687049334,
+            571.4648225454746
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "nearestDepth": 2.0990012892516527,
+          "farthestDepth": 3.4788879887179935
+        }
+      }
+    },
+    "ringSequence": [
+      {
+        "viewportMarginPx": 87.56731995239846,
+        "cardMarginPx": 91.13010622738636,
+        "centerPx": [
+          639.9999746211483,
+          405.52637681474516
+        ],
+        "extentPx": [
+          426.57850829476774,
+          485.8767285869414
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.0032120521211496,
+        "farthestDepth": 3.8726781426117753,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            384.1222109477761,
+            198.26961136167222
+          ],
+          "meanRGB": [
+            86.49462365591398,
+            78.78150537634409,
+            70.53172043010753
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            385.0803148828101,
+            485.8767285869414
+          ],
+          "meanRGB": [
+            49.618376068376065,
+            62.3925641025641,
+            73.4625641025641
+          ]
+        },
+        "hostDegrees": 8.391284530733003,
+        "ringDegrees": 72.95025357847992,
+        "projectedAxisDifference": 64.55896904774691,
+        "nearestRingCenterPx": 60.29020023656728,
+        "armReachBeyondHostPx": [
+          239.3120357219164,
+          48.295081503352776
+        ]
+      },
+      {
+        "viewportMarginPx": 87.56618574240254,
+        "cardMarginPx": 91.13703554847615,
+        "centerPx": [
+          640.000020399653,
+          405.52638367967205
+        ],
+        "extentPx": [
+          426.540032549577,
+          485.87284578637906
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.003127683504663,
+        "farthestDepth": 3.8727184408678745,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            384.11180710818604,
+            198.27388904339864
+          ],
+          "meanRGB": [
+            86.41397849462365,
+            78.68139784946237,
+            70.43
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            385.0328418741868,
+            485.87284578637906
+          ],
+          "meanRGB": [
+            49.65324786324786,
+            62.39119658119658,
+            73.42854700854701
+          ]
+        },
+        "hostDegrees": 8.393178985304871,
+        "ringDegrees": 72.94985623309476,
+        "projectedAxisDifference": 64.55667724778989,
+        "nearestRingCenterPx": 60.281368816027985,
+        "armReachBeyondHostPx": [
+          239.31146617483324,
+          48.28749056814718
+        ]
+      },
+      {
+        "viewportMarginPx": 87.56295522901087,
+        "cardMarginPx": 91.15714596727821,
+        "centerPx": [
+          640.0000009523864,
+          405.52639649110245
+        ],
+        "extentPx": [
+          426.42759062643836,
+          485.86141544336317
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.002882147661906,
+        "farthestDepth": 3.872836589455833,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            384.0813450679483,
+            198.28625502783052
+          ],
+          "meanRGB": [
+            86.16333333333333,
+            78.46440860215054,
+            70.2205376344086
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            384.8941610556022,
+            485.86141544336317
+          ],
+          "meanRGB": [
+            49.575982905982904,
+            62.34982905982906,
+            73.37025641025642
+          ]
+        },
+        "hostDegrees": 8.398705383179532,
+        "ringDegrees": 72.94870229802893,
+        "projectedAxisDifference": 64.5499969148494,
+        "nearestRingCenterPx": 60.25558211031807,
+        "armReachBeyondHostPx": [
+          239.30975709066115,
+          48.2654033248715
+        ]
+      },
+      {
+        "viewportMarginPx": 87.55898051557128,
+        "cardMarginPx": 91.18153851828833,
+        "centerPx": [
+          639.9999913039032,
+          405.52636249567354
+        ],
+        "extentPx": [
+          426.2913843182357,
+          485.8476310562703
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.002585204393055,
+        "farthestDepth": 3.8729793035629716,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            384.04436940219034,
+            198.30114266866343
+          ],
+          "meanRGB": [
+            86.06612903225806,
+            78.34860215053763,
+            70.06354838709677
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            384.7262297516303,
+            485.8476310562703
+          ],
+          "meanRGB": [
+            49.65017094017094,
+            62.40982905982906,
+            73.4302564102564
+          ]
+        },
+        "hostDegrees": 8.405381452704887,
+        "ringDegrees": 72.94734989853029,
+        "projectedAxisDifference": 64.5419684458254,
+        "nearestRingCenterPx": 60.2243781717946,
+        "armReachBeyondHostPx": [
+          239.3077292366123,
+          48.23875915099461
+        ]
+      },
+      {
+        "viewportMarginPx": 87.5550523128848,
+        "cardMarginPx": 91.20601826034033,
+        "centerPx": [
+          640.0000047621531,
+          405.5263883029574
+        ],
+        "extentPx": [
+          426.1549724409208,
+          485.8338933606064
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.0022884878934195,
+        "farthestDepth": 3.873121752535431,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            384.00725063891593,
+            198.31597937546866
+          ],
+          "meanRGB": [
+            86.13752688172043,
+            78.43720430107527,
+            70.19967741935484
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            384.55812022559246,
+            485.8338933606064
+          ],
+          "meanRGB": [
+            49.735470085470084,
+            62.48068376068376,
+            73.55008547008546
+          ]
+        },
+        "hostDegrees": 8.41205822048741,
+        "ringDegrees": 72.94603604231948,
+        "projectedAxisDifference": 64.53397782183207,
+        "nearestRingCenterPx": 60.193162561483426,
+        "armReachBeyondHostPx": [
+          239.30572685816128,
+          48.21218712697646
+        ]
+      },
+      {
+        "viewportMarginPx": 87.55111178313865,
+        "cardMarginPx": 91.2305211883484,
+        "centerPx": [
+          639.9999843696323,
+          405.52636678195563
+        ],
+        "extentPx": [
+          426.0183589375487,
+          485.8201304953132
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.001992026506892,
+        "farthestDepth": 3.873264143137904,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.9700006685852,
+            198.33071494152114
+          ],
+          "meanRGB": [
+            86.06860215053763,
+            78.40645161290323,
+            70.10182795698925
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            384.38983624930694,
+            485.8201304953132
+          ],
+          "meanRGB": [
+            49.768632478632476,
+            62.50606837606838,
+            73.51470085470085
+          ]
+        },
+        "hostDegrees": 8.418726120248579,
+        "ringDegrees": 72.94475022820934,
+        "projectedAxisDifference": 64.52602410796077,
+        "nearestRingCenterPx": 60.16193395257654,
+        "armReachBeyondHostPx": [
+          239.30372233561587,
+          48.1856932181762
+        ]
+      },
+      {
+        "viewportMarginPx": 87.54422880653877,
+        "cardMarginPx": 91.255107162777,
+        "centerPx": [
+          639.9999931108416,
+          405.5263886758778
+        ],
+        "extentPx": [
+          425.8815625181569,
+          485.8093980318673
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.001695548457732,
+        "farthestDepth": 3.873406092171343,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.9326238657825,
+            198.34541092314635
+          ],
+          "meanRGB": [
+            86.14860215053764,
+            78.53849462365591,
+            70.20559139784946
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            384.22138625274243,
+            485.8093980318673
+          ],
+          "meanRGB": [
+            49.82299145299145,
+            62.54017094017094,
+            73.62034188034188
+          ]
+        },
+        "hostDegrees": 8.425393173472031,
+        "ringDegrees": 72.9435139955287,
+        "projectedAxisDifference": 64.51812082205667,
+        "nearestRingCenterPx": 60.130697089797486,
+        "armReachBeyondHostPx": [
+          239.3047129412556,
+          48.159274167465355
+        ]
+      },
+      {
+        "viewportMarginPx": 87.53715061436655,
+        "cardMarginPx": 91.2797377489211,
+        "centerPx": [
+          639.9999753077832,
+          405.52636893164106
+        ],
+        "extentPx": [
+          425.74451980773995,
+          485.7988371515593
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.0013994414104452,
+        "farthestDepth": 3.873548031726069,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.89508658217517,
+            198.35999731027124
+          ],
+          "meanRGB": [
+            86.19354838709677,
+            78.54688172043011,
+            70.30150537634408
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            384.0527179270342,
+            485.7988371515593
+          ],
+          "meanRGB": [
+            49.90888888888889,
+            62.604957264957264,
+            73.6782905982906
+          ]
+        },
+        "hostDegrees": 8.432053313233894,
+        "ringDegrees": 72.94230927449856,
+        "projectedAxisDifference": 64.51025596126466,
+        "nearestRingCenterPx": 60.09944140364554,
+        "armReachBeyondHostPx": [
+          239.30589223199433,
+          48.13294760929375
+        ]
+      },
+      {
+        "viewportMarginPx": 87.53011748286576,
+        "cardMarginPx": 91.30448130044198,
+        "centerPx": [
+          640.0000005417528,
+          405.5263826556535
+        ],
+        "extentPx": [
+          425.60724559314957,
+          485.78827931782644
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.0011037313644793,
+        "farthestDepth": 3.8736900029951453,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.8573850639064,
+            198.3745106814987
+          ],
+          "meanRGB": [
+            86.34139784946237,
+            78.74,
+            70.39849462365592
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            383.8838428805496,
+            485.78827931782644
+          ],
+          "meanRGB": [
+            49.7117094017094,
+            62.46965811965812,
+            73.54811965811966
+          ]
+        },
+        "hostDegrees": 8.438709685704168,
+        "ringDegrees": 72.9411465394636,
+        "projectedAxisDifference": 64.50243685375943,
+        "nearestRingCenterPx": 60.068172247693084,
+        "armReachBeyondHostPx": [
+          239.30708002064557,
+          48.106688615682174
+        ]
+      },
+      {
+        "viewportMarginPx": 87.52304767670047,
+        "cardMarginPx": 91.32924285338231,
+        "centerPx": [
+          639.9999985261953,
+          405.5263759295239
+        ],
+        "extentPx": [
+          425.4698133414761,
+          485.7777703631656
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.0008079316028873,
+        "farthestDepth": 3.8738315040680082,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.8195817536566,
+            198.38895821944243
+          ],
+          "meanRGB": [
+            86.30870967741936,
+            78.68215053763441,
+            70.37698924731183
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            383.71483101086886,
+            485.7777703631656
+          ],
+          "meanRGB": [
+            49.701623931623935,
+            62.43974358974359,
+            73.51051282051282
+          ]
+        },
+        "hostDegrees": 8.445361070060898,
+        "ringDegrees": 72.94001766720145,
+        "projectedAxisDifference": 64.49465659714055,
+        "nearestRingCenterPx": 60.03689522409408,
+        "armReachBeyondHostPx": [
+          239.30830501373146,
+          48.0805071299917
+        ]
+      },
+      {
+        "viewportMarginPx": 87.51599032846767,
+        "cardMarginPx": 91.35409744809192,
+        "centerPx": [
+          640.0000178972671,
+          405.52638245430046
+        ],
+        "extentPx": [
+          425.33214179298056,
+          485.7672848920365
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.0005124656739657,
+        "farthestDepth": 3.8739729736865733,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.7816102215244,
+            198.40332939682196
+          ],
+          "meanRGB": [
+            86.38817204301075,
+            78.68870967741935,
+            70.42784946236559
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            383.5456075149708,
+            485.7672848920365
+          ],
+          "meanRGB": [
+            49.664358974358976,
+            62.345726495726495,
+            73.44470085470086
+          ]
+        },
+        "hostDegrees": 8.452008715413996,
+        "ringDegrees": 72.93892874890918,
+        "projectedAxisDifference": 64.48692003349518,
+        "nearestRingCenterPx": 60.00560236202433,
+        "armReachBeyondHostPx": [
+          239.30955253428155,
+          48.054402960932975
+        ]
+      },
+      {
+        "viewportMarginPx": 87.50896029562492,
+        "cardMarginPx": 91.37899781778924,
+        "centerPx": [
+          640.0000220913312,
+          405.52640042008704
+        ],
+        "extentPx": [
+          425.1942686881971,
+          485.75680227885596
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 2.000217237575271,
+        "farthestDepth": 3.874114300654777,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.7435027164146,
+            198.41762490981256
+          ],
+          "meanRGB": [
+            86.37107526881721,
+            78.70860215053763,
+            70.40817204301075
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            383.37620484609636,
+            485.75680227885596
+          ],
+          "meanRGB": [
+            49.55222222222222,
+            62.28923076923077,
+            73.36700854700855
+          ]
+        },
+        "hostDegrees": 8.458654468412647,
+        "ringDegrees": 72.93787542728496,
+        "projectedAxisDifference": 64.47922095887232,
+        "nearestRingCenterPx": 59.97429772927744,
+        "armReachBeyondHostPx": [
+          239.31080669487838,
+          48.02837067416499
+        ]
+      },
+      {
+        "viewportMarginPx": 87.50191495005734,
+        "cardMarginPx": 91.40393958683717,
+        "centerPx": [
+          639.9999923046227,
+          405.5263832919365
+        ],
+        "extentPx": [
+          425.0561284682003,
+          485.74632813894084
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9999223912786164,
+        "farthestDepth": 3.8742555771405596,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.7052175310803,
+            198.4318191589067
+          ],
+          "meanRGB": [
+            86.48956989247311,
+            78.81838709677419,
+            70.62720430107527
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            383.20656090258245,
+            485.74632813894084
+          ],
+          "meanRGB": [
+            49.723333333333336,
+            62.43991452991453,
+            73.54931623931624
+          ]
+        },
+        "hostDegrees": 8.465290561105292,
+        "ringDegrees": 72.93686275401824,
+        "projectedAxisDifference": 64.47157219291294,
+        "nearestRingCenterPx": 59.942973475462765,
+        "armReachBeyondHostPx": [
+          239.31207238008957,
+          48.00243659994453
+        ]
+      },
+      {
+        "viewportMarginPx": 87.49484387138435,
+        "cardMarginPx": 91.42893996209875,
+        "centerPx": [
+          639.9999845868107,
+          405.526383131717
+        ],
+        "extentPx": [
+          424.91784782202205,
+          485.73593696830835
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.999627524075837,
+        "farthestDepth": 3.874396415191876,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.6668437404426,
+            198.44596566517475
+          ],
+          "meanRGB": [
+            86.70096774193549,
+            78.92333333333333,
+            70.70311827956989
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            383.036799759092,
+            485.73593696830835
+          ],
+          "meanRGB": [
+            49.70350427350427,
+            62.39811965811966,
+            73.52461538461539
+          ]
+        },
+        "hostDegrees": 8.471923389633929,
+        "ringDegrees": 72.9358819359049,
+        "projectedAxisDifference": 64.46395854627097,
+        "nearestRingCenterPx": 59.911644590066416,
+        "armReachBeyondHostPx": [
+          239.31339336659627,
+          47.976577936537296
+        ]
+      },
+      {
+        "viewportMarginPx": 87.48778767800839,
+        "cardMarginPx": 91.45403432179216,
+        "centerPx": [
+          640.000005278299,
+          405.5263855845903
+        ],
+        "extentPx": [
+          424.77936614962084,
+          485.7255450513405
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9993327840690487,
+        "farthestDepth": 3.8745370595780284,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.628323130793,
+            198.46004359212293
+          ],
+          "meanRGB": [
+            86.53806451612903,
+            78.86623655913978,
+            70.6058064516129
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            382.86685861095265,
+            485.7255450513405
+          ],
+          "meanRGB": [
+            49.75376068376068,
+            62.437606837606836,
+            73.56538461538462
+          ]
+        },
+        "hostDegrees": 8.478552757575244,
+        "ringDegrees": 72.9349429459769,
+        "projectedAxisDifference": 64.45639018840166,
+        "nearestRingCenterPx": 59.880305023832705,
+        "armReachBeyondHostPx": [
+          239.31472290994094,
+          47.950778549276606
+        ]
+      },
+      {
+        "viewportMarginPx": 87.48073977653411,
+        "cardMarginPx": 91.47917339287199,
+        "centerPx": [
+          639.9999996300529,
+          405.5263787148875
+        ],
+        "extentPx": [
+          424.64063791439764,
+          485.7151665620548
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9990384163488946,
+        "farthestDepth": 3.8746776957702282,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.5896417821417,
+            198.47402677489902
+          ],
+          "meanRGB": [
+            86.33903225806452,
+            78.65354838709678,
+            70.35720430107527
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            382.69669877459273,
+            485.7151665620548
+          ],
+          "meanRGB": [
+            49.92008547008547,
+            62.64076923076923,
+            73.73393162393162
+          ]
+        },
+        "hostDegrees": 8.485175778376231,
+        "ringDegrees": 72.93403778774214,
+        "projectedAxisDifference": 64.44886200936591,
+        "nearestRingCenterPx": 59.84894684162558,
+        "armReachBeyondHostPx": [
+          239.31606404486314,
+          47.92507574229262
+        ]
+      },
+      {
+        "viewportMarginPx": 87.4736942560237,
+        "cardMarginPx": 91.50437047899345,
+        "centerPx": [
+          640.0000000370181,
+          405.52638124171494
+        ],
+        "extentPx": [
+          424.50170940189923,
+          485.7048167955377
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9987443039624269,
+        "farthestDepth": 3.8748181105858372,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.55082816195704,
+            198.48793599120063
+          ],
+          "meanRGB": [
+            86.36182795698925,
+            78.66537634408603,
+            70.47752688172044
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            382.5263586718222,
+            485.7048167955377
+          ],
+          "meanRGB": [
+            49.847863247863245,
+            62.604188034188034,
+            73.75042735042734
+          ]
+        },
+        "hostDegrees": 8.491796145902356,
+        "ringDegrees": 72.93316984096533,
+        "projectedAxisDifference": 64.44137369506298,
+        "nearestRingCenterPx": 59.81757863762419,
+        "armReachBeyondHostPx": [
+          239.31743257834148,
+          47.89944822599557
+        ]
+      },
+      {
+        "viewportMarginPx": 87.46668473893817,
+        "cardMarginPx": 91.52967198139686,
+        "centerPx": [
+          640.000032984414,
+          405.52639970117855
+        ],
+        "extentPx": [
+          424.3625718186031,
+          485.69445913507195
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9984503966138096,
+        "farthestDepth": 3.8749585210014494,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.51185966022615,
+            198.50177324453512
+          ],
+          "meanRGB": [
+            86.42032258064516,
+            78.73322580645161,
+            70.53935483870968
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            382.3558386689133,
+            485.69445913507195
+          ],
+          "meanRGB": [
+            49.84162393162393,
+            62.58145299145299,
+            73.70034188034188
+          ]
+        },
+        "hostDegrees": 8.498411116721797,
+        "ringDegrees": 72.93233769799717,
+        "projectedAxisDifference": 64.43392658127537,
+        "nearestRingCenterPx": 59.78619733460855,
+        "armReachBeyondHostPx": [
+          239.3188036256837,
+          47.87388226485314
+        ]
+      },
+      {
+        "viewportMarginPx": 87.45962708329847,
+        "cardMarginPx": 91.55495916050887,
+        "centerPx": [
+          639.9999969376386,
+          405.5263911152469
+        ],
+        "extentPx": [
+          424.223216379873,
+          485.68417090214797
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9981567037346157,
+        "farthestDepth": 3.875098549937344,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.47275715959944,
+            198.51553484046428
+          ],
+          "meanRGB": [
+            86.47064516129032,
+            78.78440860215053,
+            70.57408602150538
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            382.185122976129,
+            485.68417090214797
+          ],
+          "meanRGB": [
+            49.87632478632479,
+            62.634017094017096,
+            73.7282905982906
+          ]
+        },
+        "hostDegrees": 8.505020459522996,
+        "ringDegrees": 72.93154281804357,
+        "projectedAxisDifference": 64.42652235852057,
+        "nearestRingCenterPx": 59.754802527888586,
+        "armReachBeyondHostPx": [
+          239.32021686096613,
+          47.84841920071756
+        ]
+      },
+      {
+        "viewportMarginPx": 87.45259324016025,
+        "cardMarginPx": 91.5803662180482,
+        "centerPx": [
+          640.0000138009195,
+          405.52638477323814
+        ],
+        "extentPx": [
+          424.0836553965896,
+          485.6738714080582
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9978631555973356,
+        "farthestDepth": 3.8752385067992443,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.4335068003933,
+            198.52921457191775
+          ],
+          "meanRGB": [
+            86.42387096774193,
+            78.69881720430108,
+            70.522688172043
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            382.01422381569984,
+            485.6738714080582
+          ],
+          "meanRGB": [
+            49.78393162393162,
+            62.57957264957265,
+            73.62153846153846
+          ]
+        },
+        "hostDegrees": 8.511624376671477,
+        "ringDegrees": 72.93078639672026,
+        "projectedAxisDifference": 64.41916202004879,
+        "nearestRingCenterPx": 59.72339516119719,
+        "armReachBeyondHostPx": [
+          239.32163527652887,
+          47.82302155961156
+        ]
+      },
+      {
+        "viewportMarginPx": 87.44555629191355,
+        "cardMarginPx": 91.60582941722635,
+        "centerPx": [
+          640.0000375342026,
+          405.52638937220934
+        ],
+        "extentPx": [
+          423.9439088795424,
+          485.66361427864496
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9975697710045224,
+        "farthestDepth": 3.875378098253963,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.3941364368816,
+            198.54282798066174
+          ],
+          "meanRGB": [
+            86.27989247311828,
+            78.58903225806452,
+            70.35397849462366
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            381.84316862107625,
+            485.66361427864496
+          ],
+          "meanRGB": [
+            49.82803418803419,
+            62.61145299145299,
+            73.7217094017094
+          ]
+        },
+        "hostDegrees": 8.518227826385925,
+        "ringDegrees": 72.93005463634763,
+        "projectedAxisDifference": 64.41182680996171,
+        "nearestRingCenterPx": 59.691977023519456,
+        "armReachBeyondHostPx": [
+          239.32308550757915,
+          47.797700790404065
+        ]
+      },
+      {
+        "viewportMarginPx": 87.43850992032218,
+        "cardMarginPx": 91.63130324779115,
+        "centerPx": [
+          639.9999891345952,
+          405.526368729407
+        ],
+        "extentPx": [
+          423.80387447331714,
+          485.65336835748406
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9972769342098056,
+        "farthestDepth": 3.8755179762650553,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.35456979149126,
+            198.55634024643604
+          ],
+          "meanRGB": [
+            86.33817204301076,
+            78.65408602150538,
+            70.38655913978495
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            381.6718441848537,
+            485.65336835748406
+          ],
+          "meanRGB": [
+            49.83905982905983,
+            62.626666666666665,
+            73.77102564102564
+          ]
+        },
+        "hostDegrees": 8.524821113717422,
+        "ringDegrees": 72.92937446588616,
+        "projectedAxisDifference": 64.40455335216873,
+        "nearestRingCenterPx": 59.6605385401055,
+        "armReachBeyondHostPx": [
+          239.3245507949925,
+          47.77247731605553
+        ]
+      },
+      {
+        "viewportMarginPx": 87.4315044837188,
+        "cardMarginPx": 91.65690939277926,
+        "centerPx": [
+          640.0000307070035,
+          405.5263904266646
+        ],
+        "extentPx": [
+          423.66371888224074,
+          485.64313662198794
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9969839397503208,
+        "farthestDepth": 3.8756573161307926,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.31491477361027,
+            198.56980312600012
+          ],
+          "meanRGB": [
+            86.48397849462366,
+            78.81483870967742,
+            70.5363440860215
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            381.50042795692025,
+            485.64313662198794
+          ],
+          "meanRGB": [
+            49.80940170940171,
+            62.58675213675214,
+            73.68632478632479
+          ]
+        },
+        "hostDegrees": 8.531415292788921,
+        "ringDegrees": 72.92871472956955,
+        "projectedAxisDifference": 64.39729943678063,
+        "nearestRingCenterPx": 59.629096155779976,
+        "armReachBeyondHostPx": [
+          239.32603249704283,
+          47.74730099894498
+        ]
+      },
+      {
+        "viewportMarginPx": 87.42445065222573,
+        "cardMarginPx": 91.68251187236746,
+        "centerPx": [
+          639.999999333497,
+          405.5263795007706
+        ],
+        "extentPx": [
+          423.5233140601169,
+          485.63297047384395
+        ],
+        "offscreenPoints": 0,
+        "cardCoveredPoints": 0,
+        "nearestDepth": 1.9966912422970426,
+        "farthestDepth": 3.875796461098843,
+        "host": {
+          "points": 9300,
+          "extentPx": [
+            383.2750968497456,
+            198.58318894865926
+          ],
+          "meanRGB": [
+            86.43483870967742,
+            78.77451612903226,
+            70.53763440860214
+          ]
+        },
+        "ring": {
+          "points": 11700,
+          "extentPx": [
+            381.3287813198578,
+            485.63297047384395
+          ],
+          "meanRGB": [
+            49.685811965811965,
+            62.462649572649575,
+            73.56333333333333
+          ]
+        },
+        "hostDegrees": 8.538001202626191,
+        "ringDegrees": 72.92810349575876,
+        "projectedAxisDifference": 64.39010229313257,
+        "nearestRingCenterPx": 59.59763773031178,
+        "armReachBeyondHostPx": [
+          239.32755201545456,
+          47.72222950973014
+        ]
+      }
+    ],
+    "clip": {
+      "label": "motion-polar-outbound-r2-b360-seek-at-clip-start-tag-projection-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  }
+}

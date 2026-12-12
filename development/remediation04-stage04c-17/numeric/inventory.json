@@ -1,0 +1,50 @@
+{
+  "Universe": {
+    "baseCommit": "8177f855f8f1ced536bec9dc21fa4aec83261f31",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/ReachVoyageDirector.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C17.ts"
+    ],
+    "changedFileCount": 5
+  },
+  "Screensaver": {
+    "baseCommit": "0fab11b55168f1b0ff1c79a56b461eec5775ee3a",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-16.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-17/capture.py",
+      "DeveloperTools/remediation04-stage04c-17/catalogue.js",
+      "DeveloperTools/remediation04-stage04c-17/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-17.md",
+      "development/remediation04-stage04c-17/README.md",
+      "development/remediation04-stage04c-17/numeric/browser-review.json",
+      "development/remediation04-stage04c-17/numeric/inventory.json",
+      "development/remediation04-stage04c-17/numeric/protected-state.json",
+      "development/remediation04-stage04c-17/numeric/provenance.json",
+      "development/remediation04-stage04c-17/numeric/roster.json",
+      "development/remediation04-stage04c-17/numeric/validation.json",
+      "development/remediation04-stage04c-17/visual-review/chain-board.jpg",
+      "development/remediation04-stage04c-17/visual-review/chain-motion.webp",
+      "development/remediation04-stage04c-17/visual-review/m82-board.jpg",
+      "development/remediation04-stage04c-17/visual-review/m82-motion.webp",
+      "development/remediation04-stage04c-17/visual-review/polar-board.jpg",
+      "development/remediation04-stage04c-17/visual-review/polar-motion.webp",
+      "development/remediation04-stage04c-17/visual-review/stream-board.jpg",
+      "development/remediation04-stage04c-17/visual-review/stream-motion.webp"
+    ],
+    "changedFileCount": 25
+  }
+}

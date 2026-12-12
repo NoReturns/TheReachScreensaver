@@ -7,7 +7,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16', '04c-17'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
@@ -15,6 +15,7 @@ const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const landmarkBatch = batch === '04c-5';
 const v13LandmarkBatch = batch === '04c-6';
+const legacyBatch = batch === '04c-17';
 const stage3Batch = batch === '04c-16';
 const galaxyBatch = batch === '04c-15';
 const observingBatch = batch === '04c-14';
@@ -23,17 +24,18 @@ const radioBatch = batch === '04c-12';
 const gasBatch = batch === '04c-11';
 const morphologyBatch = batch === '04c-10';
 const spectralBatch = batch === '04c-9';
-const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch || galaxyBatch || stage3Batch;
+const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch || galaxyBatch || stage3Batch || legacyBatch;
 const surveyBatch = batch === '04c-7';
 const cameraLed = batch.startsWith('04c-');
 const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, camera04C15, camera04C16, v17Bands } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, camera04C15, camera04C16, camera04C17, v17Bands } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
   : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
     'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
+  : legacyBatch ? ['l-sgr-stream', 'l-markarian-chain', 'galaxy:g20', 'l-ngc4650a']
   : stage3Batch ? ['halley', 'star:l3', 'l-ngc602']
   : galaxyBatch ? ['galaxy:g17', 'galaxy:g25', 'galaxy:g51', 'galaxy:g54', 'l-tadpole', 'l-hoag']
   : observingBatch ? ['l-v17-barnard68', 'l-v17-radioarc']
@@ -58,6 +60,7 @@ const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', '
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
   : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
+  : legacyBatch ? camera04C17.CAMERA_OBSERVATIONS_04C17
   : stage3Batch ? camera04C16.CAMERA_OBSERVATIONS_04C16
   : galaxyBatch ? camera04C15.CAMERA_OBSERVATIONS_04C15
   : observingBatch ? camera04C14.CAMERA_OBSERVATIONS_04C14
@@ -75,7 +78,7 @@ const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = stage3Batch ? 'candidate-04c-15' : galaxyBatch ? 'candidate-04c-14' : observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
+const previous = legacyBatch ? 'candidate-04c-16' : stage3Batch ? 'candidate-04c-15' : galaxyBatch ? 'candidate-04c-14' : observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
   : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
@@ -171,6 +174,63 @@ if (galaxyBatch) {
     for (const field of ['offset', 'aim', 'orientation']) assert.deepEqual(a[field].toArray(), b[field].toArray());
   }
   report.tadpoleReverseSamples = 41;
+}
+function legacyPin(id) {
+  const recipe = recipes.selectRecipe(id, channel);
+  return recipe && { recipeId: recipe.recipeId, revision: recipe.revision };
+}
+if (legacyBatch) {
+  // The D-H route has three intervening stops. Never manufacture a direct leg.
+  const path = ['l-sgr-stream', 'l-v13-fermi', 'l-v17-radioarc', 'sgra', 'galaxy:g0'];
+  report.milkyWayLegs = [];
+  const clock = (ch = channel) => new timing.ReachExpeditionTiming('screensaver', undefined, ch);
+  for (const direction of ['outbound', 'inbound']) {
+    const route = direction === 'outbound' ? path : [...path].reverse();
+    const r = make(null, select, clock());
+    r.director.startAstronomicalApproach(route[0], direction);
+    to(r, 'cruise');
+    for (const [index, id] of route.entries()) {
+      const pin = snap(r).timing.recipe;
+      assert.deepEqual(pin, legacyPin(id));
+      to(r, 'demonstration');
+      assert.equal(snap(r).destinationId, id);
+      const arrival = restore(r, clock('accepted'));
+      near(pose(r), pose(arrival), id + ' arrival restore');
+      if (index === route.length - 1) break;
+      const next = route[index + 1];
+      to(r, 'departure');
+      advance(r, .25);
+      const incoming = legacyPin(next);
+      assert.equal(phase(r).nextId, next);
+      const dep = restore(r, clock('accepted'));
+      assert.deepEqual(subject(dep), subject(r));
+      for (const run of [r, dep]) {
+        assert.deepEqual(snap(run).timing.recipe, incoming);
+        to(run, 'cruise');
+        assert.equal(snap(run).odometer.leg.fromId, id);
+        assert.equal(snap(run).odometer.leg.toId, next);
+      }
+      near(pose(r), pose(dep), next + ' cruise');
+      const resumed = restore(r, clock(previous));
+      assert.deepEqual(snap(resumed).timing.recipe, incoming);
+      near(pose(r), pose(resumed), next + ' cruise restore');
+      report.milkyWayLegs.push({ direction, id, next, pin, incoming });
+    }
+  }
+  // Exercise the body/stop mismatch that point destinations alone cannot expose.
+  const eta = make(null, select, clock());
+  eta.director.startAstronomicalApproach('star:l3', 'outbound');
+  to(eta, 'demonstration');
+  to(eta, 'departure');
+  advance(eta, .25);
+  const restored = restore(eta, clock('accepted'));
+  assert.equal(phase(restored).sourceId, 'l-etacar');
+  assert.equal(snap(restored).destinationId, 'star:l3');
+  assert.equal(subject(restored).motion, camera04C16.CAMERA_OBSERVATIONS_04C16['star:l3'].id);
+  assert.deepEqual(subject(restored), subject(eta));
+  assert.deepEqual(snap(restored).timing.recipe, legacyPin(phase(eta).nextId));
+  report.outgoingIdentity = { physical: phase(eta).sourceId, source: snap(eta).destinationId,
+    motion: subject(restored).motion, next: phase(eta).nextId, incoming: snap(restored).timing.recipe };
 }
 const max = timing.REACH_TIMING_LIMITS.dwell;
 assert.equal(max, 3600);
@@ -329,7 +389,7 @@ for (const id of ids) {
         assert.equal(r.director.encounterProgress, 1);
         assert.equal(opacity(r), 1);
         assert.deepEqual(r.director.encounterMotionCard, card(motion, 1));
-        if ((galaxyBatch || stage3Batch) && motion.overview) {
+        if ((galaxyBatch || stage3Batch || legacyBatch) && motion.overview) {
           const direct = restore(r, timer(previous));
           advance(r, 12 - first.elapsed);
           const during = restore(r, timer('accepted'));
@@ -374,6 +434,12 @@ for (const id of ids) {
       assert.deepEqual(phase(r).encounterMotion, { revision: 2, seconds: dwell });
       advance(r, .25);
       const outbound = restore(r, timer(previous));
+      if (legacyBatch) {
+        assert.equal(phase(outbound).sourceId, id);
+        assert.equal(snap(outbound).destinationId, id);
+        assert.deepEqual(snap(outbound).timing.recipe, legacyPin(phase(r).nextId));
+        assert.equal(subject(outbound).motion, motion.id);
+      }
       assert.deepEqual(subject(outbound), subject(r));
       assert.equal(outbound.director.encounterProgress, 1);
       near(pose(r), pose(outbound), key + ' outgoing restore');
@@ -398,7 +464,7 @@ for (const id of ids) {
         } else {
           const angle = subjectMotionResolver.subjectCameraDegrees(motion, dwell, dwell);
           assert.equal(subjectMotionResolver.subjectCameraDegrees(motion, 0, dwell), 0);
-          if ((galaxyBatch || stage3Batch) && dwell) {
+          if ((galaxyBatch || stage3Batch || legacyBatch) && dwell) {
             const travel = dwell - Math.min(18, dwell / 2);
             const target = Math.min(motion.camera.maxDegrees, motion.camera.degreesPerSecond * travel);
             assert.ok(angle > 0 && Math.abs(angle - target) <= Number.EPSILON * target);
