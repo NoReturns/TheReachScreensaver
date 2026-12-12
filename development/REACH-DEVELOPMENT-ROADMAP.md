@@ -438,8 +438,8 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
      - Startup preparation is bounded at 2.5 s.
      - Point layers are prepared from departure, with a bounded adoption wait (the
        Radio Arc defect).
-     - The first frame's own duration dropped from 0.55–2.5 s to 0.10–0.17 s.
-       Time to the first completed frame is 0.5–0.9 s longer in most restores,
+     - The first frame's own duration dropped from 0.55Ã¢â‚¬â€œ2.5 s to 0.10Ã¢â‚¬â€œ0.17 s.
+       Time to the first completed frame is 0.5Ã¢â‚¬â€œ0.9 s longer in most restores,
        because of the preparation wait (owner acceptance item).
      - Cygnus X-1 and A0620 cruises hold about 33.3 ms, with no frame over 50 ms
        across repeated cold trials.
@@ -449,7 +449,7 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        the journey clock.
    - Procedural-star cell cache (bit-identical output) removes the Radcliffe Wave
      hitch and reduces the Milky Way bulge hitch.
-   - Crab and averaged-pulsar envelope instanced: 80 → 17 draw calls, about 0.1 ms
+   - Crab and averaged-pulsar envelope instanced: 80 Ã¢â€ â€™ 17 draw calls, about 0.1 ms
      saved. Retained; no further fill optimization is authorized.
    - Retained unchanged: ambient blending; Africa GPU headroom (no shortfall); the
      Red Rectangle defensive gate.
@@ -489,7 +489,7 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
      - Observation compositions (`hold`, `orbit`, `body-turn`) are functions of
        the dwell clock only.
    - Pilots: revision 2 candidates for Comet 67P (continued nucleus rotation in
-     whole turns), Alpha Centauri (24° capped arc) and Sagittarius A* (polar turn
+     whole turns), Alpha Centauri (24Ã‚Â° capped arc) and Sagittarius A* (polar turn
      through the existing BlackHolePass). They are selectable only through the
      development `candidate` channel. They dwell only under a synthetic review
      approval on the separate review route.
@@ -498,13 +498,13 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
    - Pilot dispositions (closeout):
      - Comet 67P `comet-67p@2`: provisionally accepted candidate. Jets and
        lighting follow the turned nucleus. The card now says "during the
-       demonstration". Whole-turn rounding varies the rate 0.88–1.32× in ordinary
-       dwells (up to 1.96× just above 86.5 s, zero turns below), so that limitation
+       demonstration". Whole-turn rounding varies the rate 0.88Ã¢â‚¬â€œ1.32Ãƒâ€” in ordinary
+       dwells (up to 1.96Ãƒâ€” just above 86.5 s, zero turns below), so that limitation
        is tracked.
      - Alpha Centauri `alpha-binary@2`: accepted as the architectural pilot. The
        observation composition is unapproved for production.
-     - Sagittarius A* `sagittarius-a@2`: provisionally accepted. The 0.2°/s polar
-       orbit is uncapped (about 690° per hour) at constant viewing inclination.
+     - Sagittarius A* `sagittarius-a@2`: provisionally accepted. The 0.2Ã‚Â°/s polar
+       orbit is uncapped (about 690Ã‚Â° per hour) at constant viewing inclination.
    - Remaining: owner visual acceptance for production endpoints (Stage 04); the
      inherited Stage 02 items (worker latency, native, three-monitor and
      `test-reach-lens-pilot` fixtures) remain open.
@@ -560,7 +560,7 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        checkpoints without overwriting them (fail closed; closeout fixture).
        Historical executable revision protection remains mandatory.
      - Optional `bodyTurn` (departure phase and early cruise flight record) and
-       the new candidate `comet-67p@3` (constant 2.2715°/s, eased in and out, no
+       the new candidate `comet-67p@3` (constant 2.2715Ã‚Â°/s, eased in and out, no
        whole-turn rounding) on channel `candidate-04a-r`. It is the **preferred**
        67P development candidate, not production approved. `comet-67p@2` is
        unchanged. `alpha-binary@3` remains pending owner visual review.
@@ -808,6 +808,22 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-13 report](REACH-V17-REMEDIATION-04-STAGE-04C-13.md) /
        [roster](remediation04-stage04c-13/numeric/roster.json) /
        [review package](remediation04-stage04c-13/README.md).
+     - **Stage 04C-14 - V17 observing bands** (Aster technically accepted).
+       Cumulative candidate-04c-14 holds Barnard 68 in visible light
+       and the Galactic Centre Radio Arc in false-colour radio.
+       70 implemented, 70 technically accepted, zero awaiting review,
+       40 remaining. Owner-native acceptance pending. Zero production
+       endpoint approvals. Carry all prior Stage 06 obligations into the
+       mandatory consolidated, deduplicated 04D checklist. Include native
+       extinction, reddening, companion clearance, radio bundle and bend
+       separation, Sickle contrast, close framing and both band changes.
+       Preserve the historical screen depth limitation and inspect the
+       magnified Radio Arc obstruction during contiguous native playback.
+       At 04D audit accumulated camera-bound floating-point assertions
+       for consistency and meaningful coverage. No refactor authorized.
+       [Stage 04C-14 report](REACH-V17-REMEDIATION-04-STAGE-04C-14.md) /
+       [roster](remediation04-stage04c-14/numeric/roster.json) /
+       [review package](remediation04-stage04c-14/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -1058,11 +1074,11 @@ The integration added reusable local tools under the ignored
 - **Expanded information cards.** Every V17 card separates observed, reconstructed and artistic content, and states scale and time where they change.
 
 **Orientation corrections.** HH 211, SS 433 and W50, and Epsilon Aurigae were
-drawn about 8° to 29° from their published position angles. Their
+drawn about 8Ã‚Â° to 29Ã‚Â° from their published position angles. Their
 geometry was authored in the camera's rotated frame. One axis rule
-corrects them, and they now measure within 1.6° of the published angles.
-The other rotated V17 scenes were within 1° before and after, except
-GW Orionis at 2.8°. No older destination was audited.
+corrects them, and they now measure within 1.6Ã‚Â° of the published angles.
+The other rotated V17 scenes were within 1Ã‚Â° before and after, except
+GW Orionis at 2.8Ã‚Â°. No older destination was audited.
 [Consolidation results](REACH-V17-CONSOLIDATION-RESULTS.md#sky-orientation).
 
 **Cold restoration improvements.** Before the fix, reopening Reach inside
@@ -1106,7 +1122,7 @@ artifacts directory, together with the Stage 1-4 and consolidation folders.
 **Deferred maintenance.**
 
 - Remove the unused "miles" fallback distances on the Arrokoth and 67P cards.
-- Localize the Turkish "Denge sıcaklığı" label on Solar System body cards.
+- Localize the Turkish "Denge sÃ„Â±caklÃ„Â±Ã„Å¸Ã„Â±" label on Solar System body cards.
 - Study scalable volumetric quality and the GPU and power budget for long unattended playback.
 - Consider irregular shapes for Phobos, Deimos, Vesta and Halley.
 - Carry out the 250-destination visual integrity review.
@@ -1230,7 +1246,7 @@ integration passes. [V14 native performance](REACH-V14-INTEGRATION-RESULTS.md#na
 | --- | --- |
 | [Stage 1](REACH-V14-STAGE1-RESULTS.md) | **Bullet Cluster** reveals the bow shock and displaced lensing mass. **Quipu** pulls back from a chain of cluster knots into an observationally informed schematic network. **Hanny's Voorwerp** reveals the detached oxygen-emission cloud beside IC 2497. **VFTS 352** shows two hot stellar lobes sharing a contact surface. |
 | [Stage 2](REACH-V14-STAGE2-RESULTS.md) | **Supernova Refsdal** shows delayed appearances of one supernova. **Einstein Cross** preserves four compact quasar images. **Sunburst Arc** resolves bright arc segments and repeated knots. **Abell 3376** shows opposing radio relics. **Abell 1367 orphan cloud** isolates the multiphase gas cloud. |
-| [Stage 3](REACH-V14-STAGE3-RESULTS.md) | **Boötes Void** moves from the surrounding population into the underdensity. **Sloan Great Wall** presents a flattened sheet. **Hercules A** exposes rings within its radio lobes. **3C 273** follows glare suppression with the resolved optical jet. **J0313-1806** presents the early-universe quasar and H-beta shell. **NGC 1275** resolves individual ionized filaments. |
+| [Stage 3](REACH-V14-STAGE3-RESULTS.md) | **BoÃƒÂ¶tes Void** moves from the surrounding population into the underdensity. **Sloan Great Wall** presents a flattened sheet. **Hercules A** exposes rings within its radio lobes. **3C 273** follows glare suppression with the resolved optical jet. **J0313-1806** presents the early-universe quasar and H-beta shell. **NGC 1275** resolves individual ionized filaments. |
 | [Stage 3R](REACH-V14-STAGE3R-RESULTS.md) | **J0313-1806** uses the corrected astrometric anchor, revised aim and a slightly wider closest view. A localized reduction in the inherited galaxy background keeps the unresolved nucleus and the H-beta shell distinct in the native primary view. |
 | [Stage 4](REACH-V14-STAGE4-RESULTS.md) | **NGC 6240** shows two active nuclei in a dusty merger. **AT2022tsd (Tasmanian Devil)** shows recurring optical flares with quiet intervals. **AT2017gfo / GW170817** evolves from blue to red and fades beside NGC 4993. **Integral Sign Galaxy (UGC 3697)** has a clearly warped disc. **NGC 5291** emphasizes detached tidal condensations. **NGC 1052-DF2** shows a diffuse host with prominent globular clusters. |
 | [Stage 4R](REACH-V14-STAGE4R-RESULTS.md) and [Stage 4R2](REACH-V14-STAGE4R2-RESULTS.md) | The two transients became the primary subjects. The accepted close, oblique paths retain the wide establishing views, bring the host behind and around each point source with parallax, preserve the flare and spectral sequences, and pull back on departure. |

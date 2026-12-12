@@ -1,0 +1,575 @@
+{
+  "checkpoints": {
+    "Universe": "5ed489cd3ce60ebfd2d8bb7d47d74489ba72affa",
+    "Screensaver": "9b43b303b1b4dfd1c602d38ca539bfe9f12dc5b4"
+  },
+  "builds": {
+    "typeScript": "pass",
+    "offlinePackage": "pass",
+    "isolatedDH": "pass",
+    "advisory": "Vite chunk size"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 240,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 director-golden-current.json",
+    "validApproachesMatched": 4,
+    "records": {
+      "l-v17-barnard68|outbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "ebcc016ae07d1e3588823e7a79615426081536c918109e48e9773de57becbf71",
+        "behaviourSha256": "291e626a13c0fde1046d8696ba8d199b378cc79e87aac7fa6c70965b0162a8a8",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v17-barnard68|inbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "c4960fb2a4351872fff675e6b4cb84ae887ca1a3b4c631f6b3de8f6ce1c2a29a",
+        "behaviourSha256": "e2e35940c898ffa716f72b2149b885d85267945851d8c6c7acbea856598e7457",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v17-radioarc|outbound": {
+        "samples": 30,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "83c7a21bbc1347349909304b8754b9587323bffe5ce032cd168ab09fc4129239",
+        "behaviourSha256": "07ddf8b916a49e48efc5564af8a7e70dc68056f3720b12566f11dbeb6dce9886",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v17-radioarc|inbound": {
+        "samples": 30,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "520ae2f2b8f3f0c32567146e209aa8eb42d1064a5f3e7d64eb19b180736b3a1d",
+        "behaviourSha256": "881c63decca0de40130d3514b8052ef4e6d95879a5f1b43a3ec2308aabf19582",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "planner": {
+    "plansPassed": 201,
+    "unchangedStops": 250,
+    "targets": [
+      {
+        "index": 235,
+        "id": "l-v17-barnard68",
+        "token": "235",
+        "content": "V17 production",
+        "name": "Barnard 68",
+        "fromSupported": false,
+        "outbound": "l-v16-ar-scorpii",
+        "inbound": "star:c73646",
+        "revisions": [
+          {
+            "key": "l-v17-barnard68@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 46
+          },
+          {
+            "key": "l-v17-barnard68@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-14",
+            "demonstrationSeconds": 46
+          }
+        ]
+      },
+      {
+        "index": 245,
+        "id": "l-v17-radioarc",
+        "token": "245",
+        "content": "V17 production",
+        "name": "Galactic Centre Radio Arc",
+        "fromSupported": false,
+        "outbound": "l-v13-fermi",
+        "inbound": "sgra",
+        "revisions": [
+          {
+            "key": "l-v17-radioarc@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 50
+          },
+          {
+            "key": "l-v17-radioarc@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-14",
+            "demonstrationSeconds": 50
+          }
+        ]
+      }
+    ]
+  },
+  "visits": {
+    "l-v17-barnard68": [
+      {
+        "direction": "outbound",
+        "budget": 46,
+        "demo": 46,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 46,
+        "dwell": 14,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.042,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 46,
+        "dwell": 314,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 46,
+        "dwell": 554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 46,
+        "dwell": 1754,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8000000000000002,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 46,
+        "dwell": 3554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 46,
+        "demo": 46,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 46,
+        "dwell": 14,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.042,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 46,
+        "dwell": 314,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 46,
+        "dwell": 554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 46,
+        "dwell": 1754,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8000000000000002,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 46,
+        "dwell": 3554,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:barnard68",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "Now showing",
+          "Visible light"
+        ]
+      }
+    ],
+    "l-v17-radioarc": [
+      {
+        "direction": "outbound",
+        "budget": 50,
+        "demo": 50,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 50,
+        "dwell": 10,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.02,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 50,
+        "dwell": 310,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 50,
+        "dwell": 550,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 50,
+        "dwell": 1750,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 50,
+        "dwell": 3550,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 50,
+        "demo": 50,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 50,
+        "dwell": 10,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.02,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 50,
+        "dwell": 310,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 50,
+        "dwell": 550,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 50,
+        "dwell": 1750,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 50,
+        "dwell": 3550,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c14:radioarc",
+        "observationArcDegrees": 0.5,
+        "terminalCard": [
+          "Now showing",
+          "Radio waves, false colour"
+        ]
+      }
+    ]
+  },
+  "bands": {
+    "l-v17-barnard68": [
+      {
+        "progress": 0,
+        "mix": 0,
+        "label": "Visible light"
+      },
+      {
+        "progress": 0.44,
+        "mix": 0,
+        "label": "Visible light"
+      },
+      {
+        "progress": 0.49,
+        "mix": 0.49999999999999956,
+        "label": "Visible light"
+      },
+      {
+        "progress": 0.54,
+        "mix": 1,
+        "label": "Near-infrared, false colour"
+      },
+      {
+        "progress": 0.8,
+        "mix": 1,
+        "label": "Near-infrared, false colour"
+      },
+      {
+        "progress": 0.8500000000000001,
+        "mix": 0.4999999999999992,
+        "label": "Visible light"
+      },
+      {
+        "progress": 0.9,
+        "mix": 0,
+        "label": "Visible light"
+      },
+      {
+        "progress": 1,
+        "mix": 0,
+        "label": "Visible light"
+      }
+    ],
+    "l-v17-radioarc": [
+      {
+        "progress": 0,
+        "mix": 0,
+        "label": "Radio waves, false colour"
+      },
+      {
+        "progress": 0.15,
+        "mix": 0,
+        "label": "Radio waves, false colour"
+      },
+      {
+        "progress": 0.18,
+        "mix": 0.5,
+        "label": "Visible light: the Arc is hidden"
+      },
+      {
+        "progress": 0.21,
+        "mix": 1,
+        "label": "Visible light: the Arc is hidden"
+      },
+      {
+        "progress": 0.33,
+        "mix": 1,
+        "label": "Visible light: the Arc is hidden"
+      },
+      {
+        "progress": 0.37,
+        "mix": 0.5,
+        "label": "Visible light: the Arc is hidden"
+      },
+      {
+        "progress": 0.41,
+        "mix": 0,
+        "label": "Radio waves, false colour"
+      },
+      {
+        "progress": 1,
+        "mix": 0,
+        "label": "Radio waves, false colour"
+      }
+    ]
+  },
+  "panorama": {
+    "followerFramesMatched": 4,
+    "phase": "departure",
+    "visitBudget": 3600,
+    "demonstrationBandFramesMatched": 32
+  },
+  "cameraCompositions": {
+    "l-v17-barnard68": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.006,
+      "rampSeconds": 18,
+      "maxDegrees": 0.8
+    },
+    "l-v17-radioarc": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.004,
+      "rampSeconds": 18,
+      "maxDegrees": 0.5
+    }
+  }
+}

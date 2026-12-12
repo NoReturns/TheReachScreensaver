@@ -1,0 +1,44 @@
+{
+  "universeSource": {
+    "src/main.ts": "33977c67db6d46370500b6b28a60cf1091c8ad55189b2c6e57e9ebcb239c5fcb",
+    "src/reach/ReachRecipeRevisions.ts": "b33a896baf873c9effe8ad9e624c86320e879f753f7f79b1097c80e5beb0fd57",
+    "src/reach/recipes/V17SubjectMotion.ts": "6c9cfe11208f07c75b70c3731f2a56a6d862fc648c81d8d05077194219f96e79",
+    "src/reach/recipes/CameraObservation04C14.ts": "69758f59afa01b4f1d6ec652076bd0a85881b09fa13e584d78ed6bc3128a9ceb"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "be74ce3f672f09d21912f59d419f8ab80763577856be4883c5306a0621e21548",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "13ef846d33fee35b31d8b1278e354bda749a7b9d000ed3163aa5803024ef53bd",
+    "DeveloperTools/remediation04-stage04c-5/landmark-probe.js": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+    "DeveloperTools/test-reach-recipes.mjs": "9490a061da7477f45bfbb61a74090f4130c3a55d9f0bbd25b964b50915977495",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "b948c9551b9c272dcf35594e0f7c1d5b28ae5898aa5919424bad5363fa6cb474",
+    "DeveloperTools/remediation04-stage04c-14/capture.py": "06ef8339ce72c3d47cc015676d227d46b8c751fd2af6efaf47bf7055b047c7e4",
+    "DeveloperTools/remediation04-stage04c-14/package-review.py": "154906f200756e56e69bc5306260bec08c49768ffc3451ba3858437e416bc5d1"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "d64b795772fbec7ae5077a81e8d3e0fb56489de08837b7a1a863038d48271d03"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "7ba8c140190f6afc7011cd1026a763db7b411391fc220e5aa1f748da91ce208f"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "914adf002686eb87a11c73f0cc5ed2f5760709ae6bda0390eaee84eab8a34bb1"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "7ba8c140190f6afc7011cd1026a763db7b411391fc220e5aa1f748da91ce208f"
+    }
+  },
+  "archiveSha256": "cbfbb5755ae46ad5a572d11e1f9ca04b87776c8ffe14be9fcc714c8ae595f2f4",
+  "media": {
+    "barnard68-board.jpg": "34c84c59ef1009cc29ff84580e33d90411d9f40616b925dc2c8539682c9a69a2",
+    "barnard68-motion.webp": "2d6d5f3691058b107f52a4b6f1f9ba4d06b33f7e3d60f3b3aa10a7615ea86c12",
+    "radioarc-board.jpg": "c4ff219cd3ba2ad1f4e1d328de5b3905deef6365c2d8cc6ce0750978ff052bd7",
+    "radioarc-motion.webp": "6c04ad8ec0fe08e545a60fb862e02d0e74d2d6469f31987ef4ba56ddd2a943b7"
+  }
+}

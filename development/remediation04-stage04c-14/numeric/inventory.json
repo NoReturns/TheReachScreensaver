@@ -1,0 +1,44 @@
+{
+  "Universe": {
+    "baseCommit": "5ed489cd3ce60ebfd2d8bb7d47d74489ba72affa",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C14.ts"
+    ],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "9b43b303b1b4dfd1c602d38ca539bfe9f12dc5b4",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/remediation04-stage04c-5/landmark-probe.js",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-14/capture.py",
+      "DeveloperTools/remediation04-stage04c-14/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-14.md",
+      "development/remediation04-stage04c-14/README.md",
+      "development/remediation04-stage04c-14/numeric/browser-review.json",
+      "development/remediation04-stage04c-14/numeric/inventory.json",
+      "development/remediation04-stage04c-14/numeric/protected-state.json",
+      "development/remediation04-stage04c-14/numeric/provenance.json",
+      "development/remediation04-stage04c-14/numeric/roster.json",
+      "development/remediation04-stage04c-14/numeric/validation.json",
+      "development/remediation04-stage04c-14/visual-review/barnard68-board.jpg",
+      "development/remediation04-stage04c-14/visual-review/barnard68-motion.webp",
+      "development/remediation04-stage04c-14/visual-review/radioarc-board.jpg",
+      "development/remediation04-stage04c-14/visual-review/radioarc-motion.webp"
+    ],
+    "changedFileCount": 20
+  }
+}

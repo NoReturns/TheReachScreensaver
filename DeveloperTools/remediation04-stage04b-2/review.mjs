@@ -43,7 +43,7 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
@@ -51,12 +51,13 @@ const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const v13LandmarkBatch = batch === '04c-6';
+const observingBatch = batch === '04c-14';
 const lensBatch = batch === '04c-13';
 const radioBatch = batch === '04c-12';
 const gasBatch = batch === '04c-11';
 const morphologyBatch = batch === '04c-10';
 const spectralBatch = batch === '04c-9';
-const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch;
+const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch;
 const surveyBatch = batch === '04c-7';
 const landmarkBatch = batch === '04c-5' || v13LandmarkBatch || surveyBatch || bandBatch;
 const cameraLed = batch.startsWith('04c-');
@@ -144,6 +145,10 @@ const v13LandmarkSubjects = {
   m49: { id: 'l-v13-m49', beat: .52 },
   mrk71: { id: 'l-v13-mrk71', beat: .54 },
 };
+const observingSubjects = {
+  barnard68: { id: 'l-v17-barnard68', beat: .65 },
+  radioarc: { id: 'l-v17-radioarc', beat: .27 },
+};
 const lensSubjects = {
   einsteincross: { id: 'l-v14-einsteincross', beat: .55 },
   sunburst: { id: 'l-v14-sunburst', beat: .68 },
@@ -183,7 +188,7 @@ const projectionProbe = args.includes('--projection-probe');
 if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
   throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
-  : lensBatch ? lensSubjects : radioBatch ? radioSubjects : gasBatch ? gasSubjects : morphologyBatch ? morphologySubjects : spectralBatch ? spectralSubjects : bandBatch ? bandSubjects : surveyBatch ? surveySubjects : v13LandmarkBatch ? v13LandmarkSubjects : landmarkBatch ? landmarkSubjects
+  : observingBatch ? observingSubjects : lensBatch ? lensSubjects : radioBatch ? radioSubjects : gasBatch ? gasSubjects : morphologyBatch ? morphologySubjects : spectralBatch ? spectralSubjects : bandBatch ? bandSubjects : surveyBatch ? surveySubjects : v13LandmarkBatch ? v13LandmarkSubjects : landmarkBatch ? landmarkSubjects
   : fourthCameraBatch ? fourthCameraSubjects
   : thirdCameraBatch ? thirdCameraSubjects : secondCameraBatch ? secondCameraSubjects : cameraLed ? cameraLedSubjects : SUBJECTS;
 const selected = Object.hasOwn(subjects, subjectName) ? subjects[subjectName] : undefined;
@@ -258,6 +263,8 @@ if (specialized) {
 if (cameraLed) {
   const beats = { 'demo-view': D * subject.beat, 'demo-final': D - .1 };
   if (spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch) Object.assign(beats, { 'demo-early': D * .08, 'demo-reveal': D * .64 });
+  if (observingBatch) Object.assign(beats, { 'demo-early': D * .08,
+    'demo-reveal': D * (subjectName === 'barnard68' ? .85 : .37) });
   POINTS.baseline = { ...beats, 'dwell-view': D + W / 2 };
   POINTS.chronology = { ...beats, 'join-after': D + .1, 'clip-start': D + .1, 'dwell-view': D + W / 2,
     'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
@@ -307,9 +314,9 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[lensBatch ? 'STAGE04C13_DIST' : radioBatch ? 'STAGE04C12_DIST' : gasBatch ? 'STAGE04C11_DIST' : morphologyBatch ? 'STAGE04C10_DIST' : spectralBatch ? 'STAGE04C9_DIST' : bandBatch ? 'STAGE04C8_DIST' : surveyBatch ? 'STAGE04C7_DIST' : v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[observingBatch ? 'STAGE04C14_DIST' : lensBatch ? 'STAGE04C13_DIST' : radioBatch ? 'STAGE04C12_DIST' : gasBatch ? 'STAGE04C11_DIST' : morphologyBatch ? 'STAGE04C10_DIST' : spectralBatch ? 'STAGE04C9_DIST' : bandBatch ? 'STAGE04C8_DIST' : surveyBatch ? 'STAGE04C7_DIST' : v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
-  ?? resolve(artifacts, lensBatch || radioBatch || gasBatch || morphologyBatch || spectralBatch ? 'app-cards/dist' : bandBatch ? 'app-review/dist' : landmarkBatch ? 'app-final/dist'
+  ?? resolve(artifacts, observingBatch || lensBatch || radioBatch || gasBatch || morphologyBatch || spectralBatch ? 'app-cards/dist' : bandBatch ? 'app-review/dist' : landmarkBatch ? 'app-final/dist'
     : specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
 let workerRequests = 0;

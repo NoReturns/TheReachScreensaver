@@ -79,6 +79,8 @@ export async function directorFixture() {
         ['camera04C11', 'src/reach/recipes/CameraObservation04C11.ts'],
         ['camera04C12', 'src/reach/recipes/CameraObservation04C12.ts'],
         ['camera04C13', 'src/reach/recipes/CameraObservation04C13.ts'],
+        ['camera04C14', 'src/reach/recipes/CameraObservation04C14.ts'],
+        ['v17Bands', 'src/reach/ReachV17Stage1.ts'],
         ['opticalTransients', 'src/reach/ReachV14Stage4.ts'],
         ['radioSupernova', 'src/reach/ReachV13Stage2.ts'],
         ['lensAstronomy', 'src/reach/ReachLensAstronomy.ts'],

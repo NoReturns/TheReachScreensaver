@@ -24,7 +24,7 @@
     if (mode === this.POINTS && program && frame.draws.length < 8) {
       if (!locations.has(program)) {
         const names = ['effect', 'center', 'basis', 'opacity', 'progress', 'projectionMatrix', 'modelViewMatrix',
-          'uHideIndex', 'uBoostMag', 'uCamPc'];
+          'uHideIndex', 'uBoostMag', 'uCamPc', 'transientCue'];
         locations.set(program, Object.fromEntries(names.map(name => [name, this.getUniformLocation(program, name)])));
       }
       const slots = locations.get(program);
@@ -38,6 +38,7 @@
         const draw = { vao: arrays.get(array), count, effect: get('effect'),
           center: vec('center'), basis: vec('basis'), opacity: get('opacity'), progress: get('progress'),
           view: vec('modelViewMatrix'), projection: vec('projectionMatrix') };
+        if (draw.effect === 61 || draw.effect === 62) draw.bandMix = vec('transientCue')[0];
         frame.draws.push(draw);
       }
     }

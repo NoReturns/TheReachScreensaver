@@ -1,0 +1,1789 @@
+{
+  "barnard68": {
+    "historical": "baseline-barnard68-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-barnard68-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 6.948867969076078,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 SEQUENCE ENDS IN 00:43",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.211556518404931,
+            "cloudCenterPc": 0.42110139892601034
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 4.93837068098586,
+            "progress": 0.6499999761581421,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 SEQUENCE ENDS IN 00:17",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Near-infrared, false colour",
+            "bandMix": 1,
+            "nearestCataloguePc": 2.203656616605177,
+            "cloudCenterPc": 0.2992652632677431
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 6.091897179742175,
+            "progress": 0.8500000238418579,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 SEQUENCE ENDS IN 00:07",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Near-infrared, false colour",
+            "bandMix": 0.5,
+            "nearestCataloguePc": 2.2819648190043234,
+            "cloudCenterPc": 0.36916896909237584
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.260856018783449,
+            "progress": 0.997826099395752,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.3475562981885774,
+            "cloudCenterPc": 0.440007874738277
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.261239333084913,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 DEPARTS IN 05:14",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.3475778660394924,
+            "cloudCenterPc": 0.44003110358494574,
+            "features": {
+              "coreDiameterPx": 72.43524544891774,
+              "companionDistancePx": 131.5494992394835,
+              "centerPx": [
+                532.526457425962,
+                454.46506174031356
+              ],
+              "referencePx": [
+                532.4554204973433,
+                418.5280420411784
+              ],
+              "minCardGapPx": 62.23507649078954,
+              "coreRGB": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rimRGB": [
+                3.5228042305923664,
+                2.4868943606036535,
+                1.6358011788804816
+              ],
+              "fieldRGB": [
+                8.556742682707847,
+                7.845124797988867,
+                7.266497575866404
+              ]
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.261239658977201,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 DEPARTS IN 02:37",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.3487055277441367,
+            "cloudCenterPc": 0.44003112333401834,
+            "features": {
+              "coreDiameterPx": 72.29729127181623,
+              "companionDistancePx": 131.29954467457853,
+              "centerPx": [
+                532.5264704875264,
+                454.46506354938697
+              ],
+              "referencePx": [
+                537.7767658389338,
+                418.5281662352536
+              ],
+              "minCardGapPx": 62.47253855982137,
+              "coreRGB": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rimRGB": [
+                3.514428529424119,
+                2.4754483975301382,
+                1.618431553744697
+              ],
+              "fieldRGB": [
+                8.400693646825665,
+                7.690493885548274,
+                7.112717609170551
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.261239422511875,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.3498116380084912,
+            "cloudCenterPc": 0.44003110900421966,
+            "features": {
+              "coreDiameterPx": 72.1558410803893,
+              "companionDistancePx": 131.04675580663584,
+              "centerPx": [
+                532.5264628110456,
+                454.46506502077546
+              ],
+              "referencePx": [
+                543.1005385188768,
+                418.5283171732184
+              ],
+              "minCardGapPx": 62.71418385369299,
+              "coreRGB": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rimRGB": [
+                3.519623961890308,
+                2.4762025209729774,
+                1.620800134901564
+              ],
+              "fieldRGB": [
+                8.338781038374718,
+                7.627516930022574,
+                7.048690744920993
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.28589590492776,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "CRUISE: ANTARES 00:10",
+            "cardSide": "left",
+            "cardWidth": 0,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.35110015749894,
+            "cloudCenterPc": 0.44152529183862227
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "inbound": {
+        "label": "endpoint-barnard68-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.261239663888535,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.227197181753228,
+            "cloudCenterPc": 0.4400311236316452,
+            "features": {
+              "coreDiameterPx": 72.7004751520871,
+              "companionDistancePx": 142.27081759726582,
+              "centerPx": [
+                491.4735343221354,
+                454.4650626957549
+              ],
+              "referencePx": [
+                502.17664636482624,
+                418.52788261584453
+              ],
+              "minCardGapPx": 15.568402759634466,
+              "coreRGB": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rimRGB": [
+                3.215570368507106,
+                2.282857502200981,
+                1.4937743680040247
+              ],
+              "fieldRGB": [
+                7.043518564914566,
+                6.477952598085885,
+                5.993611264218069
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.261239408136253,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.2271978789858897,
+            "cloudCenterPc": 0.4400311081330569,
+            "features": {
+              "coreDiameterPx": 72.70060703008087,
+              "companionDistancePx": 142.2708331744221,
+              "centerPx": [
+                491.47355077086877,
+                454.46506708942434
+              ],
+              "referencePx": [
+                502.1819916386336,
+                418.52788616615277
+              ],
+              "minCardGapPx": 15.568285350328097,
+              "coreRGB": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rimRGB": [
+                3.215696138850459,
+                2.2826898084098435,
+                1.4932712866306126
+              ],
+              "fieldRGB": [
+                7.044996742997444,
+                6.478528836999549,
+                5.993035025304405
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.272058670418868,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "CRUISE: AR SCORPII 00:10",
+            "cardSide": "left",
+            "cardWidth": 0,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.2276069002973076,
+            "cloudCenterPc": 0.44068675542738345
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "wide": {
+        "label": "endpoint-barnard68-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.261239536136779,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.349809856091285,
+            "cloudCenterPc": 0.4400311158898888,
+            "features": {
+              "coreDiameterPx": 72.15598528615135,
+              "companionDistancePx": 131.0470130378943,
+              "centerPx": [
+                1556.5264640407909,
+                454.4650663629659
+              ],
+              "referencePx": [
+                1567.0951983150164,
+                418.5283182447508
+              ],
+              "minCardGapPx": 1086.7139393765706,
+              "coreRGB": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rimRGB": [
+                3.5201298427553644,
+                2.47658193162177,
+                1.6213060157666204
+              ],
+              "fieldRGB": [
+                7.67974567935928,
+                7.03514472390052,
+                6.510590838836588
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.261239438244485,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: BARNARD 68 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.3498116380084912,
+            "cloudCenterPc": 0.4400311099576158,
+            "features": {
+              "coreDiameterPx": 72.1558423954202,
+              "companionDistancePx": 131.0467567165029,
+              "centerPx": [
+                1556.5264583101641,
+                454.46506561135857
+              ],
+              "referencePx": [
+                1567.1005466795727,
+                418.5283170836741
+              ],
+              "minCardGapPx": 1086.7141776021558,
+              "coreRGB": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rimRGB": [
+                3.5195818051515535,
+                2.4763711479279964,
+                1.6208422916403187
+              ],
+              "fieldRGB": [
+                7.678937754671912,
+                7.035495995503723,
+                6.511205564142195
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 49240,
+            "opacity": 1,
+            "effect": 61,
+            "centerDistance": 7.28589590492776,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "CRUISE: ANTARES 00:10",
+            "cardSide": "left",
+            "cardWidth": 0,
+            "band": "Visible light",
+            "bandMix": 0,
+            "nearestCataloguePc": 2.35110015749894,
+            "cloudCenterPc": 0.44152529183862227
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      }
+    },
+    "clip": {
+      "label": "motion-barnard68-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 46.1,
+          "hud": "05:14"
+        },
+        {
+          "visit": 56.1,
+          "hud": "05:04"
+        },
+        {
+          "visit": 66.1,
+          "hud": "04:54"
+        },
+        {
+          "visit": 76.1,
+          "hud": "04:44"
+        },
+        {
+          "visit": 86.1,
+          "hud": "04:34"
+        },
+        {
+          "visit": 96.1,
+          "hud": "04:24"
+        },
+        {
+          "visit": 106.1,
+          "hud": "04:14"
+        },
+        {
+          "visit": 116.1,
+          "hud": "04:04"
+        },
+        {
+          "visit": 126.1,
+          "hud": "03:54"
+        },
+        {
+          "visit": 136.1,
+          "hud": "03:44"
+        },
+        {
+          "visit": 146.1,
+          "hud": "03:34"
+        },
+        {
+          "visit": 156.1,
+          "hud": "03:24"
+        },
+        {
+          "visit": 166.1,
+          "hud": "03:14"
+        },
+        {
+          "visit": 176.1,
+          "hud": "03:04"
+        },
+        {
+          "visit": 186.1,
+          "hud": "02:54"
+        },
+        {
+          "visit": 196.1,
+          "hud": "02:44"
+        },
+        {
+          "visit": 206.1,
+          "hud": "02:34"
+        },
+        {
+          "visit": 216.1,
+          "hud": "02:24"
+        },
+        {
+          "visit": 226.1,
+          "hud": "02:14"
+        },
+        {
+          "visit": 236.1,
+          "hud": "02:04"
+        },
+        {
+          "visit": 246.1,
+          "hud": "01:54"
+        },
+        {
+          "visit": 256.1,
+          "hud": "01:44"
+        },
+        {
+          "visit": 266.1,
+          "hud": "01:34"
+        },
+        {
+          "visit": 276.1,
+          "hud": "01:24"
+        }
+      ]
+    }
+  },
+  "radioarc": {
+    "historical": "baseline-radioarc-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-radioarc-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 3.9505166260210927,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 SEQUENCE ENDS IN 00:46",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Radio waves, false colour",
+            "bandMix": 0
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 2.451177313085229,
+            "progress": 0.27000001072883606,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 SEQUENCE ENDS IN 00:37",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Visible light: the Arc is hidden",
+            "bandMix": 1
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 1.9824895789270696,
+            "progress": 0.3700000047683716,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 SEQUENCE ENDS IN 00:32",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Visible light: the Arc is hidden",
+            "bandMix": 0.5
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.256089305837916,
+            "progress": 0.9980000257492065,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Radio waves, false colour",
+            "bandMix": 0
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.256630343077201,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 DEPARTS IN 05:10",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Radio waves, false colour",
+            "bandMix": 0,
+            "features": {
+              "minCardGapPx": 143.37076221636335,
+              "sickleSpanPx": 82.6400537635066,
+              "pistolToSicklePx": 35.48649940979381,
+              "strandChordsPx": [
+                393.6620201030589,
+                447.2317914741333,
+                415.36311378957475,
+                425.7163206981279,
+                443.23159906448336,
+                389.33201110397977,
+                459.98703372934017,
+                448.88588889528654,
+                495.2141427673735,
+                474.21980163399604,
+                518.3087424831392,
+                491.67947867816906,
+                494.0589231102413,
+                505.93903987725025,
+                423.56165539094565,
+                361.7014914735935,
+                400.51275236176565,
+                350.60156616967595,
+                334.9890265446092,
+                398.36430422822286,
+                355.3375815182597,
+                162.71322117127303
+              ],
+              "bundleMedianBlueMinusRed": [
+                73.0,
+                44.0,
+                66.0,
+                82.0
+              ],
+              "bundleMidpointsPx": [
+                [
+                  497.5318494156393,
+                  449.9805009892352
+                ],
+                [
+                  509.864414554154,
+                  444.74585426120484
+                ],
+                [
+                  513.0094239019572,
+                  440.04348896543144
+                ],
+                [
+                  492.1108017684438,
+                  437.59647760049825
+                ],
+                [
+                  511.08084695998855,
+                  433.17606936546645
+                ],
+                [
+                  505.61510881933896,
+                  430.4501521469734
+                ],
+                [
+                  486.17773225012354,
+                  429.32009981766544
+                ],
+                [
+                  521.4469214252856,
+                  419.0354257623485
+                ],
+                [
+                  514.4172667535544,
+                  465.9921148718146
+                ],
+                [
+                  499.7148141255502,
+                  468.31622468078257
+                ],
+                [
+                  502.6228763926088,
+                  462.87351903202176
+                ],
+                [
+                  494.9442457630301,
+                  459.013234112585
+                ],
+                [
+                  511.01391979375455,
+                  456.3758761893703
+                ],
+                [
+                  504.78970830661154,
+                  451.7875902294264
+                ],
+                [
+                  495.5659115666915,
+                  475.6204930331578
+                ],
+                [
+                  486.45233248072645,
+                  480.36858510288204
+                ],
+                [
+                  510.15934064834175,
+                  480.01021799964246
+                ],
+                [
+                  512.3830617944268,
+                  483.8736759263372
+                ],
+                [
+                  494.3362793484193,
+                  490.7437507704357
+                ],
+                [
+                  508.34191750780064,
+                  494.96488060557635
+                ],
+                [
+                  520.0309958122866,
+                  501.3068561946245
+                ],
+                [
+                  460.93660102048324,
+                  481.03043509354893
+                ]
+              ]
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.25663004228576,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 DEPARTS IN 02:35",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Radio waves, false colour",
+            "bandMix": 0,
+            "features": {
+              "minCardGapPx": 143.18113084353422,
+              "sickleSpanPx": 82.6842765821883,
+              "pistolToSicklePx": 35.49134008761624,
+              "strandChordsPx": [
+                393.52717009256,
+                447.10334054117544,
+                415.2878178540681,
+                425.5051676519094,
+                443.0975834866831,
+                389.19467188089345,
+                459.7572349973319,
+                448.82817418220924,
+                495.1758961727059,
+                474.0765191319603,
+                518.1885407303122,
+                491.51213686419874,
+                493.9478613192503,
+                505.79875059385995,
+                423.4007954415701,
+                361.5612574363149,
+                400.47253508111936,
+                350.5479858057742,
+                334.889193825958,
+                398.3043451003448,
+                355.34803524990684,
+                162.5851482734356
+              ],
+              "bundleMedianBlueMinusRed": [
+                74.0,
+                44.0,
+                65.0,
+                83.0
+              ],
+              "bundleMidpointsPx": [
+                [
+                  497.5111065019945,
+                  449.9575163394628
+                ],
+                [
+                  509.86629544528256,
+                  444.7436654421205
+                ],
+                [
+                  513.0509707145643,
+                  440.06752227414455
+                ],
+                [
+                  492.17831653292524,
+                  437.62426882129927
+                ],
+                [
+                  511.0611454989975,
+                  433.1569983265929
+                ],
+                [
+                  505.6528224216336,
+                  430.46496444722374
+                ],
+                [
+                  486.1347393733837,
+                  429.26973393365296
+                ],
+                [
+                  521.4648707735082,
+                  419.0426654141589
+                ],
+                [
+                  514.4048431939078,
+                  465.99177025126994
+                ],
+                [
+                  499.6391903590354,
+                  468.2656881264334
+                ],
+                [
+                  502.5737046498807,
+                  462.84006856256605
+                ],
+                [
+                  494.96826639661117,
+                  459.02109080501424
+                ],
+                [
+                  510.97742598694276,
+                  456.35345427329935
+                ],
+                [
+                  504.832080316816,
+                  451.81136786900834
+                ],
+                [
+                  495.5318392085527,
+                  475.59766468896345
+                ],
+                [
+                  486.43231715353494,
+                  480.3501489946195
+                ],
+                [
+                  510.20933666888675,
+                  480.05543870812534
+                ],
+                [
+                  512.4293974268677,
+                  483.92016037287664
+                ],
+                [
+                  494.33622696462396,
+                  490.75037309192965
+                ],
+                [
+                  508.3972850101561,
+                  495.021321401985
+                ],
+                [
+                  520.0557856733885,
+                  501.3554677432407
+                ],
+                [
+                  460.924545737618,
+                  480.9945316705027
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.2566303238593015,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Radio waves, false colour",
+            "bandMix": 0,
+            "features": {
+              "minCardGapPx": 142.99501671541293,
+              "sickleSpanPx": 82.7271204060873,
+              "pistolToSicklePx": 35.495598175945496,
+              "strandChordsPx": [
+                393.3880641615488,
+                446.9702837560862,
+                415.2084533745795,
+                425.29013774977926,
+                442.958813992381,
+                389.05342535576744,
+                459.5227834861217,
+                448.76593729103575,
+                495.13282139236804,
+                473.9280709366358,
+                518.0631615759354,
+                491.34024956666053,
+                493.83170715544105,
+                505.65394976882993,
+                423.23541109836736,
+                361.4171844060276,
+                400.4284300581605,
+                350.4908490094496,
+                334.7857837530176,
+                398.24055128390006,
+                355.35481203665034,
+                162.45552914915547
+              ],
+              "bundleMedianBlueMinusRed": [
+                74.5,
+                44.0,
+                63.0,
+                84.0
+              ],
+              "bundleMidpointsPx": [
+                [
+                  497.4905902424569,
+                  449.93463315265404
+                ],
+                [
+                  509.8682650119437,
+                  444.7415128937737
+                ],
+                [
+                  513.0925868673058,
+                  440.09161049222485
+                ],
+                [
+                  492.24617483494274,
+                  437.6523123122288
+                ],
+                [
+                  511.0416282767857,
+                  433.13801247683256
+                ],
+                [
+                  505.69078559702484,
+                  430.47994432586694
+                ],
+                [
+                  486.09233953376634,
+                  429.219694351582
+                ],
+                [
+                  521.482967506237,
+                  419.0499957400212
+                ],
+                [
+                  514.3922645948619,
+                  465.9912907073183
+                ],
+                [
+                  499.56362759421404,
+                  468.2150866017806
+                ],
+                [
+                  502.5245872578253,
+                  462.8065792639189
+                ],
+                [
+                  494.9924420223065,
+                  459.0290412673392
+                ],
+                [
+                  510.94091847837853,
+                  456.3309680408956
+                ],
+                [
+                  504.8745288561305,
+                  451.8352063046243
+                ],
+                [
+                  495.4978003323662,
+                  475.5747904550298
+                ],
+                [
+                  486.41241420179364,
+                  480.33172746937294
+                ],
+                [
+                  510.2590982810247,
+                  480.1005346640184
+                ],
+                [
+                  512.4754381226882,
+                  483.9664793333538
+                ],
+                [
+                  494.3360746987787,
+                  490.7568987053099
+                ],
+                [
+                  508.4523144497419,
+                  495.07758301208696
+                ],
+                [
+                  520.080033509003,
+                  501.40374159152657
+                ],
+                [
+                  460.9129521898126,
+                  480.9588671535983
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.282181445899957,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "CRUISE: SAGITTARIUS A* 00:10",
+            "cardSide": "right",
+            "cardWidth": 0,
+            "band": "Radio waves, false colour",
+            "bandMix": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "inbound": {
+        "label": "endpoint-radioarc-inbound-r2-b3600-tag-final",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.256629905926909,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Radio waves, false colour",
+            "bandMix": 0,
+            "features": {
+              "minCardGapPx": 144.23556824912293,
+              "sickleSpanPx": 79.29522462826593,
+              "pistolToSicklePx": 34.25023711770751,
+              "strandChordsPx": [
+                391.57245278919504,
+                444.3973545723378,
+                409.37506442808217,
+                429.0567343458462,
+                439.302680867173,
+                386.8306981979564,
+                461.23222841605957,
+                438.8913600107214,
+                488.26076883542225,
+                473.3303923592274,
+                515.9616648427102,
+                493.47219173810686,
+                490.58197934190173,
+                505.51534785988923,
+                425.62573905935227,
+                363.1576209469369,
+                396.02999888993554,
+                347.69154015433475,
+                335.1310358105197,
+                396.8425774229215,
+                349.23358317618005,
+                168.00997101047182
+              ],
+              "bundleMedianBlueMinusRed": [
+                72.75,
+                44.25,
+                69.5,
+                80.5
+              ],
+              "bundleMidpointsPx": [
+                [
+                  517.6396332612833,
+                  450.0194198690913
+                ],
+                [
+                  528.0637485445258,
+                  444.6198366220725
+                ],
+                [
+                  528.4553225212412,
+                  439.9509696875114
+                ],
+                [
+                  506.570313077181,
+                  437.845292417784
+                ],
+                [
+                  530.9292997678356,
+                  433.0132379997975
+                ],
+                [
+                  521.7775893892532,
+                  430.45726228479884
+                ],
+                [
+                  508.7543644567091,
+                  429.40535103250244
+                ],
+                [
+                  538.5429384718036,
+                  418.8782950832035
+                ],
+                [
+                  533.0620617164478,
+                  465.7098026061919
+                ],
+                [
+                  523.1518265590124,
+                  468.23105505963264
+                ],
+                [
+                  524.2448093791515,
+                  462.77469626150327
+                ],
+                [
+                  511.8474285343794,
+                  459.2171796145176
+                ],
+                [
+                  531.5953660544319,
+                  456.1360104586901
+                ],
+                [
+                  520.2429830824944,
+                  451.82421215691664
+                ],
+                [
+                  516.1127891070545,
+                  475.74232005858994
+                ],
+                [
+                  506.20188321751243,
+                  480.779743135915
+                ],
+                [
+                  524.387657963486,
+                  479.94948990116313
+                ],
+                [
+                  526.7348971043909,
+                  483.7417121510513
+                ],
+                [
+                  512.2304414303868,
+                  491.033527545409
+                ],
+                [
+                  521.9659103801893,
+                  494.9716639540994
+                ],
+                [
+                  535.3808152533555,
+                  500.85496963897725
+                ],
+                [
+                  480.9299405841355,
+                  482.14421493754713
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.256630330459041,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320,
+            "band": "Radio waves, false colour",
+            "bandMix": 0,
+            "features": {
+              "minCardGapPx": 144.23521267503907,
+              "sickleSpanPx": 79.29530520069417,
+              "pistolToSicklePx": 34.25027118081141,
+              "strandChordsPx": [
+                391.5725851298421,
+                444.397507514061,
+                409.37524161637396,
+                429.0567736012265,
+                439.3028380148353,
+                386.8308095111686,
+                461.2322990730307,
+                438.8915796434446,
+                488.26102072181686,
+                473.3305610386645,
+                515.9618563368397,
+                493.4723042078538,
+                490.5821734689269,
+                505.51548380239205,
+                425.62585583198995,
+                363.15772302158194,
+                396.0301960846395,
+                347.6917041980523,
+                335.13115860223013,
+                396.84274996119404,
+                349.2338134456725,
+                168.00995125711526
+              ],
+              "bundleMedianBlueMinusRed": [
+                72.75,
+                44.25,
+                69.5,
+                80.5
+              ],
+              "bundleMidpointsPx": [
+                [
+                  517.6395865858358,
+                  450.0193789971433
+                ],
+                [
+                  528.0637318530338,
+                  444.61981666467494
+                ],
+                [
+                  528.4553452936492,
+                  439.95097609214184
+                ],
+                [
+                  506.5703441395966,
+                  437.8453033129821
+                ],
+                [
+                  530.9292556347949,
+                  433.0132023488531
+                ],
+                [
+                  521.7775968012543,
+                  430.45726069044565
+                ],
+                [
+                  508.7542726879522,
+                  429.40528468617265
+                ],
+                [
+                  538.5429321795093,
+                  418.8782867328683
+                ],
+                [
+                  533.0620470761211,
+                  465.70978246467604
+                ],
+                [
+                  523.151737694698,
+                  468.2309855789004
+                ],
+                [
+                  524.2447462706202,
+                  462.77464397604007
+                ],
+                [
+                  511.8474303124068,
+                  459.21716844098677
+                ],
+                [
+                  531.5953189347778,
+                  456.13596950219915
+                ],
+                [
+                  520.2430070308092,
+                  451.82421727766297
+                ],
+                [
+                  516.1127427180274,
+                  475.74227720055046
+                ],
+                [
+                  506.2018460756173,
+                  480.77970419172186
+                ],
+                [
+                  524.38771013776,
+                  479.9495130852172
+                ],
+                [
+                  526.7349495834259,
+                  483.74173613234166
+                ],
+                [
+                  512.2304372329562,
+                  491.03351225117507
+                ],
+                [
+                  521.9659751391766,
+                  494.9716966176752
+                ],
+                [
+                  535.380862439988,
+                  500.85499387405326
+                ],
+                [
+                  480.92988995913356,
+                  482.14415851422666
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.262972581172787,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "CRUISE: FERMI BUBBLES 00:10",
+            "cardSide": "right",
+            "cardWidth": 0,
+            "band": "Radio waves, false colour",
+            "bandMix": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      },
+      "wide": {
+        "label": "endpoint-radioarc-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.2566301642825985,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "band": "Radio waves, false colour",
+            "bandMix": 0,
+            "features": {
+              "minCardGapPx": 1658.9951892425047,
+              "sickleSpanPx": 82.7270848389412,
+              "pistolToSicklePx": 35.49559744967148,
+              "strandChordsPx": [
+                393.38824511939737,
+                446.97046378920845,
+                415.20857599198337,
+                425.2903974693298,
+                442.9589996475494,
+                389.05360762341434,
+                459.5230674548856,
+                448.7660463710178,
+                495.1329162387173,
+                473.9282698898436,
+                518.0633417152267,
+                491.3404730393983,
+                493.8318753118997,
+                505.65414725409994,
+                423.2356214864891,
+                361.417367005162,
+                400.42851562936517,
+                350.490942578525,
+                334.7859224922435,
+                398.24065630255933,
+                355.3548419665289,
+                162.45567666949364
+              ],
+              "bundleMedianBlueMinusRed": [
+                74.5,
+                44.0,
+                63.0,
+                84.0
+              ],
+              "bundleMidpointsPx": [
+                [
+                  1521.4905952946865,
+                  449.9346762146915
+                ],
+                [
+                  1533.8682489254636,
+                  444.74153429832955
+                ],
+                [
+                  1537.0925314945782,
+                  440.0916048091585
+                ],
+                [
+                  1516.246091097886,
+                  437.652302590688
+                ],
+                [
+                  1535.041634027612,
+                  433.1380496994147
+                ],
+                [
+                  1529.6907332900741,
+                  430.47994694806704
+                ],
+                [
+                  1510.0923656464347,
+                  429.2197628610545
+                ],
+                [
+                  1545.4829369183312,
+                  419.05000474704343
+                ],
+                [
+                  1538.3922631745581,
+                  465.99131261266956
+                ],
+                [
+                  1523.563687657252,
+                  468.2151596557557
+                ],
+                [
+                  1526.5246212472666,
+                  462.80663437958754
+                ],
+                [
+                  1518.992401922825,
+                  459.0290540733166
+                ],
+                [
+                  1534.9409408302624,
+                  456.3310112484221
+                ],
+                [
+                  1528.8744716028982,
+                  451.83520217613005
+                ],
+                [
+                  1519.497818276574,
+                  475.5748362284477
+                ],
+                [
+                  1510.4124169715765,
+                  480.33176930519505
+                ],
+                [
+                  1534.259033760969,
+                  480.1005119076096
+                ],
+                [
+                  1536.475377486549,
+                  483.9664557282918
+                ],
+                [
+                  1518.3360583409265,
+                  490.75691629878054
+                ],
+                [
+                  1532.4522442086084,
+                  495.07755053376826
+                ],
+                [
+                  1544.0799951678027,
+                  501.40371781186207
+                ],
+                [
+                  1484.912943977721,
+                  480.9589267251539
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.256630324353183,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "OBSERVING: GALACTIC CENTRE RADIO ARC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "band": "Radio waves, false colour",
+            "bandMix": 0,
+            "features": {
+              "minCardGapPx": 1658.9950015789314,
+              "sickleSpanPx": 82.7271260747348,
+              "pistolToSicklePx": 35.49560116312565,
+              "strandChordsPx": [
+                393.3880962718395,
+                446.9703204973719,
+                415.20848759794694,
+                425.2901723165808,
+                442.9588504405415,
+                389.05345722869674,
+                459.52282076407397,
+                448.7659744994642,
+                495.1328621703428,
+                473.9281096693267,
+                518.0632040118098,
+                491.3402896606064,
+                493.8317477538777,
+                505.6539912103013,
+                423.23544553993787,
+                361.4172136630069,
+                400.42846297258416,
+                350.4908777772621,
+                334.7858109574555,
+                398.2405839292764,
+                355.35484135704036,
+                162.45554192971966
+              ],
+              "bundleMedianBlueMinusRed": [
+                74.5,
+                44.0,
+                63.0,
+                84.0
+              ],
+              "bundleMidpointsPx": [
+                [
+                  1521.4905805463416,
+                  449.93463548095764
+                ],
+                [
+                  1533.8682563708976,
+                  444.74151496559745
+                ],
+                [
+                  1537.0925785567567,
+                  440.09161233992506
+                ],
+                [
+                  1516.2461648495644,
+                  437.65231401311445
+                ],
+                [
+                  1535.0416196942872,
+                  433.13801385638527
+                ],
+                [
+                  1529.6907766670613,
+                  430.4799456024677
+                ],
+                [
+                  1510.0923288580793,
+                  429.2196954444096
+                ],
+                [
+                  1545.4829598466695,
+                  419.04999635329295
+                ],
+                [
+                  1538.3922563080193,
+                  465.9912940034265
+                ],
+                [
+                  1523.5636179832577,
+                  468.21508993307145
+                ],
+                [
+                  1526.524577932332,
+                  462.806582315773
+                ],
+                [
+                  1518.9924321975782,
+                  459.0290441614915
+                ],
+                [
+                  1534.940909865135,
+                  456.3309707465039
+                ],
+                [
+                  1528.874519872102,
+                  451.83520882005314
+                ],
+                [
+                  1519.4977904584293,
+                  475.57479424501423
+                ],
+                [
+                  1510.4124036084525,
+                  480.3317315272841
+                ],
+                [
+                  1534.2590897598182,
+                  480.10053883338054
+                ],
+                [
+                  1536.475429778762,
+                  483.96648372759125
+                ],
+                [
+                  1518.3360647904688,
+                  490.75690340304936
+                ],
+                [
+                  1532.452305792347,
+                  495.0775880500566
+                ],
+                [
+                  1544.0800257593487,
+                  501.4037469918392
+                ],
+                [
+                  1484.9129395308178,
+                  480.9588711927068
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 5820,
+            "opacity": 1,
+            "effect": 62,
+            "centerDistance": 4.282181445899957,
+            "progress": 1,
+            "hiddenGalaxy": 0,
+            "hud": "CRUISE: SAGITTARIUS A* 00:10",
+            "cardSide": "right",
+            "cardWidth": 0,
+            "band": "Radio waves, false colour",
+            "bandMix": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 0
+      }
+    },
+    "clip": {
+      "label": "motion-radioarc-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 50.1,
+          "hud": "05:10"
+        },
+        {
+          "visit": 60.1,
+          "hud": "05:00"
+        },
+        {
+          "visit": 70.1,
+          "hud": "04:50"
+        },
+        {
+          "visit": 80.1,
+          "hud": "04:40"
+        },
+        {
+          "visit": 90.1,
+          "hud": "04:30"
+        },
+        {
+          "visit": 100.1,
+          "hud": "04:20"
+        },
+        {
+          "visit": 110.1,
+          "hud": "04:10"
+        },
+        {
+          "visit": 120.1,
+          "hud": "04:00"
+        },
+        {
+          "visit": 130.1,
+          "hud": "03:50"
+        },
+        {
+          "visit": 140.1,
+          "hud": "03:40"
+        },
+        {
+          "visit": 150.1,
+          "hud": "03:30"
+        },
+        {
+          "visit": 160.1,
+          "hud": "03:20"
+        },
+        {
+          "visit": 170.1,
+          "hud": "03:10"
+        },
+        {
+          "visit": 180.1,
+          "hud": "03:00"
+        },
+        {
+          "visit": 190.1,
+          "hud": "02:50"
+        },
+        {
+          "visit": 200.1,
+          "hud": "02:40"
+        },
+        {
+          "visit": 210.1,
+          "hud": "02:30"
+        },
+        {
+          "visit": 220.1,
+          "hud": "02:20"
+        },
+        {
+          "visit": 230.1,
+          "hud": "02:10"
+        },
+        {
+          "visit": 240.1,
+          "hud": "02:00"
+        },
+        {
+          "visit": 250.1,
+          "hud": "01:50"
+        },
+        {
+          "visit": 260.1,
+          "hud": "01:40"
+        },
+        {
+          "visit": 270.1,
+          "hud": "01:30"
+        },
+        {
+          "visit": 280.1,
+          "hud": "01:20"
+        }
+      ]
+    }
+  }
+}

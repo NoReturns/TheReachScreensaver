@@ -7,7 +7,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
@@ -15,22 +15,24 @@ const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const landmarkBatch = batch === '04c-5';
 const v13LandmarkBatch = batch === '04c-6';
+const observingBatch = batch === '04c-14';
 const lensBatch = batch === '04c-13';
 const radioBatch = batch === '04c-12';
 const gasBatch = batch === '04c-11';
 const morphologyBatch = batch === '04c-10';
 const spectralBatch = batch === '04c-9';
-const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch;
+const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch;
 const surveyBatch = batch === '04c-7';
 const cameraLed = batch.startsWith('04c-');
 const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13 } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, v17Bands } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
   : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
     'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
+  : observingBatch ? ['l-v17-barnard68', 'l-v17-radioarc']
   : lensBatch ? ['l-v14-einsteincross', 'l-v14-sunburst']
   : radioBatch ? ['l-v14-abell3376', 'l-v14-herculesa', 'l-v14-3c273']
   : gasBatch ? ['l-v14-ngc1275', 'l-v14-hannysvoorwerp', 'l-v14-abell1367']
@@ -52,6 +54,7 @@ const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', '
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
   : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
+  : observingBatch ? camera04C14.CAMERA_OBSERVATIONS_04C14
   : lensBatch ? camera04C13.CAMERA_OBSERVATIONS_04C13
   : radioBatch ? camera04C12.CAMERA_OBSERVATIONS_04C12
   : gasBatch ? camera04C11.CAMERA_OBSERVATIONS_04C11
@@ -66,7 +69,7 @@ const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
+const previous = observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
   : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
@@ -120,10 +123,29 @@ function restore(run, timer) {
 }
 
 const report = { visits: {}, ...(periodic ? { cycles: {} } : { chronology: {} }) };
-const panoramaFrames = [];
+if (observingBatch) {
+  const strands = modules.v17Stage1Layers.radioArcStrands();
+  assert.deepEqual(strands.map(s => s.points.length), [...Array(21).fill(97), 65]);
+  writeFileSync(resolve(dirname(out), 'strands.json'), JSON.stringify(strands.map(s => s.points.map(p => p.toArray()))));
+}
+const panoramaFrames = [], bandFrames = [];
 const max = timing.REACH_TIMING_LIMITS.dwell;
 assert.equal(max, 3600);
 for (const id of ids) {
+  if (observingBatch) {
+    const motion = definitions[id], cloud = motion.encounter === 'barnard68';
+    const [a, b, c, d] = cloud ? [.44, .54, .80, .90] : [.15, .21, .33, .41];
+    const labels = cloud ? ['Visible light', 'Near-infrared, false colour']
+      : ['Radio waves, false colour', 'Visible light: the Arc is hidden'];
+    const samples = [];
+    for (const [progress, expected] of [[0, 0], [a, 0], [(a+b)/2, .5], [b, 1], [c, 1], [(c+d)/2, .5], [d, 0], [1, 0]]) {
+      const mix = v17Bands.reachV17BandMix(motion.encounter, progress);
+      assert.ok(Math.abs(mix - expected) < 1e-12);
+      assert.deepEqual(motion.card(progress), ['Now showing', labels[Number(mix >= .5)]]);
+      samples.push({ progress, mix, label: motion.card(progress)[1] });
+    }
+    (report.bands ??= {})[id] = samples;
+  }
   if (lensBatch) {
     const field = lensAstronomy.REACH_LENS_ASTRONOMY.find(row => row.destinationId === id);
     assert.equal(field.navigationPlane, 'lens');
@@ -207,7 +229,26 @@ for (const id of ids) {
       const h = make(null, select, timer('accepted'));
       h.director.startAstronomicalApproach(id, direction);
       to(h, 'demonstration');
-      for (const visit of [r, h]) advance(visit, demo / 2);
+      if (observingBatch) {
+        for (const p of [.18, .27, .37, .49, .5, .65, .85, .95]) {
+          for (const visit of [incoming, h]) advance(visit, demo * p - phase(visit).elapsed);
+          near(pose(incoming), pose(h), key + ' restored historical band');
+          assert.ok(Math.abs(incoming.director.encounterProgress - p) < 1e-9);
+          assert.deepEqual(incoming.director.encounterMotionCard, motion.card(h.director.encounterProgress));
+          if (budget === max) {
+            const savedBand = restore(incoming, timer(previous));
+            near(pose(savedBand), pose(incoming), key + ' band restore');
+            assert.deepEqual(savedBand.director.encounterMotionCard, incoming.director.encounterMotionCard);
+            assert.equal(subject(incoming), null);
+            bandFrames.push({ jd: 2461000, rate: 1, paused: false, starId: 'c0',
+              position: incoming.camera.position.toArray(), orientation: incoming.camera.quaternion.toArray(),
+              referenceId: 'sun', targetId: id, destinationId: id, phase: incoming.director.countdown.phase,
+              secondsLeft: demo - phase(incoming).elapsed, compositionShiftX: 0,
+              encounterProgress: incoming.director.encounterProgress });
+          }
+        }
+        advance(r, demo * .95);
+      } else for (const visit of [r, h]) advance(visit, demo / 2);
       near(pose(r), pose(h), key + ' historical demonstration');
       assert.ok(Math.abs(r.director.encounterProgress - h.director.encounterProgress) < 1e-9);
       const earlySubject = cameraLed && (id === 'l-v16-mira' || landmarkBatch && id === 'l-v12-m60ucd1'
@@ -222,7 +263,7 @@ for (const id of ids) {
       }
       assert.deepEqual(r.director.encounterMotionCard, card(motion, r.director.encounterProgress));
       assert.equal(h.director.encounterMotionCard, null);
-      advance(r, demo / 2 - .0001);
+      advance(r, (observingBatch ? demo * .05 : demo / 2) - .0001);
       const before = pose(r);
       assert.ok(dwell ? opacity(r) === 1 : opacity(r) < .001);
       advance(r, .0002);
@@ -285,7 +326,12 @@ for (const id of ids) {
         } else {
           const angle = subjectMotionResolver.subjectCameraDegrees(motion, dwell, dwell);
           assert.equal(subjectMotionResolver.subjectCameraDegrees(motion, 0, dwell), 0);
-          if (lensBatch && dwell) {
+          if (observingBatch && dwell) {
+            // Pin the exact double at the endpoint, including the 1800 s Barnard rounding step.
+            const travel = dwell - Math.min(18, dwell / 2);
+            const target = id === 'l-v17-barnard68' ? Math.min(.8, .006 * travel) : Math.min(.5, .004 * travel);
+            assert.equal(angle, target * travel / travel);
+          } else if (lensBatch && dwell) {
             // The final multiply/divide can round the 0.4 degree limit up by one ULP.
             const { maxDegrees, degreesPerSecond, rampSeconds } = motion.camera;
             const expected = Math.min(maxDegrees, degreesPerSecond * (dwell - Math.min(rampSeconds, dwell / 2)));
@@ -341,7 +387,7 @@ if (validateEndpointTransport) {
     const primary = new panorama.ReachPanoramaSync(panorama.parseReachPanorama(contract));
     const follower = new panorama.ReachPanoramaSync(panorama.parseReachPanorama({ ...contract, isPrimaryDisplay: false,
       monitorBounds: { ...bounds, x: 1280 }, viewportOffsetX: 1280 }));
-    for (const [sequence, frame] of panoramaFrames.entries()) {
+    for (const [sequence, frame] of [...panoramaFrames, ...bandFrames].entries()) {
       const { sequence: _, ...payload } = frame;
       primary.publish(payload);
       for (let tries = 0; follower.latest?.sequence !== sequence && tries < 50; tries++) await delay(10);
@@ -349,6 +395,10 @@ if (validateEndpointTransport) {
     }
     assert.equal(panoramaFrames.length, ids.length * 2 - (radioBatch ? 1 : 0));
     report.panorama = { followerFramesMatched: panoramaFrames.length, phase: 'departure', visitBudget: max };
+    if (observingBatch) {
+      assert.equal(bandFrames.length, 32);
+      report.panorama.demonstrationBandFramesMatched = bandFrames.length;
+    }
   } finally {
     window.dispatchEvent(new Event('pagehide'));
     delete globalThis.window;
