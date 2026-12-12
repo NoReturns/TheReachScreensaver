@@ -1,0 +1,44 @@
+{
+  "opening": {
+    "checkedUtc": "2026-12-12T20:14:35+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-23\\final-full.json",
+    "baselineFiles": 11990,
+    "currentFiles": 11990,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "closing": {
+    "checkedUtc": "2026-12-12T20:23:40+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-24\\start-full.json",
+    "baselineFiles": 11990,
+    "currentFiles": 11990,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "sampledHeadlessRoots": [
+    {
+      "pid": 22148,
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "profile": "artifacts/v17-remediation04-stage04c-24/edge-review-profile-t863ox"
+    },
+    {
+      "pid": 8268,
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "profile": "artifacts/v17-remediation04-stage04c-24/edge-review-profile-t2qkck"
+    }
+  ],
+  "remainingStageProcesses": 0,
+  "semanticJourneyVerified": false
+}

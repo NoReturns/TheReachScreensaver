@@ -7,7 +7,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16', '04c-17', '04c-18', '04c-19', '04c-20', '04c-21', '04c-22', '04c-23'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16', '04c-17', '04c-18', '04c-19', '04c-20', '04c-21', '04c-22', '04c-23', '04c-24'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
@@ -15,9 +15,10 @@ const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const landmarkBatch = batch === '04c-5';
 const v13LandmarkBatch = batch === '04c-6';
+const scaleBatch = batch === '04c-24';
 const fieldBatch = batch === '04c-23';
 const oneSided = batch === '04c-22';
-const sharedShots = batch === '04c-21' || oneSided || fieldBatch;
+const sharedShots = batch === '04c-21' || oneSided || fieldBatch || scaleBatch;
 const v13Stage4Batch = batch === '04c-20';
 const v15Batch = batch === '04c-19';
 const fineBatch = batch === '04c-18';
@@ -37,10 +38,11 @@ const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, camera04C15, camera04C16, camera04C17, camera04C18, camera04C19, camera04C20, camera04C21, camera04C22, camera04C23, v17Bands } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, camera04C15, camera04C16, camera04C17, camera04C18, camera04C19, camera04C20, camera04C21, camera04C22, camera04C23, camera04C24, v17Bands } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
   : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
     'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
+  : scaleBatch ? ['l-v16-dragon-arc', 'l-v16-zigzag', 'l-v16-3c236', 'l-v16-3c279']
   : fieldBatch ? ['l-v12-m31nova', 'l-v13-sn1885a', 'l-v12-ngc404', 'galaxy:g0']
   : oneSided ? ['l-v17-pds70', 'l-v17-slug', 'l-v17-j1531']
   : sharedShots ? ['l-v14-quipu', 'l-v14-bullet', 'l-v14-df2', 'l-v14-j0313', 'l-v15-cloud9']
@@ -72,6 +74,7 @@ const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', '
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
   : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
+  : scaleBatch ? camera04C24.CAMERA_OBSERVATIONS_04C24
   : fieldBatch ? camera04C23.CAMERA_OBSERVATIONS_04C23
   : oneSided ? camera04C22.CAMERA_OBSERVATIONS_04C22
   : sharedShots ? camera04C21.CAMERA_OBSERVATIONS_04C21
@@ -96,7 +99,7 @@ const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = fieldBatch ? 'candidate-04c-22' : oneSided ? 'candidate-04c-21' : sharedShots ? 'candidate-04c-20' : v13Stage4Batch ? 'candidate-04c-19' : v15Batch ? 'candidate-04c-18' : fineBatch ? 'candidate-04c-17' : legacyBatch ? 'candidate-04c-16' : stage3Batch ? 'candidate-04c-15' : galaxyBatch ? 'candidate-04c-14' : observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
+const previous = scaleBatch ? 'candidate-04c-23' : fieldBatch ? 'candidate-04c-22' : oneSided ? 'candidate-04c-21' : sharedShots ? 'candidate-04c-20' : v13Stage4Batch ? 'candidate-04c-19' : v15Batch ? 'candidate-04c-18' : fineBatch ? 'candidate-04c-17' : legacyBatch ? 'candidate-04c-16' : stage3Batch ? 'candidate-04c-15' : galaxyBatch ? 'candidate-04c-14' : observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
   : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
@@ -138,7 +141,15 @@ function to(run, kind) {
 function pose(run) {
   return { position: run.camera.position.clone(), orientation: run.camera.quaternion.clone() };
 }
+let localRadius;
 function near(a, b, label) {
+  if (scaleBatch && localRadius) {
+    const delta = a.position.distanceTo(b.position) / localRadius;
+    const join = /join|dwell entry/.test(label);
+    const limit = join ? .0002 : .0000001;
+    (report.localPrecision ??= []).push({ label, delta, limit });
+    assert.ok(delta < limit, label + ' local radii: ' + delta);
+  }
   const relative = a.position.distanceTo(b.position) / Math.max(1, a.position.length());
   const angle = a.orientation.angleTo(b.orientation);
   assert.ok(relative < 1e-6 && angle < 1e-5, label + ': ' + relative + ', ' + angle);
@@ -322,6 +333,10 @@ for (const id of ids) {
         return t;
       };
       const r = make(null, select, timer());
+      if (scaleBatch) {
+        localRadius = r.director.pointRadius(select(r.world).stops.find(stop => stop.id === id));
+        assert.ok(localRadius > 0);
+      }
       r.director.startAstronomicalApproach(id, direction);
       assert.equal(snap(r).timing.recipe.revision, 2);
       to(r, 'cruise');
@@ -351,7 +366,7 @@ for (const id of ids) {
       const h = make(null, select, timer('accepted'));
       h.director.startAstronomicalApproach(id, direction);
       to(h, 'demonstration');
-      if ((oneSided || fieldBatch) && budget === max) {
+      if ((oneSided || fieldBatch || scaleBatch) && budget === max) {
         const reference = make(null, select, timer('accepted'));
         reference.director.startAstronomicalApproach(id, direction);
         to(reference, 'demonstration');

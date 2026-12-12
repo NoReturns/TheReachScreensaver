@@ -952,6 +952,20 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-23 report](REACH-V17-REMEDIATION-04-STAGE-04C-23.md) /
        [roster](remediation04-stage04c-23/numeric/roster.json) /
        [review package](remediation04-stage04c-23/README.md).
+     - **Stage 04C-24 - lensing and changes of scale** (Aster accepted intact).
+       Candidate-04c-24 adds Dragon Arc, Einstein Zigzag, 3C 236 and 3C 279.
+       107 implemented, 107 technically accepted, 0 awaiting review, 3 remaining.
+       Retain all 04C-23 and inherited obligations. Check two-epoch cues,
+       lens registration, source identity, inner versus outer radio scales,
+       historical EHT projection, short settling and sustained clarity.
+       Semantic journey verification open. Native acceptance pending.
+       Zero production approvals. Carry forward the report dispositions.
+       Include the two-second 3C 236 settle with both Milky Way exceptions
+       in the mandatory 04D audit. Produce one deduplicated, prioritized
+       Stage 06 register with sources and separate acceptance categories.
+       [Stage 04C-24 report](REACH-V17-REMEDIATION-04-STAGE-04C-24.md) /
+       [roster](remediation04-stage04c-24/numeric/roster.json) /
+       [review package](remediation04-stage04c-24/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

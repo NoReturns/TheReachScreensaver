@@ -1,0 +1,49 @@
+{
+  "Universe": {
+    "baseCommit": "1c49ddb1642dc6abeba205bfd04ba850c3c9b4e4",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C24.ts"
+    ],
+    "changedFileCount": 3
+  },
+  "Screensaver": {
+    "baseCommit": "85acff5b516aef6b04543901a01e915f8871a9f2",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-24/capture.py",
+      "DeveloperTools/remediation04-stage04c-24/geometry.mjs",
+      "DeveloperTools/remediation04-stage04c-24/package-review.py",
+      "DeveloperTools/remediation04-stage04c-24/scale.js",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-24.md",
+      "development/remediation04-stage04c-24/README.md",
+      "development/remediation04-stage04c-24/numeric/browser-review.json",
+      "development/remediation04-stage04c-24/numeric/geometry.json",
+      "development/remediation04-stage04c-24/numeric/inventory.json",
+      "development/remediation04-stage04c-24/numeric/protected-state.json",
+      "development/remediation04-stage04c-24/numeric/provenance.json",
+      "development/remediation04-stage04c-24/numeric/roster.json",
+      "development/remediation04-stage04c-24/numeric/validation.json",
+      "development/remediation04-stage04c-24/visual-review/3c236-board.jpg",
+      "development/remediation04-stage04c-24/visual-review/3c236-motion.webp",
+      "development/remediation04-stage04c-24/visual-review/3c279-board.jpg",
+      "development/remediation04-stage04c-24/visual-review/3c279-motion.webp",
+      "development/remediation04-stage04c-24/visual-review/dragon-board.jpg",
+      "development/remediation04-stage04c-24/visual-review/dragon-motion.webp",
+      "development/remediation04-stage04c-24/visual-review/zigzag-board.jpg",
+      "development/remediation04-stage04c-24/visual-review/zigzag-motion.webp"
+    ],
+    "changedFileCount": 26
+  }
+}

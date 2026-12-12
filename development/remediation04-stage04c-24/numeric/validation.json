@@ -1,0 +1,3683 @@
+{
+  "checkpoints": {
+    "Universe": "1c49ddb1642dc6abeba205bfd04ba850c3c9b4e4",
+    "Screensaver": "85acff5b516aef6b04543901a01e915f8871a9f2"
+  },
+  "builds": [
+    "tsc --noEmit",
+    "isolated D-H",
+    "offline REACH_PACKAGE=1"
+  ],
+  "planner": "PASS 275 candidate review plans, accepted revision, isolation, and rejection paths",
+  "plans": [
+    {
+      "index": 223,
+      "id": "l-v16-dragon-arc",
+      "token": "223",
+      "content": "V17 production",
+      "name": "Dragon Arc",
+      "fromSupported": false,
+      "outbound": "l-v14-at2022tsd",
+      "inbound": "l-v15-rbh1",
+      "revisions": [
+        {
+          "key": "l-v16-dragon-arc@1",
+          "revision": 1,
+          "status": "accepted",
+          "channel": "accepted",
+          "demonstrationSeconds": 42
+        },
+        {
+          "key": "l-v16-dragon-arc@2",
+          "revision": 2,
+          "status": "candidate",
+          "channel": "candidate-04c-24",
+          "demonstrationSeconds": 42
+        }
+      ]
+    },
+    {
+      "index": 224,
+      "id": "l-v16-zigzag",
+      "token": "224",
+      "content": "V17 production",
+      "name": "Einstein Zigzag",
+      "fromSupported": false,
+      "outbound": "l-v14-3c273",
+      "inbound": "l-v17-j1531",
+      "revisions": [
+        {
+          "key": "l-v16-zigzag@1",
+          "revision": 1,
+          "status": "accepted",
+          "channel": "accepted",
+          "demonstrationSeconds": 30
+        },
+        {
+          "key": "l-v16-zigzag@2",
+          "revision": 2,
+          "status": "candidate",
+          "channel": "candidate-04c-24",
+          "demonstrationSeconds": 30
+        }
+      ]
+    },
+    {
+      "index": 229,
+      "id": "l-v16-3c236",
+      "token": "229",
+      "content": "V17 production",
+      "name": "3C 236",
+      "fromSupported": false,
+      "outbound": "l-v14-hannysvoorwerp",
+      "inbound": "l-v14-quipu",
+      "revisions": [
+        {
+          "key": "l-v16-3c236@1",
+          "revision": 1,
+          "status": "accepted",
+          "channel": "accepted",
+          "demonstrationSeconds": 58
+        },
+        {
+          "key": "l-v16-3c236@2",
+          "revision": 2,
+          "status": "candidate",
+          "channel": "candidate-04c-24",
+          "demonstrationSeconds": 58
+        }
+      ]
+    },
+    {
+      "index": 225,
+      "id": "l-v16-3c279",
+      "token": "225",
+      "content": "V17 production",
+      "name": "3C 279",
+      "fromSupported": false,
+      "outbound": "l-v14-refsdal",
+      "inbound": "l-v14-sunburst",
+      "revisions": [
+        {
+          "key": "l-v16-3c279@1",
+          "revision": 1,
+          "status": "accepted",
+          "channel": "accepted",
+          "demonstrationSeconds": 42
+        },
+        {
+          "key": "l-v16-3c279@2",
+          "revision": 2,
+          "status": "candidate",
+          "channel": "candidate-04c-24",
+          "demonstrationSeconds": 42
+        }
+      ]
+    }
+  ],
+  "directorVs3b946ea": {
+    "l-v16-3c236|outbound": {
+      "samples": 34,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "67eeef274ed553eae58beecbaa4ad650da85da8872664d5605fa60f3bb1c0eb8",
+      "behaviourSha256": "2a3cd8e8dcbc4e753ef711ea68decec32c7bc3c902781f507950b154c8738cf9",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    },
+    "l-v16-3c236|inbound": {
+      "samples": 34,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "2b646cfed767058fe1fcce439f3a3f4f8f490fce551f883c78376c1ad23b3b5b",
+      "behaviourSha256": "b6112c9db83ae383b0b509eb0366369473f6b95d07887b0b024fd382ceb886c0",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    },
+    "l-v16-zigzag|outbound": {
+      "samples": 20,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "7f2ba40827e4973a6c3d7d070baa43ceaba4ae0f8dae98325669507e5fde0edf",
+      "behaviourSha256": "08da714b82c803199bff7fbc641533dc50668487041d8e426eccd4e9b69c2fc9",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    },
+    "l-v16-zigzag|inbound": {
+      "samples": 20,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "9b27f2e4f42b0f7d824ca59d1aa00a4d3cb5f69097ae139015ceb291f84d06dd",
+      "behaviourSha256": "aa7dad3ff74892a1577e7dfee3af9a922da12e7c966f0b39db50804390279c04",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    },
+    "l-v16-3c279|outbound": {
+      "samples": 26,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "532df9b6b4cef83d6d810df8b5ba2cd00c78db2cb0355a07411e59564c5800ef",
+      "behaviourSha256": "3bae3029a97c1bd79fc54bb07c35585c89fb3431280ce228ecc3549f033e9bd9",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    },
+    "l-v16-3c279|inbound": {
+      "samples": 26,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "882fbe3177ba35d181877a28fbc83b3eb0bb4cfcafacfd60f7487d27489a47ae",
+      "behaviourSha256": "0f16624e2ee3bda64e9c95632c86a00341cbe1db0eeb1fb480f7c629de18cf20",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    },
+    "l-v16-dragon-arc|outbound": {
+      "samples": 26,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "e75f8792781882edef1dd87360d50ec61d66b1be2e812b5db0ce2c58d0e239aa",
+      "behaviourSha256": "c5babdfb71b3b0de5930b04e19a5b962aaf0a28b2505d82f1b57376d51261293",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    },
+    "l-v16-dragon-arc|inbound": {
+      "samples": 26,
+      "kinds": "cruise,demonstration,departure",
+      "sha256": "7c33264b2eb451f220a7ab8ed7529c39fc7156888ae971c47eeda31bfa131cf8",
+      "behaviourSha256": "789a243e01d57bc5217df8d57053d65a9a8354a0c2c45fa3c8508506783437a5",
+      "transitRecipes": "cruise:1,departure:1",
+      "rawMatch": false,
+      "baselineTransit": "cruise:null,departure:null"
+    }
+  },
+  "registry": {
+    "recipes": 139,
+    "revisions": 277
+  },
+  "historical": 137,
+  "approvedEndpoints": [],
+  "timing": {
+    "visits": {
+      "l-v16-dragon-arc": [
+        {
+          "direction": "outbound",
+          "budget": 42,
+          "demo": 42,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 42,
+          "dwell": 18,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 0.08099999999999999,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 42,
+          "dwell": 318,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 42,
+          "dwell": 558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 42,
+          "dwell": 1758,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 42,
+          "dwell": 3558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 42,
+          "demo": 42,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 42,
+          "dwell": 18,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 0.08099999999999999,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 42,
+          "dwell": 318,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 42,
+          "dwell": 558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 42,
+          "dwell": 1758,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 42,
+          "dwell": 3558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:dragon-arc",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "Near-IR, two epochs reconstructed"
+          ]
+        }
+      ],
+      "l-v16-zigzag": [
+        {
+          "direction": "outbound",
+          "budget": 30,
+          "demo": 30,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 30,
+          "dwell": 30,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.075,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 30,
+          "dwell": 330,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 30,
+          "dwell": 570,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 30,
+          "dwell": 1770,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 30,
+          "dwell": 3570,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 30,
+          "demo": 30,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 30,
+          "dwell": 30,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.075,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 30,
+          "dwell": 330,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 30,
+          "dwell": 570,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 30,
+          "dwell": 1770,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 30,
+          "dwell": 3570,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:zigzag",
+          "observationArcDegrees": 0.6,
+          "terminalCard": [
+            "View",
+            "Six views of one quasar"
+          ]
+        }
+      ],
+      "l-v16-3c236": [
+        {
+          "direction": "outbound",
+          "budget": 58,
+          "demo": 58,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 58,
+          "dwell": 2,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 0.013,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 58,
+          "dwell": 302,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 58,
+          "dwell": 542,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 58,
+          "dwell": 1742,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8000000000000003,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 58,
+          "dwell": 3542,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 58,
+          "demo": 58,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 58,
+          "dwell": 2,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 0.013,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 58,
+          "dwell": 302,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 58,
+          "dwell": 542,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 58,
+          "dwell": 1742,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8000000000000003,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 58,
+          "dwell": 3542,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c236",
+          "observationArcDegrees": 1.8,
+          "terminalCard": [
+            "View",
+            "Giant lobes, radio reconstruction"
+          ]
+        }
+      ],
+      "l-v16-3c279": [
+        {
+          "direction": "outbound",
+          "budget": 42,
+          "demo": 42,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 42,
+          "dwell": 18,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 0.08099999999999999,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 42,
+          "dwell": 318,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 42,
+          "dwell": 558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 42,
+          "dwell": 1758,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 42,
+          "dwell": 3558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 42,
+          "demo": 42,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 42,
+          "dwell": 18,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 0.08099999999999999,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 42,
+          "dwell": 318,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 42,
+          "dwell": 558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 42,
+          "dwell": 1758,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 42,
+          "dwell": 3558,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c24:3c279",
+          "observationArcDegrees": 1.2,
+          "terminalCard": [
+            "View",
+            "43 GHz context after 230 GHz"
+          ]
+        }
+      ]
+    },
+    "localPrecision": [
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 zero-dwell endpoint join",
+        "delta": 3.5512215785573017e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5512215785573017e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 1.0480770430785032e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 1.2398215086531137e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5512215785573017e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 1.9325585786660665e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 8.533073579209199e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5512215785573017e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 1.0480770430785032e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 4.739035391983434e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5512215785573017e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 2.81228581677661e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 1.4679365718407093e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5512215785573017e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 4.218428725164915e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 7.199915507869811e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 zero-dwell endpoint join",
+        "delta": 3.5454666481520724e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5454666481520724e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 1.0480770430785032e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 1.2398203297116516e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5454666481520724e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 1.3257242477849932e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 8.539115329912268e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5454666481520724e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 2.0961540861570065e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 4.742473922138338e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5454666481520724e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 4.802892384052733e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 1.470568249346007e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 dwell entry",
+        "delta": 3.5454666481520724e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 partition-independent overview",
+        "delta": 3.977172743354979e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-dragon-arc@2 departure join",
+        "delta": 7.249330030272627e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-dragon-arc@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 zero-dwell endpoint join",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 4.247723369089672e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 1.1155385821634313e-09,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 6.637067764202612e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 3.571325928625125e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 1.6992060108374856e-11,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 2.0276954595735372e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 2.1239550162595692e-11,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 6.335879908116985e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 1.0203383830566218e-10,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 3.1219062299220526e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 zero-dwell endpoint join",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 4.247723369089672e-12,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 1.1155385821634313e-09,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 6.637067764202612e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 3.571325928625125e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 1.6992060108374856e-11,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 2.0276954595735372e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 2.1239550162595692e-11,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 6.335879908116985e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 dwell entry",
+        "delta": 6.610272964129229e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 partition-independent overview",
+        "delta": 1.0203383830566218e-10,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-zigzag@2 departure join",
+        "delta": 3.1219062299220526e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-zigzag@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 zero-dwell endpoint join",
+        "delta": 4.77927122475261e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.77927122475261e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 1.5103016423429945e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 0.00013122482725992754,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.77927122475261e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 2.1358890658758223e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 1.1495218364166328e-09,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.77927122475261e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 2.1358890658758223e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 6.230251084724398e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.77927122475261e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 4.5309049270289834e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 1.893712424549539e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.77927122475261e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 7.701057545718158e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 9.264609081602722e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 zero-dwell endpoint join",
+        "delta": 4.779271230881551e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.779271230881551e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 1.5103016423429945e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 0.00013122482725959033,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.779271230881551e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 2.1358890658758223e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 1.149523538658225e-09,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.779271230881551e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 5.445470012885141e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 6.230292091707663e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.779271230881551e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 6.041206569371978e-14,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 1.893596672837019e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 dwell entry",
+        "delta": 4.779271230881551e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 partition-independent overview",
+        "delta": 1.400596124420953e-13,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c236@2 departure join",
+        "delta": 9.264235824362927e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c236@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 zero-dwell endpoint join",
+        "delta": 2.6162966530559125e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.6162966530559125e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 1.087417182486956e-08,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 1.798566630932765e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.6162966530559125e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 1.1208920242243148e-08,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 2.548634021453803e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.6162966530559125e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 8.495446738179343e-11,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 1.2743170107269016e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.6162966530559125e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 2.1917594012846096e-08,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 4.2477233690896717e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.6162966530559125e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 1.2157990514781291e-08,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 0,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 zero-dwell endpoint join",
+        "delta": 2.625860528227414e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.625860528227414e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 2.71854295621739e-09,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 1.804370124185099e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.625860528227414e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 5.43708591243478e-09,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 2.548634021453803e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.625860528227414e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 8.155739485698074e-09,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 1.2743170107269016e-10,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.625860528227414e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 5.439740091705599e-09,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 4.2477233690896717e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 incoming restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical shot",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 shot restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 historical demonstration",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 dwell entry",
+        "delta": 2.625860528227414e-06,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 settling restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 settling continuation",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 partition-independent overview",
+        "delta": 4.425485653699742e-08,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 mid-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 late-dwell restore",
+        "delta": 0,
+        "limit": 1e-07
+      },
+      {
+        "label": "l-v16-3c279@2 departure join",
+        "delta": 4.2477233690896717e-11,
+        "limit": 0.0002
+      },
+      {
+        "label": "l-v16-3c279@2 outgoing restore",
+        "delta": 0,
+        "limit": 1e-07
+      }
+    ],
+    "panorama": {
+      "followerFramesMatched": 8,
+      "phase": "departure",
+      "visitBudget": 3600
+    },
+    "cameraCompositions": {
+      "l-v16-dragon-arc": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.009,
+        "rampSeconds": 18,
+        "maxDegrees": 1.2
+      },
+      "l-v16-zigzag": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.005,
+        "rampSeconds": 18,
+        "maxDegrees": 0.6
+      },
+      "l-v16-3c236": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.013,
+        "rampSeconds": 18,
+        "maxDegrees": 1.8
+      },
+      "l-v16-3c279": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.009,
+        "rampSeconds": 18,
+        "maxDegrees": 1.2
+      }
+    }
+  }
+}
