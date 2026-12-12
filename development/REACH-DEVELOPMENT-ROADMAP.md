@@ -695,15 +695,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        remain pending. The report recommends nine fixed-geometry V13 landmark holds.
        [Stage 04C-5 report](REACH-V17-REMEDIATION-04-STAGE-04C-5.md) /
        [review package](remediation04-stage04c-5/README.md).
-     - **Stage 04C-6 - V13 landmarks** (isolated owner/Aster review). Nine V13
+     - **Stage 04C-6 - V13 landmarks** (Aster technical acceptance; owner-native review pending). Nine V13
        landmarks use bounded arcs from their authored endpoints on cumulative
        `candidate-04c-6`. SNR 0540, HH 1177 and NGC 4522 move their cards right,
        NGC 247 uses a narrower left card, and M49 masks a duplicate catalogue
        sprite while the authored scene is visible. Fornax 5 retains its scale
        handoff and offset host context. The review harness lets the HUD refresh
-       after each seek. Stage 04C totals are 48 of 110 implemented, 39 technically
-       accepted, nine awaiting review and 62 remaining. Carry forward all Stage 06
-       obligations, including WLM visibility and M60-UCD1 masking continuity.
+       after each seek. Aster reviewed all nine boards and representative frames
+       from all three clips. The stale HUD finding is closed as a capture-harness
+       issue, supported by sampled visual review and the 72-frame validation.
+       Stage 04C totals are 48 of 110 implemented, 48 technically accepted,
+       zero awaiting technical review and 62 remaining. Carry forward all Stage 06
+       obligations, including WLM and Fornax 5 native visibility and M60-UCD1 and
+       M49 sprite masking continuity. Bootes Void and Sloan Great Wall are next.
        [Stage 04C-6 report](REACH-V17-REMEDIATION-04-STAGE-04C-6.md) /
        [review package](remediation04-stage04c-6/README.md).
 5. **Stage 05 - ordinary encounter modernization.**

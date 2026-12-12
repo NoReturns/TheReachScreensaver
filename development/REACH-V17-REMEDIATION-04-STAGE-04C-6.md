@@ -1,8 +1,27 @@
 # Reach V17 Remediation 04 Stage 04C-6
 
-Nine V13 landmark candidates are ready for isolated owner/Aster review on
-`candidate-04c-6`. Stage 04C stands at **48 of 110 implemented**, **39 technically
-accepted**, **9 awaiting review** and **62 remaining to implement**.
+Aster granted technical acceptance for all nine V13 encounters after reviewing
+all nine comparison boards and representative frames from all three motion clips.
+All nine compositions, four card adjustments and the M49 catalogue sprite mask
+are preserved on `candidate-04c-6`. Stage 04C stands at **48 of 110 implemented**,
+**48 technically accepted**, **0 awaiting technical review** and **62 remaining**.
+Owner-native visual acceptance and Stage 06 certification remain pending.
+
+## Technical closeout (2026-12-12)
+
+The implementation checkpoints already existed at entry: Universe `bcfd8bf` (five
+files) and Screensaver `ef379ee` (26 files). Both trees and indexes were clean.
+Their committed path inventories match the retained five-file and 26-file review
+inventories. This acceptance addendum closes the previous stale HUD finding as a
+capture-harness issue: Aster's sampled visual review supports the corrected
+countdown alongside the reported 72-frame validation. Production HUD behavior
+was not changed. All existing Stage 06 obligations carry forward.
+
+The fresh read-only closeout scan verified all 105 installed entries, unchanged
+installed and rollback bytes, matching Windows selection and zero development
+markers. Since the previous stage scan, 45 production profile or log paths had
+changed before this task began; they were preserved. There were no unreadable
+files. [Closeout evidence](remediation04-stage04c-6/numeric/acceptance-closeout.json)
 
 ## Stage 04C-5 checkpoints
 
@@ -98,7 +117,7 @@ Owner-native visual acceptance and Stage 06 certification remain pending. Retain
 physical panorama, camera smoothness, artistic framing, subject size, feature
 prominence, contrast, card readability and ordinary-workload performance checks
 across the roster. Carry forward all earlier encounter-specific checks, including
-WLM visibility and M60-UCD1 masking continuity.
+WLM and Fornax 5 native visibility, and M60-UCD1 and M49 sprite masking continuity.
 
 | Encounter | Native review |
 | --- | --- |
@@ -114,4 +133,5 @@ WLM visibility and M60-UCD1 masking continuity.
 
 The 62 remaining recipes comprise V16 (6), V15 (4), V14 (17), V13 (8), V12 (6),
 Stage 1-3 (13) and V17 (8). Cloud-9 stays with timed-band cues. The six specialist
-V16 recipes remain pending. This stage stops at review.
+V16 recipes remain pending. Stage 04C-6 is technically accepted; the next bounded
+group is the two V14 camera-led survey encounters, Bootes Void and Sloan Great Wall.

@@ -1,0 +1,35 @@
+{
+  "checkedUtc": "2026-12-12T09:51:30+00:00",
+  "baseline": "artifacts\\v17-remediation04-stage04c-6\\protected-after-full.json",
+  "baselineFiles": 11986,
+  "currentFiles": 11989,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {
+    "production-profile-or-logs": 45
+  },
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": "2026-12-12T00:26:12+00:00",
+  "developmentMarkerHits": [],
+  "technicalAcceptance": "Aster: nine boards and representative frames from all three clips",
+  "historicalCheckpointInventories": {
+    "Universe": {
+      "commit": "bcfd8bf",
+      "exactFileCount": 5
+    },
+    "Screensaver": {
+      "commit": "ef379ee",
+      "exactFileCount": 26
+    }
+  },
+  "ownerProfileDrift": "45 production profile or log paths changed since prior stage; latest write predates this task; retained without modification",
+  "hudFinding": "closed as capture-harness issue; sampled review and reported 72-frame validation",
+  "roster": {
+    "implemented": 48,
+    "technicallyAccepted": 48,
+    "awaitingTechnicalReview": 0,
+    "remaining": 62
+  }
+}
