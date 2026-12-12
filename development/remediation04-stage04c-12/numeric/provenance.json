@@ -1,0 +1,46 @@
+{
+  "universeSource": {
+    "src/reach/ReachRecipeRevisions.ts": "dfc670d2dfc591c3414866c67730606bf7d2c64d3cddc94fe15aa16d0d001216",
+    "src/reach/recipes/V17SubjectMotion.ts": "5eef3a07080bf465d311cd64349674f29b55364ef28d97b6f8f0d30f487a0d70",
+    "src/reach/recipes/CameraObservation04C12.ts": "25fed7165779ebed5173cee146a020f941cea4cc870a6f5456ae4451dde4effc"
+  },
+  "hostTooling": {
+    "DeveloperTools/Launch-DestinationJump.ps1": "4305601a69a70a77e46bce51916ed1aba706f3afd874e352ee486a827c4a27c0",
+    "DeveloperTools/list-destination-jumps.mjs": "7eef11c4ccf1c58aecd8f5f1cd78abb3fee389f71efe347daa6e3826d9cc20dd",
+    "DeveloperTools/reach-timing-fixture.mjs": "6ff70216cb701a57fdc340d41bc1e79f008080e02391f166c945f8e6a57bd0e4",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "6cd5bbb3a216e7d974deaec94337c50027e48ff7417fe0b5ec7f006de7df6045",
+    "DeveloperTools/test-reach-recipes.mjs": "de62a0679104e3f6beb671c57a473b2ec4e5bb5c7fb9b4b57ba02867fb04c1cc",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "72e29e0e3a9ce471a9223c58030fcd5bd1a9183601dbe545a4531c11b0c971ee",
+    "DeveloperTools/remediation04-stage04c-12/capture.py": "4503274e7d5ab06947d58f38531c2eec4c46e5ecfe966463e57957cf62b4f679",
+    "DeveloperTools/remediation04-stage04c-12/package-review.py": "4b4653e4e1aa524c4eca573e719e41973e71a9c6d285eaf4f97c341ef289ab9b"
+  },
+  "reusedLandmarkProbeSha256": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "9f4ae790431a228e38c3e164dcd287db01249831f0a2f6ae6d3448c60cfdb0d9"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "1f12cebdeaba7de9b36e173a3b9b9682c4e1f5d907c073756c0a7a85d99e8093"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "8bba0e9f1ca6d2c0a02bf9a824fac3b347a44ed50f1d4fe18d8f277920673fb2"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "1f12cebdeaba7de9b36e173a3b9b9682c4e1f5d907c073756c0a7a85d99e8093"
+    }
+  },
+  "archiveSha256": "73732f2435e26e103848b38f5cf3f7817d9e38c0e5cc1f5b7dfa400343eea843",
+  "media": {
+    "3c273-board.jpg": "d83286fc26d7bc0751f5861fbb98cd26d85da18914cf1f1ae9b0551a4aa9d0bb",
+    "3c273-motion.webp": "b699bc64393fc271e459d9d65daa37b46a99fc9e2f4941b0843cef819b61e8c3",
+    "abell3376-board.jpg": "57d6e3af87fd2a578b5735c6f4a71244dd9a0bc1592496d7c16963f48844255d",
+    "abell3376-motion.webp": "d04c89ff8a046007a5ba2350d929dded1702bfa6e17dd59acb1af433ccfa8011",
+    "herculesa-board.jpg": "f58b9189ab0d02792af752576dba60944f0325e2fbb3bf23c1b32a976503918f",
+    "herculesa-motion.webp": "1100127b3fa84db6bbcbca6b78b8122bd1f3dfa71f0df7c2e8bca51a0c5ae0aa"
+  }
+}

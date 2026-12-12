@@ -161,7 +161,7 @@ try {
 function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budget) {
     $authored = @($itinerary.review | Where-Object id -CEQ $target.id)
     if ($authored.Count -ne 1 -or $revision -cnotin $authored[0].revisions.key -or
-        $direction -cnotin 'outbound','inbound' -or $budget -lt 1 -or $budget -gt $itinerary.maxObservation) {
+        $direction -cnotin 'outbound','inbound' -or !$authored[0].$direction -or $budget -lt 1 -or $budget -gt $itinerary.maxObservation) {
         throw 'Select an executable revision, approach direction and valid observation budget.'
     }
     $recipe = $authored[0].revisions | Where-Object key -CEQ $revision
@@ -210,6 +210,7 @@ if ($ReviewPlanSelfTest) {
         $key = $candidate.key
         $target = $itinerary.review | Where-Object { $key -cin $_.revisions.key }
         foreach ($direction in 'outbound','inbound') {
+            if (!$target.$direction) { continue }
             $plan = New-RecipeReviewPlan $target $key $direction $itinerary.maxObservation
             if ($plan.Start.Arguments -cne "--reach-dev-astronomy /w $($target.token) $direction" -or
                 $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] -cne $key -or
@@ -239,6 +240,13 @@ if ($ReviewPlanSelfTest) {
         $rejected = $false
         try { $null = New-RecipeReviewPlan $target $invalid[0] $invalid[1] $invalid[2] } catch { $rejected = $true }
         if (!$rejected) { throw 'Unexpectedly accepted an invalid recipe review plan.' }
+    }
+    $turn = $itinerary.review | Where-Object id -CEQ 'l-v14-herculesa'
+    if ($turn) {
+        if ($turn.outbound -cne 'l-hoag' -or $turn.inbound) { throw 'Invalid turnaround adjacency.' }
+        $rejected = $false
+        try { $null = New-RecipeReviewPlan $turn 'l-v14-herculesa@1' 'inbound' 360 } catch { $rejected = $true }
+        if (!$rejected) { throw 'Accepted an impossible inbound arrival at Hercules A.' }
     }
     Write-Output "PASS $($roots.Count) candidate review plans, accepted revision, isolation, and rejection paths"
     return
@@ -384,6 +392,7 @@ function Refresh-RecipeReview {
         [void]$recipeBox.Items.Add("$($recipe.key) - $($recipe.status) ($($recipe.channel))")
     }
     foreach ($direction in 'outbound','inbound') {
+        if (!$target.$direction) { continue }
         $source = $itinerary.stops | Where-Object id -CEQ $target.$direction
         [void]$approachBox.Items.Add("$($source.name) ($direction)")
     }

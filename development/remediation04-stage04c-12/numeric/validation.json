@@ -1,0 +1,783 @@
+{
+  "checkpoints": {
+    "Universe": "342910eb88f1ee6692a1419675437983745eb52d",
+    "Screensaver": "2dd572f30179c95f3d8d31c6abf2cd07a463602b"
+  },
+  "builds": {
+    "typeScript": "pass",
+    "offlinePackage": "pass",
+    "isolatedDH": "pass",
+    "advisory": "Vite external output and chunk size"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 236,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 director-golden-current.json",
+    "validApproachesMatched": 5,
+    "expectedRejectionMatched": "l-v14-herculesa|inbound",
+    "records": {
+      "l-v14-abell3376|outbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "9529aa3baf61025c5f86076ad07b0de0ae13dcec86819177ff3f40d4d5c38675",
+        "behaviourSha256": "0a1238597089a183536e788d48f3831af42546482952fe5383ab57bf8ac34dbb",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v14-abell3376|inbound": {
+        "samples": 27,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "9b93904c0c3ec6d9ebd8481c47738e07b576eb3b7c0dc7e9aa3eb98fcdd847ae",
+        "behaviourSha256": "51c0660a9ba5315c9c7725ec2c00d937593e0b84e7e1df8c5dde726c3ede3008",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-3c273|outbound": {
+        "samples": 29,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "b46c1932b63e9dbf2845550f557265434385e38cb5e192fbf237eec7cd7973a6",
+        "behaviourSha256": "15fadd5b987531d8281364e5e3fe77846bfdaeef8a3aad4bcb08ccfff3c02b3c",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-3c273|inbound": {
+        "samples": 29,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "66c34631f04a2daef8f527c577c623668cd72784809bb8290afb572914a6db36",
+        "behaviourSha256": "eb4ef4f620feaa1f419ca16203708c0232221c4652b36d1410ad0668b49ba98b",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-herculesa|outbound": {
+        "samples": 28,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "cf15f5956a8d927a5dd2d178a7e9e02e2ffd1d89e5aae7767ea8a9f5f4acc899",
+        "behaviourSha256": "333d50c1553777b3e78ebf9615d6d3c21a7aa1a73262cf68cc9db723d73d4caf",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-herculesa|inbound": {
+        "error": "Astronomical approach requires an unused development itinerary and an adjacent source"
+      }
+    }
+  },
+  "planner": {
+    "plansPassed": 193,
+    "unchangedStops": 250,
+    "targets": [
+      {
+        "index": 170,
+        "id": "l-v14-abell3376",
+        "token": "170",
+        "content": "V17 production",
+        "name": "Abell 3376",
+        "fromSupported": false,
+        "outbound": "l-v15-pictora",
+        "inbound": "galaxy:g55",
+        "revisions": [
+          {
+            "key": "l-v14-abell3376@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 43
+          },
+          {
+            "key": "l-v14-abell3376@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-12",
+            "demonstrationSeconds": 43
+          }
+        ]
+      },
+      {
+        "index": 177,
+        "id": "l-v14-3c273",
+        "token": "177",
+        "content": "V17 production",
+        "name": "3C 273",
+        "fromSupported": false,
+        "outbound": "l-v14-quipu",
+        "inbound": "l-v16-zigzag",
+        "revisions": [
+          {
+            "key": "l-v14-3c273@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 47
+          },
+          {
+            "key": "l-v14-3c273@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-12",
+            "demonstrationSeconds": 47
+          }
+        ]
+      },
+      {
+        "index": 176,
+        "id": "l-v14-herculesa",
+        "token": "176",
+        "content": "V17 production",
+        "name": "Hercules A",
+        "fromSupported": false,
+        "outbound": "l-hoag",
+        "inbound": null,
+        "revisions": [
+          {
+            "key": "l-v14-herculesa@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 45
+          },
+          {
+            "key": "l-v14-herculesa@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-12",
+            "demonstrationSeconds": 45
+          }
+        ]
+      }
+    ]
+  },
+  "visits": {
+    "l-v14-abell3376": [
+      {
+        "direction": "outbound",
+        "budget": 43,
+        "demo": 43,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 43,
+        "dwell": 17,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 0.0935,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 43,
+        "dwell": 317,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 43,
+        "dwell": 557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 43,
+        "dwell": 1757,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 43,
+        "dwell": 3557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 43,
+        "demo": 43,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 43,
+        "dwell": 17,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 0.0935,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 43,
+        "dwell": 317,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 43,
+        "dwell": 557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 43,
+        "dwell": 1757,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 43,
+        "dwell": 3557,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:abell3376-relics",
+        "observationArcDegrees": 1.5,
+        "terminalCard": [
+          "View",
+          "Illustrative radio relics"
+        ]
+      }
+    ],
+    "l-v14-herculesa": [
+      {
+        "direction": "outbound",
+        "budget": 45,
+        "demo": 45,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:hercules-rings",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "False-color radio lobes"
+        ],
+        "turnaround": {
+          "approach": "outbound",
+          "atDemonstration": "inbound",
+          "departure": {
+            "destinationId": "l-v14-herculesa",
+            "routeIndex": 249,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "departure",
+            "source": "l-v14-herculesa",
+            "next": "l-hoag"
+          },
+          "reverse": {
+            "destinationId": "l-hoag",
+            "routeIndex": 248,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "cruise"
+          },
+          "sourceRevision": 2,
+          "restoredCruiseSeconds": 1
+        }
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 45,
+        "dwell": 15,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:hercules-rings",
+        "observationArcDegrees": 0.06749999999999999,
+        "terminalCard": [
+          "View",
+          "False-color radio lobes"
+        ],
+        "turnaround": {
+          "approach": "outbound",
+          "atDemonstration": "inbound",
+          "departure": {
+            "destinationId": "l-v14-herculesa",
+            "routeIndex": 249,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "departure",
+            "source": "l-v14-herculesa",
+            "next": "l-hoag"
+          },
+          "reverse": {
+            "destinationId": "l-hoag",
+            "routeIndex": 248,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "cruise"
+          },
+          "sourceRevision": 2,
+          "restoredCruiseSeconds": 1
+        }
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 45,
+        "dwell": 315,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:hercules-rings",
+        "observationArcDegrees": 1.15,
+        "terminalCard": [
+          "View",
+          "False-color radio lobes"
+        ],
+        "turnaround": {
+          "approach": "outbound",
+          "atDemonstration": "inbound",
+          "departure": {
+            "destinationId": "l-v14-herculesa",
+            "routeIndex": 249,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "departure",
+            "source": "l-v14-herculesa",
+            "next": "l-hoag"
+          },
+          "reverse": {
+            "destinationId": "l-hoag",
+            "routeIndex": 248,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "cruise"
+          },
+          "sourceRevision": 2,
+          "restoredCruiseSeconds": 1
+        }
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 45,
+        "dwell": 555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:hercules-rings",
+        "observationArcDegrees": 1.15,
+        "terminalCard": [
+          "View",
+          "False-color radio lobes"
+        ],
+        "turnaround": {
+          "approach": "outbound",
+          "atDemonstration": "inbound",
+          "departure": {
+            "destinationId": "l-v14-herculesa",
+            "routeIndex": 249,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "departure",
+            "source": "l-v14-herculesa",
+            "next": "l-hoag"
+          },
+          "reverse": {
+            "destinationId": "l-hoag",
+            "routeIndex": 248,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "cruise"
+          },
+          "sourceRevision": 2,
+          "restoredCruiseSeconds": 1
+        }
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 45,
+        "dwell": 1755,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:hercules-rings",
+        "observationArcDegrees": 1.15,
+        "terminalCard": [
+          "View",
+          "False-color radio lobes"
+        ],
+        "turnaround": {
+          "approach": "outbound",
+          "atDemonstration": "inbound",
+          "departure": {
+            "destinationId": "l-v14-herculesa",
+            "routeIndex": 249,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "departure",
+            "source": "l-v14-herculesa",
+            "next": "l-hoag"
+          },
+          "reverse": {
+            "destinationId": "l-hoag",
+            "routeIndex": 248,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "cruise"
+          },
+          "sourceRevision": 2,
+          "restoredCruiseSeconds": 1
+        }
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 45,
+        "dwell": 3555,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:hercules-rings",
+        "observationArcDegrees": 1.15,
+        "terminalCard": [
+          "View",
+          "False-color radio lobes"
+        ],
+        "turnaround": {
+          "approach": "outbound",
+          "atDemonstration": "inbound",
+          "departure": {
+            "destinationId": "l-v14-herculesa",
+            "routeIndex": 249,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "departure",
+            "source": "l-v14-herculesa",
+            "next": "l-hoag"
+          },
+          "reverse": {
+            "destinationId": "l-hoag",
+            "routeIndex": 248,
+            "direction": "inbound",
+            "recipe": {
+              "recipeId": "l-hoag",
+              "revision": 1
+            },
+            "kind": "cruise"
+          },
+          "sourceRevision": 2,
+          "restoredCruiseSeconds": 1
+        }
+      }
+    ],
+    "l-v14-3c273": [
+      {
+        "direction": "outbound",
+        "budget": 47,
+        "demo": 47,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 47,
+        "dwell": 13,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.039,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 47,
+        "dwell": 313,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 47,
+        "dwell": 553,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 47,
+        "dwell": 1753,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 47,
+        "dwell": 3553,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 47,
+        "demo": 47,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 47,
+        "dwell": 13,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.039,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 47,
+        "dwell": 313,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 47,
+        "dwell": 553,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 47,
+        "dwell": 1753,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 47,
+        "dwell": 3553,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c12:quasar-273",
+        "observationArcDegrees": 0.8,
+        "terminalCard": [
+          "View",
+          "Optical jet, simulated mask"
+        ]
+      }
+    ]
+  },
+  "panorama": {
+    "followerFramesMatched": 5,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "l-v14-abell3376": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.011,
+      "rampSeconds": 18,
+      "maxDegrees": 1.5
+    },
+    "l-v14-herculesa": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.009,
+      "rampSeconds": 18,
+      "maxDegrees": 1.15
+    },
+    "l-v14-3c273": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.006,
+      "rampSeconds": 18,
+      "maxDegrees": 0.8
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "Universe": {
+    "baseCommit": "342910eb88f1ee6692a1419675437983745eb52d",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C12.ts"
+    ],
+    "changedFileCount": 3
+  },
+  "Screensaver": {
+    "baseCommit": "2dd572f30179c95f3d8d31c6abf2cd07a463602b",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/Launch-DestinationJump.ps1",
+      "DeveloperTools/list-destination-jumps.mjs",
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-12/capture.py",
+      "DeveloperTools/remediation04-stage04c-12/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-12.md",
+      "development/remediation04-stage04c-12/README.md",
+      "development/remediation04-stage04c-12/numeric/browser-review.json",
+      "development/remediation04-stage04c-12/numeric/inventory.json",
+      "development/remediation04-stage04c-12/numeric/protected-state.json",
+      "development/remediation04-stage04c-12/numeric/provenance.json",
+      "development/remediation04-stage04c-12/numeric/roster.json",
+      "development/remediation04-stage04c-12/numeric/validation.json",
+      "development/remediation04-stage04c-12/visual-review/3c273-board.jpg",
+      "development/remediation04-stage04c-12/visual-review/3c273-motion.webp",
+      "development/remediation04-stage04c-12/visual-review/abell3376-board.jpg",
+      "development/remediation04-stage04c-12/visual-review/abell3376-motion.webp",
+      "development/remediation04-stage04c-12/visual-review/herculesa-board.jpg",
+      "development/remediation04-stage04c-12/visual-review/herculesa-motion.webp"
+    ],
+    "changedFileCount": 23
+  }
+}

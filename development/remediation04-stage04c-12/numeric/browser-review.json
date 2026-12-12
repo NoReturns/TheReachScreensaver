@@ -1,0 +1,1069 @@
+{
+  "abell3376": {
+    "historical": "baseline-abell3376-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-abell3376-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 4.8888331727448335,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 SEQUENCE ENDS IN 00:40",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 4.21250045842725,
+            "progress": 0.4000000059604645,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 SEQUENCE ENDS IN 00:26",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 4.129850995805109,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.378897190271654,
+            "progress": 0.9976744055747986,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.3792564858375025,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 DEPARTS IN 05:17",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "separationPx": 398.0902327568879,
+              "leftBowPx": 118.6489364372955,
+              "rightBowPx": 131.38262136720763,
+              "nearestCrestToHostPx": 182.95389539605804
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.379256634617981,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 DEPARTS IN 02:39",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "separationPx": 397.4216946762051,
+              "leftBowPx": 117.88316757101447,
+              "rightBowPx": 131.87249179822243,
+              "nearestCrestToHostPx": 183.07486729100663
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.379256661834917,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "separationPx": 396.6942001771375,
+              "leftBowPx": 117.10417056827065,
+              "rightBowPx": 132.340809048674,
+              "nearestCrestToHostPx": 183.16514872885878
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.387271355378601,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: CARTWHEEL GALAXY 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-abell3376-inbound-r2-b3600-tag-cards",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.37925638496046,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "separationPx": 399.82906326388184,
+              "leftBowPx": 130.0374817087589,
+              "rightBowPx": 118.93343677277757,
+              "nearestCrestToHostPx": 175.61530369615878
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.3792564077825995,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "separationPx": 399.8295163608045,
+              "leftBowPx": 130.03703132561228,
+              "rightBowPx": 118.93425787364882,
+              "nearestCrestToHostPx": 175.61594033103194
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.3872716924496,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: PICTOR A 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-abell3376-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.379256397016777,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "separationPx": 396.695008684405,
+              "leftBowPx": 117.10497277700117,
+              "rightBowPx": 132.3403671018981,
+              "nearestCrestToHostPx": 183.16509662650665
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.37925659016627,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: ABELL 3376 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "separationPx": 396.69421463814285,
+              "leftBowPx": 117.10417415090446,
+              "rightBowPx": 132.34081500276125,
+              "nearestCrestToHostPx": 183.16515590891882
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 13133,
+            "opacity": 1,
+            "effect": 37,
+            "centerDistance": 5.387271355378601,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: CARTWHEEL GALAXY 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-abell3376-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 43.1,
+          "hud": "05:17"
+        },
+        {
+          "visit": 53.1,
+          "hud": "05:07"
+        },
+        {
+          "visit": 63.1,
+          "hud": "04:57"
+        },
+        {
+          "visit": 73.1,
+          "hud": "04:47"
+        },
+        {
+          "visit": 83.1,
+          "hud": "04:37"
+        },
+        {
+          "visit": 93.1,
+          "hud": "04:27"
+        },
+        {
+          "visit": 103.1,
+          "hud": "04:17"
+        },
+        {
+          "visit": 113.1,
+          "hud": "04:07"
+        },
+        {
+          "visit": 123.1,
+          "hud": "03:57"
+        },
+        {
+          "visit": 133.1,
+          "hud": "03:47"
+        },
+        {
+          "visit": 143.1,
+          "hud": "03:37"
+        },
+        {
+          "visit": 153.1,
+          "hud": "03:27"
+        },
+        {
+          "visit": 163.1,
+          "hud": "03:17"
+        },
+        {
+          "visit": 173.1,
+          "hud": "03:07"
+        },
+        {
+          "visit": 183.1,
+          "hud": "02:57"
+        },
+        {
+          "visit": 193.1,
+          "hud": "02:47"
+        },
+        {
+          "visit": 203.1,
+          "hud": "02:37"
+        },
+        {
+          "visit": 213.1,
+          "hud": "02:27"
+        },
+        {
+          "visit": 223.1,
+          "hud": "02:17"
+        },
+        {
+          "visit": 233.1,
+          "hud": "02:07"
+        },
+        {
+          "visit": 243.1,
+          "hud": "01:57"
+        },
+        {
+          "visit": 253.1,
+          "hud": "01:47"
+        },
+        {
+          "visit": 263.1,
+          "hud": "01:37"
+        },
+        {
+          "visit": 273.1,
+          "hud": "01:27"
+        }
+      ]
+    }
+  },
+  "herculesa": {
+    "historical": "baseline-herculesa-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-herculesa-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 5.476583302152521,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 SEQUENCE ENDS IN 00:42",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 4.800553564639575,
+            "progress": 0.4300000071525574,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 SEQUENCE ENDS IN 00:26",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 5.231099755037044,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 SEQUENCE ENDS IN 00:17",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.355469173395455,
+            "progress": 0.9977777600288391,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.355658995081245,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 DEPARTS IN 05:15",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "lobeSpanPx": 463.29181303856245,
+              "smallestRingPx": 62.28000466737089,
+              "nearestRingToHostPx": 101.63976175706989,
+              "minimumPitchPx": 20.365502906590095
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.355658746674858,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 DEPARTS IN 02:38",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "lobeSpanPx": 462.88228110425587,
+              "smallestRingPx": 62.19838446812798,
+              "nearestRingToHostPx": 101.40305958449798,
+              "minimumPitchPx": 20.26544141458186
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.355658881282722,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "lobeSpanPx": 462.4359239633208,
+              "smallestRingPx": 62.116307752665115,
+              "nearestRingToHostPx": 101.1573269737434,
+              "minimumPitchPx": 20.164131455174346
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.365128959186839,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: HOAG'S OBJECT 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "turn": {
+        "label": "endpoint-herculesa-outbound-r2-b3600-tag-turn",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.3556586925683325,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "lobeSpanPx": 462.436398168341,
+              "smallestRingPx": 62.11639294150117,
+              "nearestRingToHostPx": 101.15757984858716,
+              "minimumPitchPx": 20.164234113263213
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.355658858899544,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "lobeSpanPx": 462.4359245873911,
+              "smallestRingPx": 62.116308012848855,
+              "nearestRingToHostPx": 101.15732688965693,
+              "minimumPitchPx": 20.164131361127236
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.365128959186839,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: HOAG'S OBJECT 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-herculesa-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.3556586925683325,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "lobeSpanPx": 462.43640912928754,
+              "smallestRingPx": 62.11639313443026,
+              "nearestRingToHostPx": 101.15758224628487,
+              "minimumPitchPx": 20.164234591208157
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.355658858899544,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: HERCULES A \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "lobeSpanPx": 462.4359355483274,
+              "smallestRingPx": 62.116308205776974,
+              "nearestRingToHostPx": 101.157329287349,
+              "minimumPitchPx": 20.164131839069537
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 12525,
+            "opacity": 1,
+            "effect": 39,
+            "centerDistance": 6.365128959186839,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: HOAG'S OBJECT 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-herculesa-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 45.1,
+          "hud": "05:15"
+        },
+        {
+          "visit": 55.1,
+          "hud": "05:05"
+        },
+        {
+          "visit": 65.1,
+          "hud": "04:55"
+        },
+        {
+          "visit": 75.1,
+          "hud": "04:45"
+        },
+        {
+          "visit": 85.1,
+          "hud": "04:35"
+        },
+        {
+          "visit": 95.1,
+          "hud": "04:25"
+        },
+        {
+          "visit": 105.1,
+          "hud": "04:15"
+        },
+        {
+          "visit": 115.1,
+          "hud": "04:05"
+        },
+        {
+          "visit": 125.1,
+          "hud": "03:55"
+        },
+        {
+          "visit": 135.1,
+          "hud": "03:45"
+        },
+        {
+          "visit": 145.1,
+          "hud": "03:35"
+        },
+        {
+          "visit": 155.1,
+          "hud": "03:25"
+        },
+        {
+          "visit": 165.1,
+          "hud": "03:15"
+        },
+        {
+          "visit": 175.1,
+          "hud": "03:05"
+        },
+        {
+          "visit": 185.1,
+          "hud": "02:55"
+        },
+        {
+          "visit": 195.1,
+          "hud": "02:45"
+        },
+        {
+          "visit": 205.1,
+          "hud": "02:35"
+        },
+        {
+          "visit": 215.1,
+          "hud": "02:25"
+        },
+        {
+          "visit": 225.1,
+          "hud": "02:15"
+        },
+        {
+          "visit": 235.1,
+          "hud": "02:05"
+        },
+        {
+          "visit": 245.1,
+          "hud": "01:55"
+        },
+        {
+          "visit": 255.1,
+          "hud": "01:45"
+        },
+        {
+          "visit": 265.1,
+          "hud": "01:35"
+        },
+        {
+          "visit": 275.1,
+          "hud": "01:25"
+        }
+      ]
+    }
+  },
+  "3c273": {
+    "historical": "baseline-3c273-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-3c273-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 4.807034127815687,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 SEQUENCE ENDS IN 00:44",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 3.864436797497439,
+            "progress": 0.41999998688697815,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 SEQUENCE ENDS IN 00:28",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 3.836500362903934,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 SEQUENCE ENDS IN 00:17",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120465147721512,
+            "progress": 0.9978723526000977,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120781262562286,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 DEPARTS IN 05:13",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "coreToFirstPx": 190.9944091216419,
+              "knotSpanPx": 153.3948568120835,
+              "minimumPitchPx": 18.725504814339367
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120781372907414,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 DEPARTS IN 02:37",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "coreToFirstPx": 190.91728078966227,
+              "knotSpanPx": 153.77301611880165,
+              "minimumPitchPx": 18.753975944238267
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120781273650344,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "coreToFirstPx": 190.83197077229468,
+              "knotSpanPx": 154.145753301147,
+              "minimumPitchPx": 18.78158930569977
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.1284113554265485,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: EINSTEIN ZIGZAG 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-3c273-inbound-r2-b3600-tag-cards",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120781417241481,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "coreToFirstPx": 189.58592475148703,
+              "knotSpanPx": 140.1460542580384,
+              "minimumPitchPx": 17.536500073494384
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120781108159105,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "coreToFirstPx": 189.58610016197338,
+              "knotSpanPx": 140.14657102064936,
+              "minimumPitchPx": 17.536551636666196
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.128411282249324,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: QUIPU 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-3c273-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120780997627839,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "coreToFirstPx": 190.83207399369837,
+              "knotSpanPx": 154.14539280029317,
+              "minimumPitchPx": 18.781563337466075
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.120781304241288,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: 3C 273 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "coreToFirstPx": 190.83197348351828,
+              "knotSpanPx": 154.1457565355434,
+              "minimumPitchPx": 18.781589699816102
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 10796,
+            "opacity": 1,
+            "effect": 40,
+            "centerDistance": 5.1284113554265485,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: EINSTEIN ZIGZAG 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-3c273-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 47.1,
+          "hud": "05:13"
+        },
+        {
+          "visit": 57.1,
+          "hud": "05:03"
+        },
+        {
+          "visit": 67.1,
+          "hud": "04:53"
+        },
+        {
+          "visit": 77.1,
+          "hud": "04:43"
+        },
+        {
+          "visit": 87.1,
+          "hud": "04:33"
+        },
+        {
+          "visit": 97.1,
+          "hud": "04:23"
+        },
+        {
+          "visit": 107.1,
+          "hud": "04:13"
+        },
+        {
+          "visit": 117.1,
+          "hud": "04:03"
+        },
+        {
+          "visit": 127.1,
+          "hud": "03:53"
+        },
+        {
+          "visit": 137.1,
+          "hud": "03:43"
+        },
+        {
+          "visit": 147.1,
+          "hud": "03:33"
+        },
+        {
+          "visit": 157.1,
+          "hud": "03:23"
+        },
+        {
+          "visit": 167.1,
+          "hud": "03:13"
+        },
+        {
+          "visit": 177.1,
+          "hud": "03:03"
+        },
+        {
+          "visit": 187.1,
+          "hud": "02:53"
+        },
+        {
+          "visit": 197.1,
+          "hud": "02:43"
+        },
+        {
+          "visit": 207.1,
+          "hud": "02:33"
+        },
+        {
+          "visit": 217.1,
+          "hud": "02:23"
+        },
+        {
+          "visit": 227.1,
+          "hud": "02:13"
+        },
+        {
+          "visit": 237.1,
+          "hud": "02:03"
+        },
+        {
+          "visit": 247.1,
+          "hud": "01:53"
+        },
+        {
+          "visit": 257.1,
+          "hud": "01:43"
+        },
+        {
+          "visit": 267.1,
+          "hud": "01:33"
+        },
+        {
+          "visit": 277.1,
+          "hud": "01:23"
+        }
+      ]
+    }
+  }
+}

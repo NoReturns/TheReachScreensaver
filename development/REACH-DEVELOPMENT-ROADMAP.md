@@ -775,6 +775,22 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-11 report](REACH-V17-REMEDIATION-04-STAGE-04C-11.md) /
        [roster](remediation04-stage04c-11/numeric/roster.json) /
        [review package](remediation04-stage04c-11/README.md).
+     - **Stage 04C-12 - extended radio relics and jets** (Aster technically accepted intact).
+       Isolated candidate-04c-12 adds Abell 3376, Hercules A and 3C 273.
+       Of 110 recipes, 66 implemented, 66 technically accepted, zero
+       awaiting technical review and 44 remaining. Zero production approvals.
+       Retain all Stage 06 obligations, including priority Fermi contrast,
+       Perseus threads, Voorwerp clearance and Abell 1367 gas and cluster.
+       Retain cards, turnaround checks and Planner correction. Five valid
+       approaches plus one expected inbound rejection. Prioritize native
+       Hercules A contrast and ring definition in ordinary lighting alongside
+       Fermi. Check turnaround and departure, relic curvature, separation and
+       cluster context, sustained masking, jet and knots. During 04D produce
+       one deduplicated Stage 06 acceptance checklist covering all inherited
+       encounter-specific obligations. Owner-native artistic acceptance remains pending.
+       [Stage 04C-12 report](REACH-V17-REMEDIATION-04-STAGE-04C-12.md) /
+       [roster](remediation04-stage04c-12/numeric/roster.json) /
+       [review package](remediation04-stage04c-12/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

@@ -73,7 +73,7 @@ const { recipes, reviewOrder, REACH_TIMING_LIMITS } = module.exports;
 const review = stops.flatMap(stop => {
   if (!recipes || !reviewOrder || !REACH_TIMING_LIMITS) return [];
   const index = reviewOrder.indexOf(stop.id);
-  if (index < 1 || index >= reviewOrder.length - 1) return [];
+  if (index < 1) return [];
   const revisions = new Map();
   for (const channel of recipes.RECIPE_CHANNELS) {
     const recipe = recipes.selectRecipe(stop.id, channel);
@@ -84,7 +84,7 @@ const review = stops.flatMap(stop => {
       });
     }
   }
-  return revisions.size ? [{ ...stop, outbound: reviewOrder[index - 1], inbound: reviewOrder[index + 1],
+  return revisions.size ? [{ ...stop, outbound: reviewOrder[index - 1], inbound: reviewOrder[index + 1] ?? null,
     revisions: [...revisions.values()] }] : [];
 });
 process.stdout.write(JSON.stringify({ version: REACH_PRODUCTION_ROUTE.version, stops, development,
