@@ -1,0 +1,47 @@
+{
+  "Universe": {
+    "baseCommit": "e4062c4460a24abcc2c420afa85114fe05e07d0c",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C22.ts"
+    ],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "db9dc2990b87b1955cccab78430c7849b1f0a142",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-22/capture.py",
+      "DeveloperTools/remediation04-stage04c-22/package-review.py",
+      "DeveloperTools/remediation04-stage04c-22/trace.js",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-22.md",
+      "development/remediation04-stage04c-22/README.md",
+      "development/remediation04-stage04c-22/numeric/browser-review.json",
+      "development/remediation04-stage04c-22/numeric/card-comparison.json",
+      "development/remediation04-stage04c-22/numeric/inventory.json",
+      "development/remediation04-stage04c-22/numeric/protected-state.json",
+      "development/remediation04-stage04c-22/numeric/provenance.json",
+      "development/remediation04-stage04c-22/numeric/roster.json",
+      "development/remediation04-stage04c-22/numeric/validation.json",
+      "development/remediation04-stage04c-22/visual-review/j1531-board.jpg",
+      "development/remediation04-stage04c-22/visual-review/j1531-motion.webp",
+      "development/remediation04-stage04c-22/visual-review/pds70-board.jpg",
+      "development/remediation04-stage04c-22/visual-review/pds70-motion.webp",
+      "development/remediation04-stage04c-22/visual-review/slug-board.jpg",
+      "development/remediation04-stage04c-22/visual-review/slug-motion.webp"
+    ],
+    "changedFileCount": 23
+  }
+}

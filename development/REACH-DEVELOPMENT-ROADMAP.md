@@ -925,6 +925,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-21 report](REACH-V17-REMEDIATION-04-STAGE-04C-21.md) /
        [roster](remediation04-stage04c-21/numeric/roster.json) /
        [review package](remediation04-stage04c-21/README.md).
+     - **Stage 04C-22 - one-sided V17 shots** (Aster accepted intact).
+       Cumulative candidate-04c-22 adds PDS 70, Slug Nebula and SDSS J1531+3414.
+       99 implemented, 99 technically accepted, 0 awaiting review, 11 remaining.
+       Aster endorsed four-four-three batching. Retain the 04C-22 visibility,
+       narrowed card and roster-wide five-to-ten-minute quiet hold checks.
+       Owner-native artistic acceptance pending. Zero production approvals.
+       Retain all inherited 04D, 05 and 06 obligations, including priority
+       Cloud-9 contrast and radio readability. At 04D distinguish measured
+       masking from source inference and unverified behavior. J0313 local
+       background treatment remains an assessment reference only.
+       [Stage 04C-22 report](REACH-V17-REMEDIATION-04-STAGE-04C-22.md) /
+       [roster](remediation04-stage04c-22/numeric/roster.json) /
+       [review package](remediation04-stage04c-22/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

@@ -1,0 +1,28 @@
+{
+  "checkedUtc": "2026-12-12T19:34:35+00:00",
+  "baseline": "artifacts\\v17-remediation04-stage04c-21\\final-full.json",
+  "baselineFiles": 11988,
+  "currentFiles": 11990,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {
+    "production-profile-or-logs": 44
+  },
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": "2026-12-12T19:29:21+00:00",
+  "developmentMarkerHits": [],
+  "delta": {
+    "changed": 38,
+    "removed": 2,
+    "added": 4
+  },
+  "matchingHashes": 11948,
+  "ownerSettingsMatch": true,
+  "headlessStageProfiles": [
+    21440,
+    12756
+  ],
+  "continuity": "Production log records panorama at 13:38, mouse exit and pagehide checkpoint event at 14:29 local. Profile and log changes consistent with playback. Semantic journey continuity remains unverified."
+}

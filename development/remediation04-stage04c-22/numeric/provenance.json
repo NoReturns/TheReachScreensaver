@@ -1,0 +1,48 @@
+{
+  "universeSource": {
+    "src/main.ts": "dfe6917d2227528a55cb3797e1211bcf6e5be21f9aa2eb3aa83ab2ef21beb284",
+    "src/reach/ReachRecipeRevisions.ts": "1157cbfc84e92aa77ca2b42a6b0f431782696a5cf75b39c18efe17de0b0f4bff",
+    "src/reach/recipes/V17SubjectMotion.ts": "4ca6574acd36a5e463267b07018d3bc9765685101b4711f6392d50e4c24b427c",
+    "src/reach/recipes/CameraObservation04C22.ts": "9a9c1e6b430166050f04b3de973f36e901fb0c6c93ccc2c76bf402014cc86529"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "332fdb86ab04ac2203c4ad51fc1aaa789541dacd049c0a4acb100313a529a4f9",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "17ef4632bdefec29a8c36f13183aea0a1940cb82d74c3d4db731721cc4e39e6a",
+    "DeveloperTools/test-reach-recipes.mjs": "3664e09d69c4c1ef0c208ef31cc67276f154823cf6d76f6b17464f280afc0b8a",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "4604b54d5cf4b274b3d4d2b0d825274cb331da12c95c0ef74e2ae4f60a200922",
+    "DeveloperTools/remediation04-stage04c-22/capture.py": "b200b37758afd4d77ecf5d674af9b48b3b734db8c23320f9bcb21ffededcbb49",
+    "DeveloperTools/remediation04-stage04c-22/package-review.py": "c8e4b7db2f22c90eacab90a74d88b7d9ed7ae6f863f68da35e54c6505c330fc8",
+    "DeveloperTools/remediation04-stage04c-22/trace.js": "2d7366fdce184e456cba440b71827f6fc183081411eb9e2eab2a46664d9a25a8"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "reusedIdentitySha256": "56d0c2d29ede5d8212353b808c2846e015c556797f204714d3453c865e4be11b",
+  "reusedMasksSha256": "6a1e9116257969d8b87ffd7cf3abc5ff9cd59a1df8c01791d7e959cd4038fb1f",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "4746d00218c2e60f0c4df738a2a2932c950930e52fbf928f9e1711340348bdc1"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "32877a46e4b2293dc83aadf076c48ed6d892b3890ece47938c948e47041d937e"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "4f41c04d9ff2a20f0e0bb0c737ea6d10d4a9d891a9989a7fbcc3b80d66784e88"
+    }
+  },
+  "captureBuilds": {
+    "allCandidates": "candidateReview",
+    "baseline": "checkpointReview"
+  },
+  "archiveSha256": "b1dbce32d8ca93e36e37802fc9dbb437d9b084d8a3168c056029cbeaa411fb24",
+  "media": {
+    "j1531-board.jpg": "a77276d3473bbc29e659e4fbf8d3e8361515534de996adc99a03a03c09e3e806",
+    "j1531-motion.webp": "82d27993cff32732789f6078201b23cc50c4afb454dd7a3eeb7d6af2299f00ef",
+    "pds70-board.jpg": "8271617037a31cebadf267e36e11120b49a7a05d050a12d30d7241dd22445c60",
+    "pds70-motion.webp": "fa588b7636ff899cf3ad0316ad00626a6ef13dc40c5d62b6cd3a936a0b9a5215",
+    "slug-board.jpg": "d832fcbcf40da2eaf51edc541e9d412d08e991293ef904de8d28208e0284125e",
+    "slug-motion.webp": "d397dbeb5e0378ae014366e7280cb32bb1f4cb1bb961f2fc2f94473b9703b234"
+  }
+}
