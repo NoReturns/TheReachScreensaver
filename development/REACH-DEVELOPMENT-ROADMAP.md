@@ -938,6 +938,20 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-22 report](REACH-V17-REMEDIATION-04-STAGE-04C-22.md) /
        [roster](remediation04-stage04c-22/numeric/roster.json) /
        [review package](remediation04-stage04c-22/README.md).
+     - **Stage 04C-23 - field transitions and host identity** (Aster accepted intact).
+       Candidate-04c-23 adds M31N 2008-12a, SN 1885A, NGC 404 and Milky Way.
+       103 implemented, 103 technically accepted, 0 awaiting review, 7 remaining.
+       Retain all 04C-22 and inherited obligations. Check late flash and
+       absorption comprehension, foreground separation, exterior fade, Earth
+       and catalogue readability, short settling and long quiet holds.
+       Semantic journey verification open. Native acceptance pending.
+       Zero production approvals. Include both Milky Way exceptions in
+       the mandatory 04D camera-bound audit. Verify short settle natively.
+       Stage 06 priorities include sustained absorption and field confusion
+       for SN 1885A and sustained Milky Way size and exterior composition.
+       [Stage 04C-23 report](REACH-V17-REMEDIATION-04-STAGE-04C-23.md) /
+       [roster](remediation04-stage04c-23/numeric/roster.json) /
+       [review package](remediation04-stage04c-23/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

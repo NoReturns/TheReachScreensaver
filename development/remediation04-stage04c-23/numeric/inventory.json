@@ -1,0 +1,49 @@
+{
+  "Universe": {
+    "baseCommit": "31d4005c9554d1e31f7a831395efb115eaf6e223",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C23.ts"
+    ],
+    "changedFileCount": 3
+  },
+  "Screensaver": {
+    "baseCommit": "8725d7ea2b04416fcbed72a8634df236fd1fa3d3",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-23/capture.py",
+      "DeveloperTools/remediation04-stage04c-23/field.js",
+      "DeveloperTools/remediation04-stage04c-23/package-review.py",
+      "DeveloperTools/remediation04-stage04c-23/regions.mjs",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-23.md",
+      "development/remediation04-stage04c-23/README.md",
+      "development/remediation04-stage04c-23/numeric/browser-review.json",
+      "development/remediation04-stage04c-23/numeric/inventory.json",
+      "development/remediation04-stage04c-23/numeric/protected-state.json",
+      "development/remediation04-stage04c-23/numeric/provenance.json",
+      "development/remediation04-stage04c-23/numeric/regions.json",
+      "development/remediation04-stage04c-23/numeric/roster.json",
+      "development/remediation04-stage04c-23/numeric/validation.json",
+      "development/remediation04-stage04c-23/visual-review/milkyway-board.jpg",
+      "development/remediation04-stage04c-23/visual-review/milkyway-motion.webp",
+      "development/remediation04-stage04c-23/visual-review/ngc404-board.jpg",
+      "development/remediation04-stage04c-23/visual-review/ngc404-motion.webp",
+      "development/remediation04-stage04c-23/visual-review/nova-board.jpg",
+      "development/remediation04-stage04c-23/visual-review/nova-motion.webp",
+      "development/remediation04-stage04c-23/visual-review/sn1885a-board.jpg",
+      "development/remediation04-stage04c-23/visual-review/sn1885a-motion.webp"
+    ],
+    "changedFileCount": 26
+  }
+}
