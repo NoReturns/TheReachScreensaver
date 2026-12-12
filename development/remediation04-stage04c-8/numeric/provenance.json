@@ -1,0 +1,46 @@
+{
+  "universeSource": {
+    "src/main.ts": "56d635963fe76814f94563dade1af1155b0cc5a5f70cfa186c49090bf6d0ab4e",
+    "src/reach/ReachRecipeRevisions.ts": "c3ec7c88f2545a3387248ee3a84e8973ccad074966657a7105dacbad1d32fe8e",
+    "src/reach/recipes/V17SubjectMotion.ts": "85975f94ba96c04684e9300c9509b4f3decbd6028eff9c14b65e8f73d2f091e3",
+    "src/reach/recipes/CameraObservation04C8.ts": "d39a6a7d1374f4e54c49f80f3b1e1e6eda900e2af22e0dfbcaa570d335212878"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "359b62190975e337bb753bdaeefe1203c99ac7a5c16aa7686eb4736f35416089",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "5b175bd4070d64c82940897f144406ef957e6a1545ff3d87bc09ab6696df000a",
+    "DeveloperTools/test-reach-recipes.mjs": "6dd3eb693819c914ee36ca9c0dbbabe66365866b8c066311468ecbb0baf351fe",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "36c3a2ca4cb827a67daa7bb4b9d75aec856eba325f811b3693ce31936c970565",
+    "DeveloperTools/remediation04-stage04c-8/capture.py": "b38204c6470977a0044fb3ba8bea59f2601490130ab4afecdb606cac0c9ffefc",
+    "DeveloperTools/remediation04-stage04c-8/package-review.py": "ca831f8fcedaf12de959ec57fedd5373711aa92563f2f4dabcb2ae788ba2502e"
+  },
+  "reusedLandmarkProbeSha256": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "15987f85417801c0150f08462636be7f08b9a84a99d6858324dc9e5d46b6f13c"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "658f7ba553a5f9d7bea91aabc3308c2e6987a26c04f39fe95beacc3619130e1d"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "343112d6c00a8e3f87775a65df6404240644035a6a52357b129cac1627115ee9"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "658f7ba553a5f9d7bea91aabc3308c2e6987a26c04f39fe95beacc3619130e1d"
+    }
+  },
+  "media": {
+    "ic342-board.jpg": "cfc867bbf3fc3cbd2fbb210fb5e52c2049257dcc3904a2c29e6dcba40af6c3b7",
+    "ic342-motion.webp": "b99f808bc95aa576ac8b51491a3beaa58f90a12af37caf19263c4027e3928744",
+    "ngc4532-board.jpg": "dd278d561e26cfa5516d0faccb88b5c9d09b32bac215da55af822a693180d715",
+    "ngc4532-motion.webp": "9047e64a62cc5f5f09b713e2611e558b0d3fe3ea77604b64e88ad3f7ad55cb39",
+    "ngc4625-board.jpg": "2160761a67da9e68a3a811264d8717a52c7fb5b14a94a0b6c07d07ae76c4c46d",
+    "ngc4625-motion.webp": "322a707ddc69081b78c0b9a56a7262ed6105a735d81a79361c9129a34e699976",
+    "ngc5253-board.jpg": "f33d5001a3ab532ad5144b120cf8e65b2a14671a3e966bb00d71a8716dcfd235",
+    "ngc5253-motion.webp": "6aafbf62606acc9d66aab2e2adf2ae925a675ca91b3353c230e699fde2cd4b6f"
+  }
+}

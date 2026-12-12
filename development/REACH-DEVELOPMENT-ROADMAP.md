@@ -725,6 +725,18 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        Mirach/NGC 404 and the recurrent nova separate. Owner-native acceptance and Stage 06 certification remain pending.
        [Stage 04C-7 report](REACH-V17-REMEDIATION-04-STAGE-04C-7.md) /
        [review package](remediation04-stage04c-7/README.md).
+     - **Stage 04C-8 - V12 fixed-geometry band reveals** (Aster technically accepted, native pending).
+       On cumulative `candidate-04c-8`, NGC 4625 keeps UV arms, IC 342 keeps
+       the infrared spiral and NGC 4532 / DDO 137 keeps the 21 cm bridge and
+       tail. NGC 5253 returns from its radio close-up to the dusty host.
+       Totals are 54 implemented, 54 technically accepted, zero awaiting review
+       and 56 remaining. All Stage 06 obligations carry forward. Add band
+       legibility, bridge and tail clearance, radio pullback, host prominence,
+       transition wording, three right cards, panorama, seams and smoothness.
+       Recommend V13 spectral views (E0102, Fermi Bubbles, NGC 4631) next.
+       Stage 04C-9 has not begun. No production approvals.
+       [Stage 04C-8 report](REACH-V17-REMEDIATION-04-STAGE-04C-8.md) /
+       [review package](remediation04-stage04c-8/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

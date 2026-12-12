@@ -1,0 +1,47 @@
+{
+  "Universe": {
+    "baseCommit": "c8afdb1c5cadd27153640d1418fd34908d1599e6",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C8.ts"
+    ],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "a29f55375ec9c50b608e94fb2c1918ede9c804c5",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-8/capture.py",
+      "DeveloperTools/remediation04-stage04c-8/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-8.md",
+      "development/remediation04-stage04c-8/README.md",
+      "development/remediation04-stage04c-8/numeric/browser-review.json",
+      "development/remediation04-stage04c-8/numeric/inventory.json",
+      "development/remediation04-stage04c-8/numeric/protected-state.json",
+      "development/remediation04-stage04c-8/numeric/provenance.json",
+      "development/remediation04-stage04c-8/numeric/roster.json",
+      "development/remediation04-stage04c-8/numeric/validation.json",
+      "development/remediation04-stage04c-8/visual-review/ic342-board.jpg",
+      "development/remediation04-stage04c-8/visual-review/ic342-motion.webp",
+      "development/remediation04-stage04c-8/visual-review/ngc4532-board.jpg",
+      "development/remediation04-stage04c-8/visual-review/ngc4532-motion.webp",
+      "development/remediation04-stage04c-8/visual-review/ngc4625-board.jpg",
+      "development/remediation04-stage04c-8/visual-review/ngc4625-motion.webp",
+      "development/remediation04-stage04c-8/visual-review/ngc5253-board.jpg",
+      "development/remediation04-stage04c-8/visual-review/ngc5253-motion.webp"
+    ],
+    "changedFileCount": 23
+  }
+}

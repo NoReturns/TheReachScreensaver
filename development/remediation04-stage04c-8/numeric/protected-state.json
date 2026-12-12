@@ -1,0 +1,45 @@
+{
+  "entry": {
+    "checkedUtc": "2026-12-12T10:06:18+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-7\\protected-after-full.json",
+    "baselineFiles": 11989,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "exitComparedToEntry": {
+    "checkedUtc": "2026-12-12T10:14:12+00:00",
+    "baseline": "artifacts/v17-remediation04-stage04c-7/acceptance-full.json",
+    "baselineFiles": 11989,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  },
+  "markerCoverage": "All entry hashes scanned for prior markers. All exit files scanned for Stage 04C-8 markers in ASCII and UTF-16LE. Prior marker results reused only for identical hashes.",
+  "acceptance": {
+    "checkedUtc": "2026-12-12T10:20:23+00:00",
+    "baseline": "artifacts\\v17-remediation04-stage04c-8\\protected-after-full.json",
+    "baselineFiles": 11989,
+    "currentFiles": 11989,
+    "unreadable": 0,
+    "installedManifest": "105 / 105",
+    "windowsSelectionMatchesBaseline": true,
+    "changedPathsByArea": {},
+    "installedOrRollbackChanged": 0,
+    "developmentMarkersInOwnerData": 0,
+    "latestChangedFileWriteUtc": null,
+    "developmentMarkerHits": []
+  }
+}

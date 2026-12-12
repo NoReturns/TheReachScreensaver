@@ -1,0 +1,927 @@
+{
+  "checkpoints": {
+    "Universe": "c8afdb1c5cadd27153640d1418fd34908d1599e6",
+    "Screensaver": "a29f55375ec9c50b608e94fb2c1918ede9c804c5"
+  },
+  "builds": {
+    "typeScript": "passed",
+    "productionPackageMode": "passed",
+    "isolatedDhReview": "passed",
+    "advisory": "Vite chunk size",
+    "plannerBundle": "identical to D-H review"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 224,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 director-golden-current.json",
+    "exactRecordsMatched": 8,
+    "errors": 0,
+    "records": {
+      "l-v12-ic342|outbound": {
+        "samples": 22,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "d744c2165af12594b7d3cdc092fd5e0654cc40eebba4dae3561b61a8dc30ce36",
+        "behaviourSha256": "607698740d7c45a96554c6deb2f46ca72b3614aa255210ad46c3c78850db4255",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v12-ic342|inbound": {
+        "samples": 22,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "b63708d6474811924c09fe2e3b272d99e4d88f0804fb9840a678ba0df0f5aa12",
+        "behaviourSha256": "dac12a42abdea273c4acc675375706955c4806c6f7142341551022a1343735b8",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v12-ngc5253|outbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "2e31835bd09ded0a2e3f51e2dc9f687361bbe984caefc881462f7514e642ed1b",
+        "behaviourSha256": "e31fcfdc8b1ae74d96af86dcbc8f39251106f3b93d2829691e3c6389f814177e",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v12-ngc5253|inbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "7ad16f22b6da2150f60ae9e233e4f23e99ae7a04ea6bb9877a8b2c166e71bcb0",
+        "behaviourSha256": "ebbceb04a4fb45eb8b83b44d0488dc1bd29cb5745c2ec2ecd1735a7745329985",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v12-ngc4625|outbound": {
+        "samples": 21,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "025438458f170938674cc846d288c43de7e271fd3a1e8dfc8ff5a02c36f81010",
+        "behaviourSha256": "bc8810ffa169b183fc5d19dfd35a260f596a6547253444529739208322d52f4d",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v12-ngc4625|inbound": {
+        "samples": 21,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "8a8f54b9a87e16708e0deaa8689ba1c96a03247edcd870b1cf2ae375ea3900ca",
+        "behaviourSha256": "b8f10c1520a751e27abf2e225a4d98ba33db61ebcceb91d0b26f1279855825dc",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v12-ngc4532|outbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "3ea0a9a1a5bcda1a3a35ebdd6775c320651e966ca057419af4034d2fab820806",
+        "behaviourSha256": "2228ece5f2d546b3c3f4aae7b29550b128c389c5d53c289aad4ac6bb6e523c1e",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v12-ngc4532|inbound": {
+        "samples": 24,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "df60dbd7b079899755d98bf1c87d9f34eb0008d3806ec4358e4e70e7325f667d",
+        "behaviourSha256": "ddf9a383b6d462b40f48cac8ed4fdcd6acdf0e1aeceeb8a2e3dc3135942f54b9",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "visitCount": 48,
+  "timing": {
+    "visits": {
+      "l-v12-ngc4625": [
+        {
+          "direction": "outbound",
+          "budget": 32,
+          "demo": 32,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 32,
+          "dwell": 28,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 0.154,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 32,
+          "dwell": 328,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 32,
+          "dwell": 568,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 32,
+          "dwell": 1768,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 32,
+          "dwell": 3568,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 32,
+          "demo": 32,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 32,
+          "dwell": 28,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 0.154,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 32,
+          "dwell": 328,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 32,
+          "dwell": 568,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 32,
+          "dwell": 1768,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 32,
+          "dwell": 3568,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc4625-uv",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated UV arms and optical disc"
+          ]
+        }
+      ],
+      "l-v12-ic342": [
+        {
+          "direction": "outbound",
+          "budget": 34,
+          "demo": 34,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 34,
+          "dwell": 26,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 0.143,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 34,
+          "dwell": 326,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 34,
+          "dwell": 566,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 34,
+          "dwell": 1766,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 34,
+          "dwell": 3566,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 34,
+          "demo": 34,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 34,
+          "dwell": 26,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 0.143,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 34,
+          "dwell": 326,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 34,
+          "dwell": 566,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 34,
+          "dwell": 1766,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 34,
+          "dwell": 3566,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ic342-infrared",
+          "observationArcDegrees": 1.5,
+          "terminalCard": [
+            "View",
+            "Illustrated infrared spiral and foreground dust"
+          ]
+        }
+      ],
+      "l-v12-ngc5253": [
+        {
+          "direction": "outbound",
+          "budget": 38,
+          "demo": 38,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 38,
+          "dwell": 22,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 0.088,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 38,
+          "dwell": 322,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 38,
+          "dwell": 562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 38,
+          "dwell": 1762,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 38,
+          "dwell": 3562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 38,
+          "demo": 38,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 38,
+          "dwell": 22,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 0.088,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 38,
+          "dwell": 322,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 38,
+          "dwell": 562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 38,
+          "dwell": 1762,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 38,
+          "dwell": 3562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:ngc5253-radio",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated radio close-up, then host galaxy"
+          ]
+        }
+      ],
+      "l-v12-ngc4532": [
+        {
+          "direction": "outbound",
+          "budget": 38,
+          "demo": 38,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 60,
+          "demo": 38,
+          "dwell": 22,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 0.088,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 360,
+          "demo": 38,
+          "dwell": 322,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 600,
+          "demo": 38,
+          "dwell": 562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 1800,
+          "demo": 38,
+          "dwell": 1762,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "outbound",
+          "budget": 3600,
+          "demo": 38,
+          "dwell": 3562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 38,
+          "demo": 38,
+          "dwell": 0,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 0,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 60,
+          "demo": 38,
+          "dwell": 22,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 0.088,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 360,
+          "demo": 38,
+          "dwell": 322,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 600,
+          "demo": 38,
+          "dwell": 562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 1800,
+          "demo": 38,
+          "dwell": 1762,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        },
+        {
+          "direction": "inbound",
+          "budget": 3600,
+          "demo": 38,
+          "dwell": 3562,
+          "endpoint": 1,
+          "departureMotion": "camera-observation-04c8:virgo-hydrogen",
+          "observationArcDegrees": 1,
+          "terminalCard": [
+            "View",
+            "Illustrated 21 cm bridge and compressed tail"
+          ]
+        }
+      ]
+    },
+    "panorama": {
+      "followerFramesMatched": 8,
+      "phase": "departure",
+      "visitBudget": 3600
+    },
+    "cameraCompositions": {
+      "l-v12-ngc4625": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.011,
+        "rampSeconds": 18,
+        "maxDegrees": 1.5
+      },
+      "l-v12-ic342": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.011,
+        "rampSeconds": 18,
+        "maxDegrees": 1.5
+      },
+      "l-v12-ngc5253": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.008,
+        "rampSeconds": 18,
+        "maxDegrees": 1
+      },
+      "l-v12-ngc4532": {
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "degreesPerSecond": 0.008,
+        "rampSeconds": 18,
+        "maxDegrees": 1
+      }
+    }
+  },
+  "planner": {
+    "verifiedPlans": 170,
+    "newPlans": 8,
+    "stageRecipes": [
+      {
+        "index": 137,
+        "id": "l-v12-ngc5253",
+        "token": "137",
+        "content": "V17 production",
+        "name": "NGC 5253 Radio Supernebula",
+        "fromSupported": false,
+        "outbound": "galaxy:g24",
+        "inbound": "galaxy:g17",
+        "revisions": [
+          {
+            "key": "l-v12-ngc5253@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 38
+          },
+          {
+            "key": "l-v12-ngc5253@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-8",
+            "demonstrationSeconds": 38
+          }
+        ]
+      },
+      {
+        "index": 142,
+        "id": "l-v12-ngc4532",
+        "token": "142",
+        "content": "V17 production",
+        "name": "NGC 4532 / DDO 137",
+        "fromSupported": false,
+        "outbound": "l-v16-virgo-bridge",
+        "inbound": "galaxy:g54",
+        "revisions": [
+          {
+            "key": "l-v12-ngc4532@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 38
+          },
+          {
+            "key": "l-v12-ngc4532@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-8",
+            "demonstrationSeconds": 38
+          }
+        ]
+      },
+      {
+        "index": 140,
+        "id": "l-v12-ngc4625",
+        "token": "140",
+        "content": "V17 production",
+        "name": "NGC 4625 Ultraviolet Disc",
+        "fromSupported": false,
+        "outbound": "galaxy:g48",
+        "inbound": "l-v13-ngc4522",
+        "revisions": [
+          {
+            "key": "l-v12-ngc4625@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 32
+          },
+          {
+            "key": "l-v12-ngc4625@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-8",
+            "demonstrationSeconds": 32
+          }
+        ]
+      },
+      {
+        "index": 134,
+        "id": "l-v12-ic342",
+        "token": "134",
+        "content": "V17 production",
+        "name": "IC 342 Hidden Galaxy",
+        "fromSupported": false,
+        "outbound": "l-v13-ngc247",
+        "inbound": "l-v15-ngc1569",
+        "revisions": [
+          {
+            "key": "l-v12-ic342@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 34
+          },
+          {
+            "key": "l-v12-ic342@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-8",
+            "demonstrationSeconds": 34
+          }
+        ]
+      }
+    ]
+  },
+  "browser": {
+    "single": "1280x720",
+    "wide": "3840x720",
+    "clips": 4,
+    "distinctFramesPerClip": 24,
+    "hudMatches": 96,
+    "archiveMembersVerified": 8,
+    "zipSha256": "0b256982abfade0a73b29dfefff3f81ed2822048208e63ab142609c343cec6a3"
+  },
+  "roster": {
+    "total": 110,
+    "implemented": 54,
+    "technicallyAccepted": 50,
+    "awaitingTechnicalReview": 4,
+    "remaining": 56
+  },
+  "ownerNativeAcceptance": false,
+  "stage06Certified": false
+}

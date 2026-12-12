@@ -1,0 +1,1178 @@
+{
+  "ngc4625": {
+    "historical": "baseline-ngc4625-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc4625-outbound-r2-b360-tag-review",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 3.509123407476269,
+            "progress": 0.18000000715255737,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 SEQUENCE ENDS IN 00:27",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.684176043501278,
+            "progress": 0.996874988079071,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.68456017315246,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 DEPARTS IN 05:28",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.684559806630883,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 DEPARTS IN 02:44",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.684559750475987,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.698990025883882,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 4522 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ngc4625-inbound-r2-b3600-tag-review",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.68456001035722,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.6845599671908,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.698989835104827,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NEEDLE GALAXY (NGC 4565) 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-ngc4625-outbound-r2-b3600-tag-panoramic",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.684559996675679,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.684560074645708,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4625 ULTRAVIOLET DISC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 15676,
+            "opacity": 1,
+            "effect": 11,
+            "centerDistance": 9.698990025883882,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 4522 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-ngc4625-outbound-r2-b360-seek-at-clip-start-tag-review",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 32.1,
+          "hud": "05:28"
+        },
+        {
+          "visit": 42.1,
+          "hud": "05:18"
+        },
+        {
+          "visit": 52.1,
+          "hud": "05:08"
+        },
+        {
+          "visit": 62.1,
+          "hud": "04:58"
+        },
+        {
+          "visit": 72.1,
+          "hud": "04:48"
+        },
+        {
+          "visit": 82.1,
+          "hud": "04:38"
+        },
+        {
+          "visit": 92.1,
+          "hud": "04:28"
+        },
+        {
+          "visit": 102.1,
+          "hud": "04:18"
+        },
+        {
+          "visit": 112.1,
+          "hud": "04:08"
+        },
+        {
+          "visit": 122.1,
+          "hud": "03:58"
+        },
+        {
+          "visit": 132.1,
+          "hud": "03:48"
+        },
+        {
+          "visit": 142.1,
+          "hud": "03:38"
+        },
+        {
+          "visit": 152.1,
+          "hud": "03:28"
+        },
+        {
+          "visit": 162.1,
+          "hud": "03:18"
+        },
+        {
+          "visit": 172.1,
+          "hud": "03:08"
+        },
+        {
+          "visit": 182.1,
+          "hud": "02:58"
+        },
+        {
+          "visit": 192.1,
+          "hud": "02:48"
+        },
+        {
+          "visit": 202.1,
+          "hud": "02:38"
+        },
+        {
+          "visit": 212.1,
+          "hud": "02:28"
+        },
+        {
+          "visit": 222.1,
+          "hud": "02:18"
+        },
+        {
+          "visit": 232.1,
+          "hud": "02:08"
+        },
+        {
+          "visit": 242.1,
+          "hud": "01:58"
+        },
+        {
+          "visit": 252.1,
+          "hud": "01:48"
+        },
+        {
+          "visit": 262.1,
+          "hud": "01:38"
+        }
+      ]
+    },
+    "recordSha256": {
+      "baseline-ngc4625-outbound-r1-b360-tag-checkpoint": "5d24bf1b65130bd3eb3532c3d1eb2bb5b072a70c32290c3fe947d33309da3146",
+      "chronology-ngc4625-outbound-r2-b360-tag-review": "d7c6dfebbb3158d6178fdb07ee82237f0b69c6389a391b94ff0babea80b34791",
+      "endpoint-ngc4625-inbound-r2-b3600-tag-review": "eab540e54671455c855317605d90ccbdcd1cb7acaa56e3c9b03393407d143e76",
+      "endpoint-ngc4625-outbound-r2-b3600-tag-panoramic": "8b881dc654c35291314260e77c34dbc03664bae4eca19d08570362065870f2fd",
+      "motion-ngc4625-outbound-r2-b360-seek-at-clip-start-tag-review": "0b2af23e4330d3dbfc9888e666eba0bbdd26129bf76d41a99815c78492b679a6"
+    }
+  },
+  "ic342": {
+    "historical": "baseline-ic342-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ic342-outbound-r2-b360-tag-review",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 7.3527966255248325,
+            "progress": 0.20000000298023224,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 SEQUENCE ENDS IN 00:28",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.28880530342117,
+            "progress": 0.9970588088035583,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.289354213997177,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 DEPARTS IN 05:26",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.289353956150634,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 DEPARTS IN 02:43",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.289354102173384,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.303195371030235,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 1569 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ic342-inbound-r2-b3600-tag-review",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.289354140661988,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.289354226225127,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.303195492550653,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 247 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-ic342-outbound-r2-b3600-tag-panoramic",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.289354169953182,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.289354093438288,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: IC 342 HIDDEN GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 18552,
+            "opacity": 1,
+            "effect": 12,
+            "centerDistance": 9.303195371030235,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: NGC 1569 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-ic342-outbound-r2-b360-seek-at-clip-start-tag-review",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        },
+        {
+          "visit": 264.1,
+          "hud": "01:36"
+        }
+      ]
+    },
+    "recordSha256": {
+      "baseline-ic342-outbound-r1-b360-tag-checkpoint": "9ccc093cef165b764898241662585db2586705d8d39ef5aa5dc447dac01cb1ad",
+      "chronology-ic342-outbound-r2-b360-tag-review": "901dc20bb66f07013a5556ede8ca933ee768d83857171d0baf1a60fc458de5bc",
+      "endpoint-ic342-inbound-r2-b3600-tag-review": "28e55437e1ea29e4bef15763d1a9ea098bebf8b5c7f822675a97a6e036bdecff",
+      "endpoint-ic342-outbound-r2-b3600-tag-panoramic": "744e1d0b38ba4f987c5115b5f86902b26ea88b56669adf4add8640baa3e939b7",
+      "motion-ic342-outbound-r2-b360-seek-at-clip-start-tag-review": "c9cc9eec28dccad5a87354b789ee7b8062330f1edaf8489112484164396777f6"
+    }
+  },
+  "ngc5253": {
+    "historical": "baseline-ngc5253-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc5253-outbound-r2-b360-tag-review",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 0.057706151499406326,
+            "progress": 0.5600000023841858,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 SEQUENCE ENDS IN 00:17",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.907384932695099,
+            "progress": 0.9973683953285217,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.9116392859657045,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 DEPARTS IN 05:22",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.911639282878297,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 DEPARTS IN 02:41",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.911639142137987,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.918957695875261,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: CENTAURUS A 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ngc5253-inbound-r2-b3600-tag-review",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.911639156896024,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.911639178562904,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.918957650159661,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: SOMBRERO GALAXY (M104) 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-ngc5253-outbound-r2-b3600-tag-panoramic",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.91163931497088,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.911639271103448,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 5253 RADIO SUPERNEBULA \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 17722,
+            "opacity": 1,
+            "effect": 14,
+            "centerDistance": 4.918957695875261,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: CENTAURUS A 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-ngc5253-outbound-r2-b360-seek-at-clip-start-tag-review",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 38.1,
+          "hud": "05:22"
+        },
+        {
+          "visit": 48.1,
+          "hud": "05:12"
+        },
+        {
+          "visit": 58.1,
+          "hud": "05:02"
+        },
+        {
+          "visit": 68.1,
+          "hud": "04:52"
+        },
+        {
+          "visit": 78.1,
+          "hud": "04:42"
+        },
+        {
+          "visit": 88.1,
+          "hud": "04:32"
+        },
+        {
+          "visit": 98.1,
+          "hud": "04:22"
+        },
+        {
+          "visit": 108.1,
+          "hud": "04:12"
+        },
+        {
+          "visit": 118.1,
+          "hud": "04:02"
+        },
+        {
+          "visit": 128.1,
+          "hud": "03:52"
+        },
+        {
+          "visit": 138.1,
+          "hud": "03:42"
+        },
+        {
+          "visit": 148.1,
+          "hud": "03:32"
+        },
+        {
+          "visit": 158.1,
+          "hud": "03:22"
+        },
+        {
+          "visit": 168.1,
+          "hud": "03:12"
+        },
+        {
+          "visit": 178.1,
+          "hud": "03:02"
+        },
+        {
+          "visit": 188.1,
+          "hud": "02:52"
+        },
+        {
+          "visit": 198.1,
+          "hud": "02:42"
+        },
+        {
+          "visit": 208.1,
+          "hud": "02:32"
+        },
+        {
+          "visit": 218.1,
+          "hud": "02:22"
+        },
+        {
+          "visit": 228.1,
+          "hud": "02:12"
+        },
+        {
+          "visit": 238.1,
+          "hud": "02:02"
+        },
+        {
+          "visit": 248.1,
+          "hud": "01:52"
+        },
+        {
+          "visit": 258.1,
+          "hud": "01:42"
+        },
+        {
+          "visit": 268.1,
+          "hud": "01:32"
+        }
+      ]
+    },
+    "recordSha256": {
+      "baseline-ngc5253-outbound-r1-b360-tag-checkpoint": "0601ba07477b3c1d2e63cff444734935ffdbbb3708aacec9d05f5f8ba99ae732",
+      "chronology-ngc5253-outbound-r2-b360-tag-review": "d94a5dc912f54641250e560a9c93064c05e3a25673a7761672de92476e5b243e",
+      "endpoint-ngc5253-inbound-r2-b3600-tag-review": "bc99f92e2b96b27bb17373473a826c93944dcf6e5685cea08ad9a8a4d8b578ca",
+      "endpoint-ngc5253-outbound-r2-b3600-tag-panoramic": "c52f3b7a9a1afb65466eaddf48f5d2eb950b24566ed42be9c3a355f9910e9559",
+      "motion-ngc5253-outbound-r2-b360-seek-at-clip-start-tag-review": "585dc3075d661e51fbe6f2d39aed2ef07efde1a1ef29aee8f9306c32b46340d7"
+    }
+  },
+  "ngc4532": {
+    "historical": "baseline-ngc4532-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-ngc4532-outbound-r2-b360-tag-review",
+        "frames": {
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 2.4305239885201475,
+            "progress": 0.1599999964237213,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 SEQUENCE ENDS IN 00:32",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.799525561452864,
+            "progress": 0.9973683953285217,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.800095631661199,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 DEPARTS IN 05:22",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.800095627764918,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 DEPARTS IN 02:41",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.800095654687533,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.8102278111473415,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: ANTENNAE GALAXIES 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-ngc4532-inbound-r2-b3600-tag-review",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.800095454886346,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.800095818669855,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 320
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.810227523217647,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: VIRGO H-ALPHA BRIDGE 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-ngc4532-outbound-r2-b3600-tag-panoramic",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.8000955785574835,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.800095684735425,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: NGC 4532 / DDO 137 \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16860,
+            "opacity": 1,
+            "effect": 9,
+            "centerDistance": 6.8102278111473415,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: ANTENNAE GALAXIES 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-ngc4532-outbound-r2-b360-seek-at-clip-start-tag-review",
+      "frames": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 38.1,
+          "hud": "05:22"
+        },
+        {
+          "visit": 48.1,
+          "hud": "05:12"
+        },
+        {
+          "visit": 58.1,
+          "hud": "05:02"
+        },
+        {
+          "visit": 68.1,
+          "hud": "04:52"
+        },
+        {
+          "visit": 78.1,
+          "hud": "04:42"
+        },
+        {
+          "visit": 88.1,
+          "hud": "04:32"
+        },
+        {
+          "visit": 98.1,
+          "hud": "04:22"
+        },
+        {
+          "visit": 108.1,
+          "hud": "04:12"
+        },
+        {
+          "visit": 118.1,
+          "hud": "04:02"
+        },
+        {
+          "visit": 128.1,
+          "hud": "03:52"
+        },
+        {
+          "visit": 138.1,
+          "hud": "03:42"
+        },
+        {
+          "visit": 148.1,
+          "hud": "03:32"
+        },
+        {
+          "visit": 158.1,
+          "hud": "03:22"
+        },
+        {
+          "visit": 168.1,
+          "hud": "03:12"
+        },
+        {
+          "visit": 178.1,
+          "hud": "03:02"
+        },
+        {
+          "visit": 188.1,
+          "hud": "02:52"
+        },
+        {
+          "visit": 198.1,
+          "hud": "02:42"
+        },
+        {
+          "visit": 208.1,
+          "hud": "02:32"
+        },
+        {
+          "visit": 218.1,
+          "hud": "02:22"
+        },
+        {
+          "visit": 228.1,
+          "hud": "02:12"
+        },
+        {
+          "visit": 238.1,
+          "hud": "02:02"
+        },
+        {
+          "visit": 248.1,
+          "hud": "01:52"
+        },
+        {
+          "visit": 258.1,
+          "hud": "01:42"
+        },
+        {
+          "visit": 268.1,
+          "hud": "01:32"
+        }
+      ]
+    },
+    "recordSha256": {
+      "baseline-ngc4532-outbound-r1-b360-tag-checkpoint": "27e31866c936f865c9f38544e3df7c177ae733afffe444e5fece357511cf2c65",
+      "chronology-ngc4532-outbound-r2-b360-tag-review": "5f7914fe999b5fa7bd7b449f2d8eaadc52e35ee99aeee545fdabae49b2dd1106",
+      "endpoint-ngc4532-inbound-r2-b3600-tag-review": "25e826df5dc27827085d4c5731dfe3fee54d31873b9a4a29f88cc67844296d76",
+      "endpoint-ngc4532-outbound-r2-b3600-tag-panoramic": "4eec48fa38c1257d4d2de5336a2d12f6f12dc0366f2a66c9c1d7c1fbd3502ecb",
+      "motion-ngc4532-outbound-r2-b360-seek-at-clip-start-tag-review": "68daeabc50bfca01a4a45426cd8ec413bd8e4c672c6b61ec1317df6a8af3be06"
+    }
+  }
+}
