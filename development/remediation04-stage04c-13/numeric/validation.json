@@ -1,0 +1,504 @@
+{
+  "checkpoints": {
+    "Universe": "8dffed772655a634ba061aa0a23b879cd92e124d",
+    "Screensaver": "1f7b95f39aad89f166601f1cc6aca1d59fead8c5"
+  },
+  "builds": {
+    "typeScript": "pass",
+    "offlinePackage": "pass",
+    "isolatedDH": "pass",
+    "advisory": "Vite external output and chunk size"
+  },
+  "registry": {
+    "identities": 139,
+    "revisions": 238,
+    "approvedEndpoints": []
+  },
+  "historicalRecipe": {
+    "baseline": "Universe 3b946ea (git archive)",
+    "spatial": 137,
+    "executable": {
+      "alphaShotSeconds": [
+        9,
+        10,
+        8,
+        9,
+        14,
+        10,
+        8,
+        10,
+        10
+      ],
+      "alpha": {
+        "samples": 176,
+        "sha256": "bfe8dfa4b9b2a56a977176343415219b6c41e1880d4a47aecadc391bf1536f98"
+      },
+      "sagittarius": {
+        "samples": 273,
+        "duration": 136,
+        "sha256": "944cb131aaf41f1239cb8abd1674a5c0451d33b0b2f502d0d4d6d832b60c1447"
+      }
+    },
+    "director": {
+      "comet-67p|outbound": "91be5221d0b3330591b364dfa190d9962999edd715c8f81ec2c131a6087ddb6f",
+      "comet-67p|inbound": "d55dd5ed03fe0befd16501ca27a633f61fee2b16576e5f2dd9375f375397b69d",
+      "alpha-centauri-ab|outbound": "abf9e23a3263c2b6ba4487fd8aca11ecef80bf52a4616359a0910430a074a78a",
+      "alpha-centauri-ab|inbound": "dc162ae8cc330592162cb4a03fb63937190311a8814721904d7b161f61a39c3c",
+      "sgra|outbound": "a0ca46e63599553f8058194e628c98a43a74e20a8f47bba5cdf10617fe6aa550",
+      "sgra|inbound": "05ae0ca130b377a81021fc087d0480fb63528ce3fd679ee6e173ef8fd3c86596"
+    }
+  },
+  "historicalDirector": {
+    "baseline": "Stage 04B-5 director-golden-current.json",
+    "validApproachesMatched": 4,
+    "records": {
+      "l-v14-einsteincross|outbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "870d5e75b3938abc2676986d169741ebc0b4f50a15fbbd8bafc1b93d1f97a905",
+        "behaviourSha256": "6cc8432d1b9afec8038188878026151dada139154a9890578482806c9e08f9a4",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-einsteincross|inbound": {
+        "samples": 25,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "1108d5aa5589a28c195bc3ad86c2c2e2d4686c08074977c60ca48fd9a0311a4b",
+        "behaviourSha256": "35fbd769195b40353a2dd307024067e14a08e879bf6902fd0a633293148d4b48",
+        "transitRecipes": "cruise:1,departure:null"
+      },
+      "l-v14-sunburst|outbound": {
+        "samples": 29,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "5e113aec8f7d4ef555157ab57e877938a9ff7223ff3343c5b2e6cb7a7a513aaa",
+        "behaviourSha256": "7bda54aa5c0ebe3eb15495f11bcd5a1d5071e65eeb78a7fb22ebd10ffb467471",
+        "transitRecipes": "cruise:1,departure:1"
+      },
+      "l-v14-sunburst|inbound": {
+        "samples": 29,
+        "kinds": "cruise,demonstration,departure",
+        "sha256": "f0d072bf8f9b604a7c4053846c06d614a02f6fbaca920dcb209ffbe4e9771c8d",
+        "behaviourSha256": "f68a616c3b84d3f258a509bb078d2b8ab6e662f657ba3b4199f497fc454b678a",
+        "transitRecipes": "cruise:1,departure:1"
+      }
+    }
+  },
+  "planner": {
+    "plansPassed": 197,
+    "unchangedStops": 250,
+    "targets": [
+      {
+        "index": 169,
+        "id": "l-v14-einsteincross",
+        "token": "169",
+        "content": "V17 production",
+        "name": "Einstein Cross",
+        "fromSupported": false,
+        "outbound": "galaxy:g55",
+        "inbound": "l-v15-jo206",
+        "revisions": [
+          {
+            "key": "l-v14-einsteincross@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 40
+          },
+          {
+            "key": "l-v14-einsteincross@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-13",
+            "demonstrationSeconds": 40
+          }
+        ]
+      },
+      {
+        "index": 172,
+        "id": "l-v14-sunburst",
+        "token": "172",
+        "content": "V17 production",
+        "name": "Sunburst Arc",
+        "fromSupported": false,
+        "outbound": "l-v16-3c279",
+        "inbound": "l-v14-bullet",
+        "revisions": [
+          {
+            "key": "l-v14-sunburst@1",
+            "revision": 1,
+            "status": "accepted",
+            "channel": "accepted",
+            "demonstrationSeconds": 48
+          },
+          {
+            "key": "l-v14-sunburst@2",
+            "revision": 2,
+            "status": "candidate",
+            "channel": "candidate-04c-13",
+            "demonstrationSeconds": 48
+          }
+        ]
+      }
+    ]
+  },
+  "visits": {
+    "l-v14-einsteincross": [
+      {
+        "direction": "outbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.03,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4000000000000001,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 40,
+        "demo": 40,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 40,
+        "dwell": 20,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.03,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 40,
+        "dwell": 320,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 40,
+        "dwell": 560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 40,
+        "dwell": 1760,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 40,
+        "dwell": 3560,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:einstein-cross",
+        "observationArcDegrees": 0.4000000000000001,
+        "terminalCard": [
+          "View",
+          "Reconstructed image positions"
+        ]
+      }
+    ],
+    "l-v14-sunburst": [
+      {
+        "direction": "outbound",
+        "budget": 48,
+        "demo": 48,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 60,
+        "demo": 48,
+        "dwell": 12,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.03,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 360,
+        "demo": 48,
+        "dwell": 312,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 600,
+        "demo": 48,
+        "dwell": 552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 1800,
+        "demo": 48,
+        "dwell": 1752,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "outbound",
+        "budget": 3600,
+        "demo": 48,
+        "dwell": 3552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 48,
+        "demo": 48,
+        "dwell": 0,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 60,
+        "demo": 48,
+        "dwell": 12,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.03,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 360,
+        "demo": 48,
+        "dwell": 312,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 600,
+        "demo": 48,
+        "dwell": 552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 1800,
+        "demo": 48,
+        "dwell": 1752,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      },
+      {
+        "direction": "inbound",
+        "budget": 3600,
+        "demo": 48,
+        "dwell": 3552,
+        "endpoint": 1,
+        "departureMotion": "camera-observation-04c13:sunburst-arcs",
+        "observationArcDegrees": 0.7,
+        "terminalCard": [
+          "View",
+          "Illustrative arc geometry"
+        ]
+      }
+    ]
+  },
+  "lensFields": {
+    "l-v14-einsteincross": {
+      "navigationPlane": "lens",
+      "redshifts": [
+        0.0394,
+        1.695
+      ]
+    },
+    "l-v14-sunburst": {
+      "navigationPlane": "lens",
+      "redshifts": [
+        0.443,
+        2.3703
+      ]
+    }
+  },
+  "panorama": {
+    "followerFramesMatched": 4,
+    "phase": "departure",
+    "visitBudget": 3600
+  },
+  "cameraCompositions": {
+    "l-v14-einsteincross": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.003,
+      "rampSeconds": 18,
+      "maxDegrees": 0.4
+    },
+    "l-v14-sunburst": {
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "degreesPerSecond": 0.005,
+      "rampSeconds": 18,
+      "maxDegrees": 0.7
+    }
+  }
+}

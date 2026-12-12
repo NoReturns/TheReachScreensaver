@@ -1,0 +1,1222 @@
+{
+  "einsteincross": {
+    "historical": "baseline-einsteincross-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-einsteincross-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.731969827582281,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 SEQUENCE ENDS IN 00:37",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 3.6813177813983162,
+            "progress": 0.550000011920929,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 SEQUENCE ENDS IN 00:18",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 3.6976285761580767,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 SEQUENCE ENDS IN 00:15",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.246465352370959,
+            "progress": 0.9975000023841858,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.247104032559701,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 DEPARTS IN 05:20",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "minImageGapPx": 151.84976328378949,
+              "maxImageGapPx": 272.2584168784228,
+              "minNucleusGapPx": 112.22641733323478,
+              "nucleusPx": [
+                765.2539058783212,
+                414.4146534510281
+              ],
+              "imagesPx": [
+                [
+                  753.5773315750289,
+                  555.4576703485034
+                ],
+                [
+                  853.3770979186203,
+                  302.1502440876264
+                ],
+                [
+                  660.3510041289669,
+                  374.5379691352692
+                ],
+                [
+                  883.3202252123338,
+                  476.5581636329231
+                ]
+              ]
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.2471041245377,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 DEPARTS IN 02:41",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "minImageGapPx": 151.8579775404662,
+              "maxImageGapPx": 272.29201308599914,
+              "minNucleusGapPx": 112.19160042034302,
+              "nucleusPx": [
+                765.2692589036661,
+                414.41466518997333
+              ],
+              "imagesPx": [
+                [
+                  753.5615375937546,
+                  555.4493933136001
+                ],
+                [
+                  853.3795607852353,
+                  302.1130504084201
+                ],
+                [
+                  660.3998748468,
+                  374.54779307274515
+                ],
+                [
+                  883.3454667360966,
+                  476.601583711454
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.247104084807327,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "minImageGapPx": 151.8648499474,
+              "maxImageGapPx": 272.3251558766955,
+              "minNucleusGapPx": 112.15564111559532,
+              "nucleusPx": [
+                765.2845878538931,
+                414.41468888207766
+              ],
+              "imagesPx": [
+                [
+                  753.5458651728112,
+                  555.4411122125055
+                ],
+                [
+                  853.3809169527029,
+                  302.07585618995444
+                ],
+                [
+                  660.4499485888239,
+                  374.5576161820784
+                ],
+                [
+                  883.3692578782278,
+                  476.6450504073524
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.254613699570424,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: JO206 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-einsteincross-inbound-r2-b3600-tag-cards",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.247104172111513,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "minImageGapPx": 151.24853573505902,
+              "maxImageGapPx": 271.31056427102135,
+              "minNucleusGapPx": 112.71381964251994,
+              "nucleusPx": [
+                764.8829927806115,
+                414.40229307357777
+              ],
+              "imagesPx": [
+                [
+                  754.0042934049064,
+                  555.6413527732786
+                ],
+                [
+                  852.9903592019331,
+                  303.0326018102791
+                ],
+                [
+                  659.5501177262007,
+                  374.28508266235406
+                ],
+                [
+                  882.278498524741,
+                  475.504919967257
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.247103961074772,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "minImageGapPx": 151.24858484945997,
+              "maxImageGapPx": 271.3106254748905,
+              "minNucleusGapPx": 112.71382097075858,
+              "nucleusPx": [
+                764.8830106416159,
+                414.40229768470357
+              ],
+              "imagesPx": [
+                [
+                  754.0042758438103,
+                  555.6413588600964
+                ],
+                [
+                  852.9903962242836,
+                  303.03256355083016
+                ],
+                [
+                  659.5501319291404,
+                  374.2850931463618
+                ],
+                [
+                  882.2785682004485,
+                  475.50497299594593
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.254922139177053,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: CARTWHEEL GALAXY 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-einsteincross-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.247104166420233,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "minImageGapPx": 151.8648401754315,
+              "maxImageGapPx": 272.32511543775365,
+              "minNucleusGapPx": 112.15567231821191,
+              "nucleusPx": [
+                2301.284570115646,
+                414.4146785877753
+              ],
+              "imagesPx": [
+                [
+                  2289.5458768558824,
+                  555.441104835353
+                ],
+                [
+                  2389.380912034907,
+                  302.07588573654147
+                ],
+                [
+                  2196.449899845953,
+                  374.5575996356638
+                ],
+                [
+                  2419.369226899417,
+                  476.6449915747151
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.247104084807327,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: EINSTEIN CROSS \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "minImageGapPx": 151.86485152008802,
+              "maxImageGapPx": 272.32515618755,
+              "minNucleusGapPx": 112.15564278863354,
+              "nucleusPx": [
+                2301.284613661748,
+                414.41468888207766
+              ],
+              "imagesPx": [
+                [
+                  2289.5458912080335,
+                  555.4411122125055
+                ],
+                [
+                  2389.380943835859,
+                  302.07585618995444
+                ],
+                [
+                  2196.449972606806,
+                  374.5576161820784
+                ],
+                [
+                  2419.3692857531496,
+                  476.6450504073524
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 10012,
+            "opacity": 1,
+            "effect": 35,
+            "centerDistance": 5.254922270857023,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: JO206 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-einsteincross-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 40.1,
+          "hud": "05:20"
+        },
+        {
+          "visit": 50.1,
+          "hud": "05:10"
+        },
+        {
+          "visit": 60.1,
+          "hud": "05:00"
+        },
+        {
+          "visit": 70.1,
+          "hud": "04:50"
+        },
+        {
+          "visit": 80.1,
+          "hud": "04:40"
+        },
+        {
+          "visit": 90.1,
+          "hud": "04:30"
+        },
+        {
+          "visit": 100.1,
+          "hud": "04:20"
+        },
+        {
+          "visit": 110.1,
+          "hud": "04:10"
+        },
+        {
+          "visit": 120.1,
+          "hud": "04:00"
+        },
+        {
+          "visit": 130.1,
+          "hud": "03:50"
+        },
+        {
+          "visit": 140.1,
+          "hud": "03:40"
+        },
+        {
+          "visit": 150.1,
+          "hud": "03:30"
+        },
+        {
+          "visit": 160.1,
+          "hud": "03:20"
+        },
+        {
+          "visit": 170.1,
+          "hud": "03:10"
+        },
+        {
+          "visit": 180.1,
+          "hud": "03:00"
+        },
+        {
+          "visit": 190.1,
+          "hud": "02:50"
+        },
+        {
+          "visit": 200.1,
+          "hud": "02:40"
+        },
+        {
+          "visit": 210.1,
+          "hud": "02:30"
+        },
+        {
+          "visit": 220.1,
+          "hud": "02:20"
+        },
+        {
+          "visit": 230.1,
+          "hud": "02:10"
+        },
+        {
+          "visit": 240.1,
+          "hud": "02:00"
+        },
+        {
+          "visit": 250.1,
+          "hud": "01:50"
+        },
+        {
+          "visit": 260.1,
+          "hud": "01:40"
+        },
+        {
+          "visit": 270.1,
+          "hud": "01:30"
+        }
+      ]
+    }
+  },
+  "sunburst": {
+    "historical": "baseline-sunburst-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-sunburst-outbound-r2-b360-tag-cards",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 4.9929736509378175,
+            "progress": 0.07999999821186066,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 SEQUENCE ENDS IN 00:45",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 5.241143787013475,
+            "progress": 0.6399999856948853,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 SEQUENCE ENDS IN 00:18",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 5.501234962647039,
+            "progress": 0.6800000071525574,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 SEQUENCE ENDS IN 00:16",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.413980045825571,
+            "progress": 0.9979166388511658,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.414125221383362,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 DEPARTS IN 05:12",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "mainChordPx": 167.62271872413126,
+              "counterChordPx": 48.32012191053636,
+              "minKnotGapPx": 20.02145892352863,
+              "minCompanionGapPx": 4.841434381980015,
+              "centerToCounterPx": 159.12540510190405,
+              "principalKnotsPx": [
+                [
+                  720.1995136256091,
+                  300.4595996643821
+                ],
+                [
+                  693.8322475647818,
+                  292.5876510316046
+                ],
+                [
+                  666.4939713643998,
+                  286.111318503703
+                ],
+                [
+                  637.4565260287129,
+                  282.2502441842086
+                ],
+                [
+                  607.3734793163122,
+                  283.0371112494625
+                ],
+                [
+                  578.5123742214207,
+                  289.8854131842501
+                ],
+                [
+                  815.1752180812664,
+                  335.58171231635214
+                ],
+                [
+                  800.207316400147,
+                  322.28431645509846
+                ],
+                [
+                  783.7492372364334,
+                  310.4898861916432
+                ],
+                [
+                  766.4540994945213,
+                  299.8809012194348
+                ],
+                [
+                  836.2740699694513,
+                  365.72955109381815
+                ],
+                [
+                  516.6731044959063,
+                  483.55947140443925
+                ]
+              ]
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.414125116791223,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 DEPARTS IN 02:37",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "mainChordPx": 167.56459834236992,
+              "counterChordPx": 48.25920493022329,
+              "minKnotGapPx": 20.05170402332764,
+              "minCompanionGapPx": 4.847110772296293,
+              "centerToCounterPx": 159.0268530445376,
+              "principalKnotsPx": [
+                [
+                  720.145146250494,
+                  300.39976786878157
+                ],
+                [
+                  693.761997132665,
+                  292.5457139974211
+                ],
+                [
+                  666.4188464918653,
+                  286.09167712969344
+                ],
+                [
+                  637.3891366624572,
+                  282.25715953497394
+                ],
+                [
+                  607.3281173503952,
+                  283.0719776037476
+                ],
+                [
+                  578.5015337688865,
+                  289.9435413626416
+                ],
+                [
+                  815.2691998904389,
+                  335.4936770403089
+                ],
+                [
+                  800.268477360504,
+                  322.18769500894285
+                ],
+                [
+                  783.778391627116,
+                  310.39056104038343
+                ],
+                [
+                  766.4542323925907,
+                  299.7837574183022
+                ],
+                [
+                  836.4202854416262,
+                  365.67622695893357
+                ],
+                [
+                  516.7796352482379,
+                  483.4758143640432
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.4141248914561455,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "mainChordPx": 167.50027090243373,
+              "counterChordPx": 48.19770038370663,
+              "minKnotGapPx": 20.08159425936169,
+              "minCompanionGapPx": 4.852793872298962,
+              "centerToCounterPx": 158.9241068526511,
+              "principalKnotsPx": [
+                [
+                  720.087860032081,
+                  300.3400161328319
+                ],
+                [
+                  693.6898468962653,
+                  292.503890383106
+                ],
+                [
+                  666.3428904816042,
+                  286.07216679979985
+                ],
+                [
+                  637.3220478980174,
+                  282.2642004372793
+                ],
+                [
+                  607.2842058035324,
+                  283.10693525631734
+                ],
+                [
+                  578.4932067027278,
+                  290.00170518780374
+                ],
+                [
+                  815.3569016324591,
+                  335.40555620118135
+                ],
+                [
+                  800.3238397054098,
+                  322.0909973615078
+                ],
+                [
+                  783.8023017290307,
+                  310.2911850951449
+                ],
+                [
+                  766.4497280827976,
+                  299.6865975903313
+                ],
+                [
+                  836.5595839661044,
+                  365.62286375676644
+                ],
+                [
+                  516.8907501901563,
+                  483.3923771480161
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.42330488074858,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: BULLET CLUSTER 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-sunburst-inbound-r2-b3600-tag-cards",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.414125127744203,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "mainChordPx": 167.6637665863545,
+              "counterChordPx": 49.25250494989809,
+              "minKnotGapPx": 19.46080946409314,
+              "minCompanionGapPx": 4.7466203244123655,
+              "centerToCounterPx": 160.14481395684558,
+              "principalKnotsPx": [
+                [
+                  720.680062991829,
+                  301.49939033767515
+                ],
+                [
+                  694.7325011212621,
+                  293.3309349937451
+                ],
+                [
+                  667.6368934329619,
+                  286.48151501379016
+                ],
+                [
+                  638.6402808318215,
+                  282.17197475244814
+                ],
+                [
+                  608.361222732352,
+                  282.482418730779
+                ],
+                [
+                  579.0814902295255,
+                  288.92999798091773
+                ],
+                [
+                  812.6619532700062,
+                  337.0715090865171
+                ],
+                [
+                  798.3170524468612,
+                  323.92058039794637
+                ],
+                [
+                  782.4792174726325,
+                  312.17577251660833
+                ],
+                [
+                  765.7621414526702,
+                  301.5354113153245
+                ],
+                [
+                  832.7886773102404,
+                  366.64022451924
+                ],
+                [
+                  515.5837930122184,
+                  485.02472594186236
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.4141248812097444,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "mainChordPx": 167.663830259436,
+              "counterChordPx": 49.25246012846237,
+              "minKnotGapPx": 19.46084725753901,
+              "minCompanionGapPx": 4.746626362025613,
+              "centerToCounterPx": 160.14480284029344,
+              "principalKnotsPx": [
+                [
+                  720.6800594827355,
+                  301.49928953808205
+                ],
+                [
+                  694.7324621795069,
+                  293.33085060725045
+                ],
+                [
+                  667.6368289547559,
+                  286.4814518386693
+                ],
+                [
+                  638.6402019987081,
+                  282.171937691266
+                ],
+                [
+                  608.3611432228274,
+                  282.4824101212961
+                ],
+                [
+                  579.0814239678836,
+                  288.9300141029951
+                ],
+                [
+                  812.6621618897796,
+                  337.0713868158109
+                ],
+                [
+                  798.3172190682628,
+                  323.92044801173006
+                ],
+                [
+                  782.4793415529007,
+                  312.1756357691235
+                ],
+                [
+                  765.7622249803351,
+                  301.5352750448637
+                ],
+                [
+                  832.7889504519475,
+                  366.6401392489491
+                ],
+                [
+                  515.5838024081331,
+                  485.0246156870785
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.423682161937745,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: 3C 279 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-sunburst-outbound-r2-b3600-tag-wide",
+        "frames": {
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.414125112632695,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "mainChordPx": 167.50033805342082,
+              "counterChordPx": 48.19776270095435,
+              "minKnotGapPx": 20.0815645188948,
+              "minCompanionGapPx": 4.85278817857987,
+              "centerToCounterPx": 158.9242121427785,
+              "principalKnotsPx": [
+                [
+                  2000.0879166036225,
+                  300.340063703695
+                ],
+                [
+                  1973.689917740463,
+                  292.50392054122767
+                ],
+                [
+                  1946.3429645313925,
+                  286.07217517795874
+                ],
+                [
+                  1917.3221124914883,
+                  282.26418283414546
+                ],
+                [
+                  1887.2842467022472,
+                  283.1068903382066
+                ],
+                [
+                  1858.4932116449247,
+                  290.00163766297123
+                ],
+                [
+                  2095.3568151932527,
+                  335.4056302274063
+                ],
+                [
+                  2080.3237851026815,
+                  322.0910802980051
+                ],
+                [
+                  2063.802278096071,
+                  310.291271060442
+                ],
+                [
+                  2046.4497323933056,
+                  299.68668169593656
+                ],
+                [
+                  2116.5594469719085,
+                  365.6229025091424
+                ],
+                [
+                  1796.8906389021286,
+                  483.39245396166655
+                ]
+              ]
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.414124889466497,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "OBSERVING: SUNBURST ARC \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "mainChordPx": 167.5002752035495,
+              "counterChordPx": 48.197700867415314,
+              "minKnotGapPx": 20.08159459415511,
+              "minCompanionGapPx": 4.852793888491739,
+              "centerToCounterPx": 158.92410984942316,
+              "principalKnotsPx": [
+                [
+                  2000.0878559838957,
+                  300.34001981564285
+                ],
+                [
+                  1973.6898421478634,
+                  292.50389404884595
+                ],
+                [
+                  1946.3428850168489,
+                  286.07217045496054
+                ],
+                [
+                  1917.3220416834242,
+                  282.26420409077116
+                ],
+                [
+                  1887.2841988250793,
+                  283.106938919495
+                ],
+                [
+                  1858.4931990056486,
+                  290.0017088703043
+                ],
+                [
+                  2095.3569001811416,
+                  335.40555999081516
+                ],
+                [
+                  2080.3238378460946,
+                  322.0910011068493
+                ],
+                [
+                  2063.802299420088,
+                  310.29118880263053
+                ],
+                [
+                  2046.4497253024847,
+                  299.6866012656658
+                ],
+                [
+                  2116.5595830771003,
+                  365.6228676471717
+                ],
+                [
+                  1796.8907410422003,
+                  483.3923808834924
+                ]
+              ]
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 16499,
+            "opacity": 1,
+            "effect": 36,
+            "centerDistance": 6.423682274777536,
+            "progress": 1,
+            "hiddenGalaxy": -1,
+            "hud": "CRUISE: BULLET CLUSTER 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "clip": {
+      "label": "motion-sunburst-outbound-r2-b360-seek-at-clip-start-tag-cards",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 48.1,
+          "hud": "05:12"
+        },
+        {
+          "visit": 58.1,
+          "hud": "05:02"
+        },
+        {
+          "visit": 68.1,
+          "hud": "04:52"
+        },
+        {
+          "visit": 78.1,
+          "hud": "04:42"
+        },
+        {
+          "visit": 88.1,
+          "hud": "04:32"
+        },
+        {
+          "visit": 98.1,
+          "hud": "04:22"
+        },
+        {
+          "visit": 108.1,
+          "hud": "04:12"
+        },
+        {
+          "visit": 118.1,
+          "hud": "04:02"
+        },
+        {
+          "visit": 128.1,
+          "hud": "03:52"
+        },
+        {
+          "visit": 138.1,
+          "hud": "03:42"
+        },
+        {
+          "visit": 148.1,
+          "hud": "03:32"
+        },
+        {
+          "visit": 158.1,
+          "hud": "03:22"
+        },
+        {
+          "visit": 168.1,
+          "hud": "03:12"
+        },
+        {
+          "visit": 178.1,
+          "hud": "03:02"
+        },
+        {
+          "visit": 188.1,
+          "hud": "02:52"
+        },
+        {
+          "visit": 198.1,
+          "hud": "02:42"
+        },
+        {
+          "visit": 208.1,
+          "hud": "02:32"
+        },
+        {
+          "visit": 218.1,
+          "hud": "02:22"
+        },
+        {
+          "visit": 228.1,
+          "hud": "02:12"
+        },
+        {
+          "visit": 238.1,
+          "hud": "02:02"
+        },
+        {
+          "visit": 248.1,
+          "hud": "01:52"
+        },
+        {
+          "visit": 258.1,
+          "hud": "01:42"
+        },
+        {
+          "visit": 268.1,
+          "hud": "01:32"
+        },
+        {
+          "visit": 278.1,
+          "hud": "01:22"
+        }
+      ]
+    }
+  }
+}

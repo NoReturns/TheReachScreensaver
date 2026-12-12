@@ -7,7 +7,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
@@ -15,21 +15,23 @@ const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const landmarkBatch = batch === '04c-5';
 const v13LandmarkBatch = batch === '04c-6';
+const lensBatch = batch === '04c-13';
 const radioBatch = batch === '04c-12';
 const gasBatch = batch === '04c-11';
 const morphologyBatch = batch === '04c-10';
 const spectralBatch = batch === '04c-9';
-const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch;
+const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch;
 const surveyBatch = batch === '04c-7';
 const cameraLed = batch.startsWith('04c-');
 const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12 } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13 } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
   : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
     'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
+  : lensBatch ? ['l-v14-einsteincross', 'l-v14-sunburst']
   : radioBatch ? ['l-v14-abell3376', 'l-v14-herculesa', 'l-v14-3c273']
   : gasBatch ? ['l-v14-ngc1275', 'l-v14-hannysvoorwerp', 'l-v14-abell1367']
   : morphologyBatch ? ['l-v14-ugc3697', 'l-v14-ngc5291', 'l-v14-ngc6240']
@@ -50,6 +52,7 @@ const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', '
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
   : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
+  : lensBatch ? camera04C13.CAMERA_OBSERVATIONS_04C13
   : radioBatch ? camera04C12.CAMERA_OBSERVATIONS_04C12
   : gasBatch ? camera04C11.CAMERA_OBSERVATIONS_04C11
   : morphologyBatch ? camera04C10.CAMERA_OBSERVATIONS_04C10
@@ -63,7 +66,7 @@ const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
+const previous = lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
   : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
@@ -121,6 +124,13 @@ const panoramaFrames = [];
 const max = timing.REACH_TIMING_LIMITS.dwell;
 assert.equal(max, 3600);
 for (const id of ids) {
+  if (lensBatch) {
+    const field = lensAstronomy.REACH_LENS_ASTRONOMY.find(row => row.destinationId === id);
+    assert.equal(field.navigationPlane, 'lens');
+    const redshifts = [field.lens.observation.redshift, field.source.observation.redshift];
+    assert.deepEqual(redshifts, id === 'l-v14-einsteincross' ? [.0394, 1.695] : [.443, 2.3703]);
+    (report.lensFields ??= {})[id] = { navigationPlane: field.navigationPlane, redshifts };
+  }
   const historical = recipes.selectRecipe(id);
   const candidate = recipes.selectRecipe(id, channel);
   const motion = subjectMotionResolver.subjectMotion(candidate.observation.motion);
@@ -275,7 +285,12 @@ for (const id of ids) {
         } else {
           const angle = subjectMotionResolver.subjectCameraDegrees(motion, dwell, dwell);
           assert.equal(subjectMotionResolver.subjectCameraDegrees(motion, 0, dwell), 0);
-          assert.ok(motion.camera && dwell ? angle > 0 && angle <= motion.camera.maxDegrees : angle === 0);
+          if (lensBatch && dwell) {
+            // The final multiply/divide can round the 0.4 degree limit up by one ULP.
+            const { maxDegrees, degreesPerSecond, rampSeconds } = motion.camera;
+            const expected = Math.min(maxDegrees, degreesPerSecond * (dwell - Math.min(rampSeconds, dwell / 2)));
+            assert.ok(angle > 0 && Math.abs(angle - expected) <= Number.EPSILON * expected);
+          } else assert.ok(motion.camera && dwell ? angle > 0 && angle <= motion.camera.maxDegrees : angle === 0);
           Object.assign(row, { observationArcDegrees: angle, terminalCard: card(motion, 1) });
           if (budget === max) panoramaFrames.push(frame);
         }

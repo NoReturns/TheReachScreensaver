@@ -1,0 +1,42 @@
+{
+  "universeSource": {
+    "src/reach/ReachRecipeRevisions.ts": "225b146ba12bb7b03d06e974f14a497745865616162894389d41f60fa4e4949f",
+    "src/reach/recipes/V17SubjectMotion.ts": "83cdb33cff4a47206d16666f6f24dd91ccfff004bf2991abf153a95886459a19",
+    "src/reach/recipes/CameraObservation04C13.ts": "69c2fc7cbdd20904c468c0d2ea505a9a8c939af2f34bcc93930ca2cb7d178b57"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "3dd4d5a2a36b18eb1f2cd3452945b6554ccfa938dd69ae0a30759f0f01bcb7a9",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "3d4a23eb087133d156abee9ada46411dbe98a3ce12e2d2b270c3810c7784f45e",
+    "DeveloperTools/test-reach-recipes.mjs": "9154078770d32c7050510eca44aa41b522c6d8edce833cc8505a8e87797658a3",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "9f743272bd5245c9d1f687232f9f79ed9888ba7157f72a26cb53a93e03bb183a",
+    "DeveloperTools/remediation04-stage04c-13/capture.py": "4f8f3931e9ff26f319435fb8b18b5546f8d776cafd55667a4adf14342ee43c47",
+    "DeveloperTools/remediation04-stage04c-13/package-review.py": "aa23a4e56afe17d79c000a4dae838f3837da0d51b06cf69f26d8a35ee65b3f08"
+  },
+  "reusedLandmarkProbeSha256": "b651ff114d51f17b2401c89065156c4bc9f7dafafbef501bab3ec424e614b8e3",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "1f12cebdeaba7de9b36e173a3b9b9682c4e1f5d907c073756c0a7a85d99e8093"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "d64b795772fbec7ae5077a81e8d3e0fb56489de08837b7a1a863038d48271d03"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "af79cf7e2b5dee1ce6e04e77e522889f72eec577c1d8cf924ca99a9a843fb21a"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "d64b795772fbec7ae5077a81e8d3e0fb56489de08837b7a1a863038d48271d03"
+    }
+  },
+  "archiveSha256": "871b349af8f7bda15c5760230f1fde2dee7d698b51f89e03dc467cdb05d3b443",
+  "media": {
+    "einsteincross-board.jpg": "793d945de0ac90abe8245c27e7f267bc3fc049efe67be524993dc6f5ca28c2a4",
+    "einsteincross-motion.webp": "961c2ab2596e86a0b9315dffb31879fc9c9ceb801a8e6fa3eda14352e6bda984",
+    "sunburst-board.jpg": "c97cafd8f33aa7480cb0daa02308658fade5d4a43f3404089704b805e5f694bc",
+    "sunburst-motion.webp": "2b80db02f6e71676d520672edc9e589a25ff545eb89b264cb9aa1a98bdef5005"
+  }
+}

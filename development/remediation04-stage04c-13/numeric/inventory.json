@@ -1,0 +1,42 @@
+{
+  "Universe": {
+    "baseCommit": "8dffed772655a634ba061aa0a23b879cd92e124d",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C13.ts"
+    ],
+    "changedFileCount": 3
+  },
+  "Screensaver": {
+    "baseCommit": "1f7b95f39aad89f166601f1cc6aca1d59fead8c5",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-13/capture.py",
+      "DeveloperTools/remediation04-stage04c-13/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-13.md",
+      "development/remediation04-stage04c-13/README.md",
+      "development/remediation04-stage04c-13/numeric/browser-review.json",
+      "development/remediation04-stage04c-13/numeric/inventory.json",
+      "development/remediation04-stage04c-13/numeric/protected-state.json",
+      "development/remediation04-stage04c-13/numeric/provenance.json",
+      "development/remediation04-stage04c-13/numeric/roster.json",
+      "development/remediation04-stage04c-13/numeric/validation.json",
+      "development/remediation04-stage04c-13/visual-review/einsteincross-board.jpg",
+      "development/remediation04-stage04c-13/visual-review/einsteincross-motion.webp",
+      "development/remediation04-stage04c-13/visual-review/sunburst-board.jpg",
+      "development/remediation04-stage04c-13/visual-review/sunburst-motion.webp"
+    ],
+    "changedFileCount": 19
+  }
+}

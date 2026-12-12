@@ -271,6 +271,12 @@ visual review. With owner authorization, canonical Universe fast-forwarded
 to `77b1a92`. D-H uses the isolated version 10 journey key. Hercules A at
 token 176 remains the turnaround for the 250-destination route and
 immediate remediation. Installed V17 remains the production control.
+Long-term direction only. The eventual deep-universe expansion will
+culminate with the CMB last-scattering region (the source of the observed
+background photons) and the observable particle horizon (the causal
+limit), followed by The Journey Home. These are distinct. No expansion,
+route change or finale development is authorized. Retain every Hercules A
+visual and technical obligation.
 Carry forward all Audit 01 and Audit 02 production gates.
 [Development closeout](REACH-V17-AUDIT-02-DH-CLOSEOUT.md).
 
@@ -791,6 +797,17 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-12 report](REACH-V17-REMEDIATION-04-STAGE-04C-12.md) /
        [roster](remediation04-stage04c-12/numeric/roster.json) /
        [review package](remediation04-stage04c-12/README.md).
+     - **Stage 04C-13 - V14 gravitational lenses** (Aster technically accepted).
+       Isolated candidate-04c-13 retains the Einstein Cross and Sunburst
+       Arc lens fields. Of 110 recipes, 68 implemented, 68 technically
+       accepted, zero awaiting technical review and 42 remaining.
+       Keep all Stage 06 checks and the 04D checklist obligation above.
+       Check all four images against the nucleus and the repeated knots
+       and faint counterarc against the cluster in native views.
+       Owner-native acceptance pending. Zero production approvals.
+       [Stage 04C-13 report](REACH-V17-REMEDIATION-04-STAGE-04C-13.md) /
+       [roster](remediation04-stage04c-13/numeric/roster.json) /
+       [review package](remediation04-stage04c-13/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
@@ -1186,7 +1203,7 @@ The accepted V15 implementation was committed locally in Screensaver
 
 V15 adds 22 curated encounters at numeric tokens 185-206 and retains every
 token from V14. The production voyage has 207 unique stops and 412 directed
-legs. Hercules A is the permanent turnaround at token 176. The modeled
+legs. Hercules A is the V17 turnaround at token 176. The modeled
 midpoint round trip is 65 h 36 min 44 s. The closeout audited all Earth
 distances and documented the separate light-travel and route conventions.
 
