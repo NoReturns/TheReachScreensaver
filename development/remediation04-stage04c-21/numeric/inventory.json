@@ -1,0 +1,49 @@
+{
+  "Universe": {
+    "baseCommit": "777dd9c4b0e951d97c0c89c22c4abbcddf88f59e",
+    "indexClean": true,
+    "modified": [
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C21.ts"
+    ],
+    "changedFileCount": 3
+  },
+  "Screensaver": {
+    "baseCommit": "ad630b52c3f7baffb730c6b9ec59aac3103ac24e",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-21/capture.py",
+      "DeveloperTools/remediation04-stage04c-21/identity.js",
+      "DeveloperTools/remediation04-stage04c-21/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-21.md",
+      "development/remediation04-stage04c-21/README.md",
+      "development/remediation04-stage04c-21/numeric/browser-review.json",
+      "development/remediation04-stage04c-21/numeric/inventory.json",
+      "development/remediation04-stage04c-21/numeric/protected-state.json",
+      "development/remediation04-stage04c-21/numeric/provenance.json",
+      "development/remediation04-stage04c-21/numeric/roster.json",
+      "development/remediation04-stage04c-21/numeric/validation.json",
+      "development/remediation04-stage04c-21/visual-review/bullet-board.jpg",
+      "development/remediation04-stage04c-21/visual-review/bullet-motion.webp",
+      "development/remediation04-stage04c-21/visual-review/cloud9-board.jpg",
+      "development/remediation04-stage04c-21/visual-review/cloud9-motion.webp",
+      "development/remediation04-stage04c-21/visual-review/df2-board.jpg",
+      "development/remediation04-stage04c-21/visual-review/df2-motion.webp",
+      "development/remediation04-stage04c-21/visual-review/j0313-board.jpg",
+      "development/remediation04-stage04c-21/visual-review/j0313-motion.webp",
+      "development/remediation04-stage04c-21/visual-review/quipu-board.jpg",
+      "development/remediation04-stage04c-21/visual-review/quipu-motion.webp"
+    ],
+    "changedFileCount": 26
+  }
+}

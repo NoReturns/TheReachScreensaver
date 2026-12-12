@@ -912,6 +912,19 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-20 report](REACH-V17-REMEDIATION-04-STAGE-04C-20.md) /
        [roster](remediation04-stage04c-20/numeric/roster.json) /
        [review package](remediation04-stage04c-20/README.md).
+     - **Stage 04C-21 - shared V14 shots** (technically accepted).
+       Cumulative candidate-04c-21 adds Quipu, Bullet Cluster, NGC 1052-DF2,
+       J0313-1806 and Cloud-9. 96 implemented, 96 technically accepted,
+       0 awaiting review, 14 remaining. Owner-native acceptance pending.
+       Zero production approvals. At 04D merge all inherited and new
+       obligations into one deduplicated Stage 06 checklist including
+       sustained apparent size and late arrival comprehension throughout.
+       Retain camera-bound floating-point assertion audit, navigation vs
+       presentation distance card consolidation, FRB locator as reference
+       only for AT2018cow, and earlier semantic journey verification.
+       [Stage 04C-21 report](REACH-V17-REMEDIATION-04-STAGE-04C-21.md) /
+       [roster](remediation04-stage04c-21/numeric/roster.json) /
+       [review package](remediation04-stage04c-21/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

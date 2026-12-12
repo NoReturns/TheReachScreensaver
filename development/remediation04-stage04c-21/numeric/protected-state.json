@@ -1,0 +1,20 @@
+{
+  "checkedUtc": "2026-12-12T16:45:24+00:00",
+  "baseline": "artifacts\\v17-remediation04-stage04c-20\\final-full.json",
+  "baselineFiles": 11988,
+  "currentFiles": 11988,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {},
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": null,
+  "developmentMarkerHits": [],
+  "ownerSettingsMatch": true,
+  "headlessStageProfiles": [
+    1880,
+    8220
+  ],
+  "continuity": "11988/11988 matches to 04C-20. Earlier semantic journey verification remains open."
+}

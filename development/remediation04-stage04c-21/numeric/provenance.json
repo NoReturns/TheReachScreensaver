@@ -1,0 +1,49 @@
+{
+  "universeSource": {
+    "src/reach/ReachRecipeRevisions.ts": "ab11d4552ec88557c7aef79eeaace271aa245d094105597ba1c569c4d5bb8d86",
+    "src/reach/recipes/V17SubjectMotion.ts": "e5f023717c87f771915acba654720e197bea70980cbf0cd97c058eb6278e3686",
+    "src/reach/recipes/CameraObservation04C21.ts": "e29fe0097e0fa41ed18ea01cac8c7c295a077449db331caac0c00578a8f4c080"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "5e9283aa1a25d44eb1e2c9cfbe2974b44f02542f1dcaa77e1de61ca51ece84a1",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "f67e394ffe3973de2b857cc21b3c653a86a4df9299a5856f6abda288563446e5",
+    "DeveloperTools/test-reach-recipes.mjs": "0eb8445ef8907275b67a00bc2135312cc1480783b369241dd5ef041999a9cf93",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "ac8cda4205cc56d638ec1737dac602b31e927e0212d270d9f40682d470e0cad5",
+    "DeveloperTools/remediation04-stage04c-21/capture.py": "0d311142d2b4b17ef98bd98af1efadc206d56ed35e3527ce18bc902d45680114",
+    "DeveloperTools/remediation04-stage04c-21/identity.js": "56d0c2d29ede5d8212353b808c2846e015c556797f204714d3453c865e4be11b",
+    "DeveloperTools/remediation04-stage04c-21/package-review.py": "2fa3781f25e20b256140338f8b243987a9328933cf2e8b7b44c81b196f17a1c3"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "4f849db5ac5037a92ce86f615f03dca0cd99f6ec8de8de89fce63c1b62a477de"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "4746d00218c2e60f0c4df738a2a2932c950930e52fbf928f9e1711340348bdc1"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "98914d4886fdc78620b8ccff0f4e9408bbdb9f4572bbcb0eb7e5684b91c75b0c"
+    }
+  },
+  "captureBuilds": {
+    "allCandidates": "candidateReview",
+    "baseline": "checkpointReview"
+  },
+  "archiveSha256": "565816df24dcd4960389701d894006da3c1ae3df1ececa7f4cf785ed7a17e793",
+  "media": {
+    "bullet-board.jpg": "b39a9601ace1a50674950ad845d1e4f13c5ba4c27aa1b41e4be7e4e17960a118",
+    "bullet-motion.webp": "1cd85f55c8e81d09408c4de07f9c36a147b5645084f5957079293c4326380655",
+    "cloud9-board.jpg": "ce1c7a43a88f294cfc8f55f759427f26e9079492262b181ddcac19cf5656751c",
+    "cloud9-motion.webp": "73cfe81a03f577a3cc7fbf84ad142309c77c422456bcfa577a45eb273e640aa4",
+    "df2-board.jpg": "789043d346a38c19a2f2a04a3f4e7ac4e4c166e481d96614a0b94d31cb957642",
+    "df2-motion.webp": "b7c422677ed2b37523d4addf0d949718ff29bd52bcbfff1426027b7a1ce2131a",
+    "j0313-board.jpg": "8776c13ec9d0ad340da2ebff971b28376d555aa2578c719e1c38d00237dcc4c2",
+    "j0313-motion.webp": "31ff618f039e8ddeeeedee5a4bdc601ac4f3b03d151c6078e370761e97568280",
+    "quipu-board.jpg": "6169c4eecf9c09b1f18fb4143095590109d83e57b953fd3a30b488117ea8a975",
+    "quipu-motion.webp": "e32c62e39b62a44587734793648e075fb0c63699c8b7dcc954652fcf12c2e1bd"
+  }
+}
