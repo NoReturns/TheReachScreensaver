@@ -1,0 +1,20 @@
+{
+  "checkedUtc": "2026-12-12T16:31:31+00:00",
+  "baseline": "artifacts\\v17-remediation04-stage04c-19\\final-full.json",
+  "baselineFiles": 11988,
+  "currentFiles": 11988,
+  "unreadable": 0,
+  "installedManifest": "105 / 105",
+  "windowsSelectionMatchesBaseline": true,
+  "changedPathsByArea": {},
+  "installedOrRollbackChanged": 0,
+  "developmentMarkersInOwnerData": 0,
+  "latestChangedFileWriteUtc": null,
+  "developmentMarkerHits": [],
+  "ownerSettingsMatch": true,
+  "headlessStageProfiles": [
+    24456,
+    22132
+  ],
+  "continuity": "All paths and hashes match 04C-19. Earlier semantic journey verification remains open."
+}

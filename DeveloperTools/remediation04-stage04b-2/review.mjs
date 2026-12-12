@@ -43,7 +43,7 @@ const SUBJECTS = {
 const args = process.argv.slice(2);
 const option = (name, fallback) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : fallback; };
 const batch = option('batch', '04b-2');
-if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16', '04c-17', '04c-18', '04c-19'].includes(batch)) throw new Error('Unknown --batch');
+if (!['04b-2', '04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15', '04c-16', '04c-17', '04c-18', '04c-19', '04c-20'].includes(batch)) throw new Error('Unknown --batch');
 const dated = batch === '04b-3';
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
@@ -51,6 +51,7 @@ const secondCameraBatch = batch === '04c-2';
 const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const v13LandmarkBatch = batch === '04c-6';
+const v13Stage4Batch = batch === '04c-20';
 const v15Batch = batch === '04c-19';
 const fineBatch = batch === '04c-18';
 const legacyBatch = batch === '04c-17';
@@ -62,7 +63,7 @@ const radioBatch = batch === '04c-12';
 const gasBatch = batch === '04c-11';
 const morphologyBatch = batch === '04c-10';
 const spectralBatch = batch === '04c-9';
-const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch || galaxyBatch || stage3Batch || legacyBatch || v15Batch || fineBatch;
+const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch || galaxyBatch || stage3Batch || legacyBatch || v13Stage4Batch || v15Batch || fineBatch;
 const surveyBatch = batch === '04c-7';
 const landmarkBatch = batch === '04c-5' || v13LandmarkBatch || surveyBatch || bandBatch;
 const cameraLed = batch.startsWith('04c-');
@@ -212,6 +213,8 @@ const projectionProbe = args.includes('--projection-probe');
 if (projectionProbe && (!thirdCameraBatch || !['ngc55', 'ngc3314'].includes(subjectName)))
   throw new Error('Projection probe requires Stage 04C-3 NGC 55 or NGC 3314');
 const subjects = dated ? datedSubjects : periodic ? periodicSubjects : specialized ? specializedSubjects
+  : v13Stage4Batch ? { boomerang: { id: 'l-v13-boomerang', beat: .34 },
+      circinusmasers: { id: 'l-v13-circinusmasers', beat: .69 }, frb20200120e: { id: 'l-v13-frb20200120e', beat: .74 } }
   : v15Batch ? { holmberg2x1: { id: 'l-v15-holmberg2x1', beat: .74 },
       at2022cmc: { id: 'l-v15-at2022cmc', beat: .49 }, at2018cow: { id: 'l-v15-at2018cow', beat: .15 } }
   : fineBatch ? { llpegasi: { id: 'l-v17-llpegasi', beat: .48 }, pa30: { id: 'l-v17-pa30', beat: .46 } }
@@ -289,7 +292,8 @@ if (specialized) {
 }
 if (cameraLed) {
   const beats = { 'demo-view': D * subject.beat, 'demo-final': D - .1 };
-  if (spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || galaxyBatch || stage3Batch || legacyBatch || v15Batch || fineBatch) Object.assign(beats, { 'demo-early': D * .08, 'demo-reveal': D * .64 });
+  if (spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || galaxyBatch || stage3Batch || legacyBatch || v13Stage4Batch || v15Batch || fineBatch) Object.assign(beats, { 'demo-early': D * .08, 'demo-reveal': D * .64 });
+  if (v13Stage4Batch && subjectName === 'frb20200120e') beats['demo-reveal'] = D * .40;
   if (observingBatch) Object.assign(beats, { 'demo-early': D * .08,
     'demo-reveal': D * (subjectName === 'barnard68' ? .85 : .37) });
   POINTS.baseline = { ...beats, 'dwell-view': D + W / 2 };
@@ -297,7 +301,7 @@ if (cameraLed) {
     'dwell-final': observationSeconds - .1, 'departure-0s': observationSeconds + .1 };
   POINTS.endpoint = { 'dwell-final': observationSeconds - .1 };
   if ((secondCameraBatch || thirdCameraBatch || fourthCameraBatch || landmarkBatch) && observationSeconds > D + 8) POINTS.endpoint['card-clearance'] = observationSeconds - 8;
-  if ((galaxyBatch || stage3Batch || legacyBatch || v15Batch) && observationSeconds > D + 26) {
+  if ((galaxyBatch || stage3Batch || legacyBatch || v15Batch || v13Stage4Batch) && observationSeconds > D + 26) {
     Object.assign(POINTS.chronology, { 'overview': D + 25 });
     Object.assign(POINTS.endpoint, { 'overview': D + 25 });
   }
@@ -345,9 +349,9 @@ config.revision = 'r04s' + batch + '-review-' + subjectName + '-' + observationS
 for (const ruleSet of Object.values(config.ruleSets))
   (ruleSet.destinationOverrides ??= {})[subject.id] = { observationSeconds: [observationSeconds, observationSeconds] };
 const configText = JSON.stringify(config);
-const dist = resolve(root, process.env[v15Batch ? 'STAGE04C19_DIST' : fineBatch ? 'STAGE04C18_DIST' : legacyBatch ? 'STAGE04C17_DIST' : stage3Batch ? 'STAGE04C16_DIST' : galaxyBatch ? 'STAGE04C15_DIST' : observingBatch ? 'STAGE04C14_DIST' : lensBatch ? 'STAGE04C13_DIST' : radioBatch ? 'STAGE04C12_DIST' : gasBatch ? 'STAGE04C11_DIST' : morphologyBatch ? 'STAGE04C10_DIST' : spectralBatch ? 'STAGE04C9_DIST' : bandBatch ? 'STAGE04C8_DIST' : surveyBatch ? 'STAGE04C7_DIST' : v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
+const dist = resolve(root, process.env[v13Stage4Batch ? 'STAGE04C20_DIST' : v15Batch ? 'STAGE04C19_DIST' : fineBatch ? 'STAGE04C18_DIST' : legacyBatch ? 'STAGE04C17_DIST' : stage3Batch ? 'STAGE04C16_DIST' : galaxyBatch ? 'STAGE04C15_DIST' : observingBatch ? 'STAGE04C14_DIST' : lensBatch ? 'STAGE04C13_DIST' : radioBatch ? 'STAGE04C12_DIST' : gasBatch ? 'STAGE04C11_DIST' : morphologyBatch ? 'STAGE04C10_DIST' : spectralBatch ? 'STAGE04C9_DIST' : bandBatch ? 'STAGE04C8_DIST' : surveyBatch ? 'STAGE04C7_DIST' : v13LandmarkBatch ? 'STAGE04C6_DIST' : landmarkBatch ? 'STAGE04C5_DIST' : fourthCameraBatch ? 'STAGE04C4_DIST' : thirdCameraBatch ? 'STAGE04C3_DIST' : secondCameraBatch ? 'STAGE04C2_DIST' : cameraLed ? 'STAGE04C1_DIST' : specialized ? 'STAGE04B5_DIST'
   : periodic ? 'STAGE04B4_DIST' : dated ? 'STAGE04B3_DIST' : 'STAGE04B2_DIST']
-  ?? resolve(artifacts, v15Batch ? 'app-centered/dist' : fineBatch ? 'app-right/dist' : legacyBatch || stage3Batch || galaxyBatch || observingBatch || lensBatch || radioBatch || gasBatch || morphologyBatch || spectralBatch ? 'app-cards/dist' : bandBatch ? 'app-review/dist' : landmarkBatch ? 'app-final/dist'
+  ?? resolve(artifacts, v13Stage4Batch ? 'app-right/dist' : v15Batch ? 'app-centered/dist' : fineBatch ? 'app-right/dist' : legacyBatch || stage3Batch || galaxyBatch || observingBatch || lensBatch || radioBatch || gasBatch || morphologyBatch || spectralBatch ? 'app-cards/dist' : bandBatch ? 'app-review/dist' : landmarkBatch ? 'app-final/dist'
     : specialized || cameraLed ? 'app/dist' : dated ? 'app-review-final/dist' : 'app-candidate/dist'));
 // Fault injection for the readiness candidate: delay or withhold the irregular-shape worker script.
 let workerRequests = 0;
@@ -429,11 +433,11 @@ try {
     source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-3/projection-probe.js'), 'utf8'),
   }, sessionId);
   const landmarkProbe = landmarkBatch && revision === 2 && (mode === 'capture'
-    || ((v15Batch || fineBatch) && mode === 'motion')
+    || ((v13Stage4Batch || v15Batch || fineBatch) && mode === 'motion')
     || (legacyBatch && subjectName === 'polar' && mode === 'motion'));
   if (landmarkProbe) await cdp.call('Page.addScriptToEvaluateOnNewDocument', {
     source: readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-5/landmark-probe.js'), 'utf8')
-      + (v15Batch || fineBatch || legacyBatch || stage3Batch || galaxyBatch ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-15/masks.js'), 'utf8') : '')
+      + (v13Stage4Batch || v15Batch || fineBatch || legacyBatch || stage3Batch || galaxyBatch ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-15/masks.js'), 'utf8') : '')
       + (legacyBatch ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-17/catalogue.js'), 'utf8') : '')
       + (fineBatch ? readFileSync(resolve(root, 'DeveloperTools/remediation04-stage04c-18/layers.js'), 'utf8') : ''),
   }, sessionId);
@@ -459,7 +463,7 @@ try {
     return js(`new Promise(resolve => {
       __landmarkProbe.draws = [];
       delete __landmarkProbe.catalogue;
-      ${v15Batch || fineBatch ? '__landmarkProbe.layers = []; delete __landmarkProbe.landmarkHide; delete __landmarkProbe.galaxyHide;' : ''}
+      ${v13Stage4Batch || v15Batch || fineBatch ? '__landmarkProbe.layers = []; delete __landmarkProbe.landmarkHide; delete __landmarkProbe.galaxyHide;' : ''}
       ${legacyBatch ? '__landmarkProbe.clouds = []; delete __landmarkProbe.local;' : ''}
       const end = performance.now() + 1500;
       function afterDraw() {

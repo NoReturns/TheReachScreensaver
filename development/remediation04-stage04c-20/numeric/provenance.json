@@ -1,0 +1,49 @@
+{
+  "universeSource": {
+    "src/main.ts": "7c60b623e46dd6293070d4c41e33e6bd09ef3c3c3427056014c3934ae5f82cb0",
+    "src/reach/ReachRecipeRevisions.ts": "073a5b4ef19dfab6f6c35f5645e77125fd21e8ce5626677524df41cc22bb7be3",
+    "src/reach/recipes/V17SubjectMotion.ts": "8fc9ca7eb534c4f3fe9d2bf885380c574d26bf58132c6108661f07bdb2289b8d",
+    "src/reach/recipes/CameraObservation04C20.ts": "027190ce9d829aaa8cc68814914326be776168e2bfa7c6fac8db1c4ba2002b8c"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "8b956388337dedef76a5c5e62c1d5751e169d12cf2df548cd1b7b1805517950f",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "7afc0d4d99f3fcbb3427bd0848147fdf0b7dae6eef545574dfafe4736a8894c5",
+    "DeveloperTools/test-reach-recipes.mjs": "2bfa1d3c3c761fadca6db26925ca52149e4815c7ee49c970f86b26bc4c9d79d6",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "09fd8c5a95a88c8d75d46fb7558222a289f5a968dd5d8f12b1a1a7c671053451",
+    "DeveloperTools/remediation04-stage04c-20/capture.py": "365eed6f42f318f8d829576b47fdb8a2cc28e8905544a81c9fd1161a28a164e3",
+    "DeveloperTools/remediation04-stage04c-20/package-review.py": "0d1e64200352f95613a5d1a1ae44c5158fb6c76d63b8d477d0ea6f8be966488d"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "58b4c864bb038c700a4de9d4559d6909158d88d4f06280f5c8f58441d3ffa87d"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "4f849db5ac5037a92ce86f615f03dca0cd99f6ec8de8de89fce63c1b62a477de"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "2d515d127b60af55a867dd1011cbea20c0f72299217f248a8d2eb65af7034bd0"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "4f849db5ac5037a92ce86f615f03dca0cd99f6ec8de8de89fce63c1b62a477de"
+    }
+  },
+  "captureBuilds": {
+    "allCandidates": "candidateReview",
+    "baseline": "checkpointReview"
+  },
+  "archiveSha256": "13fece62ffc4d82762694b9e04b20eda1480dfa131fc2d70f4d852708c813379",
+  "media": {
+    "boomerang-board.jpg": "b02ce0298faad50f8391947e62278adab16bc0731f440465a4ee175484176812",
+    "boomerang-motion.webp": "db8034a12eecd20b764a8646d996c8f32aa358d53a888e40787cb53d15aab5b5",
+    "circinusmasers-board.jpg": "f5615698ceebd847bd7018c1ef995e80f1005e27fa24334b62edb905d9daabde",
+    "circinusmasers-motion.webp": "07d7424e19eb7309285b109a80da7bf7cfe827441f2702a19eabab2ebdc70743",
+    "frb20200120e-board.jpg": "7b5e0323cad2aefa09a56239650d963679272522886bf1bb41fc651994ff4f1c",
+    "frb20200120e-motion.webp": "f606a4642791efcd736581427f41a6618de9a95d9f9c755896d114024c7b6651"
+  }
+}

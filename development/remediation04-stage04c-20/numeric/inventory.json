@@ -1,0 +1,45 @@
+{
+  "Universe": {
+    "baseCommit": "f2c11acd52a13d4cd6797b0ccb56657b47fd990e",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C20.ts"
+    ],
+    "changedFileCount": 4
+  },
+  "Screensaver": {
+    "baseCommit": "6878ffa91ec8998c3292e905912cd5146da8dd34",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-20/capture.py",
+      "DeveloperTools/remediation04-stage04c-20/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-20.md",
+      "development/remediation04-stage04c-20/README.md",
+      "development/remediation04-stage04c-20/numeric/browser-review.json",
+      "development/remediation04-stage04c-20/numeric/inventory.json",
+      "development/remediation04-stage04c-20/numeric/protected-state.json",
+      "development/remediation04-stage04c-20/numeric/provenance.json",
+      "development/remediation04-stage04c-20/numeric/roster.json",
+      "development/remediation04-stage04c-20/numeric/validation.json",
+      "development/remediation04-stage04c-20/visual-review/boomerang-board.jpg",
+      "development/remediation04-stage04c-20/visual-review/boomerang-motion.webp",
+      "development/remediation04-stage04c-20/visual-review/circinusmasers-board.jpg",
+      "development/remediation04-stage04c-20/visual-review/circinusmasers-motion.webp",
+      "development/remediation04-stage04c-20/visual-review/frb20200120e-board.jpg",
+      "development/remediation04-stage04c-20/visual-review/frb20200120e-motion.webp"
+    ],
+    "changedFileCount": 21
+  }
+}
