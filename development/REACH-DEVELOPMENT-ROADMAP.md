@@ -824,6 +824,21 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
        [Stage 04C-14 report](REACH-V17-REMEDIATION-04-STAGE-04C-14.md) /
        [roster](remediation04-stage04c-14/numeric/roster.json) /
        [review package](remediation04-stage04c-14/README.md).
+     - **Stage 04C-15 - Stage 3 galaxies** (Aster technically accepted).
+       Cumulative candidate-04c-15 adds Centaurus A, M87, Fornax A,
+       Antennae, Tadpole and Hoag's Object. 76 implemented, 76 technically
+       accepted, zero awaiting review, 34 remaining. Owner-native artistic
+       acceptance pending. Zero production endpoint approvals.
+       At 04D retain the single deduplicated Stage 06 checklist and
+       audit camera-bound floating-point assertions without refactoring.
+       Include both tidal moves, demonstration card clearance, M87 host
+       isolation, lane, lobe and ring contrast and both turnaround legs.
+       Gate A reconciled 82 profile/log differences with ordinary playback
+       and decoded V17 progression. Retain this exception without claiming
+       full hash identity. Establish a separate baseline after checkpoint.
+       [Stage 04C-15 report](REACH-V17-REMEDIATION-04-STAGE-04C-15.md) /
+       [roster](remediation04-stage04c-15/numeric/roster.json) /
+       [review package](remediation04-stage04c-15/README.md).
 5. **Stage 05 - ordinary encounter modernization.**
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin

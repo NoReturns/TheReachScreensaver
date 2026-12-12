@@ -7,7 +7,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 
 const batch = process.argv[3] ?? '04b-3';
-assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14'].includes(batch));
+assert.ok(['04b-3', '04b-4', '04b-5', '04c-1', '04c-2', '04c-3', '04c-4', '04c-5', '04c-6', '04c-7', '04c-8', '04c-9', '04c-10', '04c-11', '04c-12', '04c-13', '04c-14', '04c-15'].includes(batch));
 const periodic = batch === '04b-4';
 const specialized = batch === '04b-5';
 const secondCameraBatch = batch === '04c-2';
@@ -15,23 +15,25 @@ const thirdCameraBatch = batch === '04c-3';
 const fourthCameraBatch = batch === '04c-4';
 const landmarkBatch = batch === '04c-5';
 const v13LandmarkBatch = batch === '04c-6';
+const galaxyBatch = batch === '04c-15';
 const observingBatch = batch === '04c-14';
 const lensBatch = batch === '04c-13';
 const radioBatch = batch === '04c-12';
 const gasBatch = batch === '04c-11';
 const morphologyBatch = batch === '04c-10';
 const spectralBatch = batch === '04c-9';
-const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch;
+const bandBatch = batch === '04c-8' || spectralBatch || morphologyBatch || gasBatch || radioBatch || lensBatch || observingBatch || galaxyBatch;
 const surveyBatch = batch === '04c-7';
 const cameraLed = batch.startsWith('04c-');
 const validateEndpointTransport = specialized || cameraLed;
 const out = resolve(process.argv[2] ?? resolve(host, 'artifacts/v17-remediation04-stage' + batch, 'timing.json'));
 const { make, step, hasTarget, modules } = await directorFixture();
 const { pilot, kernel, solar, recipes, timing, journey, panorama, infoCard, transient04B3, radioSupernova,
-  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, v17Bands } = modules;
+  fireworks, lensAstronomy, subjectMotionResolver, periodic04B4, specialized04B5, opticalTransients, camera04C1, camera04C2, camera04C3, camera04C4, camera04C5, camera04C6, camera04C7, camera04C8, camera04C9, camera04C10, camera04C11, camera04C12, camera04C13, camera04C14, camera04C15, v17Bands } = modules;
 const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', 'm33x7', 'l-v13-ngc4550']
   : secondCameraBatch ? ['l-v16-penguin-egg', 'l-v16-snr0509', 'l-v16-r-aquarii', 'l-v16-magellanic-stream',
     'l-v16-spaghetti', 'l-v16-fleming1', 'l-v16-sn1006', 'l-v16-ngc4622', 'l-v16-virgo-bridge', 'l-v16-ck-vul']
+  : galaxyBatch ? ['galaxy:g17', 'galaxy:g25', 'galaxy:g51', 'galaxy:g54', 'l-tadpole', 'l-hoag']
   : observingBatch ? ['l-v17-barnard68', 'l-v17-radioarc']
   : lensBatch ? ['l-v14-einsteincross', 'l-v14-sunburst']
   : radioBatch ? ['l-v14-abell3376', 'l-v14-herculesa', 'l-v14-3c273']
@@ -54,6 +56,7 @@ const ids = periodic ? ['l-v16-double-pulsar', 'l-v14-vfts352', 'l-v13-smcx1', '
 const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : specialized ? specialized04B5.SPECIALIZED_OBSERVATIONS
   : secondCameraBatch ? camera04C2.CAMERA_OBSERVATIONS_04C2
+  : galaxyBatch ? camera04C15.CAMERA_OBSERVATIONS_04C15
   : observingBatch ? camera04C14.CAMERA_OBSERVATIONS_04C14
   : lensBatch ? camera04C13.CAMERA_OBSERVATIONS_04C13
   : radioBatch ? camera04C12.CAMERA_OBSERVATIONS_04C12
@@ -69,7 +72,7 @@ const definitions = periodic ? periodic04B4.PERIODIC_OBSERVATIONS
   : cameraLed ? camera04C1.CAMERA_OBSERVATIONS_04C1 : transient04B3.TRANSIENT_OBSERVATIONS;
 assert.deepEqual(Object.keys(definitions), ids);
 const channel = 'candidate-' + batch;
-const previous = observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
+const previous = galaxyBatch ? 'candidate-04c-14' : observingBatch ? 'candidate-04c-13' : lensBatch ? 'candidate-04c-12' : radioBatch ? 'candidate-04c-11' : gasBatch ? 'candidate-04c-10' : morphologyBatch ? 'candidate-04c-9' : spectralBatch ? 'candidate-04c-8' : bandBatch ? 'candidate-04c-7' : surveyBatch ? 'candidate-04c-6' : v13LandmarkBatch ? 'candidate-04c-5' : landmarkBatch ? 'candidate-04c-4' : fourthCameraBatch ? 'candidate-04c-3' : thirdCameraBatch ? 'candidate-04c-2' : secondCameraBatch ? 'candidate-04c-1'
   : cameraLed ? 'candidate-04b-5' : specialized ? 'candidate-04b-4' : periodic ? 'candidate-04b-3' : 'candidate-04b-2';
 const approvals = timing.REACH_TIMING_APPROVED_ENDPOINTS;
 assert.equal(approvals.size, 0);
@@ -129,6 +132,23 @@ if (observingBatch) {
   writeFileSync(resolve(dirname(out), 'strands.json'), JSON.stringify(strands.map(s => s.points.map(p => p.toArray()))));
 }
 const panoramaFrames = [], bandFrames = [];
+if (galaxyBatch) {
+  const stage = modules.stage3Galaxy;
+  const stops = stage.reachStage3Stops({}, {}).filter(stop => ids.includes(stop.id));
+  assert.equal(stops.length, 6);
+  for (const stop of stops) {
+    assert.equal(stop.ref.kind, stop.id.startsWith('galaxy:') ? 'galaxy' : 'landmark');
+    if (stop.ref.kind === 'landmark')
+      assert.deepEqual(stage.REACH_STAGE3_LANDMARKS.find(l => l.id === stop.id).color, [0, 0, 0]);
+  }
+  const center = make(null, select).camera.position.clone().set(10, 20, 30);
+  for (let i = 0; i <= 40; i++) {
+    const path = (p, inbound) => stage.reachStage3Pose('tadpole-tail', center, 1, Math.PI / 3.6, p, inbound);
+    const a = path(i / 40, true), b = path(1 - i / 40, false);
+    for (const field of ['offset', 'aim', 'orientation']) assert.deepEqual(a[field].toArray(), b[field].toArray());
+  }
+  report.tadpoleReverseSamples = 41;
+}
 const max = timing.REACH_TIMING_LIMITS.dwell;
 assert.equal(max, 3600);
 for (const id of ids) {
@@ -229,6 +249,17 @@ for (const id of ids) {
       const h = make(null, select, timer('accepted'));
       h.director.startAstronomicalApproach(id, direction);
       to(h, 'demonstration');
+      if (galaxyBatch && id === 'l-tadpole') {
+        for (const p of [.1, .4, .75, .95]) {
+          advance(incoming, demo * p - phase(incoming).elapsed);
+          const resumed = restore(incoming, timer(previous));
+          assert.deepEqual(snap(resumed).timing.recipe, { recipeId: id, revision: 2 });
+          assert.equal(snap(resumed).direction, direction);
+          near(pose(incoming), pose(resumed), key + ' reversed path restore');
+          for (const visit of [incoming, resumed]) advance(visit, .1);
+          near(pose(incoming), pose(resumed), key + ' reversed path continuation');
+        }
+      }
       if (observingBatch) {
         for (const p of [.18, .27, .37, .49, .5, .65, .85, .95]) {
           for (const visit of [incoming, h]) advance(visit, demo * p - phase(visit).elapsed);
@@ -275,7 +306,16 @@ for (const id of ids) {
         assert.equal(r.director.encounterProgress, 1);
         assert.equal(opacity(r), 1);
         assert.deepEqual(r.director.encounterMotionCard, card(motion, 1));
-        advance(r, dwell / 2 - first.elapsed);
+        if (galaxyBatch && motion.overview) {
+          const direct = restore(r, timer(previous));
+          advance(r, 12 - first.elapsed);
+          const during = restore(r, timer('accepted'));
+          assert.equal(snap(during).timing.recipe.revision, 2);
+          near(pose(r), pose(during), key + ' settling restore');
+          for (const visit of [r, during, direct]) advance(visit, dwell / 2 - phase(visit).elapsed);
+          near(pose(r), pose(during), key + ' settling continuation');
+          near(pose(r), pose(direct), key + ' partition-independent overview');
+        } else advance(r, dwell / 2 - first.elapsed);
         const mid = restore(r, timer('accepted'));
         assert.equal(snap(mid).timing.recipe.revision, 2);
         assert.deepEqual(subject(mid), subject(r));
@@ -326,7 +366,11 @@ for (const id of ids) {
         } else {
           const angle = subjectMotionResolver.subjectCameraDegrees(motion, dwell, dwell);
           assert.equal(subjectMotionResolver.subjectCameraDegrees(motion, 0, dwell), 0);
-          if (observingBatch && dwell) {
+          if (galaxyBatch && dwell) {
+            const travel = dwell - Math.min(18, dwell / 2);
+            const target = Math.min(motion.camera.maxDegrees, motion.camera.degreesPerSecond * travel);
+            assert.ok(angle > 0 && Math.abs(angle - target) <= Number.EPSILON * target);
+          } else if (observingBatch && dwell) {
             // Pin the exact double at the endpoint, including the 1800 s Barnard rounding step.
             const travel = dwell - Math.min(18, dwell / 2);
             const target = id === 'l-v17-barnard68' ? Math.min(.8, .006 * travel) : Math.min(.5, .004 * travel);
@@ -368,6 +412,47 @@ for (const id of ids) {
           near(pose(r), pose(visit), key + ' restored reverse leg');
         }
         row.turnaround = { approach: direction, atDemonstration: snap(incoming).direction, departure, reverse, sourceRevision: 2, restoredCruiseSeconds: 1 };
+      }
+      if (galaxyBatch && id === 'l-hoag' && direction === 'outbound' && budget === 360) {
+        row.turnaround = [];
+        for (const [from, next, index, inbound] of [
+          [id, 'l-v14-herculesa', 249, false], ['l-v14-herculesa', id, 248, true],
+        ]) {
+          const pin = { recipeId: next, revision: 2 };
+          const check = visit => assert.deepEqual(snap(visit).timing.recipe, pin);
+          const dep = restore(r, timer('accepted'));
+          for (const visit of [r, dep]) {
+            assert.equal(phase(visit).sourceId, from);
+            assert.equal(phase(visit).nextId, next);
+            check(visit);
+            to(visit, 'cruise');
+          }
+          const cruise = restore(r, timer('accepted'));
+          for (const visit of [r, dep, cruise]) {
+            const state = snap(visit);
+            assert.equal(state.routeIndex, index);
+            assert.equal(state.direction, inbound ? 'inbound' : 'outbound');
+            assert.equal(state.odometer.leg.fromId, from);
+            assert.equal(state.odometer.leg.toId, next);
+            check(visit);
+            advance(visit, 1);
+          }
+          for (const visit of [dep, cruise]) near(pose(r), pose(visit), 'restored turnaround cruise');
+          for (const visit of [r, cruise]) {
+            to(visit, 'demonstration');
+            check(visit);
+            assert.equal(snap(visit).direction, 'inbound');
+          }
+          near(pose(r), pose(cruise), 'restored turnaround arrival');
+          const arrival = restore(r, timer(previous));
+          check(arrival);
+          near(pose(r), pose(arrival), 'restored arrival pin');
+          row.turnaround.push({ from, next, index, pin, arrivalDirection: snap(r).direction });
+          if (!inbound) {
+            to(r, 'departure');
+            advance(r, .25);
+          }
+        }
       }
       rows.push(row);
     }

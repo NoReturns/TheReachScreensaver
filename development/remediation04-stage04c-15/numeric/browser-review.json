@@ -1,0 +1,3760 @@
+{
+  "centaurus": {
+    "historical": "baseline-centaurus-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-centaurus-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 2.613255953491604,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 17,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 2.387467320903711,
+            "progress": 0.5,
+            "galaxyHide": 17,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "left",
+            "cardWidth": 396.625
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 2.5584814278277666,
+            "progress": 0.6399999856948853,
+            "galaxyHide": 17,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.3228989575857333,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.3231009114615015,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 05:36",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 299.558158108635,
+              "cardMarginPx": 148.54250554464306,
+              "centerPx": [
+                768.0000005476379,
+                383.1336825965876
+              ],
+              "extentPx": [
+                399.89933634672195,
+                50.32146307627784
+              ],
+              "offscreenPoints": 3,
+              "cardCoveredPoints": 0,
+              "laneMean": 25.53061224489796,
+              "flankMeans": [
+                55.6530612244898,
+                31.768707482993197
+              ],
+              "attenuationFraction": 0.41592094000466895
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.32310088003991,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 05:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 299.5529265039539,
+              "cardMarginPx": 148.59733332618066,
+              "centerPx": [
+                768.000025593617,
+                383.13366101093175
+              ],
+              "extentPx": [
+                399.8497401698654,
+                50.31166702813698
+              ],
+              "offscreenPoints": 3,
+              "cardCoveredPoints": 0,
+              "laneMean": 25.38095238095238,
+              "flankMeans": [
+                55.136054421768705,
+                31.761904761904763
+              ],
+              "attenuationFraction": 0.4158446845154219
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.3231009661960464,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 02:48",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 299.5100913440526,
+              "cardMarginPx": 149.0892988517785,
+              "centerPx": [
+                767.9999941592976,
+                383.13367227541363
+              ],
+              "extentPx": [
+                399.4006098041689,
+                50.22417328171258
+              ],
+              "offscreenPoints": 3,
+              "cardCoveredPoints": 0,
+              "laneMean": 25.707482993197278,
+              "flankMeans": [
+                54.59863945578231,
+                31.666666666666668
+              ],
+              "attenuationFraction": 0.4039902215913571
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.3231009593384395,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 299.4702930304195,
+              "cardMarginPx": 149.64106572362311,
+              "centerPx": [
+                768.0000143047091,
+                383.1336553860543
+              ],
+              "extentPx": [
+                398.8886412459574,
+                50.1270534580475
+              ],
+              "offscreenPoints": 3,
+              "cardCoveredPoints": 0,
+              "laneMean": 24.85034013605442,
+              "flankMeans": [
+                52.925170068027214,
+                32.54421768707483
+              ],
+              "attenuationFraction": 0.4184972938554601
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.348930695816985,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: CENTAURUS A* 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-centaurus-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.323100871535487,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 307.2917711738612,
+              "cardMarginPx": 124.67753605191581,
+              "centerPx": [
+                767.9999894631031,
+                383.1337134267651
+              ],
+              "extentPx": [
+                399.6648190890645,
+                58.16148604338929
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "laneMean": 17.367346938775512,
+              "flankMeans": [
+                55.074829931972786,
+                42.51700680272109
+              ],
+              "attenuationFraction": 0.644081974069427
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.323100925624147,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 307.42967528037536,
+              "cardMarginPx": 124.79358698791077,
+              "centerPx": [
+                767.9999953773513,
+                383.13367037789277
+              ],
+              "extentPx": [
+                400.6295609238308,
+                57.950928393394975
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "laneMean": 16.86394557823129,
+              "flankMeans": [
+                58.0,
+                41.2108843537415
+              ],
+              "attenuationFraction": 0.6600383982446517
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.3231008557797774,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 307.42974354335087,
+              "cardMarginPx": 124.79366004739825,
+              "centerPx": [
+                768.0000025007189,
+                383.1336704012099
+              ],
+              "extentPx": [
+                400.6300341054533,
+                57.95082457298861
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "laneMean": 16.86394557823129,
+              "flankMeans": [
+                58.01360544217687,
+                41.2108843537415
+              ],
+              "attenuationFraction": 0.6600850130261895
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.328052477671797,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: NGC 5253 RADIO SUPERNEBULA 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-centaurus-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.323100939289906,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 312.27495149755566,
+              "cardMarginPx": 1684.5474031419249,
+              "centerPx": [
+                2304.000002328835,
+                383.1336695693491
+              ],
+              "extentPx": [
+                399.8949088052609,
+                50.32058332151831
+              ],
+              "offscreenPoints": 3,
+              "cardCoveredPoints": 0,
+              "laneMean": 25.41496598639456,
+              "flankMeans": [
+                55.6530612244898,
+                31.755102040816325
+              ],
+              "attenuationFraction": 0.41847614600357996
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.323101063759053,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 312.3944653631968,
+              "cardMarginPx": 1685.6405172142572,
+              "centerPx": [
+                2304.00002315743,
+                383.133685367739
+              ],
+              "extentPx": [
+                398.88916814055983,
+                50.12714722992598
+              ],
+              "offscreenPoints": 3,
+              "cardCoveredPoints": 0,
+              "laneMean": 24.857142857142858,
+              "flankMeans": [
+                52.91156462585034,
+                32.54421768707483
+              ],
+              "attenuationFraction": 0.4182455023085495
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.323100901049035,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: CENTAURUS A \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 312.3945334896819,
+              "cardMarginPx": 1685.6410443761747,
+              "centerPx": [
+                2304.0000038026974,
+                383.13367503266704
+              ],
+              "extentPx": [
+                398.8886686601554,
+                50.12705466425831
+              ],
+              "offscreenPoints": 3,
+              "cardCoveredPoints": 0,
+              "laneMean": 24.85034013605442,
+              "flankMeans": [
+                52.91836734693877,
+                32.54421768707483
+              ],
+              "attenuationFraction": 0.4184510069250975
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 24600,
+            "opacity": 1,
+            "effect": 8,
+            "centerDistance": 3.348930695816985,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: CENTAURUS A* 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-centaurus-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 32,
+          "y": 224.15625,
+          "width": 400,
+          "height": 271.6875,
+          "top": 224.15625,
+          "right": 432,
+          "bottom": 495.84375,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 299.558158108635,
+          "cardMarginPx": 148.54250554464306,
+          "centerPx": [
+            768.0000005476379,
+            383.1336825965876
+          ],
+          "extentPx": [
+            399.89933634672195,
+            50.32146307627784
+          ],
+          "offscreenPoints": 3,
+          "cardCoveredPoints": 0,
+          "laneMean": 25.53061224489796,
+          "flankMeans": [
+            55.6530612244898,
+            31.768707482993197
+          ],
+          "attenuationFraction": 0.41592094000466895
+        }
+      },
+      "inbound": {
+        "label": "endpoint-centaurus-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 224.15625,
+          "width": 400,
+          "height": 271.6875,
+          "top": 224.15625,
+          "right": 432,
+          "bottom": 495.84375,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 307.42967528037536,
+          "cardMarginPx": 124.79358698791077,
+          "centerPx": [
+            767.9999953773513,
+            383.13367037789277
+          ],
+          "extentPx": [
+            400.6295609238308,
+            57.950928393394975
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "laneMean": 16.86394557823129,
+          "flankMeans": [
+            58.0,
+            41.2108843537415
+          ],
+          "attenuationFraction": 0.6600383982446517
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-centaurus-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "m87": {
+    "historical": "baseline-m87-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-m87-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 1.6085767865762486,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 1.4458561601177353,
+            "progress": 0.5,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 1.7118796712324358,
+            "progress": 0.6399999856948853,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.910853232594563,
+            "progress": 0.9958333373069763,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.911168132932598,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 05:36",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 254.06470127498568,
+              "cardMarginPx": 118.72791328853896,
+              "centerPx": [
+                532.6325156184448,
+                401.6452081782977
+              ],
+              "extentPx": [
+                345.73395788690766,
+                148.38122372694244
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 371.00929687613103,
+              "minKnotSpacingPx": 21.890220260709352
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9111680718750126,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 05:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 254.04822900327355,
+              "cardMarginPx": 118.79394715652893,
+              "centerPx": [
+                532.6325049434178,
+                401.6452048243881
+              ],
+              "extentPx": [
+                345.6719118849643,
+                148.39755317497873
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 370.9557165312601,
+              "minKnotSpacingPx": 21.88458095460695
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.911168094314263,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 02:48",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 253.90092008623677,
+              "cardMarginPx": 119.38933404491877,
+              "centerPx": [
+                532.6325010226021,
+                401.6452014681964
+              ],
+              "extentPx": [
+                345.1120290560832,
+                148.5436063630328
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 370.4722534631139,
+              "minKnotSpacingPx": 21.833793741249348
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.911168120306844,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 253.73699827917406,
+              "cardMarginPx": 120.06225625345871,
+              "centerPx": [
+                532.6325240622247,
+                401.64520077155737
+              ],
+              "extentPx": [
+                344.4784599852559,
+                148.70612028164297
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 369.9252000440109,
+              "minKnotSpacingPx": 21.77652253531517
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9371205386815076,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "CRUISE: M87* 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-m87-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9111680781009968,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 285.7917138327317,
+              "cardMarginPx": 161.2612261455938,
+              "centerPx": [
+                547.1352544377662,
+                404.52555736757506
+              ],
+              "extentPx": [
+                283.60351941664,
+                119.42375382686714
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 306.6651940256697,
+              "minKnotSpacingPx": 19.24221238383305
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9111680863158518,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 285.63578729328657,
+              "cardMarginPx": 159.70963595349986,
+              "centerPx": [
+                547.1352435553616,
+                404.52555641569217
+              ],
+              "extentPx": [
+                285.1551204911385,
+                119.58408039439036
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 308.16138895398177,
+              "minKnotSpacingPx": 19.341345016079377
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9111682092078794,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 285.6357131504937,
+              "cardMarginPx": 159.70887599019954,
+              "centerPx": [
+                547.1352392920785,
+                404.5255499314551
+              ],
+              "extentPx": [
+                285.15588471772196,
+                119.58415025829538
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 308.1621226102384,
+              "minKnotSpacingPx": 19.341393754240933
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9155058052716845,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "CRUISE: NGC 4550 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-m87-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9111681320368,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 254.06325195484897,
+              "cardMarginPx": 1314.7338174280676,
+              "centerPx": [
+                1812.6324945154743,
+                401.6452182351555
+              ],
+              "extentPx": [
+                345.72843046918047,
+                148.38267073349562
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 371.0045190434525,
+              "minKnotSpacingPx": 21.88971744995999
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.911168237873949,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 253.73719509998986,
+              "cardMarginPx": 1316.0616196767814,
+              "centerPx": [
+                1812.6324891106144,
+                401.6452212890407
+              ],
+              "extentPx": [
+                344.4790923808155,
+                148.70594551330012
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 369.92574063494334,
+              "minKnotSpacingPx": 21.776579629815988
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.911168120306844,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: VIRGO A (M87) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 253.7369986175185,
+              "cardMarginPx": 1316.062251063393,
+              "centerPx": [
+                1812.6325230746681,
+                401.64520012572535
+              ],
+              "extentPx": [
+                344.4784661903893,
+                148.7061192775227
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "jetLengthPx": 369.9252053549304,
+              "minKnotSpacingPx": 21.776522929756318
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20300,
+            "opacity": 1,
+            "effect": 5,
+            "centerDistance": 2.9371205386815076,
+            "progress": 1,
+            "galaxyHide": 25,
+            "landmarkHide": -1,
+            "hud": "CRUISE: M87* 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": 25
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-m87-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 848,
+          "y": 241.5390625,
+          "width": 400,
+          "height": 236.921875,
+          "top": 241.5390625,
+          "right": 1248,
+          "bottom": 478.4609375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": 254.06470127498568,
+          "cardMarginPx": -13.116301999226266,
+          "centerPx": [
+            532.6325156184448,
+            401.6452081782977
+          ],
+          "extentPx": [
+            345.73395788690766,
+            148.38122372694244
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 241,
+          "jetLengthPx": 371.00929687613103,
+          "minKnotSpacingPx": 21.890220260709352
+        }
+      },
+      "inbound": {
+        "label": "endpoint-m87-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 189.9765625,
+          "width": 233.9375,
+          "height": 340.046875,
+          "top": 189.9765625,
+          "right": 265.9375,
+          "bottom": 530.0234375,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 285.63578729328657,
+          "cardMarginPx": 281.1977435553616,
+          "centerPx": [
+            547.1352435553616,
+            404.52555641569217
+          ],
+          "extentPx": [
+            285.1551204911385,
+            119.58408039439036
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "jetLengthPx": 308.16138895398177,
+          "minKnotSpacingPx": 19.341345016079377
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-m87-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "fornax": {
+    "historical": "baseline-fornax-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-fornax-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 1.7218025574779252,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 51,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 3.318870279519382,
+            "progress": 0.5,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 3.720036629800291,
+            "progress": 0.6399999856948853,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.431032625873144,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.431472961339067,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 05:36",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 100.16114218290959,
+              "cardMarginPx": 83.29151369600663,
+              "centerPx": [
+                506.3583361010862,
+                376.9304385366307
+              ],
+              "extentPx": [
+                808.5473441210838,
+                372.04481261985825
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 514.4425264422823,
+              "innerSpacePx": 177.92256581788945
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.431472871670108,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 05:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 100.30450848971157,
+              "cardMarginPx": 83.13872729300158,
+              "centerPx": [
+                506.35833038845595,
+                376.9304434490077
+              ],
+              "extentPx": [
+                808.5567642172869,
+                372.00151710133275
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 514.4644588569047,
+              "innerSpacePx": 177.9929779505286
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.4314731699003,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 02:48",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 101.59035314773227,
+              "cardMarginPx": 81.7769433541871,
+              "centerPx": [
+                506.35832148825733,
+                376.93045162598935
+              ],
+              "extentPx": [
+                808.6327034980807,
+                371.61624784654896
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 514.6523798887442,
+              "innerSpacePx": 178.6183639900737
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.4314731683165745,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 103.02901990713401,
+              "cardMarginPx": 80.27080288514458,
+              "centerPx": [
+                506.3583091442939,
+                376.9304742445959
+              ],
+              "extentPx": [
+                808.7001772077214,
+                371.1917930956119
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 514.8445090612121,
+              "innerSpacePx": 179.30549530734424
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.4395658277583765,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: NGC 3314 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-fornax-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.431473018173296,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 54.61945137091071,
+              "cardMarginPx": 146.2724519343352,
+              "centerPx": [
+                506.3694400672815,
+                377.0651090843289
+              ],
+              "extentPx": [
+                791.1080966947541,
+                392.454403493545
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 492.99926790616445,
+              "innerSpacePx": 145.0345524076161
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.431473229283334,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 56.43862410389907,
+              "cardMarginPx": 142.81738864630222,
+              "centerPx": [
+                506.36941542281124,
+                377.06513655755174
+              ],
+              "extentPx": [
+                792.7439872497987,
+                391.19764028602145
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 494.75794465369125,
+              "innerSpacePx": 147.0259569015425
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.4314730842420635,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 56.43953252685492,
+              "cardMarginPx": 142.81565790108084,
+              "centerPx": [
+                506.369406565407,
+                377.0651186288733
+              ],
+              "extentPx": [
+                792.7448095720642,
+                391.1970319474153
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 494.75882406832807,
+              "innerSpacePx": 147.026953782933
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.439566109725541,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: NGC 1052-DF2 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-fornax-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.4314730737412305,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 154.12710415192566,
+              "cardMarginPx": 1535.277876186753,
+              "centerPx": [
+                1530.3583108077182,
+                376.93044500990146
+              ],
+              "extentPx": [
+                808.548204650185,
+                372.04094828751204
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 514.4445004734837,
+              "innerSpacePx": 177.92886190475087
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.431472927668648,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 155.453219818124,
+              "cardMarginPx": 1532.2722398488065,
+              "centerPx": [
+                1530.3583313526362,
+                376.9304396002909
+              ],
+              "extentPx": [
+                808.700197664554,
+                371.1922404546731
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 514.8443754580014,
+              "innerSpacePx": 179.30483215227468
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.431473206686338,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: FORNAX A (NGC 1316) \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 155.45387582592514,
+              "cardMarginPx": 1532.270800084553,
+              "centerPx": [
+                1530.3583064091295,
+                376.9304609209502
+              ],
+              "extentPx": [
+                808.7001883205623,
+                371.1917900690557
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "centerSeparationPx": 514.8445153124954,
+              "innerSpacePx": 179.30549835113766
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 22900,
+            "opacity": 1,
+            "effect": 6,
+            "centerDistance": 5.4395658277583765,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: NGC 3314 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-fornax-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 848,
+          "y": 233.84375,
+          "width": 400,
+          "height": 252.3125,
+          "top": 233.84375,
+          "right": 1248,
+          "bottom": 486.15625,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": 100.16114218290959,
+          "cardMarginPx": -59.51476164823498,
+          "centerPx": [
+            506.3583361010862,
+            376.9304385366307
+          ],
+          "extentPx": [
+            808.5473441210838,
+            372.04481261985825
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 722,
+          "centerSeparationPx": 514.4425264422823,
+          "innerSpacePx": 177.92256581788945
+        }
+      },
+      "inbound": {
+        "label": "endpoint-fornax-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 848,
+          "y": 233.84375,
+          "width": 400,
+          "height": 252.3125,
+          "top": 233.84375,
+          "right": 1248,
+          "bottom": 486.15625,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": 56.43862410389907,
+          "cardMarginPx": -1.18261135369778,
+          "centerPx": [
+            506.36941542281124,
+            377.06513655755174
+          ],
+          "extentPx": [
+            792.7439872497987,
+            391.19764028602145
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 81,
+          "centerSeparationPx": 494.75794465369125,
+          "innerSpacePx": 147.0259569015425
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-fornax-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "antennae": {
+    "historical": "baseline-antennae-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-antennae-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.0897668235363454,
+            "progress": 0.07999999821186066,
+            "galaxyHide": 54,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.0829208039770863,
+            "progress": 0.5,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.2267921970194906,
+            "progress": 0.6399999856948853,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.913415708566637,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 3.913619391109238,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 05:36",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 25.238827146216863,
+              "cardMarginPx": 49.000068026853114,
+              "centerPx": [
+                504.3892512195637,
+                375.61676606293867
+              ],
+              "extentPx": [
+                812.0183334241649,
+                525.7198663779142
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 146.7911240842257,
+              "tailTipsPx": 953.8381951683908
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.204000528313784,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 05:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 80.67005673929498,
+              "cardMarginPx": 79.43018227961954,
+              "centerPx": [
+                504.9144005695589,
+                341.47481626247475
+              ],
+              "extentPx": [
+                756.1104611252454,
+                490.7548573399954
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 138.70488564199047,
+              "tailTipsPx": 888.4100242801326
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.204000541025709,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 02:48",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 81.3355652436154,
+              "cardMarginPx": 78.47813025904156,
+              "centerPx": [
+                504.9143907042628,
+                341.4748243484611
+              ],
+              "extentPx": [
+                756.2370540678221,
+                490.49198586397375
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 138.39253612599325,
+              "tailTipsPx": 888.5128543415809
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.204000438599542,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 82.07243002458699,
+              "cardMarginPx": 77.42479194740451,
+              "centerPx": [
+                504.9143814209533,
+                341.47482711433065
+              ],
+              "extentPx": [
+                756.3678246815524,
+                490.20514466156067
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 138.04323223675286,
+              "tailTipsPx": 888.6213407908823
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.210264444831416,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: UMBRELLA GALAXY (NGC 4651) 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-antennae-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.223916245531216,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 59.24656599238688,
+              "cardMarginPx": 196.03708917886195,
+              "centerPx": [
+                523.3242982487648,
+                282.94839132695915
+              ],
+              "extentPx": [
+                671.430322575635,
+                523.6700507796735
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 161.29755787943427,
+              "tailTipsPx": 818.2396661631374
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.223916252223567,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 60.94157445051121,
+              "cardMarginPx": 193.32408101518217,
+              "centerPx": [
+                523.3242730048755,
+                282.9484082636516
+              ],
+              "extentPx": [
+                674.3208354440164,
+                522.6200945293833
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 161.28252289976768,
+              "tailTipsPx": 820.2550940397226
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.223916139954883,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 60.94239663116298,
+              "cardMarginPx": 193.3227003398763,
+              "centerPx": [
+                523.3242805326515,
+                282.9484131009377
+              ],
+              "extentPx": [
+                674.3223064378735,
+                522.6196007489052
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 161.2825205986622,
+              "tailTipsPx": 820.2561433176426
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.230209819845228,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: NGC 4532 / DDO 137 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-antennae-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.20400047274383,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 59:11",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 80.60210146079203,
+              "cardMarginPx": 1531.5274323985327,
+              "centerPx": [
+                1528.9143838329874,
+                341.4748211079104
+              ],
+              "extentPx": [
+                756.0971186980262,
+                490.78188570270254
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 138.73661657804533,
+              "tailTipsPx": 888.3992879533287
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.204000550002465,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 00:08",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 82.07171974532241,
+              "cardMarginPx": 1529.4258446634094,
+              "centerPx": [
+                1528.9143812998843,
+                341.4748179841743
+              ],
+              "extentPx": [
+                756.3676996059708,
+                490.205394280707
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 138.04358011557542,
+              "tailTipsPx": 888.6212174655107
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.204000438599542,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: ANTENNAE GALAXIES \u00b7 DEPARTS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 82.07245077765151,
+              "cardMarginPx": 1529.4247598304657,
+              "centerPx": [
+                1528.914397944811,
+                341.47481778788745
+              ],
+              "extentPx": [
+                756.3678537462831,
+                490.205120908101
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "nucleiPx": 138.04323384438777,
+              "tailTipsPx": 888.6213525405676
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 21800,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.210264444831416,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: UMBRELLA GALAXY (NGC 4651) 00:10",
+            "cardSide": "right",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-antennae-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 848,
+          "y": 231.140625,
+          "width": 400,
+          "height": 257.71875,
+          "top": 231.140625,
+          "right": 1248,
+          "bottom": 488.859375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": 25.235746705475776,
+          "cardMarginPx": -65.45819846910649,
+          "centerPx": [
+            504.3892244710733,
+            375.6186652862038
+          ],
+          "extentPx": [
+            812.0214554934848,
+            525.7218115378608
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 967,
+          "nucleiPx": 146.79156775716746,
+          "tailTipsPx": 953.8418474931414
+        }
+      },
+      "inbound": {
+        "label": "endpoint-antennae-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 848,
+          "y": 231.140625,
+          "width": 400,
+          "height": 257.71875,
+          "top": 231.140625,
+          "right": 1248,
+          "bottom": 488.859375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": -95.2149160583848,
+          "cardMarginPx": 48.11666212068917,
+          "centerPx": [
+            504.43186557465447,
+            375.8961686143726
+          ],
+          "extentPx": [
+            737.8487454532392,
+            613.6106211940984
+          ],
+          "offscreenPoints": 349,
+          "cardCoveredPoints": 0,
+          "nucleiPx": 172.01147995813267,
+          "tailTipsPx": 924.9000975756577
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-antennae-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "tadpole": {
+    "historical": "baseline-tadpole-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-tadpole-outbound-r2-b360-tag-settled-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 1.5522854009751879,
+            "progress": 0.07999999821186066,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 178.984375
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 1.9355877355717401,
+            "progress": 0.5,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "right",
+            "cardWidth": 400
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.3099161866915683,
+            "progress": 0.6399999856948853,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "right",
+            "cardWidth": 400
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.081145042542657,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "right",
+            "cardWidth": 400
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.081625350298409,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 05:36",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": -85.7639897868944,
+              "cardMarginPx": 259.3417445786565,
+              "centerPx": [
+                547.3417445786565,
+                387.6585945402376
+              ],
+              "extentPx": [
+                818.4222452082379,
+                135.02617653630944
+              ],
+              "offscreenPoints": 773,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 820.3624953045093
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.273456544484094,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 05:11",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 82.47705105433874,
+              "cardMarginPx": 147.15063594603822,
+              "centerPx": [
+                435.1506359460382,
+                387.65860520097283
+              ],
+              "extentPx": [
+                762.3723129996231,
+                135.02067034618744
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 764.4523802026965
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.273456436810081,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 02:48",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 81.99410434847778,
+              "cardMarginPx": 147.15065266729232,
+              "centerPx": [
+                435.1506526672923,
+                387.65858661847983
+              ],
+              "extentPx": [
+                762.8552429842299,
+                134.9705313790763
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 764.9120335585632
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.2734566434864885,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 81.46916784500013,
+              "cardMarginPx": 147.15064183371976,
+              "centerPx": [
+                435.15064183371976,
+                387.6585812154958
+              ],
+              "extentPx": [
+                763.3801903212801,
+                134.91290990334198
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 765.4111218520336
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.279823942699203,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: ARP 194 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-tadpole-inbound-r2-b3600-tag-settled-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.090784914602972,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 111.63916294047408,
+              "cardMarginPx": 318.8349343489118,
+              "centerPx": [
+                606.8349343489118,
+                358.02328767647333
+              ],
+              "extentPx": [
+                561.5259027106141,
+                126.00296119088614
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 563.2140124571611
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.090784779362999,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 108.59760968691012,
+              "cardMarginPx": 318.83492073104867,
+              "centerPx": [
+                606.8349207310487,
+                358.023279195042
+              ],
+              "extentPx": [
+                564.5674695820412,
+                126.87358133159614
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 566.3226927320022
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.090784782459791,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 256,
+            "features": {
+              "viewportMarginPx": 108.59609605230867,
+              "cardMarginPx": 318.8349188187527,
+              "centerPx": [
+                606.8349188187527,
+                358.02328427211035
+              ],
+              "extentPx": [
+                564.5689851289386,
+                126.87401984483466
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 566.3242421821678
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.0968801435090505,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: 3C 321 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-tadpole-outbound-r2-b3600-tag-settled-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.2734565400556574,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 253.701153898393,
+              "cardMarginPx": 1599.1506307564757,
+              "centerPx": [
+                1971.1506307564757,
+                387.65859353612814
+              ],
+              "extentPx": [
+                762.3225665935554,
+                135.02569212201968
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 764.405006087591
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.273456587828264,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 253.15014342326333,
+              "cardMarginPx": 1599.15063931115,
+              "centerPx": [
+                1971.15063931115,
+                387.65858673219316
+              ],
+              "extentPx": [
+                763.3797095709401,
+                134.9129801599342
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 765.4106675406904
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.2734566434864885,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: TADPOLE GALAXY \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 340,
+            "features": {
+              "viewportMarginPx": 253.14987327985148,
+              "cardMarginPx": 1599.1506410315703,
+              "centerPx": [
+                1971.1506410315703,
+                387.65858114196755
+              ],
+              "extentPx": [
+                763.3802126376761,
+                134.9129104563683
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "hostToTipPx": 765.4111441249282
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20500,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.279823942699203,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: ARP 194 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-tadpole-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 848,
+          "y": 231.140625,
+          "width": 400,
+          "height": 257.71875,
+          "top": 231.140625,
+          "right": 1248,
+          "bottom": 488.859375,
+          "left": 848
+        },
+        "features": {
+          "viewportMarginPx": -85.77271582798858,
+          "cardMarginPx": -90.03116140177303,
+          "centerPx": [
+            547.3475807322161,
+            387.6585819909223
+          ],
+          "extentPx": [
+            818.4251350957725,
+            135.02617876544417
+          ],
+          "offscreenPoints": 774,
+          "cardCoveredPoints": 5724,
+          "hostToTipPx": 820.3653786527954
+        }
+      },
+      "inbound": {
+        "label": "endpoint-tadpole-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 186.5703125,
+          "width": 234.8125,
+          "height": 346.859375,
+          "top": 186.5703125,
+          "right": 266.8125,
+          "bottom": 533.4296875,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": -538.856283385596,
+          "cardMarginPx": 445.39208463609725,
+          "centerPx": [
+            712.2045846360973,
+            355.0664194504876
+          ],
+          "extentPx": [
+            1106.6516987494988,
+            264.76551181776097
+          ],
+          "offscreenPoints": 5495,
+          "cardCoveredPoints": 0,
+          "hostToTipPx": 1110.2277603261518
+        }
+      }
+    },
+    "clip": {
+      "label": "motion-tadpole-outbound-r2-b360-seek-at-clip-start-tag-settled-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  },
+  "hoag": {
+    "historical": "baseline-hoag-outbound-r1-b360-tag-checkpoint",
+    "candidate": {
+      "outbound": {
+        "label": "chronology-hoag-outbound-r2-b360-tag-final",
+        "frames": {
+          "demo-early": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.8067190676498734,
+            "progress": 0.07999999821186066,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 SEQUENCE ENDS IN 00:23",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "demo-view": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.6129102309075174,
+            "progress": 0.5,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 SEQUENCE ENDS IN 00:12",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "demo-reveal": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 2.9832257270318303,
+            "progress": 0.6399999856948853,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 SEQUENCE ENDS IN 00:09",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "demo-final": {
+            "phase": "demonstration",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.3914267509122,
+            "progress": 0.9958333373069763,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 SEQUENCE ENDS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400
+          },
+          "join-after": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.3915902926825785,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 05:36",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.09093393510534,
+              "cardMarginPx": 175.30435048759102,
+              "centerPx": [
+                768.0000119407622,
+                481.5070927072212
+              ],
+              "extentPx": [
+                333.8440140240681,
+                312.1524405839973
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 142.58887781472993,
+              "maxRadiusPx": 173.33323120199253,
+              "nucleusMean": 235.33993399339934,
+              "gapMean": 4.584158415841584,
+              "ringMean": 27.059405940594058
+            }
+          },
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.39159022257747,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 05:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.09074174972238,
+              "cardMarginPx": 175.34760678863404,
+              "centerPx": [
+                767.9999994837808,
+                481.50707692752974
+              ],
+              "extentPx": [
+                333.80560033394863,
+                312.1494442282434
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 142.5501177682059,
+              "maxRadiusPx": 173.34550128202437,
+              "nucleusMean": 235.34983498349834,
+              "gapMean": 5.026402640264027,
+              "ringMean": 28.422442244224424
+            }
+          },
+          "dwell-view": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.3915903128071765,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 02:48",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.08876745270993,
+              "cardMarginPx": 175.7389984346405,
+              "centerPx": [
+                768.0000001750973,
+                481.50711711917006
+              ],
+              "extentPx": [
+                333.45156434153853,
+                312.12153645287106
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 142.20471426401633,
+              "maxRadiusPx": 173.44959133529824,
+              "nucleusMean": 235.45874587458746,
+              "gapMean": 3.452145214521452,
+              "ringMean": 28.165016501650165
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.391590399455312,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.08652900572054,
+              "cardMarginPx": 176.1840582340135,
+              "centerPx": [
+                768.0000049060184,
+                481.5071148331509
+              ],
+              "extentPx": [
+                333.0351478787345,
+                312.0879769383214
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 141.82279188629352,
+              "maxRadiusPx": 173.5534134328205,
+              "nucleusMean": 235.46204620462046,
+              "gapMean": 2.607260726072607,
+              "ringMean": 24.663366336633665
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.3981337324680645,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: HERCULES A 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "inbound": {
+        "label": "endpoint-hoag-inbound-r2-b3600-tag-final",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.391590264887468,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.09096468732093,
+              "cardMarginPx": 162.85207835754466,
+              "centerPx": [
+                767.9999882190385,
+                481.5070826942933
+              ],
+              "extentPx": [
+                333.84742901931725,
+                312.15270372895026
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 142.59233948109943,
+              "maxRadiusPx": 173.33212642622152,
+              "nucleusMean": 235.02640264026402,
+              "gapMean": 2.438943894389439,
+              "ringMean": 21.036303630363037
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.39159021511508,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.09497985143207,
+              "cardMarginPx": 162.9764512992865,
+              "centerPx": [
+                767.9999940577819,
+                481.507092461082
+              ],
+              "extentPx": [
+                334.55652940086634,
+                312.2061171645581
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 143.30374185310572,
+              "maxRadiusPx": 173.13348514231942,
+              "nucleusMean": 235.04290429042905,
+              "gapMean": 2.792079207920792,
+              "ringMean": 21.283828382838283
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.39159020232077,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.0949688746108,
+              "cardMarginPx": 162.97652592372845,
+              "centerPx": [
+                767.999988441794,
+                481.50710144857266
+              ],
+              "extentPx": [
+                334.55685393765975,
+                312.20614970138865
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 143.30408370945506,
+              "maxRadiusPx": 173.13337220385986,
+              "nucleusMean": 235.04290429042905,
+              "gapMean": 2.7953795379537953,
+              "ringMean": 22.168316831683168
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 2,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.398133790086312,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: AT2022CMC 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      },
+      "wide": {
+        "label": "endpoint-hoag-outbound-r2-b3600-tag-panorama",
+        "frames": {
+          "overview": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.391590329530731,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 59:11",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.09089120152737,
+              "cardMarginPx": 1711.308199179879,
+              "centerPx": [
+                2304.0000025980285,
+                481.507118834625
+              ],
+              "extentPx": [
+                333.8405990528354,
+                312.1521712919724
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 142.58541191282433,
+              "maxRadiusPx": 173.33433649234166,
+              "nucleusMean": 235.34653465346534,
+              "gapMean": 4.633663366336633,
+              "ringMean": 27.181518151815183
+            }
+          },
+          "card-clearance": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.391590318013939,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 00:08",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.08653011732224,
+              "cardMarginPx": 1712.1836091676537,
+              "centerPx": [
+                2304.000008261903,
+                481.5071183298521
+              ],
+              "extentPx": [
+                333.0355819294914,
+                312.0880059530239
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 141.8231702336194,
+              "maxRadiusPx": 173.5533196237817,
+              "nucleusMean": 235.45214521452147,
+              "gapMean": 2.66006600660066,
+              "ringMean": 24.676567656765677
+            }
+          },
+          "dwell-final": {
+            "phase": "dwell",
+            "vao": 1,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.391590355175173,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "OBSERVING: HOAG'S OBJECT \u00b7 DEPARTS IN 00:01",
+            "cardSide": "left",
+            "cardWidth": 400,
+            "features": {
+              "viewportMarginPx": 91.08653401101321,
+              "cardMarginPx": 1712.1840435310337,
+              "centerPx": [
+                2303.9999946354433,
+                481.507108266284
+              ],
+              "extentPx": [
+                333.03515716921265,
+                312.0879804240084
+              ],
+              "offscreenPoints": 0,
+              "cardCoveredPoints": 0,
+              "minRadiusPx": 141.82279380464857,
+              "maxRadiusPx": 173.55341826211463,
+              "nucleusMean": 235.46204620462046,
+              "gapMean": 2.607260726072607,
+              "ringMean": 24.660066006600662
+            }
+          },
+          "departure-0s": {
+            "phase": "departure",
+            "vao": 1,
+            "points": 20200,
+            "opacity": 1,
+            "effect": 0,
+            "centerDistance": 4.3981337324680645,
+            "progress": 1,
+            "galaxyHide": -1,
+            "landmarkHide": -1,
+            "hud": "CRUISE: HERCULES A 00:10",
+            "cardSide": "left",
+            "cardWidth": 0
+          }
+        },
+        "releasedAtNextCruise": true,
+        "nextCruiseHiddenGalaxy": -1
+      }
+    },
+    "preflight": {
+      "outbound": {
+        "label": "chronology-hoag-outbound-r2-b360-tag-preflight",
+        "sample": "join-after",
+        "card": {
+          "x": 32,
+          "y": 221.453125,
+          "width": 400,
+          "height": 277.09375,
+          "top": 221.453125,
+          "right": 432,
+          "bottom": 498.546875,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 91.09093393510534,
+          "cardMarginPx": 175.30435048759102,
+          "centerPx": [
+            768.0000119407622,
+            481.5070927072212
+          ],
+          "extentPx": [
+            333.8440140240681,
+            312.1524405839973
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "minRadiusPx": 142.58887781472993,
+          "maxRadiusPx": 173.33323120199253,
+          "nucleusMean": 235.33993399339934,
+          "gapMean": 4.584158415841584,
+          "ringMean": 27.059405940594058
+        }
+      },
+      "inbound": {
+        "label": "endpoint-hoag-inbound-r2-b3600-tag-preflight",
+        "sample": "card-clearance",
+        "card": {
+          "x": 32,
+          "y": 221.453125,
+          "width": 400,
+          "height": 277.09375,
+          "top": 221.453125,
+          "right": 432,
+          "bottom": 498.546875,
+          "left": 32
+        },
+        "features": {
+          "viewportMarginPx": 91.09497985143207,
+          "cardMarginPx": 162.9764512992865,
+          "centerPx": [
+            767.9999940577819,
+            481.507092461082
+          ],
+          "extentPx": [
+            334.55652940086634,
+            312.2061171645581
+          ],
+          "offscreenPoints": 0,
+          "cardCoveredPoints": 0,
+          "minRadiusPx": 143.30374185310572,
+          "maxRadiusPx": 173.13348514231942,
+          "nucleusMean": 235.04290429042905,
+          "gapMean": 2.792079207920792,
+          "ringMean": 21.283828382838283
+        }
+      }
+    },
+    "fixedApertures": [
+      {
+        "nucleus": 234.65346534653466,
+        "gap": 4.221122112211221,
+        "ring": 28.016501650165015
+      },
+      {
+        "nucleus": 234.77887788778878,
+        "gap": 4.363036303630363,
+        "ring": 27.768976897689768
+      },
+      {
+        "nucleus": 234.79207920792078,
+        "gap": 4.702970297029703,
+        "ring": 28.072607260726073
+      },
+      {
+        "nucleus": 234.94059405940595,
+        "gap": 4.735973597359736,
+        "ring": 27.28052805280528
+      },
+      {
+        "nucleus": 234.6996699669967,
+        "gap": 4.7227722772277225,
+        "ring": 27.102310231023104
+      },
+      {
+        "nucleus": 234.5808580858086,
+        "gap": 4.405940594059406,
+        "ring": 27.6006600660066
+      },
+      {
+        "nucleus": 234.4224422442244,
+        "gap": 3.927392739273927,
+        "ring": 26.762376237623762
+      },
+      {
+        "nucleus": 234.58745874587459,
+        "gap": 3.742574257425743,
+        "ring": 27.448844884488448
+      },
+      {
+        "nucleus": 234.68646864686468,
+        "gap": 3.551155115511551,
+        "ring": 28.257425742574256
+      },
+      {
+        "nucleus": 234.6996699669967,
+        "gap": 3.3267326732673266,
+        "ring": 28.686468646864686
+      },
+      {
+        "nucleus": 234.6996699669967,
+        "gap": 3.198019801980198,
+        "ring": 29.316831683168317
+      },
+      {
+        "nucleus": 234.5016501650165,
+        "gap": 2.8580858085808583,
+        "ring": 29.033003300330034
+      },
+      {
+        "nucleus": 234.65676567656766,
+        "gap": 2.9966996699669965,
+        "ring": 28.778877887788777
+      },
+      {
+        "nucleus": 234.66666666666666,
+        "gap": 3.217821782178218,
+        "ring": 28.217821782178216
+      },
+      {
+        "nucleus": 235.06270627062707,
+        "gap": 3.5082508250825084,
+        "ring": 27.627062706270628
+      },
+      {
+        "nucleus": 234.74257425742573,
+        "gap": 3.910891089108911,
+        "ring": 27.871287128712872
+      },
+      {
+        "nucleus": 234.6996699669967,
+        "gap": 4.128712871287129,
+        "ring": 28.48184818481848
+      },
+      {
+        "nucleus": 234.8085808580858,
+        "gap": 4.148514851485149,
+        "ring": 28.768976897689768
+      },
+      {
+        "nucleus": 234.4917491749175,
+        "gap": 3.67986798679868,
+        "ring": 29.085808580858085
+      },
+      {
+        "nucleus": 234.33663366336634,
+        "gap": 3.211221122112211,
+        "ring": 28.854785478547853
+      },
+      {
+        "nucleus": 234.36303630363037,
+        "gap": 2.881188118811881,
+        "ring": 28.237623762376238
+      },
+      {
+        "nucleus": 234.4191419141914,
+        "gap": 2.8217821782178216,
+        "ring": 28.082508250825082
+      },
+      {
+        "nucleus": 234.54125412541254,
+        "gap": 2.613861386138614,
+        "ring": 27.887788778877887
+      },
+      {
+        "nucleus": 234.66996699669966,
+        "gap": 2.943894389438944,
+        "ring": 28.06930693069307
+      }
+    ],
+    "clip": {
+      "label": "motion-hoag-outbound-r2-b360-seek-at-clip-start-tag-final",
+      "frames": 24,
+      "distinct": 24,
+      "distinctCenter": 24,
+      "distinctSourceCenter": 24,
+      "hudMatched": 24,
+      "visitStepSeconds": 10,
+      "frameDurationMs": 180,
+      "countdown": [
+        {
+          "visit": 24.1,
+          "hud": "05:36"
+        },
+        {
+          "visit": 34.1,
+          "hud": "05:26"
+        },
+        {
+          "visit": 44.1,
+          "hud": "05:16"
+        },
+        {
+          "visit": 54.1,
+          "hud": "05:06"
+        },
+        {
+          "visit": 64.1,
+          "hud": "04:56"
+        },
+        {
+          "visit": 74.1,
+          "hud": "04:46"
+        },
+        {
+          "visit": 84.1,
+          "hud": "04:36"
+        },
+        {
+          "visit": 94.1,
+          "hud": "04:26"
+        },
+        {
+          "visit": 104.1,
+          "hud": "04:16"
+        },
+        {
+          "visit": 114.1,
+          "hud": "04:06"
+        },
+        {
+          "visit": 124.1,
+          "hud": "03:56"
+        },
+        {
+          "visit": 134.1,
+          "hud": "03:46"
+        },
+        {
+          "visit": 144.1,
+          "hud": "03:36"
+        },
+        {
+          "visit": 154.1,
+          "hud": "03:26"
+        },
+        {
+          "visit": 164.1,
+          "hud": "03:16"
+        },
+        {
+          "visit": 174.1,
+          "hud": "03:06"
+        },
+        {
+          "visit": 184.1,
+          "hud": "02:56"
+        },
+        {
+          "visit": 194.1,
+          "hud": "02:46"
+        },
+        {
+          "visit": 204.1,
+          "hud": "02:36"
+        },
+        {
+          "visit": 214.1,
+          "hud": "02:26"
+        },
+        {
+          "visit": 224.1,
+          "hud": "02:16"
+        },
+        {
+          "visit": 234.1,
+          "hud": "02:06"
+        },
+        {
+          "visit": 244.1,
+          "hud": "01:56"
+        },
+        {
+          "visit": 254.1,
+          "hud": "01:46"
+        }
+      ]
+    }
+  }
+}

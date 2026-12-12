@@ -1,0 +1,63 @@
+{
+  "universeSource": {
+    "src/main.ts": "a8b0c7b39bc985133c0a651d061b35a66e909a454b75c3b24be2c4e9b0551029",
+    "src/reach/ReachRecipeRevisions.ts": "6993fdffd1a0d31368e6b4011fc6966e28cd4029865f3083ec9e2bf58816c329",
+    "src/reach/ReachVoyageDirector.ts": "0d23d6a5b9c39ebbaa3d8622b25c400dc6b7f4bc2db72e3eb80178a3244b1d7e",
+    "src/reach/recipes/V17SubjectMotion.ts": "b266f857f76215c6c6139648723ec1e8f36f15dbe2fc006ad9b39113d0a4dcfc",
+    "src/reach/recipes/CameraObservation04C15.ts": "253091c6b4e78ca78523a0129471fb62f10ce0cd0e4748f57a936e1ad5204a96"
+  },
+  "hostTooling": {
+    "DeveloperTools/reach-timing-fixture.mjs": "fd1bbc42687617f7ccdedd13c87f271baf34089dc9c925373f353263b09f5788",
+    "DeveloperTools/remediation04-stage04b-2/review.mjs": "297226aaafbfc97503a9bdd909ce28d57f09f7aa91f6a0b73f4f30bd07e5e610",
+    "DeveloperTools/test-reach-recipes.mjs": "0f0dfe1f444e6eb7ef3975b19384f67942095b70acf36797da6d2bba42abc89d",
+    "DeveloperTools/test-reach-stage04b-3.mjs": "18b94264f91adcee3fc701b89a8e3cd8c056a8a91924cd3fa12f9fc97a4238a6",
+    "DeveloperTools/remediation04-stage04c-15/capture.py": "218889549b7a01d61d270d18e36b5863b66405e2b3bcf0446510f94b0fd79f47",
+    "DeveloperTools/remediation04-stage04c-15/masks.js": "6a1e9116257969d8b87ffd7cf3abc5ff9cd59a1df8c01791d7e959cd4038fb1f",
+    "DeveloperTools/remediation04-stage04c-15/package-review.py": "e6795951198f5c64d790b2b95197a6de00d2c5d74509987196c94edd04e8ec73"
+  },
+  "reusedLandmarkProbeSha256": "d872d3e369a7198c9a7a836c8f1495c9d8c068999ade25876d1131e47a5a1551",
+  "plannerHostAssemblySha256": "4f5909601255568d7388849fcea0c6ed746a49531b0cab449edfd67494331cf6",
+  "bundles": {
+    "checkpointReview": {
+      "files": 542,
+      "manifestSha256": "7ba8c140190f6afc7011cd1026a763db7b411391fc220e5aa1f748da91ce208f"
+    },
+    "candidateReview": {
+      "files": 542,
+      "manifestSha256": "58753187ed1cf57d6557ab06846929939a47d6d0a3859d6036862d433255d4a4"
+    },
+    "production": {
+      "files": 72,
+      "manifestSha256": "c07d048197b6f8504c171dc865c1fe882f0799b0b9621469208c6b74e67eba10"
+    },
+    "planner": {
+      "files": 542,
+      "manifestSha256": "58753187ed1cf57d6557ab06846929939a47d6d0a3859d6036862d433255d4a4"
+    }
+  },
+  "captureBuilds": {
+    "tadpole": {
+      "files": 542,
+      "manifestSha256": "58753187ed1cf57d6557ab06846929939a47d6d0a3859d6036862d433255d4a4"
+    },
+    "otherFiveBeforeTadpoleCardGuard": {
+      "files": 542,
+      "manifestSha256": "0a6de11624063c6048e1d321721742ae75eaed95c5b895eeb465faff73fb0fb8"
+    }
+  },
+  "archiveSha256": "69ef002aba53a4133dfc8d3f6f1a393d5f22cff1df8e62e5d2763ff3adb3f88f",
+  "media": {
+    "antennae-board.jpg": "d8fdcbac578b7ed00cc0b156d28f7f4e926730210a7ba8752d39113f0472e0ed",
+    "antennae-motion.webp": "604342cbc08c288f01bd39b8709aa41d609cbcfc66fab4e02983bc21c4c34578",
+    "centaurus-board.jpg": "6e6becdba067158d842d9b334eda387ab2e21b35b45154977d68d0ded4c17930",
+    "centaurus-motion.webp": "2323bcb1aba71b9e427106c68391b595bff0ad568aa32edbbea2c321e8d33981",
+    "fornax-board.jpg": "ca0c7ec1541bd98ab625cb26802508c1553ac92725ae445f2114d53644caf9d7",
+    "fornax-motion.webp": "01670cab8023b381bde5104c812489e596b7a75098649bc19c3691dc13711103",
+    "hoag-board.jpg": "88fa51a69e923ca372d6c0f85c9f3fb83813cb82d419380198526f9f245aa281",
+    "hoag-motion.webp": "35d40c416e743af32bf767577c04b8fc5626bbc47e5214c96d60f30ccc82347f",
+    "m87-board.jpg": "7ce39bd26dbb07bb9295371b06ebae4e5a807ea29b4e905aa89192381b448549",
+    "m87-motion.webp": "90c10a2c2774e83e041d59efd5e223aa03ae8be0d3bb77e5b81170876a3ae487",
+    "tadpole-board.jpg": "fa07f85d5b9fa85ac051e5af13835a0af453f7ab6bcb429f1639a474bf944ba5",
+    "tadpole-motion.webp": "26a860e40eff6850193885d2ee646a23c9aced42f723372f13d11576bfe06fe3"
+  }
+}

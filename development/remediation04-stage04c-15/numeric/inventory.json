@@ -1,0 +1,53 @@
+{
+  "Universe": {
+    "baseCommit": "a28c8d5501335ac54303767c18d6ba24f2723e65",
+    "indexClean": true,
+    "modified": [
+      "src/main.ts",
+      "src/reach/ReachRecipeRevisions.ts",
+      "src/reach/ReachVoyageDirector.ts",
+      "src/reach/recipes/V17SubjectMotion.ts"
+    ],
+    "untracked": [
+      "src/reach/recipes/CameraObservation04C15.ts"
+    ],
+    "changedFileCount": 5
+  },
+  "Screensaver": {
+    "baseCommit": "78084961dcc2ba6a8cbf2e7a791464be90e982ad",
+    "indexClean": true,
+    "modified": [
+      "DeveloperTools/reach-timing-fixture.mjs",
+      "DeveloperTools/remediation04-stage04b-2/review.mjs",
+      "DeveloperTools/test-reach-recipes.mjs",
+      "DeveloperTools/test-reach-stage04b-3.mjs",
+      "development/REACH-DEVELOPMENT-ROADMAP.md"
+    ],
+    "untracked": [
+      "DeveloperTools/remediation04-stage04c-15/capture.py",
+      "DeveloperTools/remediation04-stage04c-15/masks.js",
+      "DeveloperTools/remediation04-stage04c-15/package-review.py",
+      "development/REACH-V17-REMEDIATION-04-STAGE-04C-15.md",
+      "development/remediation04-stage04c-15/README.md",
+      "development/remediation04-stage04c-15/numeric/browser-review.json",
+      "development/remediation04-stage04c-15/numeric/inventory.json",
+      "development/remediation04-stage04c-15/numeric/protected-state.json",
+      "development/remediation04-stage04c-15/numeric/provenance.json",
+      "development/remediation04-stage04c-15/numeric/roster.json",
+      "development/remediation04-stage04c-15/numeric/validation.json",
+      "development/remediation04-stage04c-15/visual-review/antennae-board.jpg",
+      "development/remediation04-stage04c-15/visual-review/antennae-motion.webp",
+      "development/remediation04-stage04c-15/visual-review/centaurus-board.jpg",
+      "development/remediation04-stage04c-15/visual-review/centaurus-motion.webp",
+      "development/remediation04-stage04c-15/visual-review/fornax-board.jpg",
+      "development/remediation04-stage04c-15/visual-review/fornax-motion.webp",
+      "development/remediation04-stage04c-15/visual-review/hoag-board.jpg",
+      "development/remediation04-stage04c-15/visual-review/hoag-motion.webp",
+      "development/remediation04-stage04c-15/visual-review/m87-board.jpg",
+      "development/remediation04-stage04c-15/visual-review/m87-motion.webp",
+      "development/remediation04-stage04c-15/visual-review/tadpole-board.jpg",
+      "development/remediation04-stage04c-15/visual-review/tadpole-motion.webp"
+    ],
+    "changedFileCount": 28
+  }
+}
