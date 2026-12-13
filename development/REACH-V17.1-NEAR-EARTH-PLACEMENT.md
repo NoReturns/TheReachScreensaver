@@ -30,9 +30,9 @@ Reproduce with `DeveloperTools/test-near-earth-placement.mjs`. Review images sta
 - A single planner jump has no next stop, so its placement can differ from production.
 - Headless rendering only. Native fullscreen and physical displays were not exercised.
 
-## Open defect, separate from placement
+## Atmospheric occlusion, corrected separately
 
-While the camera is inside Earth's atmosphere shell (about 650 km altitude and below), the atmosphere
-is drawn over ISS and Hubble even where it lies behind them. Universe `BodyRenderer.ts` turns off the
-shell's depth test there. RC1 has the same code. The correction is tracked as V17.1 Near-Earth
-Atmospheric Occlusion and is not part of this checkpoint.
+Below about 650 km altitude the atmosphere was drawn over ISS and Hubble even where it lay behind
+them, because `BodyRenderer.ts` turned off the shell's depth test there. RC1 has the same defect.
+Universe 48f328a keeps the test on and gives each haze pixel the depth of the middle of its air
+column. Four headless before/after pairs, three with procedural Earth, changed only the spacecraft.
