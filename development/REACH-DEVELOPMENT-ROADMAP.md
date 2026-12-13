@@ -38,9 +38,22 @@ review evidence. The local 04B checkpoint covers source, documentation
 and verification summaries. Keep scientific data, packs and media local
 and outside Git.
 
-Stage 04C-A assesses observed context and rendering costs against B.
-Live preparation blockers remain open. Stop for owner and Aster review
-before committing the assessment or continuing artistic work.
+The Stage 04B checkpoint recorded 04A acceptance while the 04A fixture
+was still untracked. Separate checkpoint 0c3d940 preserves the permitted
+04A source, documentation and verification record.
+
+On December 13, 2026 Aster granted technical acceptance to
+[Stage 04C-A](v18-stage04c-a/REPORT.md). Independent review confirmed
+all 30 media hashes, 13 benchmark records, 91 panorama comparisons
+and the sampled brightness deviations. For further isolated artistic
+development, prefer individual regional galaxies and conservatively
+selected individual surrounding galaxies. Retain selected aggregates
+as a lower-cost comparison and density-off for artistic comparison.
+
+The selections depend on Concept B's current camera path. Recalculate
+the selected populations for any revised path. Live preparation, native
+performance, redistribution clearance and general aggregate-to-member
+handoff remain open.
 
 ## Current local production and owner checks
 

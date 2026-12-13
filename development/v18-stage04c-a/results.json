@@ -1,0 +1,2229 @@
+{
+  "runs": [
+    {
+      "run": "all-1797179778980",
+      "points": [
+        70090,
+        110773,
+        42844
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "attributes": 20581044,
+      "ready": 482.1,
+      "warm": [
+        213.4,
+        95.3,
+        50.3
+      ],
+      "heapMB": [
+        4.3,
+        151.45,
+        160.82
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 9993
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 8300
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 8944
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 8958
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 7864
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5465
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5250
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38653,
+        "commitMaxMB": 28172.382208,
+        "pageIn": 3,
+        "pageOut": 0,
+        "private": 413.1,
+        "ws": 206.2
+      },
+      "preparation": {
+        "n": 2,
+        "availableMinMiB": 38324,
+        "commitMaxMB": 28740.673536,
+        "pageIn": 15,
+        "pageOut": 0,
+        "private": 919.9,
+        "ws": 504.0
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38248,
+        "commitMaxMB": 28814.188544,
+        "pageIn": 110,
+        "pageOut": 0,
+        "private": 970.3,
+        "ws": 539.3
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37641,
+        "commitMaxMB": 29793.742848,
+        "pageIn": 138,
+        "pageOut": 0,
+        "private": 1847.0,
+        "ws": 1076.3
+      },
+      "raf": [
+        5.6,
+        5.7,
+        5.922,
+        6.9
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.321,
+        0.4
+      ],
+      "blocked": [
+        1.8,
+        2.105,
+        2.281,
+        2.6
+      ],
+      "before": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39147.0,
+        "commit": 27594428416.0,
+        "limit": 75570245632.0,
+        "cpu": 6.45,
+        "dedicated": 2356264960.0,
+        "shared": 168796160.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39146.0,
+        "commit": 27510505472.0,
+        "limit": 75570245632.0,
+        "cpu": 2.15,
+        "dedicated": 2271764480.0,
+        "shared": 168468480.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "all-1797179856770",
+      "points": [
+        70090,
+        110773,
+        42844
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "attributes": 20581044,
+      "ready": 391.9,
+      "warm": [
+        111.2,
+        85,
+        50.9
+      ],
+      "heapMB": [
+        4.3,
+        150.24,
+        159.63
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 9993
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 8300
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 8944
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 8958
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 7864
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5465
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5250
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38600,
+        "commitMaxMB": 28210.52416,
+        "pageIn": 3,
+        "pageOut": 0,
+        "private": 434.4,
+        "ws": 218.1
+      },
+      "preparation": {
+        "n": 2,
+        "availableMinMiB": 38266,
+        "commitMaxMB": 28760.629248,
+        "pageIn": 15,
+        "pageOut": 0,
+        "private": 903.3,
+        "ws": 486.7
+      },
+      "playback": {
+        "n": 5,
+        "availableMinMiB": 38204,
+        "commitMaxMB": 28819.193856,
+        "pageIn": 128,
+        "pageOut": 0,
+        "private": 991.4,
+        "ws": 552.1
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37625,
+        "commitMaxMB": 29792.411648,
+        "pageIn": 7,
+        "pageOut": 0,
+        "private": 1535.8,
+        "ws": 760.6
+      },
+      "raf": [
+        5.6,
+        5.6,
+        5.7,
+        5.8
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.321,
+        0.4
+      ],
+      "blocked": [
+        2.0,
+        3.0,
+        3.181,
+        3.3
+      ],
+      "before": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20385792,
+        "availableMiB": 39091.0,
+        "commit": 27624435712.0,
+        "limit": 75570245632.0,
+        "cpu": 4.49,
+        "dedicated": 2340552704.0,
+        "shared": 166158336.0,
+        "pageIn": 7.88,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 288,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20385792,
+        "availableMiB": 39091.0,
+        "commit": 27629301760.0,
+        "limit": 75570245632.0,
+        "cpu": 7.44,
+        "dedicated": 2348027904.0,
+        "shared": 166207488.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "control-1797179706822",
+      "points": [
+        19724,
+        19724,
+        19724
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "attributes": 6979248,
+      "ready": 219.9,
+      "warm": [
+        88.2,
+        41.2,
+        39.6
+      ],
+      "heapMB": [
+        4.3,
+        34.21,
+        38.45
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 1398
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2082
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2933
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2791
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2458
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2035
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2062
+        }
+      ],
+      "startup": {},
+      "preparation": {},
+      "playback": {},
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37961,
+        "commitMaxMB": 29396.54144,
+        "pageIn": 143,
+        "pageOut": 0,
+        "private": 1560.8,
+        "ws": 818.7
+      },
+      "raf": [
+        5.6,
+        5.7,
+        6.354,
+        7.5
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "blocked": [
+        1.5,
+        2.1,
+        2.281,
+        2.4
+      ],
+      "before": {
+        "processes": 287,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20176896,
+        "availableMiB": 39156.0,
+        "commit": 27571724288.0,
+        "limit": 75570245632.0,
+        "cpu": 6.25,
+        "dedicated": 2242121728.0,
+        "shared": 152109056.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 291,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 38925.0,
+        "commit": 27903959040.0,
+        "limit": 75570245632.0,
+        "cpu": 13.89,
+        "dedicated": 2304569344.0,
+        "shared": 173109248.0,
+        "pageIn": 94659.87,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "control-1797179893373",
+      "points": [
+        19724,
+        19724,
+        19724
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "attributes": 6979248,
+      "ready": 217.5,
+      "warm": [
+        84.7,
+        41.8,
+        40.9
+      ],
+      "heapMB": [
+        4.3,
+        34.23,
+        38.34
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 1398
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2082
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2933
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2791
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2458
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2035
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2062
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38485,
+        "commitMaxMB": 28417.060864,
+        "pageIn": 31,
+        "pageOut": 0,
+        "private": 426.4,
+        "ws": 213.5
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38343,
+        "commitMaxMB": 28711.534592,
+        "pageIn": 49,
+        "pageOut": 0,
+        "private": 753.7,
+        "ws": 348.2
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38250,
+        "commitMaxMB": 28855.488512,
+        "pageIn": 83,
+        "pageOut": 0,
+        "private": 791.3,
+        "ws": 375.7
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37734,
+        "commitMaxMB": 29729.124352,
+        "pageIn": 0,
+        "pageOut": 0,
+        "private": 1567.8,
+        "ws": 833.3
+      },
+      "raf": [
+        5.6,
+        5.7,
+        6.244,
+        7.1
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.3,
+        0.4
+      ],
+      "blocked": [
+        2.05,
+        2.9,
+        3.081,
+        3.2
+      ],
+      "before": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20361216,
+        "availableMiB": 39014.0,
+        "commit": 27789762560.0,
+        "limit": 75570245632.0,
+        "cpu": 1.35,
+        "dedicated": 2267926528.0,
+        "shared": 166764544.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20361216,
+        "availableMiB": 38881.0,
+        "commit": 28007407616.0,
+        "limit": 75570245632.0,
+        "cpu": 9.65,
+        "dedicated": 2338131968.0,
+        "shared": 166158336.0,
+        "pageIn": 4.93,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "dim-1797179730466",
+      "points": [
+        73160,
+        73160,
+        73160
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "attributes": 22066176,
+      "ready": 333.5,
+      "warm": [
+        130.3,
+        68,
+        73.2
+      ],
+      "heapMB": [
+        4.3,
+        93.86,
+        69.74
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4666
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4533
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5156
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5245
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4693
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3369
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3370
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38515,
+        "commitMaxMB": 28397.162496,
+        "pageIn": 11,
+        "pageOut": 0,
+        "private": 448.8,
+        "ws": 228.8
+      },
+      "preparation": {
+        "n": 2,
+        "availableMinMiB": 38266,
+        "commitMaxMB": 28843.536384,
+        "pageIn": 31,
+        "pageOut": 0,
+        "private": 874.1,
+        "ws": 454.0
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38223,
+        "commitMaxMB": 28858.400768,
+        "pageIn": 79,
+        "pageOut": 0,
+        "private": 919.8,
+        "ws": 484.5
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37590,
+        "commitMaxMB": 29826.883584,
+        "pageIn": 147,
+        "pageOut": 0,
+        "private": 1714.8,
+        "ws": 978.1
+      },
+      "raf": [
+        5.6,
+        5.7,
+        5.8,
+        6.0
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.3,
+        0.4
+      ],
+      "blocked": [
+        1.7,
+        1.905,
+        2.081,
+        2.2
+      ],
+      "before": {
+        "processes": 291,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39052.0,
+        "commit": 27761561600.0,
+        "limit": 75570245632.0,
+        "cpu": 2.36,
+        "dedicated": 2279018496.0,
+        "shared": 170790912.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 292,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39110.0,
+        "commit": 27642585088.0,
+        "limit": 75570245632.0,
+        "cpu": 4.6,
+        "dedicated": 2296242176.0,
+        "shared": 169426944.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "equal-1797179742194",
+      "points": [
+        73160,
+        73160,
+        73160
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "attributes": 22066176,
+      "ready": 312,
+      "warm": [
+        116.5,
+        65.5,
+        70.6
+      ],
+      "heapMB": [
+        4.3,
+        94.16,
+        70.39
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5936
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5264
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5942
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6162
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5492
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3890
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3612
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38520,
+        "commitMaxMB": 28330.020864,
+        "pageIn": 15,
+        "pageOut": 0,
+        "private": 472.2,
+        "ws": 234.5
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38286,
+        "commitMaxMB": 28811.149312,
+        "pageIn": 155,
+        "pageOut": 0,
+        "private": 875.9,
+        "ws": 457.4
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38241,
+        "commitMaxMB": 28855.189504,
+        "pageIn": 113,
+        "pageOut": 0,
+        "private": 919.1,
+        "ws": 484.0
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37579,
+        "commitMaxMB": 29892.796416,
+        "pageIn": 3,
+        "pageOut": 0,
+        "private": 1747.5,
+        "ws": 982.6
+      },
+      "raf": [
+        5.6,
+        5.7,
+        5.998,
+        7.3
+      ],
+      "cpu": [
+        0.2,
+        0.4,
+        0.5,
+        0.7
+      ],
+      "blocked": [
+        2.05,
+        2.5,
+        2.762,
+        2.9
+      ],
+      "before": {
+        "processes": 292,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39133.0,
+        "commit": 27618848768.0,
+        "limit": 75570245632.0,
+        "cpu": 3.04,
+        "dedicated": 2295455744.0,
+        "shared": 169426944.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 290,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 38954.0,
+        "commit": 27839254528.0,
+        "limit": 75570245632.0,
+        "cpu": 11.68,
+        "dedicated": 2265399296.0,
+        "shared": 168591360.0,
+        "pageIn": 12.9,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "grid-1797179754468",
+      "points": [
+        35952,
+        53909,
+        30989
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "attributes": 11808656,
+      "ready": 286.4,
+      "warm": [
+        103.9,
+        67.6,
+        47.9
+      ],
+      "heapMB": [
+        4.3,
+        63.27,
+        52.22
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6433
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5682
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6463
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6661
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5872
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4032
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3756
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 37922,
+        "commitMaxMB": 30905.1392,
+        "pageIn": 15,
+        "pageOut": 0,
+        "private": 441.5,
+        "ws": 223.3
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38309,
+        "commitMaxMB": 28676.763648,
+        "pageIn": 94,
+        "pageOut": 0,
+        "private": 815.3,
+        "ws": 415.0
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38251,
+        "commitMaxMB": 28716.023808,
+        "pageIn": 182,
+        "pageOut": 0,
+        "private": 853.5,
+        "ws": 443.4
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37806,
+        "commitMaxMB": 29563.12576,
+        "pageIn": 0,
+        "pageOut": 0,
+        "private": 1401.9,
+        "ws": 679.3
+      },
+      "raf": [
+        5.6,
+        5.7,
+        5.7,
+        7.4
+      ],
+      "cpu": [
+        0.1,
+        0.2,
+        0.3,
+        0.3
+      ],
+      "blocked": [
+        1.6,
+        2.0,
+        2.181,
+        2.3
+      ],
+      "before": {
+        "processes": 296,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 38502.0,
+        "commit": 29919993856.0,
+        "limit": 75570245632.0,
+        "cpu": 18.47,
+        "dedicated": 3508224000.0,
+        "shared": 268365824.0,
+        "pageIn": 13.87,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 290,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39094.0,
+        "commit": 27610615808.0,
+        "limit": 75570245632.0,
+        "cpu": 1.88,
+        "dedicated": 2265993216.0,
+        "shared": 168591360.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "grid-1797179869294",
+      "points": [
+        35952,
+        53909,
+        30989
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "attributes": 11808656,
+      "ready": 270.9,
+      "warm": [
+        93.5,
+        66.3,
+        48.3
+      ],
+      "heapMB": [
+        4.3,
+        62.92,
+        52.14
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6433
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5682
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6463
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6661
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5872
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4032
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3756
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38534,
+        "commitMaxMB": 28271.77984,
+        "pageIn": 7,
+        "pageOut": 0,
+        "private": 439.2,
+        "ws": 227.1
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38321,
+        "commitMaxMB": 28661.9648,
+        "pageIn": 34,
+        "pageOut": 0,
+        "private": 818.4,
+        "ws": 416.8
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38244,
+        "commitMaxMB": 28734.959616,
+        "pageIn": 47,
+        "pageOut": 0,
+        "private": 859.3,
+        "ws": 444.1
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37807,
+        "commitMaxMB": 29545.320448,
+        "pageIn": 0,
+        "pageOut": 0,
+        "private": 1399.9,
+        "ws": 656.7
+      },
+      "raf": [
+        5.6,
+        5.7,
+        6.344,
+        7.4
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.321,
+        0.4
+      ],
+      "blocked": [
+        2.6,
+        3.6,
+        3.9,
+        3.9
+      ],
+      "before": {
+        "processes": 288,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20385792,
+        "availableMiB": 39078.0,
+        "commit": 27646296064.0,
+        "limit": 75570245632.0,
+        "cpu": 2.35,
+        "dedicated": 2275926016.0,
+        "shared": 165830656.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 288,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20385792,
+        "availableMiB": 39071.0,
+        "commit": 27610259456.0,
+        "limit": 75570245632.0,
+        "cpu": 8.76,
+        "dedicated": 2293166080.0,
+        "shared": 165830656.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "hybrid-1797179766713",
+      "points": [
+        43672,
+        67954,
+        34695
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "attributes": 14005480,
+      "ready": 290.8,
+      "warm": [
+        95.6,
+        74.2,
+        44.8
+      ],
+      "heapMB": [
+        4.3,
+        89.02,
+        72.61
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 7180
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5905
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6264
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 6254
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5531
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3889
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3615
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38555,
+        "commitMaxMB": 28332.699648,
+        "pageIn": 15,
+        "pageOut": 0,
+        "private": 468.0,
+        "ws": 242.3
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38328,
+        "commitMaxMB": 28740.681728,
+        "pageIn": 31,
+        "pageOut": 0,
+        "private": 844.8,
+        "ws": 435.0
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38255,
+        "commitMaxMB": 28822.437888,
+        "pageIn": 433,
+        "pageOut": 0,
+        "private": 892.8,
+        "ws": 465.0
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37841,
+        "commitMaxMB": 29555.769344,
+        "pageIn": 7,
+        "pageOut": 0,
+        "private": 1470.6,
+        "ws": 713.7
+      },
+      "raf": [
+        5.6,
+        5.7,
+        5.766,
+        7.5
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.4,
+        0.4
+      ],
+      "blocked": [
+        1.7,
+        2.1,
+        2.281,
+        2.4
+      ],
+      "before": {
+        "processes": 290,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39063.0,
+        "commit": 27681800192.0,
+        "limit": 75570245632.0,
+        "cpu": 3.99,
+        "dedicated": 2277199872.0,
+        "shared": 168591360.0,
+        "pageIn": 6.9,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39148.0,
+        "commit": 27551883264.0,
+        "limit": 75570245632.0,
+        "cpu": 3.09,
+        "dedicated": 2272616448.0,
+        "shared": 168247296.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "neutral-1797179791006",
+      "points": [
+        70090,
+        110773,
+        42844
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "attributes": 20581044,
+      "ready": 360.1,
+      "warm": [
+        113.4,
+        84.1,
+        50.4
+      ],
+      "heapMB": [
+        4.3,
+        157.82,
+        128.66
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 14989
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 11849
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 13184
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 13281
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 11183
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 7510
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 7412
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38631,
+        "commitMaxMB": 28128.673792,
+        "pageIn": 23,
+        "pageOut": 0,
+        "private": 416.3,
+        "ws": 210.0
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38290,
+        "commitMaxMB": 28668.53888,
+        "pageIn": 83,
+        "pageOut": 0,
+        "private": 924.9,
+        "ws": 512.7
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 37926,
+        "commitMaxMB": 29650.989056,
+        "pageIn": 158,
+        "pageOut": 0,
+        "private": 968.5,
+        "ws": 541.7
+      },
+      "disposed": {
+        "n": 2,
+        "availableMinMiB": 37471,
+        "commitMaxMB": 29898.227712,
+        "pageIn": 98,
+        "pageOut": 0,
+        "private": 1814.7,
+        "ws": 1087.3
+      },
+      "raf": [
+        5.6,
+        5.7,
+        6.144,
+        6.6
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.321,
+        0.5
+      ],
+      "blocked": [
+        2.8,
+        3.7,
+        3.9,
+        4.0
+      ],
+      "before": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39145.0,
+        "commit": 27520253952.0,
+        "limit": 75570245632.0,
+        "cpu": 6.76,
+        "dedicated": 2287697920.0,
+        "shared": 168820736.0,
+        "pageIn": 8.84,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39081.0,
+        "commit": 27571052544.0,
+        "limit": 75570245632.0,
+        "cpu": 1.73,
+        "dedicated": 2285944832.0,
+        "shared": 168247296.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "proposal-1797179844358",
+      "points": [
+        71780,
+        71780,
+        71780
+      ],
+      "calls": [
+        4,
+        4,
+        4
+      ],
+      "attributes": 23220720,
+      "ready": 348,
+      "warm": [
+        126,
+        65.5,
+        80.2
+      ],
+      "heapMB": [
+        4.3,
+        70.05,
+        76.42
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4558
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4310
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5230
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 5071
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 4530
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3241
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 3253
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38583,
+        "commitMaxMB": 28361.228288,
+        "pageIn": 15,
+        "pageOut": 0,
+        "private": 442.9,
+        "ws": 224.5
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38346,
+        "commitMaxMB": 28820.0704,
+        "pageIn": 129,
+        "pageOut": 0,
+        "private": 869.6,
+        "ws": 453.3
+      },
+      "playback": {
+        "n": 4,
+        "availableMinMiB": 38286,
+        "commitMaxMB": 28865.880064,
+        "pageIn": 210,
+        "pageOut": 0,
+        "private": 912.0,
+        "ws": 480.0
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37587,
+        "commitMaxMB": 29964.500992,
+        "pageIn": 0,
+        "pageOut": 0,
+        "private": 1725.2,
+        "ws": 984.9
+      },
+      "raf": [
+        5.6,
+        5.7,
+        6.344,
+        7.3
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.3,
+        0.4
+      ],
+      "blocked": [
+        1.8,
+        2.4,
+        2.7,
+        2.8
+      ],
+      "before": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39095.0,
+        "commit": 27733721088.0,
+        "limit": 75570245632.0,
+        "cpu": 4.06,
+        "dedicated": 2372476928.0,
+        "shared": 166076416.0,
+        "pageIn": 7.88,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20385792,
+        "availableMiB": 39054.0,
+        "commit": 27728789504.0,
+        "limit": 75570245632.0,
+        "cpu": 3.61,
+        "dedicated": 2340159488.0,
+        "shared": 166158336.0,
+        "pageIn": 3.93,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "region-1797179718456",
+      "points": [
+        21104,
+        21104,
+        21104
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "attributes": 5824704,
+      "ready": 196,
+      "warm": [
+        76,
+        39.2,
+        38.9
+      ],
+      "heapMB": [
+        4.3,
+        28.15,
+        34.69
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 1512
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2310
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2873
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2999
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2576
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2152
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2165
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38474,
+        "commitMaxMB": 28511.00672,
+        "pageIn": 11,
+        "pageOut": 0,
+        "private": 461.0,
+        "ws": 228.7
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38365,
+        "commitMaxMB": 28782.81728,
+        "pageIn": 3,
+        "pageOut": 0,
+        "private": 713.2,
+        "ws": 321.1
+      },
+      "playback": {
+        "n": 3,
+        "availableMinMiB": 38318,
+        "commitMaxMB": 28807.348224,
+        "pageIn": 131,
+        "pageOut": 0,
+        "private": 755.3,
+        "ws": 343.5
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37800,
+        "commitMaxMB": 29659.021312,
+        "pageIn": 0,
+        "pageOut": 0,
+        "private": 1523.7,
+        "ws": 808.7
+      },
+      "raf": [
+        5.6,
+        5.7,
+        5.9,
+        6.2
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.421,
+        0.5
+      ],
+      "blocked": [
+        1.4,
+        1.805,
+        2.343,
+        2.5
+      ],
+      "before": {
+        "processes": 299,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 38394.0,
+        "commit": 28515389440.0,
+        "limit": 75570245632.0,
+        "cpu": 25.04,
+        "dedicated": 2395881472.0,
+        "shared": 173309952.0,
+        "pageIn": 127.13,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 293,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20398080,
+        "availableMiB": 39061.0,
+        "commit": 27744448512.0,
+        "limit": 75570245632.0,
+        "cpu": 0.45,
+        "dedicated": 2355777536.0,
+        "shared": 171110400.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    },
+    {
+      "run": "region-1797179881551",
+      "points": [
+        21104,
+        21104,
+        21104
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "attributes": 5824704,
+      "ready": 197.4,
+      "warm": [
+        77.8,
+        37.8,
+        39
+      ],
+      "heapMB": [
+        4.3,
+        32.62,
+        27.02
+      ],
+      "metrics": [
+        {
+          "t": 0,
+          "peak": 1,
+          "seam": 1,
+          "differ": 1512
+        },
+        {
+          "t": 10,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2310
+        },
+        {
+          "t": 30,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2873
+        },
+        {
+          "t": 90,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2999
+        },
+        {
+          "t": 200,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2576
+        },
+        {
+          "t": 470,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2152
+        },
+        {
+          "t": 480,
+          "peak": 1,
+          "seam": 1,
+          "differ": 2165
+        }
+      ],
+      "startup": {
+        "n": 2,
+        "availableMinMiB": 38518,
+        "commitMaxMB": 28255.985664,
+        "pageIn": 15,
+        "pageOut": 0,
+        "private": 467.1,
+        "ws": 237.7
+      },
+      "preparation": {
+        "n": 3,
+        "availableMinMiB": 38423,
+        "commitMaxMB": 28520.091648,
+        "pageIn": 124,
+        "pageOut": 0,
+        "private": 732.0,
+        "ws": 337.3
+      },
+      "playback": {
+        "n": 3,
+        "availableMinMiB": 38197,
+        "commitMaxMB": 28918.976512,
+        "pageIn": 103,
+        "pageOut": 0,
+        "private": 790.0,
+        "ws": 373.8
+      },
+      "disposed": {
+        "n": 1,
+        "availableMinMiB": 37742,
+        "commitMaxMB": 29683.355648,
+        "pageIn": 71,
+        "pageOut": 0,
+        "private": 1386.4,
+        "ws": 651.5
+      },
+      "raf": [
+        5.6,
+        5.71,
+        6.576,
+        7.5
+      ],
+      "cpu": [
+        0.1,
+        0.3,
+        0.421,
+        0.5
+      ],
+      "blocked": [
+        1.4,
+        1.9,
+        2.1,
+        2.2
+      ],
+      "before": {
+        "processes": 288,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20377600,
+        "availableMiB": 39081.0,
+        "commit": 27593117696.0,
+        "limit": 75570245632.0,
+        "cpu": 0.91,
+        "dedicated": 2279260160.0,
+        "shared": 165830656.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      },
+      "after": {
+        "processes": 289,
+        "physical": 65906569216,
+        "installed": 68719476736.0,
+        "compression": 20361216,
+        "availableMiB": 38993.0,
+        "commit": 27815948288.0,
+        "limit": 75570245632.0,
+        "cpu": 2.2,
+        "dedicated": 2361270272.0,
+        "shared": 167092224.0,
+        "pageIn": 0.0,
+        "pageOut": 0.0
+      }
+    }
+  ],
+  "photometry": {
+    "10": {
+      "control": {
+        "signal": [
+          0.0337,
+          6.047,
+          0.3135
+        ],
+        "over100": 49290,
+        "maeVsAll": 4.99284
+      },
+      "region": {
+        "signal": [
+          0.0383,
+          6.3205,
+          0.3821
+        ],
+        "over100": 50366,
+        "maeVsAll": 4.74568
+      },
+      "proposal": {
+        "signal": [
+          1.6473,
+          9.7471,
+          1.163
+        ],
+        "over100": 66532,
+        "maeVsAll": 5.31655
+      },
+      "dim": {
+        "signal": [
+          1.6519,
+          10.0154,
+          1.2312
+        ],
+        "over100": 67723,
+        "maeVsAll": 5.07572
+      },
+      "equal": {
+        "signal": [
+          2.2798,
+          11.7646,
+          1.6034
+        ],
+        "over100": 118863,
+        "maeVsAll": 5.38016
+      },
+      "grid": {
+        "signal": [
+          2.2798,
+          11.7646,
+          1.6034
+        ],
+        "over100": 118864,
+        "maeVsAll": 5.38016
+      },
+      "hybrid": {
+        "signal": [
+          2.2661,
+          12.604,
+          1.6044
+        ],
+        "over100": 125382,
+        "maeVsAll": 3.91379
+      },
+      "all": {
+        "signal": [
+          3.7814,
+          14.7954,
+          2.1903
+        ],
+        "over100": 147746,
+        "maeVsAll": 0.0
+      },
+      "neutral": {
+        "signal": [
+          6.5073,
+          24.0601,
+          3.5814
+        ],
+        "over100": 322594,
+        "maeVsAll": 4.6115
+      },
+      "gridVsEqualComponents": 456
+    },
+    "200": {
+      "control": {
+        "signal": [
+          0.4247,
+          6.4415,
+          0.6276
+        ],
+        "over100": 60453,
+        "maeVsAll": 4.37568
+      },
+      "region": {
+        "signal": [
+          0.4635,
+          6.8376,
+          0.7398
+        ],
+        "over100": 62595,
+        "maeVsAll": 3.92631
+      },
+      "proposal": {
+        "signal": [
+          1.4779,
+          9.5799,
+          1.242
+        ],
+        "over100": 73404,
+        "maeVsAll": 4.50377
+      },
+      "dim": {
+        "signal": [
+          1.5162,
+          9.9704,
+          1.3536
+        ],
+        "over100": 75874,
+        "maeVsAll": 4.06359
+      },
+      "equal": {
+        "signal": [
+          1.9262,
+          11.6141,
+          1.6728
+        ],
+        "over100": 118971,
+        "maeVsAll": 4.25945
+      },
+      "grid": {
+        "signal": [
+          1.9262,
+          11.6141,
+          1.6728
+        ],
+        "over100": 118972,
+        "maeVsAll": 4.25946
+      },
+      "hybrid": {
+        "signal": [
+          1.9357,
+          11.8165,
+          1.6728
+        ],
+        "over100": 120689,
+        "maeVsAll": 4.05779
+      },
+      "all": {
+        "signal": [
+          3.2735,
+          14.1413,
+          2.2408
+        ],
+        "over100": 142981,
+        "maeVsAll": 0.0
+      },
+      "neutral": {
+        "signal": [
+          5.5341,
+          22.5424,
+          3.4204
+        ],
+        "over100": 300757,
+        "maeVsAll": 4.0856
+      },
+      "gridVsEqualComponents": 447
+    },
+    "470": {
+      "control": {
+        "signal": [
+          0.6001,
+          5.386,
+          0.5882
+        ],
+        "over100": 52317,
+        "maeVsAll": 3.15406
+      },
+      "region": {
+        "signal": [
+          0.6397,
+          5.7144,
+          0.6769
+        ],
+        "over100": 54041,
+        "maeVsAll": 2.50926
+      },
+      "proposal": {
+        "signal": [
+          1.2398,
+          7.3531,
+          0.9863
+        ],
+        "over100": 59718,
+        "maeVsAll": 3.26803
+      },
+      "dim": {
+        "signal": [
+          1.2784,
+          7.6796,
+          1.0747
+        ],
+        "over100": 61645,
+        "maeVsAll": 2.63046
+      },
+      "equal": {
+        "signal": [
+          1.5538,
+          8.8066,
+          1.2462
+        ],
+        "over100": 90383,
+        "maeVsAll": 2.75284
+      },
+      "grid": {
+        "signal": [
+          1.5538,
+          8.8066,
+          1.2462
+        ],
+        "over100": 90383,
+        "maeVsAll": 2.75284
+      },
+      "hybrid": {
+        "signal": [
+          1.5538,
+          8.8066,
+          1.2462
+        ],
+        "over100": 90383,
+        "maeVsAll": 2.75284
+      },
+      "all": {
+        "signal": [
+          2.3974,
+          10.4859,
+          1.5731
+        ],
+        "over100": 106004,
+        "maeVsAll": 0.0
+      },
+      "neutral": {
+        "signal": [
+          3.9215,
+          16.0768,
+          2.3927
+        ],
+        "over100": 211990,
+        "maeVsAll": 2.75096
+      },
+      "gridVsEqualComponents": 158
+    }
+  },
+  "media": {
+    "all-10.png": "136eaee6b46b5ca1bdcf8e97ad2eaab2e101c0db89069be2c1eefdfcdd3b5e40",
+    "all-200.png": "ba46703d99169f16add5dbefa405c583c655920d5cd32da8e6bdb07746c52ef3",
+    "all-470.png": "28958da819a6da6f6491129078c5cef1c4f60559a58cff3bbe1e1484badfb1f6",
+    "board-10.png": "6b16f1930f58bedbf49e3e18e322f4618b5790d753ec7e16893d831fd5cdce21",
+    "board-200.png": "ee7a559cde9d9def498fe6b9c23678f2b21ce84bb219061f7f82e9864ab9fc7d",
+    "board-470.png": "3a5d1ee17d53424bf81ad9bbe87ebc543da1102529c53902504165e2401369b5",
+    "control-10.png": "b6dda91810ae7c47895e90e606eaae5f3f162865947a5daf9e964c4648c7df00",
+    "control-200.png": "60df09136c6cb446d6b299868a13a7102333327e4cb824d34908a97ed885e869",
+    "control-470.png": "281012891090013bec83e9c2b7300185c35d7a35f834fe2f9ad3f5b092878cc0",
+    "dim-10.png": "926fcdc75301e30054167a621c784906af78484e3a9fe1bb39f7a5285d348cd6",
+    "dim-200.png": "34b4eef457e415a5fdf114a289f18ae982192b2a2a2223ed26f126edc3d7c1f5",
+    "dim-470.png": "80b6b2f184df83caf2e811c2602cd8f56d928e8582f8ebc2ea6d4ff6e4dda6b5",
+    "equal-10.png": "4f5796cbc9e1060ffc7f2bf57eb62cec9b7468e6f13e084a6617524c1944bc5f",
+    "equal-200.png": "0c20b7f260f8b1e52b6c56dc7bce385054c10a6c00d2790963c613f3737e3a12",
+    "equal-470.png": "361636b10eb08d5683f8d37d45b73d032ef4f7d0d1392246d4c84d75380e7b1b",
+    "grid-10.png": "5e9b0c2eaa12b9d57b44a609594be40c2500f58e1a7bf2c2884022ae03e0788c",
+    "grid-200.png": "ec2d559481527fa1bba21dc7410c101d292a554c3ddf39fb9bea4416908bb4b5",
+    "grid-470.png": "e557cad2e51a15a7ccb1e6a748d3d391b5ae733330388d15f66af9c9ff2d3e86",
+    "hybrid-10.png": "48c830d8ee2e2b7751bbb184aa590c6bdc17ec6a1031d63469e2a4a85d3179f1",
+    "hybrid-200.png": "eb0481a3c4ba53fb00f8496b8316675ee21f98add86aab1fa4b7693cd84e63ee",
+    "hybrid-470.png": "e557cad2e51a15a7ccb1e6a748d3d391b5ae733330388d15f66af9c9ff2d3e86",
+    "neutral-10.png": "4562ee86096157e35df521b400ea048d36282c5cd40529eaf6aaaa323ff12008",
+    "neutral-200.png": "b975cc5d2388ae19a0e11b6e5b7fa17d095ba84e5ebf6be4f87123482ea43619",
+    "neutral-470.png": "b98a49b7e5b50896c8a09651927d5e4cc319cce1025eed589eda16476545fcd0",
+    "proposal-10.png": "c6a8926db8cd1bc84a4b5360c04472949a1e9806869a85b1fa035df9f6252d04",
+    "proposal-200.png": "a2d17712e0b00a7d2b4c8ac2f245dc25c0df7c2d5aa6bfa41f73081fd6716c92",
+    "proposal-470.png": "5ff084fef873003957b3c93b0da9b15c00aaf32d679911596ea0c586d8b5b7d0",
+    "region-10.png": "9e4b052d76df52cef5f0b676fe7769f67bf7cbc57ff5a7aed21d88cfb3fd7f50",
+    "region-200.png": "b54aebc48385df18db0268ee4304997d840cd3c3de9bbc63fef3bc903864cb9a",
+    "region-470.png": "e618731c777a09e77f51172e3409d2e4d574e020a4416b60a518832465835a5f"
+  }
+}
