@@ -2,6 +2,7 @@ param(
     [switch]$ValidateOnly,
     [switch]$UiSelfTest,
     [switch]$ReviewPlanSelfTest,
+    [switch]$Diagnose,
     [string]$UniverseRepo,
     [string]$RecipeHostRoot,
     [ValidateRange(0, 249)][int]$StagedToken,
@@ -78,6 +79,42 @@ if ($AstronomicalPilotRoot -or $Inbound -or $Fullscreen -or $TimingProfile -or $
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 
+function Invoke-Utf8Process {
+    param(
+        [Parameter(Mandatory)][string]$FileName,
+        [string[]]$ArgumentList = @(),
+        [string]$WorkingDirectory = [Environment]::CurrentDirectory
+    )
+    $start = [Diagnostics.ProcessStartInfo]::new()
+    $start.FileName = $FileName
+    $start.WorkingDirectory = $WorkingDirectory
+    $start.UseShellExecute = $false
+    $start.CreateNoWindow = $true
+    $start.RedirectStandardOutput = $true
+    $start.RedirectStandardError = $true
+    $utf8 = [Text.UTF8Encoding]::new($false)
+    $start.StandardOutputEncoding = $utf8
+    $start.StandardErrorEncoding = $utf8
+    $quoted = foreach ($arg in $ArgumentList) {
+        if ($arg -notmatch '[\s"]') { $arg }
+        else { '"' + (($arg -replace '(\\*)"', '$1$1\"' -replace '(\\+)$', '$1$1')) + '"' }
+    }
+    $start.Arguments = $quoted -join ' '
+    $process = [Diagnostics.Process]::new()
+    $process.StartInfo = $start
+    try {
+        [void]$process.Start()
+        $stdoutTask = $process.StandardOutput.ReadToEndAsync()
+        $stderrTask = $process.StandardError.ReadToEndAsync()
+        [void]$process.WaitForExit()
+        $stdout = $stdoutTask.GetAwaiter().GetResult()
+        $stderr = $stderrTask.GetAwaiter().GetResult()
+        if ($stderr) { [Console]::Error.Write($stderr) }
+        $global:LASTEXITCODE = $process.ExitCode
+        return $stdout
+    } finally { $process.Dispose() }
+}
+
 try {
     $hostRepo = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
     if (!$UniverseRepo) { $UniverseRepo = Join-Path (Split-Path $hostRepo -Parent) 'Universe' }
@@ -112,7 +149,7 @@ try {
     try {
         $options = @()
         if ($ValidateOnly) { $options += '--validate' }
-        $itineraryJson = & $node $itineraryScript $universeRepo $timingPath @options
+        $itineraryJson = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList (@($itineraryScript, $universeRepo, $timingPath) + $options)
         if ($LASTEXITCODE -ne 0) { throw 'Could not read the production itinerary from Universe.' }
     } finally { Pop-Location }
     $itinerary = $itineraryJson | ConvertFrom-Json
@@ -124,10 +161,79 @@ try {
     # RC1 retains schema 17 and stable numeric jump tokens, independent of D-H rank.
     if ($registry.version -ne 17 -or $stops.Count -ne 250 -or ($stops.id -join '|') -cne ($order -join '|') -or
         $itinerary.review.Count -ne 139 -or $pins.Count -ne 139) { throw 'Unexpected V17.1 D-H itinerary.' }
+    function Get-PlannerCodePoints([string]$text) {
+        if ($null -eq $text) { return '' }
+        $codes = New-Object System.Collections.Generic.List[string]
+        for ($i = 0; $i -lt $text.Length; $i++) {
+            $unit = [int][char]$text[$i]
+            if ([char]::IsHighSurrogate($text[$i]) -and ($i + 1) -lt $text.Length -and [char]::IsLowSurrogate($text[$i + 1])) {
+                $unit = [char]::ConvertToUtf32($text, $i)
+                $i++
+            }
+            [void]$codes.Add(('U+{0:X4}' -f $unit))
+        }
+        return ($codes.ToArray() -join ' ')
+    }
+    function Format-PlannerField($label, $value) {
+        $typeName = if ($null -eq $value) { 'null' } else { $value.GetType().FullName }
+        $text = if ($null -eq $value) { '' } else { [string]$value }
+        return ('{0}: type={1} length={2} value=[{3}] points=[{4}]' -f $label, $typeName, $text.Length, $text, (Get-PlannerCodePoints $text))
+    }
     foreach ($stop in $stops) {
         $record = $ordered[$stop.index]
-        if ($record.name -cne $stop.registryName -or $record.id -cne $stop.id -or $record.token -cne $stop.token -or $record.fromSupported -ne $stop.fromSupported) {
-            throw "V17.1 token mismatch for $($stop.id)."
+        # Names, ids and tokens use case-sensitive comparison. FROM eligibility uses ordinary equality.
+        $failed = [Collections.Generic.List[string]]::new()
+        if ($null -eq $record) { [void]$failed.Add('index') }
+        else {
+            if ($record.name -cne $stop.registryName) { [void]$failed.Add('name') }
+            if ($record.id -cne $stop.id) { [void]$failed.Add('id') }
+            if ($record.token -cne $stop.token) { [void]$failed.Add('token') }
+            if ($record.fromSupported -ne $stop.fromSupported) { [void]$failed.Add('fromSupported') }
+        }
+        if ($failed.Count) {
+            $failedProperties = $failed -join ', '
+            if ($Diagnose) {
+                $installedName = if ($record) { $record.name } else { $null }
+                $itineraryName = $stop.registryName
+                $nameOrdinal = [string]::Equals([string]$installedName, [string]$itineraryName, [StringComparison]::Ordinal)
+                $nameFormC = [string]::Equals(([string]$installedName).Normalize([Text.NormalizationForm]::FormC), ([string]$itineraryName).Normalize([Text.NormalizationForm]::FormC), [StringComparison]::Ordinal)
+                $nameFormD = [string]::Equals(([string]$installedName).Normalize([Text.NormalizationForm]::FormD), ([string]$itineraryName).Normalize([Text.NormalizationForm]::FormD), [StringComparison]::Ordinal)
+                $report = @(
+                    'V17.1 token diagnostic. The comparison failed on the first D-H stop below. Later stops were not compared.'
+                    ('PowerShell={0} edition={1}' -f $PSVersionTable.PSVersion, $PSVersionTable.PSEdition)
+                    ('Culture={0} UICulture={1}' -f (Get-Culture).Name, (Get-UICulture).Name)
+                    ('WorkingDirectory={0}' -f (Get-Location).Path)
+                    ('CurrentDirectory={0}' -f [Environment]::CurrentDirectory)
+                    ('ConsoleOutputEncoding={0} codePage={1}' -f [Console]::OutputEncoding.WebName, [Console]::OutputEncoding.CodePage)
+                    ('OutputEncodingVariable={0} codePage={1}' -f $OutputEncoding.WebName, $OutputEncoding.CodePage)
+                    ('AnsiCodePage={0} OemCodePage={1}' -f [Globalization.CultureInfo]::CurrentCulture.TextInfo.ANSICodePage, [Globalization.CultureInfo]::CurrentCulture.TextInfo.OEMCodePage)
+                    ('UniverseRepo={0}' -f $universeRepo)
+                    ('ItineraryScript={0}' -f $itineraryScript)
+                    ('TimingPath={0} exists={1}' -f $timingPath, (Test-Path -LiteralPath $timingPath))
+                    ('ManifestPath={0}' -f $manifestPath)
+                    ('RegistryPath={0}' -f (Join-Path $installed 'DESTINATION-JUMPS.json'))
+                    ('Node={0}' -f $node)
+                    ('StopIndex type={0} value={1} orderedCount={2}' -f $(if ($null -eq $stop.index) {'null'} else {$stop.index.GetType().FullName}), $stop.index, $ordered.Count)
+                    ('ItineraryHasRegistryName={0}' -f [bool]($stop.PSObject.Properties.Name -contains 'registryName'))
+                    'Expected values are the installed DESTINATION-JUMPS.json record.'
+                    'Actual values are the itinerary read from node stdout.'
+                    (Format-PlannerField 'expected.name' $installedName)
+                    (Format-PlannerField 'actual.registryName' $itineraryName)
+                    (Format-PlannerField 'expected.id' $(if ($record) { $record.id } else { $null }))
+                    (Format-PlannerField 'actual.id' $stop.id)
+                    (Format-PlannerField 'expected.token' $(if ($record) { $record.token } else { $null }))
+                    (Format-PlannerField 'actual.token' $stop.token)
+                    (Format-PlannerField 'expected.fromSupported' $(if ($record) { $record.fromSupported } else { $null }))
+                    (Format-PlannerField 'actual.fromSupported' $stop.fromSupported)
+                    ('name -cne={0} id -cne={1} token -cne={2} fromSupported -ne={3}' -f $(if ($record) { $record.name -cne $stop.registryName } else { $true }), $(if ($record) { $record.id -cne $stop.id } else { $true }), $(if ($record) { $record.token -cne $stop.token } else { $true }), $(if ($record) { $record.fromSupported -ne $stop.fromSupported } else { $true }))
+                    ('name ordinalEqual={0} nfcEqual={1} nfdEqual={2}' -f $nameOrdinal, $nameFormC, $nameFormD)
+                ) -join "`r`n"
+                $diagnosticPath = Join-Path $hostRepo 'artifacts\destination-jump\v17.1-token-diagnostic.txt'
+                [void][IO.Directory]::CreateDirectory((Split-Path -Parent $diagnosticPath))
+                [IO.File]::WriteAllText($diagnosticPath, $report + "`r`n", [Text.UTF8Encoding]::new($false))
+                throw "V17.1 token mismatch for $($stop.id): $failedProperties.`r`n$report`r`nDiagnostic file: $diagnosticPath"
+            }
+            throw "V17.1 token mismatch for $($stop.id): $failedProperties."
         }
     }
     foreach ($pin in $pins) {
