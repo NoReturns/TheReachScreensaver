@@ -101,6 +101,25 @@ Retain the final camera path, observation pace, galaxy treatment and all
 - The approximately 100 ms first-pass frame stall remains unexplained.
 - Live preparation, native performance and production integration remain uncertified.
 
+On December 13, 2026 Aster granted technical acceptance to the isolated
+[Stage 05B-3A Coma Cluster pilot](v18-stage05b-3a/REPORT.md). Acceptance
+covers the 1,094-galaxy population, identification of NGC 4889 and NGC 4874,
+statistical membership method, deterministic depth reconstruction with
+seed 67, multi-galaxy detail capability and fixture-only projection correction.
+Aster independently confirmed attribute allocations and median and p95
+synchronized rendering costs for one, two and five clouds in the
+[verification record](v18-stage05b-3a/validation.json).
+
+Start artistic review with two detailed clouds on the central giants.
+Preserve the 22% hybrid treatment and analytic control for comparison.
+Artistic and production acceptance remain open.
+
+- Membership is statistical and depth is reconstructed. Outer cluster coverage is incomplete.
+- Mixed-source redistribution rights remain unresolved.
+- The sprite/cloud projection correction applies only to this fixture.
+- Live readiness and preparation remain uncertified. Retain the 88.9 ms compilation wait as an open concern.
+- Native three-monitor performance remains unverified.
+
 These requirements remain open for V18:
 
 - Live resource preparation.
