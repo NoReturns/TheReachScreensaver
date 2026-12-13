@@ -27,14 +27,18 @@ granted visual acceptance for [Option B](REACH-V17.1-JOURNEY-CAMERA-ALIGNMENT.md
 Departure pivots immediately. NEXT aligns over 20% of the flight, capped
 at 12 seconds. The installed Local RC1 package remains unchanged.
 
-### Open validation backlog
+### Resolved validation backlog
 
-- Journey test fixture. Restore coverage in Universe
-  `scripts/test-reach-journey.mjs`. Its mock lacks `universe.system()`,
-  so `captureNearEarth()` fails on both the original and accepted code.
-- Luhman 16 checkpoint. Investigate why both parsers reject a synthetic
-  departure from Alpha Centauri AB toward `l-v17-luhman16`. Determine
-  whether the fixture represents a valid saved journey before changing validation.
+Aster technically accepted both corrections on December 13, 2026.
+
+- Journey test fixture resolved in Universe `49308aa`. The mock now resolves
+  the Solar System and asserts the requested system ID is `c0`.
+- Synthetic Luhman 16 checkpoint rejection resolved in Universe `2ce7d86`.
+  Synthetic departures from Alpha Centauri AB reuse the binary overview
+  geometry. Screensaver `087c4b8` covers both directions.
+
+The [validation closeout](REACH-V17.1-JOURNEY-CAMERA-ALIGNMENT.md#validation-backlog-closeout)
+records the focused results. Camera alignment acceptance remains unchanged.
 
 ## Previous production release - V17
 

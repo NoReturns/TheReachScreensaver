@@ -45,6 +45,30 @@ The accepted change leaves that trajectory intact.
 
 Local review evidence remains in `artifacts/AlignmentReview/OptionB.zip`.
 The pre-acceptance report in that archive records the candidate stage.
-The [roadmap](REACH-DEVELOPMENT-ROADMAP.md#open-validation-backlog) tracks
-the pre-existing journey harness failure and the unresolved synthetic
-Luhman 16 checkpoint rejection separately. Neither counts as a passing case.
+The original alignment review excluded two failing cases. Their subsequent
+resolution is recorded separately below.
+
+## Validation backlog closeout
+
+On December 13, 2026, Aster granted technical acceptance for both
+[roadmap items](REACH-DEVELOPMENT-ROADMAP.md#resolved-validation-backlog).
+Both are resolved locally. Camera alignment acceptance and the installed
+package remain unchanged.
+
+1. Journey fixture - Universe `49308aa73629b76f14dcf218074a5e52fa2ced0a`.
+   In `scripts/test-reach-journey.mjs`, the mock in `makeRun()` now asserts
+   the `c0` system ID and returns the existing Solar System for near-Earth
+   checkpoint capture. All 30 checks passed with existing assertions intact.
+2. Synthetic departure - Universe `2ce7d86678619ae245ac5cf554a254aa6d0232ab`.
+   The zero-radius Alpha Centauri AB barycenter produced a zero offset and
+   end radius when used as a synthetic source. In `ReachVoyageDirector.ts`,
+   `placeInitialObservation()` and ordinary arrival now share
+   `binaryOverviewVantage()`. The barycenter, parser and migration rules
+   remain unchanged.
+
+Screensaver `087c4b8` adds [permanent regression coverage](../DeveloperTools/test-reach-binary-departure.mjs).
+Synthetic and ordinary departures toward Luhman 16 and Proxima Centauri
+passed capture, parsing, restoration and camera continuity checks into
+cruise. Zero offsets and zero end radii remained independently rejected.
+Across both directions, 28 ordinary journey captures matched the original
+director exactly. These were isolated, focused checks.
