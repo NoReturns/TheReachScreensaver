@@ -40,6 +40,15 @@ apply to this preview only. Observation accepts 1 to 3600 seconds including
 the demonstration, which runs to completion. The optional `-RecipeHostRoot`
 is for a deliberately selected development host and matching bundle only.
 
+`-NearEarthCandidate` opens the same planner on the isolated ISS/Hubble placement
+candidate, with its own bundle and profiles under
+`artifacts/destination-jump/near-earth-candidate`. Build it once from the working
+Universe sources with `node DeveloperTools/build-near-earth-candidate.mjs`. Without
+the switch the planner still uses the cached RC1 bundle. While Universe has
+uncommitted changes, a missing RC1 bundle cannot be rebuilt, so keep that folder.
+`test-near-earth-placement.mjs <kernel folder> <control tree> <output>` compares the
+candidate with an extracted Universe 65128e6 tree that links `node_modules` and `public`.
+
 Use `-ValidateOnly`, `-UiSelfTest` and `-ReviewPlanSelfTest` separately for
 non-playback checks. From the repository root, the following also builds or
 verifies the private package without starting playback.

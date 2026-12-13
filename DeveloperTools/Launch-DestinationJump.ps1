@@ -5,6 +5,7 @@ param(
     [switch]$Diagnose,
     [string]$UniverseRepo,
     [string]$RecipeHostRoot,
+    [switch]$NearEarthCandidate,
     [ValidateRange(0, 249)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
     [string]$AstronomicalPilotRoot,
@@ -19,7 +20,7 @@ param(
 $ErrorActionPreference = 'Stop'
 if ($UiSelfTest -and $PSBoundParameters.ContainsKey('StagedToken')) { throw 'UI self-test cannot launch a destination.' }
 if ($AstronomicalPilotHost) {
-    if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or $RecipeHostRoot -or !$AstronomicalPilotRoot) {
+    if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or $RecipeHostRoot -or $NearEarthCandidate -or !$AstronomicalPilotRoot) {
         throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
     }
     if (($TimingMode -ne 'screensaver' -or $TimingArrival -or $ResetTimingJourney) -and !$TimingProfile) {
@@ -251,6 +252,12 @@ try {
     $inputs = (Get-FileHash -LiteralPath $builder).Hash + $exeHash + $timingJson
     $digest = [Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::UTF8.GetBytes($inputs))
     $jumpPackage = Join-Path $plannerRoot ('host-' + [BitConverter]::ToString($digest).Replace('-','').Substring(0,24))
+    if ($NearEarthCandidate) {
+        # Uncommitted ISS/Hubble placement candidate, prebuilt by build-near-earth-candidate.mjs. RC1's bundle is unused.
+        $jumpBuild = 'V17.1 near-Earth placement CANDIDATE'
+        $plannerRoot = Join-Path $hostRepo 'artifacts\destination-jump\near-earth-candidate'
+        $jumpPackage = Join-Path $plannerRoot 'host'
+    }
     $jumpExecutable = Join-Path $jumpPackage 'TheReachScreensaver.exe'
     $stops = @($stops | Sort-Object name, id)
     $fromStops = @($stops | Where-Object fromSupported)
@@ -279,6 +286,9 @@ function Assert-PlannerStorage {
 
 function Initialize-PlannerPackage {
     Assert-PlannerStorage
+    if ($NearEarthCandidate -and !(Test-Path -LiteralPath $jumpPackage)) {
+        throw 'Build the near-Earth candidate first: node DeveloperTools/build-near-earth-candidate.mjs'
+    }
     if (!(Test-Path -LiteralPath $jumpPackage)) {
         [void][IO.Directory]::CreateDirectory($plannerRoot)
         $pending = Join-Path $plannerRoot ('building-' + [Guid]::NewGuid().ToString('N'))
@@ -391,7 +401,7 @@ if ($ValidateOnly) {
 
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
-$form.Text = 'The Reach V17.1 - Destination Planner'
+$form.Text = if ($NearEarthCandidate) { 'The Reach V17.1 - Destination Planner [NEAR-EARTH CANDIDATE]' } else { 'The Reach V17.1 - Destination Planner' }
 $form.ClientSize = [System.Drawing.Size]::new(560, 606)
 $form.StartPosition = 'CenterScreen'
 $form.FormBorderStyle = 'FixedDialog'

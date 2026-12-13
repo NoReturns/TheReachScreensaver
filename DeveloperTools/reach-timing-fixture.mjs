@@ -62,7 +62,7 @@ export async function directorFixture() {
         ? ["  export * as recipes from './src/reach/ReachRecipeRevisions.ts';"] : []),
       // Stage 04A modules, present only in trees that have them.
       ...[['alphaTour', 'src/reach/recipes/AlphaBinaryTourR3.ts'], ['observationReadiness', 'src/reach/ReachObservationReadiness.ts'],
-        ['countdownOverlay', 'src/reach/ReachCountdownOverlay.ts'],
+        ['countdownOverlay', 'src/reach/ReachCountdownOverlay.ts'], ['nearEarth', 'src/reach/ReachNearEarthPlacement.ts'],
         ['transient04B3', 'src/reach/recipes/TransientObservation04B3.ts'],
         ['periodic04B4', 'src/reach/recipes/PeriodicObservation04B4.ts'],
         ['specialized04B5', 'src/reach/recipes/SpecializedObservation04B5.ts'],
