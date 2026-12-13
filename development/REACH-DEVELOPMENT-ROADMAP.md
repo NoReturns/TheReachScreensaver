@@ -86,8 +86,20 @@ and documented survey limitations. The southwest has the strongest
 observational support. The observations do not establish a complete
 void rim. Missing survey coverage must never be shown as physical
 emptiness. Prepared rendering performance remains provisional.
-Artistic and production acceptance remain outstanding. Preserve the
+That pilot left artistic and production acceptance open. Preserve the
 scientific cache, generated packs and review imagery locally outside Git.
+
+On December 13, 2026 Aster granted technical and artistic acceptance to
+[Stage 05B-2B, Boötes Void - Leaving the Crowd](v18-stage05b-2b/REPORT.md).
+Retain the final camera path, observation pace, galaxy treatment and all
+16,860 galaxies from the accepted 05B-2A baseline unchanged.
+
+- Owner acceptance of real-time motion and physical displays remains separate.
+- Survey coverage remains incomplete beyond the supported corridor.
+- Galaxy enlargement and appearance are illustrative.
+- The revised 350 px/s foreground passage threshold applies only to this candidate.
+- The approximately 100 ms first-pass frame stall remains unexplained.
+- Live preparation, native performance and production integration remain uncertified.
 
 These requirements remain open for V18:
 

@@ -1,0 +1,218 @@
+{
+ "population": {
+  "galaxies": 16860,
+  "packSha256": "98ccd84b9cc3afa27625fe06a653be7f3ee601bd715b921cc338e840e23b50ea",
+  "maxRoundingPc": 6.37,
+  "gpuPositionsEqual": [
+   16860,
+   16860,
+   16860
+  ]
+ },
+ "camera": {
+  "peakSpeed": 0.6246,
+  "peakSpeedAt": 79.7333,
+  "speedAt": {
+   "0": 0.0616,
+   "30": 0.2325,
+   "60": 0.5098,
+   "90": 0.5855,
+   "120": 0.2837,
+   "180": 0.088,
+   "300": 0.0772,
+   "470": 0.0772
+  },
+  "peakAcceleration": 0.0164,
+  "peakJerk": 0.001,
+  "largestVelocityStepShareOfPeak": 0.0009,
+  "peakTurnDegPerS": 0.4056,
+  "totalTurnDeg": 42.6719,
+  "totalTurnAfter150": 15.0725,
+  "peakRollDegPerS": 0.0367,
+  "peakTargetSpeed": 1.0538,
+  "peakTargetAcceleration": 0.0189,
+  "reversals": 0,
+  "pathLengthMpc": 78.0183,
+  "observationLengthMpc": 26.4603
+ },
+ "passages": {
+  "over20px": 122,
+  "largest": {
+   "i": 10927,
+   "px": 90.8567192289205,
+   "speed": 22.491083684511153,
+   "t": 0.0
+  },
+  "fastest": {
+   "i": 11473,
+   "px": 22.10677235164901,
+   "speed": 318.3375477227849,
+   "t": 65.0
+  },
+  "over20pxAfter150s": 3
+ },
+ "coverage": {
+  "worst": {
+   "t": 110,
+   "first40": 0.9649016203703704,
+   "first40Display": 0.9439236111111111,
+   "over40": 0.9953703703703703
+  },
+  "first40From150s": 0.9831018518518518,
+  "minOver40": 0.9849537037037037,
+  "ratio40At0s": 1.648,
+  "ratio40From150s": [
+   0.062,
+   0.114
+  ],
+  "within40": [
+   406,
+   16,
+   28
+  ],
+  "resolved": [
+   148,
+   9,
+   14
+  ],
+  "strictAssignmentRatiosAt2And300s": {
+   "0.45": [
+    1.658,
+    0.076
+   ],
+   "0.6": [
+    1.692,
+    0.074
+   ],
+   "0.7": [
+    1.807,
+    0.071
+   ]
+  }
+ },
+ "renderer": {
+  "poses": 7,
+  "peakDifference": 1,
+  "seamDifference": 1,
+  "reversed": 7,
+  "restored": 7,
+  "disposed": 4,
+  "meanGreenPerDisplay": {
+   "2": [
+    3.27,
+    4.55,
+    2.97
+   ],
+   "35": [
+    3.0,
+    4.41,
+    2.85
+   ],
+   "65": [
+    2.56,
+    4.44,
+    2.7
+   ],
+   "90": [
+    2.49,
+    4.44,
+    2.76
+   ],
+   "150": [
+    2.46,
+    4.05,
+    2.97
+   ],
+   "300": [
+    2.48,
+    4.03,
+    3.09
+   ],
+   "460": [
+    2.53,
+    4.07,
+    3.1
+   ]
+  },
+  "cost": {
+   "slow": [
+    [
+     15,
+     21.9
+    ],
+    [
+     22,
+     102.5
+    ],
+    [
+     23,
+     25.7
+    ],
+    [
+     34,
+     11.7
+    ]
+   ],
+   "frames": 240,
+   "p50": 1.0999999940395355,
+   "p95": 1.5,
+   "max": 102.5,
+   "bytes": [
+    1551120,
+    1551120,
+    1551120
+   ],
+   "points": [
+    16860,
+    16860,
+    16860
+   ],
+   "calls": [
+    2,
+    2,
+    2
+   ],
+   "heap": 25139139
+  }
+ },
+ "movies": {
+  "bootes-approach-realtime": {
+   "frames": 3601,
+   "largestFrameChange": 0.167,
+   "largestOverLocalMedian": 1.02,
+   "sha256": "fb0d6401918630e4e532dd5220ed2f8723a9b9076745aa13b1022f106d486b5e"
+  },
+  "bootes-complete-8x": {
+   "frames": 1801,
+   "largestFrameChange": 0.877,
+   "largestOverLocalMedian": 1.03,
+   "sha256": "2c80f2480704d006160b59805458856e942d99502a8cea270c0011881977581a"
+  }
+ },
+ "board": {
+  "2": [
+   405,
+   146
+  ],
+  "65": [
+   233,
+   62
+  ],
+  "300": [
+   19,
+   11
+  ]
+ },
+ "media": {
+  "board.png": "ca2ec65a00f5bd0b8e11e9b94cf1f51e93ae1f2bfe2acb617b611b8e511692b6",
+  "coverage.png": "b7d8b790acf48777fea0bb7ab444fbf9ac9fbabf3790d1ce210783dbfe8113c5",
+  "native-displays.png": "eb5c63353f6931918b4bcbe0453970612afb95abf13557fe04a6079616d0ec98",
+  "panorama-002s.png": "281be730150658bab88cf4b7badc2691ec3a501debb6d4fbb08103c48f025f8a",
+  "panorama-035s.png": "5deb8bbf793f9f64b6973976aa241eaf36790aa9e0ec93b2935b7d239075998f",
+  "panorama-065s.png": "fcccfc02bfa909495510d7c86591e4609ffe93ff811d0bd33532c8e79ca37ffb",
+  "panorama-090s.png": "0747d4e5a581d704eeec8ec9b097565b51d243370165c7c0d45115298de84a1a",
+  "panorama-150s.png": "5801e0b29f390b5bc9ded260e15c3913c882b641e82b9e20b153d80cabbb7444",
+  "panorama-300s.png": "3b8883d5d9f42da4e75aa649f7fe3d42556d74edcceb054e2e14d66f02425ad2",
+  "panorama-460s.png": "47a17436397e308ae1095e1dfaaf39b895fe41fd4b0a0e62029847a5b8867c6c"
+ }
+}
