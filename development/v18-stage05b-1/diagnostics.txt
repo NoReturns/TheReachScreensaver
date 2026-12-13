@@ -1,0 +1,100 @@
+SV3 bright files [10368, 10370, 10376, 10377, 10378, 10379, 10380, 10382, 10383, 10400, 10401, 10402, 10403, 10404, 10405, 10406, 10408, 10409, 28118, 28119, 28123, 28124, 28125, 28126, 28127, 28149, 28151]
+4889 bright nearest arcsec all/good 22.82 26.96
+4889 dark central pixel nearest arcsec all/good 13.2 13.2
+4874 bright nearest arcsec all/good 49.87 49.87
+4874 dark central pixel nearest arcsec all/good 7.2 7.2
+4839 bright nearest arcsec all/good 0.4 0.4
+SV3 bright program 4deg good 15025
+annulus 0 0.5 all, slice, raw r<19.5, raw r<14 1649 496 484 32
+annulus 0.5 1 all, slice, raw r<19.5, raw r<14 4083 501 467 23
+annulus 1 1.5 all, slice, raw r<19.5, raw r<14 5730 354 319 22
+annulus 1.5 2 all, slice, raw r<19.5, raw r<14 3283 105 87 5
+sv1-dark 4889,4874 arcsec [407.38, 594.52]
+sv3-backup 4889,4874 arcsec [20.45, 44.64]
+BGS_BRIGHT_full.dat.fits 6650823
+unique targets in parent 3234738 SV3 good ID overlap 97
+sloan target assigned good slice singleTile bright<15 thirds 568954 434990 425317 52121 130847 240 [ 9825 24224 18072]
+inner target assigned good slice singleTile bright<15 thirds 411301 316761 309893 26240 89867 107 [ 5529 11240  9471]
+core target assigned good slice singleTile bright<15 thirds 154137 124393 121856 10651 21087 36 [2076 4892 3683]
+wide target assigned good slice singleTile bright<15 thirds 1574360 1098554 1071119 248601 617753 1982 [ 49443  96331 102827]
+bootes target assigned good slice singleTile bright<15 thirds 479922 339534 331344 16269 186006 342 [2878 4166 9225]
+coma target assigned good slice singleTile bright<15 thirds 180945 101361 99126 2035 135269 200 [ 328 1061  646]
+central target assigned good slice singleTile bright<15 thirds 533 293 278 4 315 1 [0 4 0]
+Iron 44.29 shells [ 125 1317 1845 3612]
+Iron 45.0 shells [ 132 1384 1963 3870]
+Iron 6 velocity slices [ 532  410  183  577 1833]
+Iron 6 velocity slices [232 167  54 178 592]
+Iron 11 velocity slices [1560 1304  910 2454 4460]
+Iron 11 velocity slices [ 639  533  303  817 1483]
+DR8 44.29 shells [  79  833 1681 3739]
+DR8 45.0 shells [  82  886 1859 3953]
+DR8 6 velocity slices [ 344  263  100  340 1031]
+DR8 11 velocity slices [1038 1215  548 1460 3140]
+BGS_BRIGHT_0_full.ran.fits 19347685
+sloan mask: area fraction, empty/<50%, bins, worst RA strip 0.83 37 82 780 150
+inner mask: area fraction, empty/<50%, bins, worst RA strip 0.871 7 33 540 150
+core mask: area fraction, empty/<50%, bins, worst RA strip 0.94 0 1 187 202
+wide mask: area fraction, empty/<50%, bins, worst RA strip 0.521 1051 1534 3536 182
+tile mask mean by RA bands [0.54 0.44 0.48 0.49 0.52 0.46 0.34 0.42 0.59 0.71 0.57 0.54 0.6 ]
+bootes mask: area fraction, empty/<50%, bins, worst RA strip 0.601 399 518 1360 244
+coma mask: area fraction, empty/<50%, bins, worst RA strip 0.334 274 445 720 190
+central mask: area fraction, empty/<50%, bins, worst RA strip 0.063 7 8 9 193.5
+04A empty, below half, matched, distinct 1560 3098 12791 12791
+04A DR8 corrected r<15 matched/total 69 153
+04A target matched [ True]
+150 165 4263 380 2599
+165 180 5312 1326 2757
+180 195 5907 1366 3102
+195 210 5622 26 4333
+04C-B context empty, below half, matched, distinct 25193 38409 26139 26138
+150 165 7921 4755 1815
+165 180 14383 9454 2916
+180 195 12471 8190 2534
+195 210 13005 4778 5102
+210 232 33639 11232 13772
+within 3 18521 21104
+within 6 19539 21104
+within 10 20250 21104
+smoothed correlation including edges 0.8324972468125263
+smoothed correlation SDSS >0.1 0.7718295519720965
+peak RA Dec z N04A Niron 184.55 4.46 0.0772 292 255
+peak RA Dec z N04A Niron 178.18 5.04 0.0752 245 141
+peak RA Dec z N04A Niron 195.4 -2.39 0.0836 214 571
+peak RA Dec z N04A Niron 205.71 2.91 0.0779 204 436
+peak RA Dec z N04A Niron 202.56 -1.96 0.0863 190 389
+peak RA Dec z N04A Niron 192.24 -0.98 0.0831 160 383
+peak RA Dec z N04A Niron 159.77 5.12 0.0684 161 231
+peak RA Dec z N04A Niron 168.65 2.54 0.0752 143 308
+peak RA Dec z N04A Niron 206.04 -0.3 0.0886 150 377
+peak RA Dec z N04A Niron 188.38 6.49 0.0829 155 18
+within 3 46537 81419
+within 6 55450 81419
+within 10 64189 81419
+Bootes annulus 0 6 support, assigned fraction, slice, per effective deg2
+0.856 0.715 [410 183 577] [5.93 2.65 8.34]
+Bootes annulus 6 11.7 support, assigned fraction, slice, per effective deg2
+0.676 0.725 [1016  864 2345] [ 6.57  5.58 15.16]
+Bootes annulus 11.7 15 support, assigned fraction, slice, per effective deg2
+0.488 0.719 [ 465  615 2070] [ 4.84  6.4  21.54]
+Bootes annulus 15 17 support, assigned fraction, slice, per effective deg2
+0.4 0.665 [ 215  887 1110] [ 4.07 16.8  21.02]
+Coma deg 0 1 main area, slice 0.0 0
+Coma deg 1 2 main area, slice 1.02 10
+Coma deg 2 3 main area, slice 2.84 29
+Coma deg 3 5 main area, slice 9.88 103
+Coma deg 5 8 main area, slice 42.26 448
+Coma deg 8 12 main area, slice 98.89 993
+ridge area, assigned, Coma-z 3.4 0.56 17
+subsidiary area, assigned, Coma-z 3.15 0.45 17
+weak area, assigned, Coma-z 1.02 0.51 5
+A1367 area, assigned, Coma-z 5.81 0.47 222
+mask: area fraction, empty/<50%, bins, worst RA strip 0.601 399 518 1360 244
+cone 6 166 8 0
+cone 11.7 619 134 76
+SW corridor area/deg2, slices 0.0 [0 0 0 0]
+SW corridor private DR8 [  0 276  79  27]
+80% mask, then luminosity cut [319 167 442]
+80% mask, then luminosity cut [147  81 289]
+SV3 angular cells 0 1 56 0 101.0
+SV3 angular cells 1 1.5 76 0 77.5
+SV3 angular cells 1.5 2 86 22 29.0

@@ -70,6 +70,14 @@ Retain 04C-B at 400df47 and all existing data restrictions. No replacement
 source is presumed. The Bootes upgrade, new Coma encounter and subsequent
 still-only Local Sheet and rotating filament concepts remain deferred.
 
+On December 13, 2026 Aster granted technical acceptance to
+[Stage 05B-1](v18-stage05b-1/REPORT.md). Reject the tested Sloan
+replacement and retain the private SDSS candidate. Bootes and Coma are
+independently suitable with supplementation. Coma still needs bright
+galaxy and membership qualification. Only the isolated Bootes scientific
+preparation and technical pilot (05B-2A) may proceed. Return for owner
+and Aster review before commit. Artistic development remains separate.
+
 These requirements remain open for V18:
 
 - Live resource preparation.
