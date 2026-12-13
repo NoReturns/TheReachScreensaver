@@ -1,6 +1,32 @@
 # The Reach V17.1 local RC1
 
-Private Windows x64 candidate for everyday owner testing. Not installed or approved for public distribution. No live reset, selection change, activation test or fullscreen launch. Existing V17 remains selected.
+**Installed for private Windows x64 production on December 12, 2026.**
+Aster accepted RC1 and the owner authorized installation. The remediation
+campaign is closed. Future corrections depend on observed production defects.
+Scientific limitations and deferred items below remain in effect.
+Public distribution remains blocked.
+
+## Production installation
+
+The source checkpoints are Screensaver 34bdde2 and Universe 65128e6.
+The installed product version is `17.1.0-local.1+351334953ed49683c088b87cb571dbe7a798ff0e`.
+The original package, stage and installation each matched the pinned
+manifest and all 111 payload hashes below. Both executables matched the
+accepted binary. All 139 local revisions matched the preferred recipe list.
+No rebuild or forced launch occurred.
+
+Windows retained the selected short path, enabled state 1, timeout 3300
+seconds and secure resume 0, including registry types. File identity checks
+resolved that selection to the installed SCR before and after the swap.
+Hashes of reach.ini, settings.json, state.json and the saved selection
+backup matched. No timing override, pending reset, pending upgrade or stage
+remained. WebView2Local171 was empty before and after installation.
+First ordinary activation will initialize Earth using the separate journey
+key. No live checkpoint was injected or observed.
+
+Everyday owner observations of automatic activation, dismissal, resume,
+sustained performance and artistic quality supersede the proposed physical
+session.
 
 ## Identity
 
@@ -36,20 +62,21 @@ F1 Pluto sign, F2 five Uranian orbital directions and F4 Eris period accepted fo
 
 05C disposition: no known release-stopping center or route failure established by the handoff material. Keep existing compositions. The 337 point approaches are not newly certified. Review late reveal, Radio Arc inbound, parent framing and silhouettes during normal use. 05D disposition: preserve timing exceptions and existing information corrections. Carry readability, exposure, averaged-pulsar wording, historical epoch and scale distinctions into owner testing. No new dwell, framing or presentation work. Escalate actual loss of rendering, data or input control immediately.
 
-## Consolidated physical session pending authorization
-
-One reserved desktop interval, approximately three minutes of fullscreen time plus preparation. No automatic retry. Confirm no game, other fullscreen work, running Reach or pending reset. Check monitor layout, candidate manifest, process provenance and profile isolation. Do not change idle settings, close other applications, clear caches or use the owner's live journey.
-
-1. Capture ordinary desktop inventory and pre-launch RAM, compression, commit headroom, paging, CPU, GPU memory and load. Use the existing installed control with an isolated profile and matched candidate samples. Scope any WebView2 profile override to the child process and verify its actual path. Keep the future production profile unused.
-2. Exercise packaged /s on three physical screens, cold Earth, steady playback, Escape, then one planned relaunch for continuity. Use an isolated near-departure Earth fixture for the normal 50 s ISS cruise if needed. Check a single primary, advancing shared sequence, adjoining offsets, first complete views, viewport seams, startup and preparation, frame intervals and dismissal on all panels. Record tree private commit, private/shared working sets without summing shared pages as unique, WebView2/GPU roles, loading peaks and shutdown recovery. Stop on failed isolation, missing panels, sustained paging or hangs. Report any missing measurement as unresolved.
-3. Do not install during this session. Report measured results and obtain final owner authorization. Windows idle activation of RC1 cannot be proved while Windows still selects V17. After an authorized swap, verify actual idle activation at the unchanged 300 s timeout, dismissal and next-launch resume. A direct /s launch alone is insufficient.
-
 ## Archive, installation and rollback
 
-Archive under %LOCALAPPDATA%/TheReachScreensaver/DeploymentBackups/journey-v17-before-local171-20261213T004057Z. Inactive V17 Local Storage database copied and eight files checked by hash. The copied database yielded keys 1 and 9-17. V17 sequence 40435 was inbound to l-v17-threec75, cruise 619.235 s. Exact raw and decoded values were saved using exclusive creation and round-tripped. Raw SHA-256 E16E0C0671C9825ECA20DB00E8E277A45C9E5BEA2E7787EAD250F5E68CB1909F. This is an archive point, not identity of the entire browser profile or a resolution of 31 historical unreadable paths. Prior historical data remains untouched. Normal V17 use can advance. Capture one final delta archive if needed when inactive before the swap.
+Archive under %LOCALAPPDATA%/TheReachScreensaver/DeploymentBackups/journey-v17-before-local171-20261213T004057Z. Inactive V17 Local Storage database copied and eight files checked by hash. The copied database yielded keys 1 and 9-17. V17 sequence 40435 was inbound to l-v17-threec75, cruise 619.235 s. Exact raw and decoded values were saved using exclusive creation and round-tripped. Raw SHA-256 E16E0C0671C9825ECA20DB00E8E277A45C9E5BEA2E7787EAD250F5E68CB1909F. This is an archive point, not identity of the entire browser profile or a resolution of 31 historical unreadable paths. Prior historical data remains untouched. The eight live database files matched the archive before and after installation.
+No newer progress required a second archive.
 
-After explicit installation approval only:
+Prepare-ReachUpgrade.ps1 and Complete-ReachUpgrade.ps1 retained both V17
+directories under `%LOCALAPPDATA%\TheReachScreensaver\DeploymentBackups`.
+Each passed the 105-entry V17 payload check and all 106 recovery checks.
 
-1. Recheck the pinned manifest, quiescence, selected path identity, owner configuration, available disk and absence of pending upgrade/reset or unexpected V17.1 profile. Existing Windows short path resolved to the installed SCR by file identity. Preserve the original selection and settings.
-2. Use packaging/windows/Prepare-ReachUpgrade.ps1 -Backup with the real default root. Record the exact verified Backup and MovedOriginal from pending-upgrade.json. Copy package into the record's Stage under the per-user Programs directory. Verify its manifest. Use Complete-ReachUpgrade.ps1 -Commit. Retain both rollback copies. No uninstall, cleanup or selection rewrite. Verify installed files and selected short path still identify the correct executable. If identity breaks, stop and roll back.
-3. Start fresh at Earth. Leave WebView2Prototype and all older journeys in place. On failure after shutdown use Complete-ReachUpgrade.ps1 -Recover -BackupPath with the actual recorded production backup. For an interrupted swap use -Recover with the pending record. Never pass a rehearsal backup. Verify restored hashes, selected path, settings and V17 resume. Preserve V17.1 data separately.
+- Verified copy `pre-inno-v1.0.0-20261213T010236Z-48e40a3a732e44b18259106405656635`
+- Moved original `pre-inno-v1.0.0-20261213T010236Z-48e40a3a732e44b18259106405656635.original`
+- Recovery manifest `pre-inno-v1.0.0-20261213T010236Z-48e40a3a732e44b18259106405656635.manifest.json`
+
+The local receipt is `artifacts/v17.1-local-rc1/installation.json`. For an
+authorized rollback with Reach closed, use packaging/windows/Complete-ReachUpgrade.ps1
+with -Recover and -BackupPath pointing to the verified copy in that receipt.
+Preserve both profiles and verify the selected file identity, settings and V17
+hashes after recovery. No production rollback was performed.

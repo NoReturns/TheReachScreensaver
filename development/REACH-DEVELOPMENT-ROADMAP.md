@@ -4,20 +4,25 @@
 
 Effective November 28, 2026, Reach develops independently. Use independent astronomical research and original implementations. End upstream audits, comparisons, synchronization and imports of code, shaders, assets, catalogue entries, designs or other content. Preserve historical licensing obligations, attribution and repository ancestry. Historical records remain provenance evidence.
 
-## Local V17.1 release gate
+## Current local production and owner checks
 
-[RC1 evidence and installation plan](REACH-V17.1-LOCAL-RC1.md) supersedes
-earlier stop gates for this private release only. The existing installed
-V17 remains active pending a consolidated physical session and separate
-installation decision. All 139 preferred revisions are authorized for local
-testing. Artistic checks continue during everyday use. Use the two local171
-columns in [the register](remediation04-stage04d/acceptance.csv) for this gate.
-Earlier priorities and zero-approval records describe the historical reviews.
-Keep the original routes and recipes. No public distribution.
+Aster accepted V17.1 Local RC1 and the owner authorized installation on
+December 12, 2026. The exact 111-file package is installed with all 139
+preferred revisions enabled in ordinary playback. The empty V17.1 profile
+allows a fresh Earth start on first activation. Windows retains the 55-minute
+timeout. V17 and its last checkpoint remain available for rollback.
 
-## Current production and owner checks
+The remediation campaign is closed. Only observed production defects will
+drive corrections. The owner will observe activation, dismissal, resume,
+long-duration performance and artistic quality during everyday use.
+The [release record](REACH-V17.1-LOCAL-RC1.md) retains the scientific
+limitations, deferred improvements and local-only distribution boundary.
+The local171 columns in the [register](remediation04-stage04d/acceptance.csv)
+preserve the review dispositions. Earlier gates below are historical.
 
-**V17 is accepted and installed as the current production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. Production has **250 unique destinations**, **498 directed legs** and Hercules A as the current turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.
+## Previous production release - V17
+
+**V17 was the previous production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. V17 had **250 unique destinations**, **498 directed legs** and Hercules A as the current turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.
 
 **Installation.** The installation replaced the program folder only after verified backups:
 
@@ -254,7 +259,7 @@ Stage 4G is checkpointed in local development. Aster accepted the technical
 consolidation and independently verified the frozen 250-destination, 498-leg
 baseline for Audit 02. The 28 original dispositions and their prerequisites
 remain in the [finding register](REACH-V17-AUDIT-01-FINDINGS.md). The isolated
-v9 science journey is the development implementation. Installed V17 remains
+v9 science journey is the development implementation. Installed V17 was
 the production control.
 
 Public redistribution of the combined coefficient pack remains blocked.
@@ -281,7 +286,7 @@ and exact reverse order. Aster accepted the completion report and sampled
 visual review. With owner authorization, canonical Universe fast-forwarded
 to `77b1a92`. D-H uses the isolated version 10 journey key. Hercules A at
 token 176 remains the turnaround for the 250-destination route and
-immediate remediation. Installed V17 remains the production control.
+immediate remediation. Installed V17 was the production control.
 Long-term direction only. The eventual deep-universe expansion will
 culminate with the CMB last-scattering region (the source of the observed
 background photons) and the observable particle horizon (the causal
