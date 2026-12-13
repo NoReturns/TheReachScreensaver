@@ -1,4 +1,4 @@
-# Destination jump testing
+# V17.1 Destination Planner
 
 Run from PowerShell:
 
@@ -6,9 +6,10 @@ Run from PowerShell:
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1
 ```
 
-Requires the sibling Universe checkout and its installed npm dependencies, Node,
-and the .NET SDK/packages described in BUILD_FROM_SOURCE.md. Select a supported
-production FROM and any TO, then Launch single. Cruise defaults to 8 seconds and accepts
+Requires the installed V17.1 Local RC1 package, Git, Node and the sibling
+Universe checkout at 65128e6 with its npm dependencies installed. Keep the
+Universe build inputs clean. Select a supported FROM and a different TO,
+then choose Launch single. Cruise defaults to 8 seconds and accepts
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
 
@@ -17,26 +18,42 @@ route destinations alphabetically. TO lists route destinations alphabetically,
 followed by any DEV-only destinations, also alphabetically. Each destination
 appears once per list. Centaurus A and Centaurus A* have separate jump tokens.
 
-The launcher uses the newest manifest-checked staged registry present: V17 (250
-stops), V16 (230) or V15 (207). Once the installed manifest matches the selected
-candidate, the picker uses the installed EXE and registry. Each jump uses a
-fresh profile under the candidate's `jump-sessions` directory. Ordinary
-playback uses the installation selected in Windows.
+The planner verifies the installed RC1 manifest and inputs. It never falls back
+to a staged V17 package. The installed host requires adjacent web assets for an
+isolated profile, and the installed preview bundle disables production timing.
+On first launch the planner builds a private bundle and pairs it with a
+hash-checked copy of the installed executable under
+`artifacts/destination-jump/v17.1`. Only the bundle and executable are reused.
+Each jump or recipe review gets a fresh profile. Do not launch the copy directly.
+
+Numeric jumps use the calibrated D-H catalogue, the installed kernel and the
+production timing rules, including a valid optional `timing-v17.1.json` read
+at planner startup. Cruise duration overrides travel. The 250 stable tokens
+are independent of D-H position. FROM excludes photographic landmarks.
+Adjacent repeats, including an initial jump to FROM, are invalid.
+
+For one of the 139 modernized encounters, choose TO, then use **Preview recipe**
+for a windowed approach from the adjacent D-H stop. The preferred V17.1
+revision is selected first. The cumulative production selector retains its
+internal name `candidate-04c-25`. Explicit historical and development choices
+apply to this preview only. Observation accepts 1 to 3600 seconds including
+the demonstration, which runs to completion. The optional `-RecipeHostRoot`
+is for a deliberately selected development host and matching bundle only.
+
+Use `-ValidateOnly`, `-UiSelfTest` and `-ReviewPlanSelfTest` separately for
+non-playback checks. From the repository root, the following also builds or
+verifies the private package without starting playback.
+
+```powershell
+. .\DeveloperTools\Launch-DestinationJump.ps1 -ValidateOnly
+Initialize-PlannerPackage
+```
 
 `list-destination-jumps.mjs` supplies isolated preview choices. A preview is
 labeled DEV only while its destination is outside the selected route.
 
-For the V15 isolated DEV entries, select Earth as FROM. **Launch single** visits the selected V15 stop
-and then the Moon. **Start journey** accepts an ordered queue of V15 stops and
-also ends at the Moon. V15 uses the existing executable and offline bundle in
-`artifacts/v15-consolidation/host` with a fresh isolated WebView2 profile.
-Keep the isolated DEV entries in a separate queue from the production and earlier preview entries.
-
-V17 stage previews use tokens such as `v17-stage1:<destination id>`. They appear in
-TO once the destination is listed in Universe's `REACH_SCOPED_PREVIEW_STOPS`; that
-registry is empty for V17. Select Earth as FROM and launch one at a time. Each launch
-builds the current checkouts, uses a new profile under
-`artifacts/destination-jump/profiles`, and plays Earth, the encounter and the Moon.
+All V15 and V17 stage destinations are now on the installed route. Their
+legacy DEV aliases are hidden. Use the numeric production selections above.
 
 Earlier development single trips use the existing developer queue with the selected
 encounter followed by FROM. Mixed queues also append FROM when needed.
@@ -47,11 +64,11 @@ landmarks cannot be FROM. Development entries are TO selections only.
 The native parser accepts stage-qualified tokens, and Universe's
 reachDestinationQueueRoute resolves each against reachPreviewRoute's authored
 entries. Sorting the picker preserves each numeric token. Tokens 0 through 128 retain
-their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions. Tokens 185 through 206 select the production V15 additions. Tokens 207 through 229 select the V16 additions. Tokens 230 through 249 select the staged V17 additions.
-Use `-StagedToken 206` for a direct two-second test from Earth. Numeric
-staged queues use only production entries. Mixed queues for earlier previews
-accept the retained numeric range 0-184. Use `-UniverseRepo` to supply an
-alternate local checkout for those earlier previews. Their separate builds
+their V11 destinations. Tokens 129 through 143 retain their V12 stops. Tokens 144 through 163 select the V13 additions. Tokens 164 through 184 select the V14 additions. Tokens 185 through 206 select the production V15 additions. Tokens 207 through 229 select the V16 additions. Tokens 230 through 249 select the V17 additions retained in V17.1.
+The retained `-StagedToken 206` option starts a fullscreen V17.1 jump from Earth with a two-second cruise. Numeric
+V17.1 queues use only production entries. Mixed queues for earlier previews
+accept the retained numeric range 0-184. An alternate `-UniverseRepo` must
+provide matching V17.1 timing, route and recipe definitions. Their separate builds
 still use `artifacts/destination-jump/web` and
 `artifacts/destination-jump/host`. Both developer paths use native fullscreen
 and start at developer departure with production journey storage disabled.

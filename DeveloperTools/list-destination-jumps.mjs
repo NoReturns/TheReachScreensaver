@@ -1,5 +1,5 @@
 // Read the production definitions and the local isolated V15 registry when present.
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 const universe = process.argv[2] ? resolve(process.argv[2])
@@ -10,7 +10,7 @@ const v15Export = existsSync(v15Registry)
   ? `export { REACH_V15_STOPS } from ${JSON.stringify(v15Registry.replaceAll('\\', '/'))};` : '';
 const reviewExports = [
   ['ReachRecipeRevisions.ts', '* as recipes'], ['ReachAudit02Order.json', '{ default as reviewOrder }'],
-  ['ReachExpeditionTiming.ts', '{ REACH_TIMING_LIMITS }'],
+  ['ReachExpeditionTiming.ts', '{ REACH_TIMING_LIMITS, localProductionTiming }'],
 ].filter(([file]) => existsSync(resolve(universe, 'src/reach', file)))
   .map(([file, names]) => `export ${names} from ${JSON.stringify(resolve(universe, 'src/reach', file).replaceAll('\\', '/'))};`)
   .join('\n');
@@ -69,7 +69,30 @@ for (const [stage, scoped] of director.REACH_SCOPED_PREVIEW_STOPS ?? []) {
   development.push(...scoped.map(stop => ({ id: stop.id, name: stop.label ?? stop.id,
     content: `V17 stage ${stage.at(-1)} DEV`, token: `${stage}:${stop.id}` })));
 }
-const { recipes, reviewOrder, REACH_TIMING_LIMITS } = module.exports;
+const { recipes, reviewOrder, REACH_TIMING_LIMITS, localProductionTiming } = module.exports;
+// Keep the registry emitted for packaging unchanged. Only the planner supplies a timing path.
+const planner = Boolean(process.argv[3]);
+const timer = planner ? localProductionTiming() : undefined;
+let timing = planner ? JSON.parse(readFileSync(resolve(universe, 'src/reach/ReachTimingDefaults.json'), 'utf8')) : undefined;
+if (process.argv[3] && existsSync(process.argv[3])) {
+  try {
+    if (statSync(process.argv[3]).size > 1048576) throw new Error('Configuration exceeds 1 MiB');
+    const json = readFileSync(process.argv[3], 'utf8').replace(/^\uFEFF/, '');
+    timer.replace(json);
+    timing = JSON.parse(json);
+  } catch (error) { console.error('Using V17.1 timing defaults:', error.message); }
+}
+const labels = { iss: 'ISS', jwst: 'JWST', newhorizons: 'New Horizons', pioneer10: 'Pioneer 10',
+  pioneer11: 'Pioneer 11', voyager1: 'Voyager 1', voyager2: 'Voyager 2', parker: 'Parker Solar Probe',
+  hubble: 'Hubble Space Telescope', halley: "Halley's Comet" };
+if (planner) {
+  for (const stop of stops) {
+    stop.registryName = stop.name;
+    stop.name = labels[stop.id] ?? stop.name;
+    stop.content = 'V17.1 production';
+  }
+  stops.sort((a,b) => reviewOrder.indexOf(a.id) - reviewOrder.indexOf(b.id));
+}
 const review = stops.flatMap(stop => {
   if (!recipes || !reviewOrder || !REACH_TIMING_LIMITS) return [];
   const index = reviewOrder.indexOf(stop.id);
@@ -84,8 +107,25 @@ const review = stops.flatMap(stop => {
       });
     }
   }
+  const pin = timer?.selectRecipe(stop.id);
+  if (pin) {
+    const preferred = revisions.get(pin.revision);
+    if (!preferred || preferred.key !== recipes.recipeKey(pin)) throw new Error('Missing preferred recipe ' + stop.id);
+    preferred.channel = timer.recipeChannel;
+    const recipe = recipes.selectRecipe(stop.id, preferred.channel);
+    preferred.composition = recipe.observation.kind;
+    preferred.production = true;
+  }
   return revisions.size ? [{ ...stop, outbound: reviewOrder[index - 1], inbound: reviewOrder[index + 1] ?? null,
-    revisions: [...revisions.values()] }] : [];
+    revisions: [...revisions.values()].sort((a,b) => Number(!!b.production) - Number(!!a.production)) }] : [];
 });
+if (planner && process.argv.includes('--validate')) {
+  for (const from of stops) for (const to of stops) {
+    const route = director.reachDestinationTestRoute(from.index, to.index);
+    if (from.fromSupported && from.id !== to.id
+      ? route?.stops[0].id !== from.id || route.stops[1].id !== to.id : route !== null)
+      throw new Error('Unexpected FROM/TO mapping: ' + from.id + ' to ' + to.id);
+  }
+}
 process.stdout.write(JSON.stringify({ version: REACH_PRODUCTION_ROUTE.version, stops, development,
-  review, maxObservation: REACH_TIMING_LIMITS?.dwell ?? 0 }));
+  review, timing, maxObservation: REACH_TIMING_LIMITS?.dwell ?? 0 }));

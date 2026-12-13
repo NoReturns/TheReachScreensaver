@@ -16,6 +16,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+if ($UiSelfTest -and $PSBoundParameters.ContainsKey('StagedToken')) { throw 'UI self-test cannot launch a destination.' }
 if ($AstronomicalPilotHost) {
     if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or $RecipeHostRoot -or !$AstronomicalPilotRoot) {
         throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
@@ -85,60 +86,65 @@ try {
     if (-not (Test-Path -LiteralPath $itineraryScript)) {
         throw "Universe itinerary source is missing: $itineraryScript"
     }
+    $localData = [Environment]::GetFolderPath('LocalApplicationData')
+    $installed = Join-Path $localData 'Programs\TheReachScreensaver'
+    $manifestPath = Join-Path $installed 'PAYLOAD-SHA256.json'
+    if ((Get-FileHash -LiteralPath $manifestPath).Hash -cne 'AD2F8C5323BD5CEAFEFF7AD5C9142B11694348B4C86A8B836DE3F62433CDD61A') {
+        throw 'The installed package is not the pinned V17.1 Local RC1 release.'
+    }
+    $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+    foreach ($name in 'TheReachScreensaver.exe','DESTINATION-JUMPS.json','docs/route.json',
+        'docs/owner-testing-endpoints.json','docs/timing-v17.1.example.json','dist/index.html',
+        'dist/reach-kernel/index.json','dist/reach-kernel/positions.bin') {
+        $entry = @($manifest.Files | Where-Object Path -CEQ $name)
+        if ($entry.Count -ne 1 -or (Get-FileHash -LiteralPath (Join-Path $installed $name)).Hash -cne $entry[0].SHA256) {
+            throw "V17.1 installed file mismatch: $name"
+        }
+        if ($name -eq 'TheReachScreensaver.exe') { $exeHash = $entry[0].SHA256 }
+    }
+    if ((Get-FileHash -LiteralPath (Join-Path $universeRepo 'src/reach/ReachTimingDefaults.json')).Hash -cne
+        ($manifest.Files | Where-Object Path -CEQ 'docs/timing-v17.1.example.json').SHA256) {
+        throw 'Universe timing defaults do not match V17.1.'
+    }
+    $timingPath = Join-Path $localData 'TheReachScreensaver\timing-v17.1.json'
     $node = (Get-Command node.exe -ErrorAction Stop).Source
     Push-Location $universeRepo
     try {
-        $itineraryJson = & $node $itineraryScript $universeRepo
+        $options = @()
+        if ($ValidateOnly) { $options += '--validate' }
+        $itineraryJson = & $node $itineraryScript $universeRepo $timingPath @options
         if ($LASTEXITCODE -ne 0) { throw 'Could not read the production itinerary from Universe.' }
     } finally { Pop-Location }
     $itinerary = $itineraryJson | ConvertFrom-Json
-    # Use the newest staged production package. Expected counts are independent of its registry.
-    foreach ($candidate in @(@(17, 250), @(16, 230), @(15, 207))) {
-        $stageVersion, $stageCount = $candidate
-        $stage = Join-Path $hostRepo "artifacts\v$stageVersion-integration\stage"
-        if (Test-Path -LiteralPath (Join-Path $stage 'DESTINATION-JUMPS.json') -PathType Leaf) { break }
+    $registry = Get-Content -LiteralPath (Join-Path $installed 'DESTINATION-JUMPS.json') -Raw | ConvertFrom-Json
+    $order = Get-Content -LiteralPath (Join-Path $installed 'docs/route.json') -Raw | ConvertFrom-Json
+    $pins = Get-Content -LiteralPath (Join-Path $installed 'docs/owner-testing-endpoints.json') -Raw | ConvertFrom-Json
+    $stops = @($itinerary.stops)
+    $ordered = @($registry.stops | Sort-Object index)
+    # RC1 retains schema 17 and stable numeric jump tokens, independent of D-H rank.
+    if ($registry.version -ne 17 -or $stops.Count -ne 250 -or ($stops.id -join '|') -cne ($order -join '|') -or
+        $itinerary.review.Count -ne 139 -or $pins.Count -ne 139) { throw 'Unexpected V17.1 D-H itinerary.' }
+    foreach ($stop in $stops) {
+        $record = $ordered[$stop.index]
+        if ($record.name -cne $stop.registryName -or $record.id -cne $stop.id -or $record.token -cne $stop.token -or $record.fromSupported -ne $stop.fromSupported) {
+            throw "V17.1 token mismatch for $($stop.id)."
+        }
     }
-    $stagedRegistry = Join-Path $stage 'DESTINATION-JUMPS.json'
-    $jumpPackage = $stage
-    $jumpBuild = "staged V$stageVersion"
-    $stageReady = Test-Path -LiteralPath $stagedRegistry -PathType Leaf
-    if ($stageReady) {
-        $manifest = Get-Content -LiteralPath (Join-Path $stage 'PAYLOAD-SHA256.json') -Raw | ConvertFrom-Json
-        $registryEntry = @($manifest.Files | Where-Object { $_.Path -ceq 'DESTINATION-JUMPS.json' })
-        if ($registryEntry.Count -ne 1 -or
-            (Get-FileHash -LiteralPath $stagedRegistry).Hash -cne $registryEntry[0].SHA256) {
-            throw 'The staged Destination Jump registry failed its payload manifest check.'
+    foreach ($pin in $pins) {
+        $target = $itinerary.review | Where-Object id -CEQ $pin.destination
+        $preferred = $target.revisions[0]
+        if (!$preferred.production -or $preferred.composition -cne $pin.composition -or $target.token -cne $pin.token -or $preferred.key -cne "$($pin.recipe)@$($pin.localRevision)" -or
+            $preferred.channel -cne 'candidate-04c-25' -or $preferred.demonstrationSeconds -ne [int]$pin.demoSeconds) {
+            throw "V17.1 recipe mismatch for $($pin.destination)."
         }
-        # The picker uses the installed copy once it matches the accepted candidate.
-        $installed = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Programs\TheReachScreensaver'
-        $installedManifest = Join-Path $installed 'PAYLOAD-SHA256.json'
-        if (!$PSBoundParameters.ContainsKey('StagedToken') -and
-            (Test-Path -LiteralPath $installedManifest -PathType Leaf) -and
-            (Get-FileHash -LiteralPath $installedManifest).Hash -ceq (Get-FileHash -LiteralPath (Join-Path $stage 'PAYLOAD-SHA256.json')).Hash) {
-            foreach ($name in 'DESTINATION-JUMPS.json','TheReachScreensaver.exe','dist/index.html') {
-                $entry = @($manifest.Files | Where-Object Path -CEQ $name)
-                if ($entry.Count -ne 1 -or (Get-FileHash -LiteralPath (Join-Path $installed $name)).Hash -cne $entry[0].SHA256) {
-                    throw "The installed Destination Jump package failed verification: $name"
-                }
-            }
-            $jumpPackage = $installed
-            $jumpBuild = "installed V$stageVersion"
-        }
-        $registry = Get-Content -LiteralPath (Join-Path $jumpPackage 'DESTINATION-JUMPS.json') -Raw | ConvertFrom-Json
-        $stops = @($registry.stops)
-        $ordered = @($stops | Sort-Object index)
-        if ($registry.version -ne $stageVersion -or $stops.Count -ne $stageCount -or
-            @($stops.id | Sort-Object -Unique).Count -ne $stageCount -or $ordered[176].id -cne 'l-v14-herculesa') {
-            throw "Expected the staged V$stageVersion registry with $stageCount stops and Hercules A at token 176."
-        }
-        for ($i = 0; $i -lt $ordered.Count; $i++) {
-            if ($ordered[$i].index -ne $i -or $ordered[$i].token -cne [string]$i) {
-                throw 'The staged registry has an invalid numeric identity.'
-            }
-        }
-    } else {
-        $stops = @($itinerary.stops)
     }
+    $jumpBuild = 'V17.1 Local RC1'
+    $plannerRoot = Join-Path $hostRepo 'artifacts\destination-jump\v17.1'
+    $builder = Join-Path $PSScriptRoot 'build-destination-planner.mjs'
+    $timingJson = $itinerary.timing | ConvertTo-Json -Depth 60 -Compress
+    $inputs = (Get-FileHash -LiteralPath $builder).Hash + $exeHash + $timingJson
+    $digest = [Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::UTF8.GetBytes($inputs))
+    $jumpPackage = Join-Path $plannerRoot ('host-' + [BitConverter]::ToString($digest).Replace('-','').Substring(0,24))
     $jumpExecutable = Join-Path $jumpPackage 'TheReachScreensaver.exe'
     $stops = @($stops | Sort-Object name, id)
     $fromStops = @($stops | Where-Object fromSupported)
@@ -153,9 +159,31 @@ try {
     if ($stops.Count -lt 2) { throw 'The production itinerary has fewer than two stops.' }
 } catch {
     if (-not ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken'))) {
-        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'Destination Jump Testing') | Out-Null
+        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'V17.1 Destination Planner') | Out-Null
     }
     throw
+}
+
+function Assert-PlannerStorage {
+    foreach ($path in (Join-Path $hostRepo 'artifacts'),(Join-Path $hostRepo 'artifacts\destination-jump'),$plannerRoot,$jumpPackage,(Join-Path $plannerRoot 'review-sessions')) {
+        $item = Get-Item -LiteralPath $path -Force -ErrorAction SilentlyContinue
+        if ($item -and ($item.Attributes -band [IO.FileAttributes]::ReparsePoint)) { throw "Unexpected planner junction: $path" }
+    }
+}
+
+function Initialize-PlannerPackage {
+    Assert-PlannerStorage
+    if (!(Test-Path -LiteralPath $jumpPackage)) {
+        [void][IO.Directory]::CreateDirectory($plannerRoot)
+        $pending = Join-Path $plannerRoot ('building-' + [Guid]::NewGuid().ToString('N'))
+        $timingJson | & $node $builder $universeRepo $installed $pending | Out-Host
+        if ($LASTEXITCODE) { throw 'V17.1 planner bundle build failed.' }
+        [IO.Directory]::Move($pending, $jumpPackage)
+    }
+    if ((Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $exeHash -or
+        !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/index.html') -PathType Leaf)) {
+        throw 'The isolated V17.1 planner package failed verification.'
+    }
 }
 
 function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budget) {
@@ -165,15 +193,9 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
         throw 'Select an executable revision, approach direction and valid observation budget.'
     }
     $recipe = $authored[0].revisions | Where-Object key -CEQ $revision
-    $reviewRoot = Join-Path $hostRepo 'artifacts\destination-jump'
-    $hostFolder = if ($RecipeHostRoot) { (Resolve-Path -LiteralPath $RecipeHostRoot).Path } else { Join-Path $reviewRoot 'recipe-host' }
-    $runRoot = Join-Path $reviewRoot ('review-sessions\' + [Guid]::NewGuid().ToString('N'))
-    foreach ($folder in @((Split-Path -Parent $reviewRoot), $reviewRoot, (Split-Path -Parent $runRoot))) {
-        $item = Get-Item -LiteralPath $folder -ErrorAction SilentlyContinue
-        if ($item -and ($item.Attributes -band [IO.FileAttributes]::ReparsePoint)) {
-            throw 'Review storage must be a local directory under artifacts without junctions.'
-        }
-    }
+    Assert-PlannerStorage
+    $hostFolder = if ($RecipeHostRoot) { (Resolve-Path -LiteralPath $RecipeHostRoot).Path } else { $jumpPackage }
+    $runRoot = Join-Path $plannerRoot ('review-sessions\' + [Guid]::NewGuid().ToString('N'))
     $start = [Diagnostics.ProcessStartInfo]::new((Join-Path $hostFolder 'TheReachScreensaver.exe'))
     $start.UseShellExecute = $false
     $start.WorkingDirectory = $hostFolder
@@ -182,11 +204,12 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
         if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
     }
     $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $runRoot
-    $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = 'screensaver-power'
+    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $runRoot 'extraction'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = 'default'
     $start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] = '1'
     $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = $recipe.channel
     $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = $recipe.key
-    $config = Get-Content -LiteralPath (Join-Path $universeRepo 'src/reach/ReachTimingDefaults.json') -Raw | ConvertFrom-Json
+    $config = $timingJson | ConvertFrom-Json
     $config | Add-Member -NotePropertyName revision -NotePropertyValue "planner-$($target.id)-$budget" -Force
     foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
         if (!$set.destinationOverrides) {
@@ -213,6 +236,8 @@ if ($ReviewPlanSelfTest) {
             if (!$target.$direction) { continue }
             $plan = New-RecipeReviewPlan $target $key $direction $itinerary.maxObservation
             if ($plan.Start.Arguments -cne "--reach-dev-astronomy /w $($target.token) $direction" -or
+                $plan.Start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] -cne 'default' -or
+                $plan.Start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] -cne '1' -or
                 $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] -cne $key -or
                 $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] -cne $candidate.channel -or
                 $plan.Start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] -cne $plan.Root -or
@@ -253,13 +278,14 @@ if ($ReviewPlanSelfTest) {
 }
 
 if ($ValidateOnly) {
-    Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Selected jump package: $jumpBuild. Package available: $stageReady."
+    Write-Output 'PASS all 62500 FROM/TO combinations against the Universe route resolver.'
+    Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Verified installed $jumpBuild and $($pins.Count) preferred revisions."
     return
 }
 
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
-$form.Text = 'The Reach - Destination Jump Testing'
+$form.Text = 'The Reach V17.1 - Destination Planner'
 $form.ClientSize = [System.Drawing.Size]::new(560, 606)
 $form.StartPosition = 'CenterScreen'
 $form.FormBorderStyle = 'FixedDialog'
@@ -353,11 +379,7 @@ $launchQueue.SetBounds(330, 350, 140, 34)
 $form.Controls.Add($launchQueue)
 
 $status = [System.Windows.Forms.Label]::new()
-$status.Text = if ($stageReady) {
-    "Route destinations use $jumpBuild. DEV destinations use isolated previews. Move the mouse or press a key to exit."
-} else {
-    'Production route entries and development previews. Preview tests return to FROM after observation. Fullscreen exits on input.'
-}
+$status.Text = "Isolated $jumpBuild jumps. First launch builds the planner bundle. Move the mouse or press a key to exit fullscreen."
 $status.SetBounds(20, 541, 520, 60)
 $form.Controls.Add($status)
 
@@ -389,7 +411,8 @@ function Refresh-RecipeReview {
     $reviewLaunch.Enabled = $recipeBox.Enabled = $approachBox.Enabled = $observation.Enabled = [bool]$target
     if (!$target) { return }
     foreach ($recipe in $target.revisions) {
-        [void]$recipeBox.Items.Add("$($recipe.key) - $($recipe.status) ($($recipe.channel))")
+        $label = if ($recipe.production) { 'V17.1 preferred' } else { $recipe.status }
+        [void]$recipeBox.Items.Add("$($recipe.key) - $label ($($recipe.channel))")
     }
     foreach ($direction in 'outbound','inbound') {
         if (!$target.$direction) { continue }
@@ -405,6 +428,7 @@ $reviewLaunch.Add_Click({
     try {
         $target = $itinerary.review | Where-Object id -CEQ $targets[$toBox.SelectedIndex].id
         $plan = New-RecipeReviewPlan $target $target.revisions[$recipeBox.SelectedIndex].key @('outbound','inbound')[$approachBox.SelectedIndex] $observation.Value
+        if (!$RecipeHostRoot) { Initialize-PlannerPackage }
         if (!(Test-Path -LiteralPath $plan.Start.FileName -PathType Leaf) -or
             !(Test-Path -LiteralPath (Join-Path $plan.Start.WorkingDirectory 'dist/index.html') -PathType Leaf)) {
             throw 'Build the isolated recipe-host and timing bundle first.'
@@ -423,12 +447,15 @@ $v15Root = Join-Path $hostRepo 'artifacts\v15-consolidation'
 $v15Executable = Join-Path $v15Root 'host\TheReachScreensaver.exe'
 
 function New-StagedStartInfo($from, [string[]]$tokens, [int]$cruiseSeconds, [bool]$isQueue) {
-    if (!$stageReady -or !(Test-Path -LiteralPath $jumpExecutable -PathType Leaf) -or
-        !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist\index.html') -PathType Leaf)) {
-        throw "Build the staged V$stageVersion package before launching its production route."
+    Assert-PlannerStorage
+    if (!$from.fromSupported -or $from.token -cnotin $fromStops.token -or !$tokens.Count -or
+        (!$isQueue -and $tokens.Count -ne 1) -or $cruiseSeconds -lt 2 -or $cruiseSeconds -gt 120) {
+        throw 'Select a supported FROM, destination and cruise duration.'
     }
-    if (!$from.fromSupported -or !$tokens.Count -or @($tokens | Where-Object { $_ -cnotin $stops.token }).Count) {
-        throw 'Select a supported FROM and only staged production tokens.'
+    $previous = $from.token
+    foreach ($token in $tokens) {
+        if ($token -cnotin $stops.token -or $token -ceq $previous) { throw 'Invalid or repeated destination token.' }
+        $previous = $token
     }
     $start = [Diagnostics.ProcessStartInfo]::new($jumpExecutable)
     $start.UseShellExecute = $false
@@ -438,15 +465,15 @@ function New-StagedStartInfo($from, [string[]]$tokens, [int]$cruiseSeconds, [boo
     foreach ($key in @($start.EnvironmentVariables.Keys)) {
         if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
     }
-    $runRoot = Join-Path (Split-Path -Parent $stage) 'jump-sessions'
-    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = Join-Path $runRoot ([Guid]::NewGuid().ToString('N'))
-    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path (Split-Path -Parent $stage) 'extraction'
+    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = Join-Path $plannerRoot ([Guid]::NewGuid().ToString('N'))
+    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] 'extraction'
     return $start
 }
 
 if ($PSBoundParameters.ContainsKey('StagedToken')) {
     if ($StagedToken -eq 0) { throw 'Choose a destination other than Earth for a jump from Earth.' }
     $start = New-StagedStartInfo ($stops | Where-Object token -CEQ '0') @([string]$StagedToken) 2 $false
+    Initialize-PlannerPackage
     $process = [Diagnostics.Process]::Start($start)
     if ($null -eq $process) { throw "Windows did not start $jumpBuild." }
     try { [pscustomobject]@{ ProcessId = $process.Id; Root = $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] } }
@@ -527,8 +554,9 @@ function Start-DestinationTest($isQueue) {
             return
         }
 
-        if (!($tokens -notmatch '^\d+$') -and ($stageReady -or $itinerary.version -ge 15)) {
+        if (!($tokens -notmatch '^\d+$')) {
             $start = New-StagedStartInfo $from $tokens ([int]$duration.Value) $isQueue
+            Initialize-PlannerPackage
             $process = [Diagnostics.Process]::Start($start)
             if ($null -eq $process) { throw "Windows did not start $jumpBuild." }
             try { $status.Text = "Launched $jumpBuild test $($process.Id). Move the mouse or press a key to exit." }
@@ -536,7 +564,7 @@ function Start-DestinationTest($isQueue) {
             return
         }
         if ($from.index -ge 185 -or @($tokens -match '^\d+$' | Where-Object { [int]$_ -ge 185 }).Count) {
-            throw 'Tokens 185 and above require the staged production route. Keep them out of earlier preview queues.'
+            throw 'Tokens 185 and above require the V17.1 production route. Keep them out of earlier preview queues.'
         }
 
         $previewProfile = $null
@@ -607,7 +635,7 @@ function Start-DestinationTest($isQueue) {
         $status.Text = "Launched test process $($process.Id). Move the mouse or press a key to exit."
     } catch {
         $status.Text = 'Launch failed.'
-        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'Destination Jump Testing') | Out-Null
+        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'V17.1 Destination Planner') | Out-Null
     } finally { $launch.Enabled = $true; $launchQueue.Enabled = $true }
 }
 $launch.Add_Click({ Start-DestinationTest $false })
@@ -626,7 +654,7 @@ if ($UiSelfTest) {
             $moonIndex = $toBox.SelectedIndex
             $toBox.SelectedIndex = [array]::IndexOf([string[]]$targets.id, $reviewTarget.id)
             if (!$reviewLaunch.Enabled -or $recipeBox.Items.Count -ne $reviewTarget.revisions.Count -or
-                $recipeBox.Items[0] -cnotmatch '^comet-67p@1 ' -or
+                $recipeBox.Items[0] -cnotmatch '^comet-67p@3 ' -or
                 $approachBox.Items.Count -ne 2 -or $approachBox.Items[1] -cnotmatch '\(inbound\)$') {
                 throw 'Selecting a review destination failed to populate its revisions or approaches.'
             }
@@ -661,21 +689,34 @@ if ($UiSelfTest) {
         $removeQueueButton.PerformClick()
         if ($queue.Count -ne 1) { throw 'Remove did not update the queue.' }
         $clearQueueButton.PerformClick()
-        if ($stageReady) {
-            $earth = $stops | Where-Object token -CEQ '0'
-            foreach ($index in 185..($stageCount - 1)) {
-                $plan = New-StagedStartInfo $earth @([string]$index) 2 $false
-                if ($plan.FileName -cne $jumpExecutable -or $plan.WorkingDirectory -cne $jumpPackage -or
-                    $plan.Arguments -cne "--reach-dev-route 0 $index 2 /s" -or
-                    $plan.EnvironmentVariables.ContainsKey('REACH_WEB_DIST')) {
-                    throw "Incorrect $jumpBuild launch for token $index."
-                }
+        $roots = @()
+        foreach ($index in 0..249) {
+            $source = if ($index -eq 0) { '2' } else { '0' }
+            $plan = New-StagedStartInfo $ordered[[int]$source] @([string]$index) 2 $false
+            $root = $plan.EnvironmentVariables['REACH_STAGED_JUMP_ROOT']
+            if ($plan.FileName -cne $jumpExecutable -or $plan.WorkingDirectory -cne $jumpPackage -or
+                $plan.Arguments -cne "--reach-dev-route $source $index 2 /s" -or
+                (Split-Path -Parent $root) -cne $plannerRoot -or $root -in $roots -or (Test-Path -LiteralPath $root) -or
+                @($plan.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|WEBVIEW2_|VITE_REACH_)' -and $_ -ne 'REACH_STAGED_JUMP_ROOT' }).Count) {
+                throw "Incorrect $jumpBuild launch for token $index."
             }
-            Write-Output "PASS $jumpBuild launch plans for tokens 185-$($stageCount - 1)"
+            $roots += $root
         }
+        $plan = New-StagedStartInfo $ordered[2] @('230','249','0') 120 $true
+        if ($plan.Arguments -cne '--reach-dev-queue 2 230,249,0 120 /s') { throw 'Incorrect V17.1 queue.' }
+        foreach ($bad in @(@('0'), @('2','2'), @('250'), @('v17-stage1:l-test'))) {
+            $rejected = $false
+            try { $null = New-StagedStartInfo $ordered[0] $bad 8 $true } catch { $rejected = $true }
+            if (!$rejected) { throw "Unexpectedly accepted queue $bad." }
+        }
+        Write-Output "PASS $jumpBuild isolated launch plans for tokens 0-249 and queue"
         if ($queue.Count -ne 0 -or $queueBox.Items.Count -ne 0) { throw 'Clear did not empty the queue.' }
         foreach ($target in $stops) {
             $toBox.SelectedIndex = [array]::IndexOf($stops, $target)
+            $review = $itinerary.review | Where-Object id -CEQ $target.id
+            if ($review -and ($recipeBox.SelectedIndex -ne 0 -or !$recipeBox.SelectedItem.StartsWith($review.revisions[0].key + ' - V17.1 preferred'))) {
+                throw "Missing preferred V17.1 recipe for $($target.id)."
+            }
             $addQueueButton.PerformClick()
             if ($queue[$queue.Count - 1].Id -ne $target.id -or $queue[$queue.Count - 1].Token -ne $target.token) {
                 throw 'Production selection identity mismatch.'
