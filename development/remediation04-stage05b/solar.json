@@ -1,0 +1,3098 @@
+{
+  "revision": "f87e7e789d6fee44b26636a16d6c3bc3eac9b8e5f6736262c00ce149ed99138c",
+  "rows": [
+    {
+      "from": "iss",
+      "id": "earth",
+      "direction": "inbound",
+      "holdSeconds": 538.323414,
+      "seconds": 72.5,
+      "predictedDot": 0.901145,
+      "arrivalDot": 0.901145,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 154.305062,
+      "parentRadiusDeg": 0.270336
+    },
+    {
+      "from": "earth",
+      "id": "iss",
+      "direction": "outbound",
+      "holdSeconds": 400.704377,
+      "seconds": 50,
+      "predictedDot": 0.961197,
+      "arrivalDot": 0.961197,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 39.68052,
+      "parentRadiusDeg": 69.775889
+    },
+    {
+      "from": "moon",
+      "id": "iss",
+      "direction": "inbound",
+      "holdSeconds": 395.786955,
+      "seconds": 600,
+      "predictedDot": -0.854491,
+      "arrivalDot": -0.854491,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 120.990452,
+      "parentRadiusDeg": 69.838701
+    },
+    {
+      "from": "venus",
+      "id": "mars",
+      "direction": "outbound",
+      "holdSeconds": 362.520373,
+      "seconds": 609.731982,
+      "predictedDot": 0.967246,
+      "arrivalDot": 0.967246,
+      "sunErrorDeg": 0.000001,
+      "parentSeparationDeg": 165.294398,
+      "parentRadiusDeg": 0.163899
+    },
+    {
+      "from": "phobos",
+      "id": "mars",
+      "direction": "inbound",
+      "holdSeconds": 476.787408,
+      "seconds": 75,
+      "predictedDot": 0.696596,
+      "arrivalDot": 0.696596,
+      "sunErrorDeg": 0.000001,
+      "parentSeparationDeg": 134.152504,
+      "parentRadiusDeg": 0.163897
+    },
+    {
+      "from": "mars",
+      "id": "phobos",
+      "direction": "outbound",
+      "holdSeconds": 21.058841,
+      "seconds": 60,
+      "predictedDot": 0.683621,
+      "arrivalDot": 0.683621,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 0.776957,
+      "parentRadiusDeg": 21.028047,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999822,
+      "after11s": {
+        "parentSeparationDeg": 15.515424,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.143249
+      }
+    },
+    {
+      "from": "deimos",
+      "id": "phobos",
+      "direction": "inbound",
+      "holdSeconds": 26.408824,
+      "seconds": 60,
+      "predictedDot": 0.684099,
+      "arrivalDot": 0.684099,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 0.776973,
+      "parentRadiusDeg": 21.028271,
+      "lockErrorDeg": 0.000001,
+      "orbitDotParentPole": 0.999822,
+      "after11s": {
+        "parentSeparationDeg": 15.72226,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.143252
+      }
+    },
+    {
+      "from": "phobos",
+      "id": "deimos",
+      "direction": "outbound",
+      "holdSeconds": 21.778803,
+      "seconds": 55,
+      "predictedDot": 0.853882,
+      "arrivalDot": 0.853882,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 0.181219,
+      "parentRadiusDeg": 8.293504,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999512,
+      "after11s": {
+        "parentSeparationDeg": 15.944836,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.036292
+      }
+    },
+    {
+      "from": "vesta",
+      "id": "deimos",
+      "direction": "inbound",
+      "holdSeconds": 25.968651,
+      "seconds": 614.510372,
+      "predictedDot": 0.85382,
+      "arrivalDot": 0.85382,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 2.024738,
+      "parentRadiusDeg": 8.293492,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999512,
+      "after11s": {
+        "parentSeparationDeg": 17.791201,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.036291
+      }
+    },
+    {
+      "from": "ceres",
+      "id": "jupiter",
+      "direction": "outbound",
+      "holdSeconds": 455.231528,
+      "seconds": 615.710283,
+      "predictedDot": 0.887546,
+      "arrivalDot": 0.887546,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 152.558105,
+      "parentRadiusDeg": 0.050053
+    },
+    {
+      "from": "juno",
+      "id": "jupiter",
+      "direction": "inbound",
+      "holdSeconds": 387.514712,
+      "seconds": 600,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 126.855413,
+      "parentRadiusDeg": 0.050048
+    },
+    {
+      "from": "jupiter",
+      "id": "juno",
+      "direction": "outbound",
+      "holdSeconds": 415.959956,
+      "seconds": 600,
+      "predictedDot": 0.313399,
+      "arrivalDot": 0.313399,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 165.722151,
+      "parentRadiusDeg": 0.590414
+    },
+    {
+      "from": "io",
+      "id": "juno",
+      "direction": "inbound",
+      "holdSeconds": 371.164252,
+      "seconds": 135,
+      "predictedDot": 0.065223,
+      "arrivalDot": 0.065222,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 176.49492,
+      "parentRadiusDeg": 0.590259
+    },
+    {
+      "from": "juno",
+      "id": "io",
+      "direction": "outbound",
+      "holdSeconds": 28.884659,
+      "seconds": 72.5,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0.000001,
+      "parentSeparationDeg": 44.7825,
+      "parentRadiusDeg": 9.42692,
+      "lockErrorDeg": 0.000001,
+      "orbitDotParentPole": 1,
+      "after11s": {
+        "parentSeparationDeg": 39.473535,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.026077
+      }
+    },
+    {
+      "from": "europa",
+      "id": "io",
+      "direction": "inbound",
+      "holdSeconds": 24.411477,
+      "seconds": 72.5,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0.000001,
+      "parentSeparationDeg": 46.864565,
+      "parentRadiusDeg": 9.432296,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 1,
+      "after11s": {
+        "parentSeparationDeg": 46.897755,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.026077
+      }
+    },
+    {
+      "from": "io",
+      "id": "europa",
+      "direction": "outbound",
+      "holdSeconds": 15.654926,
+      "seconds": 72.5,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 67.311066,
+      "parentRadiusDeg": 5.945043,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999966,
+      "after11s": {
+        "parentSeparationDeg": 70.796057,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.012871
+      }
+    },
+    {
+      "from": "ganymede",
+      "id": "europa",
+      "direction": "inbound",
+      "holdSeconds": 23.302786,
+      "seconds": 600,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 65.230774,
+      "parentRadiusDeg": 5.942146,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999966,
+      "after11s": {
+        "parentSeparationDeg": 80.776929,
+        "lockErrorDeg": 0.000001,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.012868
+      }
+    },
+    {
+      "from": "europa",
+      "id": "ganymede",
+      "direction": "outbound",
+      "holdSeconds": 23.622994,
+      "seconds": 600,
+      "predictedDot": 0.816032,
+      "arrivalDot": 0.816032,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 0.345999,
+      "parentRadiusDeg": 3.703613,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999994,
+      "after11s": {
+        "parentSeparationDeg": 15.183587,
+        "lockErrorDeg": 0.000001,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.006421
+      }
+    },
+    {
+      "from": "callisto",
+      "id": "ganymede",
+      "direction": "inbound",
+      "holdSeconds": 15.064257,
+      "seconds": 600,
+      "predictedDot": 0.816032,
+      "arrivalDot": 0.816032,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 0.345999,
+      "parentRadiusDeg": 3.703613,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999994,
+      "after11s": {
+        "parentSeparationDeg": 15.154635,
+        "lockErrorDeg": 0.000001,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.006421
+      }
+    },
+    {
+      "from": "uranus",
+      "id": "miranda",
+      "direction": "outbound",
+      "holdSeconds": 23.465208,
+      "seconds": 600,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 54.49252,
+      "parentRadiusDeg": 11.193355,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.997133,
+      "after11s": {
+        "parentSeparationDeg": 38.843326,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.032391
+      }
+    },
+    {
+      "from": "ariel",
+      "id": "miranda",
+      "direction": "inbound",
+      "holdSeconds": 19.007934,
+      "seconds": 600,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 54.492039,
+      "parentRadiusDeg": 11.193352,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.997133,
+      "after11s": {
+        "parentSeparationDeg": 52.02182,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.032391
+      }
+    },
+    {
+      "from": "neptune",
+      "id": "triton",
+      "direction": "outbound",
+      "holdSeconds": 12.543619,
+      "seconds": 600,
+      "predictedDot": 0.910094,
+      "arrivalDot": 0.910094,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 0.417421,
+      "parentRadiusDeg": 3.905131,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": -0.919719,
+      "after11s": {
+        "parentSeparationDeg": 15.700844,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.007799
+      }
+    },
+    {
+      "from": "pluto",
+      "id": "triton",
+      "direction": "inbound",
+      "holdSeconds": 27.838965,
+      "seconds": 628.12074,
+      "predictedDot": 0.910094,
+      "arrivalDot": 0.910094,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 0.436985,
+      "parentRadiusDeg": 3.905132,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": -0.919719,
+      "after11s": {
+        "parentSeparationDeg": 15.142735,
+        "lockErrorDeg": 0.000001,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.007799
+      }
+    },
+    {
+      "from": "triton",
+      "id": "pluto",
+      "direction": "outbound",
+      "holdSeconds": 476.122598,
+      "seconds": 628.12074,
+      "predictedDot": 0.618605,
+      "arrivalDot": 0.618605,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 128.214295,
+      "parentRadiusDeg": 0.007472
+    },
+    {
+      "from": "charon",
+      "id": "pluto",
+      "direction": "inbound",
+      "holdSeconds": 525.079438,
+      "seconds": 600,
+      "predictedDot": 0.319627,
+      "arrivalDot": 0.319627,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 108.640322,
+      "parentRadiusDeg": 0.007472
+    },
+    {
+      "from": "pluto",
+      "id": "charon",
+      "direction": "outbound",
+      "holdSeconds": 14.639767,
+      "seconds": 600,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 46.542261,
+      "parentRadiusDeg": 3.161372,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999999,
+      "after11s": {
+        "parentSeparationDeg": 58.278174,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.007179
+      }
+    },
+    {
+      "from": "haumea",
+      "id": "charon",
+      "direction": "inbound",
+      "holdSeconds": 15.615075,
+      "seconds": 632.534524,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 46.534102,
+      "parentRadiusDeg": 3.161321,
+      "lockErrorDeg": 0,
+      "orbitDotParentPole": 0.999999,
+      "after11s": {
+        "parentSeparationDeg": 52.498299,
+        "lockErrorDeg": 0,
+        "viewTurnDeg": 15.756339,
+        "bodyTurnDeg": 0.007179
+      }
+    },
+    {
+      "from": "charon",
+      "id": "haumea",
+      "direction": "outbound",
+      "holdSeconds": 362.192007,
+      "seconds": 632.534524,
+      "predictedDot": 0.463791,
+      "arrivalDot": 0.463791,
+      "sunErrorDeg": 0,
+      "parentSeparationDeg": 117.631937,
+      "parentRadiusDeg": 0.005665
+    },
+    {
+      "from": "makemake",
+      "id": "haumea",
+      "direction": "inbound",
+      "holdSeconds": 365.330472,
+      "seconds": 624.189387,
+      "predictedDot": 0.6,
+      "arrivalDot": 0.6,
+      "sunErrorDeg": 0.000001,
+      "parentSeparationDeg": 126.869817,
+      "parentRadiusDeg": 0.005665
+    }
+  ],
+  "motion": [
+    {
+      "id": "earth",
+      "token": 0,
+      "parent": "sun",
+      "rotationPeriod": 23.9345,
+      "pole": {
+        "ra": 0,
+        "dec": 90
+      },
+      "orbit": "jpl",
+      "inclination": -0.00001531,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.250684,
+      "turnDeg": 0.250684,
+      "orbitDotParentPole": 0.991999,
+      "orbitDotSpin": 0.917506,
+      "syncErrorDeg": null,
+      "source": "de440s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Sun range",
+          "0.985 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Sun range",
+          "0.983 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "iss",
+      "token": 1,
+      "parent": "earth",
+      "model": "/models/iss-vtad-uastc-joined.glb",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 51.64,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": 0.620601,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461385.5,
+      "dec12": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2026-12-11 TDB)",
+          "6,800 km"
+        ],
+        [
+          "Trajectory",
+          "TLE trajectory and short prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2026-12-11 TDB)",
+          "6,800 km"
+        ],
+        [
+          "Trajectory",
+          "TLE trajectory and short prediction"
+        ]
+      ]
+    },
+    {
+      "id": "moon",
+      "token": 2,
+      "parent": "earth",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2451545,
+      "inclination": 5.145,
+      "kernelDotParentPole": 0.885879,
+      "spinDegPerMinute": 0.008981,
+      "turnDeg": 0.008981,
+      "orbitDotParentPole": 0.884763,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "de440s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "406,000 km"
+        ],
+        [
+          "Sun range",
+          "0.982 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "396,000 km"
+        ],
+        [
+          "Sun range",
+          "0.982 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "hubble",
+      "token": 3,
+      "parent": "earth",
+      "model": "/models/hubble.glb",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 28.47,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": 0.879067,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461385.5,
+      "dec12": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2026-12-11 TDB)",
+          "6,800 km"
+        ],
+        [
+          "Trajectory",
+          "TLE trajectory and short prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2026-12-11 TDB)",
+          "6,800 km"
+        ],
+        [
+          "Trajectory",
+          "TLE trajectory and short prediction"
+        ]
+      ]
+    },
+    {
+      "id": "jwst",
+      "token": 4,
+      "parent": "earth",
+      "model": "/models/jwst.glb",
+      "orbit": "lagrange",
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0.000996,
+      "orbitDotParentPole": 0.917506,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "0.011 AU"
+        ],
+        [
+          "Sun range",
+          "1 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "Mission reconstruction and prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2027-01-01 TDB)",
+          "0.011 AU"
+        ],
+        [
+          "Trajectory",
+          "Mission reconstruction and prediction"
+        ]
+      ]
+    },
+    {
+      "id": "sun",
+      "token": 6,
+      "rotationPeriod": 609.12,
+      "pole": {
+        "ra": 286.13,
+        "dec": 63.87
+      },
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.00985,
+      "turnDeg": 0.00985,
+      "orbitDotParentPole": 0,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": "de440s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "0.985 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "0.983 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "parker",
+      "token": 7,
+      "parent": "sun",
+      "model": "/models/parker.glb",
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2460668.5,
+      "inclination": 3.4,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": 0.997703,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": null,
+      "dec12": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Earth range, 2026-09-24 TDB",
+          "0.786 AU (reconstruction)"
+        ],
+        [
+          "Source",
+          "NASA SPDF"
+        ],
+        [
+          "Voyage",
+          "Compatibility waypoint"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Earth range, 2026-09-24 TDB",
+          "0.786 AU (reconstruction)"
+        ],
+        [
+          "Source",
+          "NASA SPDF"
+        ],
+        [
+          "Voyage",
+          "Compatibility waypoint"
+        ]
+      ]
+    },
+    {
+      "id": "mercury",
+      "token": 8,
+      "parent": "sun",
+      "rotationPeriod": 1407.6,
+      "pole": {
+        "ra": 281.01,
+        "dec": 61.45
+      },
+      "orbit": "jpl",
+      "inclination": 7.00497902,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.004263,
+      "turnDeg": 0.004263,
+      "orbitDotParentPole": 0.998255,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": null,
+      "source": "de440s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "1.37 AU"
+        ],
+        [
+          "Sun range",
+          "0.446 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "1.44 AU"
+        ],
+        [
+          "Sun range",
+          "0.456 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "venus",
+      "token": 9,
+      "parent": "sun",
+      "rotationPeriod": -5832.5,
+      "pole": {
+        "ra": 272.76,
+        "dec": 67.16
+      },
+      "orbit": "jpl",
+      "inclination": 3.39467605,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": -0.001029,
+      "turnDeg": 0.001029,
+      "orbitDotParentPole": 0.997734,
+      "orbitDotSpin": -0.99894,
+      "syncErrorDeg": null,
+      "source": "de440s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "0.504 AU"
+        ],
+        [
+          "Sun range",
+          "0.719 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "0.661 AU"
+        ],
+        [
+          "Sun range",
+          "0.719 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "de440s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "mars",
+      "token": 5,
+      "parent": "sun",
+      "rotationPeriod": 24.6229,
+      "pole": {
+        "ra": 317.68,
+        "dec": 52.89
+      },
+      "orbit": "jpl",
+      "inclination": 1.84969142,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.243676,
+      "turnDeg": 0.243676,
+      "orbitDotParentPole": 0.995134,
+      "orbitDotSpin": 0.904887,
+      "syncErrorDeg": null,
+      "source": "mar099s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "1.08 AU"
+        ],
+        [
+          "Sun range",
+          "1.63 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "mar099s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "0.906 AU"
+        ],
+        [
+          "Sun range",
+          "1.65 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "mar099s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "phobos",
+      "token": 10,
+      "parent": "mars",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 1.08,
+      "kernelDotParentPole": 0.999824,
+      "spinDegPerMinute": 0.781606,
+      "turnDeg": 0.781606,
+      "orbitDotParentPole": 0.999822,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "mar099s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "1.08 AU"
+        ],
+        [
+          "Sun range",
+          "1.63 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "mar099s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "0.906 AU"
+        ],
+        [
+          "Sun range",
+          "1.65 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "mar099s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "deimos",
+      "token": 11,
+      "parent": "mars",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 1.79,
+      "kernelDotParentPole": 0.998917,
+      "spinDegPerMinute": 0.197955,
+      "turnDeg": 0.197955,
+      "orbitDotParentPole": 0.999512,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "mar099s.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "1.08 AU"
+        ],
+        [
+          "Sun range",
+          "1.63 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "mar099s.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "0.906 AU"
+        ],
+        [
+          "Sun range",
+          "1.65 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "mar099s.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "vesta",
+      "token": 12,
+      "parent": "sun",
+      "rotationPeriod": 5.342,
+      "tilt": 29,
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2451545,
+      "inclination": 7.1417,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 1.123175,
+      "turnDeg": 1.123175,
+      "orbitDotParentPole": 0.998156,
+      "orbitDotSpin": 0.87462,
+      "syncErrorDeg": null,
+      "source": "vesta.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "1.96 AU"
+        ],
+        [
+          "Sun range",
+          "2.51 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "vesta.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "2.24 AU"
+        ],
+        [
+          "Sun range",
+          "2.53 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "vesta.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "ceres",
+      "token": 13,
+      "parent": "sun",
+      "rotationPeriod": 9.074,
+      "tilt": 4,
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2451545,
+      "inclination": 10.594,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.66123,
+      "turnDeg": 0.66123,
+      "orbitDotParentPole": 0.998226,
+      "orbitDotSpin": 0.997564,
+      "syncErrorDeg": null,
+      "source": "ceres.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "1.74 AU"
+        ],
+        [
+          "Sun range",
+          "2.62 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ceres.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "1.63 AU"
+        ],
+        [
+          "Sun range",
+          "2.61 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ceres.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "jupiter",
+      "token": 14,
+      "parent": "sun",
+      "rotationPeriod": 9.925,
+      "pole": {
+        "ra": 268.06,
+        "dec": 64.5
+      },
+      "orbit": "jpl",
+      "inclination": 1.30439695,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.604534,
+      "turnDeg": 0.604534,
+      "orbitDotParentPole": 0.994352,
+      "orbitDotSpin": 0.998522,
+      "syncErrorDeg": null,
+      "source": "jup365.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "4.87 AU"
+        ],
+        [
+          "Sun range",
+          "5.33 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "4.6 AU"
+        ],
+        [
+          "Sun range",
+          "5.34 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "juno",
+      "token": 15,
+      "parent": "jupiter",
+      "model": "/models/juno.glb",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2460000.5,
+      "inclination": 90,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0.000002,
+      "orbitDotParentPole": 0,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "4.9 AU"
+        ],
+        [
+          "Sun range",
+          "5.3 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "Mission planning prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2027-01-01 TDB)",
+          "4.6 AU"
+        ],
+        [
+          "Trajectory",
+          "Mission planning prediction"
+        ]
+      ]
+    },
+    {
+      "id": "io",
+      "token": 16,
+      "parent": "jupiter",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.05,
+      "kernelDotParentPole": 1,
+      "spinDegPerMinute": 0.142242,
+      "turnDeg": 0.142242,
+      "orbitDotParentPole": 1,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "jup365.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "4.87 AU"
+        ],
+        [
+          "Sun range",
+          "5.33 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "4.59 AU"
+        ],
+        [
+          "Sun range",
+          "5.33 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "europa",
+      "token": 17,
+      "parent": "jupiter",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.47,
+      "kernelDotParentPole": 0.999968,
+      "spinDegPerMinute": 0.070207,
+      "turnDeg": 0.070207,
+      "orbitDotParentPole": 0.999966,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0.000001,
+      "source": "jup365.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "4.86 AU"
+        ],
+        [
+          "Sun range",
+          "5.33 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "4.59 AU"
+        ],
+        [
+          "Sun range",
+          "5.33 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "ganymede",
+      "token": 18,
+      "parent": "jupiter",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.2,
+      "kernelDotParentPole": 0.999997,
+      "spinDegPerMinute": 0.035026,
+      "turnDeg": 0.035026,
+      "orbitDotParentPole": 0.999994,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "jup365.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "4.87 AU"
+        ],
+        [
+          "Sun range",
+          "5.33 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "4.59 AU"
+        ],
+        [
+          "Sun range",
+          "5.33 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "callisto",
+      "token": 19,
+      "parent": "jupiter",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.19,
+      "kernelDotParentPole": 0.99999,
+      "spinDegPerMinute": 0.015201,
+      "turnDeg": 0.015201,
+      "orbitDotParentPole": 0.999995,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "jup365.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "4.86 AU"
+        ],
+        [
+          "Sun range",
+          "5.32 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "4.6 AU"
+        ],
+        [
+          "Sun range",
+          "5.34 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "jup365.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "comet-67p",
+      "token": 230,
+      "parent": "sun",
+      "rotationPeriod": 12.4041,
+      "pole": {
+        "ra": 69.54,
+        "dec": 64.11
+      },
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2461378.5,
+      "inclination": 3.865911835,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.483711,
+      "turnDeg": 0.483711,
+      "orbitDotParentPole": 0.996313,
+      "orbitDotSpin": 0.627402,
+      "syncErrorDeg": null,
+      "source": "comet-67p.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "5.16 AU"
+        ],
+        [
+          "Sun range",
+          "4.2 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "comet-67p.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "5.08 AU"
+        ],
+        [
+          "Sun range",
+          "4.1 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "comet-67p.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "saturn",
+      "token": 20,
+      "parent": "sun",
+      "rotationPeriod": 10.656,
+      "pole": {
+        "ra": 40.59,
+        "dec": 83.54
+      },
+      "orbit": "jpl",
+      "inclination": 2.48599187,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.563063,
+      "turnDeg": 0.563063,
+      "orbitDotParentPole": 0.995393,
+      "orbitDotSpin": 0.893132,
+      "syncErrorDeg": null,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.06 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.41 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "mimas",
+      "token": 21,
+      "parent": "saturn",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 1.57,
+      "kernelDotParentPole": 0.999621,
+      "spinDegPerMinute": 0.268069,
+      "turnDeg": 0.268069,
+      "orbitDotParentPole": 0.999625,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.06 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.41 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "enceladus",
+      "token": 22,
+      "parent": "saturn",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.01,
+      "kernelDotParentPole": 1,
+      "spinDegPerMinute": 0.18087,
+      "turnDeg": 0.18087,
+      "orbitDotParentPole": 1,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.06 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.4 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "tethys",
+      "token": 23,
+      "parent": "saturn",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 1.09,
+      "kernelDotParentPole": 0.999819,
+      "spinDegPerMinute": 0.132451,
+      "turnDeg": 0.132451,
+      "orbitDotParentPole": 0.999819,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.06 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.41 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "dione",
+      "token": 24,
+      "parent": "saturn",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.03,
+      "kernelDotParentPole": 1,
+      "spinDegPerMinute": 0.091184,
+      "turnDeg": 0.091184,
+      "orbitDotParentPole": 1,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.06 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.4 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "rhea",
+      "token": 25,
+      "parent": "saturn",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.33,
+      "kernelDotParentPole": 0.999986,
+      "spinDegPerMinute": 0.055235,
+      "turnDeg": 0.055235,
+      "orbitDotParentPole": 0.999983,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.07 AU"
+        ],
+        [
+          "Sun range",
+          "9.42 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.4 AU"
+        ],
+        [
+          "Sun range",
+          "9.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "titan",
+      "token": 26,
+      "parent": "saturn",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.31,
+      "kernelDotParentPole": 0.999975,
+      "spinDegPerMinute": 0.014911,
+      "turnDeg": 0.014911,
+      "orbitDotParentPole": 0.999985,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.05 AU"
+        ],
+        [
+          "Sun range",
+          "9.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.41 AU"
+        ],
+        [
+          "Sun range",
+          "9.41 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "iapetus",
+      "token": 27,
+      "parent": "saturn",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "laplace",
+      "epoch": 2451545,
+      "inclination": 15.47,
+      "kernelDotParentPole": 0.962127,
+      "spinDegPerMinute": 0.003273,
+      "turnDeg": 0.003273,
+      "orbitDotParentPole": 0.96377,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "sat441.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "9.05 AU"
+        ],
+        [
+          "Sun range",
+          "9.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "9.42 AU"
+        ],
+        [
+          "Sun range",
+          "9.42 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "sat441.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "halley",
+      "token": 28,
+      "parent": "sun",
+      "rotationPeriod": 52.8,
+      "tilt": 60,
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2446467.395,
+      "inclination": 162.262,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.113636,
+      "turnDeg": 0.113636,
+      "orbitDotParentPole": -0.908132,
+      "orbitDotSpin": 0.5,
+      "syncErrorDeg": null,
+      "source": "halley.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "34.3 AU"
+        ],
+        [
+          "Sun range",
+          "35 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "halley.bsp"
+        ],
+        [
+          "1986 Earth approach",
+          "0.42 AU"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "34.1 AU"
+        ],
+        [
+          "Sun range",
+          "35 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "halley.bsp"
+        ],
+        [
+          "1986 Earth approach",
+          "0.42 AU"
+        ]
+      ]
+    },
+    {
+      "id": "uranus",
+      "token": 29,
+      "parent": "sun",
+      "rotationPeriod": -17.24,
+      "pole": {
+        "ra": 257.31,
+        "dec": -15.18
+      },
+      "orbit": "jpl",
+      "inclination": 0.77263783,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": -0.348028,
+      "turnDeg": 0.348028,
+      "orbitDotParentPole": 0.993611,
+      "orbitDotSpin": -0.135106,
+      "syncErrorDeg": null,
+      "source": "ura111l.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "18.5 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "18.7 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "miranda",
+      "token": 30,
+      "parent": "uranus",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 4.34,
+      "kernelDotParentPole": -0.997046,
+      "spinDegPerMinute": 0.176667,
+      "turnDeg": 0.176667,
+      "orbitDotParentPole": 0.997133,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "ura111l.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "18.5 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "18.7 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "ariel",
+      "token": 31,
+      "parent": "uranus",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.04,
+      "kernelDotParentPole": -1,
+      "spinDegPerMinute": 0.099084,
+      "turnDeg": 0.099084,
+      "orbitDotParentPole": 1,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "ura111l.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "18.5 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "18.7 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "umbriel",
+      "token": 32,
+      "parent": "uranus",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.13,
+      "kernelDotParentPole": -0.999999,
+      "spinDegPerMinute": 0.060472,
+      "turnDeg": 0.060472,
+      "orbitDotParentPole": 0.999997,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "ura111l.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "18.5 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "18.7 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "titania",
+      "token": 33,
+      "parent": "uranus",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.08,
+      "kernelDotParentPole": -1,
+      "spinDegPerMinute": 0.028758,
+      "turnDeg": 0.028758,
+      "orbitDotParentPole": 0.999999,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "ura111l.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "18.5 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "18.7 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "oberon",
+      "token": 34,
+      "parent": "uranus",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.07,
+      "kernelDotParentPole": -0.999994,
+      "spinDegPerMinute": 0.018579,
+      "turnDeg": 0.018579,
+      "orbitDotParentPole": 0.999999,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0.000001,
+      "source": "ura111l.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "18.5 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "18.7 AU"
+        ],
+        [
+          "Sun range",
+          "19.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "ura111l.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "neptune",
+      "token": 35,
+      "parent": "sun",
+      "rotationPeriod": 16.11,
+      "pole": {
+        "ra": 299.36,
+        "dec": 43.46
+      },
+      "orbit": "jpl",
+      "inclination": 1.77004347,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.372439,
+      "turnDeg": 0.372439,
+      "orbitDotParentPole": 0.993707,
+      "orbitDotSpin": 0.884192,
+      "syncErrorDeg": null,
+      "source": "nep097.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "29.7 AU"
+        ],
+        [
+          "Sun range",
+          "29.9 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "nep097.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "30 AU"
+        ],
+        [
+          "Sun range",
+          "29.9 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "nep097.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "triton",
+      "token": 36,
+      "parent": "neptune",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 156.885,
+      "kernelDotParentPole": -0.919247,
+      "spinDegPerMinute": 0.042539,
+      "turnDeg": 0.042539,
+      "orbitDotParentPole": -0.919719,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0.000001,
+      "source": "nep097.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "29.7 AU"
+        ],
+        [
+          "Sun range",
+          "29.9 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "nep097.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "30 AU"
+        ],
+        [
+          "Sun range",
+          "29.9 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "nep097.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "pluto",
+      "token": 37,
+      "parent": "sun",
+      "rotationPeriod": -153.2928,
+      "pole": {
+        "ra": 132.99,
+        "dec": -6.16
+      },
+      "orbit": "jpl",
+      "inclination": 17.14001206,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": -0.039141,
+      "turnDeg": 0.039141,
+      "orbitDotParentPole": 0.978585,
+      "orbitDotSpin": 0.494037,
+      "syncErrorDeg": null,
+      "source": "plu060.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "36.4 AU"
+        ],
+        [
+          "Sun range",
+          "35.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "plu060.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "36.6 AU"
+        ],
+        [
+          "Sun range",
+          "35.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "plu060.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "charon",
+      "token": 38,
+      "parent": "pluto",
+      "rotationPeriod": "sync",
+      "orbit": "simple",
+      "frame": "parentEquator",
+      "epoch": 2451545,
+      "inclination": 0.08,
+      "kernelDotParentPole": 0.999999,
+      "spinDegPerMinute": 0.039156,
+      "turnDeg": 0.039156,
+      "orbitDotParentPole": 0.999999,
+      "orbitDotSpin": 1,
+      "syncErrorDeg": 0,
+      "source": "plu060.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "36.4 AU"
+        ],
+        [
+          "Sun range",
+          "35.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "plu060.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "36.6 AU"
+        ],
+        [
+          "Sun range",
+          "35.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "plu060.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "haumea",
+      "token": 39,
+      "parent": "sun",
+      "rotationPeriod": 3.9155,
+      "pole": {
+        "ra": 285.1,
+        "dec": -10.6
+      },
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2451545,
+      "inclination": 28.2137,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 1.532371,
+      "turnDeg": 1.532371,
+      "orbitDotParentPole": 0.915295,
+      "orbitDotSpin": 0.04883,
+      "syncErrorDeg": null,
+      "source": "haumea.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "50.3 AU"
+        ],
+        [
+          "Sun range",
+          "49.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "haumea.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "50.1 AU"
+        ],
+        [
+          "Sun range",
+          "49.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "haumea.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "makemake",
+      "token": 40,
+      "parent": "sun",
+      "rotationPeriod": 22.83,
+      "tilt": 20,
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2451545,
+      "inclination": 28.9835,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.262812,
+      "turnDeg": 0.262812,
+      "orbitDotParentPole": 0.928789,
+      "orbitDotSpin": 0.939693,
+      "syncErrorDeg": null,
+      "source": "makemake.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "53.1 AU"
+        ],
+        [
+          "Sun range",
+          "52.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "makemake.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "52.8 AU"
+        ],
+        [
+          "Sun range",
+          "52.7 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "makemake.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "newhorizons",
+      "token": 41,
+      "parent": "sun",
+      "model": "/models/pioneer.glb",
+      "orbit": "linear",
+      "epoch": 2460676.5,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": -0.982437,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "67 AU"
+        ],
+        [
+          "Sun range",
+          "66 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "Mission reconstruction and prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2027-01-01 TDB)",
+          "67 AU"
+        ],
+        [
+          "Trajectory",
+          "Mission reconstruction and prediction"
+        ]
+      ]
+    },
+    {
+      "id": "arrokoth",
+      "token": 231,
+      "parent": "sun",
+      "rotationPeriod": 15.4453,
+      "pole": {
+        "ra": 319.37,
+        "dec": -25.588
+      },
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2461378.5,
+      "inclination": 2.45142077,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.388468,
+      "turnDeg": 0.388468,
+      "orbitDotParentPole": 0.991728,
+      "orbitDotSpin": -0.18039,
+      "syncErrorDeg": null,
+      "source": "arrokoth.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "43.8 AU"
+        ],
+        [
+          "Sun range",
+          "43 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "arrokoth.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "44 AU"
+        ],
+        [
+          "Sun range",
+          "43 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "arrokoth.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "eris",
+      "token": 42,
+      "parent": "sun",
+      "rotationPeriod": 25.9,
+      "tilt": 78,
+      "orbit": "simple",
+      "frame": "ecliptic",
+      "epoch": 2451545,
+      "inclination": 44.04,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": 0.23166,
+      "turnDeg": 0.23166,
+      "orbitDotParentPole": 0.780506,
+      "orbitDotSpin": 0.207912,
+      "syncErrorDeg": null,
+      "source": "eris.bsp",
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "94.9 AU"
+        ],
+        [
+          "Sun range",
+          "95.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "eris.bsp"
+        ]
+      ],
+      "jan02": [
+        [
+          "Earth range",
+          "95.2 AU"
+        ],
+        [
+          "Sun range",
+          "95.4 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "eris.bsp"
+        ]
+      ]
+    },
+    {
+      "id": "pioneer11",
+      "token": 43,
+      "parent": "sun",
+      "model": "/models/pioneer.glb",
+      "orbit": "linear",
+      "epoch": 2460676.5,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": -0.614934,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "120 AU"
+        ],
+        [
+          "Sun range",
+          "120 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "Historical mission prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2027-01-01 TDB)",
+          "120 AU"
+        ],
+        [
+          "Trajectory",
+          "Historical mission prediction"
+        ]
+      ]
+    },
+    {
+      "id": "pioneer10",
+      "token": 44,
+      "parent": "sun",
+      "model": "/models/pioneer.glb",
+      "orbit": "linear",
+      "epoch": 2460676.5,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": 0.031038,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "140 AU"
+        ],
+        [
+          "Sun range",
+          "140 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "Historical mission prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2027-01-01 TDB)",
+          "140 AU"
+        ],
+        [
+          "Trajectory",
+          "Historical mission prediction"
+        ]
+      ]
+    },
+    {
+      "id": "voyager2",
+      "token": 45,
+      "parent": "sun",
+      "model": "/models/voyager.glb",
+      "orbit": "linear",
+      "epoch": 2460676.5,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": -0.122353,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "150 AU"
+        ],
+        [
+          "Sun range",
+          "140 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "Mission reconstruction and prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2027-01-01 TDB)",
+          "150 AU"
+        ],
+        [
+          "Trajectory",
+          "Mission reconstruction and prediction"
+        ]
+      ]
+    },
+    {
+      "id": "voyager1",
+      "token": 46,
+      "parent": "sun",
+      "model": "/models/voyager.glb",
+      "orbit": "linear",
+      "epoch": 2460676.5,
+      "kernelDotParentPole": null,
+      "spinDegPerMinute": null,
+      "turnDeg": 0,
+      "orbitDotParentPole": -0.031038,
+      "orbitDotSpin": null,
+      "syncErrorDeg": null,
+      "source": null,
+      "trackEnd": 2461406.5,
+      "dec12": [
+        [
+          "Earth range",
+          "170 AU"
+        ],
+        [
+          "Sun range",
+          "170 AU"
+        ],
+        [
+          "Epoch",
+          "Selected epoch"
+        ],
+        [
+          "Source",
+          "Mission reconstruction and prediction"
+        ]
+      ],
+      "jan02": [
+        [
+          "Present-day range",
+          "Unavailable"
+        ],
+        [
+          "Archived Earth range (2027-01-01 TDB)",
+          "170 AU"
+        ],
+        [
+          "Trajectory",
+          "Mission reconstruction and prediction"
+        ]
+      ]
+    }
+  ]
+}
