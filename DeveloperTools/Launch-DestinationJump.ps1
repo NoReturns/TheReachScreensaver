@@ -127,8 +127,8 @@ try {
     $localData = [Environment]::GetFolderPath('LocalApplicationData')
     $installed = Join-Path $localData 'Programs\TheReachScreensaver'
     $manifestPath = Join-Path $installed 'PAYLOAD-SHA256.json'
-    if ((Get-FileHash -LiteralPath $manifestPath).Hash -cne 'AD2F8C5323BD5CEAFEFF7AD5C9142B11694348B4C86A8B836DE3F62433CDD61A') {
-        throw 'The installed package is not the pinned V17.1 Local RC1 release.'
+    if ((Get-FileHash -LiteralPath $manifestPath).Hash -cne '69ACD813049ECA2BD1B91D27D77318F358A56A1BE8303105433F136C840C19BF') {
+        throw 'The installed package is not the pinned V17.1 Local RC2 release.'
     }
     $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
     foreach ($name in 'TheReachScreensaver.exe','DESTINATION-JUMPS.json','docs/route.json',
@@ -245,7 +245,7 @@ try {
             throw "V17.1 recipe mismatch for $($pin.destination)."
         }
     }
-    $jumpBuild = 'V17.1 Local RC1'
+    $jumpBuild = 'V17.1 Local RC2'
     $plannerRoot = Join-Path $hostRepo 'artifacts\destination-jump\v17.1'
     $builder = Join-Path $PSScriptRoot 'build-destination-planner.mjs'
     $timingJson = $itinerary.timing | ConvertTo-Json -Depth 60 -Compress
