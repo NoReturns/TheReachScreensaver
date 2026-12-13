@@ -1001,16 +1001,14 @@ recipe changes and endpoint approval apart. Labels: **confirmed** (measured),
      67P also has 168 four-face edges. I08 remains open. Late attachment
      reproduces the dark opening under accelerated seek. Native arrival,
      restore and semantic continuity remain open. Classify 46 comet components. No repair.
-   - **05B ordinary Solar views - S1 ready for owner/Aster review.**
+   - **05B ordinary Solar views - technically accepted, ef66834.**
      [Report](REACH-V17-REMEDIATION-04-STAGE-05B.md) and
-     [49 decisions](remediation04-stage05b/destinations.csv) after 79075ea.
-     Review Pluto spin, five Uranian orbit senses, Eris period and
-     fallback attribution. No implementation. I02, I11, A02 and A03 open.
-     Preserve all 06 gates including camera assertions, physical followers,
-     topology, native restore and semantic continuity. Zero endpoint approvals.
-   - Assessment sequence only. 05A irregular bodies (S2), 05B ordinary
-     Solar views (S1), 05C framing (S3), 05D pacing and cards (S4/S5).
-     Stop at 05B review. No 05C start. No automatic implementation.
+     [49 decisions](remediation04-stage05b/destinations.csv).
+     [Correction scope stop](REACH-V17-REMEDIATION-04-STAGE-05B-CORRECTIONS.md).
+     F3 implemented. F1/F2/F4 unchanged at the compatibility boundary.
+     Consolidate investigative views in 06. Defer optional improvements.
+   - Remaining [plan](remediation04-stage04d/STAGE05.md) after the stop
+     includes 05C framing and 05D pacing and cards. No new campaigns.
    - Camera-only and parked holds, Solar System pacing and assets.
    - Remaining presentation clocks: Vela's mild beam and surface-spin
      aliasing, the landmark flash wrap every 1000 s, and late-cycle disk
