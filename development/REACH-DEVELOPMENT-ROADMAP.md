@@ -55,6 +55,22 @@ the selected populations for any revised path. Live preparation, native
 performance, redistribution clearance and general aggregate-to-member
 handoff remain open.
 
+On December 13, 2026 Aster granted technical and still-image artistic
+acceptance to [Stage 04C-B](v18-stage04c-b/REPORT.md), the refined
+Concept B, Through the Wall. Retain the .95 density treatment and the
+final camera path. Owner motion acceptance is separate and pending. The
+surrounding selection belongs to this path only. Keep data, packs, media
+and private diagnostics local and outside Git.
+
+These requirements remain open for V18:
+
+- Live resource preparation.
+- The unexplained Stage 03 compilation wait.
+- The general aggregate-to-individual handoff.
+- End-to-end HDD preparation.
+- Native three-monitor performance.
+- Scientific data redistribution clearance.
+
 ## Current local production and owner checks
 
 **V17.1 Local RC2 was installed on December 13, 2026.** Aster granted

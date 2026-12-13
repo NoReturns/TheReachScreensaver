@@ -1,0 +1,37 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Stage 04C-B | Local review</title>
+<style>
+body{margin:0;background:#090e16;color:#c9d6e6;font:15px system-ui}
+header{padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+select,button{background:#19283c;color:white;border:1px solid #405064;padding:7px}
+main{overflow:auto}img{display:block;width:100%}main.native img{width:5760px}
+footer{padding:12px 20px;color:#94a6ba}
+</style>
+<header><strong>Through the Wall</strong>
+<select id="time" aria-label="Path time"><option selected>8</option><option>24</option><option>36</option><option>48</option><option>60</option><option>110</option><option>240</option><option>420</option></select> s
+<select id="a" aria-label="First treatment"></select>
+<button id="swap">Switch A / B</button>
+<select id="b" aria-label="Second treatment"></select>
+<button id="scale">Fit / 1:1</button>
+<span id="active"></span></header>
+<main><img id="frame" width="5760" alt="Local three-slice panorama"></main>
+<footer>Space switches at the same time. Original and refined share one camera from about 100 s. The refined versions always share it. Scroll horizontally at 1:1. The two density variants exist at 8, 60 and 240 s only. SDSS-III DR8 via astroML. Local review only. Sizes, colours and brightness are illustrative.</footer>
+<script>
+const el=id=>document.getElementById(id)
+const labels={original:'Original Concept B',refined:'Refined candidate',modest:'Refined, density emphasis .85',off:'Refined, density emphasis off'}
+for(const id of ['a','b'])for(const [k,v] of Object.entries(labels))el(id).add(new Option(v,k))
+el('a').value='original'
+el('b').value='refined'
+let side='a'
+function show(){
+ const k=el(side).value
+ el('frame').src='../runs/v18-stage04c-b/stills/'+k+'-'+el('time').value+'.png'
+ el('active').textContent=side.toUpperCase()+' / '+labels[k]
+}
+for(const id of ['a','b','time'])el(id).onchange=()=>{if(id!=='time')side=id;show()}
+el('swap').onclick=()=>{side=side==='a'?'b':'a';show()}
+el('scale').onclick=()=>el('frame').parentNode.classList.toggle('native')
+document.onkeydown=e=>{if(e.code==='Space'&&!e.repeat){e.preventDefault();el('swap').click()}}
+show()
+</script>

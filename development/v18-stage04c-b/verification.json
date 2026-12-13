@@ -1,0 +1,574 @@
+{
+  "priorFilesVerified": 53,
+  "science": {
+    "regional": 21104,
+    "surrounding": 132702,
+    "duplicateIds": 0,
+    "regionalPositions": "recomputed from the 04A archive, bitwise equal",
+    "surroundingRecords": "accepted 04C-A records, byte equal"
+  },
+  "selection": {
+    "poses": 4801,
+    "sources": 132702,
+    "largestDrawnRadiusPx": 36.2,
+    "left": {
+      "selected": 42923,
+      "contributing": 32817,
+      "missing": 0
+    },
+    "center": {
+      "selected": 65583,
+      "contributing": 57985,
+      "missing": 0
+    },
+    "right": {
+      "selected": 17011,
+      "contributing": 13327,
+      "missing": 0
+    }
+  },
+  "packs": {
+    "left": {
+      "rows": 42923,
+      "cells": 13196,
+      "bytes": 2403688,
+      "sha256": "f7825391c01c3c011e2d21ebf9aeba75ce5feb0270a52670eb850fb6c07b5cc5"
+    },
+    "center": {
+      "rows": 65583,
+      "cells": 25340,
+      "bytes": 3672648,
+      "sha256": "884326a9dee8c3ba28b835a3d891b8d7ac5c70c524c307ef1ae4b82f14505732"
+    },
+    "right": {
+      "rows": 17011,
+      "cells": 7895,
+      "bytes": 952616,
+      "sha256": "e864d8c5faa6096e3637ca785d6550e2902ea5e28745302301b191d18cfe5178"
+    },
+    "union": {
+      "rows": 81419,
+      "cells": 30266
+    },
+    "reveal": {
+      "t0": 31.2,
+      "tau": 10.6,
+      "eye": [
+        -29.5,
+        53.2,
+        155
+      ],
+      "look": [
+        42,
+        -46.7,
+        -18.5
+      ],
+      "bow": [
+        -7,
+        -18.3,
+        5.2
+      ]
+    },
+    "sourceHashes": {
+      "joint": "1b1cdf46e0c892d5ed1e83f8feecd437d4b6f6b500fafb410a11ee9a7e003169",
+      "complete": "1b3610a780d0b02cf5ccb89ea2696472e98f2c731d54fed285be65c280b3cba6"
+    },
+    "priorRows": {
+      "left": 48986,
+      "center": 89669,
+      "right": 21740
+    },
+    "loadSeconds": 0.77,
+    "selectSeconds": 0.431
+  },
+  "panorama": {
+    "reference": "one 5760 x 1080 render of all 153,806 galaxies",
+    "poses": 15,
+    "peak": 1,
+    "seamPeak": 1,
+    "mostDifferingPixels": 9942,
+    "pixels": 6220800,
+    "reverseOrderMatches": 15,
+    "rebuiltMatches": 15,
+    "leakedResources": 0
+  },
+  "choreography": {
+    "refined": {
+      "peakSpeedMpcPerS": 3.981,
+      "speedAt": {
+        "0": 0.862,
+        "10": 1.796,
+        "20": 3.127,
+        "30": 3.968,
+        "40": 3.448,
+        "50": 2.136,
+        "60": 1.075,
+        "75": 0.38,
+        "100": 0.205,
+        "200": 0.211,
+        "400": 0.198
+      },
+      "peakAccelerationMpcPerS2": 0.1428,
+      "peakJerkMpcPerS3": 0.0175,
+      "largestVelocityChangePerFrame": 0.00262,
+      "peakTurnDegPerS": 0.961,
+      "peakTurnAt": 42.0,
+      "peakTurnAccelerationDegPerS2": 0.0361,
+      "totalTurnDeg": 50.1,
+      "headingReversals": 0,
+      "yawDirectionChanges": 2,
+      "peakTargetSpeedMpcPerS": 1.412,
+      "largestRangeMpc": 274.9
+    },
+    "original": {
+      "peakSpeedMpcPerS": 12.817,
+      "speedAt": {
+        "0": 12.817,
+        "10": 5.231,
+        "20": 2.178,
+        "30": 0.954,
+        "40": 0.471,
+        "50": 0.288,
+        "60": 0.223,
+        "75": 0.196,
+        "100": 0.195,
+        "200": 0.211,
+        "400": 0.198
+      },
+      "peakAccelerationMpcPerS2": 1.1534,
+      "peakJerkMpcPerS3": 0.1047,
+      "largestVelocityChangePerFrame": 0.003,
+      "peakTurnDegPerS": 1.202,
+      "peakTurnAt": 2.8,
+      "peakTurnAccelerationDegPerS2": 0.0449,
+      "totalTurnDeg": 37.7,
+      "headingReversals": 0,
+      "yawDirectionChanges": 0,
+      "peakTargetSpeedMpcPerS": 0.168,
+      "largestRangeMpc": 225.8
+    }
+  },
+  "foreground": {
+    "refined": {
+      "galaxiesOver20px": 174,
+      "over60px": 2,
+      "over30pxFasterThan1500pxPerS": 0,
+      "closestDrawnMpc": 1.7,
+      "afterApproach": {
+        "count": 120,
+        "fastestPxPerS": 236.8
+      },
+      "largest": [
+        {
+          "px": 74.6,
+          "speed": 1181.7,
+          "at": 61.4,
+          "x": 2940.0,
+          "y": -493.3,
+          "range": 4.0
+        },
+        {
+          "px": 68.7,
+          "speed": 709.2,
+          "at": 67.3,
+          "x": 775.7,
+          "y": 607.7,
+          "range": 1.7
+        },
+        {
+          "px": 60.0,
+          "speed": 86.3,
+          "at": 450.9,
+          "x": 2083.3,
+          "y": 599.7,
+          "range": 10.1
+        },
+        {
+          "px": 53.9,
+          "speed": 327.3,
+          "at": 68.3,
+          "x": 104.8,
+          "y": 587.5,
+          "range": 2.7
+        },
+        {
+          "px": 51.8,
+          "speed": 192.8,
+          "at": 57.5,
+          "x": -570.5,
+          "y": 588.8,
+          "range": 10.2
+        },
+        {
+          "px": 49.6,
+          "speed": 157.1,
+          "at": 355.8,
+          "x": -2175.0,
+          "y": -587.4,
+          "range": 4.8
+        }
+      ]
+    },
+    "original": {
+      "galaxiesOver20px": 314,
+      "over60px": 15,
+      "over30pxFasterThan1500pxPerS": 54,
+      "closestDrawnMpc": 1.11,
+      "afterApproach": {
+        "count": 120,
+        "fastestPxPerS": 236.8
+      },
+      "largest": [
+        {
+          "px": 240.9,
+          "speed": 15476.5,
+          "at": 6.8,
+          "x": -2456.7,
+          "y": -488.6,
+          "range": 1.7
+        },
+        {
+          "px": 231.1,
+          "speed": 11364.8,
+          "at": 6.1,
+          "x": -2697.4,
+          "y": -657.0,
+          "range": 3.2
+        },
+        {
+          "px": 205.4,
+          "speed": 1975.4,
+          "at": 28.9,
+          "x": -3022.4,
+          "y": -707.9,
+          "range": 3.2
+        },
+        {
+          "px": 160.4,
+          "speed": 8042.7,
+          "at": 7.0,
+          "x": -877.6,
+          "y": 489.5,
+          "range": 1.2
+        },
+        {
+          "px": 95.7,
+          "speed": 13049.4,
+          "at": 4.5,
+          "x": -2747.7,
+          "y": 520.1,
+          "range": 3.6
+        },
+        {
+          "px": 92.3,
+          "speed": 5502.3,
+          "at": 4.8,
+          "x": -2813.9,
+          "y": 181.4,
+          "range": 9.0
+        }
+      ]
+    }
+  },
+  "cost": {
+    "conceptb-1": {
+      "frames": 240,
+      "p50": 1.1000000014901161,
+      "p95": 1.300000000745058,
+      "max": 1.699999999254942,
+      "bytes": [
+        2326416,
+        2326416,
+        2326416
+      ],
+      "points": [
+        19724,
+        19724,
+        19724
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "warm": [
+        108,
+        41.099999997764826,
+        42.20000000298023
+      ],
+      "heap": 37615256
+    },
+    "conceptb-2": {
+      "frames": 240,
+      "p50": 1.0999999977648258,
+      "p95": 1.4000000022351742,
+      "max": 100.69999999925494,
+      "bytes": [
+        2326416,
+        2326416,
+        2326416
+      ],
+      "points": [
+        19724,
+        19724,
+        19724
+      ],
+      "calls": [
+        3,
+        3,
+        3
+      ],
+      "warm": [
+        86.19999999925494,
+        40.899999998509884,
+        36.69999999925494
+      ],
+      "heap": 37611564
+    },
+    "new-1": {
+      "frames": 240,
+      "p50": 1.199999999254942,
+      "p95": 1.3999999985098839,
+      "max": 1.5,
+      "bytes": [
+        5890484,
+        7975204,
+        3506580
+      ],
+      "points": [
+        64027,
+        86687,
+        38115
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "warm": [
+        108.69999999925494,
+        150.69999999925494,
+        44.19999999925494
+      ],
+      "heap": 121598440
+    },
+    "new-2": {
+      "frames": 240,
+      "p50": 1.199999999254942,
+      "p95": 1.5,
+      "max": 12,
+      "bytes": [
+        5890484,
+        7975204,
+        3506580
+      ],
+      "points": [
+        64027,
+        86687,
+        38115
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "warm": [
+        106.30000000074506,
+        94,
+        166
+      ],
+      "heap": 121558808
+    },
+    "stage04ca-1": {
+      "frames": 240,
+      "p50": 1.199999999254942,
+      "p95": 1.4000000022351742,
+      "max": 2.300000000745058,
+      "bytes": [
+        6448280,
+        10191116,
+        3941648
+      ],
+      "points": [
+        70090,
+        110773,
+        42844
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "warm": [
+        130.39999999850988,
+        86.59999999776483,
+        50.5
+      ],
+      "heap": 160023030
+    },
+    "stage04ca-2": {
+      "frames": 240,
+      "p50": 1.199999999254942,
+      "p95": 1.3999999985098839,
+      "max": 1.6000000014901161,
+      "bytes": [
+        6448280,
+        10191116,
+        3941648
+      ],
+      "points": [
+        70090,
+        110773,
+        42844
+      ],
+      "calls": [
+        2,
+        2,
+        2
+      ],
+      "warm": [
+        111.29999999701977,
+        87.80000000074506,
+        48.099999997764826
+      ],
+      "heap": 160040466
+    }
+  },
+  "treatment": {
+    "refined-8": {
+      "meanGreenAboveBackground": [
+        4.54,
+        16.87,
+        2.62
+      ],
+      "brightPixels": 167929,
+      "denseBlockOverMean": 5.75
+    },
+    "modest-8": {
+      "meanGreenAboveBackground": [
+        5.05,
+        18.88,
+        2.92
+      ],
+      "brightPixels": 199455,
+      "denseBlockOverMean": 5.54
+    },
+    "off-8": {
+      "meanGreenAboveBackground": [
+        7.55,
+        27.83,
+        4.35
+      ],
+      "brightPixels": 374497,
+      "denseBlockOverMean": 4.99
+    },
+    "refined-60": {
+      "meanGreenAboveBackground": [
+        3.68,
+        14.45,
+        2.84
+      ],
+      "brightPixels": 151492,
+      "denseBlockOverMean": 6.39
+    },
+    "modest-60": {
+      "meanGreenAboveBackground": [
+        4.11,
+        16.07,
+        3.06
+      ],
+      "brightPixels": 178059,
+      "denseBlockOverMean": 6.32
+    },
+    "off-60": {
+      "meanGreenAboveBackground": [
+        6.2,
+        23.22,
+        4.15
+      ],
+      "brightPixels": 317556,
+      "denseBlockOverMean": 5.75
+    },
+    "refined-240": {
+      "meanGreenAboveBackground": [
+        3.09,
+        13.62,
+        2.08
+      ],
+      "brightPixels": 137162,
+      "denseBlockOverMean": 6.83
+    },
+    "modest-240": {
+      "meanGreenAboveBackground": [
+        3.46,
+        15.08,
+        2.26
+      ],
+      "brightPixels": 161736,
+      "denseBlockOverMean": 6.56
+    },
+    "off-240": {
+      "meanGreenAboveBackground": [
+        5.23,
+        21.59,
+        3.19
+      ],
+      "brightPixels": 286776,
+      "denseBlockOverMean": 5.69
+    }
+  },
+  "movies": {
+    "refined-approach.mp4": {
+      "frames": 2701,
+      "fps": 30.0,
+      "meanGreen": [
+        9.01,
+        10.87
+      ],
+      "maxAdjacentLightChange": 0.0358,
+      "worstFrameDifferenceOverLocalMedian": 1.196
+    },
+    "refined-complete-8x.mp4": {
+      "frames": 1801,
+      "fps": 30.0,
+      "meanGreen": [
+        7.12,
+        10.95
+      ],
+      "maxAdjacentLightChange": 0.0918,
+      "worstFrameDifferenceOverLocalMedian": 1.024
+    },
+    "original-above-refined-below.mp4": {
+      "frames": 2101,
+      "fps": 30.0,
+      "meanGreen": [
+        6.73,
+        7.62
+      ],
+      "maxAdjacentLightChange": 0.0588,
+      "worstFrameDifferenceOverLocalMedian": 1.184
+    }
+  },
+  "media": {
+    "1-original-vs-refined.png": "680201b099638072a1252911efe2c501d721e68f5488163404cbf1d0cd7e2360",
+    "2-structural-reveal.png": "9bac76bb300c6d8c3919365f33a45d0c465d09f79d84142798aed60b45fed52c",
+    "3-transition.png": "1a3043e3021413232ff3b2683b0d6dc2fdc126413f1087002a0ccc85690fc98a",
+    "4-observation.png": "9dbb27bd6c8486a1d9bac74e48ef0d7a4951fbb4987dac73459128562f75cf6e",
+    "5-treatment-008s.png": "123a42b499cd30b523680039637f1b32bf2a5d03b547e9414c2b1d2ebb00dbd4",
+    "5-treatment-060s.png": "cd28cd8e9e10fcef7ed66bb3eabe02e1d6a0d5b4eabb8b3bde77f31aab96da1b",
+    "5-treatment-240s.png": "c4ea4297f7630ac4462221fdde0bffc5ff2eaee4f1183b96cfa45aded89e3215",
+    "6-native-crops.png": "f901153deb716f24ab1167ad9c06bf224835c57123cd2dc3c48f5c5d875f88fc",
+    "original-above-refined-below.mp4": "2c59201eeeed93600dbe2da1526a0b02c5cbff99cca55736de49fb22d0eabab7",
+    "panorama-008s.png": "4459f42159b6aade55f2f7d714182b619c8a353e257ffb5cd0d4be4bc31a8b56",
+    "panorama-024s.png": "b3f66e2b7cb1645ca80af40f1f97e81a17aa766ef6a24eba2d5bc6c38e269ba3",
+    "panorama-036s.png": "b37722b27a81965f9126d2cfeb01c8facd8b0e44c9e757b318c740c9edcb511c",
+    "panorama-048s.png": "ae4c33e18f3e43b22bec6dd3da09d0a6cdb6c0a8802d243940ed24eb5f19a13d",
+    "panorama-060s.png": "f953e6a4c5b927e46c53e931eca258d1e9cf93ed5e83b203cc499e47b8a09c40",
+    "panorama-110s.png": "c1a6522191ba7f86b9625c47a4d1aa9c8dd12378048982faf0d96f07b5029ee4",
+    "panorama-240s.png": "e0ed88415ea14e98dfb8f9b2aafdb02b7717583b1487e75ee462b0a41c849058",
+    "panorama-420s.png": "1100c5c9c4fdea9d262b63cbc6b2d91d6ad30c6810f67f7f087ed530a315a384",
+    "refined-approach.mp4": "62395612bebbdcb27ae587d7178b73638561a2e7313ca219644b64c3ffa6d9fe",
+    "refined-complete-8x.mp4": "9c3db21d3f8db7d32087787873d23eb038cb7ded0036dee7640a0b0958dfc965",
+    "seam.png": "e1a940d7ac0c3ee6a035f44f5679f7a0c029f4fb18f0880a6ae16be7adc995c7"
+  }
+}
