@@ -6,16 +6,37 @@ Effective November 28, 2026, Reach develops independently. Use independent astro
 
 ## Current local production and owner checks
 
-Aster accepted V17.1 Local RC1 and the owner authorized installation on
-December 12, 2026. The exact 111-file package is installed with all 139
-preferred revisions enabled in ordinary playback. The empty V17.1 profile
-allows a fresh Earth start on first activation. Windows retains the 55-minute
-timeout. V17 and its last checkpoint remain available for rollback.
+**V17.1 Local RC2 was installed on December 13, 2026.** Aster granted
+technical acceptance for the deployment. Owner visual acceptance of the
+installed refresh is pending.
+
+- Host version `17.1.0-local.2+2fda6b3b7cc26fe1f2bb27de7c15f6c94d72abf2`
+  from Screensaver `2fda6b3`.
+- Web build `reach-v17.1-local-rc2` from Universe
+  `2ce7d86678619ae245ac5cf554a254aa6d0232ab`.
+- Installed manifest SHA-256
+  `69ACD813049ECA2BD1B91D27D77318F358A56A1BE8303105433F136C840C19BF`.
+
+All 111 installed payload files matched the manifest. The EXE and SCR
+were identical. Windows selection, the 55-minute timeout, monitor settings
+and owner configuration were preserved. Both RC1 rollback copies passed
+all 112 recovery checks each. The earlier V17 backups remain available.
+
+After the folder swap, the owner-authorized Reset Trip completed during
+one native startup across three displays. At 08:36:58 local time the host
+confirmed a fresh outbound Earth dwell at route index zero with zero
+distance and no active leg. No reset remained pending. The installation
+receipt predates this reset. See `installation.json` and `startup.log` in
+`artifacts/v17.1-local-rc2/`.
+
+Destination Planner built its isolated package and verified 250 destinations,
+62,500 route pairs and 139 preferred revisions. Screensaver `d9d4316`
+records the RC2 Planner pins and labels after packaging.
 
 The remediation campaign is closed. Only observed production defects will
 drive corrections. The owner will observe activation, dismissal, resume,
 long-duration performance and artistic quality during everyday use.
-The [release record](REACH-V17.1-LOCAL-RC1.md) retains the scientific
+The [RC1 release record](REACH-V17.1-LOCAL-RC1.md) retains the scientific
 limitations, deferred improvements and local-only distribution boundary.
 The local171 columns in the [register](remediation04-stage04d/acceptance.csv)
 preserve the review dispositions. Earlier gates below are historical.
@@ -25,7 +46,7 @@ preserve the review dispositions. Earlier gates below are historical.
 On December 13, 2026, Aster granted technical acceptance and the owner
 granted visual acceptance for [Option B](REACH-V17.1-JOURNEY-CAMERA-ALIGNMENT.md).
 Departure pivots immediately. NEXT aligns over 20% of the flight, capped
-at 12 seconds. The installed Local RC1 package remains unchanged.
+at 12 seconds. Local RC2 includes this accepted alignment.
 
 ### Resolved validation backlog
 
