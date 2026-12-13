@@ -120,6 +120,23 @@ Artistic and production acceptance remain open.
 - Live readiness and preparation remain uncertified. Retain the 88.9 ms compilation wait as an open concern.
 - Native three-monitor performance remains unverified.
 
+On December 13, 2026 Aster granted technical and artistic acceptance to
+[Stage 05B-3B, Coma Cluster - Inside the Crowd](v18-stage05b-3b/REPORT.md).
+Adopt the analytic-only candidate. Retain the final camera path, physical
+galaxy sizes, all 1,094 galaxies and reconstructed depth seed 67 unchanged.
+The hybrid and detailed-cloud treatments remain historical technical
+comparison candidates. Preserve all earlier fixtures, scientific caches and
+review evidence locally. These requirements remain open:
+
+- Recurring 104-126 ms first-pass stalls, including stalls 110-160 frames after playback begins. The cause is unexplained.
+- The panorama guard raised the render target from 20 MB to 51 MB per view.
+- Sprite and cloud brightness differ by up to 43% off axis, outside the qualified camera angles.
+- Hardware point-size limits, and the smooth halo trimming they require.
+- Live preparation and native three-monitor performance.
+- Membership is statistical, depth is reconstructed and survey coverage is incomplete.
+- Mixed-source redistribution clearance.
+- Owner acceptance of real-time motion and physical displays.
+
 These requirements remain open for V18:
 
 - Live resource preparation.
