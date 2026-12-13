@@ -6,6 +6,7 @@ param(
     [string]$UniverseRepo,
     [string]$RecipeHostRoot,
     [switch]$NearEarthCandidate,
+    [string]$CaptureSortModes,
     [ValidateRange(0, 249)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
     [string]$AstronomicalPilotRoot,
@@ -19,6 +20,9 @@ param(
 
 $ErrorActionPreference = 'Stop'
 if ($UiSelfTest -and $PSBoundParameters.ContainsKey('StagedToken')) { throw 'UI self-test cannot launch a destination.' }
+if ($CaptureSortModes -and ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken') -or $NearEarthCandidate)) {
+    throw 'Sort capture only opens the normal Destination Planner.'
+}
 if ($AstronomicalPilotHost) {
     if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or $RecipeHostRoot -or $NearEarthCandidate -or !$AstronomicalPilotRoot) {
         throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
@@ -114,6 +118,68 @@ function Invoke-Utf8Process {
         $global:LASTEXITCODE = $process.ExitCode
         return $stdout
     } finally { $process.Dispose() }
+}
+
+function Test-PlannerClassification {
+    if ($classification.schema -cne 'reach.destination-classification.v1') {
+        throw 'Unexpected destination classification schema.'
+    }
+    $script:plannerCategories = @($classification.categories)
+    $expectedLabels = @(
+        ,@('sol-system', 'Sol System')
+        ,@('milky-way', 'Milky Way')
+        ,@('local-group', 'Local Group')
+        ,@('extragalactic', 'Extragalactic')
+        ,@('large-scale', 'Large-Scale Structures')
+        ,@('observable-universe', 'Observable Universe')
+    )
+    if ($script:plannerCategories.Count -ne $expectedLabels.Count) { throw 'Destination categories changed.' }
+    $allowed = @{}
+    for ($i = 0; $i -lt $expectedLabels.Count; $i++) {
+        $category = $script:plannerCategories[$i]
+        if ($category.id -cne $expectedLabels[$i][0] -or $category.label -cne $expectedLabels[$i][1]) {
+            throw "Destination category $($category.id) is out of order."
+        }
+        $subs = @{}
+        foreach ($sub in @($category.subcategories)) {
+            if ($subs.ContainsKey([string]$sub.id)) { throw "Duplicate subcategory $($sub.id)." }
+            $subs[[string]$sub.id] = $true
+        }
+        $allowed[$category.id] = $subs
+    }
+    $script:plannerAssignment = @{}
+    $script:plannerCategoryIndex = @{}
+    foreach ($property in $classification.assignments.PSObject.Properties) {
+        if ($script:plannerAssignment.ContainsKey($property.Name)) { throw "Duplicate classification $($property.Name)." }
+        $value = $property.Value
+        $subs = $allowed[[string]$value.category]
+        if (-not $subs -or -not $subs.ContainsKey([string]$value.subcategory)) {
+            throw "Invalid classification for $($property.Name)."
+        }
+        $script:plannerAssignment[$property.Name] = $value
+        $categoryIndex = -1
+        for ($categorySlot = 0; $categorySlot -lt $expectedLabels.Count; $categorySlot++) {
+            if ($expectedLabels[$categorySlot][0] -ceq [string]$value.category) { $categoryIndex = $categorySlot }
+        }
+        if ($categoryIndex -lt 0) { throw "Missing category index for $($property.Name)." }
+        $script:plannerCategoryIndex[$property.Name] = $categoryIndex
+    }
+    $missing = @($stops | Where-Object { -not $script:plannerAssignment.ContainsKey($_.id) })
+    $extra = @($script:plannerAssignment.Keys | Where-Object { $_ -cnotin @($stops.id) })
+    if ($missing.Count -or $extra.Count -or $script:plannerAssignment.Count -ne $stops.Count) {
+        throw "Destination classification does not match the $($stops.Count) production destinations."
+    }
+    $journey = @($stops | Sort-Object journeyIndex)
+    $expectedJourney = @(0..($stops.Count - 1))
+    $actualJourney = @($journey | ForEach-Object { [int]$_.journeyIndex })
+    if (($actualJourney -join ',') -ne ($expectedJourney -join ',')) {
+        throw 'Production journey order is missing or duplicated.'
+    }
+    foreach ($entry in @($classification.review)) {
+        if (-not $script:plannerAssignment.ContainsKey([string]$entry.id)) {
+            throw "Classification review refers to unknown destination $($entry.id)."
+        }
+    }
 }
 
 try {
@@ -270,6 +336,14 @@ try {
     })
     $targets = $stops + @($devStops | Sort-Object name, id)
     if ($stops.Count -lt 2) { throw 'The production itinerary has fewer than two stops.' }
+    $classificationPath = Join-Path $PSScriptRoot 'destination-classification.json'
+    $classification = [IO.File]::ReadAllText($classificationPath) | ConvertFrom-Json
+    Test-PlannerClassification
+    $script:plannerStops = @{}
+    foreach ($stop in $targets) {
+        if ($script:plannerStops.ContainsKey($stop.id)) { throw "Duplicate planner destination $($stop.id)." }
+        $script:plannerStops[$stop.id] = $stop
+    }
 } catch {
     if (-not ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken'))) {
         [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'V17.1 Destination Planner') | Out-Null
@@ -396,13 +470,14 @@ if ($ReviewPlanSelfTest) {
 if ($ValidateOnly) {
     Write-Output 'PASS all 62500 FROM/TO combinations against the Universe route resolver.'
     Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Verified installed $jumpBuild and $($pins.Count) preferred revisions."
+    Write-Output "Classified $($script:plannerAssignment.Count) destinations in $($script:plannerCategories.Count) primary categories."
     return
 }
 
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
 $form.Text = if ($NearEarthCandidate) { 'The Reach V17.1 - Destination Planner [NEAR-EARTH CANDIDATE]' } else { 'The Reach V17.1 - Destination Planner' }
-$form.ClientSize = [System.Drawing.Size]::new(560, 606)
+$form.ClientSize = [System.Drawing.Size]::new(560, 654)
 $form.StartPosition = 'CenterScreen'
 $form.FormBorderStyle = 'FixedDialog'
 $form.MaximizeBox = $false
@@ -415,38 +490,180 @@ function Add-Label($text, $top) {
 }
 Add-Label 'FROM' 22
 Add-Label 'TO' 72
-Add-Label 'CRUISE DURATION (s)' 122
-Add-Label 'ORDERED QUEUE' 164
+Add-Label 'SORT' 122
+Add-Label 'CRUISE DURATION (s)' 170
+Add-Label 'ORDERED QUEUE' 212
 
 function Get-DestinationDisplayName($stop) {
     if ($stop.token -match '^\d+$') { return $stop.name }
     return "$($stop.name) [DEV]"
 }
 
+if (-not ('PlannerChoice' -as [type])) {
+    Add-Type -TypeDefinition @'
+public sealed class PlannerChoice {
+    public string Label { get; set; }
+    public string Kind { get; set; }
+    public string Id { get; set; }
+    public override string ToString() { return Label ?? ""; }
+}
+'@
+}
+$script:plannerHeadingFont = New-Object System.Drawing.Font([System.Drawing.SystemFonts]::MessageBoxFont, [System.Drawing.FontStyle]::Bold)
+$script:plannerSelectionLock = $false
+$script:plannerLastSelection = @{}
+
+function New-PlannerChoice([string]$kind, [string]$label, [string]$id) {
+    $choice = New-Object PlannerChoice
+    $choice.Kind = $kind
+    $choice.Label = $label
+    $choice.Id = $id
+    return $choice
+}
+function Add-PlannerDestination($box, $stop) {
+    [void]$box.Items.Add((New-PlannerChoice 'destination' (Get-DestinationDisplayName $stop) $stop.id))
+}
+function Fill-PlannerList($box, $production, [bool]$includeDev, [string]$mode) {
+    $box.Items.Clear()
+    $sorted = switch ($mode) {
+        'alphabetical' { @($production | Sort-Object name, id) }
+        'distance' { @($production | Sort-Object @{ Expression = { if ($null -eq $_.distanceKm) { [double]::PositiveInfinity } else { [double]$_.distanceKm } } }, name, id) }
+        'journey' { @($production | Sort-Object journeyIndex, name, id) }
+        default { @($production | Sort-Object @{ Expression = { $script:plannerCategoryIndex[$_.id] } }, name, id) }
+    }
+    if ($mode -eq 'grouped') {
+        foreach ($category in $script:plannerCategories) {
+            $members = @($sorted | Where-Object { $script:plannerAssignment[$_.id].category -ceq $category.id })
+            if (-not $members.Count) { continue }
+            [void]$box.Items.Add((New-PlannerChoice 'heading' $category.label ''))
+            foreach ($stop in $members) { Add-PlannerDestination $box $stop }
+        }
+    } elseif ($mode -eq 'distance') {
+        $known = @($sorted | Where-Object { $null -ne $_.distanceKm })
+        $unknown = @($sorted | Where-Object { $null -eq $_.distanceKm })
+        foreach ($stop in $known) { Add-PlannerDestination $box $stop }
+        if ($unknown.Count) {
+            [void]$box.Items.Add((New-PlannerChoice 'heading' 'Distance unavailable' ''))
+            foreach ($stop in $unknown) { Add-PlannerDestination $box $stop }
+        }
+    } else {
+        foreach ($stop in $sorted) { Add-PlannerDestination $box $stop }
+    }
+    if ($includeDev) {
+        foreach ($stop in @($devStops | Sort-Object name, id)) { Add-PlannerDestination $box $stop }
+    }
+}
+function Get-PlannerLabels($box) {
+    @($box.Items | Where-Object { $_.Kind -ceq 'destination' } | ForEach-Object { $_.Label })
+}
+function Get-PlannerProductionIds($box) {
+    @($box.Items | Where-Object { $_.Kind -ceq 'destination' -and $script:plannerAssignment.ContainsKey($_.Id) } | ForEach-Object { $_.Id })
+}
+function Get-PlannerStop($box) {
+    $choice = $box.SelectedItem
+    if (-not $choice -or $choice.Kind -cne 'destination') { return $null }
+    return $script:plannerStops[$choice.Id]
+}
+function Select-PlannerStop($box, [string]$id) {
+    for ($i = 0; $i -lt $box.Items.Count; $i++) {
+        $choice = $box.Items[$i]
+        if ($choice.Kind -ceq 'destination' -and $choice.Id -ceq $id) {
+            if ($box.SelectedIndex -ne $i) { $box.SelectedIndex = $i }
+            $script:plannerLastSelection[$box] = $i
+            return
+        }
+    }
+    throw "Destination $id is not in the planner list."
+}
+function Update-PlannerLists([string]$fromId, [string]$toId) {
+    if (-not $fromId) { $current = Get-PlannerStop $fromBox; if ($current) { $fromId = $current.id } }
+    if (-not $toId) { $current = Get-PlannerStop $toBox; if ($current) { $toId = $current.id } }
+    $mode = @('grouped', 'alphabetical', 'distance', 'journey')[$sortBox.SelectedIndex]
+    $script:plannerSelectionLock = $true
+    try {
+        Fill-PlannerList $fromBox @($stops | Where-Object fromSupported) $false $mode
+        Fill-PlannerList $toBox $stops $true $mode
+    } finally { $script:plannerSelectionLock = $false }
+    if (-not $fromId) { $fromId = 'earth' }
+    if (-not $toId) { $toId = 'moon' }
+    Select-PlannerStop $fromBox $fromId
+    Select-PlannerStop $toBox $toId
+}
+function Register-PlannerList($box) {
+    $box.DisplayMember = 'Label'
+    $box.DrawMode = [System.Windows.Forms.DrawMode]::OwnerDrawFixed
+    $box.ItemHeight = 22
+    $box.Add_DrawItem({
+        param($sender, $e)
+        if ($e.Index -lt 0) { return }
+        $choice = $sender.Items[$e.Index]
+        $heading = $choice.Kind -ceq 'heading'
+        $selected = -not $heading -and (($e.State -band [System.Windows.Forms.DrawItemState]::Selected) -ne 0)
+        $back = if ($selected) { [System.Drawing.SystemColors]::Highlight } else { [System.Drawing.SystemColors]::Window }
+        $fore = if ($heading) { [System.Drawing.SystemColors]::GrayText } elseif ($selected) { [System.Drawing.SystemColors]::HighlightText } else { [System.Drawing.SystemColors]::WindowText }
+        $background = New-Object System.Drawing.SolidBrush $back
+        $foreground = New-Object System.Drawing.SolidBrush $fore
+        try {
+            $e.Graphics.FillRectangle($background, $e.Bounds)
+            $font = if ($heading) { $script:plannerHeadingFont } else { $e.Font }
+            $e.Graphics.DrawString($choice.Label, $font, $foreground, ($e.Bounds.X + 4), ($e.Bounds.Y + 3))
+        } finally { $background.Dispose(); $foreground.Dispose() }
+    })
+    $box.Add_SelectedIndexChanged({
+        param($sender, $eventArgs)
+        if ($script:plannerSelectionLock) { return }
+        $choice = $sender.SelectedItem
+        if ($choice -and $choice.Kind -ceq 'heading') {
+            $fallback = $script:plannerLastSelection[$sender]
+            if ($null -eq $fallback -or $fallback -lt 0 -or $fallback -ge $sender.Items.Count -or $sender.Items[$fallback].Kind -ceq 'heading') {
+                $fallback = 0
+                for ($i = 0; $i -lt $sender.Items.Count; $i++) {
+                    if ($sender.Items[$i].Kind -ceq 'destination') { $fallback = $i; break }
+                }
+            }
+            $script:plannerSelectionLock = $true
+            try { if ($sender.SelectedIndex -ne $fallback) { $sender.SelectedIndex = $fallback } }
+            finally { $script:plannerSelectionLock = $false }
+            return
+        }
+        $script:plannerLastSelection[$sender] = $sender.SelectedIndex
+    })
+}
+
 $fromBox = [System.Windows.Forms.ComboBox]::new()
 $toBox = [System.Windows.Forms.ComboBox]::new()
+$sortBox = [System.Windows.Forms.ComboBox]::new()
 foreach ($box in @($fromBox, $toBox)) {
     $box.DropDownStyle = 'DropDownList'
     $box.DropDownWidth = 600
     $box.SetBounds(178, $(if ($box -eq $fromBox) { 18 } else { 68 }), 360, 29)
-    foreach ($stop in $(if ($box -eq $fromBox) { $fromStops } else { $targets })) {
-        [void]$box.Items.Add((Get-DestinationDisplayName $stop))
-    }
+    Register-PlannerList $box
     $form.Controls.Add($box)
 }
-$fromBox.SelectedIndex = [array]::IndexOf([string[]]$fromStops.id, 'earth')
-$toBox.SelectedIndex = [array]::IndexOf([string[]]$targets.id, 'moon')
+$sortBox.DropDownStyle = 'DropDownList'
+$sortBox.SetBounds(178, 118, 360, 29)
+foreach ($label in @('Grouped', 'Alphabetical', 'Distance from Earth', 'Journey Order')) {
+    [void]$sortBox.Items.Add($label)
+}
+$sortBox.SelectedIndex = 0
+$form.Controls.Add($sortBox)
+Update-PlannerLists 'earth' 'moon'
+$sortBox.Add_SelectedIndexChanged({
+    if ($script:plannerSelectionLock) { return }
+    Update-PlannerLists
+    Refresh-RecipeReview
+})
 
 $duration = [System.Windows.Forms.NumericUpDown]::new()
 $duration.Minimum = 2
 $duration.Maximum = 120
 $duration.Value = 8
-$duration.SetBounds(178, 118, 90, 28)
+$duration.SetBounds(178, 166, 90, 28)
 $form.Controls.Add($duration)
 
 $queue = [System.Collections.ArrayList]::new()
 $queueBox = [System.Windows.Forms.ListBox]::new()
-$queueBox.SetBounds(178, 162, 260, 172)
+$queueBox.SetBounds(178, 210, 260, 172)
 $form.Controls.Add($queueBox)
 
 function Refresh-Queue {
@@ -465,65 +682,67 @@ function Add-QueueButton($text, $top, $action) {
     $form.Controls.Add($button)
     return $button
 }
-$addQueueButton = Add-QueueButton 'Add' 162 {
-    $stop = $targets[$toBox.SelectedIndex]
+$addQueueButton = Add-QueueButton 'Add' 210 {
+    $stop = Get-PlannerStop $toBox
+    if (-not $stop) { return }
     [void]$queue.Add([pscustomobject]@{ Token = $stop.token; Id = $stop.id; Name = (Get-DestinationDisplayName $stop) })
     Refresh-Queue
 }
-$removeQueueButton = Add-QueueButton 'Remove' 196 {
+$removeQueueButton = Add-QueueButton 'Remove' 244 {
     if ($queueBox.SelectedIndex -ge 0) { $queue.RemoveAt($queueBox.SelectedIndex); Refresh-Queue }
 }
-$upQueueButton = Add-QueueButton 'Up' 230 {
+$upQueueButton = Add-QueueButton 'Up' 278 {
     $i = $queueBox.SelectedIndex
     if ($i -gt 0) { $item = $queue[$i]; $queue[$i] = $queue[$i - 1]; $queue[$i - 1] = $item; Refresh-Queue; $queueBox.SelectedIndex = $i - 1 }
 }
-$downQueueButton = Add-QueueButton 'Down' 264 {
+$downQueueButton = Add-QueueButton 'Down' 312 {
     $i = $queueBox.SelectedIndex
     if ($i -ge 0 -and $i -lt $queue.Count - 1) { $item = $queue[$i]; $queue[$i] = $queue[$i + 1]; $queue[$i + 1] = $item; Refresh-Queue; $queueBox.SelectedIndex = $i + 1 }
 }
-$clearQueueButton = Add-QueueButton 'Clear' 298 {
+$clearQueueButton = Add-QueueButton 'Clear' 346 {
     $queue.Clear(); Refresh-Queue
 }
 
 $launch = [System.Windows.Forms.Button]::new()
 $launch.Text = 'Launch single'
-$launch.SetBounds(178, 350, 140, 34)
+$launch.SetBounds(178, 398, 140, 34)
 $form.Controls.Add($launch)
 $launchQueue = [System.Windows.Forms.Button]::new()
 $launchQueue.Text = 'Start journey'
-$launchQueue.SetBounds(330, 350, 140, 34)
+$launchQueue.SetBounds(330, 398, 140, 34)
 $form.Controls.Add($launchQueue)
 
 $status = [System.Windows.Forms.Label]::new()
 $status.Text = "Isolated $jumpBuild jumps. First launch builds the planner bundle. Move the mouse or press a key to exit fullscreen."
-$status.SetBounds(20, 541, 520, 60)
+$status.SetBounds(20, 589, 520, 60)
 $form.Controls.Add($status)
 
-Add-Label 'DEV RECIPE' 402
-Add-Label 'APPROACH FROM' 440
-Add-Label 'OBSERVATION (s)' 478
+Add-Label 'DEV RECIPE' 450
+Add-Label 'APPROACH FROM' 488
+Add-Label 'OBSERVATION (s)' 526
 $recipeBox = [System.Windows.Forms.ComboBox]::new()
 $approachBox = [System.Windows.Forms.ComboBox]::new()
 foreach ($box in @($recipeBox, $approachBox)) {
     $box.DropDownStyle = 'DropDownList'
-    $box.SetBounds(178, $(if ($box -eq $recipeBox) { 398 } else { 436 }), 360, 29)
+    $box.SetBounds(178, $(if ($box -eq $recipeBox) { 446 } else { 484 }), 360, 29)
     $form.Controls.Add($box)
 }
 $observation = [System.Windows.Forms.NumericUpDown]::new()
-$observation.SetBounds(178, 474, 90, 28)
+$observation.SetBounds(178, 522, 90, 28)
 $observation.Minimum = 1
 $observation.Maximum = [Math]::Max(360, [int]$itinerary.maxObservation)
 $observation.Value = 360
 $form.Controls.Add($observation)
 $reviewLaunch = [System.Windows.Forms.Button]::new()
 $reviewLaunch.Text = 'Preview recipe'
-$reviewLaunch.SetBounds(280, 474, 150, 30)
+$reviewLaunch.SetBounds(280, 522, 150, 30)
 $form.Controls.Add($reviewLaunch)
 
 function Refresh-RecipeReview {
     $recipeBox.Items.Clear()
     $approachBox.Items.Clear()
-    $target = $itinerary.review | Where-Object id -CEQ $targets[$toBox.SelectedIndex].id
+    $selected = Get-PlannerStop $toBox
+    $target = if ($selected) { $itinerary.review | Where-Object id -CEQ $selected.id } else { $null }
     $reviewLaunch.Enabled = $recipeBox.Enabled = $approachBox.Enabled = $observation.Enabled = [bool]$target
     if (!$target) { return }
     foreach ($recipe in $target.revisions) {
@@ -538,11 +757,14 @@ function Refresh-RecipeReview {
     $recipeBox.SelectedIndex = 0
     $approachBox.SelectedIndex = 0
 }
-$toBox.Add_SelectedIndexChanged({ Refresh-RecipeReview })
+$toBox.Add_SelectedIndexChanged({
+    if ($script:plannerSelectionLock -or -not $recipeBox) { return }
+    Refresh-RecipeReview
+})
 Refresh-RecipeReview
 $reviewLaunch.Add_Click({
     try {
-        $target = $itinerary.review | Where-Object id -CEQ $targets[$toBox.SelectedIndex].id
+        $target = $itinerary.review | Where-Object id -CEQ (Get-PlannerStop $toBox).id
         $plan = New-RecipeReviewPlan $target $target.revisions[$recipeBox.SelectedIndex].key @('outbound','inbound')[$approachBox.SelectedIndex] $observation.Value
         if (!$RecipeHostRoot) { Initialize-PlannerPackage }
         if (!(Test-Path -LiteralPath $plan.Start.FileName -PathType Leaf) -or
@@ -641,7 +863,7 @@ function Start-DestinationTest($isQueue) {
     $launch.Enabled = $false
     $launchQueue.Enabled = $false
     try {
-        $from = $fromStops[$fromBox.SelectedIndex]
+        $from = Get-PlannerStop $fromBox
         if (-not $from.fromSupported) {
             throw "$($from.name) cannot be a FROM stop. Its photographic landmark has no initial body camera pose."
         }
@@ -656,7 +878,7 @@ function Start-DestinationTest($isQueue) {
             }
             $tokens = @($queue | ForEach-Object { $_.Token })
         } else {
-            $to = $targets[$toBox.SelectedIndex]
+            $to = Get-PlannerStop $toBox
             if ($to.id -eq $from.id) { throw 'FROM and TO must be different itinerary stops.' }
             $tokens = @($to.token)
         }
@@ -762,39 +984,42 @@ if ($UiSelfTest) {
     $form.Opacity = 0
     $form.Show()
     try {
-        if ($fromStops[$fromBox.SelectedIndex].id -cne 'earth' -or $targets[$toBox.SelectedIndex].id -cne 'moon') {
+        if ((Get-PlannerStop $fromBox).id -cne 'earth' -or (Get-PlannerStop $toBox).id -cne 'moon') {
             throw 'Earth and Moon defaults were lost while sorting.'
+        }
+        if ($sortBox.SelectedIndex -ne 0 -or $toBox.Items[0].Kind -cne 'heading' -or $toBox.Items[0].Label -cne 'Sol System') {
+            throw 'Grouped sort is not the default.'
         }
         $reviewTarget = $itinerary.review | Where-Object id -CEQ 'comet-67p'
         if ($reviewTarget) {
-            $moonIndex = $toBox.SelectedIndex
-            $toBox.SelectedIndex = [array]::IndexOf([string[]]$targets.id, $reviewTarget.id)
+            Select-PlannerStop $toBox $reviewTarget.id
             if (!$reviewLaunch.Enabled -or $recipeBox.Items.Count -ne $reviewTarget.revisions.Count -or
                 $recipeBox.Items[0] -cnotmatch '^comet-67p@3 ' -or
                 $approachBox.Items.Count -ne 2 -or $approachBox.Items[1] -cnotmatch '\(inbound\)$') {
                 throw 'Selecting a review destination failed to populate its revisions or approaches.'
             }
-            $toBox.SelectedIndex = $moonIndex
+            Select-PlannerStop $toBox 'moon'
         }
         if (@($targets.id | Sort-Object -Unique).Count -ne $targets.Count) { throw 'Duplicate TO destinations.' }
+        $sortBox.SelectedIndex = 1
         $expectedFrom = @($stops | Where-Object fromSupported | Sort-Object name, id)
-        if ($fromBox.Items.Count -ne $expectedFrom.Count -or
-            ($fromBox.Items -join '|') -cne ($expectedFrom.name -join '|')) {
+        if ((Get-PlannerLabels $fromBox).Count -ne $expectedFrom.Count -or
+            ((Get-PlannerLabels $fromBox) -join '|') -cne ($expectedFrom.name -join '|')) {
             throw 'FROM contains an unsupported, missing or out-of-order destination.'
         }
         Write-Output "PASS $($fromStops.Count) alphabetical supported FROM entries, $($targets.Count) TO entries, Earth and Moon defaults"
-        $expectedTo = @($stops.name) + @($devStops | Sort-Object name, id | ForEach-Object { "$($_.name) [DEV]" })
-        if (($toBox.Items -join '|') -cne ($expectedTo -join '|') -or
-            ($fromBox.Items -join '|') -cne (($fromStops | Sort-Object name, id).name -join '|')) {
+        $expectedTo = @($stops | Sort-Object name, id | ForEach-Object { $_.name }) + @($devStops | Sort-Object name, id | ForEach-Object { "$($_.name) [DEV]" })
+        if (((Get-PlannerLabels $toBox) -join '|') -cne ($expectedTo -join '|') -or
+            ((Get-PlannerLabels $fromBox) -join '|') -cne (($fromStops | Sort-Object name, id).name -join '|')) {
             throw 'Destination labels or alphabetical ordering do not match the route and DEV groups.'
         }
         if (@($stops | Where-Object { $_.id -in 'cenastar','galaxy:g17' }).Count -eq 2 -and
-            (($toBox.Items -ceq 'Centaurus A').Count -ne 1 -or ($toBox.Items -ceq 'Centaurus A*').Count -ne 1)) {
+            (((Get-PlannerLabels $toBox) -ceq 'Centaurus A').Count -ne 1 -or ((Get-PlannerLabels $toBox) -ceq 'Centaurus A*').Count -ne 1)) {
             throw 'Centaurus A and its black hole must appear once each.'
         }
-        $toBox.SelectedIndex = [array]::FindIndex([object[]]$stops, [Predicate[object]]{ param($stop) $stop.token -ceq '5' })
+        Select-PlannerStop $toBox (@($stops | Where-Object { $_.token -ceq '5' })[0].id)
         $addQueueButton.PerformClick()
-        $toBox.SelectedIndex = [array]::FindIndex([object[]]$stops, [Predicate[object]]{ param($stop) $stop.token -ceq '4' })
+        Select-PlannerStop $toBox (@($stops | Where-Object { $_.token -ceq '4' })[0].id)
         $addQueueButton.PerformClick()
         if ($queue.Count -ne 2 -or $queueBox.Items.Count -ne 2) { throw 'Add did not update the queue.' }
         $queueBox.SelectedIndex = 1
@@ -828,7 +1053,7 @@ if ($UiSelfTest) {
         Write-Output "PASS $jumpBuild isolated launch plans for tokens 0-249 and queue"
         if ($queue.Count -ne 0 -or $queueBox.Items.Count -ne 0) { throw 'Clear did not empty the queue.' }
         foreach ($target in $stops) {
-            $toBox.SelectedIndex = [array]::IndexOf($stops, $target)
+            Select-PlannerStop $toBox $target.id
             $review = $itinerary.review | Where-Object id -CEQ $target.id
             if ($review -and ($recipeBox.SelectedIndex -ne 0 -or !$recipeBox.SelectedItem.StartsWith($review.revisions[0].key + ' - V17.1 preferred'))) {
                 throw "Missing preferred V17.1 recipe for $($target.id)."
@@ -840,7 +1065,7 @@ if ($UiSelfTest) {
         }
         $clearQueueButton.PerformClick()
         foreach ($target in $targets | Where-Object { $_.token -notmatch '^\d+$' }) {
-            $toBox.SelectedIndex = [array]::IndexOf($targets, $target)
+            Select-PlannerStop $toBox $target.id
             $addQueueButton.PerformClick()
             if ($queue[$queue.Count - 1].Token -ne $target.token) { throw 'Development selection identity mismatch.' }
         }
@@ -891,8 +1116,163 @@ if ($UiSelfTest) {
             if (!$rejected) { throw "The launcher accepted an invalid V17 preview: $invalid" }
         }
         Write-Output 'PASS V17 stage preview launch plans'
+        Select-PlannerStop $fromBox 'mars'
+        Select-PlannerStop $toBox 'jupiter'
+        $addQueueButton.PerformClick()
+        $keptQueue = @($queue | ForEach-Object { $_.Token })
+        foreach ($mode in 0..3) {
+            $sortBox.SelectedIndex = $mode
+            $modeName = @('grouped', 'alphabetical', 'distance', 'journey')[$mode]
+            foreach ($box in @($fromBox, $toBox)) {
+                $ids = @(Get-PlannerProductionIds $box)
+                $expectedIds = if ($box -eq $fromBox) { @($fromStops.id) } else { @($stops.id) }
+                $expectedSet = @($expectedIds | Sort-Object -Unique)
+                $actualSet = @($ids | Sort-Object -Unique)
+                if ($ids.Count -ne $expectedSet.Count -or $actualSet.Count -ne $expectedSet.Count -or ($actualSet -join '|') -cne ($expectedSet -join '|')) {
+                    throw "$modeName lost or duplicated a production destination."
+                }
+                if ($box -eq $fromBox -and @($ids | Where-Object { -not $script:plannerStops[$_].fromSupported }).Count) {
+                    throw "$modeName offered a photographic landmark as FROM."
+                }
+            }
+            if ((Get-PlannerStop $fromBox).id -cne 'mars' -or (Get-PlannerStop $toBox).id -cne 'jupiter') {
+                throw "$modeName changed the selected destinations."
+            }
+            if ((@($queue | ForEach-Object { $_.Token }) -join ',') -cne ($keptQueue -join ',')) {
+                throw "$modeName changed the queued journey."
+            }
+        }
+        $sortBox.SelectedIndex = 0
+        $headingLabels = @($toBox.Items | Where-Object { $_.Kind -ceq 'heading' } | ForEach-Object { $_.Label })
+        $expectedHeadings = @($script:plannerCategories | ForEach-Object {
+            $categoryId = $_.id
+            if (@($stops | Where-Object { $script:plannerAssignment[$_.id].category -ceq $categoryId }).Count) { $_.label }
+        })
+        if (($headingLabels -join '|') -cne ($expectedHeadings -join '|')) {
+            throw "Grouped headings are $($headingLabels -join ', ')."
+        }
+        $cursor = 0
+        foreach ($category in $script:plannerCategories) {
+            $members = @($stops | Where-Object { $script:plannerAssignment[$_.id].category -ceq $category.id } | Sort-Object name, id)
+            if (-not $members.Count) { continue }
+            if ($toBox.Items[$cursor].Kind -cne 'heading' -or $toBox.Items[$cursor].Label -cne $category.label) {
+                throw "Missing grouped heading $($category.label)."
+            }
+            $cursor++
+            foreach ($member in $members) {
+                if ($toBox.Items[$cursor].Kind -cne 'destination' -or $toBox.Items[$cursor].Id -cne $member.id) {
+                    throw "Grouped order mismatch in $($category.label)."
+                }
+                $cursor++
+            }
+        }
+        $beforeHeading = (Get-PlannerStop $toBox).id
+        $toBox.SelectedIndex = 0
+        if ($toBox.SelectedItem.Kind -ceq 'heading' -or (Get-PlannerStop $toBox).id -cne $beforeHeading) {
+            throw 'A category heading could be selected.'
+        }
+        $sortBox.SelectedIndex = 2
+        $distanceIds = @(Get-PlannerProductionIds $toBox)
+        $expectedDistance = @($stops | Sort-Object @{ Expression = { if ($null -eq $_.distanceKm) { [double]::PositiveInfinity } else { [double]$_.distanceKm } } }, name, id)
+        if (($distanceIds -join '|') -cne (($expectedDistance.id) -join '|')) {
+            throw 'Distance order does not match catalogue distances.'
+        }
+        $unavailableAt = -1
+        for ($i = 0; $i -lt $toBox.Items.Count; $i++) {
+            if ($toBox.Items[$i].Kind -ceq 'heading' -and $toBox.Items[$i].Label -ceq 'Distance unavailable') { $unavailableAt = $i }
+        }
+        $firstUnavailable = @($expectedDistance | Where-Object { $null -eq $_.distanceKm } | Select-Object -First 1)
+        if ($firstUnavailable -and ($unavailableAt -lt 0 -or $toBox.Items[$unavailableAt + 1].Id -cne $firstUnavailable.id)) {
+            throw 'Destinations without catalogue distance are not grouped at the end.'
+        }
+        if (@($expectedDistance | Where-Object { $null -ne $_.distanceKm -and $_.id -eq 'earth' }).Count -ne 1 -or $distanceIds[0] -cne 'earth') {
+            throw 'Earth is not the nearest distance.'
+        }
+        $toBox.SelectedIndex = $unavailableAt
+        if ($toBox.SelectedItem.Kind -ceq 'heading') { throw 'The distance heading could be selected.' }
+        $sortBox.SelectedIndex = 3
+        $journeyIds = @(Get-PlannerProductionIds $toBox)
+        $expectedJourney = @($stops | Sort-Object journeyIndex, name, id)
+        if (($journeyIds -join '|') -cne (($expectedJourney.id) -join '|') -or @($journeyIds | Sort-Object -Unique).Count -ne $journeyIds.Count) {
+            throw 'Journey order does not match the production outbound route.'
+        }
+        $devLabels = @($toBox.Items | Select-Object -Last $devStops.Count | ForEach-Object { $_.Label })
+        $expectedDev = @($devStops | Sort-Object name, id | ForEach-Object { "$($_.name) [DEV]" })
+        if ($devStops.Count -and ($devLabels -join '|') -cne ($expectedDev -join '|')) {
+            throw 'Development destinations moved out of their existing order.'
+        }
+        $clearQueueButton.PerformClick()
+        Write-Output "PASS grouped, alphabetical, distance and journey sorts for $($stops.Count) destinations"
         Write-Output 'PASS production and development selections and destination queue UI Add, Remove, Up, Down, Clear'
     } finally { $form.Close() }
+    return
+}
+
+if ($CaptureSortModes) {
+    if (-not ('PlannerCaptureWindow' -as [type])) {
+        Add-Type -TypeDefinition @'
+public static class PlannerCaptureWindow {
+    [System.Runtime.InteropServices.DllImport("user32.dll")]
+    public static extern System.IntPtr SendMessage(System.IntPtr hWnd, int msg, System.IntPtr wParam, System.IntPtr lParam);
+}
+'@
+    }
+    $captureFolder = [IO.Path]::GetFullPath($CaptureSortModes)
+    [void][IO.Directory]::CreateDirectory($captureFolder)
+    Select-PlannerStop $fromBox 'earth'
+    Select-PlannerStop $toBox 'moon'
+    $form.Opacity = 1
+    $form.TopMost = $true
+    $form.Show()
+    $form.Activate()
+    $form.BringToFront()
+    $form.Refresh()
+    [System.Windows.Forms.Application]::DoEvents()
+    [System.Threading.Thread]::Sleep(200)
+    foreach ($mode in 0..3) {
+        $sortBox.SelectedIndex = $mode
+        $toBox.DroppedDown = $false
+        [System.Windows.Forms.Application]::DoEvents()
+        $modeName = @('grouped', 'alphabetical', 'distance', 'journey')[$mode]
+        $bounds = $form.Bounds
+        $bitmap = New-Object System.Drawing.Bitmap $bounds.Width, $bounds.Height
+        $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
+        try { $graphics.CopyFromScreen($bounds.Location, [System.Drawing.Point]::Empty, $bounds.Size) }
+        finally { $graphics.Dispose() }
+        $bitmap.Save((Join-Path $captureFolder "$modeName.png"), [System.Drawing.Imaging.ImageFormat]::Png)
+        $bitmap.Dispose()
+        $toBox.DroppedDown = $true
+        [void][PlannerCaptureWindow]::SendMessage($toBox.Handle, 0x015C, [IntPtr]::Zero, [IntPtr]::Zero)
+        [System.Windows.Forms.Application]::DoEvents()
+        [System.Threading.Thread]::Sleep(300)
+        $origin = $toBox.PointToScreen([System.Drawing.Point]::new(0, $toBox.Height))
+        $listHeight = [Math]::Min(640, [Math]::Max(240, $toBox.ItemHeight * 24))
+        $listBitmap = New-Object System.Drawing.Bitmap $toBox.DropDownWidth, $listHeight
+        $listGraphics = [System.Drawing.Graphics]::FromImage($listBitmap)
+        try { $listGraphics.CopyFromScreen($origin, [System.Drawing.Point]::Empty, (New-Object System.Drawing.Size $toBox.DropDownWidth, $listHeight)) }
+        finally { $listGraphics.Dispose() }
+        $listBitmap.Save((Join-Path $captureFolder "$modeName-list.png"), [System.Drawing.Imaging.ImageFormat]::Png)
+        $listBitmap.Dispose()
+        if ($mode -eq 2) {
+            $unavailable = 0
+            for ($i = 0; $i -lt $toBox.Items.Count; $i++) {
+                if ($toBox.Items[$i].Kind -ceq 'heading') { $unavailable = $i; break }
+            }
+            [void][PlannerCaptureWindow]::SendMessage($toBox.Handle, 0x015C, [IntPtr]$unavailable, [IntPtr]::Zero)
+            [System.Windows.Forms.Application]::DoEvents()
+            [System.Threading.Thread]::Sleep(200)
+            $unavailableBitmap = New-Object System.Drawing.Bitmap $toBox.DropDownWidth, $listHeight
+            $unavailableGraphics = [System.Drawing.Graphics]::FromImage($unavailableBitmap)
+            try { $unavailableGraphics.CopyFromScreen($origin, [System.Drawing.Point]::Empty, (New-Object System.Drawing.Size $toBox.DropDownWidth, $listHeight)) }
+            finally { $unavailableGraphics.Dispose() }
+            $unavailableBitmap.Save((Join-Path $captureFolder 'distance-unavailable.png'), [System.Drawing.Imaging.ImageFormat]::Png)
+            $unavailableBitmap.Dispose()
+        }
+        $toBox.DroppedDown = $false
+        [System.Windows.Forms.Application]::DoEvents()
+    }
+    $form.Close()
+    Write-Output "Captured four sort modes in $captureFolder"
     return
 }
 

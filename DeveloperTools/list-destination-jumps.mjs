@@ -29,6 +29,8 @@ const bundle = await rolldown({
         export { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute } from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
         export * as director from ${JSON.stringify(resolve(universe, 'src/reach/ReachVoyageDirector.ts').replaceAll('\\', '/'))};
         export { destinationRef } from ${JSON.stringify(resolve(universe, 'src/reach/ReachDestinations.ts').replaceAll('\\', '/'))};
+        export { REACH_CONSOLIDATED_CATALOGUE } from ${JSON.stringify(resolve(universe, 'src/reach/ReachExtendedCatalogue.ts').replaceAll('\\', '/'))};
+        export { convertReachDistance } from ${JSON.stringify(resolve(universe, 'src/reach/ReachDistanceUnits.ts').replaceAll('\\', '/'))};
         ${reviewExports}
         ${v15Export}`;
       if (id.endsWith('?raw')) return `export default ${JSON.stringify(readFileSync(id.slice(0, -4), 'utf8'))};`;
@@ -40,9 +42,20 @@ await bundle.close();
 const module = { exports: {} };
 new Function('require', 'module', 'exports', output.output[0].code)(
   (id) => id === 'three' ? THREE : { _: (text) => text, fixed: String, fmtNum: String }, module, module.exports);
-const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute, destinationRef, director, REACH_V15_STOPS = [] } = module.exports;
+const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute, destinationRef, director, REACH_V15_STOPS = [],
+  REACH_CONSOLIDATED_CATALOGUE, convertReachDistance } = module.exports;
+// Earth is the distance origin. Other Solar System separations are epoch-dependent and are not
+// static catalogue waypoints. Unresolved catalogue entries stay null for the planner sort.
+function plannerDistanceKm(id) {
+  if (id === 'earth') return 0;
+  const entry = REACH_CONSOLIDATED_CATALOGUE.get(id);
+  if (!entry) return null;
+  const km = convertReachDistance(entry.anchor.distance.navigation, 'km').value;
+  return Number.isFinite(km) && km >= 0 ? km : null;
+}
 const indices = new Map(REACH_DESTINATION_JUMP_STOPS.map((stop, index) => [stop.id, index]));
-const stops = REACH_PRODUCTION_ROUTE.stops.map(stop => ({
+const stops = REACH_PRODUCTION_ROUTE.stops.map((stop, journeyIndex) => ({
+  journeyIndex, distanceKm: plannerDistanceKm(stop.id),
   index: indices.get(stop.id), id: stop.id, token: String(indices.get(stop.id)), content: `V${REACH_PRODUCTION_ROUTE.version} production`,
   name: stop.label ?? stop.id.replace(/(^|[-:])([a-z])/g,
     (_, separator, letter) => `${separator === ':' ? ' ' : separator}${letter.toUpperCase()}`),

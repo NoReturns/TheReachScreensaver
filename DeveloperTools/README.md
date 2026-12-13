@@ -13,10 +13,19 @@ then choose Launch single. Cruise defaults to 8 seconds and accepts
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
 
-The picker opens with Earth as FROM and the Moon as TO. FROM lists supported
-route destinations alphabetically. TO lists route destinations alphabetically,
-followed by any DEV-only destinations, also alphabetically. Each destination
+The picker opens with Earth as FROM and the Moon as TO, sorted by Grouped.
+SORT offers Grouped, Alphabetical, Distance from Earth and Journey Order.
+Both lists use the selected mode. Grouped shows the six primary categories,
+with destinations alphabetical inside each category. Category headings are not
+destinations. Alphabetical keeps the previous global A–Z order. Distance uses
+catalogue navigation distance, nearest first; Earth is the origin, and
+destinations without a static catalogue distance follow under Distance
+unavailable. Journey Order follows the production outbound route and does not
+repeat the return. Changing SORT keeps the current FROM, TO and queue.
+Development entries stay at the end of TO, labeled DEV. Each destination
 appears once per list. Centaurus A and Centaurus A* have separate jump tokens.
+Classification for the 250 production destinations is
+`destination-classification.json`, keyed by stable destination id.
 
 The planner verifies the installed RC1 manifest and inputs. It never falls back
 to a staged V17 package. The installed host requires adjacent web assets for an

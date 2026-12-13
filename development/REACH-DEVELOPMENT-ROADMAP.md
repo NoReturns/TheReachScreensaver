@@ -61,6 +61,36 @@ Aster technically accepted both corrections on December 13, 2026.
 The [validation closeout](REACH-V17.1-JOURNEY-CAMERA-ALIGNMENT.md#validation-backlog-closeout)
 records the focused results. Camera alignment acceptance remains unchanged.
 
+## V17.1 Destination Planner organization - technical acceptance
+
+On December 13, 2026, Aster granted technical acceptance for the Destination
+Planner organization enhancement. Owner visual acceptance remains separate.
+The installed screensaver, Universe `2ce7d86`, journey order, route geometry
+and catalogue values are unchanged.
+
+Classification lives in `DeveloperTools/destination-classification.json`,
+keyed by stable destination id. Aster independently verified 250 unique
+assignments, no duplicate keys, no invalid category or subcategory
+references, and 73 review records. The accepted totals are Sol System 49,
+Milky Way 64, Local Group 37, Extragalactic 96, Large-Scale Structures 4
+and Observable Universe 0. Documented ambiguities and the static-distance
+limitations are accepted as implemented. No further classification or
+distance remediation is authorized by this acceptance.
+
+The 106 FROM-eligible destinations are identical to the pre-enhancement
+itinerary, including each destination's eligibility flag. Photographic
+landmarks remain ineligible. Grouped, Alphabetical, Distance from Earth
+and Journey Order reorder the same eligible set and do not change it.
+Distance uses the consolidated navigation catalogue. Earth is the origin.
+Fifty-two destinations have no static catalogue Earth distance and remain
+available at the end of that list.
+
+Focused planner checks passed: 62,500 FROM/TO pairs, the UI self-test
+including all four sorts, selection preservation, non-selectable headings
+and unchanged queue behavior, and 281 recipe review plans. Review
+screenshots under `development/v17.1-planner-sort/` are excluded from the
+checkpoint.
+
 ## Previous production release - V17
 
 **V17 was the previous production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. V17 had **250 unique destinations**, **498 directed legs** and Hercules A as the current turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.

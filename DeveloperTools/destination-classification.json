@@ -1,0 +1,1446 @@
+{
+  "schema": "reach.destination-classification.v1",
+  "description": "Primary category and subcategory for each production destination. Keys are stable destination ids. Presentation order and labels live with the consumer.",
+  "categories": [
+    {
+      "id": "sol-system",
+      "label": "Sol System",
+      "subcategories": [
+        {
+          "id": "sun",
+          "label": "Sun"
+        },
+        {
+          "id": "planets",
+          "label": "Planets"
+        },
+        {
+          "id": "dwarf-planets",
+          "label": "Dwarf planets"
+        },
+        {
+          "id": "moons",
+          "label": "Moons"
+        },
+        {
+          "id": "asteroids-comets",
+          "label": "Asteroids and comets"
+        },
+        {
+          "id": "spacecraft",
+          "label": "Spacecraft and satellites"
+        }
+      ]
+    },
+    {
+      "id": "milky-way",
+      "label": "Milky Way",
+      "subcategories": [
+        {
+          "id": "stars",
+          "label": "Stars and stellar systems"
+        },
+        {
+          "id": "nebulae",
+          "label": "Nebulae"
+        },
+        {
+          "id": "clusters",
+          "label": "Star clusters"
+        },
+        {
+          "id": "pulsars",
+          "label": "Pulsars and neutron stars"
+        },
+        {
+          "id": "black-holes",
+          "label": "Black holes"
+        },
+        {
+          "id": "galactic-structures",
+          "label": "Galactic structures"
+        }
+      ]
+    },
+    {
+      "id": "local-group",
+      "label": "Local Group",
+      "subcategories": [
+        {
+          "id": "satellites",
+          "label": "Satellite galaxies"
+        },
+        {
+          "id": "andromeda-triangulum",
+          "label": "Andromeda and Triangulum"
+        },
+        {
+          "id": "other-local-group",
+          "label": "Other Local Group galaxies"
+        }
+      ]
+    },
+    {
+      "id": "extragalactic",
+      "label": "Extragalactic",
+      "subcategories": [
+        {
+          "id": "galaxies",
+          "label": "Galaxies"
+        },
+        {
+          "id": "smbh",
+          "label": "Supermassive black holes"
+        },
+        {
+          "id": "agn",
+          "label": "Quasars and active galactic nuclei"
+        },
+        {
+          "id": "groups",
+          "label": "Galaxy groups"
+        },
+        {
+          "id": "clusters",
+          "label": "Galaxy clusters"
+        }
+      ]
+    },
+    {
+      "id": "large-scale",
+      "label": "Large-Scale Structures",
+      "subcategories": [
+        {
+          "id": "superclusters",
+          "label": "Superclusters"
+        },
+        {
+          "id": "filaments",
+          "label": "Galaxy filaments"
+        },
+        {
+          "id": "walls",
+          "label": "Great walls"
+        },
+        {
+          "id": "voids",
+          "label": "Cosmic voids"
+        },
+        {
+          "id": "other",
+          "label": "Other large-scale structures"
+        }
+      ]
+    },
+    {
+      "id": "observable-universe",
+      "label": "Observable Universe",
+      "subcategories": [
+        {
+          "id": "cmb",
+          "label": "Cosmic Microwave Background"
+        },
+        {
+          "id": "horizon",
+          "label": "Particle Horizon"
+        }
+      ]
+    }
+  ],
+  "assignments": {
+    "sun": {
+      "category": "sol-system",
+      "subcategory": "sun"
+    },
+    "mercury": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "venus": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "earth": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "mars": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "jupiter": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "saturn": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "uranus": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "neptune": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
+    "ceres": {
+      "category": "sol-system",
+      "subcategory": "dwarf-planets"
+    },
+    "pluto": {
+      "category": "sol-system",
+      "subcategory": "dwarf-planets"
+    },
+    "haumea": {
+      "category": "sol-system",
+      "subcategory": "dwarf-planets"
+    },
+    "makemake": {
+      "category": "sol-system",
+      "subcategory": "dwarf-planets"
+    },
+    "eris": {
+      "category": "sol-system",
+      "subcategory": "dwarf-planets"
+    },
+    "moon": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "phobos": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "deimos": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "io": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "europa": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "ganymede": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "callisto": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "mimas": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "enceladus": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "tethys": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "dione": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "rhea": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "titan": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "iapetus": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "miranda": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "ariel": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "umbriel": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "titania": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "oberon": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "triton": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "charon": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "vesta": {
+      "category": "sol-system",
+      "subcategory": "asteroids-comets"
+    },
+    "arrokoth": {
+      "category": "sol-system",
+      "subcategory": "asteroids-comets"
+    },
+    "comet-67p": {
+      "category": "sol-system",
+      "subcategory": "asteroids-comets"
+    },
+    "halley": {
+      "category": "sol-system",
+      "subcategory": "asteroids-comets"
+    },
+    "iss": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "hubble": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "jwst": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "parker": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "juno": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "newhorizons": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "pioneer10": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "pioneer11": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "voyager1": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "voyager2": {
+      "category": "sol-system",
+      "subcategory": "spacecraft"
+    },
+    "star:c64548": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "alpha-centauri-ab": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c80155": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v17-luhman16": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c108500": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c49269": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c29786": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c109365": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c15247": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c7458": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c83130": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v16-ar-scorpii": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c19796": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v17-hr8799": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v16-mira": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c10818": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v17-gworionis": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c25822": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c73646": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v17-pds70": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v17-wasp121": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v16-r-aquarii": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c22577": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:c92866": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v17-epsaur": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "star:l3": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v16-red-rectangle": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v17-barnard68": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-helix": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-m27": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-m42": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v17-hh211": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v16-spaghetti": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v16-guitar-nebula": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-m57": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v13-boomerang": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v16-fleming1": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-m8": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-m16": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-m1": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v16-sn1006": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v17-wr140": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v16-ck-vul": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v17-pa30": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v838-echo": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-carina": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v17-llpegasi": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-casa": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v17-ss433": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-v17-africa": {
+      "category": "milky-way",
+      "subcategory": "nebulae"
+    },
+    "l-pleiades": {
+      "category": "milky-way",
+      "subcategory": "clusters"
+    },
+    "l-omegacen": {
+      "category": "milky-way",
+      "subcategory": "clusters"
+    },
+    "l-v16-double-pulsar": {
+      "category": "milky-way",
+      "subcategory": "pulsars"
+    },
+    "l-vela": {
+      "category": "milky-way",
+      "subcategory": "pulsars"
+    },
+    "l-lich": {
+      "category": "milky-way",
+      "subcategory": "pulsars"
+    },
+    "l-crabpsr": {
+      "category": "milky-way",
+      "subcategory": "pulsars"
+    },
+    "a0620": {
+      "category": "milky-way",
+      "subcategory": "black-holes"
+    },
+    "cygx1": {
+      "category": "milky-way",
+      "subcategory": "black-holes"
+    },
+    "v404": {
+      "category": "milky-way",
+      "subcategory": "black-holes"
+    },
+    "sgra": {
+      "category": "milky-way",
+      "subcategory": "black-holes"
+    },
+    "l-v17-radcliffe": {
+      "category": "milky-way",
+      "subcategory": "galactic-structures"
+    },
+    "l-v17-radioarc": {
+      "category": "milky-way",
+      "subcategory": "galactic-structures"
+    },
+    "l-v13-fermi": {
+      "category": "milky-way",
+      "subcategory": "galactic-structures"
+    },
+    "galaxy:g0": {
+      "category": "milky-way",
+      "subcategory": "galactic-structures"
+    },
+    "l-sgr-stream": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "star:l15": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-30dor": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v14-vfts352": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-sn1987a": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v16-snr0509": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v12-n49": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "star:l17": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v13-snr0540": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "galaxy:g3": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v12-n44": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "lmcx1": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "lmcx3": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-ngc1850": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v13-hh1177": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v16-magellanic-stream": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "galaxy:g4": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v13-e0102": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-ngc346": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v13-smcx1": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-ngc602": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "l-v13-fornax5": {
+      "category": "local-group",
+      "subcategory": "satellites"
+    },
+    "galaxy:g5": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "l-v13-ngc185": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "galaxy:g1": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "l-g1": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "l-ngc206": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "l-v12-m31nova": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "star:l23": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "l-v13-sn1885a": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "m31star": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "galaxy:g6": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "galaxy:g2": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "l-ngc604": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "m33x7": {
+      "category": "local-group",
+      "subcategory": "andromeda-triangulum"
+    },
+    "l-v12-wlm": {
+      "category": "local-group",
+      "subcategory": "other-local-group"
+    },
+    "l-v12-ngc6822": {
+      "category": "local-group",
+      "subcategory": "other-local-group"
+    },
+    "l-v13-ngc300ulx1": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g16": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-ngc55": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-s26": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g14": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-ngc247": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v14-df2": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-leda074886": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g49": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g51": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g17": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-ngc5253": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g24": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-jo206": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-ngc4522": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-ngc4651": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-m60ucd1": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-ngc4550": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g25": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-ic3418": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-m49": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g48": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v16-ngc4622": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-ngc4625": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g23": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-ngc5474": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g22": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g36": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-ngc4631": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g33": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-cloud9": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-ngc4449": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-ngc4214": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-frb20200120e": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-sn1993j": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g19": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g20": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-holmberg2x1": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v13-mrk71": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-ngc1569": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-ic342": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-ngc404": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-n6946bh1": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v12-ngc6946": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-ngc3079": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v14-ugc3697": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v14-ngc1275": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g55": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-am0644": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v14-gw170817": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-ngc4650a": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-at2018cow": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-tadpole": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-hoag": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "galaxy:g57": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v16-zigzag": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-ngc3314": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v15-orc1": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "l-v14-at2022tsd": {
+      "category": "extragalactic",
+      "subcategory": "galaxies"
+    },
+    "cenastar": {
+      "category": "extragalactic",
+      "subcategory": "smbh"
+    },
+    "m87star": {
+      "category": "extragalactic",
+      "subcategory": "smbh"
+    },
+    "l-v17-threec75": {
+      "category": "extragalactic",
+      "subcategory": "smbh"
+    },
+    "l-v15-rbh1": {
+      "category": "extragalactic",
+      "subcategory": "smbh"
+    },
+    "l-v12-m77": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v13-circinusmasers": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v14-einsteincross": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v15-pictora": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v16-3c321": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v14-j0313": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v16-3c279": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v14-3c273": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v14-hannysvoorwerp": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v16-3c236": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v14-herculesa": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v14-ngc6240": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v15-at2022cmc": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "l-v16-at2019qiz": {
+      "category": "extragalactic",
+      "subcategory": "agn"
+    },
+    "galaxy:g54": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v12-ngc4532": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v15-ngc4490": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "galaxy:g56": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v15-arp194": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v16-taffy": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v15-ngc4676": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v16-penguin-egg": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v14-ngc5291": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-v15-infinity": {
+      "category": "extragalactic",
+      "subcategory": "groups"
+    },
+    "l-markarian-chain": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v16-virgo-bridge": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v14-abell3376": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v16-dragon-arc": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v14-bullet": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v14-sunburst": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v14-refsdal": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v17-j1531": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v14-abell1367": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
+    "l-v17-slug": {
+      "category": "large-scale",
+      "subcategory": "filaments"
+    },
+    "l-v14-sloan": {
+      "category": "large-scale",
+      "subcategory": "walls"
+    },
+    "l-v14-bootes": {
+      "category": "large-scale",
+      "subcategory": "voids"
+    },
+    "l-v14-quipu": {
+      "category": "large-scale",
+      "subcategory": "other"
+    }
+  },
+  "review": [
+    {
+      "id": "l-v16-mira",
+      "note": "The destination includes Mira and its ultraviolet wake. Classified with the binary as a stellar system."
+    },
+    {
+      "id": "l-v17-gworionis",
+      "note": "GW Orionis is a triple star whose encounter shows the torn disc. Classified as a stellar system."
+    },
+    {
+      "id": "l-v17-hr8799",
+      "note": "Directly imaged planetary system. Filed under stars and stellar systems; there is no exoplanet subcategory."
+    },
+    {
+      "id": "l-v17-pds70",
+      "note": "The encounter shows the planet-forming disc. Filed under stars and stellar systems with the host star."
+    },
+    {
+      "id": "l-v17-wasp121",
+      "note": "The subject is the ultra-hot Jupiter WASP-121 b. Filed under stars and stellar systems; there is no exoplanet subcategory."
+    },
+    {
+      "id": "l-v17-epsaur",
+      "note": "Epsilon Aurigae is a star eclipsed by a dusty disc. Filed as a stellar system. Its scientific distance is explicitly unresolved."
+    },
+    {
+      "id": "l-v16-r-aquarii",
+      "note": "Symbiotic binary. The landmark family value is cluster; the object is a stellar system."
+    },
+    {
+      "id": "l-v16-red-rectangle",
+      "note": "Post-AGB nebula around HD 44179. The landmark family value is cluster; classified as a nebula."
+    },
+    {
+      "id": "l-v16-guitar-nebula",
+      "note": "The bow shock is powered by PSR B2224+65. The destination is the nebula, so it is not filed with the pulsar itself."
+    },
+    {
+      "id": "l-v17-wr140",
+      "note": "Periodic dust shells of the colliding-wind binary WR 140, classified as a nebula."
+    },
+    {
+      "id": "l-v17-llpegasi",
+      "note": "The spiral shell is the encounter. The navigation anchor is the carbon star."
+    },
+    {
+      "id": "l-v17-ss433",
+      "note": "SS 433 and the W50 remnant. The compact-object type is unsettled, so this is not filed as a black hole."
+    },
+    {
+      "id": "l-v17-africa",
+      "note": "The display name is Africa Nebula. The object is the Circinus X-1 remnant and its neutron star, not the North America/Africa Nebula (NGC 7000). Classified as a nebula."
+    },
+    {
+      "id": "l-v16-ck-vul",
+      "note": "1670 eruption remnant. The progenitor is uncertain, and the scientific distance is explicitly unresolved."
+    },
+    {
+      "id": "l-v838-echo",
+      "note": "Light echo around an eruptive star, classified as a nebula rather than the star itself."
+    },
+    {
+      "id": "l-omegacen",
+      "note": "Observed and catalogued as a globular cluster. A stripped dwarf-galaxy nucleus remains a possible origin."
+    },
+    {
+      "id": "sgra",
+      "note": "Supermassive, but it is the Milky Way nucleus, so it stays under Milky Way black holes rather than extragalactic supermassive black holes."
+    },
+    {
+      "id": "galaxy:g0",
+      "note": "The Milky Way as a whole, with the navigation field at Sagittarius A*. Classified as a Galactic structure, not an extragalactic galaxy."
+    },
+    {
+      "id": "l-v17-radcliffe",
+      "note": "A long chain of star-forming clouds. Classified as a Galactic structure rather than one nebula."
+    },
+    {
+      "id": "l-v13-fermi",
+      "note": "Galaxy-scale gamma-ray lobes. Classified as a Galactic structure. Not in the consolidated navigation catalogue."
+    },
+    {
+      "id": "l-v13-boomerang",
+      "note": "Preplanetary nebula. A landmark distance is authored, but it is absent from the consolidated navigation catalogue and is not promoted into the distance sort."
+    },
+    {
+      "id": "l-sgr-stream",
+      "note": "The Sagittarius dwarf galaxy and its tidal stream. Classified as a Milky Way satellite; the stream is the associated structure."
+    },
+    {
+      "id": "l-v16-magellanic-stream",
+      "note": "Neutral-hydrogen stream of the Magellanic Clouds, not a cosmic-web filament. Filed with Milky Way satellites."
+    },
+    {
+      "id": "l-v13-fornax5",
+      "note": "Globular cluster inside the Fornax dwarf, a Milky Way satellite. The dwarf galaxy itself is not a separate destination."
+    },
+    {
+      "id": "lmcx1",
+      "note": "Stellar-mass black hole in the Large Magellanic Cloud. Filed with Milky Way satellites, not Milky Way black holes or extragalactic supermassive black holes."
+    },
+    {
+      "id": "lmcx3",
+      "note": "Stellar-mass black hole in the Large Magellanic Cloud. Filed with Milky Way satellites."
+    },
+    {
+      "id": "l-v13-smcx1",
+      "note": "X-ray pulsar in the Small Magellanic Cloud. Filed with Milky Way satellites."
+    },
+    {
+      "id": "l-v13-snr0540",
+      "note": "Pulsar-wind nebula in the Large Magellanic Cloud. Filed with Milky Way satellites."
+    },
+    {
+      "id": "star:l15",
+      "note": "R136a1 is a star in 30 Doradus, not the Large Magellanic Cloud as a whole."
+    },
+    {
+      "id": "star:l17",
+      "note": "WOH G64 is a star in the Large Magellanic Cloud."
+    },
+    {
+      "id": "l-30dor",
+      "note": "Nebula in the Large Magellanic Cloud, filed with Milky Way satellites."
+    },
+    {
+      "id": "l-sn1987a",
+      "note": "Supernova remnant in the Large Magellanic Cloud."
+    },
+    {
+      "id": "m31star",
+      "note": "Supermassive black hole of Andromeda. Kept in the Local Group because Andromeda is not an extragalactic destination in this hierarchy."
+    },
+    {
+      "id": "m33x7",
+      "note": "Stellar-mass black hole in Triangulum. Filed with Andromeda and Triangulum."
+    },
+    {
+      "id": "l-v12-ngc6822",
+      "note": "NGC 6822 is a Local Group dwarf irregular about 0.5 Mpc away. It is filed as another Local Group galaxy rather than a close Milky Way satellite."
+    },
+    {
+      "id": "l-v13-ngc300ulx1",
+      "note": "Accreting neutron star in NGC 300, which is outside the Local Group. Filed with its host galaxy."
+    },
+    {
+      "id": "l-v13-s26",
+      "note": "Jet-inflated microquasar bubble. Filed with the host galaxy."
+    },
+    {
+      "id": "galaxy:g51",
+      "note": "Fornax A is a radio galaxy. This stop is the galaxy; it has no separate nucleus destination."
+    },
+    {
+      "id": "galaxy:g17",
+      "note": "Centaurus A the galaxy. Its supermassive black hole is the separate destination cenastar."
+    },
+    {
+      "id": "l-v12-ngc5253",
+      "note": "Radio supernebula embedded in the starburst galaxy NGC 5253. Filed with the host galaxy."
+    },
+    {
+      "id": "l-v15-jo206",
+      "note": "Jellyfish galaxy. Filed as a galaxy; the gas tail is the encounter subject."
+    },
+    {
+      "id": "galaxy:g36",
+      "note": "M106 hosts a low-luminosity active nucleus. This stop is the galaxy."
+    },
+    {
+      "id": "l-v14-ngc1275",
+      "note": "NGC 1275 is the central galaxy of the Perseus cluster, and the encounter shows its filaments. Filed as a galaxy, not as the cluster or its nucleus."
+    },
+    {
+      "id": "l-v15-cloud9",
+      "note": "Cloud-9 is an H I cloud and a candidate starless or dark galaxy. Filed as a galaxy, with that identification still open."
+    },
+    {
+      "id": "l-v13-frb20200120e",
+      "note": "Repeating fast radio burst in an old globular cluster of M81. Filed with the extragalactic host; there is no burst subcategory."
+    },
+    {
+      "id": "l-v13-sn1993j",
+      "note": "Supernova remnant in M81. Filed with the host galaxy."
+    },
+    {
+      "id": "l-v15-holmberg2x1",
+      "note": "Ultraluminous X-ray source in Holmberg II. Filed with the host galaxy."
+    },
+    {
+      "id": "l-v13-mrk71",
+      "note": "Star-forming knot in a dwarf galaxy. Filed with the host galaxy."
+    },
+    {
+      "id": "l-v15-n6946bh1",
+      "note": "The observations allow a failed supernova or a dust-obscured stellar merger in NGC 6946. Not filed as a confirmed black hole."
+    },
+    {
+      "id": "l-v15-orc1",
+      "note": "Odd radio circle. The physical class is unsettled; it is filed with extragalactic galaxies rather than large-scale structure."
+    },
+    {
+      "id": "l-v14-at2022tsd",
+      "note": "Repeating optical transient. Filed with extragalactic galaxies; its engine is not settled."
+    },
+    {
+      "id": "l-v14-gw170817",
+      "note": "Kilonova in NGC 4993. Filed with extragalactic galaxies; there is no extragalactic neutron-star subcategory."
+    },
+    {
+      "id": "l-v15-at2018cow",
+      "note": "Fast blue optical transient of uncertain origin. Filed with extragalactic galaxies."
+    },
+    {
+      "id": "galaxy:g57",
+      "note": "The Cosmic Horseshoe is a strongly lensed galaxy. The navigation anchor is the foreground lens galaxy."
+    },
+    {
+      "id": "l-v16-zigzag",
+      "note": "Einstein Zigzag is a two-plane gravitational lens. Filed as galaxies from the nearer deflector, not as a cluster."
+    },
+    {
+      "id": "l-v15-ngc3314",
+      "note": "NGC 3314 is a chance line-of-sight overlap of two spirals, not a bound pair. Filed as galaxies rather than a group."
+    },
+    {
+      "id": "l-v15-rbh1",
+      "note": "Presented as a runaway supermassive black hole wake. An edge-on star-forming galaxy is a competing explanation."
+    },
+    {
+      "id": "l-v17-threec75",
+      "note": "Two supermassive black holes and four jets in the dumbbell galaxy pair of a cluster."
+    },
+    {
+      "id": "l-v14-einsteincross",
+      "note": "The destination is the lensed quasar. The navigation anchor is the foreground lens galaxy."
+    },
+    {
+      "id": "l-v14-hannysvoorwerp",
+      "note": "Ionization echo of a now-faint active nucleus, not the nucleus itself."
+    },
+    {
+      "id": "l-v14-ngc6240",
+      "note": "Galaxy merger with two active nuclei. Filed with active galactic nuclei."
+    },
+    {
+      "id": "l-v15-at2022cmc",
+      "note": "Jetted tidal disruption. Filed with active galactic nuclei."
+    },
+    {
+      "id": "l-v16-at2019qiz",
+      "note": "Tidal disruption. Filed with active galactic nuclei."
+    },
+    {
+      "id": "galaxy:g56",
+      "note": "Stephan's Quintet. NGC 7320 is a foreground galaxy; the navigation subject is NGC 7319 in the interacting group."
+    },
+    {
+      "id": "l-markarian-chain",
+      "note": "Apparent chain of galaxies in the Virgo Cluster, not a separate bound group."
+    },
+    {
+      "id": "l-v16-virgo-bridge",
+      "note": "H-alpha gas between Virgo galaxies. Intracluster material, not a cosmic-web filament."
+    },
+    {
+      "id": "l-v16-dragon-arc",
+      "note": "Named for the lensed galaxy arc. The navigation waypoint is the Abell 370 cluster."
+    },
+    {
+      "id": "l-v14-sunburst",
+      "note": "Named for the lensed Sunburst Arc. The navigation waypoint is the foreground cluster."
+    },
+    {
+      "id": "l-v14-refsdal",
+      "note": "Named for the lensed supernova. The navigation waypoint is the foreground cluster."
+    },
+    {
+      "id": "l-v17-j1531",
+      "note": "Galaxy cluster whose encounter shows a chain of young star clusters."
+    },
+    {
+      "id": "l-v14-abell1367",
+      "note": "The orphan cloud is isolated intracluster gas in Abell 1367, not a separate galaxy."
+    },
+    {
+      "id": "l-v17-slug",
+      "note": "The description identifies a thread of the cosmic web lit by a quasar, not a galaxy or a Milky Way nebula."
+    },
+    {
+      "id": "l-v14-quipu",
+      "note": "Surveyed chain of clusters with branches across roughly 1.4 billion light-years. Not forced into Superclusters or Galaxy filaments; filed as another large-scale structure."
+    }
+  ]
+}
