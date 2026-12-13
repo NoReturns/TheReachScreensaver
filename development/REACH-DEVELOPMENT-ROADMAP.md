@@ -62,6 +62,14 @@ final camera path. Owner motion acceptance is separate and pending. The
 surrounding selection belongs to this path only. Keep data, packs, media
 and private diagnostics local and outside Git.
 
+On December 13, 2026 Aster granted technical acceptance to the
+[Stage 05A discovery audit](v18-stage05a/REPORT.md). The owner accepted
+the batch in principle. Only 05B-1 scientific data qualification for Sloan,
+Bootes and Coma may proceed, with owner and Aster review before commit.
+Retain 04C-B at 400df47 and all existing data restrictions. No replacement
+source is presumed. The Bootes upgrade, new Coma encounter and subsequent
+still-only Local Sheet and rotating filament concepts remain deferred.
+
 These requirements remain open for V18:
 
 - Live resource preparation.
