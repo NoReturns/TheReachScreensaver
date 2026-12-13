@@ -31,8 +31,16 @@ and visual saturation. The million-member test is closed. Live preparation
 stalls remain open. [Verification](v18-stage03/verification.json) includes
 the checksums of locally retained boards.
 
-Stage 04A authorizes one isolated scientific structure pilot. Stop for
-owner and Aster review before committing it or starting artistic work.
+On December 13, 2026 the [Stage 04A](v18-stage04a/REPORT.md) pilot is
+accepted. The owner provisionally selected Concept B, Through the Wall,
+from [Stage 04B](v18-stage04b/REPORT.md). Preserve A, B and C and their
+review evidence. The local 04B checkpoint covers source, documentation
+and verification summaries. Keep scientific data, packs and media local
+and outside Git.
+
+Stage 04C-A assesses observed context and rendering costs against B.
+Live preparation blockers remain open. Stop for owner and Aster review
+before committing the assessment or continuing artistic work.
 
 ## Current local production and owner checks
 

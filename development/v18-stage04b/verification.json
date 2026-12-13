@@ -1,0 +1,156 @@
+{
+  "stage04a": {
+    "archive": "6c26f8d442deaada2967d9f60ce8ac41ed9176c5bfcecc69338a5ad9245bee78",
+    "pack": "6fca48ba30a4780be926d32321643a3604ed16afd561f4ff57f2fcae1ec9d20d",
+    "mediaVerified": 5
+  },
+  "packs": {
+    "expanse": {
+      "resident": 10000,
+      "aggregatedSources": 11104,
+      "total": 21104,
+      "duplicates": 0,
+      "maxPositionDifferencePc": 0.0,
+      "worstOuterPx1080": 4.63911856852497
+    },
+    "through": {
+      "resident": 9998,
+      "aggregatedSources": 11106,
+      "total": 21104,
+      "duplicates": 0,
+      "maxPositionDifferencePc": 0.0,
+      "worstOuterPx1080": 8.115375216770602
+    },
+    "landscape": {
+      "resident": 10000,
+      "aggregatedSources": 11104,
+      "total": 21104,
+      "duplicates": 0,
+      "maxPositionDifferencePc": 0.0,
+      "worstOuterPx1080": 5.868606755461036
+    }
+  },
+  "context": {
+    "cells": 52056,
+    "sources": 132702,
+    "adopted": false
+  },
+  "choreography": {
+    "expanse": {
+      "maxHeadingChangePerFrameDeg": 0.0415,
+      "maxVelocityChangePerFrame": 0.0028,
+      "maxLookRateDegPerS": 0.101,
+      "reversals": 0,
+      "speedMpcPerS": {
+        "0": 19.216,
+        "10": 8.396,
+        "30": 1.654,
+        "60": 0.24,
+        "120": 0.15,
+        "300": 0.154,
+        "470": 0.148
+      }
+    },
+    "through": {
+      "maxHeadingChangePerFrameDeg": 0.0398,
+      "maxVelocityChangePerFrame": 0.003,
+      "maxLookRateDegPerS": 1.2019,
+      "reversals": 0,
+      "speedMpcPerS": {
+        "0": 12.817,
+        "10": 5.231,
+        "30": 0.954,
+        "60": 0.223,
+        "120": 0.201,
+        "300": 0.204,
+        "470": 0.191
+      }
+    },
+    "landscape": {
+      "maxHeadingChangePerFrameDeg": 0.0649,
+      "maxVelocityChangePerFrame": 0.003,
+      "maxLookRateDegPerS": 0.3631,
+      "reversals": 0,
+      "speedMpcPerS": {
+        "0": 15.462,
+        "10": 6.25,
+        "30": 1.049,
+        "60": 0.156,
+        "120": 0.126,
+        "300": 0.127,
+        "470": 0.124
+      }
+    },
+    "stage04a-diagnostic": {
+      "maxHeadingChangePerFrameDeg": 180.0,
+      "maxVelocityChangePerFrame": 2.0,
+      "maxLookRateDegPerS": 0.0,
+      "reversals": 3,
+      "subjectPanPxPerS": [
+        -438.8,
+        438.8
+      ],
+      "panReversals": 9,
+      "largestPanStepPxPerS": 605.5
+    }
+  },
+  "fixture": {
+    "probes": 132,
+    "peak": 1,
+    "seamPeak": 1,
+    "reversed": 18,
+    "restored": 6,
+    "maxHandoffStep": 0.0645630787037037,
+    "cleanupContexts": 21,
+    "handoffMeanDeviationFromMembers": 0.0645
+  },
+  "motion": {
+    "through-the-wall.mp4": {
+      "frames": 2101,
+      "fps": 30.0,
+      "meanGreen": [
+        3.03,
+        4.429
+      ],
+      "maxAdjacentLightChange": 0.029,
+      "worstFrameDifferenceOverLocalMedian": 1.258
+    },
+    "through-the-wall-8x.mp4": {
+      "frames": 1801,
+      "fps": 30.0,
+      "meanGreen": [
+        3.044,
+        4.447
+      ],
+      "maxAdjacentLightChange": 0.0951,
+      "worstFrameDifferenceOverLocalMedian": 1.06
+    },
+    "source frames, real time": {
+      "frames": 2101,
+      "fps": 30,
+      "meanGreen": [
+        3.972,
+        5.306
+      ],
+      "maxAdjacentLightChange": 0.024,
+      "worstFrameDifferenceOverLocalMedian": 1.055
+    }
+  },
+  "media": {
+    "baseline-comparison.png": "e7589daf81d18668d41abe501414f0e28a3f57983fd614277772e27d6af21fca",
+    "board-a-expanse.png": "7960e2d28976e1bd70e328f7079267ce9f4bd7625f6b336b1a1eb5b0a377026a",
+    "board-b-through.png": "e6bcd1f6f04ab33047b6697f29d2bdfef878289e1ebec5f88fde31bda8adea0b",
+    "board-c-landscape.png": "5bf5633ac30cca22a231a6dc8e6d35113a5e0804e1089c3d171a6784f01ac009",
+    "panorama-a-expanse-early.jpg": "1a1654b5dd334ca5514eee26febda192e629792c47e1839f4afce23cd13d35df",
+    "panorama-a-expanse-late.jpg": "3d3115a085dfc44e81fb27f18a1c344c395f1b1bab719568abe8819495e7f729",
+    "panorama-b-through-early.jpg": "0a77686f48bbc2e39a4077170eff7a1c912d9c5d5cfbaecf7c934bd50160b951",
+    "panorama-b-through-late.jpg": "e6253c9bf1b09f5fc77bd896cacf3347204b0cce029e8c098fd7769594cbb2b9",
+    "panorama-c-landscape-early.jpg": "73ac99d9996cd30ae8654531a56e4911c9b9773d6105c5d87da6db2b34c25cb9",
+    "panorama-c-landscape-late.jpg": "d95dc0ad730c937b942828d81383c28f656d49694786563977d716c8a3ea80b0",
+    "proposal-observed-context.png": "2a5d5b069236b15d4d2b739d72736f7c119d00e25b219f12f5fb510b805dfc9a",
+    "seam.png": "f4ad6da1436127f8205faa1935a5a15a3e7497f4868ef455d8ea0bfbeb9c6c41",
+    "through-the-wall-8x.mp4": "6edd0709983dca14abbd41b8072738d521241c8a13926fbbf6629a9a35c5269a",
+    "through-the-wall.mp4": "7a7a0b6ab718be0a8532c8d2944ca4882e2f0057eaf0486d92576feb070913ee",
+    "treatment-ladder.png": "18921e8fdfa7a15865fc2808b862a6e433deecd8abfc3b90e7c5ae7652770f1e"
+  }
+}
