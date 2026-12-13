@@ -1,0 +1,112 @@
+{
+  "candidate": {
+    "maxFrameFraction": 0.0245787741016677,
+    "minBrightPixels": 4577,
+    "maxMeanAbsDelta": 5.424631880144033,
+    "largestRadiusStep": 2.253086847076105,
+    "maxProbeRegionError": 0.0005966441454841043,
+    "maxHandoffError": 0.005681466057964046,
+    "maxAxisDifference": 0.788995136763706,
+    "maxRmsRatioError": 0.013701360898866755
+  },
+  "control": {
+    "maxFrameFraction": 0.0245787741016677,
+    "minBrightPixels": 4577,
+    "maxMeanAbsDelta": 5.424631880144033,
+    "largestRadiusStep": 2.253086847076105,
+    "maxProbeRegionError": 0.0,
+    "maxHandoffError": 0.005681466057964046,
+    "maxAxisDifference": 0.788995136763706,
+    "maxRmsRatioError": 0.013701360898866755
+  },
+  "equalAfter": 491,
+  "displayDifference": 0.07686864347725741,
+  "candidate1": {
+    "interval": [
+      5.6,
+      5.6,
+      5.7,
+      5.7
+    ],
+    "cpu": [
+      0.1,
+      0.2,
+      0.2,
+      0.4
+    ],
+    "gpu": [
+      0.1956,
+      5.1528,
+      7.6825,
+      10.9425
+    ]
+  },
+  "candidate2": {
+    "interval": [
+      5.6,
+      5.6,
+      5.7,
+      11.9
+    ],
+    "cpu": [
+      0.1,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "gpu": [
+      0.6103,
+      7.4035,
+      11.1391,
+      18.0408
+    ]
+  },
+  "control0": {
+    "interval": [
+      5.6,
+      5.6,
+      5.7,
+      5.8
+    ],
+    "cpu": [
+      0.1,
+      0.2,
+      0.2,
+      0.3
+    ],
+    "gpu": [
+      0.0246,
+      5.1876,
+      10.0815,
+      22.2208
+    ]
+  },
+  "control3": {
+    "interval": [
+      5.6,
+      5.6,
+      5.7,
+      6.1
+    ],
+    "cpu": [
+      0.1,
+      0.2,
+      0.2,
+      0.3
+    ],
+    "gpu": [
+      0.0737,
+      3.6756,
+      7.9722,
+      9.1095
+    ]
+  },
+  "candidate.mp4": {
+    "frames": 721,
+    "maxSampleCodecMAE": 1.729888260173754
+  },
+  "control-left-candidate-right.mp4": {
+    "frames": 721,
+    "maxSampleCodecMAE": 2.7987797570129302
+  }
+}

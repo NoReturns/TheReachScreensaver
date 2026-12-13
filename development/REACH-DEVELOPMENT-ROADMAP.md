@@ -4,6 +4,21 @@
 
 Effective November 28, 2026, Reach develops independently. Use independent astronomical research and original implementations. End upstream audits, comparisons, synchronization and imports of code, shaders, assets, catalogue entries, designs or other content. Preserve historical licensing obligations, attribution and repository ancestry. Historical records remain provenance evidence.
 
+## V18 - Beyond the Galaxies
+
+On December 13, 2026 Aster granted technical acceptance to
+[AUDIT-01](REACH-V18-AUDIT-01-LARGE-SCALE-COSMIC-RENDERING.md) and
+[Stage 01](v18-stage01/REPORT.md), the isolated single-view proof with
+10,000 synthetic galaxies. The coarse brightness difference, granular
+cloud and performance measurement limits remain accepted at this stage.
+The fixture, report, capture manifest and JSON records form the local
+checkpoint. Large generated media remain local. Private diagnostics stay
+under development/runs. No production or owner visual acceptance follows.
+
+Stage 02 is authorized for virtual panorama continuity, pose-derived detail
+and controlled readiness delays at the same population. Stop for owner
+and Aster review before committing Stage 02 or increasing the population.
+
 ## Current local production and owner checks
 
 **V17.1 Local RC2 was installed on December 13, 2026.** Aster granted
