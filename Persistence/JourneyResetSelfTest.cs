@@ -114,6 +114,16 @@ internal static class JourneyResetSelfTest
             "non-Earth checkpoint rejected");
         Check(!JourneyReset.IsFreshCheckpoint(Probe(Fresh(JourneyReset.ItineraryVersion, completedKm: 1))),
             "nonzero odometer rejected");
+#if REACH_LOCAL_171
+        var local = WebTimingCheckpoint.Replace("development:v17-timing", "local:v17-1");
+        Check(JourneyReset.CheckpointKey == "the-reach:journey:local:v17-1:v10:reach-comoving-chord-v1",
+            "private key matches the calibrated web route");
+        Check(JourneyReset.IsFreshCheckpoint(Probe(local), JourneyReset.ProductionTimingMode), "fresh local Earth");
+        Check(!JourneyReset.IsFreshCheckpoint(Probe(WebTimingCheckpoint), JourneyReset.ProductionTimingMode)
+            && !JourneyReset.IsFreshCheckpoint(Probe(Fresh(17)), JourneyReset.ProductionTimingMode)
+            && !JourneyReset.IsFreshCheckpoint(Probe(local.Replace("earth", "mars")), JourneyReset.ProductionTimingMode),
+            "legacy, development and non-Earth saves cannot acknowledge local reset");
+#endif
         var freshV17 = Fresh(JourneyReset.ItineraryVersion);
         Check(!JourneyReset.IsFreshCheckpoint(Probe(freshV17.Insert(1, "\"metric\":\"reach-comoving-chord-v1\","))),
             "recalibrated metric cannot acknowledge a V17 reset");

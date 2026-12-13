@@ -387,7 +387,7 @@ internal static class ReachWebApplication
         {
             if (_environment is not null) return _environment;
             var profile = _test?.StagedProfile ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "TheReachScreensaver", _test is null ? "WebView2Prototype" : "WebView2DestinationTest");
+                "TheReachScreensaver", _test is null ? JourneyReset.ProductionProfile : "WebView2DestinationTest");
             Directory.CreateDirectory(profile);
             return _environment = CoreWebView2Environment.CreateAsync(userDataFolder: profile,
                 options: new CoreWebView2EnvironmentOptions("--no-proxy-server"));
@@ -638,7 +638,7 @@ internal static class ReachWebApplication
                 var profile = _test?.StagedProfile ?? Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                     "TheReachScreensaver", _test is not null ? "WebView2DestinationTest"
-                        : _previewParent == IntPtr.Zero ? "WebView2Prototype" : "WebView2Preview");
+                        : _previewParent == IntPtr.Zero ? JourneyReset.ProductionProfile : "WebView2Preview");
                 if (_previewParent != IntPtr.Zero)
                     Log.Info($"Reach preview uses isolated WebView2 profile {profile}.");
                 Directory.CreateDirectory(profile);
@@ -715,7 +715,7 @@ internal static class ReachWebApplication
                             var freshCheckpoint = false;
                             for (var attempt = 0; attempt < 60 && !_shutdownRequested; attempt++)
                             {
-                                if (JourneyReset.IsFreshCheckpoint(await core.ExecuteScriptAsync(probe), timingMode))
+                                if (JourneyReset.IsFreshCheckpoint(await core.ExecuteScriptAsync(probe), timingMode ?? JourneyReset.ProductionTimingMode))
                                 {
                                     freshCheckpoint = true;
                                     break;
@@ -852,6 +852,21 @@ internal static class ReachWebApplication
                     """);
                 if (_fullscreen && _isPrimaryDisplay && _test is null)
                 {
+#if REACH_LOCAL_171
+                    var timingPath = Path.Combine(ReachVisualConfiguration.RootDirectory, "timing-v17.1.json");
+                    try
+                    {
+                        if (File.Exists(timingPath) && new FileInfo(timingPath).Length <= 1_048_576)
+                        {
+                            var json = JsonSerializer.Serialize(await File.ReadAllTextAsync(timingPath));
+                            await core.AddScriptToExecuteOnDocumentCreatedAsync("window.__reachLocalTiming = " + json + ";");
+                        }
+                    }
+                    catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+                    {
+                        Log.Warn("Using bundled timing defaults: " + ex.Message);
+                    }
+#endif
                     _pendingResetToken = JourneyReset.PendingToken();
                     if (!string.IsNullOrEmpty(_pendingResetToken))
                         await core.AddScriptToExecuteOnDocumentCreatedAsync(JourneyReset.RemovalScript);

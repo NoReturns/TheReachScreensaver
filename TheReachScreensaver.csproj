@@ -10,6 +10,8 @@
     <RootNamespace>TheReachScreensaver</RootNamespace>
     <AssemblyName>TheReachScreensaver</AssemblyName>
     <Version>1.2.0</Version>
+    <DefineConstants Condition="'$(ReachLocal171)' == 'true'">$(DefineConstants);REACH_LOCAL_171</DefineConstants>
+    <Version Condition="'$(ReachLocal171)' == 'true'">17.1.0-local.1</Version>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <DebugType>embedded</DebugType>
   </PropertyGroup>

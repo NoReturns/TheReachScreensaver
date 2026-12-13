@@ -4,6 +4,17 @@
 
 Effective November 28, 2026, Reach develops independently. Use independent astronomical research and original implementations. End upstream audits, comparisons, synchronization and imports of code, shaders, assets, catalogue entries, designs or other content. Preserve historical licensing obligations, attribution and repository ancestry. Historical records remain provenance evidence.
 
+## Local V17.1 release gate
+
+[RC1 evidence and installation plan](REACH-V17.1-LOCAL-RC1.md) supersedes
+earlier stop gates for this private release only. The existing installed
+V17 remains active pending a consolidated physical session and separate
+installation decision. All 139 preferred revisions are authorized for local
+testing. Artistic checks continue during everyday use. Use the two local171
+columns in [the register](remediation04-stage04d/acceptance.csv) for this gate.
+Earlier priorities and zero-approval records describe the historical reviews.
+Keep the original routes and recipes. No public distribution.
+
 ## Current production and owner checks
 
 **V17 is accepted and installed as the current production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. Production has **250 unique destinations**, **498 directed legs** and Hercules A as the current turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.

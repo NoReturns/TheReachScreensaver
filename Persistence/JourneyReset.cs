@@ -6,11 +6,22 @@ internal static class JourneyReset
 {
     internal const string FullscreenMutexName = @"Local\TheReachScreensaverFullscreenVoyage";
     internal const int ItineraryVersion = 17;
+#if REACH_LOCAL_171
+    internal static string CheckpointKey => TimingCheckpointKey("local171");
+    internal const string ProductionTimingMode = "local171";
+    internal const string ProductionProfile = "WebView2Local171";
+    private const string MarkerName = "pending-journey-reset-local171.txt";
+#else
     internal const string CheckpointKey = "the-reach:journey:v17";
+    internal const string? ProductionTimingMode = null;
+    internal const string ProductionProfile = "WebView2Prototype";
+    private const string MarkerName = "pending-journey-reset-v17.txt";
+#endif
     internal const int TimingItineraryVersion = 10;
     private const string TimingMetric = "reach-comoving-chord-v1";
     internal static string TimingItinerary(string mode) => mode switch
     {
+        "local171" => "local:v17-1",
         "screensaver" => "development:v17-timing",
         "game" => "development:v17-timing-game",
         _ => throw new ArgumentOutOfRangeException(nameof(mode))
@@ -19,7 +30,6 @@ internal static class JourneyReset
         $"the-reach:journey:{TimingItinerary(mode)}:v{TimingItineraryVersion}:{TimingMetric}";
     private static string TimingMarker(string mode) => mode == "game"
         ? "pending-timing-reset-game.txt" : "pending-timing-reset-screensaver.txt";
-    private const string MarkerName = "pending-journey-reset-v17.txt";
 
     private static string DefaultRoot => VisualAssets.ReachVisualConfiguration.RootDirectory;
     private static string MarkerPath(string root, string? timingMode) =>
