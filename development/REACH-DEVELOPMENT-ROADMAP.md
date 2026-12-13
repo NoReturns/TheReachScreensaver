@@ -23,10 +23,16 @@ independent cell streaming and visible cloud granularity. Native
 three-monitor performance remains uncertified. The [verification record](v18-stage02/verification.json)
 includes checksums for the locally retained media.
 
-Stage 03 is authorized to establish practical scenic population budgets
-using bounded isolated comparisons. Stop escalating at a clear bottleneck.
-One million is a conditional ceiling. Stop for owner and Aster review
-before committing Stage 03 or starting scientific data work.
+On December 13, 2026 Aster accepted [Stage 03](v18-stage03/REPORT.md).
+Independent review confirmed all 144 [configurations](v18-stage03/comparisons.csv)
+and reported submissions. Retain 10,000 resident members per context as
+a starting budget. Escalation ended at 100,000 due to preparation costs
+and visual saturation. The million-member test is closed. Live preparation
+stalls remain open. [Verification](v18-stage03/verification.json) includes
+the checksums of locally retained boards.
+
+Stage 04A authorizes one isolated scientific structure pilot. Stop for
+owner and Aster review before committing it or starting artistic work.
 
 ## Current local production and owner checks
 
