@@ -1,0 +1,2526 @@
+{
+  "percentiles": [
+    50,
+    95,
+    99,
+    100
+  ],
+  "io": {
+    "paddedBytes": 786432,
+    "block": 65536,
+    "ms": [
+      2.952200000436278,
+      2.7217999995627906,
+      2.7026999996451195,
+      2.687099997274345
+    ],
+    "sha256": "6fca48ba30a4780be926d32321643a3604ed16afd561f4ff57f2fcae1ec9d20d"
+  },
+  "visual": [
+    {
+      "j": 0,
+      "error": {
+        "mean": 0.0004170735677083333,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0003662109375,
+        "seamPeak": 1,
+        "bright": 6561123,
+        "hash": 622418695
+      },
+      "weights": [
+        0,
+        0
+      ],
+      "submitted": [
+        13525,
+        13525,
+        13525
+      ],
+      "centres": 9841,
+      "visible": 0,
+      "points": 0,
+      "sprites": 0,
+      "aggregates": 13525,
+      "cloudSamples": 0,
+      "area": 281270,
+      "coverage": 0.1548122829861111,
+      "overdraw": 3.0803180304888733
+    },
+    {
+      "j": 600,
+      "error": {
+        "mean": 0.0004170735677083333,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0003662109375,
+        "seamPeak": 1,
+        "bright": 6561123,
+        "hash": 622418695
+      },
+      "weights": [
+        0,
+        0
+      ],
+      "submitted": [
+        13525,
+        13525,
+        13525
+      ],
+      "centres": 9841,
+      "visible": 0,
+      "points": 0,
+      "sprites": 0,
+      "aggregates": 13525,
+      "cloudSamples": 0,
+      "area": 281270,
+      "coverage": 0.1548122829861111,
+      "overdraw": 3.0803180304888733
+    },
+    {
+      "j": 48,
+      "error": {
+        "mean": 0.0004899766710069445,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0008138020833333334,
+        "seamPeak": 1,
+        "bright": 6994324,
+        "hash": 2037741520
+      },
+      "weights": [
+        0,
+        0
+      ],
+      "submitted": [
+        13525,
+        13525,
+        13525
+      ],
+      "centres": 9841,
+      "visible": 0,
+      "points": 0,
+      "sprites": 0,
+      "aggregates": 13525,
+      "cloudSamples": 0,
+      "area": 309569,
+      "coverage": 0.1917792426215278,
+      "overdraw": 2.7367392764949257
+    },
+    {
+      "j": 552,
+      "error": {
+        "mean": 0.0004899766710069445,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0008138020833333334,
+        "seamPeak": 1,
+        "bright": 6994324,
+        "hash": 2037741520
+      },
+      "weights": [
+        0,
+        0
+      ],
+      "submitted": [
+        13525,
+        13525,
+        13525
+      ],
+      "centres": 9841,
+      "visible": 0,
+      "points": 0,
+      "sprites": 0,
+      "aggregates": 13525,
+      "cloudSamples": 0,
+      "area": 309569,
+      "coverage": 0.1917792426215278,
+      "overdraw": 2.7367392764949257
+    },
+    {
+      "j": 90,
+      "error": {
+        "mean": 0.00043572319878472225,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.000244140625,
+        "seamPeak": 1,
+        "bright": 5440666,
+        "hash": 2446426602
+      },
+      "weights": [
+        0,
+        0
+      ],
+      "submitted": [
+        13525,
+        13525,
+        13525
+      ],
+      "centres": 7128,
+      "visible": 0,
+      "points": 0,
+      "sprites": 0,
+      "aggregates": 8316,
+      "cloudSamples": 0,
+      "area": 621486,
+      "coverage": 0.4642571343315972,
+      "overdraw": 2.269605229521966
+    },
+    {
+      "j": 510,
+      "error": {
+        "mean": 0.00043572319878472225,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.000244140625,
+        "seamPeak": 1,
+        "bright": 5440666,
+        "hash": 2446426602
+      },
+      "weights": [
+        0,
+        0
+      ],
+      "submitted": [
+        13525,
+        13525,
+        13525
+      ],
+      "centres": 7128,
+      "visible": 0,
+      "points": 0,
+      "sprites": 0,
+      "aggregates": 8316,
+      "cloudSamples": 0,
+      "area": 621486,
+      "coverage": 0.4642571343315972,
+      "overdraw": 2.269605229521966
+    },
+    {
+      "j": 112,
+      "error": {
+        "mean": 0.0003509521484375,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0005696614583333334,
+        "seamPeak": 1,
+        "bright": 3080684,
+        "hash": 3654915941
+      },
+      "weights": [
+        0.39736302889936925,
+        0
+      ],
+      "submitted": [
+        23366,
+        23366,
+        23366
+      ],
+      "centres": 5041,
+      "visible": 5070,
+      "points": 5070,
+      "sprites": 0,
+      "aggregates": 4428,
+      "cloudSamples": 0,
+      "area": 1125348,
+      "coverage": 0.6659901936848959,
+      "overdraw": 2.86481491381483
+    },
+    {
+      "j": 488,
+      "error": {
+        "mean": 0.0003509521484375,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0005696614583333334,
+        "seamPeak": 1,
+        "bright": 3080684,
+        "hash": 3654915941
+      },
+      "weights": [
+        0.39736302889936925,
+        0
+      ],
+      "submitted": [
+        23366,
+        23366,
+        23366
+      ],
+      "centres": 5041,
+      "visible": 5070,
+      "points": 5070,
+      "sprites": 0,
+      "aggregates": 4428,
+      "cloudSamples": 0,
+      "area": 1125348,
+      "coverage": 0.6659901936848959,
+      "overdraw": 2.86481491381483
+    },
+    {
+      "j": 140,
+      "error": {
+        "mean": 0.00017462836371527778,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0,
+        "seamPeak": 0,
+        "bright": 1015273,
+        "hash": 4119073843
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 2398,
+      "visible": 2412,
+      "points": 2412,
+      "sprites": 0,
+      "aggregates": 102,
+      "cloudSamples": 0,
+      "area": 69543,
+      "coverage": 0.09761216905381945,
+      "overdraw": 1.2078889776635287
+    },
+    {
+      "j": 460,
+      "error": {
+        "mean": 0.00017462836371527778,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0,
+        "seamPeak": 0,
+        "bright": 1015273,
+        "hash": 4119073843
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 2398,
+      "visible": 2412,
+      "points": 2412,
+      "sprites": 0,
+      "aggregates": 102,
+      "cloudSamples": 0,
+      "area": 69543,
+      "coverage": 0.09761216905381945,
+      "overdraw": 1.2078889776635287
+    },
+    {
+      "j": 173,
+      "error": {
+        "mean": 8.816189236111111e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0,
+        "seamPeak": 0,
+        "bright": 499802,
+        "hash": 1713288153
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 1147,
+      "visible": 1157,
+      "points": 1153,
+      "sprites": 1,
+      "aggregates": 39,
+      "cloudSamples": 0,
+      "area": 45834,
+      "coverage": 0.060050116644965276,
+      "overdraw": 1.294051215449335
+    },
+    {
+      "j": 427,
+      "error": {
+        "mean": 8.816189236111111e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0,
+        "seamPeak": 0,
+        "bright": 499802,
+        "hash": 1713288153
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 1147,
+      "visible": 1157,
+      "points": 1153,
+      "sprites": 1,
+      "aggregates": 39,
+      "cloudSamples": 0,
+      "area": 45834,
+      "coverage": 0.060050116644965276,
+      "overdraw": 1.294051215449335
+    },
+    {
+      "j": 198,
+      "error": {
+        "mean": 5.425347222222222e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 4.0690104166666664e-05,
+        "seamPeak": 1,
+        "bright": 370373,
+        "hash": 2428462247
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 870,
+      "visible": 878,
+      "points": 876,
+      "sprites": 1,
+      "aggregates": 18,
+      "cloudSamples": 0,
+      "area": 20504,
+      "coverage": 0.030066596137152776,
+      "overdraw": 1.1561971354460359
+    },
+    {
+      "j": 402,
+      "error": {
+        "mean": 5.425347222222222e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 4.0690104166666664e-05,
+        "seamPeak": 1,
+        "bright": 370373,
+        "hash": 2428462247
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 870,
+      "visible": 878,
+      "points": 876,
+      "sprites": 1,
+      "aggregates": 18,
+      "cloudSamples": 0,
+      "area": 20504,
+      "coverage": 0.030066596137152776,
+      "overdraw": 1.1561971354460359
+    },
+    {
+      "j": 214,
+      "error": {
+        "mean": 4.7471788194444445e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 8.138020833333333e-05,
+        "seamPeak": 1,
+        "bright": 319117,
+        "hash": 3618360421
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 705,
+      "visible": 709,
+      "points": 708,
+      "sprites": 1,
+      "aggregates": 2,
+      "cloudSamples": 0,
+      "area": 11681,
+      "coverage": 0.019443088107638888,
+      "overdraw": 1.0185734216951516
+    },
+    {
+      "j": 386,
+      "error": {
+        "mean": 4.7471788194444445e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 8.138020833333333e-05,
+        "seamPeak": 1,
+        "bright": 319117,
+        "hash": 3618360421
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 705,
+      "visible": 709,
+      "points": 708,
+      "sprites": 1,
+      "aggregates": 2,
+      "cloudSamples": 0,
+      "area": 11681,
+      "coverage": 0.019443088107638888,
+      "overdraw": 1.0185734216951516
+    },
+    {
+      "j": 256,
+      "error": {
+        "mean": 0.00016445583767361112,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0010172526041666667,
+        "seamPeak": 1,
+        "bright": 843375,
+        "hash": 2301779065
+      },
+      "weights": [
+        1,
+        0.6654507598780217
+      ],
+      "submitted": [
+        167149,
+        167149,
+        167149
+      ],
+      "centres": 656,
+      "visible": 661,
+      "points": 660,
+      "sprites": 1,
+      "aggregates": 3,
+      "cloudSamples": 150000,
+      "area": 630280,
+      "coverage": 0.0526885986328125,
+      "overdraw": 20.28123692763137
+    },
+    {
+      "j": 344,
+      "error": {
+        "mean": 0.00016445583767361112,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0010172526041666667,
+        "seamPeak": 1,
+        "bright": 843375,
+        "hash": 2301779065
+      },
+      "weights": [
+        1,
+        0.6654507598780217
+      ],
+      "submitted": [
+        167149,
+        167149,
+        167149
+      ],
+      "centres": 656,
+      "visible": 661,
+      "points": 660,
+      "sprites": 1,
+      "aggregates": 3,
+      "cloudSamples": 150000,
+      "area": 630280,
+      "coverage": 0.0526885986328125,
+      "overdraw": 20.28123692763137
+    },
+    {
+      "j": 300,
+      "error": {
+        "mean": 0.00041029188368055556,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0016276041666666667,
+        "seamPeak": 1,
+        "bright": 2966628,
+        "hash": 3446356620
+      },
+      "weights": [
+        1,
+        1
+      ],
+      "submitted": [
+        167149,
+        167149,
+        167149
+      ],
+      "centres": 819,
+      "visible": 829,
+      "points": 829,
+      "sprites": 0,
+      "aggregates": 33,
+      "cloudSamples": 150000,
+      "area": 641010,
+      "coverage": 0.15393575032552084,
+      "overdraw": 7.059970262679663
+    },
+    {
+      "j": 300,
+      "error": {
+        "mean": 0.00041029188368055556,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0016276041666666667,
+        "seamPeak": 1,
+        "bright": 2966628,
+        "hash": 3446356620
+      },
+      "weights": [
+        1,
+        1
+      ],
+      "submitted": [
+        167149,
+        167149,
+        167149
+      ],
+      "centres": 819,
+      "visible": 829,
+      "points": 829,
+      "sprites": 0,
+      "aggregates": 33,
+      "cloudSamples": 150000,
+      "area": 641010,
+      "coverage": 0.15393575032552084,
+      "overdraw": 7.059970262679663
+    },
+    {
+      "j": 112,
+      "error": {
+        "mean": 0.0002865261501736111,
+        "peak": 1,
+        "bad": 0,
+        "seam": 8.138020833333333e-05,
+        "seamPeak": 1,
+        "bright": 3126224,
+        "hash": 4066712849
+      },
+      "weights": [
+        0,
+        0
+      ],
+      "submitted": [
+        13525,
+        13525,
+        13525
+      ],
+      "centres": 5041,
+      "visible": 0,
+      "points": 0,
+      "sprites": 0,
+      "aggregates": 4428,
+      "cloudSamples": 0,
+      "area": 1053012,
+      "coverage": 0.665802001953125,
+      "overdraw": 2.681425799453026
+    },
+    {
+      "j": 130,
+      "error": {
+        "mean": 0.00018141004774305556,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.00020345052083333334,
+        "seamPeak": 1,
+        "bright": 1546171,
+        "hash": 4016742667
+      },
+      "weights": [
+        0.5,
+        0
+      ],
+      "submitted": [
+        23366,
+        23366,
+        23366
+      ],
+      "centres": 3021,
+      "visible": 3039,
+      "points": 3039,
+      "sprites": 0,
+      "aggregates": 2326,
+      "cloudSamples": 0,
+      "area": 1525100,
+      "coverage": 0.785247802734375,
+      "overdraw": 3.2928287970843644
+    },
+    {
+      "j": 256,
+      "error": {
+        "mean": 4.57763671875e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0,
+        "seamPeak": 0,
+        "bright": 860134,
+        "hash": 2295013584
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 656,
+      "visible": 661,
+      "points": 660,
+      "sprites": 1,
+      "aggregates": 3,
+      "cloudSamples": 0,
+      "area": 30280,
+      "coverage": 0.0504302978515625,
+      "overdraw": 1.017986216170785
+    },
+    {
+      "j": 270,
+      "error": {
+        "mean": 0.00015089246961805556,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0,
+        "seamPeak": 0,
+        "bright": 1225480,
+        "hash": 4285715616
+      },
+      "weights": [
+        1,
+        0.5
+      ],
+      "submitted": [
+        167149,
+        167149,
+        167149
+      ],
+      "centres": 683,
+      "visible": 686,
+      "points": 685,
+      "sprites": 1,
+      "aggregates": 3,
+      "cloudSamples": 150000,
+      "area": 643708,
+      "coverage": 0.0766262478298611,
+      "overdraw": 14.242587839631826
+    },
+    {
+      "j": -1,
+      "error": {
+        "mean": 8.307562934027778e-05,
+        "peak": 1,
+        "bad": 0,
+        "seam": 4.0690104166666664e-05,
+        "seamPeak": 1,
+        "bright": 514179,
+        "hash": 2400835264
+      },
+      "weights": [
+        1,
+        0
+      ],
+      "submitted": [
+        17149,
+        17149,
+        17149
+      ],
+      "centres": 1038,
+      "visible": 1046,
+      "points": 1043,
+      "sprites": 2,
+      "aggregates": 13,
+      "cloudSamples": 0,
+      "area": 25339,
+      "coverage": 0.03831312391493055,
+      "overdraw": 1.1212939198159129
+    },
+    {
+      "j": 112,
+      "error": {
+        "mean": 0.0003509521484375,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0005696614583333334,
+        "seamPeak": 1,
+        "bright": 3080684,
+        "hash": 3654915941
+      },
+      "weights": [
+        0.39736302889936925,
+        0
+      ],
+      "submitted": [
+        23366,
+        23366,
+        23366
+      ],
+      "centres": 5041,
+      "visible": 5070,
+      "points": 5070,
+      "sprites": 0,
+      "aggregates": 4428,
+      "cloudSamples": 0,
+      "area": 1125348,
+      "coverage": 0.6659901936848959,
+      "overdraw": 2.86481491381483
+    },
+    {
+      "j": 256,
+      "error": {
+        "mean": 0.00016445583767361112,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0010172526041666667,
+        "seamPeak": 1,
+        "bright": 843375,
+        "hash": 2301779065
+      },
+      "weights": [
+        1,
+        0.6654507598780217
+      ],
+      "submitted": [
+        167149,
+        167149,
+        167149
+      ],
+      "centres": 656,
+      "visible": 661,
+      "points": 660,
+      "sprites": 1,
+      "aggregates": 3,
+      "cloudSamples": 150000,
+      "area": 630280,
+      "coverage": 0.0526885986328125,
+      "overdraw": 20.28123692763137
+    },
+    {
+      "j": 300,
+      "error": {
+        "mean": 0.00041029188368055556,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.0016276041666666667,
+        "seamPeak": 1,
+        "bright": 2966628,
+        "hash": 3446356620
+      },
+      "weights": [
+        1,
+        1
+      ],
+      "submitted": [
+        167149,
+        167149,
+        167149
+      ],
+      "centres": 819,
+      "visible": 829,
+      "points": 829,
+      "sprites": 0,
+      "aggregates": 33,
+      "cloudSamples": 150000,
+      "area": 641010,
+      "coverage": 0.15393575032552084,
+      "overdraw": 7.059970262679663
+    }
+  ],
+  "wide": {
+    "load": {
+      "load": 2.300000000745058,
+      "verify": 0.6999999992549419,
+      "decode": 14.800000000745058
+    },
+    "marks": [
+      {
+        "phase": "start",
+        "heap": 17965711
+      },
+      {
+        "phase": "coarse",
+        "heap": 29900901
+      },
+      {
+        "phase": "setup",
+        "heap": 38480133
+      },
+      {
+        "phase": "end",
+        "heap": 30604781
+      },
+      {
+        "phase": "disposed",
+        "heap": 30642923
+      }
+    ],
+    "runs": [
+      {
+        "setupMs": 204.80000000074506,
+        "views": [
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 5898240,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 4.400000002235174,
+                "compile": 56.5,
+                "first": 8,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 4.199999999254942,
+                "compile": 0.09999999776482582,
+                "first": 2.7000000029802322,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.8000000007450581,
+                "compile": 42.80000000074506,
+                "first": 2.099999997764826,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 1.1000000014901161,
+                "compile": 0,
+                "first": 1.2999999970197678,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 1.199999999254942,
+                "compile": 0,
+                "first": 1.199999999254942,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 1.2000000029802322,
+                "compile": 0.09999999776482582,
+                "first": 1.1000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.8000000007450581,
+                "compile": 0.09999999776482582,
+                "first": 2.300000000745058,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 0,
+                "build": 25.399999998509884,
+                "compile": 23,
+                "first": 6.600000001490116,
+                "bytes": 4200000
+              }
+            ]
+          }
+        ],
+        "cleanup": [
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "interval": [
+          5.6,
+          5.7,
+          5.7,
+          16.5
+        ],
+        "wall": [
+          5.6,
+          5.7,
+          8.6,
+          19.2
+        ],
+        "work": [
+          0.1,
+          0.3,
+          0.3,
+          0.4
+        ],
+        "calls": [
+          7.0,
+          8.0,
+          8.0,
+          8.0
+        ],
+        "points": [
+          17149.0,
+          167149.0,
+          167149.0,
+          167149.0
+        ],
+        "cpu": [
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "gpu": [
+          0.0295,
+          2.94605,
+          13.50246,
+          31.26374
+        ],
+        "overBudget": []
+      }
+    ],
+    "samples": 2,
+    "privateMax": 517189632,
+    "availableMin": 37885,
+    "outMax": 0
+  },
+  "tiles": {
+    "load": {
+      "load": 2.399999998509884,
+      "verify": 0.8000000007450581,
+      "decode": 15.699999999254942
+    },
+    "marks": [
+      {
+        "phase": "start",
+        "heap": 17939983
+      },
+      {
+        "phase": "coarse",
+        "heap": 32058199
+      },
+      {
+        "phase": "setup",
+        "heap": 50440917
+      },
+      {
+        "phase": "end",
+        "heap": 43913061
+      },
+      {
+        "phase": "disposed",
+        "heap": 43976271
+      }
+    ],
+    "runs": [
+      {
+        "setupMs": 574.1000000014901,
+        "views": [
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 4.099999997764826,
+                "compile": 57,
+                "first": 6.900000002235174,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 4.099999997764826,
+                "compile": 0.10000000149011612,
+                "first": 2.5,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 44.69999999925494,
+                "first": 2.600000001490116,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 0.09999999776482582,
+                "first": 1.5,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6999999992549419,
+                "compile": 0.09999999776482582,
+                "first": 1.2000000029802322,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5999999977648258,
+                "compile": 0,
+                "first": 1.6000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.8000000007450581,
+                "compile": 0.10000000149011612,
+                "first": 1.199999999254942,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 0,
+                "build": 27.599999997764826,
+                "compile": 21.700000002980232,
+                "first": 7.299999997019768,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 3.100000001490116,
+                "compile": 23.299999997019768,
+                "first": 3.900000002235174,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 2.399999998509884,
+                "compile": 0,
+                "first": 3,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6999999992549419,
+                "compile": 11.699999999254942,
+                "first": 2.100000001490116,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 1.1000000014901161,
+                "compile": 0.10000000149011612,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5999999977648258,
+                "compile": 0.10000000149011612,
+                "first": 0.8999999985098839,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.8000000007450581,
+                "compile": 0.30000000074505806,
+                "first": 1.2999999970197678,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5,
+                "compile": 0.09999999776482582,
+                "first": 0.9000000022351742,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 0,
+                "build": 23.400000002235174,
+                "compile": 12.300000000745058,
+                "first": 5.799999997019768,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2.2000000029802322,
+                "compile": 22.299999997019768,
+                "first": 3.600000001490116,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 2.699999999254942,
+                "compile": 0.10000000149011612,
+                "first": 1.8999999985098839,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6999999992549419,
+                "compile": 11.599999997764826,
+                "first": 1.7000000029802322,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5999999977648258,
+                "compile": 0.10000000149011612,
+                "first": 1.300000000745058,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5,
+                "compile": 0.10000000149011612,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 0.10000000149011612,
+                "first": 1.0999999977648258,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5,
+                "compile": 0,
+                "first": 1,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 0,
+                "build": 23.5,
+                "compile": 10.300000000745058,
+                "first": 5.300000000745058,
+                "bytes": 4200000
+              }
+            ]
+          }
+        ],
+        "cleanup": [
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "interval": [
+          5.6,
+          5.6,
+          5.7,
+          5.7
+        ],
+        "wall": [
+          5.6,
+          5.7,
+          5.7,
+          7.5
+        ],
+        "work": [
+          0.2,
+          0.3,
+          0.5,
+          0.6
+        ],
+        "calls": [
+          21.0,
+          24.0,
+          24.0,
+          24.0
+        ],
+        "points": [
+          51447.0,
+          501447.0,
+          501447.0,
+          501447.0
+        ],
+        "cpu": [
+          0.1,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "gpu": [
+          0.02048,
+          0.08806,
+          3.04583,
+          3.52461
+        ],
+        "overBudget": []
+      }
+    ],
+    "samples": 3,
+    "privateMax": 645165056,
+    "availableMin": 38147,
+    "outMax": 0
+  },
+  "control": {
+    "load": null,
+    "marks": [
+      {
+        "phase": "start",
+        "heap": 4413522
+      },
+      {
+        "phase": "coarse",
+        "heap": 30076070
+      },
+      {
+        "phase": "setup",
+        "heap": 67195733
+      },
+      {
+        "phase": "end",
+        "heap": 47660689
+      },
+      {
+        "phase": "disposed",
+        "heap": 47720911
+      }
+    ],
+    "runs": [
+      {
+        "setupMs": 588.4000000022352,
+        "views": [
+          {
+            "hash": 1237305066,
+            "build": 19.800000000745058,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2.800000000745058,
+                "compile": 145.60000000149012,
+                "first": 6.699999999254942,
+                "bytes": 396228
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 1,
+                "compile": 45.69999999925494,
+                "first": 2.400000002235174,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 0.09999999776482582,
+                "first": 1.1000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6999999992549419,
+                "compile": 0,
+                "first": 1.3999999985098839,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 1,
+                "compile": 0.20000000298023224,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 0.09999999776482582,
+                "first": 1.1000000014901161,
+                "bytes": 130176
+              },
+              {
+                "kind": "cloud",
+                "tick": 0,
+                "build": 26.5,
+                "compile": 22.299999997019768,
+                "first": 6.900000002235174,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 1237305066,
+            "build": 14.5,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2.100000001490116,
+                "compile": 24.300000000745058,
+                "first": 3,
+                "bytes": 396228
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5999999977648258,
+                "compile": 12,
+                "first": 1.800000000745058,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6999999992549419,
+                "compile": 0.10000000149011612,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 0.10000000149011612,
+                "first": 1.199999999254942,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.7999999970197678,
+                "compile": 0.10000000149011612,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5,
+                "compile": 0.19999999925494194,
+                "first": 0.6999999992549419,
+                "bytes": 130176
+              },
+              {
+                "kind": "cloud",
+                "tick": 0,
+                "build": 29.300000000745058,
+                "compile": 10.5,
+                "first": 7.299999997019768,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 1237305066,
+            "build": 9.899999998509884,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 1.4000000022351742,
+                "compile": 24,
+                "first": 3.099999997764826,
+                "bytes": 396228
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 11.599999997764826,
+                "first": 2.300000000745058,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5999999977648258,
+                "compile": 0.10000000149011612,
+                "first": 1.1000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.5,
+                "compile": 0.10000000149011612,
+                "first": 0.8999999985098839,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.6000000014901161,
+                "compile": 0.09999999776482582,
+                "first": 0.8000000007450581,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 0,
+                "build": 0.9000000022351742,
+                "compile": 0.09999999776482582,
+                "first": 0.8000000007450581,
+                "bytes": 130176
+              },
+              {
+                "kind": "cloud",
+                "tick": 0,
+                "build": 23.200000002980232,
+                "compile": 11,
+                "first": 6.5,
+                "bytes": 4200000
+              }
+            ]
+          }
+        ],
+        "cleanup": [
+          {
+            "before": {
+              "geometries": 8,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 8,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 8,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "interval": [
+          5.6,
+          5.6,
+          5.7,
+          5.7
+        ],
+        "wall": [
+          5.6,
+          5.7,
+          6.0,
+          7.0
+        ],
+        "work": [
+          0.2,
+          0.4,
+          0.6,
+          0.8
+        ],
+        "calls": [
+          21.0,
+          21.0,
+          21.0,
+          21.0
+        ],
+        "points": [
+          44151.0,
+          480000.0,
+          480000.0,
+          480000.0
+        ],
+        "cpu": [
+          0.1,
+          0.3,
+          0.5,
+          0.7
+        ],
+        "gpu": [
+          0.02662,
+          1.10676,
+          3.19109,
+          3.90381
+        ],
+        "overBudget": []
+      }
+    ],
+    "samples": 3,
+    "privateMax": 672468992,
+    "availableMin": 38147,
+    "outMax": 0
+  },
+  "stress": {
+    "load": {
+      "load": 2.5,
+      "verify": 0.6999999992549419,
+      "decode": 13.899999998509884
+    },
+    "marks": [
+      {
+        "phase": "start",
+        "heap": 17962851
+      },
+      {
+        "phase": "coarse",
+        "heap": 32479615
+      },
+      {
+        "phase": "setup",
+        "heap": 32174235
+      },
+      {
+        "phase": "members1",
+        "heap": 38020510
+      },
+      {
+        "phase": "members0",
+        "heap": 40580861
+      },
+      {
+        "phase": "members2",
+        "heap": 27526889
+      },
+      {
+        "phase": "members1",
+        "heap": 30845333
+      },
+      {
+        "phase": "members0",
+        "heap": 33342261
+      },
+      {
+        "phase": "members2",
+        "heap": 36041973
+      },
+      {
+        "phase": "members1",
+        "heap": 38986001
+      },
+      {
+        "phase": "members0",
+        "heap": 41521817
+      },
+      {
+        "phase": "members2",
+        "heap": 44088209
+      },
+      {
+        "phase": "members1",
+        "heap": 31595037
+      },
+      {
+        "phase": "members0",
+        "heap": 34056173
+      },
+      {
+        "phase": "members2",
+        "heap": 36570725
+      },
+      {
+        "phase": "members1",
+        "heap": 38897638
+      },
+      {
+        "phase": "members0",
+        "heap": 40994503
+      },
+      {
+        "phase": "members2",
+        "heap": 43236268
+      },
+      {
+        "phase": "cloud1",
+        "heap": 44692133
+      },
+      {
+        "phase": "cloud0",
+        "heap": 40502249
+      },
+      {
+        "phase": "cloud2",
+        "heap": 48102669
+      },
+      {
+        "phase": "end",
+        "heap": 52963457
+      },
+      {
+        "phase": "disposed",
+        "heap": 53021483
+      },
+      {
+        "phase": "start",
+        "heap": 53021539
+      },
+      {
+        "phase": "coarse",
+        "heap": 67508806
+      },
+      {
+        "phase": "setup",
+        "heap": 67508866
+      },
+      {
+        "phase": "members1",
+        "heap": 52604350
+      },
+      {
+        "phase": "members0",
+        "heap": 55138306
+      },
+      {
+        "phase": "members2",
+        "heap": 57710114
+      },
+      {
+        "phase": "members1",
+        "heap": 60349386
+      },
+      {
+        "phase": "members0",
+        "heap": 62798562
+      },
+      {
+        "phase": "members2",
+        "heap": 65281722
+      },
+      {
+        "phase": "members1",
+        "heap": 53591698
+      },
+      {
+        "phase": "members0",
+        "heap": 56045414
+      },
+      {
+        "phase": "members2",
+        "heap": 58546242
+      },
+      {
+        "phase": "members1",
+        "heap": 61262194
+      },
+      {
+        "phase": "members0",
+        "heap": 63709318
+      },
+      {
+        "phase": "members2",
+        "heap": 66212242
+      },
+      {
+        "phase": "members1",
+        "heap": 54462499
+      },
+      {
+        "phase": "members0",
+        "heap": 56529860
+      },
+      {
+        "phase": "members2",
+        "heap": 58726013
+      },
+      {
+        "phase": "cloud1",
+        "heap": 67111093
+      },
+      {
+        "phase": "cloud0",
+        "heap": 74293417
+      },
+      {
+        "phase": "cloud2",
+        "heap": 68409277
+      },
+      {
+        "phase": "end",
+        "heap": 39391068
+      },
+      {
+        "phase": "disposed",
+        "heap": 39430724
+      }
+    ],
+    "runs": [
+      {
+        "setupMs": 337.5,
+        "views": [
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 4.5,
+                "compile": 56.69999999925494,
+                "first": 7.199999999254942,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 3.899999998509884,
+                "compile": 0.10000000149011612,
+                "first": 2.600000001490116,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 30,
+                "build": 0.6000000014901161,
+                "compile": 10.799999997019768,
+                "first": 1.5,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 51,
+                "build": 0.5999999977648258,
+                "compile": 0,
+                "first": 1.1000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 72,
+                "build": 0.6000000014901161,
+                "compile": 0.10000000149011612,
+                "first": 1.0999999977648258,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 93,
+                "build": 0.5,
+                "compile": 0.09999999776482582,
+                "first": 1.1000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 114,
+                "build": 0.6999999992549419,
+                "compile": 0.10000000149011612,
+                "first": 1.1000000014901161,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 230,
+                "build": 23.199999999254942,
+                "compile": 11.099999997764826,
+                "first": 5.800000000745058,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2.699999999254942,
+                "compile": 22.100000001490116,
+                "first": 27.800000000745058,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 2.5,
+                "compile": 0.19999999925494194,
+                "first": 2.099999997764826,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 29,
+                "build": 0.6999999992549419,
+                "compile": 44.19999999925494,
+                "first": 2.2000000029802322,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 50,
+                "build": 0.6999999992549419,
+                "compile": 0,
+                "first": 1.4000000022351742,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 71,
+                "build": 1.0999999977648258,
+                "compile": 0.10000000149011612,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 92,
+                "build": 0.6000000014901161,
+                "compile": 0.09999999776482582,
+                "first": 1.199999999254942,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 113,
+                "build": 0.7999999970197678,
+                "compile": 0.20000000298023224,
+                "first": 1.7999999970197678,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 222,
+                "build": 26.300000000745058,
+                "compile": 22.899999998509884,
+                "first": 7.200000002980232,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2,
+                "compile": 21.599999997764826,
+                "first": 14.300000000745058,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 3,
+                "compile": 0,
+                "first": 2.300000000745058,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 34,
+                "build": 0.6999999992549419,
+                "compile": 11.699999999254942,
+                "first": 1.6000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 55,
+                "build": 0.7000000029802322,
+                "compile": 0.09999999776482582,
+                "first": 0.9000000022351742,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 76,
+                "build": 0.6999999992549419,
+                "compile": 0.09999999776482582,
+                "first": 1.2000000029802322,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 97,
+                "build": 0.6999999992549419,
+                "compile": 0.10000000149011612,
+                "first": 1.1000000014901161,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 128,
+                "build": 0.6000000014901161,
+                "compile": 0.09999999776482582,
+                "first": 1.199999999254942,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 266,
+                "build": 22.199999999254942,
+                "compile": 11,
+                "first": 5.800000000745058,
+                "bytes": 4200000
+              }
+            ]
+          }
+        ],
+        "cleanup": [
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "interval": [
+          5.6,
+          5.6,
+          5.7,
+          55.6
+        ],
+        "wall": [
+          5.6,
+          5.7,
+          7.4,
+          56.8
+        ],
+        "work": [
+          0.2,
+          0.3,
+          3.0,
+          56.6
+        ],
+        "calls": [
+          21.0,
+          24.0,
+          24.0,
+          24.0
+        ],
+        "points": [
+          51447.0,
+          501447.0,
+          501447.0,
+          501447.0
+        ],
+        "cpu": [
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "gpu": [
+          0.03686,
+          1.73824,
+          3.05351,
+          5.70301
+        ],
+        "overBudget": [
+          [
+            30,
+            47.69999999925494
+          ],
+          [
+            223,
+            56.80000000074506
+          ],
+          [
+            231,
+            40.399999998509884
+          ],
+          [
+            267,
+            39.30000000074506
+          ]
+        ]
+      },
+      {
+        "setupMs": 127.90000000223517,
+        "views": [
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2.199999999254942,
+                "compile": 22.199999999254942,
+                "first": 3.300000000745058,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 2.699999999254942,
+                "compile": 0.30000000074505806,
+                "first": 2.800000000745058,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 30,
+                "build": 0.9000000022351742,
+                "compile": 11.399999998509884,
+                "first": 1.3999999985098839,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 51,
+                "build": 0.5999999977648258,
+                "compile": 0.10000000149011612,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 72,
+                "build": 0.6999999992549419,
+                "compile": 0.10000000149011612,
+                "first": 1.5,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 93,
+                "build": 0.7000000029802322,
+                "compile": 0,
+                "first": 1.3999999985098839,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 114,
+                "build": 0.6000000014901161,
+                "compile": 0.09999999776482582,
+                "first": 2.400000002235174,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 230,
+                "build": 22.100000001490116,
+                "compile": 10.800000000745058,
+                "first": 5.800000000745058,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2,
+                "compile": 23.800000000745058,
+                "first": 3.300000000745058,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 2.599999997764826,
+                "compile": 0.10000000149011612,
+                "first": 1.699999999254942,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 29,
+                "build": 0.6999999992549419,
+                "compile": 11,
+                "first": 1.5999999977648258,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 50,
+                "build": 0.6999999992549419,
+                "compile": 0.19999999925494194,
+                "first": 1.300000000745058,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 71,
+                "build": 0.8000000007450581,
+                "compile": 0.10000000149011612,
+                "first": 1.8999999985098839,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 92,
+                "build": 0.7000000029802322,
+                "compile": 0.09999999776482582,
+                "first": 2.199999999254942,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 113,
+                "build": 0.8000000007450581,
+                "compile": 0.19999999925494194,
+                "first": 1,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 222,
+                "build": 22.699999999254942,
+                "compile": 12.099999997764826,
+                "first": 6.100000001490116,
+                "bytes": 4200000
+              }
+            ]
+          },
+          {
+            "hash": 2216761575,
+            "build": 0,
+            "targetBytes": 2752512,
+            "limit": 1024,
+            "prep": [
+              {
+                "kind": "coarse",
+                "tick": 0,
+                "build": 2.800000000745058,
+                "compile": 23.599999997764826,
+                "first": 2.7000000029802322,
+                "bytes": 522228
+              },
+              {
+                "kind": "outer",
+                "tick": 0,
+                "build": 2.699999999254942,
+                "compile": 0,
+                "first": 1.800000000745058,
+                "bytes": 613872
+              },
+              {
+                "kind": "members",
+                "tick": 34,
+                "build": 0.8000000007450581,
+                "compile": 11.699999999254942,
+                "first": 1.5,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 55,
+                "build": 0.6000000014901161,
+                "compile": 0.10000000149011612,
+                "first": 0.6999999992549419,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 76,
+                "build": 0.8000000007450581,
+                "compile": 0,
+                "first": 1,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 97,
+                "build": 0.5,
+                "compile": 0.10000000149011612,
+                "first": 1.0999999977648258,
+                "bytes": 147456
+              },
+              {
+                "kind": "members",
+                "tick": 128,
+                "build": 1,
+                "compile": 0.09999999776482582,
+                "first": 1.1000000014901161,
+                "bytes": 118728
+              },
+              {
+                "kind": "cloud",
+                "tick": 266,
+                "build": 22.099999997764826,
+                "compile": 10.900000002235174,
+                "first": 5.099999997764826,
+                "bytes": 4200000
+              }
+            ]
+          }
+        ],
+        "cleanup": [
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          },
+          {
+            "before": {
+              "geometries": 9,
+              "textures": 1,
+              "programs": 4
+            },
+            "after": {
+              "geometries": 0,
+              "textures": 0,
+              "programs": 0
+            }
+          }
+        ],
+        "interval": [
+          5.6,
+          5.6,
+          11.8,
+          38.9
+        ],
+        "wall": [
+          5.6,
+          5.7,
+          7.6,
+          41.1
+        ],
+        "work": [
+          0.1,
+          0.3,
+          3.2,
+          41.0
+        ],
+        "calls": [
+          21.0,
+          24.0,
+          24.0,
+          24.0
+        ],
+        "points": [
+          51447.0,
+          501447.0,
+          501447.0,
+          501447.0
+        ],
+        "cpu": [
+          0.1,
+          0.2,
+          0.2,
+          0.3
+        ],
+        "gpu": [
+          0.09933,
+          1.85272,
+          3.36566,
+          9.02451
+        ],
+        "overBudget": [
+          [
+            223,
+            41.099999997764826
+          ],
+          [
+            231,
+            38.900000002235174
+          ],
+          [
+            267,
+            38.80000000074506
+          ]
+        ]
+      }
+    ],
+    "samples": 11,
+    "privateMax": 742248448,
+    "availableMin": 37889,
+    "outMax": 0
+  },
+  "motion": {
+    "frames": 601,
+    "minPixelsAbove40": 3334,
+    "greenRange": [
+      3.546413845486111,
+      15.689041137695312
+    ],
+    "maxChange": 0.2992011176215268
+  },
+  "maxOuterRadiusPx": 0.4761124031729025,
+  "media": {
+    "handoffs.png": "0df0b9e938cfeca795da3ff747fc56eb9670ebdb069251baa95d9d0683975492",
+    "overview.png": "7fb738feec4e3df71bc516a8c3c16f0cb1bf22b485777ec860b00c3424a2cc8a",
+    "resolved.png": "7bca2072afbb578badc93f6e242aa9b939309a91e79fa84f58e3fc7ee01d28ef",
+    "source.png": "ebbc46ddd4bb668ec70556d2a0d4c7bea7a774532e9793a985a0656a7cebd968",
+    "window.mp4": "80b8d8208b32f605a5744be555536bf5e7652cdf66e6a8397f33b7588955480c"
+  }
+}
