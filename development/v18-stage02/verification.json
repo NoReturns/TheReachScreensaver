@@ -1,0 +1,963 @@
+{
+  "normal": {
+    "mean": 0.0007561577690972222,
+    "seam": 0.0030110677083333335,
+    "peak": 1,
+    "seamPeak": 1,
+    "bad": 0,
+    "differentReadinessPairs": 0,
+    "maxProjectionError": 4.547473508864641e-13,
+    "events": [],
+    "differingImages": 0,
+    "maxDelta": 0.03294614383144423
+  },
+  "delayed": {
+    "mean": 0.0007561577690972222,
+    "seam": 0.0030110677083333335,
+    "peak": 1,
+    "seamPeak": 1,
+    "bad": 0,
+    "differentReadinessPairs": 113,
+    "maxProjectionError": 4.547473508864641e-13,
+    "events": [
+      {
+        "epoch": 0,
+        "i": 1,
+        "tick": 9,
+        "kind": "members",
+        "done": true,
+        "ready": 9
+      },
+      {
+        "epoch": 0,
+        "i": 2,
+        "tick": 13,
+        "kind": "members",
+        "done": true,
+        "ready": 13
+      },
+      {
+        "epoch": 0,
+        "i": 0,
+        "tick": 61,
+        "kind": "members",
+        "done": true,
+        "ready": 61
+      },
+      {
+        "epoch": 0,
+        "i": 1,
+        "tick": 139,
+        "kind": "cloud",
+        "done": true,
+        "ready": 139
+      },
+      {
+        "epoch": 0,
+        "i": 0,
+        "tick": 144,
+        "kind": "cloud",
+        "done": true,
+        "ready": 144
+      },
+      {
+        "epoch": 0,
+        "i": 2,
+        "tick": 199,
+        "kind": "cloud",
+        "done": true,
+        "ready": 199
+      }
+    ],
+    "differingImages": 113,
+    "maxDelta": 0.03294614383144423
+  },
+  "equalNormalDelayedFrames": 488,
+  "focused": {
+    "clipping": [
+      {
+        "mean": 0.0001068115234375,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0,
+        "seamPeak": 0,
+        "bright": 2994014,
+        "hash": 834424987
+      },
+      {
+        "mean": 0.00021531846788194444,
+        "peak": 1,
+        "bad": 0,
+        "seam": 0.00016276041666666666,
+        "seamPeak": 1,
+        "bright": 2993527,
+        "hash": 1317989726
+      }
+    ],
+    "suppression": {
+      "mean": 1.2068956163194444,
+      "peak": 195,
+      "bad": 11506,
+      "seam": 2.9658203125,
+      "seamPeak": 153,
+      "bright": 2790278,
+      "hash": 3272654241
+    },
+    "cancellations": [
+      {
+        "kind": "members",
+        "before": [
+          {
+            "geometries": 3,
+            "textures": 1,
+            "programs": 3
+          },
+          {
+            "geometries": 3,
+            "textures": 1,
+            "programs": 3
+          },
+          {
+            "geometries": 2,
+            "textures": 1,
+            "programs": 2
+          }
+        ],
+        "after": [
+          {
+            "geometries": 2,
+            "textures": 1,
+            "programs": 2
+          },
+          {
+            "geometries": 2,
+            "textures": 1,
+            "programs": 2
+          },
+          {
+            "geometries": 2,
+            "textures": 1,
+            "programs": 2
+          }
+        ],
+        "events": [
+          {
+            "epoch": 0,
+            "i": 1,
+            "tick": 28,
+            "kind": "members",
+            "done": true,
+            "ready": 28
+          },
+          {
+            "epoch": 0,
+            "i": 0,
+            "tick": 29,
+            "kind": "members",
+            "done": true,
+            "ready": 29
+          },
+          {
+            "epoch": 0,
+            "i": 2,
+            "tick": 44,
+            "kind": "members",
+            "done": true,
+            "ignored": true
+          }
+        ]
+      },
+      {
+        "kind": "cloud",
+        "before": [
+          {
+            "geometries": 4,
+            "textures": 1,
+            "programs": 4
+          },
+          {
+            "geometries": 4,
+            "textures": 1,
+            "programs": 4
+          },
+          {
+            "geometries": 3,
+            "textures": 1,
+            "programs": 3
+          }
+        ],
+        "after": [
+          {
+            "geometries": 3,
+            "textures": 1,
+            "programs": 3
+          },
+          {
+            "geometries": 3,
+            "textures": 1,
+            "programs": 3
+          },
+          {
+            "geometries": 3,
+            "textures": 1,
+            "programs": 3
+          }
+        ],
+        "events": [
+          {
+            "epoch": 0,
+            "i": 1,
+            "tick": 28,
+            "kind": "cloud",
+            "done": true,
+            "ready": 28
+          },
+          {
+            "epoch": 0,
+            "i": 0,
+            "tick": 29,
+            "kind": "cloud",
+            "done": true,
+            "ready": 29
+          },
+          {
+            "epoch": 0,
+            "i": 2,
+            "tick": 44,
+            "kind": "cloud",
+            "done": true,
+            "ignored": true
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "probes": 40,
+      "clipping": [
+        {
+          "mean": 0.0001068115234375,
+          "peak": 1,
+          "bad": 0,
+          "seam": 0,
+          "seamPeak": 0,
+          "bright": 2994014,
+          "hash": 834424987
+        },
+        {
+          "mean": 0.00021531846788194444,
+          "peak": 1,
+          "bad": 0,
+          "seam": 0.00016276041666666666,
+          "seamPeak": 1,
+          "bright": 2993527,
+          "hash": 1317989726
+        }
+      ],
+      "suppression": {
+        "mean": 1.2068956163194444,
+        "peak": 195,
+        "bad": 11506,
+        "seam": 2.9658203125,
+        "seamPeak": 153,
+        "bright": 2790278,
+        "hash": 3272654241
+      },
+      "restored": 2
+    },
+    "speed": {
+      "1": {
+        "delta": [
+          4.5729,
+          8.21496,
+          8.5681,
+          8.58381
+        ],
+        "changed": [
+          10751.5,
+          21994.25,
+          22709.75,
+          22835.0
+        ]
+      },
+      "8": {
+        "delta": [
+          6.18826,
+          11.39444,
+          12.17241,
+          12.40992
+        ],
+        "changed": [
+          18766.0,
+          34087.2,
+          36108.96,
+          36762.0
+        ]
+      }
+    }
+  },
+  "bench": [
+    {
+      "interval": [
+        5.6,
+        5.6,
+        5.7,
+        5.7
+      ],
+      "wall": [
+        5.6,
+        5.7,
+        6.9,
+        7.4
+      ],
+      "cost": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "n": 1,
+      "delayed": false,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "contexts": [
+        {
+          "hash": 1237305066,
+          "build": 17.300000000745058,
+          "targetBytes": 5898240,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 2.600000001490116,
+              "compile": 57.19999999925494,
+              "first": 6.300000000745058,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 3.300000000745058,
+              "compile": 43.099999997764826,
+              "first": 3.900000002235174,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 25.299999997019768,
+              "compile": 21.400000002235174,
+              "first": 6.399999998509884,
+              "bytes": 4200000
+            }
+          ]
+        }
+      ],
+      "worst": 267,
+      "submit": [
+        0.1,
+        0.2,
+        0.2,
+        0.3
+      ],
+      "gpuPerContext": [
+        0.08682,
+        2.79859,
+        6.00781,
+        22.47782
+      ],
+      "submitSpread": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "interval": [
+        5.6,
+        5.7,
+        5.7,
+        6.1
+      ],
+      "wall": [
+        5.6,
+        5.9,
+        7.0,
+        7.5
+      ],
+      "cost": [
+        0.1,
+        0.3,
+        0.3,
+        0.5
+      ],
+      "n": 3,
+      "delayed": false,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "contexts": [
+        {
+          "hash": 1237305066,
+          "build": 17.199999999254942,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 2.5,
+              "compile": 22.300000000745058,
+              "first": 4.100000001490116,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 3.699999999254942,
+              "compile": 11.399999998509884,
+              "first": 3.2000000029802322,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 26.5,
+              "compile": 10.799999997019768,
+              "first": 6.200000002980232,
+              "bytes": 4200000
+            }
+          ]
+        },
+        {
+          "hash": 1237305066,
+          "build": 12.399999998509884,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 1.699999999254942,
+              "compile": 24,
+              "first": 4.5,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 3.699999999254942,
+              "compile": 11.800000000745058,
+              "first": 3.100000001490116,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 26.299999997019768,
+              "compile": 11.200000002980232,
+              "first": 10.099999997764826,
+              "bytes": 4200000
+            }
+          ]
+        },
+        {
+          "hash": 1237305066,
+          "build": 12.5,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 2.699999999254942,
+              "compile": 23.199999999254942,
+              "first": 7.900000002235174,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 2.199999999254942,
+              "compile": 11.600000001490116,
+              "first": 3.600000001490116,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 21.5,
+              "compile": 11.199999999254942,
+              "first": 7.199999999254942,
+              "bytes": 4200000
+            }
+          ]
+        }
+      ],
+      "worst": 534,
+      "submit": [
+        0.1,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "gpuPerContext": [
+        0.06963,
+        2.06141,
+        3.25794,
+        6.48294
+      ],
+      "submitSpread": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "interval": [
+        5.6,
+        5.7,
+        5.7,
+        6.0
+      ],
+      "wall": [
+        5.6,
+        5.8,
+        6.9,
+        7.5
+      ],
+      "cost": [
+        0.2,
+        0.3,
+        0.3,
+        0.5
+      ],
+      "n": 3,
+      "delayed": false,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "contexts": [
+        {
+          "hash": 1237305066,
+          "build": 16.5,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 2.399999998509884,
+              "compile": 22.400000002235174,
+              "first": 3.699999999254942,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 3.5,
+              "compile": 10.899999998509884,
+              "first": 2.600000001490116,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 25.800000000745058,
+              "compile": 11.699999999254942,
+              "first": 5.800000000745058,
+              "bytes": 4200000
+            }
+          ]
+        },
+        {
+          "hash": 1237305066,
+          "build": 14.200000002980232,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 1.7000000029802322,
+              "compile": 23.5,
+              "first": 2.399999998509884,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 3.300000000745058,
+              "compile": 11.300000000745058,
+              "first": 1.8999999985098839,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 22.399999998509884,
+              "compile": 11.200000002980232,
+              "first": 6,
+              "bytes": 4200000
+            }
+          ]
+        },
+        {
+          "hash": 1237305066,
+          "build": 11,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 1.4000000022351742,
+              "compile": 22.799999997019768,
+              "first": 2.400000002235174,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 2.199999999254942,
+              "compile": 11.600000001490116,
+              "first": 2,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 21.299999997019768,
+              "compile": 10.700000002980232,
+              "first": 4.699999999254942,
+              "bytes": 4200000
+            }
+          ]
+        }
+      ],
+      "worst": 536,
+      "submit": [
+        0.1,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "gpuPerContext": [
+        0.17203,
+        1.38926,
+        2.73836,
+        3.67718
+      ],
+      "submitSpread": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "interval": [
+        5.6,
+        5.6,
+        5.7,
+        5.8
+      ],
+      "wall": [
+        5.6,
+        5.7,
+        5.9,
+        7.2
+      ],
+      "cost": [
+        0.1,
+        0.2,
+        0.3,
+        0.7
+      ],
+      "n": 1,
+      "delayed": false,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "contexts": [
+        {
+          "hash": 1237305066,
+          "build": 15.599999997764826,
+          "targetBytes": 5898240,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 3.399999998509884,
+              "compile": 23,
+              "first": 4.300000000745058,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 0,
+              "build": 3.699999999254942,
+              "compile": 12.100000001490116,
+              "first": 4.799999997019768,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 0,
+              "build": 26.5,
+              "compile": 10.5,
+              "first": 10.400000002235174,
+              "bytes": 4200000
+            }
+          ]
+        }
+      ],
+      "worst": 361,
+      "submit": [
+        0.1,
+        0.2,
+        0.2,
+        0.6
+      ],
+      "gpuPerContext": [
+        0.49562,
+        7.29395,
+        10.59123,
+        11.93677
+      ],
+      "submitSpread": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "interval": [
+        5.6,
+        5.7,
+        5.7,
+        61.2
+      ],
+      "wall": [
+        5.6,
+        5.7,
+        7.1,
+        64.9
+      ],
+      "cost": [
+        0.1,
+        0.2,
+        0.3,
+        64.7
+      ],
+      "n": 1,
+      "delayed": true,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "contexts": [
+        {
+          "hash": 1237305066,
+          "build": 16.200000002980232,
+          "targetBytes": 5898240,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 2.800000000745058,
+              "compile": 23.699999999254942,
+              "first": 3.600000001490116,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 61,
+              "build": 4,
+              "compile": 10.599999997764826,
+              "first": 4,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 199,
+              "build": 27.099999997764826,
+              "compile": 12.100000001490116,
+              "first": 25.5,
+              "bytes": 4200000
+            }
+          ]
+        }
+      ],
+      "worst": 200,
+      "submit": [
+        0.1,
+        0.2,
+        0.2,
+        0.7
+      ],
+      "gpuPerContext": [
+        0.08899,
+        6.98675,
+        11.72582,
+        39.74758
+      ],
+      "submitSpread": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "interval": [
+        5.6,
+        5.6,
+        11.7,
+        44.3
+      ],
+      "wall": [
+        5.6,
+        5.7,
+        7.3,
+        45.6
+      ],
+      "cost": [
+        0.2,
+        0.4,
+        0.7,
+        45.5
+      ],
+      "n": 3,
+      "delayed": true,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "contexts": [
+        {
+          "hash": 1237305066,
+          "build": 14.800000000745058,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 2.5,
+              "compile": 22.199999999254942,
+              "first": 4.199999999254942,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 61,
+              "build": 2.800000000745058,
+              "compile": 10.899999998509884,
+              "first": 2.800000000745058,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 144,
+              "build": 24.899999998509884,
+              "compile": 11.800000000745058,
+              "first": 6.800000000745058,
+              "bytes": 4200000
+            }
+          ]
+        },
+        {
+          "hash": 1237305066,
+          "build": 15.100000001490116,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 2.199999999254942,
+              "compile": 22.800000000745058,
+              "first": 3.599999997764826,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 9,
+              "build": 3.100000001490116,
+              "compile": 11.5,
+              "first": 1.8999999985098839,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 139,
+              "build": 27.600000001490116,
+              "compile": 11.299999997019768,
+              "first": 6.300000000745058,
+              "bytes": 4200000
+            }
+          ]
+        },
+        {
+          "hash": 1237305066,
+          "build": 9.700000002980232,
+          "targetBytes": 2752512,
+          "limit": 1024,
+          "prep": [
+            {
+              "kind": "coarse",
+              "tick": 0,
+              "build": 1.5999999977648258,
+              "compile": 23.800000000745058,
+              "first": 3.399999998509884,
+              "bytes": 396228
+            },
+            {
+              "kind": "members",
+              "tick": 13,
+              "build": 3.699999999254942,
+              "compile": 11.700000002980232,
+              "first": 3.2999999970197678,
+              "bytes": 720000
+            },
+            {
+              "kind": "cloud",
+              "tick": 199,
+              "build": 22.099999997764826,
+              "compile": 10.600000001490116,
+              "first": 8.300000000745058,
+              "bytes": 4200000
+            }
+          ]
+        }
+      ],
+      "worst": 140,
+      "submit": [
+        0.1,
+        0.3,
+        0.4,
+        0.6
+      ],
+      "gpuPerContext": [
+        0.07885,
+        1.18415,
+        2.75915,
+        4.03558
+      ],
+      "submitSpread": [
+        0.1,
+        0.3,
+        0.3,
+        0.5
+      ]
+    }
+  ],
+  "video": {
+    "frames": 601,
+    "maxMAE": 1.3141490794994213
+  },
+  "media": {
+    "crossings.png": "7205e80cf49b87e16606e71c771cf9451e5d8c6ce01063b61aedf78ab3d99783",
+    "handoffs.png": "f65e9c539e3267bc84348c7025fba9675352741e14999dda30b8ef9195f822c0",
+    "matched201.png": "9fd17417bde28506e9575f99d02a989f6f4d6ece7574753f48c99cc1af49fb2f",
+    "matched273.png": "046e231557eeef9e1ffdd6c45456816d5ee5281c9bb2344890c2faab3baa3279",
+    "matched52.png": "0a2b14df6888fa65b8583469d85208a5508c1a33e35652c3efcebb9a80c16c9a",
+    "negative.png": "0eb9812676439e21a9067cacb311c756cf9f14e160063236ce73c2c562c960a9",
+    "panorama.mp4": "9963bc7254b9787e7763ba59e4c88094de4a0390929c9c1660602a9d5d2787b8",
+    "restoration.png": "e76684b0cb3a9caf4bccc0ae679520d632660dfddb571a745d1dd62ac525aabb",
+    "reversal.png": "f153e046dc49efe17f15fc16cda0a4656929ee2da68a5412183bf60127106c1c"
+  }
+}

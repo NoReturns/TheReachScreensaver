@@ -15,9 +15,18 @@ The fixture, report, capture manifest and JSON records form the local
 checkpoint. Large generated media remain local. Private diagnostics stay
 under development/runs. No production or owner visual acceptance follows.
 
-Stage 02 is authorized for virtual panorama continuity, pose-derived detail
-and controlled readiness delays at the same population. Stop for owner
-and Aster review before committing Stage 02 or increasing the population.
+On December 13, 2026 Aster accepted [Stage 02](v18-stage02/REPORT.md)
+as an isolated panorama continuity and resource-readiness experiment.
+The accepted limits include sequential virtual contexts, synthetic
+readiness scheduling, preparation stalls, a regional scale proxy without
+independent cell streaming and visible cloud granularity. Native
+three-monitor performance remains uncertified. The [verification record](v18-stage02/verification.json)
+includes checksums for the locally retained media.
+
+Stage 03 is authorized to establish practical scenic population budgets
+using bounded isolated comparisons. Stop escalating at a clear bottleneck.
+One million is a conditional ceiling. Stop for owner and Aster review
+before committing Stage 03 or starting scientific data work.
 
 ## Current local production and owner checks
 
