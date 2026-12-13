@@ -1,0 +1,101 @@
+{
+  "prepare": {
+    "loadDecode": 67.20000000298023,
+    "ms": 291.80000000447035,
+    "heapBefore": 4287833,
+    "heapAfter": 21109748,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "slices": [
+      {
+        "warm": 106.80000000447035,
+        "target": [
+          2304,
+          1080
+        ],
+        "attributes": 1551120
+      },
+      {
+        "warm": 45.20000000298023,
+        "target": [
+          2304,
+          1080
+        ],
+        "attributes": 1551120
+      },
+      {
+        "warm": 45.5,
+        "target": [
+          2304,
+          1080
+        ],
+        "attributes": 1551120
+      }
+    ]
+  },
+  "cost": {
+    "samples": 40,
+    "p50": 9.700000002980232,
+    "p95": 19.69999999552965,
+    "max": 34.600000001490116,
+    "calls": [
+      2,
+      2,
+      2
+    ],
+    "points": [
+      16860,
+      16860,
+      16860
+    ]
+  },
+  "compare": {
+    "metrics": {
+      "overview": {
+        "peak": 1,
+        "seam": 1,
+        "differ": 2715,
+        "repeat": true
+      },
+      "approach": {
+        "peak": 1,
+        "seam": 1,
+        "differ": 2034,
+        "repeat": true
+      },
+      "interior": {
+        "peak": 1,
+        "seam": 1,
+        "differ": 1200,
+        "repeat": true
+      },
+      "oblique": {
+        "peak": 1,
+        "seam": 1,
+        "differ": 2224,
+        "repeat": true
+      }
+    },
+    "wideCleanup": {
+      "geometries": 0,
+      "textures": 0,
+      "programs": 0
+    }
+  },
+  "close": [
+    {
+      "geometries": 0,
+      "textures": 0,
+      "programs": 0
+    },
+    {
+      "geometries": 0,
+      "textures": 0,
+      "programs": 0
+    },
+    {
+      "geometries": 0,
+      "textures": 0,
+      "programs": 0
+    }
+  ]
+}

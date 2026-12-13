@@ -78,6 +78,17 @@ galaxy and membership qualification. Only the isolated Bootes scientific
 preparation and technical pilot (05B-2A) may proceed. Return for owner
 and Aster review before commit. Artistic development remains separate.
 
+On December 13, 2026 Aster granted technical acceptance to
+[Stage 05B-2A](v18-stage05b-2a/REPORT.md) as an isolated Boötes Void
+scientific and rendering pilot. Acceptance covers the observed corridor,
+scientific preparation, historical radius conventions and conversions,
+and documented survey limitations. The southwest has the strongest
+observational support. The observations do not establish a complete
+void rim. Missing survey coverage must never be shown as physical
+emptiness. Prepared rendering performance remains provisional.
+Artistic and production acceptance remain outstanding. Preserve the
+scientific cache, generated packs and review imagery locally outside Git.
+
 These requirements remain open for V18:
 
 - Live resource preparation.

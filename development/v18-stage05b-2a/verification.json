@@ -1,0 +1,19 @@
+{
+  "rawRowsMatched": 16860,
+  "maxAstropyErrorMpc": 2.9015733632243542e-11,
+  "strict": [
+    124,
+    51,
+    244
+  ],
+  "northeastCells": 124,
+  "excluded": 115,
+  "withinTwoDegrees": 2,
+  "stills": {
+    "overview": "ab9a474a8a6814e516cd7b2712affd4c7d447cd91f6b6bdceddd466d1b528570",
+    "approach": "bd0b9bc92b7cc7bdb7aaff08050c1ef31339468c8dd59073bd6996245c0cff5b",
+    "interior": "4499a070699a57e5c1f8088b80d8fb01f30c9650ec6fce470d39431109ceb7f1",
+    "oblique": "2795d18de5284e425fc21797531ed9382a50cde24075732e58296aad9e8cc550",
+    "coverage": "d9dc32e3b164d7a6a53f9fa1db49e780b50f581293eadb5934dd378193ea366c"
+  }
+}
