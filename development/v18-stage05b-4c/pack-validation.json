@@ -1,0 +1,142 @@
+{
+ "05B-4A local_sheet.pack.bin": {
+  "units and finite values": {
+   "ok": true,
+   "detail": "largest coordinate 8.936 Mpc"
+  },
+  "physical extent": {
+   "ok": true,
+   "detail": "axis 0: 10.15 Mpc, source 10.15, axis 1: 13.75 Mpc, source 13.75, axis 2: 1.259 Mpc, source 1.259"
+  },
+  "spatial distribution": {
+   "ok": true,
+   "detail": "scatter of distance from centre 54.2%, at least 2% expected"
+  },
+  "source reference separations": {
+   "ok": true,
+   "detail": "worst pair error 1.61e-05%"
+  },
+  "brightness order": {
+   "ok": false,
+   "detail": "rank agreement -0.38, rows at one limit 94%"
+  }
+ },
+ "05B-4A filament_hi.pack.bin": {
+  "units and finite values": {
+   "ok": true,
+   "detail": "largest coordinate 800.1 Mpc"
+  },
+  "physical extent": {
+   "ok": false,
+   "detail": "axis 0: 1.68 Mpc, source 0.5285, axis 1: 1.983 Mpc, source 1.732"
+  },
+  "spatial distribution": {
+   "ok": false,
+   "detail": "scatter of distance from centre 1.96e-06%, at least 2% expected"
+  },
+  "source reference separations": {
+   "ok": false,
+   "detail": "worst pair error 517%"
+  }
+ },
+ "05B-4A filament_context.pack.bin": {
+  "units and finite values": {
+   "ok": true,
+   "detail": "largest coordinate 5125 Mpc"
+  },
+  "physical extent": {
+   "ok": false,
+   "detail": "axis 2: 9813 Mpc, source 33.76"
+  },
+  "spatial distribution": {
+   "ok": true,
+   "detail": "scatter of distance from centre 73%, at least 2% expected"
+  }
+ },
+ "05B-4A membership and matching": {
+  "handoff 12 are Council members": {
+   "ok": false,
+   "detail": "not members: Andromeda, M101, M106, M33, M51, NGC 300, NGC 6946"
+  },
+  "production models and stops matched": {
+   "ok": false,
+   "detail": "missing 15 of 30"
+  }
+ },
+ "05B-4B filament members": {
+  "units and finite values": {
+   "ok": true,
+   "detail": "largest coordinate 0.9961 Mpc"
+  },
+  "physical extent": {
+   "ok": true,
+   "detail": "axis 0: 0.5286 Mpc, source 0.5285, axis 1: 1.732 Mpc, source 1.732"
+  },
+  "spatial distribution": {
+   "ok": true,
+   "detail": "scatter of distance from centre 51.3%, at least 2% expected"
+  },
+  "source reference separations": {
+   "ok": true,
+   "detail": "worst pair error 0.00828%"
+  }
+ },
+ "05B-4B filament context": {
+  "units and finite values": {
+   "ok": true,
+   "detail": "largest coordinate 17.61 Mpc"
+  },
+  "physical extent": {
+   "ok": true,
+   "detail": "axis 2: 33.59 Mpc, source 33.76"
+  },
+  "spatial distribution": {
+   "ok": true,
+   "detail": "scatter of distance from centre 33.9%, at least 2% expected"
+  }
+ },
+ "05B-4B Local Sheet": {
+  "units and finite values": {
+   "ok": true,
+   "detail": "largest coordinate 9.665 Mpc"
+  },
+  "physical extent": {
+   "ok": true,
+   "detail": "axis 0: 15.14 Mpc, source 15.14, axis 1: 18.79 Mpc, source 18.79, axis 2: 12.51 Mpc, source 12.51"
+  },
+  "spatial distribution": {
+   "ok": true,
+   "detail": "scatter of distance from centre 41.9%, at least 2% expected"
+  },
+  "source reference separations": {
+   "ok": true,
+   "detail": "worst pair error 0%"
+  },
+  "brightness order": {
+   "ok": true,
+   "detail": "rank agreement 1.00, rows at one limit 2%"
+  }
+ },
+ "05B-4C Local Sheet": {
+  "units and finite values": {
+   "ok": true,
+   "detail": "largest coordinate 9.665 Mpc"
+  },
+  "physical extent": {
+   "ok": true,
+   "detail": "axis 0: 15.14 Mpc, source 15.14, axis 1: 18.79 Mpc, source 18.79, axis 2: 12.51 Mpc, source 12.51"
+  },
+  "spatial distribution": {
+   "ok": true,
+   "detail": "scatter of distance from centre 41.9%, at least 2% expected"
+  },
+  "source reference separations": {
+   "ok": true,
+   "detail": "worst pair error 0%"
+  },
+  "brightness order": {
+   "ok": true,
+   "detail": "rank agreement 1.00, rows at one limit 2%"
+  }
+ }
+}

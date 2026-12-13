@@ -1,0 +1,53 @@
+{
+ "Maffei 1": {
+  "distanceMpc": 3.285,
+  "drawnRadiusKpc": 17.55,
+  "basis": "measured diameter",
+  "measuredDiameterKpc": 22.36,
+  "before": 25.92,
+  "beforeBasis": "estimated from brightness",
+  "ratio": 0.863,
+  "measured": "Diameter 23.4 +/- 1.2 arcmin at 25 B mag/arcsec2, corrected for Galactic extinction. Axis ratio 0.73",
+  "source": "Fingerhut et al. 2003, Table 3 and section 8, from Buta & McCall 1999 photometry",
+  "url": "https://arxiv.org/abs/astro-ph/0301414",
+  "crossCheck2MASS": {
+   "k20RadiusArcsec": 235.3,
+   "halfLightArcsec": 64.81,
+   "drawnRadiusArcsec": 1102.1
+  }
+ },
+ "Maffei 2": {
+  "distanceMpc": 3.44,
+  "drawnRadiusKpc": 9.98,
+  "basis": "equivalent diameter derived from a measured disc scale length",
+  "equivalentDiameterKpc": 12.71,
+  "before": 24.66,
+  "beforeBasis": "estimated from brightness",
+  "ratio": 0.516,
+  "measured": "Disc scale length 118.9 arcsec in B. Barred spiral, isophotes visible to 12 arcmin",
+  "source": "Fingerhut et al. 2007, Table 3, from Buta & McCall 1999",
+  "url": "https://arxiv.org/abs/astro-ph/0610044",
+  "crossCheck2MASS": {
+   "k20RadiusArcsec": 276.4,
+   "halfLightArcsec": 125.48,
+   "drawnRadiusArcsec": 598.5
+  }
+ },
+ "IC 342": {
+  "distanceMpc": 3.362,
+  "drawnRadiusKpc": 20.51,
+  "basis": "equivalent diameter derived from a measured disc scale length",
+  "equivalentDiameterKpc": 26.13,
+  "before": 23.28,
+  "beforeBasis": "estimated from brightness",
+  "ratio": 1.123,
+  "measured": "Single exponential disc, scale length 250 arcsec, from B, V and I photometry",
+  "source": "Herrmann & Ciardullo 2009, section 4, from Buta & McCall 1999 and White & Bothun 2003",
+  "url": "https://arxiv.org/abs/0910.0266",
+  "crossCheck2MASS": {
+   "k20RadiusArcsec": 372.0,
+   "halfLightArcsec": 241.62,
+   "drawnRadiusArcsec": 1258.5
+  }
+ }
+}

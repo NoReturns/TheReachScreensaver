@@ -1,0 +1,216 @@
+{
+ "a3": {
+  "enlargement": 3,
+  "allOnScreen": {
+   "galaxies": 30,
+   "heightToWidth": 0.138,
+   "heightRmsPx": 166
+  },
+  "sheetOnly": {
+   "galaxies": 26,
+   "heightToWidth": 0.109,
+   "heightRmsPx": 137
+  },
+  "largest": [
+   {
+    "key": "IC 342",
+    "radiusPx": 123
+   },
+   {
+    "key": "Maffei 1",
+    "radiusPx": 102.3
+   },
+   {
+    "key": "Maffei 2",
+    "radiusPx": 75.3
+   },
+   {
+    "key": "M81",
+    "radiusPx": 73.6
+   },
+   {
+    "key": "Andromeda",
+    "radiusPx": 43.5
+   }
+  ]
+ },
+ "probes": {
+  "p1": {
+   "enlargement": 4,
+   "allOnScreen": {
+    "galaxies": 43,
+    "heightToWidth": 0.185,
+    "heightRmsPx": 163
+   },
+   "sheetOnly": {
+    "galaxies": 35,
+    "heightToWidth": 0.128,
+    "heightRmsPx": 118
+   },
+   "largest": [
+    {
+     "key": "M83",
+     "radiusPx": 128.2
+    },
+    {
+     "key": "Circinus",
+     "radiusPx": 80.2
+    },
+    {
+     "key": "NGC 5068",
+     "radiusPx": 70.2
+    },
+    {
+     "key": "Centaurus A",
+     "radiusPx": 54.2
+    },
+    {
+     "key": "NGC 4945",
+     "radiusPx": 47.1
+    }
+   ]
+  },
+  "p2": {
+   "enlargement": 4,
+   "allOnScreen": {
+    "galaxies": 39,
+    "heightToWidth": 0.174,
+    "heightRmsPx": 134
+   },
+   "sheetOnly": {
+    "galaxies": 33,
+    "heightToWidth": 0.105,
+    "heightRmsPx": 75
+   },
+   "largest": [
+    {
+     "key": "M106",
+     "radiusPx": 37.7
+    },
+    {
+     "key": "Andromeda",
+     "radiusPx": 26.3
+    },
+    {
+     "key": "IC 342",
+     "radiusPx": 23.8
+    },
+    {
+     "key": "M81",
+     "radiusPx": 23.1
+    },
+    {
+     "key": "M51",
+     "radiusPx": 21.1
+    }
+   ]
+  }
+ },
+ "galaxiesAtLeastRadiusPx": {
+  "1x": {
+   "panorama": {
+    "px10": 5,
+    "px20": 4
+   },
+   "centre": {
+    "px10": 2,
+    "px20": 1
+   }
+  },
+  "2x": {
+   "panorama": {
+    "px10": 15,
+    "px20": 5
+   },
+   "centre": {
+    "px10": 5,
+    "px20": 2
+   }
+  },
+  "3x": {
+   "panorama": {
+    "px10": 21,
+    "px20": 10
+   },
+   "centre": {
+    "px10": 9,
+    "px20": 4
+   }
+  },
+  "4x": {
+   "panorama": {
+    "px10": 25,
+    "px20": 15
+   },
+   "centre": {
+    "px10": 13,
+    "px20": 5
+   }
+  }
+ },
+ "within1Mpc": 35,
+ "offSheet": 25,
+ "trueThicknessToWidth": 0.121,
+ "originalVsRefined4x": {
+  "largestChangeAwayFromTheFourEditedGalaxies": 0
+ },
+ "freshSessionIdentical": {
+  "a3-1x.png": true,
+  "a3-2x.png": true,
+  "a3-3x.png": true,
+  "a3-4x.png": true,
+  "a3-sheet-only.png": true,
+  "centaurus-a.png": true,
+  "p1-sheet-only.png": true,
+  "p1.png": true,
+  "p2-sheet-only.png": true,
+  "p2.png": true
+ },
+ "renderer": {
+  "gpu": [
+   {
+    "count": 60,
+    "position": 60,
+    "measuredNormal": 53
+   },
+   {
+    "count": 60,
+    "position": 60,
+    "measuredNormal": 53
+   },
+   {
+    "count": 60,
+    "position": 60,
+    "measuredNormal": 53
+   }
+  ],
+  "compositions": {
+   "a3": {
+    "peak": 1,
+    "seam": 0,
+    "differ": 48,
+    "clipped": 0,
+    "litPercent": 2.84,
+    "repeat": true,
+    "rebuild": true
+   }
+  }
+ },
+ "cleanup": [
+  {
+   "geometries": 0,
+   "textures": 0,
+   "programs": 0
+  },
+  {
+   "geometries": 0,
+   "textures": 0,
+   "programs": 0
+  },
+  {
+   "geometries": 0,
+   "textures": 0,
+   "programs": 0
+  }
+ ]
+}

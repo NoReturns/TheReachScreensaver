@@ -137,6 +137,22 @@ review evidence locally. These requirements remain open:
 - Mixed-source redistribution clearance.
 - Owner acceptance of real-time motion and physical displays.
 
+On December 13, 2026 the owner and Aster closed Stage 05B-4. Stages
+[05B-4A](v18-stage05b-4a/REPORT.md), [05B-4B](v18-stage05b-4b/REPORT.md) and
+[05B-4C](v18-stage05b-4c/REPORT.md) are technically accepted. **The Local Sheet
+and the Galactic Filament are deferred as destination candidates.** The Local
+Sheet has too few galaxies, in too thick a layer, to look like a sheet. The
+filament reads as a few spirals. Neither may be filled with invented structure.
+The [closeout](v18-stage05b-4c/CLOSEOUT.md) records the reasons, what could reopen
+them, the retained galaxy dimensions and experimental morphology, and the
+unresolved catalogue, rights and scientific limits.
+
+- The 05B-4A display packs are [superseded](v18-stage05b-4c/SUPERSESSION.md) and must not be reused.
+- **Requirement:** every later scientific population must pass the
+  [pack validation checks](v18-stage05b-4c/PACK-VALIDATION.md) before rendering.
+  Label measured, derived, estimated and illustrative values separately.
+- Preserve all compositions, fixtures and findings. Scientific data and media stay local and outside Git.
+
 These requirements remain open for V18:
 
 - Live resource preparation.
@@ -145,6 +161,12 @@ These requirements remain open for V18:
 - End-to-end HDD preparation.
 - Native three-monitor performance.
 - Scientific data redistribution clearance.
+
+### Destination count
+
+Approximately 300 destinations is a flexible development milestone, not a
+mandatory roster size. Add a destination only when its science and presentation
+earn a place. Deferring or rejecting a candidate creates no need to fill its slot.
 
 ## Current local production and owner checks
 
@@ -1674,6 +1696,10 @@ V13 expanded the autonomous voyage to 164 unique destinations and 326 directed r
 The Reach screensaver will supply the astronomical environment and rendering foundation for a future first-person idle and incremental space exploration game. After the curated expansion, research observed galaxy groups and clusters, local and neighbouring superclusters including Laniakea, cosmic filaments, walls and voids, and large-scale cosmic web populations. Deep-universe observations and the cosmic microwave background follow as a separate presentation area.
 
 This work needs a separately designed hierarchical spatial and rendering architecture. It will have its own design and review.
+
+**Future game-design candidate only:** overlays that identify galaxies and other
+objects on screen. This is not a screensaver feature, and no screensaver work on
+it is authorized.
 
 ## Protected state during isolated development
 

@@ -1,0 +1,47 @@
+{
+ "filesBefore": 834,
+ "changed": [],
+ "added": [],
+ "authorizedAddition": [
+  "v18-stage05b-4a/SUPERSEDED.md"
+ ],
+ "perStage": {
+  "v18-stage01": 70,
+  "v18-stage02": 17,
+  "v18-stage03": 13,
+  "v18-stage04a": 28,
+  "v18-stage04b": 31,
+  "v18-stage04c-a": 184,
+  "v18-stage04c-b": 127,
+  "v18-stage05a": 1,
+  "v18-stage05b-1": 6,
+  "v18-stage05b-2a": 36,
+  "v18-stage05b-2b": 154,
+  "v18-stage05b-3a": 46,
+  "v18-stage05b-3b": 58,
+  "v18-stage05b-4a": 15,
+  "v18-stage05b-4b": 48
+ },
+ "repositoriesIdentical": true,
+ "repositories": {
+  "Screensaver": {
+   "head": "e68310223f0c9883c33178a86bc24ebd80e20a20",
+   "branch": "dev/2026-11-15-host-checkpoint",
+   "status": [
+    "?? development/v17.1-planner-sort/",
+    "?? development/v18-stage05b-4a/",
+    "?? development/v18-stage05b-4b/"
+   ],
+   "staged": "",
+   "refs": "2ae620213612620043b6f55fd64da1ea86f8b787bc150a5ccceaf0818814e669"
+  },
+  "Universe": {
+   "head": "2ce7d86678619ae245ac5cf554a254aa6d0232ab",
+   "branch": "dev/2026-11-15-rendering-checkpoint",
+   "status": [],
+   "staged": "",
+   "refs": "ee4e76d40b34bb6fef4c34ddbeb8d93bb55d890f513d078a7d3573407247a6a8"
+  }
+ },
+ "comaScene": "64e5443855ec1d94b9f962c58a57c73e192638e4a7a5236b1b7ae7a878976591"
+}

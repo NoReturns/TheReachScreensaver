@@ -1,0 +1,35 @@
+{
+  "stage": "05B-4A",
+  "comaBaseline": {
+    "stage": "05B-3B",
+    "artisticAcceptance": "2026-12-13 per REPORT.md and REACH-DEVELOPMENT-ROADMAP.md",
+    "populationGalaxies": 1094,
+    "sceneSha256": "64e5443855ec1d94b9f962c58a57c73e192638e4a7a5236b1b7ae7a878976591",
+    "expectedSceneSha256": "64e5443855ec1d94b9f962c58a57c73e192638e4a7a5236b1b7ae7a878976591",
+    "matchesAcceptedScene": true
+  },
+  "localSheet": {
+    "rows": 60,
+    "giants": 38,
+    "councilGiants": 12,
+    "productionMatches": 15,
+    "packBytes": 1008,
+    "diagnostic": "media/local_sheet_diagnostics.png"
+  },
+  "filament": {
+    "hiMembers": 14,
+    "desiContext": 315,
+    "contextPackBytes": 17640,
+    "hiPackBytes": 784,
+    "diagnostic": "media/filament_diagnostics.png"
+  },
+  "archiveOutages": [
+    "VizieR/HEASARC/EDD Karachentsev 2013 (869 galaxies) unreachable 2026-12-13"
+  ],
+  "cosmology": {
+    "H0": 70.0,
+    "Om": 0.3,
+    "Ol": 0.7
+  },
+  "rightsPointer": "C:\\Storage\\Screensaver\\development\\v18-stage05b-1\\RIGHTS.md"
+}

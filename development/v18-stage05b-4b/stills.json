@@ -1,0 +1,337 @@
+{
+ "stills": {
+  "a1": {
+   "file": "media/a1-our-galactic-neighbourhood.png",
+   "scale": "true scale",
+   "onScreen": 24,
+   "named": 24,
+   "context": 0,
+   "annulus12": 6,
+   "resolved5px": 11,
+   "resolvedPerDisplay": [
+    3,
+    4,
+    4
+   ],
+   "largest": [
+    {
+     "key": "Andromeda",
+     "radiusPx": 124.6,
+     "mpc": 0.424
+    },
+    {
+     "key": "M33",
+     "radiusPx": 88.3,
+     "mpc": 0.33
+    },
+    {
+     "key": "Milky Way",
+     "radiusPx": 55.5,
+     "mpc": 0.801
+    },
+    {
+     "key": "IC 342",
+     "radiusPx": 14.5,
+     "mpc": 3.095
+    }
+   ],
+   "offScreenNamed": [
+    "Centaurus A",
+    "Circinus",
+    "Maffei 1",
+    "Maffei 2",
+    "NGC 253",
+    "NGC 4945"
+   ]
+  },
+  "a2": {
+   "file": "media/a2-council-of-giants.png",
+   "scale": "galaxies enlarged 4x",
+   "onScreen": 47,
+   "named": 47,
+   "context": 0,
+   "annulus12": 12,
+   "resolved5px": 47,
+   "resolvedPerDisplay": [
+    4,
+    33,
+    10
+   ],
+   "largest": [
+    {
+     "key": "NGC 253",
+     "radiusPx": 63.8,
+     "mpc": 3.203
+    },
+    {
+     "key": "Andromeda",
+     "radiusPx": 52.8,
+     "mpc": 3.568
+    },
+    {
+     "key": "Maffei 1",
+     "radiusPx": 48.7,
+     "mpc": 3.038
+    },
+    {
+     "key": "Maffei 2",
+     "radiusPx": 48,
+     "mpc": 3.083
+    }
+   ],
+   "offScreenNamed": []
+  },
+  "a3": {
+   "file": "media/a3-edge-of-the-sheet.png",
+   "scale": "galaxies enlarged 4x",
+   "onScreen": 30,
+   "named": 30,
+   "context": 0,
+   "annulus12": 12,
+   "resolved5px": 30,
+   "resolvedPerDisplay": [
+    5,
+    18,
+    7
+   ],
+   "largest": [
+    {
+     "key": "Maffei 2",
+     "radiusPx": 194.8,
+     "mpc": 1.194
+    },
+    {
+     "key": "Maffei 1",
+     "radiusPx": 158.1,
+     "mpc": 1.277
+    },
+    {
+     "key": "IC 342",
+     "radiusPx": 146.1,
+     "mpc": 0.792
+    },
+    {
+     "key": "M81",
+     "radiusPx": 98.1,
+     "mpc": 1.818
+    }
+   ],
+   "offScreenNamed": []
+  },
+  "b1": {
+   "file": "media/b1-along-the-thread.png",
+   "scale": "galaxies enlarged 2x",
+   "onScreen": 63,
+   "named": 14,
+   "context": 49,
+   "annulus12": 0,
+   "resolved5px": 30,
+   "resolvedPerDisplay": [
+    10,
+    19,
+    1
+   ],
+   "largest": [
+    {
+     "key": "HI-14",
+     "radiusPx": 243,
+     "mpc": 0.128
+    },
+    {
+     "key": "HI-13",
+     "radiusPx": 60.1,
+     "mpc": 0.386
+    },
+    {
+     "key": "HI-12",
+     "radiusPx": 43.4,
+     "mpc": 0.544
+    },
+    {
+     "key": "HI-11",
+     "radiusPx": 35.9,
+     "mpc": 0.707
+    }
+   ],
+   "offScreenNamed": []
+  },
+  "b2": {
+   "file": "media/b2-across-the-thread.png",
+   "scale": "galaxies enlarged 3x",
+   "onScreen": 45,
+   "named": 14,
+   "context": 31,
+   "annulus12": 0,
+   "resolved5px": 15,
+   "resolvedPerDisplay": [
+    5,
+    7,
+    3
+   ],
+   "largest": [
+    {
+     "key": "HI-06",
+     "radiusPx": 108.8,
+     "mpc": 0.575
+    },
+    {
+     "key": "HI-11",
+     "radiusPx": 71,
+     "mpc": 0.726
+    },
+    {
+     "key": "HI-07",
+     "radiusPx": 69.1,
+     "mpc": 0.425
+    },
+    {
+     "key": "HI-14",
+     "radiusPx": 65.5,
+     "mpc": 1.221
+    }
+   ],
+   "offScreenNamed": []
+  },
+  "b3": {
+   "file": "media/b3-within-the-filament.png",
+   "scale": "true scale",
+   "onScreen": 49,
+   "named": 9,
+   "context": 40,
+   "annulus12": 0,
+   "resolved5px": 10,
+   "resolvedPerDisplay": [
+    0,
+    8,
+    2
+   ],
+   "largest": [
+    {
+     "key": "HI-06",
+     "radiusPx": 235.9,
+     "mpc": 0.115
+    },
+    {
+     "key": "HI-07",
+     "radiusPx": 70,
+     "mpc": 0.267
+    },
+    {
+     "key": "HI-08",
+     "radiusPx": 64.6,
+     "mpc": 0.193
+    },
+    {
+     "key": "HI-11",
+     "radiusPx": 18.6,
+     "mpc": 0.701
+    }
+   ],
+   "offScreenNamed": [
+    "HI-01",
+    "HI-02",
+    "HI-03",
+    "HI-04",
+    "HI-05"
+   ]
+  }
+ },
+ "renderer": {
+  "sheet": {
+   "gpu": [
+    {
+     "count": 60,
+     "position": 60,
+     "measuredNormal": 53
+    },
+    {
+     "count": 60,
+     "position": 60,
+     "measuredNormal": 53
+    },
+    {
+     "count": 60,
+     "position": 60,
+     "measuredNormal": 53
+    }
+   ],
+   "compositions": {
+    "a1": {
+     "peak": 1,
+     "seam": 0,
+     "differ": 19,
+     "clipped": 0,
+     "litPercent": 0.99,
+     "repeat": true,
+     "rebuild": true
+    },
+    "a2": {
+     "peak": 1,
+     "seam": 0,
+     "differ": 17,
+     "clipped": 0,
+     "litPercent": 0.97,
+     "repeat": true,
+     "rebuild": true
+    },
+    "a3": {
+     "peak": 1,
+     "seam": 0,
+     "differ": 366,
+     "clipped": 0,
+     "litPercent": 5,
+     "repeat": true,
+     "rebuild": true
+    }
+   }
+  },
+  "filament": {
+   "gpu": [
+    {
+     "count": 326,
+     "position": 326,
+     "measuredNormal": 0
+    },
+    {
+     "count": 326,
+     "position": 326,
+     "measuredNormal": 0
+    },
+    {
+     "count": 326,
+     "position": 326,
+     "measuredNormal": 0
+    }
+   ],
+   "compositions": {
+    "b1": {
+     "peak": 1,
+     "seam": 1,
+     "differ": 83,
+     "clipped": 0,
+     "litPercent": 1.98,
+     "repeat": true,
+     "rebuild": true
+    },
+    "b2": {
+     "peak": 1,
+     "seam": 1,
+     "differ": 496,
+     "clipped": 0,
+     "litPercent": 1.96,
+     "repeat": true,
+     "rebuild": true
+    },
+    "b3": {
+     "peak": 1,
+     "seam": 0,
+     "differ": 15,
+     "clipped": 0,
+     "litPercent": 3.16,
+     "repeat": true,
+     "rebuild": true
+    }
+   }
+  }
+ }
+}
