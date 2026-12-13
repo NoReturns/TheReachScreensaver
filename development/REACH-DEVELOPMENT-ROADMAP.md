@@ -20,6 +20,22 @@ limitations, deferred improvements and local-only distribution boundary.
 The local171 columns in the [register](remediation04-stage04d/acceptance.csv)
 preserve the review dispositions. Earlier gates below are historical.
 
+## V17.1 journey camera alignment - accepted locally
+
+On December 13, 2026, Aster granted technical acceptance and the owner
+granted visual acceptance for [Option B](REACH-V17.1-JOURNEY-CAMERA-ALIGNMENT.md).
+Departure pivots immediately. NEXT aligns over 20% of the flight, capped
+at 12 seconds. The installed Local RC1 package remains unchanged.
+
+### Open validation backlog
+
+- Journey test fixture. Restore coverage in Universe
+  `scripts/test-reach-journey.mjs`. Its mock lacks `universe.system()`,
+  so `captureNearEarth()` fails on both the original and accepted code.
+- Luhman 16 checkpoint. Investigate why both parsers reject a synthetic
+  departure from Alpha Centauri AB toward `l-v17-luhman16`. Determine
+  whether the fixture represents a valid saved journey before changing validation.
+
 ## Previous production release - V17
 
 **V17 was the previous production version.** It was installed on December 5, 2026, and Aster accepted the installation the same day. V17 had **250 unique destinations**, **498 directed legs** and Hercules A as the current turnaround at jump token **176**, immediately after Hoag's Object. The modeled midpoint round trip is **3 days, 8 hours, 34 minutes, 44 seconds**. This completes the initial 250-destination milestone.
