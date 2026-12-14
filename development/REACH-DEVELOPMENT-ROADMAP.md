@@ -168,6 +168,33 @@ Approximately 300 destinations is a flexible development milestone, not a
 mandatory roster size. Add a destination only when its science and presentation
 earn a place. Deferring or rejecting a candidate creates no need to fill its slot.
 
+### Destination expansion plan - accepted at planning level
+
+On December 14, 2026 the two catalogue gap analyses were merged into the
+[V18 destination expansion plan](v18-destination-consolidation/README.md). Broad
+destination discovery is closed. Aster accepted the consolidation at planning level the same
+day. Preserve its register, commitments, conditional classifications, reserves and deferrals.
+Implementation, route, timing and catalogue changes each need separate authorization.
+
+- The owner supports two planned additions: **TRAPPIST-1** and **Tabby's Star**.
+- Production stays at 250. With Coma and the two finale landmarks, commitments reach 255.
+- The plan recommends 27 more destinations and holds 24 as conditional. Those are proposals only.
+- Boötes Void and six other [upgrades](v18-destination-consolidation/UPGRADES.md) add no destinations.
+- The Local Sheet and the Galactic Filament stay deferred.
+- See the [register](v18-destination-consolidation/REGISTER.md),
+  [distance order and proposed slots](v18-destination-consolidation/DISTANCE-PLAN.md) and
+  [implementation batches](v18-destination-consolidation/IMPLEMENTATION.md).
+- **Batch 1 is authorized for isolated implementation only:** WD 1856+534 b, TRAPPIST-1 and
+  Kepler-16 b. Integration would bring production to 253 and needs separate authorization.
+- Route optimization and finale design follow once the roster is settled.
+
+### Stellar rendering overhaul - future, not started
+
+The owner's recording, kept locally at `artifacts/Sun-SolarActivity.mp4`, is the visual
+benchmark for a future shared stellar renderer. It is a reference only, never a source of assets.
+The [stellar direction record](v18-destination-consolidation/STELLAR-DIRECTION.md) holds the goals,
+file checksum and the stars to judge against it. The overhaul needs its own authorization.
+
 ## Current local production and owner checks
 
 **V17.1 Local RC3 was installed on December 13, 2026** for

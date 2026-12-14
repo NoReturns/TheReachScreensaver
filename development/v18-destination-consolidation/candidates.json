@@ -1,0 +1,1597 @@
+[
+ {
+  "key": "didymos",
+  "name": "Didymos and Dimorphos",
+  "identifier": "65803 Didymos",
+  "classification": "Binary near-Earth asteroid",
+  "region": "solar",
+  "disposition": "recommended",
+  "batch": 2,
+  "afterStop": "deimos",
+  "barycentricIcrfKm": [
+   159795259.2291775,
+   -9390716.328249218,
+   -14257710.70002479
+  ],
+  "distanceUncertainty": "Orbit well determined; range changes from under 0.1 to about 3.3 au",
+  "coordinateSource": "JPL Horizons vector at JD 2461378.0 TDB, barycentric ICRF km",
+  "coordinateConfidence": "High",
+  "anchor": "System barycentre, live ephemeris",
+  "dependencies": [
+   "Small-body kit",
+   "New ephemeris provider",
+   "Hera shape data and rights"
+  ],
+  "reason": "First binary asteroid and first body whose orbit people changed",
+  "concept": "The small moon tumbles past its parent among drifting boulders",
+  "nearestExisting": "Arrokoth, 67P",
+  "references": [
+   "https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos"
+  ],
+  "claudeScore": "4.70 (5·5·5·5·4·3)",
+  "codexScore": null
+ },
+ {
+  "key": "bennu",
+  "name": "Bennu",
+  "identifier": "101955 Bennu",
+  "classification": "Active rubble-pile asteroid",
+  "region": "solar",
+  "disposition": "conditional",
+  "batch": 2,
+  "afterStop": "deimos",
+  "barycentricIcrfKm": [
+   17486230.54936852,
+   -171772643.3996208,
+   -97029253.95483391
+  ],
+  "distanceUncertainty": "Orbit very well determined; range changes from near zero to about 2.4 au",
+  "coordinateSource": "JPL Horizons vector at JD 2461378.0 TDB, barycentric ICRF km",
+  "coordinateConfidence": "High",
+  "anchor": "Body centre, live ephemeris",
+  "dependencies": [
+   "Small-body kit",
+   "Ballistic particles"
+  ],
+  "reason": "Overlaps Didymos. Accept only if particle ejection gives a clearly different scene",
+  "concept": "Stones leap from the surface and some fall back",
+  "nearestExisting": "Didymos candidate, 67P",
+  "references": [
+   "https://www.nasa.gov/missions/nasas-osiris-rex-mission-explains-bennus-mysterious-particle-events/"
+  ],
+  "claudeScore": "3.90 (4·4·3·4·5·4)",
+  "codexScore": null
+ },
+ {
+  "key": "kleopatra",
+  "name": "Kleopatra",
+  "identifier": "216 Kleopatra",
+  "classification": "Dog-bone asteroid with two moons",
+  "region": "solar",
+  "disposition": "conditional",
+  "batch": 2,
+  "afterStop": "ceres",
+  "barycentricIcrfKm": [
+   213713734.9836678,
+   -328603510.7375122,
+   -45032310.81375437
+  ],
+  "distanceUncertainty": "Orbit well determined; range about 1.1 to 4.5 au",
+  "coordinateSource": "JPL Horizons vector at JD 2461378.0 TDB, barycentric ICRF km",
+  "coordinateConfidence": "High",
+  "anchor": "Body centre, live ephemeris",
+  "dependencies": [
+   "Small-body kit"
+  ],
+  "reason": "Shape is good but surface texture is unknown. Needs a shape test against Arrokoth",
+  "concept": "A huge fast-turning silhouette with two small companions",
+  "nearestExisting": "Arrokoth, Vesta",
+  "references": [
+   "https://eso.org/public/news/eso2113/"
+  ],
+  "claudeScore": "3.80 (4·3·4·4·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "daphnis",
+  "name": "Daphnis",
+  "identifier": "Saturn XXXV",
+  "classification": "Ring-gap moon",
+  "region": "solar",
+  "disposition": "conditional",
+  "batch": 2,
+  "afterStop": "saturn",
+  "proxy": "saturn",
+  "distanceUncertainty": "Follows Saturn; orbit radius about 136,500 km",
+  "coordinateSource": "Saturn's frozen project vector. Horizons has no Daphnis ephemeris after 17 Jan 2018",
+  "coordinateConfidence": "Medium",
+  "anchor": "Saturn-relative orbit with modeled phase",
+  "dependencies": [
+   "Vertical ring relief"
+  ],
+  "reason": "Needs a visual test of vertical ring waves before acceptance",
+  "concept": "Standing waves in the ring edge throw long shadows across three displays",
+  "nearestExisting": "Saturn",
+  "references": [
+   "https://science.nasa.gov/resource/daphnis-waves/"
+  ],
+  "claudeScore": "4.10 (5·3·4·5·4·3)",
+  "codexScore": "Tier C, unscored"
+ },
+ {
+  "key": "hyperion",
+  "name": "Hyperion",
+  "identifier": "Saturn VII",
+  "classification": "Porous, chaotically rotating moon",
+  "region": "solar",
+  "disposition": "recommended",
+  "batch": 2,
+  "afterStop": "titan",
+  "barycentricIcrfKm": [
+   1370915080.529807,
+   314712061.0676615,
+   70221577.0654018
+  ],
+  "distanceUncertainty": "Orbit well determined; range about 8 to 11 au",
+  "coordinateSource": "JPL Horizons vector at JD 2461378.0 TDB, barycentric ICRF km",
+  "coordinateConfidence": "High",
+  "anchor": "Body centre, live ephemeris",
+  "dependencies": [
+   "Small-body kit",
+   "New ephemeris provider",
+   "Shape data rights"
+  ],
+  "reason": "Most unusual nearby surface, with no fixed day",
+  "concept": "A giant sponge tumbles through raking sunlight",
+  "nearestExisting": "Phobos, Mimas",
+  "references": [
+   "https://www.nature.com/articles/nature05779",
+   "https://science.nasa.gov/saturn/moons/hyperion/"
+  ],
+  "claudeScore": "4.35 (5·3·5·4·5·4)",
+  "codexScore": null,
+  "note": "Not the Hyperion proto-supercluster, which stays deferred."
+ },
+ {
+  "key": "3i-atlas",
+  "name": "3I/ATLAS",
+  "identifier": "C/2025 N1",
+  "classification": "Interstellar comet",
+  "region": "solar",
+  "disposition": "recommended",
+  "batch": 3,
+  "afterStop": "iapetus",
+  "barycentricIcrfKm": [
+   -413407060.665749,
+   1923390023.589374,
+   708047542.5232782
+  ],
+  "distanceUncertainty": "Path well determined; it recedes about 12 au each year",
+  "coordinateSource": "JPL Horizons vector at JD 2461378.0 TDB, barycentric ICRF km",
+  "coordinateConfidence": "High",
+  "anchor": "Owner choice: live outbound position, or the labelled perihelion epoch of 29 Oct 2025",
+  "dependencies": [
+   "Hyperbolic ephemeris",
+   "Comet coma and tail"
+  ],
+  "reason": "First visitor from outside the Solar System in the catalogue",
+  "concept": "A comet crosses the Solar System once and never returns",
+  "nearestExisting": "Halley, 67P",
+  "references": [
+   "https://arxiv.org/abs/2601.21569"
+  ],
+  "claudeScore": "4.20 (4·5·5·4·3·3)",
+  "codexScore": null
+ },
+ {
+  "key": "chariklo",
+  "name": "Chariklo",
+  "identifier": "10199 Chariklo",
+  "classification": "Ringed Centaur",
+  "region": "solar",
+  "disposition": "recommended",
+  "batch": 2,
+  "afterStop": "halley",
+  "barycentricIcrfKm": [
+   2145018561.922661,
+   -1562688712.650872,
+   -163043279.1420569
+  ],
+  "distanceUncertainty": "Orbit well determined; range about 12 to 19.5 au",
+  "coordinateSource": "JPL Horizons vector at JD 2461378.0 TDB, barycentric ICRF km",
+  "coordinateConfidence": "High",
+  "anchor": "Body centre, live ephemeris",
+  "dependencies": [
+   "Small-body kit",
+   "Existing narrow rings"
+  ],
+  "reason": "First small body with rings as the subject",
+  "concept": "Razor-thin rings cross a background star",
+  "nearestExisting": "Saturn, Uranus, Haumea",
+  "references": [
+   "https://arxiv.org/abs/2510.06366",
+   "https://arxiv.org/pdf/2411.07026"
+  ],
+  "claudeScore": "4.10 (4·4·5·4·3·4)",
+  "codexScore": null
+ },
+ {
+  "key": "2i-borisov",
+  "name": "2I/Borisov",
+  "identifier": "C/2019 Q4",
+  "classification": "Interstellar comet",
+  "region": "solar",
+  "disposition": "conditional",
+  "batch": 3,
+  "afterStop": "pioneer10",
+  "barycentricIcrfKm": [
+   93857365.52980678,
+   -4401795437.570137,
+   -6016627598.384485
+  ],
+  "distanceUncertainty": "Path well determined; it recedes about 7 au each year",
+  "coordinateSource": "JPL Horizons vector at JD 2461378.0 TDB, barycentric ICRF km",
+  "coordinateConfidence": "High",
+  "anchor": "Owner choice: live outbound position, or the labelled perihelion epoch of 8 Dec 2019",
+  "dependencies": [
+   "Hyperbolic ephemeris",
+   "Comet coma and tail"
+  ],
+  "reason": "Same encounter type as 3I/ATLAS. Accept only as a contrasting pair",
+  "concept": "An ordinary-looking comet from another star",
+  "nearestExisting": "3I/ATLAS candidate, Halley",
+  "references": [
+   "https://arxiv.org/abs/1912.05422v1",
+   "https://science.nasa.gov/missions/hubble/interstellar-comet-2iborisov-swings-past-sun/"
+  ],
+  "claudeScore": null,
+  "codexScore": 4.25
+ },
+ {
+  "key": "local-bubble",
+  "name": "Local Bubble",
+  "identifier": "Local Bubble",
+  "classification": "Supernova-blown cavity around the Sun",
+  "region": "near",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "voyager1",
+  "proxy": "sun",
+  "distanceUncertainty": "Shell radius 165 ± 6 pc; the Sun lies near its centre",
+  "coordinateSource": "Literature geometry. No point coordinate applies",
+  "coordinateConfidence": "Low",
+  "anchor": "Sun-centred viewpoint looking outward. The centre offset is still to be sourced",
+  "dependencies": [
+   "Faint extended gas",
+   "3D dust data and rights",
+   "Nested-viewpoint decision"
+  ],
+  "reason": "An inside-out viewpoint surrounds existing stops, and the gas is faint",
+  "concept": "Young star-forming clouds line the wall in every direction",
+  "nearestExisting": "Radcliffe Wave",
+  "references": [
+   "https://pubmed.ncbi.nlm.nih.gov/35022612/",
+   "https://arxiv.org/abs/2403.04961"
+  ],
+  "claudeScore": "4.15 (4·5·5·3·4·3)",
+  "codexScore": null
+ },
+ {
+  "key": "altair",
+  "name": "Altair",
+  "identifier": "HD 187642",
+  "classification": "Oblate, gravity-darkened star",
+  "region": "near",
+  "disposition": "recommended",
+  "batch": 6,
+  "afterStop": "star:c80155",
+  "raDeg": 297.696,
+  "decDeg": 8.868,
+  "distancePc": 5.13,
+  "distanceUncertainty": "± 0.02 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Stellar overhaul",
+   "Oblate star geometry"
+  ],
+  "reason": "First visibly flattened star with a directly imaged surface",
+  "concept": "Bright poles and a darker equator on a spinning oval",
+  "nearestExisting": "Vega, which is seen nearly pole-on",
+  "references": [
+   "https://ui.adsabs.harvard.edu/abs/2007Sci...317..342M/abstract"
+  ],
+  "claudeScore": "4.35 (4·5·5·3·5·4)",
+  "codexScore": null,
+  "note": "Achernar is the alternate. Choose one."
+ },
+ {
+  "key": "fomalhaut",
+  "name": "Fomalhaut",
+  "identifier": "Alpha Piscis Austrini",
+  "classification": "Colliding debris belts",
+  "region": "near",
+  "disposition": "recommended",
+  "batch": 4,
+  "afterStop": "star:c7458",
+  "raDeg": 344.413,
+  "decDeg": -29.622,
+  "distancePc": 7.703,
+  "distanceUncertainty": "± 0.03 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Debris-disc extensions",
+   "Timed dust clouds"
+  ],
+  "reason": "Not selected for V17. Reopened for a documented reason: a second collision cloud seen in 2023",
+  "concept": "One collision cloud fades as another appears in an off-centre ring",
+  "nearestExisting": "PDS 70, Beta Pictoris candidate",
+  "references": [
+   "https://arxiv.org/abs/2512.15861",
+   "https://esahubble.org/news/heic2512/"
+  ],
+  "claudeScore": "4.10 (4·4·4·4·5·4)",
+  "codexScore": 3.55
+ },
+ {
+  "key": "au-mic",
+  "name": "AU Microscopii",
+  "identifier": "HD 197481",
+  "classification": "Flaring star with moving disc features",
+  "region": "near",
+  "disposition": "conditional",
+  "batch": 6,
+  "afterStop": "star:c83130",
+  "raDeg": 311.2897,
+  "decDeg": -31.3409,
+  "distancePc": 9.714,
+  "distanceUncertainty": "± 0.002 pc (parallax 102.943 ± 0.023 mas)",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Debris-disc extensions",
+   "Stellar flares"
+  ],
+  "reason": "A second edge-on debris disc. The outward ripples and flares must separate it from Beta Pictoris",
+  "concept": "Ripples race outward at 4 to 12 km/s beside a young flaring star",
+  "nearestExisting": "Beta Pictoris candidate",
+  "references": [
+   "https://www.arxiv.org/pdf/1803.05354"
+  ],
+  "claudeScore": null,
+  "codexScore": 3.6
+ },
+ {
+  "key": "trappist-1",
+  "name": "TRAPPIST-1",
+  "identifier": "2MASS J23062928-0502285",
+  "classification": "Seven-planet system",
+  "region": "near",
+  "disposition": "owner-supported",
+  "batch": 1,
+  "afterStop": "star:c83130",
+  "raDeg": 346.622,
+  "decDeg": -5.041,
+  "distancePc": 12.467,
+  "distanceUncertainty": "± 0.011 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "System barycentre, with an observation position near planet e",
+  "dependencies": [
+   "Multi-planet orbit clock",
+   "Existing spheres and transits"
+  ],
+  "reason": "Owner-supported",
+  "concept": "Sister planets hang as visible discs across three displays and cross the star",
+  "nearestExisting": "HR 8799, Proxima",
+  "references": [
+   "https://arxiv.org/abs/2509.05407",
+   "https://arxiv.org/abs/2110.03340",
+   "https://science.nasa.gov/missions/webb/nasa-webb-looks-at-earth-sized-habitable-zone-exoplanet-trappist-1-e/"
+  ],
+  "claudeScore": "4.50 (4·5·5·4·4·5)",
+  "codexScore": 3.7
+ },
+ {
+  "key": "55-cnc-e",
+  "name": "55 Cancri e",
+  "identifier": "Janssen",
+  "classification": "Ultra-hot rocky planet",
+  "region": "near",
+  "disposition": "conditional",
+  "batch": 1,
+  "afterStop": "star:c49269",
+  "raDeg": 133.149,
+  "decDeg": 28.331,
+  "distancePc": 12.587,
+  "distanceUncertainty": "± 0.007 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Host-star system, framed on the planet",
+  "dependencies": [
+   "Molten surface"
+  ],
+  "reason": "Atmosphere and surface are unsettled. Needs an honest visual treatment",
+  "concept": "A star fills the sky above a possibly molten world",
+  "nearestExisting": "WASP-121 b",
+  "references": [
+   "https://arxiv.org/abs/2405.04744",
+   "https://arxiv.org/abs/2407.12898"
+  ],
+  "claudeScore": "4.00 (4·4·5·4·3·3)",
+  "codexScore": null
+ },
+ {
+  "key": "beta-pic",
+  "name": "Beta Pictoris",
+  "identifier": "HD 39060",
+  "classification": "Edge-on debris disc with two planets",
+  "region": "near",
+  "disposition": "recommended",
+  "batch": 4,
+  "afterStop": "star:c19796",
+  "raDeg": 86.821,
+  "decDeg": -51.067,
+  "distancePc": 19.63,
+  "distanceUncertainty": "± 0.06 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Debris-disc extensions",
+   "Comet transits"
+  ],
+  "reason": "Strongest debris disc for a wide display",
+  "concept": "A blade of light spans three displays while comets cross the star",
+  "nearestExisting": "PDS 70, HR 8799",
+  "references": [
+   "https://science.nasa.gov/missions/webb/nasas-webb-discovers-dusty-cats-tail-in-beta-pictoris-system",
+   "https://arxiv.org/abs/2401.05271"
+  ],
+  "claudeScore": "4.55 (5·5·4·4·5·4)",
+  "codexScore": null
+ },
+ {
+  "key": "wd-1856",
+  "name": "WD 1856+534 b",
+  "identifier": "WD 1856+534",
+  "classification": "Giant planet of a white dwarf",
+  "region": "near",
+  "disposition": "recommended",
+  "batch": 1,
+  "afterStop": "star:c83130",
+  "raDeg": 284.414,
+  "decDeg": 53.509,
+  "distancePc": 24.757,
+  "distanceUncertainty": "± 0.03 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "System barycentre, framed on planet and star",
+  "dependencies": [
+   "Existing planet, star and eclipse methods"
+  ],
+  "reason": "The planet dwarfs its own star, at low cost",
+  "concept": "A Jupiter-size world almost hides an Earth-size sun",
+  "nearestExisting": "WASP-121 b, Sirius",
+  "references": [
+   "https://arxiv.org/abs/2504.16982",
+   "https://science.nasa.gov/missions/webb/nasas-webb-studies-how-planet-survived-death-of-its-star/"
+  ],
+  "claudeScore": "4.55 (5·4·5·4·4·5)",
+  "codexScore": null
+ },
+ {
+  "key": "algol",
+  "name": "Algol",
+  "identifier": "Beta Persei",
+  "classification": "Eclipsing triple with a magnetic loop",
+  "region": "near",
+  "disposition": "recommended",
+  "batch": 6,
+  "afterStop": "l-v17-hr8799",
+  "raDeg": 47.042,
+  "decDeg": 40.956,
+  "distancePc": 27.57,
+  "distanceUncertainty": "± 1.1 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Close-pair barycentre",
+  "dependencies": [
+   "Stellar overhaul",
+   "Close-binary kit"
+  ],
+  "reason": "Classic eclipses joined by a resolved coronal loop",
+  "concept": "Two close stars eclipse under a magnetic arch",
+  "nearestExisting": "Epsilon Aurigae, VFTS 352",
+  "references": [
+   "https://arxiv.org/abs/1104.5005",
+   "https://arxiv.org/abs/1205.0754"
+  ],
+  "claudeScore": "4.35 (4·5·4·5·5·3)",
+  "codexScore": null
+ },
+ {
+  "key": "ek-dra",
+  "name": "EK Draconis",
+  "identifier": "HD 129333",
+  "classification": "Superflaring young Sun",
+  "region": "near",
+  "disposition": "recommended",
+  "batch": 6,
+  "afterStop": "star:c83130",
+  "raDeg": 219.751,
+  "decDeg": 64.292,
+  "distancePc": 34.404,
+  "distanceUncertainty": "± 0.03 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Stellar overhaul with flares and filaments"
+  ],
+  "reason": "Shows our Sun in its violent youth",
+  "concept": "A superflare throws a huge filament into space",
+  "nearestExisting": "Sun",
+  "references": [
+   "https://arxiv.org/abs/2510.22110",
+   "https://link.springer.com/10.1038/s41550-021-01532-8"
+  ],
+  "claudeScore": "4.10 (5·4·4·5·3·2)",
+  "codexScore": null
+ },
+ {
+  "key": "zeta-and",
+  "name": "Zeta Andromedae",
+  "identifier": "HD 4502",
+  "classification": "Spotted, stretched giant star",
+  "region": "near",
+  "disposition": "conditional",
+  "batch": 6,
+  "afterStop": "star:c19796",
+  "raDeg": 11.835,
+  "decDeg": 24.267,
+  "distancePc": 55.53,
+  "distanceUncertainty": "± 0.5 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Close-pair barycentre",
+  "dependencies": [
+   "Stellar overhaul",
+   "Observed spot map"
+  ],
+  "reason": "Judge after the overhaul, against EK Draconis and Altair",
+  "concept": "Dark patches drift past a vast polar spot",
+  "nearestExisting": "Betelgeuse",
+  "references": [
+   "https://arxiv.org/abs/2603.18144"
+  ],
+  "claudeScore": "4.00 (4·4·4·4·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "kepler-16",
+  "name": "Kepler-16 b",
+  "identifier": "Kepler-16",
+  "classification": "Planet orbiting two stars",
+  "region": "near",
+  "disposition": "recommended",
+  "batch": 1,
+  "afterStop": "star:c10818",
+  "raDeg": 289.076,
+  "decDeg": 51.757,
+  "distancePc": 75.3,
+  "distanceUncertainty": "± 0.2 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Stellar barycentre, with an observation position near the planet",
+  "dependencies": [
+   "Multi-planet orbit clock",
+   "Two-star lighting"
+  ],
+  "reason": "First planet with two suns",
+  "concept": "Double shadows and double sunsets change over 41 days",
+  "nearestExisting": "Alpha Centauri A/B",
+  "references": [
+   "https://arxiv.org/abs/1109.3432"
+  ],
+  "claudeScore": "4.10 (4·4·4·4·4·5)",
+  "codexScore": null
+ },
+ {
+  "key": "ss-cyg",
+  "name": "SS Cygni",
+  "identifier": "SS Cyg",
+  "classification": "Dwarf nova",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 7,
+  "afterStop": "star:c10818",
+  "raDeg": 325.678,
+  "decDeg": 43.586,
+  "distancePc": 114,
+  "distanceUncertainty": "± 2 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; radio-parallax distance",
+  "coordinateConfidence": "High",
+  "anchor": "Binary barycentre",
+  "dependencies": [
+   "Existing accretion disc",
+   "Brightness wave"
+  ],
+  "reason": "First disc that fills and flashes repeatedly",
+  "concept": "A disc brightens every seven to eight weeks, then drains",
+  "nearestExisting": "AR Scorpii",
+  "references": [
+   "https://arxiv.org/abs/1305.5846"
+  ],
+  "claudeScore": "4.15 (4·4·4·5·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "hl-tau",
+  "name": "HL Tauri",
+  "identifier": "HL Tau",
+  "classification": "Grooved planet-forming disc",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 4,
+  "afterStop": "l-pleiades",
+  "raDeg": 67.91,
+  "decDeg": 18.233,
+  "distancePc": 140,
+  "distanceUncertainty": "About 140 pc. SIMBAD holds no parallax",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; literature distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Existing discs"
+  ],
+  "reason": "Close to PDS 70. Needs a side-by-side test",
+  "concept": "Seven dark grooves seen at a low glancing angle",
+  "nearestExisting": "PDS 70, HH 211",
+  "references": [
+   "https://arxiv.org/abs/2403.00647"
+  ],
+  "claudeScore": "4.05 (4·5·3·3·5·5)",
+  "codexScore": null
+ },
+ {
+  "key": "cha-1107",
+  "name": "Cha 1107-7626",
+  "identifier": "Cha J11070768-7626326",
+  "classification": "Feeding free-floating planet",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 4,
+  "afterStop": "l-vela",
+  "raDeg": 166.782,
+  "decDeg": -76.4424,
+  "distancePc": 190,
+  "distanceUncertainty": "About 190 pc (620 ly), interval not recorded",
+  "coordinateSource": "Coordinates from the catalogue designation; ESO distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Object centre",
+  "dependencies": [
+   "Small infalling disc",
+   "Timed burst"
+  ],
+  "reason": "First planet without a star",
+  "concept": "A starless world flares as it gathers gas",
+  "nearestExisting": "Luhman 16",
+  "references": [
+   "https://eso.org/public/news/eso2516/",
+   "https://arxiv.org/abs/2510.01747"
+  ],
+  "claudeScore": "4.10 (4·4·5·4·3·4)",
+  "codexScore": null
+ },
+ {
+  "key": "draculas-chivito",
+  "name": "Dracula's Chivito",
+  "identifier": "IRAS 23077+6707",
+  "classification": "Giant edge-on protoplanetary disc",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 4,
+  "afterStop": "star:c10818",
+  "raDeg": 347.432,
+  "decDeg": 67.394,
+  "distancePc": 300,
+  "distanceUncertainty": "180 to 800 pc. 300 pc is only an adopted value",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; literature distance range",
+  "coordinateConfidence": "Low",
+  "anchor": "Disc centre",
+  "dependencies": [
+   "Thick-disc scattering"
+  ],
+  "reason": "The distance uncertainty makes its true size uncertain too",
+  "concept": "A dark sandwich of dust with filaments on one side",
+  "nearestExisting": "PDS 70, Beta Pictoris candidate",
+  "references": [
+   "https://arxiv.org/abs/2510.11819"
+  ],
+  "claudeScore": "3.80 (5·3·4·3·3·4)",
+  "codexScore": null
+ },
+ {
+  "key": "fu-ori",
+  "name": "FU Orionis",
+  "identifier": "FU Ori",
+  "classification": "Erupting young binary",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 4,
+  "afterStop": "l-v17-gworionis",
+  "raDeg": 86.343,
+  "decDeg": 9.071,
+  "distancePc": 407.5,
+  "distanceUncertainty": "± 3 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Binary centre",
+  "dependencies": [
+   "Disc and gas streamer"
+  ],
+  "reason": "A young star still bright from its 1930s outburst",
+  "concept": "A gas stream feeds a glowing disc",
+  "nearestExisting": "GW Orionis",
+  "references": [
+   "https://arxiv.org/abs/2405.03033"
+  ],
+  "claudeScore": "3.90 (4·4·4·4·4·3)",
+  "codexScore": null
+ },
+ {
+  "key": "janus",
+  "name": "Janus",
+  "identifier": "ZTF J203349.8+322901.1",
+  "classification": "Two-faced white dwarf",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 8,
+  "afterStop": "star:c10818",
+  "raDeg": 308.458,
+  "decDeg": 32.484,
+  "distancePc": 407.8,
+  "distanceUncertainty": "± 73 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "Medium",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Two-region star surface"
+  ],
+  "reason": "Each hemisphere has a different composition",
+  "concept": "Hydrogen and helium faces swap every 15 minutes",
+  "nearestExisting": "AR Scorpii",
+  "references": [
+   "https://www.nature.com/articles/s41586-023-06171-9"
+  ],
+  "claudeScore": "4.30 (4·4·5·4·4·5)",
+  "codexScore": null
+ },
+ {
+  "key": "proplyd",
+  "name": "Orion proplyd d203-506",
+  "identifier": "[BOM2000] d203-506, HH 520",
+  "classification": "Planet-forming disc evaporated by nearby stars",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 4,
+  "afterStop": "l-m42",
+  "raDeg": 83.8346,
+  "decDeg": -5.4182,
+  "distancePc": 414,
+  "distanceUncertainty": "Uses the project Orion Nebula distance; recent studies use 390 to 400 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; project M42 distance as host proxy",
+  "coordinateConfidence": "Medium",
+  "anchor": "Disc centre, using the M42 host distance",
+  "dependencies": [
+   "Existing discs",
+   "Ultraviolet-lit outflow"
+  ],
+  "reason": "A disc being destroyed, reached from an existing stop",
+  "concept": "A dark disc sheds glowing gas against the Orion Bar",
+  "nearestExisting": "Orion Nebula, PDS 70",
+  "references": [
+   "https://arxiv.org/pdf/2403.00160"
+  ],
+  "claudeScore": null,
+  "codexScore": 3.65,
+  "note": "Codex named HH 421 as its example. That identification was not confirmed, so this plan uses the well-studied d203-506."
+ },
+ {
+  "key": "v-hya",
+  "name": "V Hydrae",
+  "identifier": "V Hya",
+  "classification": "Dying star that fires plasma bullets",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 7,
+  "afterStop": "l-v16-double-pulsar",
+  "raDeg": 162.905,
+  "decDeg": -21.25,
+  "distancePc": 433,
+  "distanceUncertainty": "± 20 pc; the bullet study uses about 400 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "Medium",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Timed ejecta"
+  ],
+  "reason": "Must read differently from LL Pegasi and Fleming 1",
+  "concept": "Plasma bullets launch about every 8.5 years",
+  "nearestExisting": "LL Pegasi, Fleming 1",
+  "references": [
+   "https://arxiv.org/abs/1605.06728"
+  ],
+  "claudeScore": "3.75 (4·3·4·5·3·3)",
+  "codexScore": null
+ },
+ {
+  "key": "tabbys-star",
+  "name": "Tabby's Star",
+  "identifier": "KIC 8462852",
+  "classification": "Irregularly dimming star",
+  "region": "mw",
+  "disposition": "owner-supported",
+  "batch": 6,
+  "afterStop": "l-m27",
+  "raDeg": 301.5644,
+  "decDeg": 44.4569,
+  "distancePc": 443.6,
+  "distanceUncertainty": "± 2 pc (formal parallax error)",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Star centre, with the viewpoint behind the inferred dust",
+  "dependencies": [
+   "Stellar overhaul",
+   "Backlit dust scattering"
+  ],
+  "reason": "Owner-supported",
+  "concept": "Drift behind torn veils of dust as the star flickers and reddens",
+  "nearestExisting": "R Aquarii, Epsilon Aurigae",
+  "references": [
+   "https://arxiv.org/pdf/1806.08842",
+   "https://arxiv.org/pdf/1801.00732",
+   "https://arxiv.org/pdf/1609.03505v1",
+   "https://www.jpl.nasa.gov/news/mysterious-dimming-of-tabbys-star-may-be-caused-by-dust/"
+  ],
+  "claudeScore": null,
+  "codexScore": null
+ },
+ {
+  "key": "gaia-bh1",
+  "name": "Gaia BH1",
+  "identifier": "Gaia DR3 4373465352415301632",
+  "classification": "Dormant black hole with a Sun-like star",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 8,
+  "afterStop": "l-lich",
+  "raDeg": 262.1712,
+  "decDeg": -0.58098,
+  "distancePc": 480,
+  "distanceUncertainty": "480 pc in the discovery paper; the SIMBAD parallax gives 483 ± 27 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; discovery-paper distance",
+  "coordinateConfidence": "High",
+  "anchor": "Binary barycentre",
+  "dependencies": [
+   "Disc-free black hole pass"
+  ],
+  "reason": "Darkness revealed only by bent starlight",
+  "concept": "A normal star splits and brightens behind an invisible mass",
+  "nearestExisting": "A0620-00, Cygnus X-1",
+  "references": [
+   "https://arxiv.org/abs/2209.06833"
+  ],
+  "claudeScore": "4.50 (4·5·5·4·5·4)",
+  "codexScore": null,
+  "note": "Differs from rejected Gaia BH3 because the visible star and its lensing carry the scene."
+ },
+ {
+  "key": "grb-221009a",
+  "name": "GRB 221009A dust rings",
+  "identifier": "GRB 221009A",
+  "classification": "Expanding X-ray light echoes",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 5,
+  "afterStop": "l-m27",
+  "raDeg": 288.266,
+  "decDeg": 19.773,
+  "distancePc": 553.6,
+  "distanceUncertainty": "Dust layer 553.6 ± 0.3 pc (fit error); layers run from 0.3 to 18.6 kpc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; XMM ring table",
+  "coordinateConfidence": "Medium",
+  "anchor": "Dust layer 4, inside the prominent 400 to 750 pc group. The burst itself lies far beyond, at z = 0.151",
+  "dependencies": [
+   "Light-echo system"
+  ],
+  "reason": "Twenty rings map dust across the Galaxy",
+  "concept": "Rings sweep outward over all three displays",
+  "nearestExisting": "V838 Monocerotis",
+  "references": [
+   "https://doi.org/10.3847/2041-8213/acc1dc",
+   "https://arxiv.org/abs/2302.11518"
+  ],
+  "claudeScore": "4.90 (5·5·5·5·5·4)",
+  "codexScore": 3.95
+ },
+ {
+  "key": "ngc-2261",
+  "name": "Hubble's Variable Nebula",
+  "identifier": "NGC 2261, R Monocerotis",
+  "classification": "Nebula with moving shadows",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 5,
+  "afterStop": "a0620",
+  "raDeg": 99.791,
+  "decDeg": 8.736,
+  "distancePc": 766.5,
+  "distanceUncertainty": "About 2,500 ly, interval not found",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; ESA/Hubble distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "R Monocerotis",
+  "dependencies": [
+   "Shadow projection",
+   "Existing clouds"
+  ],
+  "reason": "Shadows cross the gas within weeks",
+  "concept": "Dust near a hidden star sweeps shadows over a glowing fan",
+  "nearestExisting": "Red Rectangle, Boomerang",
+  "references": [
+   "https://esahubble.org/images/opo9935c/"
+  ],
+  "claudeScore": "4.40 (5·3·5·5·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "cats-eye",
+  "name": "Cat's Eye Nebula",
+  "identifier": "NGC 6543",
+  "classification": "Planetary nebula with nested shells",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "cygx1",
+  "raDeg": 269.639,
+  "decDeg": 66.633,
+  "distancePc": 1366,
+  "distanceUncertainty": "± 54 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Central star",
+  "dependencies": [
+   "Faint outer shells"
+  ],
+  "reason": "Crowded category. Its shell history must lead",
+  "concept": "Pass inward through eleven older shells to a knotted core",
+  "nearestExisting": "Ring, Helix",
+  "references": [
+   "https://arxiv.org/abs/2209.01313"
+  ],
+  "claudeScore": "3.90 (5·4·3·3·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "rs-pup",
+  "name": "RS Puppis",
+  "identifier": "RS Pup",
+  "classification": "Pulsating star with repeating light echoes",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 6,
+  "afterStop": "l-v838-echo",
+  "raDeg": 123.268,
+  "decDeg": -34.579,
+  "distancePc": 1910,
+  "distanceUncertainty": "± 80 pc from echoes; the Gaia parallax gives 1,757 ± 53 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; light-echo distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Star centre",
+  "dependencies": [
+   "Light-echo system",
+   "Pulsating photosphere"
+  ],
+  "reason": "A star whose heartbeat can be watched travelling outward",
+  "concept": "Nested waves of light spread through dust every 41.5 days",
+  "nearestExisting": "Polaris, V838 Monocerotis",
+  "references": [
+   "https://arxiv.org/abs/1408.1697"
+  ],
+  "claudeScore": "4.70 (5·5·5·5·4·3)",
+  "codexScore": null
+ },
+ {
+  "key": "black-widow",
+  "name": "Black Widow Pulsar",
+  "identifier": "PSR B1957+20",
+  "classification": "Pulsar evaporating its companion",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 7,
+  "afterStop": "l-m16",
+  "raDeg": 299.903,
+  "decDeg": 20.804,
+  "distancePc": 2000,
+  "distanceUncertainty": "1.5 to 2.5 kpc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; literature distance range",
+  "coordinateConfidence": "Medium",
+  "anchor": "Binary barycentre",
+  "dependencies": [
+   "Close-binary kit",
+   "Existing beams and bow shock"
+  ],
+  "reason": "First star being destroyed by its pulsar partner",
+  "concept": "A wind tail streams from a heated companion",
+  "nearestExisting": "Double Pulsar, AR Scorpii",
+  "references": [
+   "https://www.chandra.harvard.edu/photo/2003/b1957/closer_look.html",
+   "https://arxiv.org/pdf/1209.5871"
+  ],
+  "claudeScore": "4.60 (5·4·5·5·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "ztf-j1539",
+  "name": "ZTF J1539+5027",
+  "identifier": "ZTF J153932.16+502738.8",
+  "classification": "Seven-minute white dwarf binary",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 7,
+  "afterStop": "cygx1",
+  "raDeg": 234.885,
+  "decDeg": 50.461,
+  "distancePc": 2340,
+  "distanceUncertainty": "2.34 kpc from a paper citing the discovery; interval not checked",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; secondary-source distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Binary barycentre",
+  "dependencies": [
+   "Close-binary kit"
+  ],
+  "reason": "Its motion plays in nearly real time",
+  "concept": "Two dead stars eclipse every 6.91 minutes",
+  "nearestExisting": "Double Pulsar",
+  "references": [
+   "https://arxiv.org/pdf/1907.11291",
+   "https://arxiv.org/abs/1908.00678v2"
+  ],
+  "claudeScore": "4.15 (4·4·4·5·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "maxi-j1820",
+  "name": "MAXI J1820+070",
+  "identifier": "MAXI J1820+070",
+  "classification": "Black hole with two tracked ejections",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 7,
+  "afterStop": "l-omegacen",
+  "raDeg": 275.091,
+  "decDeg": 7.185,
+  "distancePc": 2960,
+  "distanceUncertainty": "About 3 kpc, interval not rechecked",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; literature distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Binary barycentre",
+  "dependencies": [
+   "Existing black hole and jets"
+  ],
+  "reason": "Stellar black holes are well covered. One traceable event must carry it",
+  "concept": "Two blobs race apart, then slow in gas",
+  "nearestExisting": "SS 433, V404 Cygni",
+  "references": [
+   "https://doi.org/10.3847/2041-8213/ab88b6"
+  ],
+  "claudeScore": "3.95 (4·4·3·5·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "westerlund-1",
+  "name": "Westerlund 1",
+  "identifier": "Westerlund 1",
+  "classification": "Super star cluster",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 9,
+  "afterStop": "l-omegacen",
+  "raDeg": 251.767,
+  "decDeg": -45.851,
+  "distancePc": 3900,
+  "distanceUncertainty": "Project anchor 3.9 kpc; the SIMBAD parallax gives 3.97 ± 0.17 kpc",
+  "coordinateSource": "Existing unused Universe anchor l-wd1",
+  "coordinateConfidence": "Medium",
+  "anchor": "Cluster centre",
+  "dependencies": [
+   "Crowded star fields"
+  ],
+  "reason": "A packed mix of red, yellow and blue giants",
+  "concept": "Colourful giants fill every display while winds glow behind",
+  "nearestExisting": "R136a1, NGC 1850",
+  "references": [
+   "https://arxiv.org/abs/2312.08947",
+   "https://arxiv.org/abs/2411.13051"
+  ],
+  "claudeScore": "3.85 (4·4·4·3·4·4)",
+  "codexScore": null
+ },
+ {
+  "key": "apep",
+  "name": "Apep",
+  "identifier": "2XMM J160050.7-514245",
+  "classification": "Triple star with carved dust spirals",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "l-omegacen",
+  "raDeg": 240.2103,
+  "decDeg": -51.7125,
+  "distancePc": 4600,
+  "distanceUncertainty": "2.8 to 5.1 kpc in the 2025 JWST study, best fit 4.6; older work used 2.4",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; JWST-study distance",
+  "coordinateConfidence": "Low",
+  "anchor": "Wolf-Rayet pair",
+  "dependencies": [
+   "Layered dust shells"
+  ],
+  "reason": "New JWST shells help, but it must beat WR 140 and LL Pegasi side by side",
+  "concept": "Four giant spirals share the same carved notch",
+  "nearestExisting": "WR 140, LL Pegasi",
+  "references": [
+   "https://arxiv.org/html/2507.14498v2",
+   "https://arxiv.org/pdf/2507.14610"
+  ],
+  "claudeScore": null,
+  "codexScore": 3.38
+ },
+ {
+  "key": "msh-15-52",
+  "name": "MSH 15-52",
+  "identifier": "PSR B1509-58",
+  "classification": "Hand-shaped pulsar nebula",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 8,
+  "afterStop": "l-v838-echo",
+  "raDeg": 228.448,
+  "decDeg": -59.132,
+  "distancePc": 5200,
+  "distanceUncertainty": "About 5 to 5.2 kpc, interval not checked",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; Chandra distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Pulsar",
+  "dependencies": [
+   "X-ray and polarization map registration"
+  ],
+  "reason": "Striking, but depth is unknown and pulsar nebulae are well covered",
+  "concept": "Magnetic fingers reach toward a glowing cloud",
+  "nearestExisting": "Crab, SNR 0540, Pa 30",
+  "references": [
+   "https://arxiv.org/pdf/2309.16067",
+   "https://chandra.harvard.edu/photo/2025/msh1552/"
+  ],
+  "claudeScore": null,
+  "codexScore": 3.35
+ },
+ {
+  "key": "sgr-1935",
+  "name": "SGR 1935+2154",
+  "identifier": "SGR 1935+2154",
+  "classification": "Magnetar that produced a fast radio burst",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 8,
+  "afterStop": "l-v17-ss433",
+  "raDeg": 293.732,
+  "decDeg": 21.897,
+  "distancePc": 6600,
+  "distanceUncertainty": "Disputed: published values run from about 3.1 to 12.5 kpc",
+  "coordinateSource": "Coordinates from the designation; kinematic distance",
+  "coordinateConfidence": "Low",
+  "anchor": "Magnetar, within SNR G57.2+0.8",
+  "dependencies": [
+   "Magnetic field lines",
+   "Flare effects"
+  ],
+  "reason": "First magnetar, and the first fast radio burst source found in our Galaxy",
+  "concept": "Twisted field lines snap in X-rays and a radio flash",
+  "nearestExisting": "Vela, FRB 20200120E",
+  "references": [
+   "https://arxiv.org/abs/2005.10828",
+   "https://arxiv.org/pdf/2005.06335",
+   "https://www.nature.com/articles/s41586-020-2872-x"
+  ],
+  "claudeScore": "4.60 (5·5·5·5·3·3)",
+  "codexScore": 4.38
+ },
+ {
+  "key": "terzan-5",
+  "name": "Terzan 5",
+  "identifier": "Terzan 5",
+  "classification": "Globular cluster full of pulsars",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 9,
+  "afterStop": "l-omegacen",
+  "raDeg": 267.0208,
+  "decDeg": -24.78,
+  "distancePc": 6620,
+  "distanceUncertainty": "± 150 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; literature distance",
+  "coordinateConfidence": "High",
+  "anchor": "Cluster centre",
+  "dependencies": [
+   "Crowded star fields"
+  ],
+  "reason": "Forty-nine known pulsars in one cluster",
+  "concept": "Dozens of pulsars blink at different rates in a star swarm",
+  "nearestExisting": "Omega Centauri",
+  "references": [
+   "https://arxiv.org/abs/2403.17799"
+  ],
+  "claudeScore": "3.75 (4·4·4·3·4·3)",
+  "codexScore": null,
+  "note": "47 Tucanae is the alternate. Choose one."
+ },
+ {
+  "key": "4u-1820",
+  "name": "4U 1820-30",
+  "identifier": "4U 1820-30, NGC 6624",
+  "classification": "Exploding neutron-star binary",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 7,
+  "afterStop": "galaxy:g0",
+  "raDeg": 275.919,
+  "decDeg": -30.361,
+  "distancePc": 8400,
+  "distanceUncertainty": "About 8.4 kpc, interval not checked",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; literature distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Binary barycentre",
+  "dependencies": [
+   "Close-binary kit",
+   "Expanding photosphere"
+  ],
+  "reason": "First star whose surface repeatedly ignites",
+  "concept": "Fuel builds, then the whole surface lifts off",
+  "nearestExisting": "SMC X-1",
+  "references": [
+   "https://www.arxiv.org/abs/2504.07328"
+  ],
+  "claudeScore": "3.95 (4·4·4·5·3·3)",
+  "codexScore": null
+ },
+ {
+  "key": "smith-cloud",
+  "name": "Smith's Cloud",
+  "identifier": "Smith Cloud, l 38.67 b -13.41",
+  "classification": "Infalling hydrogen cloud",
+  "region": "mw",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "l-sgr-stream",
+  "raDeg": 297.3842,
+  "decDeg": -1.0998,
+  "distancePc": 12400,
+  "distanceUncertainty": "± 1.3 kpc",
+  "coordinateSource": "Published Galactic coordinates of the brightest H I, converted here",
+  "coordinateConfidence": "Medium",
+  "anchor": "Brightest hydrogen emission, not the cloud tip",
+  "dependencies": [
+   "Faint extended gas"
+  ],
+  "reason": "Invisible to the eye and close in form to the Magellanic Stream",
+  "concept": "A comet-shaped cloud over 3 kpc long falls toward the Galaxy",
+  "nearestExisting": "Magellanic Stream",
+  "references": [
+   "https://arxiv.org/pdf/0804.4155"
+  ],
+  "claudeScore": null,
+  "codexScore": 4.2
+ },
+ {
+  "key": "palomar-5",
+  "name": "Palomar 5",
+  "identifier": "Pal 5",
+  "classification": "Dissolving globular cluster",
+  "region": "mw",
+  "disposition": "recommended",
+  "batch": 9,
+  "afterStop": "l-sgr-stream",
+  "raDeg": 229.022,
+  "decDeg": -0.111,
+  "distancePc": 20600,
+  "distanceUncertainty": "± 200 pc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; RR Lyrae distance",
+  "coordinateConfidence": "High",
+  "anchor": "Cluster centre",
+  "dependencies": [
+   "Crowded star fields",
+   "Stellar stream"
+  ],
+  "reason": "The parent cluster is still visible inside its stream",
+  "concept": "Two immense star streams cross all three displays",
+  "nearestExisting": "Sagittarius Stream",
+  "references": [
+   "https://arxiv.org/pdf/1910.00595",
+   "https://arxiv.org/abs/2102.11348"
+  ],
+  "claudeScore": "3.85 (4·4·4·3·4·4)",
+  "codexScore": null,
+  "note": "Preferred to the reserve GD-1."
+ },
+ {
+  "key": "ngc-474",
+  "name": "NGC 474",
+  "identifier": "NGC 474, Arp 227",
+  "classification": "Shell galaxy",
+  "region": "nearby-ex",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "l-v14-ugc3697",
+  "raDeg": 20.0279,
+  "decDeg": 3.4155,
+  "distancePc": 30900000.0,
+  "distanceUncertainty": "28 to 31 Mpc across studies",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026; literature distance",
+  "coordinateConfidence": "Medium",
+  "anchor": "Galaxy centre",
+  "dependencies": [
+   "Faint stellar haloes"
+  ],
+  "reason": "Held since V13 because faint shells may not read in a lit room",
+  "concept": "Sharp arcs of stars stand around a quiet galaxy",
+  "nearestExisting": "M49, Umbrella Galaxy",
+  "references": [
+   "https://arxiv.org/pdf/2111.14886v3",
+   "https://arxiv.org/abs/2007.03318"
+  ],
+  "claudeScore": null,
+  "codexScore": 3.88
+ },
+ {
+  "key": "hlx-1",
+  "name": "HLX-1",
+  "identifier": "ESO 243-49 HLX-1",
+  "classification": "Candidate intermediate-mass black hole",
+  "region": "nearby-ex",
+  "disposition": "conditional",
+  "batch": 8,
+  "afterStop": "l-v14-abell3376",
+  "raDeg": 17.618,
+  "decDeg": -46.073,
+  "redshift": 0.0223,
+  "distanceUncertainty": "Redshift distance; local motion adds roughly ± 4 Mpc",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "Medium",
+  "anchor": "X-ray source, using the host redshift",
+  "dependencies": [
+   "Existing disc and galaxy backdrop"
+  ],
+  "reason": "Mass and cause of outbursts remain uncertain",
+  "concept": "A middleweight black hole flares beside an edge-on galaxy",
+  "nearestExisting": "NGC 300 ULX-1, M87*",
+  "references": [
+   "https://www.arxiv.org/abs/1102.4336",
+   "https://arxiv.org/pdf/2609.38694"
+  ],
+  "claudeScore": "4.10 (4·5·4·4·3·4)",
+  "codexScore": null
+ },
+ {
+  "key": "coma",
+  "name": "Coma Cluster - Inside the Crowd",
+  "identifier": "Abell 1656",
+  "classification": "Rich galaxy cluster",
+  "region": "nearby-ex",
+  "disposition": "commitment",
+  "batch": 9,
+  "afterStop": "l-v15-ngc4676",
+  "raDeg": 194.95,
+  "decDeg": 27.98,
+  "redshift": 0.0233763,
+  "distanceUncertainty": "Cluster redshift 0.0233763; member depths are reconstructed",
+  "coordinateSource": "Rounded cluster position; Stage 05B-3A redshift",
+  "coordinateConfidence": "Medium",
+  "anchor": "Accepted Stage 05B-3B cluster centre and camera path",
+  "dependencies": [
+   "Accepted Coma pack",
+   "Live preparation",
+   "Rights clearance"
+  ],
+  "reason": "Accepted development commitment awaiting integration",
+  "concept": "Cross an outer field into a crowd of elliptical galaxies",
+  "nearestExisting": "Abell 1367",
+  "references": [
+   "../v18-stage05b-3b/REPORT.md"
+  ],
+  "claudeScore": null,
+  "codexScore": 4.55
+ },
+ {
+  "key": "ansky",
+  "name": "Ansky",
+  "identifier": "SDSS J133519.91+072807.4",
+  "classification": "Newly awakened black hole",
+  "region": "nearby-ex",
+  "disposition": "conditional",
+  "batch": 8,
+  "afterStop": "l-v14-ngc6240",
+  "raDeg": 203.833,
+  "decDeg": 7.4687,
+  "redshift": 0.024,
+  "distanceUncertainty": "Redshift distance; local motion adds roughly ± 4 Mpc",
+  "coordinateSource": "Coordinates from the designation; literature redshift",
+  "coordinateConfidence": "Medium",
+  "anchor": "Galaxy nucleus",
+  "dependencies": [
+   "Existing disc",
+   "Timed flashes"
+  ],
+  "reason": "AT 2019qiz shows similar eruptions. The scene must centre on awakening",
+  "concept": "A quiet galaxy wakes and flashes in X-rays",
+  "nearestExisting": "AT 2019qiz",
+  "references": [
+   "https://arxiv.org/html/2504.07169v1",
+   "https://arxiv.org/pdf/2509.16304"
+  ],
+  "claudeScore": "4.25 (4·5·4·5·3·4)",
+  "codexScore": null
+ },
+ {
+  "key": "abell-399-401",
+  "name": "Abell 399-401 bridge",
+  "identifier": "ACO 399, ACO 401",
+  "classification": "Gas bridge between clusters",
+  "region": "distant-ex",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "l-v16-3c236",
+  "raDeg": 44.597,
+  "decDeg": 13.292,
+  "redshift": 0.07255,
+  "distanceUncertainty": "Clusters at z 0.072 and 0.0731. Their true separation exceeds the 3.2 Mpc seen on the sky",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026, midpoint of both clusters",
+  "coordinateConfidence": "Medium",
+  "anchor": "Midpoint of the two cluster centres",
+  "dependencies": [
+   "Faint extended gas",
+   "Registered map layers"
+  ],
+  "reason": "The audits disagree: 4.48 and 3.70. Needs a still-image readability test",
+  "concept": "Two map bands reveal the same hidden bridge",
+  "nearestExisting": "Bullet Cluster, Virgo H-alpha Bridge",
+  "references": [
+   "https://arxiv.org/pdf/2107.04611",
+   "https://academic.oup.com/mnras/article/517/4/5232/6767596"
+  ],
+  "claudeScore": "3.70 (4·5·4·2·3·3)",
+  "codexScore": 4.48
+ },
+ {
+  "key": "ms-0735",
+  "name": "MS 0735.6+7421",
+  "identifier": "MS 0735.6+7421",
+  "classification": "Cluster with giant X-ray cavities",
+  "region": "distant-ex",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "l-v14-3c273",
+  "raDeg": 115.418,
+  "decDeg": 74.249,
+  "redshift": 0.216,
+  "distanceUncertainty": "Redshift distance; interval not recorded",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Central galaxy",
+  "dependencies": [
+   "Faint extended gas"
+  ],
+  "reason": "The missing gas is the subject, so faint gas must work first",
+  "concept": "Two voids, each far larger than a galaxy, open in glowing gas",
+  "nearestExisting": "Hercules A, NGC 1275",
+  "references": [
+   "https://arxiv.org/abs/astro-ph/0411553"
+  ],
+  "claudeScore": "3.75 (4·5·3·3·4·3)",
+  "codexScore": null
+ },
+ {
+  "key": "ssa22",
+  "name": "SSA22 gas network",
+  "identifier": "SSA 22",
+  "classification": "Forming cluster threaded by hydrogen",
+  "region": "distant-ex",
+  "disposition": "conditional",
+  "batch": 10,
+  "afterStop": "l-v17-slug",
+  "raDeg": 334.394,
+  "decDeg": 0.2833,
+  "redshift": 3.09,
+  "distanceUncertainty": "Redshift distance. The field centre should be rechecked",
+  "coordinateSource": "MUSE field centre from a later paper",
+  "coordinateConfidence": "Medium",
+  "anchor": "MUSE mosaic centre",
+  "dependencies": [
+   "Faint extended gas",
+   "Sky-plane filaments"
+  ],
+  "reason": "Must differ from the Slug Nebula",
+  "concept": "Faint threads join bright young galaxies across the panorama",
+  "nearestExisting": "Slug Nebula",
+  "references": [
+   "https://www.arxiv.org/abs/1910.01324"
+  ],
+  "claudeScore": "3.80 (4·5·4·2·4·3)",
+  "codexScore": 4.35
+ },
+ {
+  "key": "spt2349-56",
+  "name": "SPT2349-56",
+  "identifier": "SPT-S J234942-5638.2",
+  "classification": "Forming galaxy cluster",
+  "region": "distant-ex",
+  "disposition": "conditional",
+  "batch": 9,
+  "afterStop": "l-v17-slug",
+  "raDeg": 357.4279,
+  "decDeg": -56.6386,
+  "redshift": 4.302,
+  "distanceUncertainty": "Redshift distance; interval not recorded",
+  "coordinateSource": "SIMBAD via the Harvard mirror, 14 Dec 2026",
+  "coordinateConfidence": "High",
+  "anchor": "Core source centre",
+  "dependencies": [
+   "Crowded galaxy fields",
+   "Deep-route checks"
+  ],
+  "reason": "Judge after Coma. Depth between members is modeled",
+  "concept": "More than a dozen dusty galaxies glow within one frame",
+  "nearestExisting": "Coma commitment",
+  "references": [
+   "https://arxiv.org/pdf/1804.09231.pdf",
+   "https://arxiv.org/pdf/2509.03912"
+  ],
+  "claudeScore": "4.05 (4·5·4·3·4·4)",
+  "codexScore": 4.42
+ },
+ {
+  "key": "jades-gs-z14-0",
+  "name": "JADES-GS-z14-0",
+  "identifier": "JADES-GS-53.08294-27.85563",
+  "classification": "Very early galaxy",
+  "region": "distant-ex",
+  "disposition": "conditional",
+  "batch": 11,
+  "afterStop": "l-v15-rbh1",
+  "raDeg": 53.0829,
+  "decDeg": -27.8556,
+  "redshift": 14.1793,
+  "distanceUncertainty": "z = 14.1793 ± 0.0007",
+  "coordinateSource": "Coordinates from the designation; ALMA redshift",
+  "coordinateConfidence": "Medium",
+  "anchor": "Galaxy centre",
+  "dependencies": [
+   "Deep-route checks",
+   "Spectrum-led presentation"
+  ],
+  "reason": "Important but visually tiny, and no longer the most distant known",
+  "concept": "Light 13.18 billion years old spreads into a spectrum",
+  "nearestExisting": "J0313-1806",
+  "references": [
+   "https://arxiv.org/abs/2409.20549v2",
+   "https://aanda.org/10.1051/0004-6361/202452451"
+  ],
+  "claudeScore": "3.65 (3·5·4·2·4·4)",
+  "codexScore": 4.3,
+  "note": "Codex listed z = 14.44. That belongs to MoM-z14; the ALMA value here is 14.1793."
+ }
+]
