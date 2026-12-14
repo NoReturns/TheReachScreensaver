@@ -48,6 +48,8 @@ const { REACH_PRODUCTION_ROUTE, REACH_DESTINATION_JUMP_STOPS, reachPreviewRoute,
 // static catalogue waypoints. Unresolved catalogue entries stay null for the planner sort.
 function plannerDistanceKm(id) {
   if (id === 'earth') return 0;
+  // The host galaxy surrounds Earth; a single navigation anchor distance is not a meaningful sort key.
+  if (id === 'galaxy:g0') return null;
   const entry = REACH_CONSOLIDATED_CATALOGUE.get(id);
   if (!entry) return null;
   const km = convertReachDistance(entry.anchor.distance.navigation, 'km').value;
@@ -133,6 +135,8 @@ const review = stops.flatMap(stop => {
     revisions: [...revisions.values()].sort((a,b) => Number(!!b.production) - Number(!!a.production)) }] : [];
 });
 if (planner && process.argv.includes('--validate')) {
+  const milkyWay = stops.find(stop => stop.id === 'galaxy:g0');
+  if (!milkyWay || milkyWay.distanceKm !== null) throw new Error('Milky Way must remain outside static Earth-distance sorting.');
   for (const from of stops) for (const to of stops) {
     const route = director.reachDestinationTestRoute(from.index, to.index);
     if (from.fromSupported && from.id !== to.id

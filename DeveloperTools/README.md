@@ -20,7 +20,7 @@ with destinations alphabetical inside each category. Category headings are not
 destinations. Alphabetical keeps the previous global A–Z order. Distance uses
 catalogue navigation distance, nearest first; Earth is the origin, and
 destinations without a static catalogue distance follow under Distance
-unavailable. Journey Order follows the production outbound route and does not
+unavailable, including the Milky Way as a whole because Earth lies inside it. Journey Order follows the production outbound route and does not
 repeat the return. Changing SORT keeps the current FROM, TO and queue.
 Development entries stay at the end of TO, labeled DEV. Each destination
 appears once per list. Centaurus A and Centaurus A* have separate jump tokens.
