@@ -184,8 +184,12 @@ Implementation, route, timing and catalogue changes each need separate authoriza
 - See the [register](v18-destination-consolidation/REGISTER.md),
   [distance order and proposed slots](v18-destination-consolidation/DISTANCE-PLAN.md) and
   [implementation batches](v18-destination-consolidation/IMPLEMENTATION.md).
-- **Batch 1 is authorized for isolated implementation only:** WD 1856+534 b, TRAPPIST-1 and
-  Kepler-16 b. Integration would bring production to 253 and needs separate authorization.
+- **Batch 1 is closed.** On December 14, 2026 the owner (visual) and Aster (technical) accepted the isolated
+  TRAPPIST-1, WD 1856+534 b and Kepler-16 b scenes. See the [closeout](v18-batch01/CLOSEOUT-01R-FINAL.md).
+  All 27 focused checks pass. Frame times match the control stop, measured headless only.
+  Integration would bring production to 253 and needs separate authorization.
+- **At final route integration,** repeat the Kepler-16 arrival check against its neighbours at that time.
+- Batch 2 is not started and not authorized.
 - Route optimization and finale design follow once the roster is settled.
 
 ### Stellar rendering overhaul - future, not started

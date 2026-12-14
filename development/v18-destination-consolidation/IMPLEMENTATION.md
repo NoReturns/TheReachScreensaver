@@ -24,7 +24,19 @@ The table holds 2 owner-supported, 27 recommended, 24 conditional, 1 existing co
 **Order may change where it helps.** Gaia BH1 and Janus need little new technology, so
 either could follow batch 1. Coma integration can proceed whenever its open preparation and rights items are settled.
 
-## Recommended first batch, for owner review
+## Status
+
+| Batch | Status |
+|---:|---|
+| 1 | **Accepted as isolated scenes, December 14, 2026.** Not in production. 55 Cancri e was not started. [Closeout](../v18-batch01/CLOSEOUT-01R-FINAL.md) |
+| 2 to 11 | Not started. Each needs its own authorization |
+
+**For final route integration:** repeat the Kepler-16 arrival check, because later insertions may change its neighbours
+(now Polaris and the Dumbbell Nebula).
+
+## First batch, as proposed
+
+The section below is the original proposal. In the accepted scene, TRAPPIST-1 is watched from planet d, not e.
 
 **TRAPPIST-1, WD 1856+534 b and Kepler-16 b.** Accepting all three would bring
 production to 253.

@@ -368,6 +368,7 @@
  {
   "key": "trappist-1",
   "name": "TRAPPIST-1",
+  "implementation": "Isolated scene accepted by owner and Aster, 2026-12-14. Not in production.",
   "identifier": "2MASS J23062928-0502285",
   "classification": "Seven-planet system",
   "region": "near",
@@ -458,6 +459,7 @@
  {
   "key": "wd-1856",
   "name": "WD 1856+534 b",
+  "implementation": "Isolated scene accepted by owner and Aster, 2026-12-14. Not in production.",
   "identifier": "WD 1856+534",
   "classification": "Giant planet of a white dwarf",
   "region": "near",
@@ -575,6 +577,7 @@
  {
   "key": "kepler-16",
   "name": "Kepler-16 b",
+  "implementation": "Isolated scene accepted by owner and Aster, 2026-12-14. Not in production.",
   "identifier": "Kepler-16",
   "classification": "Planet orbiting two stars",
   "region": "near",

@@ -16,6 +16,16 @@ supplemental. Both are local files outside Git.
 animation, data and feasibility out of 5. Codex published weighted totals only. The two scales were judged
 separately, so compare scores within an audit, not between them. Missing scores were not invented.
 
+## Implementation status
+
+| Destination | Status, December 14, 2026 | In production |
+|---|---|---|
+| TRAPPIST-1 | Accepted by owner and Aster as an isolated scene | No |
+| WD 1856+534 b | Accepted by owner and Aster as an isolated scene | No |
+| Kepler-16 b | Accepted by owner and Aster as an isolated scene | No |
+
+All others are unbuilt, except Coma, which has its own accepted V18 pilot. [Batch 1 closeout](../v18-batch01/CLOSEOUT-01R-FINAL.md)
+
 <!-- register:start -->
 ## Owner-supported planned additions (2)
 

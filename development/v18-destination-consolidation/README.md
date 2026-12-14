@@ -4,6 +4,9 @@ ASTER-REACH-V18-DESTINATION-CONSOLIDATION-01, December 14, 2026. Status: **accep
 Aster at planning level** on December 14, 2026. Only isolated implementation of batch 1 has
 since been authorized. This plan itself authorizes no route change or installation.
 
+**Batch 1 is complete.** TRAPPIST-1, WD 1856+534 b and Kepler-16 b were accepted as isolated scenes on December 14, 2026
+([closeout](../v18-batch01/CLOSEOUT-01R-FINAL.md)). They are not in production, so the counts below are unchanged.
+
 This plan merges the Claude and Codex gap analyses. Broad destination discovery is closed.
 About 300 remains a flexible milestone.
 
@@ -56,7 +59,7 @@ Claude's 44 candidates split into TRAPPIST-1, 26 recommended, 16 conditional and
 
 ## Owner decisions
 
-1. Approve, change or reject the first batch: TRAPPIST-1, WD 1856+534 b and Kepler-16 b.
+1. ~~Approve, change or reject the first batch.~~ Approved and accepted as isolated scenes. Integration is still open.
 2. 3I/ATLAS: use its live departing position, or a labelled date near the Sun? The dated view is recommended,
    because the comet grows distant and inactive.
 3. GRB 221009A: anchor on the dust layer at 1,806 light-years, not the distant burst? The dust is recommended.

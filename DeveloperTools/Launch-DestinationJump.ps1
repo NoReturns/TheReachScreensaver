@@ -15,10 +15,71 @@ param(
     [ValidatePattern('^[A-Za-z0-9._:-]{1,96}$')][string]$TimingProfile,
     [ValidateSet('screensaver', 'game')][string]$TimingMode = 'screensaver',
     [switch]$TimingArrival,
-    [switch]$ResetTimingJourney
+    [switch]$ResetTimingJourney,
+    [ValidateSet('wd1856', 'trappist1', 'kepler16')][string]$V18Batch1,
+    [ValidateRange(1, 1)][int]$RecipeRevision = 1,
+    [ValidateRange(240, 3600)][int]$ObservationSeconds = 480
 )
 
 $ErrorActionPreference = 'Stop'
+if ($V18Batch1) {
+    # Isolated V18 Batch 1 candidate, built by v18-batch01/build.mjs. Every launch gets a new journey and browser profile.
+    $allowed = 'V18Batch1','RecipeRevision','ObservationSeconds','Inbound','Fullscreen','ValidateOnly'
+    if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -V18Batch1 use only: $($allowed -join ', ')." }
+    if ($Fullscreen -and ($Inbound -or $PSBoundParameters.ContainsKey('ObservationSeconds'))) {
+        throw 'A fullscreen jump always arrives outbound and uses the normal observation time.'
+    }
+    $batchRoot = Join-Path (Split-Path -Parent $PSScriptRoot) 'artifacts\v18-batch01'
+    $batchHost = Join-Path $batchRoot 'host'
+    $batchExecutable = Join-Path $batchHost 'TheReachScreensaver.exe'
+    $batchTiming = Join-Path $batchHost 'timing-defaults.json'
+    foreach ($needed in $batchExecutable, $batchTiming, (Join-Path $batchHost 'dist\index.html')) {
+        if (!(Test-Path -LiteralPath $needed -PathType Leaf)) { throw 'Build the candidate first: node DeveloperTools/v18-batch01/build.mjs' }
+    }
+    $batchId = "l-v18-$V18Batch1"
+    $runRoot = Join-Path $batchRoot ('sessions\' + [Guid]::NewGuid().ToString('N'))
+    $start = [Diagnostics.ProcessStartInfo]::new($batchExecutable)
+    $start.UseShellExecute = $false
+    $start.WorkingDirectory = $batchHost
+    foreach ($key in @($start.EnvironmentVariables.Keys)) {
+        if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
+    }
+    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $runRoot
+    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $runRoot 'extraction'
+    $config = $null
+    if ($Fullscreen) {
+        $start.Arguments = "--reach-dev-route 1 $(@{ wd1856 = 250; trappist1 = 251; kepler16 = 252 }[$V18Batch1]) 12 /s"
+    } else {
+        # The host accepts tokens up to 249, so the recipe key names the destination and the token is unused.
+        $start.Arguments = "--reach-dev-astronomy /w 1 $(if ($Inbound) { 'inbound' } else { 'outbound' })"
+        $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = 'default'
+        $start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] = '1'
+        $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = 'accepted'
+        $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = "$batchId@$RecipeRevision"
+        $config = [IO.File]::ReadAllText($batchTiming) | ConvertFrom-Json
+        $config.revision = "v18-batch1-$V18Batch1-$ObservationSeconds"
+        foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
+            if (!$set.destinationOverrides) {
+                $set | Add-Member -NotePropertyName destinationOverrides -NotePropertyValue ([pscustomobject]@{}) -Force
+            }
+            $set.destinationOverrides | Add-Member -NotePropertyName $batchId -Force -NotePropertyValue (
+                [pscustomobject]@{ observationSeconds = @($ObservationSeconds, $ObservationSeconds) })
+        }
+        $config = $config | ConvertTo-Json -Depth 60 -Compress
+    }
+    if ($ValidateOnly) {
+        $settings = [ordered]@{}
+        foreach ($key in @($start.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|DOTNET_BUNDLE|WEBVIEW2_)' } | Sort-Object)) {
+            $settings[$key] = $start.EnvironmentVariables[$key]
+        }
+        return [pscustomobject]@{ FileName = $start.FileName; Arguments = $start.Arguments; Environment = $settings; Timing = $config }
+    }
+    [void][IO.Directory]::CreateDirectory($runRoot)
+    if ($config) { [IO.File]::WriteAllText((Join-Path $runRoot 'timing-profiles.json'), $config) }
+    $process = [Diagnostics.Process]::Start($start)
+    if ($null -eq $process) { throw 'Windows did not start the Batch 1 candidate.' }
+    try { return [pscustomobject]@{ ProcessId = $process.Id; Root = $runRoot } } finally { $process.Dispose() }
+}
 if ($UiSelfTest -and $PSBoundParameters.ContainsKey('StagedToken')) { throw 'UI self-test cannot launch a destination.' }
 if ($CaptureSortModes -and ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken') -or $NearEarthCandidate)) {
     throw 'Sort capture only opens the normal Destination Planner.'
