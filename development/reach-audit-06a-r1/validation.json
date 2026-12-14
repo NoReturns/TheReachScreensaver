@@ -1,0 +1,116 @@
+{
+  "samples": 400000,
+  "bins": 50,
+  "rim": 1.32,
+  "generated": "2026-12-13T23:58:27.302Z",
+  "results": [
+    {
+      "label": "Milky Way",
+      "type": "SB",
+      "legacy": {
+        "shellSharePct": 4.7295,
+        "outerAnnulusAreaNorm": 0.4621,
+        "densityL2": 0.9303,
+        "outerVsMid": 1.478
+      },
+      "corrected": {
+        "shellSharePct": 0.4258,
+        "outerAnnulusAreaNorm": 0.0255,
+        "densityL2": 0.5488,
+        "outerVsMid": 0.126
+      },
+      "cloudPrepareMs": 223.9,
+      "cloudPoints": 260000
+    },
+    {
+      "label": "M31",
+      "type": "S",
+      "legacy": {
+        "shellSharePct": 4.7722,
+        "outerAnnulusAreaNorm": 0.4668,
+        "densityL2": 1.7364,
+        "outerVsMid": 1.48
+      },
+      "corrected": {
+        "shellSharePct": 0.4282,
+        "outerAnnulusAreaNorm": 0.0251,
+        "densityL2": 0.7536,
+        "outerVsMid": 0.124
+      },
+      "cloudPrepareMs": 137.5,
+      "cloudPoints": 160000
+    },
+    {
+      "label": "M83",
+      "type": "SB",
+      "legacy": {
+        "shellSharePct": 4.8375,
+        "outerAnnulusAreaNorm": 0.4713,
+        "densityL2": 0.9185,
+        "outerVsMid": 1.46
+      },
+      "corrected": {
+        "shellSharePct": 0.42,
+        "outerAnnulusAreaNorm": 0.025,
+        "densityL2": 0.5491,
+        "outerVsMid": 0.123
+      },
+      "cloudPrepareMs": 137.6,
+      "cloudPoints": 160000
+    },
+    {
+      "label": "Sombrero",
+      "type": "S0",
+      "legacy": {
+        "shellSharePct": 3.0962,
+        "outerAnnulusAreaNorm": 0.2389,
+        "densityL2": 2.5458,
+        "outerVsMid": 1.155
+      },
+      "corrected": {
+        "shellSharePct": 0.275,
+        "outerAnnulusAreaNorm": 0.0145,
+        "densityL2": 2.138,
+        "outerVsMid": 0.131
+      },
+      "cloudPrepareMs": 87.2,
+      "cloudPoints": 160000
+    },
+    {
+      "label": "M87",
+      "type": "E",
+      "legacy": {
+        "shellSharePct": 1.0553,
+        "outerAnnulusAreaNorm": 0.0699,
+        "densityL2": 2.4647,
+        "outerVsMid": 0.345
+      },
+      "corrected": {
+        "shellSharePct": 1.0553,
+        "outerAnnulusAreaNorm": 0.0699,
+        "densityL2": 2.4647,
+        "outerVsMid": 0.345
+      },
+      "cloudPrepareMs": 5.5,
+      "cloudPoints": 160000
+    },
+    {
+      "label": "Cartwheel",
+      "type": "Irr",
+      "legacy": {
+        "shellSharePct": 1.849,
+        "outerAnnulusAreaNorm": 0.2773,
+        "densityL2": 0.5533,
+        "outerVsMid": 0.363
+      },
+      "corrected": {
+        "shellSharePct": 1.849,
+        "outerAnnulusAreaNorm": 0.2773,
+        "densityL2": 0.5533,
+        "outerVsMid": 0.363
+      },
+      "cloudPrepareMs": 92.5,
+      "cloudPoints": 160000
+    }
+  ]
+}

@@ -43,9 +43,9 @@ export function plannerTransform(code, id, timing) {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [web, installed, folder] = process.argv.slice(2);
   const git = (...args) => execFileSync('git', args, { cwd: web, encoding: 'utf8' }).trim();
-  if (git('rev-parse', 'HEAD') !== '2ce7d86678619ae245ac5cf554a254aa6d0232ab'
+  if (git('rev-parse', 'HEAD') !== 'e198b63141b892ecdc964a0bd5de1ece05cd0ced'
     || git('status', '--porcelain', '--', 'src', 'public', 'vite.config.ts', 'index.html'))
-    throw new Error('Use the clean V17.1 RC2 Universe sources (2ce7d86) for planner playback.');
+    throw new Error('Use the clean V17.1 RC3 Universe sources (e198b63) for planner playback.');
   const timing = readFileSync(0, 'utf8').trim();
   JSON.parse(timing);
   for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];

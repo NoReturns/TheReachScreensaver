@@ -170,32 +170,30 @@ earn a place. Deferring or rejecting a candidate creates no need to fill its slo
 
 ## Current local production and owner checks
 
-**V17.1 Local RC2 was installed on December 13, 2026.** Aster granted
-technical acceptance for the deployment. Owner visual acceptance of the
-installed refresh is pending.
+**V17.1 Local RC3 was installed on December 13, 2026** for
+[REACH-AUDIT-06A](REACH-AUDIT-06A-CLOSEOUT.md) (galaxy cloud artificial
+rim correction). Owner visual acceptance passed before integration. Prior
+RC2 installation receipt remains in `artifacts/v17.1-local-rc2/`.
 
-- Host version `17.1.0-local.2+2fda6b3b7cc26fe1f2bb27de7c15f6c94d72abf2`
-  from Screensaver `2fda6b3`.
-- Web build `reach-v17.1-local-rc2` from Universe
-  `2ce7d86678619ae245ac5cf554a254aa6d0232ab`.
+- Host version
+  `17.1.0-local.3+833dbac.833dbac3e44bb0f4a20f0ba118db2792478fe3b7`
+  from Screensaver `833dbac` publish; native source unchanged except release
+  packaging pins.
+- Web build `reach-v17.1-local-rc3` from Universe
+  `e198b63141b892ecdc964a0bd5de1ece05cd0ced`.
 - Installed manifest SHA-256
-  `69ACD813049ECA2BD1B91D27D77318F358A56A1BE8303105433F136C840C19BF`.
+  `57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA`.
+- EXE and SCR SHA-256
+  `D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF`.
 
-All 111 installed payload files matched the manifest. The EXE and SCR
-were identical. Windows selection, the 55-minute timeout, monitor settings
-and owner configuration were preserved. Both RC1 rollback copies passed
-all 112 recovery checks each. The earlier V17 backups remain available.
+All 111 installed payload files matched the manifest. Windows selection,
+the 55-minute timeout, monitor settings, and owner journey configuration
+were preserved across the RC2 → RC3 swap (`artifacts/v17.1-local-rc3/installation.json`).
+No journey reset was requested or performed. RC2 rollback copy passed
+112 recovery checks.
 
-After the folder swap, the owner-authorized Reset Trip completed during
-one native startup across three displays. At 08:36:58 local time the host
-confirmed a fresh outbound Earth dwell at route index zero with zero
-distance and no active leg. No reset remained pending. The installation
-receipt predates this reset. See `installation.json` and `startup.log` in
-`artifacts/v17.1-local-rc2/`.
-
-Destination Planner built its isolated package and verified 250 destinations,
-62,500 route pairs and 139 preferred revisions. Screensaver `d9d4316`
-records the RC2 Planner pins and labels after packaging.
+Destination Planner pins RC3 manifest and Universe `e198b63`. `-ValidateOnly`
+passed 62,500 route pairs and 139 preferred revisions.
 
 The remediation campaign is closed. Only observed production defects will
 drive corrections. The owner will observe activation, dismissal, resume,

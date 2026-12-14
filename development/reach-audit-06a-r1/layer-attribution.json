@@ -1,0 +1,15 @@
+{
+  "ownerScenario": {
+    "hud": "outbound | departure; CRUISE: Africa Nebula; ~5–6 s remaining; cruise 60 s",
+    "route": "preview:destination-jump Milky Way (217) → Africa Nebula (246)"
+  },
+  "directorPhase": "CRUISE — countdown names the next stop (Africa) while camera still anchored on departing Milky Way context",
+  "layersActive": {
+    "GalaxyCloudMilkyWay": "Yes — index 0 cloud remains within 18 radii during departure; primary unresolved stellar field",
+    "ReachDeveloperEncounterMilkyWayExterior": "No — only when visiting galaxy:g0, not during cruise to Africa",
+    "GalaxySpritesMilkyWay": "Crossfade — far-tier analytic sprite may contribute at outer distances; rim in owner photos matches discrete cloud points",
+    "ProcStars": "Not the circular rim — cell placement has no 1.3R position clamp",
+    "AfricaNebulaRecipeLayers": "Prepared in CRUISE but not the Milky Way disc in owner frames"
+  },
+  "confirmedMechanism": "GalaxyModel.sample() hard disc clamp at 1.3R feeding GalaxyCloud point positions"
+}
