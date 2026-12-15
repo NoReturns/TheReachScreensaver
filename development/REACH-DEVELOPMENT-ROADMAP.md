@@ -189,7 +189,10 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   All 27 focused checks pass. Frame times match the control stop, measured headless only.
   Integration would bring production to 253 and needs separate authorization.
 - **At final route integration,** repeat the Kepler-16 arrival check against its neighbours at that time.
-- Batch 2 is not started and not authorized.
+- **Batch 2 has the owner's visual acceptance.** Hyperion, Didymos and Dimorphos with an illustrative boulder impact, and
+  Chariklo with orbiting-particle rings (treatment B, December 15, 2026). See the [closeout](v18-batch02/CLOSEOUT-02R2.md).
+  All 30 focused checks pass, headless only. Integration would bring production to 256 and needs separate authorization.
+- **Saturn's rings** get their own future stage. Chariklo's ring code stays specific to Chariklo until then.
 - Route optimization and finale design follow once the roster is settled.
 
 ### Stellar rendering overhaul - future, not started
