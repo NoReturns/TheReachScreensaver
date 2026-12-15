@@ -29,7 +29,9 @@ either could follow batch 1. Coma integration can proceed whenever its open prep
 | Batch | Status |
 |---:|---|
 | 1 | **Accepted as isolated scenes, December 14, 2026.** Not in production. 55 Cancri e was not started. [Closeout](../v18-batch01/CLOSEOUT-01R-FINAL.md) |
-| 2 to 11 | Not started. Each needs its own authorization |
+| 2 | **Accepted as isolated scenes, December 15, 2026** (owner visual; Aster technical). Not in production. [Closeout](../v18-batch02/CLOSEOUT-02R2.md) |
+| 3 | **Accepted as an isolated scene, December 15, 2026** (owner visual, treatment A "grains"; headless technical validation). Checkpointed locally. Not in production. [Record](../v18-batch03/README.md) |
+| 4 to 11 | Not started. Each needs its own authorization |
 
 **For final route integration:** repeat the Kepler-16 arrival check, because later insertions may change its neighbours
 (now Polaris and the Dumbbell Nebula).

@@ -189,10 +189,34 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   All 27 focused checks pass. Frame times match the control stop, measured headless only.
   Integration would bring production to 253 and needs separate authorization.
 - **At final route integration,** repeat the Kepler-16 arrival check against its neighbours at that time.
-- **Batch 2 has the owner's visual acceptance.** Hyperion, Didymos and Dimorphos with an illustrative boulder impact, and
-  Chariklo with orbiting-particle rings (treatment B, December 15, 2026). See the [closeout](v18-batch02/CLOSEOUT-02R2.md).
-  All 30 focused checks pass, headless only. Integration would bring production to 256 and needs separate authorization.
-- **Saturn's rings** get their own future stage. Chariklo's ring code stays specific to Chariklo until then.
+- **Batch 2 is closed.** The owner (visual, December 15, 2026) and Aster (technical) accepted the isolated Hyperion,
+  Didymos and Dimorphos with an illustrative boulder impact, and Chariklo with orbiting-particle rings (treatment B).
+  Aster's technical acceptance is recorded as the REACH-V18-BATCH03-01 brief reconciled it; its scope is the headless
+  focused validation, regression and isolation evidence of the closeout, not native-host certification. See the
+  [closeout](v18-batch02/CLOSEOUT-02R2.md). All 30 focused checks pass, headless only. Integration would bring
+  production to 256 and needs separate authorization.
+- **Batch 3 is closed** (REACH-V18-BATCH03-02, December 15, 2026). The owner (Quinn) visually accepted 3I/ATLAS in
+  treatment A, "grains", from the windowed Destination Planner command, for the immersion of travelling inside the
+  comet's dust trail; treatment B, "volume", was rejected and removed. Technical evidence is this project's headless
+  focused validation (20 checks), Batch 1 and 2 regression, ordinary-build checkpoint identity, in-app behaviour,
+  disposal and frame timing; no separate technical review by Aster of Batch 3 is recorded. Native fullscreen
+  (token 256) and native-host memory acceptance remain owner-controlled and not done. Checkpointed locally in both
+  repositories; not integrated or installed. Integration would bring production to 251 alone, or 257 with Batches 1
+  and 2, and needs separate authorization. See the [Batch 3 record](v18-batch03/README.md).
+- **Saturn ring development - future stage, documentation only.** Saturn is the initial and only authorized target of
+  a future, separately authorized stage. It adapts the V18 large-scale galaxy rendering principles to planetary rings:
+  - continuous distant ring structures (the bands, gaps and divisions read as one surface from afar);
+  - intermediate particulate fields, where the surface resolves into texture and density;
+  - individually resolved orbiting particles nearer the ring plane;
+  - three-dimensional fragments at appropriate close-range scales;
+  - deterministic spatial continuity and scale transitions between those levels, with no popping, reseeding or
+    camera-dependent identity;
+  - bounded resource consumption at every level, however close the camera comes;
+  - physically motivated orbital motion (Keplerian shear by radius), lighting and shadowing (planet shadow on the
+    rings, ring shadow on the planet, phase-dependent scattering).
+
+  Other ringed destinations may benefit later but are outside that stage's immediate scope. Chariklo's accepted rings
+  (Batch 2, treatment B) stay unchanged, and its ring code stays specific to Chariklo. No Saturn work has begun.
 - Route optimization and finale design follow once the roster is settled.
 
 ### Stellar rendering overhaul - future, not started

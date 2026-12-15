@@ -18,17 +18,21 @@ param(
     [switch]$ResetTimingJourney,
     [ValidateSet('wd1856', 'trappist1', 'kepler16')][string]$V18Batch1,
     [ValidateSet('hyperion', 'didymos', 'chariklo')][string]$V18Batch2,
+    [ValidateSet('atlas3i')][string]$V18Batch3,
+    [ValidateSet('grains')][string]$Treatment,
     [ValidateRange(1, 1)][int]$RecipeRevision = 1,
     [ValidateRange(240, 3600)][int]$ObservationSeconds = 480
 )
 
 $ErrorActionPreference = 'Stop'
-if ($V18Batch1 -or $V18Batch2) {
-    # Isolated V18 candidate, built by v18-batch01/build.mjs or v18-batch02/build.mjs. Every launch gets a new journey and browser profile.
-    $batch = if ($V18Batch1) { 1 } else { 2 }
-    $batchName = "$V18Batch1$V18Batch2"
-    if ($V18Batch1 -and $V18Batch2) { throw 'Choose one destination.' }
-    $allowed = "V18Batch$batch",'RecipeRevision','ObservationSeconds','Inbound','Fullscreen','ValidateOnly'
+if ($V18Batch1 -or $V18Batch2 -or $V18Batch3) {
+    # Isolated V18 candidate, built by v18-batch01, v18-batch02 or v18-batch03/build.mjs. Every launch gets a new journey and browser profile.
+    $batch = if ($V18Batch1) { 1 } elseif ($V18Batch2) { 2 } else { 3 }
+    $batchName = "$V18Batch1$V18Batch2$V18Batch3"
+    if (@($V18Batch1, $V18Batch2, $V18Batch3 | Where-Object { $_ }).Count -gt 1) { throw 'Choose one destination.' }
+    # Batch 3 has one comet treatment, the accepted 'grains'. -Treatment grains is still accepted, as in the reviewed command.
+    if ($batch -ne 3 -and $Treatment) { throw '-Treatment belongs to -V18Batch3.' }
+    $allowed = "V18Batch$batch",'Treatment','RecipeRevision','ObservationSeconds','Inbound','Fullscreen','ValidateOnly'
     if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -V18Batch$batch use only: $($allowed -join ', ')." }
     if ($Fullscreen -and ($Inbound -or $PSBoundParameters.ContainsKey('ObservationSeconds'))) {
         throw 'A fullscreen jump always arrives outbound and uses the normal observation time.'
@@ -52,7 +56,7 @@ if ($V18Batch1 -or $V18Batch2) {
     $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $runRoot 'extraction'
     $config = $null
     if ($Fullscreen) {
-        $start.Arguments = "--reach-dev-route 1 $(@{ wd1856 = 250; trappist1 = 251; kepler16 = 252; didymos = 253; hyperion = 254; chariklo = 255 }[$batchName]) 12 /s"
+        $start.Arguments = "--reach-dev-route 1 $(@{ wd1856 = 250; trappist1 = 251; kepler16 = 252; didymos = 253; hyperion = 254; chariklo = 255; atlas3i = 256 }[$batchName]) 12 /s"
     } else {
         # The host accepts tokens up to 249, so the recipe key names the destination and the token is unused.
         $start.Arguments = "--reach-dev-astronomy /w 1 $(if ($Inbound) { 'inbound' } else { 'outbound' })"
@@ -61,7 +65,7 @@ if ($V18Batch1 -or $V18Batch2) {
         $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = 'accepted'
         $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = "$batchId@$RecipeRevision"
         $config = [IO.File]::ReadAllText($batchTiming) | ConvertFrom-Json
-        $config.revision = "v18-batch$batch-$batchName-$ObservationSeconds"
+        $config.revision = "v18-batch$batch-$batchName$(if ($Treatment) { "-$Treatment" })-$ObservationSeconds"
         foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
             if (!$set.destinationOverrides) {
                 $set | Add-Member -NotePropertyName destinationOverrides -NotePropertyValue ([pscustomobject]@{}) -Force
