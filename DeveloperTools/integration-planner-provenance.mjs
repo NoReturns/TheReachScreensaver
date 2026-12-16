@@ -1,8 +1,8 @@
 // Shared provenance inputs for the V18 integration candidate bundle and planner host.
 import { createHash } from 'node:crypto';
-import { createReadStream, existsSync, readFileSync } from 'node:fs';
+import { createReadStream, existsSync, readdirSync, readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { resolve } from 'node:path';
+import { relative, resolve, sep } from 'node:path';
 
 const expectedBuildId = 'reach-v18-integration-stage-03c';
 
@@ -31,17 +31,28 @@ export function hashFile(path) {
   });
 }
 
-const reachSources = [
-  'ReachExpeditionTiming.ts',
-  'ReachRecipeRevisions.ts',
-  'ReachStellarPhotosphereIntegration.ts',
-  'ReachV18IntegrationGate.ts',
-  'ReachVoyageDirector.ts',
-  'ReachDestinations.ts',
-];
-
+/**
+ * Digest of every file under Universe src/, so uncommitted edits anywhere in the bundle
+ * (renderers, survey views, main.ts) mark the package stale, not only the voyage contract.
+ */
 export function universeReachDigest(web) {
-  return hashText(reachSources.map(name => readFileSync(resolve(web, 'src/reach', name), 'utf8')).join('\n'));
+  const root = resolve(web, 'src');
+  const files = [];
+  const walk = dir => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const path = resolve(dir, entry.name);
+      if (entry.isDirectory()) walk(path);
+      else if (entry.isFile()) files.push(path);
+    }
+  };
+  walk(root);
+  const hash = createHash('sha256');
+  for (const path of files.map(f => relative(root, f).split(sep).join('/')).sort()) {
+    hash.update(path + '\0');
+    hash.update(readFileSync(resolve(root, path)));
+    hash.update('\0');
+  }
+  return hash.digest('hex');
 }
 
 export function candidateToolingDigest(repo) {

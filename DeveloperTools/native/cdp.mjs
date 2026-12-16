@@ -25,7 +25,7 @@ export async function connect(url) {
   const listeners = new Map();
   socket.addEventListener('message', event => {
     const message = JSON.parse(event.data);
-    for (const listener of listeners.get(message.method) ?? []) listener(message.params);
+    for (const listener of listeners.get(message.method) ?? []) listener(message.params, message.sessionId);
     if (message.method === 'Runtime.exceptionThrown') events.push(message.params.exceptionDetails);
     if (message.method === 'Runtime.consoleAPICalled' && message.params.type === 'error') {
       const error = message.params.args.map(arg => arg.value ?? arg.description).join(' ');
