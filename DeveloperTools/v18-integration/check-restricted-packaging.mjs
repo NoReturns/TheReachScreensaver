@@ -31,5 +31,5 @@ for (const root of roots) {
   walk(root);
 }
 const verdict = hits.length === 0 ? 'PASS' : 'FAIL';
-console.log(JSON.stringify({ taskId: 'REACH-V18-INTEGRATION-STAGE-02C', verdict, hits }, null, 2));
+console.log(JSON.stringify({ taskId: 'REACH-V18-INTEGRATION-STAGE-03A', verdict, hits }, null, 2));
 if (verdict === 'FAIL') process.exit(1);

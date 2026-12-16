@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 import { load as loadV18 } from '../v18-batch03/load.mjs';
 import { directorFixture, host, read, web } from '../reach-timing-fixture.mjs';
 
-const out = resolve(host, 'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02C-successor-readiness.json');
+const out = resolve(host, 'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03A-successor-readiness.json');
 mkdirSync(resolve(out, '..'), { recursive: true });
 const batch = await loadV18([
   ['reach/ReachV18Registry.ts', '* as registry'],
@@ -33,9 +33,10 @@ for (const { before, ids: added, after } of placements) {
   cases.push({ placement: `${before}+${added.join('+')}`, pass: true });
 }
 const baseline = read(resolve(web, 'src/reach/ReachAudit02Order.json'));
-assert.equal(ids.length, 257);
+assert.equal(ids.length, batch.gate.REACH_V18_SUCCESSOR_STOP_COUNT);
 assert.equal(batch.gate.REACH_V18_INTEGRATION_ITINERARY_VERSION, 10);
 assert.equal(batch.gate.reachV18ProductionItineraryLocked(baseline.length), true);
-const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-02C', stopCount: ids.length, placements: cases.length, cases, verdict: 'pass' };
+const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-03A', stopCount: ids.length, expected: batch.gate.REACH_V18_SUCCESSOR_STOP_COUNT,
+  placements: cases.length, cases, verdict: 'pass' };
 writeFileSync(out, JSON.stringify(report, null, 2));
 console.log(report.verdict, ids.length);

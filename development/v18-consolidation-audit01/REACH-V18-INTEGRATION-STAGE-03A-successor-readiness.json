@@ -1,0 +1,33 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-03A",
+  "stopCount": 257,
+  "expected": 257,
+  "placements": 6,
+  "cases": [
+    {
+      "placement": "star:c83130+l-v18-trappist1+l-v18-wd1856",
+      "pass": true
+    },
+    {
+      "placement": "star:c10818+l-v18-kepler16",
+      "pass": true
+    },
+    {
+      "placement": "deimos+didymos",
+      "pass": true
+    },
+    {
+      "placement": "titan+hyperion",
+      "pass": true
+    },
+    {
+      "placement": "halley+chariklo",
+      "pass": true
+    },
+    {
+      "placement": "iapetus+atlas3i",
+      "pass": true
+    }
+  ],
+  "verdict": "pass"
+}

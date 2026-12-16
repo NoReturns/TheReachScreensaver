@@ -1,0 +1,24 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-03A",
+  "measuredAt": "2026-12-16",
+  "verdict": "pass_with_documented_blockers",
+  "suites": [
+    { "id": "universe_typecheck", "result": "PASS" },
+    { "id": "prep_migration", "result": "PASS", "detail": "13 pass, 2 expect-fail-closed", "evidence": "REACH-V18-INTEGRATION-PREP-01-migration-results.json" },
+    { "id": "stage02a_migration", "result": "PASS", "detail": "15/15" },
+    { "id": "persistence_recovery", "result": "PASS", "detail": "7/7" },
+    { "id": "transitional_lifecycle", "result": "PASS", "detail": "13/13, 0 blocked" },
+    { "id": "downgrade_parser", "result": "PASS" },
+    { "id": "test_reach_journey", "result": "PASS" },
+    { "id": "batch03_validate", "result": "PASS", "detail": "20/20" },
+    { "id": "stage04a_r", "result": "PASS" },
+    { "id": "successor_readiness", "result": "PASS", "stopCount": 257 },
+    { "id": "catalogue_inventory", "result": "PASS", "evidence": "REACH-V18-INTEGRATION-STAGE-03A-catalogue-inventory.json" },
+    { "id": "restricted_packaging_scan", "result": "PASS" },
+    { "id": "candidate_payload_scan", "result": "PASS" },
+    { "id": "native_migration_self_test_smoke", "result": "PASS", "note": "exit 0 against rebuilt 03a bundle" },
+    { "id": "supplemental_edge_cdp", "result": "NOT_RUN", "note": "per authorization; Stage 02D abort stands" },
+    { "id": "stage02d_native_json", "result": "PRESERVED", "evidence": "REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json" }
+  ],
+  "failClosedGates": ["itinerary_version_mismatch", "unknown_recipe_revision"]
+}

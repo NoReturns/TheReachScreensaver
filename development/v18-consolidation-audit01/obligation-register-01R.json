@@ -2,8 +2,8 @@
   "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01R",
   "supersedes": "REACH-V18-CONSOLIDATION-AUDIT-01 obligation-register.json for corrected rows only",
   "repositoryCheckpoints": {
-    "screensaver": "f2d970a266edfd954ca69ffc03b1b4272eaf0b22",
-    "universe": "3eec246caa758bd0fe84ad5b1eeb6228230fc0fc"
+    "screensaver": "local-stage-03a-closeout",
+    "universe": "ad00dbc"
   },
   "classifications": {
     "release_blocker": "Must resolve before any public V18 RC",
@@ -27,7 +27,7 @@
       "id": "OBL-001",
       "title": "V18 content not production-integrated",
       "classification": "release_blocker",
-      "rationale": "Unchanged from 01."
+      "rationale": "Stage 03A ships an isolated 257-stop integration candidate (`BUILD_ID` reach-v18-integration-stage-03a; `artifacts/v18-integration/web/dist`). Ordinary production entry and owner WebView2Local171 remain on 250-stop V17.1 RC3."
     },
     {
       "id": "OBL-002",
@@ -39,7 +39,7 @@
       "id": "OBL-003",
       "title": "Coma mixed-source redistribution hold",
       "classification": "release_blocker",
-      "rationale": "Unchanged from 01. See scientific-redistribution-resolution-01R.md."
+      "rationale": "05B-3B blended fixture remains private (mixed-source hold). DESI CC BY 4.0 covers DESI-only packs; Stage 03A wires optional `l-v18-coma` behind `__REACH_V18_INTEGRATION_COMA__` (default false) pending DESI-only pack conversion and 05B-3B encounter port (Stage 03B)."
     },
     {
       "id": "OBL-004",
@@ -185,7 +185,7 @@
       "id": "OBL-022",
       "title": "DESI attribution packaging for Boötes/Coma derived packs",
       "classification": "pre_integration_correction",
-      "rationale": "Unchanged from 01."
+      "rationale": "Boötes DESI manifest and verify pass archived (integration-evidence-archive.json). Verbatim acknowledgement and installer NOTICE still required at packaging; Boötes encounter wiring deferred to Stage 03B."
     },
     {
       "id": "OBL-023",

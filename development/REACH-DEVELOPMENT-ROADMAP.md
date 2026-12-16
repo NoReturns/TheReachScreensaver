@@ -212,6 +212,9 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   stellar transitional lifecycle completion, successor gate — [REACH-V18-INTEGRATION-STAGE-02C-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02C-report.md).  
   **Stage 02D (16 December 2026, accepted):** Native migration persistence remediation (panorama injection, V18 kernel bundle input,
   fixture harness corrections); WinForms certification **PASS** — [REACH-V18-INTEGRATION-STAGE-02D-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02D-report.md). Supplemental Edge CDP **ABORTED** (excessive runtime). OBL-005 technical implementation closure approved.
+  **Stage 03A (16 December 2026):** Release-intended **257-stop** integration candidate (`BUILD_ID` reach-v18-integration-stage-03a);
+  catalogue inventory; Sloan legacy + DR8 exclusion; Boötes/Coma DESI wiring deferred; Coma route stub behind `__REACH_V18_INTEGRATION_COMA__: false` —
+  [REACH-V18-INTEGRATION-STAGE-03A-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03A-report.md).
   See the [Batch 3 record](v18-batch03/README.md).
 - **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
   Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation
