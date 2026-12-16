@@ -21,10 +21,65 @@ param(
     [ValidateSet('atlas3i')][string]$V18Batch3,
     [ValidateSet('grains')][string]$Treatment,
     [ValidateRange(1, 1)][int]$RecipeRevision = 1,
-    [ValidateRange(240, 3600)][int]$ObservationSeconds = 480
+    [ValidateRange(240, 3600)][int]$ObservationSeconds = 480,
+    [ValidateSet('control', 'candidate', 'transition', 'traverse-a', 'traverse-b', 'traverse-c')][string]$SaturnRings
 )
 
 $ErrorActionPreference = 'Stop'
+if ($SaturnRings) {
+    # REACH-V18-SATURN-RINGS-S1: isolated windowed review of Saturn's rings, built by v18-saturn-rings/build.mjs.
+    # control = production rings (fixture tour), candidate = S1 rings (same tour), transition = continuous L0-L1 approach and retreat.
+    # REACH-V18-SATURN-RINGS-S2: traverse-a|b|c = the ring-plane traversal corridor in treatment A, B or C (build host-s2).
+    # Every launch gets a new browser profile under the build's sessions folder. No journey, itinerary or installed file is used.
+    $allowed = 'SaturnRings','ObservationSeconds','ValidateOnly'
+    if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -SaturnRings use only: $($allowed -join ', ')." }
+    $ringsRoot = Join-Path (Split-Path -Parent $PSScriptRoot) 'artifacts\v18-saturn-rings'
+    $s2 = $SaturnRings -like 'traverse-*'
+    $ringsHost = Join-Path $ringsRoot ($(if ($s2) { 'host-s2' } else { 'host' }))
+    $ringsExecutable = Join-Path $ringsHost 'TheReachScreensaver.exe'
+    $ringsTiming = Join-Path $ringsHost 'timing-defaults.json'
+    foreach ($needed in $ringsExecutable, $ringsTiming, (Join-Path $ringsHost 'dist\index.html')) {
+        if (!(Test-Path -LiteralPath $needed -PathType Leaf)) {
+            throw $(if ($s2) { 'Build the candidate first: node DeveloperTools/v18-saturn-rings/build.mjs host-s2 saturn-traverse' } else { 'Build the candidate first: node DeveloperTools/v18-saturn-rings/build.mjs' })
+        }
+    }
+    $runRoot = Join-Path $ringsRoot ('sessions\' + [Guid]::NewGuid().ToString('N'))
+    $start = [Diagnostics.ProcessStartInfo]::new($ringsExecutable)
+    $start.UseShellExecute = $false
+    $start.WorkingDirectory = $ringsHost
+    foreach ($key in @($start.EnvironmentVariables.Keys)) {
+        if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
+    }
+    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $runRoot
+    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $runRoot 'extraction'
+    $start.Arguments = '--reach-dev-astronomy /w 1 outbound'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = 'default'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] = '1'
+    $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = 'accepted'
+    $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = "saturn-rings-$SaturnRings@1"
+    $config = [IO.File]::ReadAllText($ringsTiming) | ConvertFrom-Json
+    $config.revision = "v18-saturn-rings-$(if ($s2) { 's2' } else { 's1' })-$SaturnRings-$ObservationSeconds"
+    foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
+        if (!$set.destinationOverrides) {
+            $set | Add-Member -NotePropertyName destinationOverrides -NotePropertyValue ([pscustomobject]@{}) -Force
+        }
+        $set.destinationOverrides | Add-Member -NotePropertyName saturn -Force -NotePropertyValue (
+            [pscustomobject]@{ observationSeconds = @($ObservationSeconds, $ObservationSeconds) })
+    }
+    $config = $config | ConvertTo-Json -Depth 60 -Compress
+    if ($ValidateOnly) {
+        $settings = [ordered]@{}
+        foreach ($key in @($start.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|DOTNET_BUNDLE|WEBVIEW2_)' } | Sort-Object)) {
+            $settings[$key] = $start.EnvironmentVariables[$key]
+        }
+        return [pscustomobject]@{ FileName = $start.FileName; Arguments = $start.Arguments; Environment = $settings; Timing = $config }
+    }
+    [void][IO.Directory]::CreateDirectory($runRoot)
+    [IO.File]::WriteAllText((Join-Path $runRoot 'timing-profiles.json'), $config)
+    $process = [Diagnostics.Process]::Start($start)
+    if ($null -eq $process) { throw 'Windows did not start the Saturn rings candidate.' }
+    try { return [pscustomobject]@{ ProcessId = $process.Id; Root = $runRoot } } finally { $process.Dispose() }
+}
 if ($V18Batch1 -or $V18Batch2 -or $V18Batch3) {
     # Isolated V18 candidate, built by v18-batch01, v18-batch02 or v18-batch03/build.mjs. Every launch gets a new journey and browser profile.
     $batch = if ($V18Batch1) { 1 } elseif ($V18Batch2) { 2 } else { 3 }

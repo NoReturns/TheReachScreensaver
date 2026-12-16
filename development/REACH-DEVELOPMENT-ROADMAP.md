@@ -203,20 +203,18 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   (token 256) and native-host memory acceptance remain owner-controlled and not done. Checkpointed locally in both
   repositories; not integrated or installed. Integration would bring production to 251 alone, or 257 with Batches 1
   and 2, and needs separate authorization. See the [Batch 3 record](v18-batch03/README.md).
-- **Saturn ring development - future stage, documentation only.** Saturn is the initial and only authorized target of
-  a future, separately authorized stage. It adapts the V18 large-scale galaxy rendering principles to planetary rings:
-  - continuous distant ring structures (the bands, gaps and divisions read as one surface from afar);
-  - intermediate particulate fields, where the surface resolves into texture and density;
-  - individually resolved orbiting particles nearer the ring plane;
-  - three-dimensional fragments at appropriate close-range scales;
-  - deterministic spatial continuity and scale transitions between those levels, with no popping, reseeding or
-    camera-dependent identity;
-  - bounded resource consumption at every level, however close the camera comes;
-  - physically motivated orbital motion (Keplerian shear by radius), lighting and shadowing (planet shadow on the
-    rings, ring shadow on the planet, phase-dependent scattering).
-
-  Other ringed destinations may benefit later but are outside that stage's immediate scope. Chariklo's accepted rings
-  (Batch 2, treatment B) stay unchanged, and its ring code stays specific to Chariklo. No Saturn work has begun.
+- **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
+  Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation
+  records and evidence under `development/v18-saturn-rings/` (builds in `artifacts/v18-saturn-rings/`, outside Git).
+  - **S1 (accepted foundation):** L0 radial τ(r) sheet + L1 B-ring sector swarms; headless gates and accepted build
+    `host`. See [v18-saturn-rings/README.md](v18-saturn-rings/README.md).
+  - **S2 (accepted isolated traversal):** A-ring corridor L0 slab/field, L1 cells, L2 particles, L3 fragments; three
+    treatments A/B/C. Owner selected **Treatment C**; A and B remain comparison candidates. Aster technical acceptance
+    and deferred defects SAT-01–07: [v18-saturn-rings/S2/CLOSEOUT-01.md](v18-saturn-rings/S2/CLOSEOUT-01.md),
+    [VERIFICATION-01](v18-saturn-rings/S2/VERIFICATION-01.md). Candidate build `host-s2` (`saturn-traverse` fixture).
+  - **Outstanding:** production `BodyRenderer` routing, native-host performance on the owner's three displays
+    (14,054,400 native pixels combined), installation, itinerary choreography, SAT-01–07 refinements. Chariklo rings
+    (Batch 2) stay unchanged and separate from Saturn code.
 - Route optimization and finale design follow once the roster is settled.
 
 ### Stellar rendering overhaul - future, not started
