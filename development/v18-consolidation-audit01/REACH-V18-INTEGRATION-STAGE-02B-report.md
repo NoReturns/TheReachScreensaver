@@ -9,7 +9,7 @@ Native persistence certification and itinerary integration preparation
 | Repository | Stage 02A checkpoint | HEAD at closeout |
 |------------|---------------------|------------------|
 | Universe | `40f45d6` | Unchanged (`40f45d6`) |
-| Screensaver | `e9e8aa6`, `d931c91` | `046b06f` (Stage 02B) |
+| Screensaver | `e9e8aa6`, `d931c91` | `046b06f`, `7640753` (Stage 02B) |
 
 Stage 02A baselines reproduced before changes:
 
