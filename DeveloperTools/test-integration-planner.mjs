@@ -74,19 +74,19 @@ if (integration) {
   }
 
   const host = resolve(repo, 'artifacts/v18-integration/planner-host');
-  if (existsSync(host)) {
-    try {
-      const manifest = JSON.parse(readFileSync(resolve(host, 'INTEGRATION-PLANNER-MANIFEST.json'), 'utf8'));
-      assert.equal(manifest.buildId, 'reach-v18-integration-stage-03c');
-      for (const rel of ['TheReachScreensaver.exe', 'dist/index.html',
-        'dist/reach-survey/bootes-void/field.bin', 'dist/reach-survey/coma-cluster/field.bin']) {
-        assert.ok(existsSync(resolve(host, rel)), rel);
-      }
-      pass('integration_host_packaged');
-    } catch (e) { fail('integration_host_packaged', e.message); }
-  } else {
-    cases.push({ name: 'integration_host_packaged', result: 'NOT RUN', detail: 'Run build-integration-planner.mjs first' });
-  }
+  try {
+    execFileSync(process.execPath, [resolve(import.meta.dirname, 'ensure-integration-planner.mjs'), '--quiet'], {
+      cwd: repo, stdio: 'pipe', maxBuffer: 1 << 28,
+    });
+    const manifest = JSON.parse(readFileSync(resolve(host, 'INTEGRATION-PLANNER-MANIFEST.json'), 'utf8'));
+    assert.equal(manifest.buildId, 'reach-v18-integration-stage-03c');
+    assert.ok(manifest.packageDigest);
+    for (const rel of ['TheReachScreensaver.exe', 'dist/index.html',
+      'dist/reach-survey/bootes-void/field.bin', 'dist/reach-survey/coma-cluster/field.bin']) {
+      assert.ok(existsSync(resolve(host, rel)), rel);
+    }
+    pass('integration_host_packaged');
+  } catch (e) { fail('integration_host_packaged', e.message); }
 }
 
 const report = { taskId: 'REACH-V18-INTEGRATION-PLANNER-AUDIT', cases,

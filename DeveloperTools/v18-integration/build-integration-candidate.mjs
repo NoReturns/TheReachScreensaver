@@ -1,9 +1,15 @@
 // Release-intended V18 integration candidate: Batches 1–3 on local:v17-1 v10 (257/258-stop successor).
 // Sloan encounter remains production legacy; DR8 packs and blended Coma assets are excluded.
 // Usage: node DeveloperTools/v18-integration/build-integration-candidate.mjs [name] [--coma]
-import { copyFileSync, mkdirSync, existsSync, renameSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, existsSync, renameSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import {
+  candidateBundleDigest,
+  candidateBundleInputs,
+  distSurveyHashes,
+  expectedBuildId,
+} from '../integration-planner-provenance.mjs';
 
 const comaEnabled = process.argv.includes('--coma') || process.env.REACH_INTEGRATION_COMA === '1';
 const name = process.argv.slice(2).find(a => a !== '--coma' && !a.startsWith('--')) ?? 'web';
@@ -13,14 +19,14 @@ const web = resolve(repo, '../Universe');
 const root = resolve(repo, 'artifacts/v18-integration');
 const host = resolve(root, name);
 const pending = resolve(root, 'building-' + Date.now());
-if (existsSync(host)) throw new Error('Build exists. Move aside first: ' + host);
+if (existsSync(host)) rmSync(host, { recursive: true, force: true });
 const kernelInput = resolve(repo, 'artifacts/v18-batch03/kernel');
 if (!existsSync(kernelInput)) throw new Error('Missing V18 expanded kernel tree: ' + kernelInput);
 for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];
 Object.assign(process.env, {
   VITE_REACH_LOCAL_171: '1',
   REACH_KERNEL_INPUT: kernelInput,
-  BUILD_ID: 'reach-v18-integration-stage-03c',
+  BUILD_ID: expectedBuildId,
 });
 process.chdir(web);
 const { build } = await import(pathToFileURL(resolve(web, 'node_modules/vite/dist/node/index.js')));
@@ -62,9 +68,20 @@ if (comaEnabled) {
   copyFileSync(resolve(comaPack, 'manifest.json'), resolve(comaDir, 'manifest.json'));
 }
 
+const bundleInputs = candidateBundleInputs(repo, web, { coma: comaEnabled });
+const packageDigest = candidateBundleDigest(bundleInputs);
+const survey = await distSurveyHashes(resolve(pending, 'dist'));
+writeFileSync(resolve(pending, 'CANDIDATE-MANIFEST.json'), JSON.stringify({
+  ...bundleInputs,
+  packageDigest,
+  survey,
+  bundle: resolve(pending, 'dist'),
+  createdAt: new Date().toISOString(),
+}, null, 2) + '\n');
 renameSync(pending, host);
 console.log(JSON.stringify({
-  buildId: process.env.BUILD_ID,
+  buildId: expectedBuildId,
+  packageDigest,
   bundle: host + '/dist',
   stopCount: 257 + (comaEnabled ? 1 : 0),
   comaEnabled,

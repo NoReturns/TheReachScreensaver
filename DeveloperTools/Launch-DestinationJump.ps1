@@ -557,7 +557,7 @@ try {
         $jumpBuild = 'reach-v18-integration-stage-03c'
         $plannerRoot = Join-Path $hostRepo 'artifacts\v18-integration'
         $jumpPackage = Join-Path $plannerRoot 'planner-host'
-        $integrationBuilder = Join-Path $PSScriptRoot 'build-integration-planner.mjs'
+        $integrationEnsurer = Join-Path $PSScriptRoot 'ensure-integration-planner.mjs'
     } elseif ($NearEarthCandidate) {
         # Uncommitted ISS/Hubble placement candidate, prebuilt by build-near-earth-candidate.mjs. RC1's bundle is unused.
         $jumpBuild = 'V17.1 near-Earth placement CANDIDATE'
@@ -601,23 +601,25 @@ function Assert-PlannerStorage {
 function Initialize-PlannerPackage {
     Assert-PlannerStorage
     if ($V18Integration) {
-        if (!(Test-Path -LiteralPath $jumpPackage)) {
-            $buildOutput = & $node $integrationBuilder 2>&1 | Out-String
-            if ($LASTEXITCODE) { throw "V18 integration planner host build failed.`r`n$buildOutput" }
+        $ensureOutput = & $node $integrationEnsurer --quiet 2>&1 | Out-String
+        if ($LASTEXITCODE) {
+            throw "V18 integration planner packaging failed.`r`n$ensureOutput"
         }
         $manifestPathIntegration = Join-Path $jumpPackage 'INTEGRATION-PLANNER-MANIFEST.json'
         if (!(Test-Path -LiteralPath $manifestPathIntegration)) {
-            throw 'The integration planner host is missing INTEGRATION-PLANNER-MANIFEST.json. Rebuild with build-integration-planner.mjs.'
+            throw 'The integration planner host is missing INTEGRATION-PLANNER-MANIFEST.json after packaging.'
         }
         $manifestIntegration = Get-Content -LiteralPath $manifestPathIntegration -Raw | ConvertFrom-Json
         if ($manifestIntegration.buildId -cne 'reach-v18-integration-stage-03c') {
             throw "Incompatible integration planner host build id: $($manifestIntegration.buildId)."
         }
-        if ((Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $exeHash -or
+        $installedExeHash = ($manifest.Files | Where-Object Path -CEQ 'TheReachScreensaver.exe').SHA256
+        if ($manifestIntegration.exeHash -cne $installedExeHash -or
+            (Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $installedExeHash -or
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/index.html') -PathType Leaf) -or
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/bootes-void/field.bin') -PathType Leaf) -or
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/coma-cluster/field.bin') -PathType Leaf)) {
-            throw 'The integration planner host failed verification (executable, bundle or survey packs).'
+            throw 'The integration planner host failed post-build verification (executable, bundle or survey packs).'
         }
         return
     }
@@ -732,6 +734,7 @@ if ($ReviewPlanSelfTest) {
 }
 
 if ($ValidateOnly) {
+    if ($V18Integration) { Initialize-PlannerPackage }
     $pairCount = $fromStops.Count * $stops.Count
     Write-Output "PASS all $pairCount FROM/TO combinations against the Universe route resolver."
     if ($V18Integration) {

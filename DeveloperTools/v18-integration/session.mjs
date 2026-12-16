@@ -18,11 +18,10 @@ const probe = readFileSync(resolve(repo, 'DeveloperTools/remediation04-stage02/p
 const defaults = readFileSync(resolve(repo, '../Universe/src/reach/ReachTimingDefaults.json'), 'utf8');
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.wasm': 'application/wasm', '.json': 'application/json', '.bin': 'application/octet-stream' };
 
-export async function openSession({ subject, size = [1920, 1080], observation, site = 'reach-astronomy.example' }) {
+export async function openSession({ subject, size = [1920, 1080], observation, site = 'reach-astronomy.example', dist = resolve(artifacts, 'web/dist') }) {
   const spec = SUBJECTS[subject];
   if (!spec) throw new Error('Choose ' + Object.keys(SUBJECTS).join(', '));
   const id = spec.id;
-  const dist = resolve(artifacts, 'web/dist');
   const obs = observation ?? spec.observation;
   const config = JSON.parse(defaults);
   config.revision = `v18-integration-${subject}-${obs}`;

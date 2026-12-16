@@ -13,9 +13,14 @@ export function plannerTransform(code, id, timing) {
   if (id.endsWith('/src/main.ts')) {
     change("import.meta.env.VITE_REACH_LOCAL_171 === '1' && REACH_MODE", 'REACH_MODE');
     change("!reachParams.has('reachPreview')", "['destination-jump','destination-queue'].includes(reachParams.get('reachPreview'))");
-    change('const REACH_ROUTE = REACH_PREVIEW_ROUTE', `if (!REACH_ASTRONOMICAL_PILOT && !(LOCAL_171 && stagedNumericJump && REACH_DESTINATION_TEST && REACH_PREVIEW_ROUTE))
+    change('const stagedNumericJump = reachParams.get(\'reachStagedJump\') === String(REACH_PRODUCTION_ROUTE.version)',
+      'const stagedNumericJump = true');
+    change('const REACH_ROUTE = REACH_PREVIEW_ROUTE ?? (REACH_PILOT ? REACH_PROXIMA_PILOT : REACH_PRODUCTION_ROUTE)',
+      `if (!REACH_ASTRONOMICAL_PILOT && !(LOCAL_171 && stagedNumericJump && REACH_DESTINATION_TEST && REACH_PREVIEW_ROUTE))
       throw new Error('Isolated V17.1 planner arguments required');
-    const REACH_ROUTE = LOCAL_171 ? REACH_PRODUCTION_ROUTE : REACH_PREVIEW_ROUTE`);
+    const REACH_ROUTE = LOCAL_171 && !(REACH_DESTINATION_TEST && REACH_PREVIEW_ROUTE)
+      ? REACH_PRODUCTION_ROUTE
+      : (REACH_PREVIEW_ROUTE ?? (REACH_PILOT ? REACH_PROXIMA_PILOT : REACH_PRODUCTION_ROUTE))`);
     change('{ ...baseRoute, id: REACH_LOCAL_ROUTE_ID }', '{ ...baseRoute, ...REACH_PREVIEW_ROUTE, roundTrip: false, planner: true }');
     change('destinationSystem(REACH_ROUTE.stops[0])', 'destinationSystem(route.stops[0])');
     change('const source = REACH_ROUTE.stops[0].label ?? REACH_ROUTE.stops[0].id;', 'const source = REACH_PREVIEW_ROUTE.stops[0].label ?? REACH_PREVIEW_ROUTE.stops[0].id;');

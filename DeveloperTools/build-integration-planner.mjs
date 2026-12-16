@@ -1,10 +1,16 @@
 // V18 integration Destination Planner host: integration flags, planner playback transforms, and 03C assets.
 import { execFileSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
-import { copyFileSync, createReadStream, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, renameSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { plannerTransform } from './build-destination-planner.mjs';
+import {
+  distSurveyHashes,
+  expectedBuildId,
+  plannerHostDigest,
+  plannerHostInputs,
+  readJson,
+} from './integration-planner-provenance.mjs';
 
 const repo = resolve(import.meta.dirname, '..');
 const web = resolve(repo, '../Universe');
@@ -15,16 +21,7 @@ const root = resolve(repo, 'artifacts/v18-integration');
 const host = resolve(root, 'planner-host');
 const pending = resolve(root, 'building-planner-' + Date.now());
 const referenceDist = resolve(root, 'web/dist');
-const expectedBuildId = 'reach-v18-integration-stage-03c';
-
-function sha256(path) {
-  return new Promise((done, fail) => {
-    const hash = createHash('sha256');
-    createReadStream(path).on('data', d => hash.update(d)).on('end', () => done(hash.digest('hex'))).on('error', fail);
-  });
-}
-
-if (existsSync(host)) throw new Error('Integration planner host exists. Move aside before rebuilding: ' + host);
+if (existsSync(host)) rmSync(host, { recursive: true, force: true });
 if (!existsSync(kernelInput)) throw new Error('Missing V18 expanded kernel tree: ' + kernelInput);
 if (!existsSync(referenceDist)) {
   throw new Error('Missing integration candidate bundle. Build first: node DeveloperTools/v18-integration/build-integration-candidate.mjs web --coma');
@@ -87,18 +84,26 @@ const indexHtml = readFileSync(resolve(pending, 'dist/index.html'), 'utf8');
 if (!indexHtml.includes(expectedBuildId) && !existsSync(resolve(pending, 'dist', 'assets'))) {
   throw new Error('Integration planner bundle build did not produce assets.');
 }
-const refBootes = await sha256(resolve(referenceDist, 'reach-survey/bootes-void/field.bin'));
-const builtBootes = await sha256(resolve(pending, 'dist/reach-survey/bootes-void/field.bin'));
-if (refBootes !== builtBootes) throw new Error('Boötes survey pack does not match the 03C candidate bundle.');
+const payload = readJson(manifestPath);
+const exeEntry = payload.Files.find(f => f.Path === 'TheReachScreensaver.exe');
+if (!exeEntry) throw new Error('PAYLOAD-SHA256.json is missing the host executable entry.');
+const exeHash = exeEntry.SHA256;
+
+const builtDist = resolve(pending, 'dist');
+const referenceSurvey = await distSurveyHashes(referenceDist);
+const builtSurvey = await distSurveyHashes(builtDist);
+if (builtSurvey.bootesField !== referenceSurvey.bootesField || builtSurvey.comaField !== referenceSurvey.comaField) {
+  throw new Error('Packaged survey assets do not match the canonical integration candidate bundle.');
+}
 
 copyFileSync(exe, resolve(pending, 'TheReachScreensaver.exe'));
 copyFileSync(resolve(web, 'src/reach/ReachTimingDefaults.json'), resolve(pending, 'timing-defaults.json'));
+const hostInputs = await plannerHostInputs(repo, web, exeHash, timingJson, referenceDist);
+const packageDigest = plannerHostDigest(hostInputs);
 writeFileSync(resolve(pending, 'INTEGRATION-PLANNER-MANIFEST.json'), JSON.stringify({
-  schema: 'reach.v18-integration-planner-host.v1',
-  buildId: expectedBuildId,
-  kernelInput,
-  referenceBundle: referenceDist,
+  ...hostInputs,
+  packageDigest,
   createdAt: new Date().toISOString(),
 }, null, 2) + '\n');
 renameSync(pending, host);
-console.log(JSON.stringify({ host, buildId: expectedBuildId, kernelInput, referenceDist }, null, 2));
+console.log(JSON.stringify({ host, buildId: expectedBuildId, packageDigest, kernelInput, referenceDist }, null, 2));
