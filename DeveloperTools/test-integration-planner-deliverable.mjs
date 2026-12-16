@@ -117,7 +117,25 @@ try {
       const ready = await js('Boolean(document.querySelector("canvas") && (document.getElementById("loader")?.classList.contains("done") || window.__reachPanoramaStatus?.()?.sequence >= 2))').catch(() => false);
       return ready;
     }, 'planner startup', 120000);
+    const timingStatus = await js('window.__reachPlannerTimingStatus?.() ?? null');
+    if (!timingStatus?.recipeChannel || timingStatus.recipeChannel !== 'integration-candidate-planner') {
+      throw new Error('Planner timing channel not applied: ' + JSON.stringify(timingStatus));
+    }
     pass('planner_host_headless_startup');
+    pass('integration_planner_timing_channel', timingStatus.recipeChannel);
+    const panoramaStatus = await js('window.__reachPanoramaStatus?.() ?? null');
+    if (panoramaStatus?.drawingBuffer) {
+      const [vw, vh] = panoramaStatus.viewport ?? [];
+      const db = panoramaStatus.drawingBuffer;
+      const [vx, vy, vw2, vh2] = db.viewport ?? [];
+      assert.ok(db.width >= vw && db.height >= vh, 'drawing buffer smaller than logical viewport');
+      assert.equal(vx, 0);
+      assert.equal(vy, 0);
+      assert.ok(vw2 >= vw * 0.9 && vh2 >= vh * 0.9);
+      pass('headless_webgl_viewport_contract', `${db.width}x${db.height}`);
+    } else {
+      fail('headless_webgl_viewport_contract', 'missing __reachPanoramaStatus drawingBuffer');
+    }
     await new Promise((resolve, reject) => server.close(err => err ? reject(err) : resolve()));
     browser.kill();
     await delay(500);

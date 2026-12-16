@@ -1,0 +1,31 @@
+﻿{
+  "priorFailureStage03CInvestigation": {
+    "recordedAt": "pre-COR-01-rebuild",
+    "note": "Stale planner timing embed and reach-load-error; retained for audit.",
+    "taskId": "REACH-V18-INTEGRATION-PLANNER-DELIVERABLE",
+    "verdict": "fail",
+    "cases": [
+      {
+        "name": "planner_host_headless_startup",
+        "result": "FAIL",
+        "detail": "reach-load-error: Isolated V17.1 planner arguments required"
+      }
+    ]
+  },
+  "latest": {
+    "taskId": "REACH-V18-INTEGRATION-PLANNER-DELIVERABLE",
+    "recordedAt": "2026-12-16-stage-03c-corrective",
+    "buildId": "reach-v18-integration-stage-03c",
+    "candidateDigest": "2ec4aeb89c07fc104431c43e0c0146bb0d09fdac18bd3fd7844fe101b1b23db0",
+    "plannerDigest": "892c7a9be4497a4d76f8ad39b6a8819f24060e16e8735a491a70bf64f4fe8f6e",
+    "verdict": "pass",
+    "cases": [
+      { "name": "candidate_manifest_provenance", "result": "PASS" },
+      { "name": "planner_host_manifest_provenance", "result": "PASS" },
+      { "name": "planner_host_headless_startup", "result": "PASS" },
+      { "name": "integration_planner_timing_channel", "result": "PASS", "detail": "integration-candidate-planner" },
+      { "name": "headless_webgl_viewport_contract", "result": "PASS" },
+      { "name": "bootes_coma_recipe_registry", "result": "PASS" }
+    ]
+  }
+}

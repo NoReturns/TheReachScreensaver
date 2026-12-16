@@ -33,7 +33,12 @@ if (!existsSync(exe)) throw new Error('Installed V17.1 RC3 executable is require
 
 const plannerArgs = [resolve(import.meta.dirname, 'list-destination-jumps.mjs'), web, '--planner', '--integration', '--validate'];
 const timingJson = execFileSync(process.execPath, plannerArgs, { cwd: web, encoding: 'utf8', maxBuffer: 1 << 28 });
-JSON.parse(timingJson);
+const plannerDocument = JSON.parse(timingJson);
+if (!plannerDocument.timing?.configSchemaVersion) {
+  throw new Error('Integration planner inventory is missing a timing bundle (configSchemaVersion).');
+}
+/** Serialized timing bundle only — not the full list-destination-jumps document. */
+const timingBundleJson = JSON.stringify(plannerDocument.timing);
 
 for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];
 Object.assign(process.env, {
@@ -56,7 +61,7 @@ await build({
   },
   build: { outDir: resolve(pending, 'dist'), emptyOutDir: false },
   plugins: [{ name: 'reach-integration-planner', enforce: 'pre',
-    transform: (code, id) => plannerTransform(code, id, timingJson) }],
+    transform: (code, id) => plannerTransform(code, id, timingBundleJson) }],
 });
 
 async function attachCandidateAssets(distDir) {
