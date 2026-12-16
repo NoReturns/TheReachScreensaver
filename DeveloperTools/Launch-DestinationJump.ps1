@@ -22,10 +22,63 @@ param(
     [ValidateSet('grains')][string]$Treatment,
     [ValidateRange(1, 1)][int]$RecipeRevision = 1,
     [ValidateRange(240, 3600)][int]$ObservationSeconds = 480,
-    [ValidateSet('control', 'candidate', 'transition', 'traverse-a', 'traverse-b', 'traverse-c')][string]$SaturnRings
+    [ValidateSet('control', 'candidate', 'transition', 'traverse-a', 'traverse-b', 'traverse-c')][string]$SaturnRings,
+    [ValidateSet('control', 'candidate', 'inspect')][string]$StellarPhotosphere
 )
 
 $ErrorActionPreference = 'Stop'
+if ($StellarPhotosphere) {
+    # REACH-V18-STELLAR-PHOTOSPHERE-S1: isolated windowed review of Barnard's Star, built by v18-stellar-photosphere/build.mjs.
+    # control = production photosphere, candidate = S1 photosphere; both approach from 60 stellar radii to the Reach observation
+    # distance, then hold the observation pose for -ObservationSeconds and loop. inspect = candidate diagnostic poses (close
+    # inspection and grazing limb). Every launch gets a new browser profile under the build's sessions folder. No journey,
+    # itinerary, setting or installed file is used.
+    $allowed = 'StellarPhotosphere','ObservationSeconds','RecipeRevision','ValidateOnly'
+    if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -StellarPhotosphere use only: $($allowed -join ', ')." }
+    $photoRoot = Join-Path (Split-Path -Parent $PSScriptRoot) 'artifacts\v18-stellar-photosphere'
+    $photoHost = Join-Path $photoRoot 'host'
+    $photoExecutable = Join-Path $photoHost 'TheReachScreensaver.exe'
+    $photoTiming = Join-Path $photoHost 'timing-defaults.json'
+    foreach ($needed in $photoExecutable, $photoTiming, (Join-Path $photoHost 'dist\index.html')) {
+        if (!(Test-Path -LiteralPath $needed -PathType Leaf)) { throw 'Build the candidate first: node DeveloperTools/v18-stellar-photosphere/build.mjs' }
+    }
+    $runRoot = Join-Path $photoRoot ('sessions\' + [Guid]::NewGuid().ToString('N'))
+    $start = [Diagnostics.ProcessStartInfo]::new($photoExecutable)
+    $start.UseShellExecute = $false
+    $start.WorkingDirectory = $photoHost
+    foreach ($key in @($start.EnvironmentVariables.Keys)) {
+        if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
+    }
+    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $runRoot
+    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $runRoot 'extraction'
+    $start.Arguments = '--reach-dev-astronomy /w 1 outbound'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = 'default'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] = '1'
+    $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = 'accepted'
+    $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = "stellar-photosphere-$StellarPhotosphere@$RecipeRevision"
+    $config = [IO.File]::ReadAllText($photoTiming) | ConvertFrom-Json
+    $config.revision = "v18-stellar-photosphere-s1-$StellarPhotosphere-r$RecipeRevision-$ObservationSeconds"
+    foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
+        if (!$set.destinationOverrides) {
+            $set | Add-Member -NotePropertyName destinationOverrides -NotePropertyValue ([pscustomobject]@{}) -Force
+        }
+        $set.destinationOverrides | Add-Member -NotePropertyName 'star:c80155' -Force -NotePropertyValue (
+            [pscustomobject]@{ observationSeconds = @($ObservationSeconds, $ObservationSeconds) })
+    }
+    $config = $config | ConvertTo-Json -Depth 60 -Compress
+    if ($ValidateOnly) {
+        $settings = [ordered]@{}
+        foreach ($key in @($start.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|DOTNET_BUNDLE|WEBVIEW2_)' } | Sort-Object)) {
+            $settings[$key] = $start.EnvironmentVariables[$key]
+        }
+        return [pscustomobject]@{ FileName = $start.FileName; Arguments = $start.Arguments; Environment = $settings; Timing = $config }
+    }
+    [void][IO.Directory]::CreateDirectory($runRoot)
+    [IO.File]::WriteAllText((Join-Path $runRoot 'timing-profiles.json'), $config)
+    $process = [Diagnostics.Process]::Start($start)
+    if ($null -eq $process) { throw 'Windows did not start the stellar photosphere candidate.' }
+    try { return [pscustomobject]@{ ProcessId = $process.Id; Root = $runRoot } } finally { $process.Dispose() }
+}
 if ($SaturnRings) {
     # REACH-V18-SATURN-RINGS-S1: isolated windowed review of Saturn's rings, built by v18-saturn-rings/build.mjs.
     # control = production rings (fixture tour), candidate = S1 rings (same tour), transition = continuous L0-L1 approach and retreat.

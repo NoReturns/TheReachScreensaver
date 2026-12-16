@@ -1,0 +1,76 @@
+{
+  "stage": "REACH-V18-STELLAR-PHOTOSPHERE-S1",
+  "status": "open",
+  "closedAt": null,
+  "acceptance": {
+    "ownerArtistic": "2026-12-16 Barnard's Star S1 candidate (windowed Destination Planner)",
+    "asterTechnicalIsolated": "2026-12-16 subject to independent verification (this closeout)"
+  },
+  "items": [
+    {
+      "id": "STAR-01",
+      "topic": "Barnard's Star catalogue temperature, radius and rotation discrepancy",
+      "classification": "catalogue_and_navigation",
+      "summary": "Production HYG-derived inputs for c80155 disagree with recent literature used in S1 rationale. The S1 candidate follows catalogue temperature at construction so control/candidate comparisons stay matched; profile defaults document recalled literature only.",
+      "measuredInFixture": {
+        "temperatureK": 3691,
+        "radiusKm": 73009,
+        "radiusSolar": 0.105,
+        "rotationPeriodHours": 1421,
+        "source": "development/v18-stellar-photosphere/README.md; fixture __photosphere.body()"
+      },
+      "literatureRecalled": {
+        "temperatureK": "3195 ± 28",
+        "radiusSolar": "0.185 ± 0.006",
+        "rotationDays": "140–145",
+        "source": "README.md section 2 citations"
+      },
+      "implications": {
+        "physicalEncounterDistanceKm": "Reach nearby-star observation uses REACH_NEARBY_OBSERVATION_RADII (~7.22 stellar radii). Distance in kilometres scales linearly with equatorial radius; correcting radius toward 0.185 R☉ increases stand-off distance in km by ~76% while leaving radii-normalized camera choreography unchanged.",
+        "navigationGeometry": "Director and goToVantage anchors are defined in stellar radii and ICRS sightlines, not catalogue Teff. A radius correction does not move the star on the sky but changes km-scale labels and any future km-derived effects. Teff correction changes photosphere colour only.",
+        "historicalRecipeRevisions": "No S1 recipe revision beyond stellar-photosphere-*@1. Catalogue corrections would warrant a new authorized recipe revision and regression of accepted Batch 1–3 and Saturn isolated recipes, not silent substitution.",
+        "existingJourneyRestoration": "No journey or checkpoint schema changes in S1. Catalogue edits would affect restored voyages only after production integration and would require migration policy separate from S1.",
+        "arrivalAndDeparture": "Arrival approach in the fixture (60 → 7.22 R) mirrors production radii choreography. Departure/cruise timing profiles for star:c80155 are unchanged. Spin angle uses body.rotationPeriodS; a rotation-period correction would be visually subtle at observation timescales but should align with published ~140 d when catalogue is updated."
+      },
+      "scopeNote": "Do not correct catalogue values or navigation during S1 closeout."
+    },
+    {
+      "id": "STAR-02",
+      "topic": "Existing corona angular seam",
+      "classification": "production_defect",
+      "summary": "Production corona.frag streamer noise uses atan(c.y, c.x), producing a faint branch-cut seam on the billboard (visible at grazing limb in control and candidate).",
+      "evidence": ["Universe src/render/shaders/corona.frag:28", "README.md section 1"],
+      "scopeNote": "Out of S1 scope; affects every star."
+    },
+    {
+      "id": "STAR-03",
+      "topic": "Corona colour and photosphere consistency",
+      "classification": "presentation",
+      "summary": "Production grey-white corona tint is unchanged while the S1 photosphere is deep orange–red from blackbody colour. Limb fringe temperature is derived from photosphere cooling, not chromospheric physics.",
+      "scopeNote": "Revisit with corona work; not modified in S1."
+    },
+    {
+      "id": "STAR-04",
+      "topic": "Cruise-time shader preparation",
+      "classification": "integration",
+      "summary": "Cold first-frame preparation adds ~350 ms and two WebGL programs (12 → 14) versus control on a fresh profile. Production should prepare stellar photosphere programs during departure/cruise (prepareEncounterProgram / prepareScenePrograms pattern), not at arrival.",
+      "evidence": ["artifacts/v18-stellar-photosphere/reports/measure-host.json prepare block", "fixture stellar-photosphere.ts start()"],
+      "scopeNote": "No production integration in S1."
+    },
+    {
+      "id": "STAR-05",
+      "topic": "Production encounter-clock integration",
+      "classification": "integration",
+      "summary": "S1 drives presentation from a deterministic seconds clock in the fixture and replaces reachStarVisualDrift(Date.now()) for matched control review only. Production ordinary stars still use wall-clock drift for visible motion.",
+      "scopeNote": "Adoption must bind photosphereClock to encounter presentation time, not frame history or wall clock."
+    },
+    {
+      "id": "STAR-06",
+      "topic": "Native-host performance and lifecycle validation",
+      "classification": "native_certification",
+      "summary": "All quantitative gates were measured headless Edge (ANGLE D3D11, RTX 4080 SUPER). No WebView2 fullscreen, three-monitor native pixel workload (14,054,400 combined), or ordinary-workload memory acceptance was run.",
+      "evidence": ["VALIDATION.md", "artifacts/v18-stellar-photosphere/reports/measure-host.json"],
+      "scopeNote": "Requires separate owner-authorized native validation batch."
+    }
+  ]
+}

@@ -197,12 +197,13 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   production to 256 and needs separate authorization.
 - **Batch 3 is closed** (REACH-V18-BATCH03-02, December 15, 2026). The owner (Quinn) visually accepted 3I/ATLAS in
   treatment A, "grains", from the windowed Destination Planner command, for the immersion of travelling inside the
-  comet's dust trail; treatment B, "volume", was rejected and removed. Technical evidence is this project's headless
-  focused validation (20 checks), Batch 1 and 2 regression, ordinary-build checkpoint identity, in-app behaviour,
-  disposal and frame timing; no separate technical review by Aster of Batch 3 is recorded. Native fullscreen
-  (token 256) and native-host memory acceptance remain owner-controlled and not done. Checkpointed locally in both
-  repositories; not integrated or installed. Integration would bring production to 251 alone, or 257 with Batches 1
-  and 2, and needs separate authorization. See the [Batch 3 record](v18-batch03/README.md).
+  comet's dust trail; treatment B, "volume", was rejected and removed. **Aster technical acceptance** for the isolated
+  Treatment A candidate is recorded **16 December 2026** (REACH-V18-INTEGRATION-PREP-01; 20/20 `validate.mjs`, regression,
+  isolation evidence). That acceptance is **not** production integration, native fullscreen (token 256), or native-host
+  memory certification. Checkpointed locally in both repositories; not integrated or installed. Integration would bring
+  production to 251 alone, or 257 with Batches 1 and 2, and needs separate authorization. Stage 1 prep:
+  [REACH-V18-INTEGRATION-PREP-01-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-PREP-01-report.md). See the
+  [Batch 3 record](v18-batch03/README.md).
 - **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
   Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation
   records and evidence under `development/v18-saturn-rings/` (builds in `artifacts/v18-saturn-rings/`, outside Git).
@@ -217,12 +218,19 @@ Implementation, route, timing and catalogue changes each need separate authoriza
     (Batch 2) stay unchanged and separate from Saturn code.
 - Route optimization and finale design follow once the roster is settled.
 
-### Stellar rendering overhaul - future, not started
+### Stellar photosphere pilot — S1 closed (isolated); not production-integrated
 
-The owner's recording, kept locally at `artifacts/Sun-SolarActivity.mp4`, is the visual
-benchmark for a future shared stellar renderer. It is a reference only, never a source of assets.
-The [stellar direction record](v18-destination-consolidation/STELLAR-DIRECTION.md) holds the goals,
-file checksum and the stars to judge against it. The overhaul needs its own authorization.
+**REACH-V18-STELLAR-PHOTOSPHERE-S1** closed **16 December 2026.** Owner accepted the Barnard's Star **candidate**
+photosphere visually; Aster technical acceptance covers isolated-development evidence only
+([CLOSEOUT-01](v18-stellar-photosphere/CLOSEOUT-01.md),
+[VERIFICATION-01](v18-stellar-photosphere/VERIFICATION-01.md)). Canonical build
+`artifacts/v18-stellar-photosphere/host` with checksums in
+`artifacts/v18-stellar-photosphere/reports/host-manifest.json`. New Universe modules under
+`src/render/stellar/` and the `stellar-photosphere.html` fixture are **not** in ordinary production
+builds. Deferred: STAR-01–06 in [stellar-refinement-register.json](v18-stellar-photosphere/stellar-refinement-register.json).
+Integration, catalogue correction (STAR-01), corona work (STAR-02/03), and native-host certification (STAR-06)
+need separate authorization. The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character reference;
+[STELLAR-DIRECTION.md](v18-destination-consolidation/STELLAR-DIRECTION.md) holds broader overhaul goals.
 
 ## Current local production and owner checks
 
