@@ -20,7 +20,7 @@ for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(ke
 Object.assign(process.env, {
   VITE_REACH_LOCAL_171: '1',
   REACH_KERNEL_INPUT: kernelInput,
-  BUILD_ID: 'reach-v18-integration-stage-03b',
+  BUILD_ID: 'reach-v18-integration-stage-03c',
 });
 process.chdir(web);
 const { build } = await import(pathToFileURL(resolve(web, 'node_modules/vite/dist/node/index.js')));

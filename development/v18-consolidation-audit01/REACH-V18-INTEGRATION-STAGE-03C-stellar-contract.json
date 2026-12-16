@@ -1,0 +1,41 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-03C-stellar-contract",
+  "cases": [
+    {
+      "name": "integration gate",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "barnard revision 2",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "sol observation 7.218",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "recipe registration",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "selectRecipe stellar",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "photosphere host wiring",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "presentation clock",
+      "result": "PASS",
+      "detail": ""
+    }
+  ],
+  "verdict": "pass"
+}

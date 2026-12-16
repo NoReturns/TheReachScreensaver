@@ -28,7 +28,7 @@
       "id": "OBL-001",
       "title": "V18 content not production-integrated",
       "classification": "release_blocker",
-      "rationale": "Stage 03B ships an isolated 258-stop integration candidate with Coma enabled (`BUILD_ID` reach-v18-integration-stage-03b; `artifacts/v18-integration/web/dist`). Ordinary production entry and owner WebView2Local171 remain on 250-stop V17.1 RC3."
+      "rationale": "Stage 03C ships an isolated 258-stop integration candidate with Coma and accepted stellar photosphere S2 (`BUILD_ID` reach-v18-integration-stage-03c; `artifacts/v18-integration/web/dist`). Stage 03B bundle preserved as `artifacts/v18-integration/web-stage03b-*`. Ordinary production entry and owner WebView2Local171 remain on 250-stop V17.1 RC3."
     },
     {
       "id": "OBL-002",

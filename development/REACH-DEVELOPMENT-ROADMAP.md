@@ -218,6 +218,10 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   **Stage 03B (16 December 2026):** **258-stop** candidate with Boötes `l-v14-bootes@3` (DESI survey) and Coma `l-v18-coma@1` (DESI-only);
   Sloan legacy retained; owner ARC inquiry sent (written clearance pending); blended Coma/Sloan DR8 excluded from distributable payload —
   [REACH-V18-INTEGRATION-STAGE-03B-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03B-report.md).
+  **Stage 03C (16 December 2026):** Accepted stellar photosphere S2 treatments on the same **258-stop** integration candidate (`BUILD_ID`
+  reach-v18-integration-stage-03c): Barnard/Sol **@2**, Epsilon Eridani/Sirius **@1**, candidate corona for four stars only; STAR-06 native
+  certification still open —
+  [REACH-V18-INTEGRATION-STAGE-03C-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03C-report.md).
   See the [Batch 3 record](v18-batch03/README.md).
 - **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
   Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation
@@ -247,10 +251,10 @@ Sirius A): [S2-CLOSEOUT-01](v18-stellar-photosphere/S2-CLOSEOUT-01.md),
 Eridani **r1**, Sirius A **r1** (STAR-09 artistic deferral). **V18 stellar feature freeze** recorded — no further isolated
 stellar rendering work in V18.
 
-Universe modules under `src/render/stellar/` and dev fixtures are **not** in ordinary production builds. Integration
-obligations: STAR-04–06 and `openForIntegration` notes on STAR-01–03 in
-[stellar-refinement-register.json](v18-stellar-photosphere/stellar-refinement-register.json). Cosmetic deferrals
-STAR-07–10. Optimized validation harness on branch `claude/blissful-williams-f717b0` is provisional until after V18.
+Universe modules under `src/render/stellar/` are wired on **`__REACH_V18_INTEGRATION_CANDIDATE__` only** (Stage 03C); ordinary
+production bundles remain on legacy `star.frag`. STAR-01–05 closed on the integration candidate; STAR-06 native certification
+and STAR-07–10 deferrals unchanged — [stellar-refinement-register.json](v18-stellar-photosphere/stellar-refinement-register.json).
+Optimized validation harness on branch `claude/blissful-williams-f717b0` is provisional until after V18.
 The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character reference;
 [STELLAR-DIRECTION.md](v18-destination-consolidation/STELLAR-DIRECTION.md) holds broader overhaul goals.
 

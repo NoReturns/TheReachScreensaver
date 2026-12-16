@@ -46,7 +46,7 @@
       },
       "scopeNote": "Do not correct catalogue values or navigation during S1 closeout.",
       "s2": {
-        "disposition": "resolved in isolated candidate; integration open",
+        "disposition": "integrated on V18 integration candidate (Stage 03C)",
         "summary": "Published Teff 3195 +/- 28 K, R 0.185 +/- 0.006 Rsun, Prot 142 +/- 9 d (Gonzalez Hernandez et al. 2024, Table 2) applied in Barnard recipe revision 2 through Universe host overrides plus body rotation. Revision 1 remains the S1 candidate exactly. Observation stays 7.218 radii (apparent size preserved); stand-off km +76% (526,990 -> 928,996 km).",
         "openForIntegration": "Catalogue override in production, revisioned recipe or checkpoint migration for restored mid-encounter journeys (old km stand-off = 4.1 new radii), odometer/card range regression."
       }
@@ -62,7 +62,7 @@
       ],
       "scopeNote": "Out of S1 scope; affects every star.",
       "s2": {
-        "disposition": "resolved for the four S2 stars in isolation; shared fix open",
+        "disposition": "integrated for four stars on V18 candidate; catalogue-wide corona.frag fix still open",
         "summary": "Candidate corona samples streamers on the body-frame direction (no atan). Branch-cut row step: production 10-12x row median, candidate below 1x. Production corona.frag unchanged for all other stars.",
         "openForIntegration": "Port direction-based sampling (uToBody from BodyView) into corona.frag with catalogue-wide regression, or keep the candidate corona per adopted star."
       }
@@ -90,7 +90,7 @@
       ],
       "scopeNote": "No production integration in S1.",
       "s2": {
-        "disposition": "demonstrated in isolation; production integration open",
+        "disposition": "integrated on V18 integration candidate (Stage 03C)",
         "summary": "Fixture compiles candidate programs during cruise via Engine.prepareEncounterProgram(candidate.probe()) before attaching; reveal frame adds no program on fresh profiles for all four stars.",
         "openForIntegration": "Create StellarPhotosphere at system entry for the four stops and request preparation in departure/cruise (as stellarProgramProbe does)."
       }
@@ -102,7 +102,7 @@
       "summary": "S1 drives presentation from a deterministic seconds clock in the fixture and replaces reachStarVisualDrift(Date.now()) for matched control review only. Production ordinary stars still use wall-clock drift for visible motion.",
       "scopeNote": "Adoption must bind photosphereClock to encounter presentation time, not frame history or wall clock.",
       "s2": {
-        "disposition": "clock contract complete in isolation; production binding open",
+        "disposition": "integrated on V18 integration candidate (Stage 03C)",
         "summary": "All photosphere and corona uniforms are pure functions of encounter presentation seconds; determinism, reconstruction after history and continuous endurance measured.",
         "openForIntegration": "Drive update() from the Director's encounterSeconds (panorama frame field) and drop reachStarVisualDrift(Date.now()) for these stars."
       }

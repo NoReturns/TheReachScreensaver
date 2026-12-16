@@ -1,0 +1,16 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-03C",
+  "date": "2026-12-16",
+  "checks": [
+    { "id": "universe_typecheck", "result": "PASS", "detail": "npm run typecheck" },
+    { "id": "integration_build", "result": "PASS", "detail": "BUILD_ID reach-v18-integration-stage-03c, 258 stops, --coma", "bundle": "artifacts/v18-integration/web/dist" },
+    { "id": "stellar_contract", "result": "PASS", "evidence": "REACH-V18-INTEGRATION-STAGE-03C-stellar-contract.json" },
+    { "id": "candidate_payload", "result": "PASS", "evidence": "verify-candidate-payload.mjs (task id still 03B label)" },
+    { "id": "restricted_packaging", "result": "PASS", "evidence": "check-restricted-packaging.mjs" },
+    { "id": "integrated_stellar_captures", "result": "OMITTED", "detail": "capture-stellar-integration.mjs startup timeout (LOCAL_171 host vs reach-astronomy.example pilot URL); owner Destination Planner review primary" },
+    { "id": "full_stellar_harness_45m", "result": "OMITTED", "detail": "Not authorized unless integration change requires; S2 measure-s2-host-s2.json remains authoritative for isolated regression" },
+    { "id": "native_star06", "result": "OMITTED", "detail": "STAR-06 separate owner-authorized native batch" },
+    { "id": "recipe_golden_full_regen", "result": "DEFERRED", "detail": "Per authorization until Saturn/timing stage" }
+  ],
+  "verdict": "pass_with_documented_omissions"
+}
