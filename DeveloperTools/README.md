@@ -6,6 +6,18 @@ Run from PowerShell:
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1
 ```
 
+**V18 integration candidate (258 stops, unified 03C bundle):**
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration
+```
+
+The first launch builds `artifacts\v18-integration\planner-host` when missing
+(`node DeveloperTools\build-integration-planner.mjs`). Requires the 03C candidate
+bundle at `artifacts\v18-integration\web\dist`, the V18 expanded kernel, and the
+installed V17.1 RC3 executable (copied, not modified). Isolated batch, Saturn,
+stellar, and near-Earth review switches stay available without `-V18Integration`.
+
 Requires the installed V17.1 Local RC1 package, Git, Node and the sibling
 Universe checkout at 65128e6 with its npm dependencies installed. Keep the
 Universe build inputs clean. Select a supported FROM and a different TO,

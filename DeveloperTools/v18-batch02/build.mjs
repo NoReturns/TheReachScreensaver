@@ -15,7 +15,7 @@ const root = resolve(repo, 'artifacts/v18-batch02');
 const host = resolve(root, name), pending = resolve(root, 'building-' + Date.now());
 if (existsSync(host)) throw new Error('Build exists. Move it aside first: ' + host);
 const timing = JSON.stringify(JSON.parse(execFileSync(process.execPath, [resolve(repo, 'DeveloperTools/list-destination-jumps.mjs'), web,
-  resolve(data, 'TheReachScreensaver/timing-v17.1.json')], { cwd: web, encoding: 'utf8', maxBuffer: 1 << 28 })).timing);
+  '--planner', resolve(data, 'TheReachScreensaver/timing-v17.1.json')], { cwd: web, encoding: 'utf8', maxBuffer: 1 << 28 })).timing);
 for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];
 Object.assign(process.env, { REACH_KERNEL_INPUT: resolve(root, 'kernel'), VITE_REACH_ASTRONOMICAL_PILOT: '1',
   VITE_REACH_LONG_EPHEMERIS: '1', VITE_REACH_AUDIT02_DH: '1', BUILD_ID: 'reach-v18-batch2-candidate' });

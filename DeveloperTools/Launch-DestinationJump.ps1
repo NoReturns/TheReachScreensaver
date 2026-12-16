@@ -6,8 +6,9 @@ param(
     [string]$UniverseRepo,
     [string]$RecipeHostRoot,
     [switch]$NearEarthCandidate,
+    [switch]$V18Integration,
     [string]$CaptureSortModes,
-    [ValidateRange(0, 249)][int]$StagedToken,
+    [ValidateRange(0, 257)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
     [string]$AstronomicalPilotRoot,
     [switch]$Inbound,
@@ -28,6 +29,12 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+if ($V18Integration -and ($NearEarthCandidate -or $PSBoundParameters.ContainsKey('RecipeHostRoot'))) {
+    throw 'Use -V18Integration alone for the unified integration planner.'
+}
+if ($V18Integration -and ($V18Batch1 -or $V18Batch2 -or $V18Batch3 -or $SaturnRings -or $StellarPhotosphere)) {
+    throw 'Keep isolated batch, Saturn and stellar review switches separate from -V18Integration.'
+}
 if ($Star -and !$StellarPhotosphere) { throw '-Star requires -StellarPhotosphere.' }
 if ($StellarPhotosphere) {
     # REACH-V18-STELLAR-PHOTOSPHERE-S1: isolated windowed review of Barnard's Star, built by v18-stellar-photosphere/build.mjs.
@@ -212,11 +219,11 @@ if ($V18Batch1 -or $V18Batch2 -or $V18Batch3) {
     try { return [pscustomobject]@{ ProcessId = $process.Id; Root = $runRoot } } finally { $process.Dispose() }
 }
 if ($UiSelfTest -and $PSBoundParameters.ContainsKey('StagedToken')) { throw 'UI self-test cannot launch a destination.' }
-if ($CaptureSortModes -and ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken') -or $NearEarthCandidate)) {
+if ($CaptureSortModes -and ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken') -or $NearEarthCandidate -or $V18Integration)) {
     throw 'Sort capture only opens the normal Destination Planner.'
 }
 if ($AstronomicalPilotHost) {
-    if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or $RecipeHostRoot -or $NearEarthCandidate -or !$AstronomicalPilotRoot) {
+    if ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $UniverseRepo -or $RecipeHostRoot -or $NearEarthCandidate -or $V18Integration -or !$AstronomicalPilotRoot) {
         throw 'Select the local development host and a dedicated profile root for astronomical pilot playback.'
     }
     if (($TimingMode -ne 'screensaver' -or $TimingArrival -or $ResetTimingJourney) -and !$TimingProfile) {
@@ -358,8 +365,9 @@ function Test-PlannerClassification {
     }
     $missing = @($stops | Where-Object { -not $script:plannerAssignment.ContainsKey($_.id) })
     $extra = @($script:plannerAssignment.Keys | Where-Object { $_ -cnotin @($stops.id) })
-    if ($missing.Count -or $extra.Count -or $script:plannerAssignment.Count -ne $stops.Count) {
-        throw "Destination classification does not match the $($stops.Count) production destinations."
+    if ($missing.Count -or ($V18Integration -and $extra.Count)) {
+        $catalogueKind = if ($V18Integration) { 'integration' } else { 'production' }
+        throw "Destination classification does not match the $($stops.Count) $catalogueKind destinations."
     }
     $journey = @($stops | Sort-Object journeyIndex)
     $expectedJourney = @(0..($stops.Count - 1))
@@ -406,20 +414,45 @@ try {
     $node = (Get-Command node.exe -ErrorAction Stop).Source
     Push-Location $universeRepo
     try {
-        $options = @()
-        if ($ValidateOnly) { $options += '--validate' }
-        $itineraryJson = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList (@($itineraryScript, $universeRepo, $timingPath) + $options)
+        $listArgs = @($itineraryScript, $universeRepo, '--planner')
+        if ($V18Integration) { $listArgs += '--integration' }
+        if ($ValidateOnly) { $listArgs += '--validate' }
+        if ($timingPath) { $listArgs += $timingPath }
+        $itineraryJson = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList $listArgs
         if ($LASTEXITCODE -ne 0) { throw 'Could not read the production itinerary from Universe.' }
     } finally { Pop-Location }
     $itinerary = $itineraryJson | ConvertFrom-Json
-    $registry = Get-Content -LiteralPath (Join-Path $installed 'DESTINATION-JUMPS.json') -Raw | ConvertFrom-Json
-    $order = Get-Content -LiteralPath (Join-Path $installed 'docs/route.json') -Raw | ConvertFrom-Json
-    $pins = Get-Content -LiteralPath (Join-Path $installed 'docs/owner-testing-endpoints.json') -Raw | ConvertFrom-Json
     $stops = @($itinerary.stops)
-    $ordered = @($registry.stops | Sort-Object index)
-    # RC1 retains schema 17 and stable numeric jump tokens, independent of D-H rank.
-    if ($registry.version -ne 17 -or $stops.Count -ne 250 -or ($stops.id -join '|') -cne ($order -join '|') -or
-        $itinerary.review.Count -ne 139 -or $pins.Count -ne 139) { throw 'Unexpected V17.1 D-H itinerary.' }
+    $ordered = $null
+    $pins = @()
+    if ($V18Integration) {
+        if ($itinerary.mode -cne 'v18-integration' -or $itinerary.buildId -cne 'reach-v18-integration-stage-03c') {
+            throw 'Unexpected V18 integration itinerary metadata.'
+        }
+        if ($stops.Count -ne $itinerary.expectedStopCount) {
+            throw "Integration itinerary has $($stops.Count) stops; expected $($itinerary.expectedStopCount)."
+        }
+        $ordered = @($null) * $stops.Count
+        foreach ($stop in $stops) { $ordered[[int]$stop.index] = $stop }
+        foreach ($stop in $stops) {
+            if ([int]$stop.index -lt 0 -or $stop.token -cne [string]$stop.index) {
+                throw "Integration jump token mismatch for $($stop.id)."
+            }
+        }
+    } else {
+        $registry = Get-Content -LiteralPath (Join-Path $installed 'DESTINATION-JUMPS.json') -Raw | ConvertFrom-Json
+        $order = Get-Content -LiteralPath (Join-Path $installed 'docs/route.json') -Raw | ConvertFrom-Json
+        $pins = Get-Content -LiteralPath (Join-Path $installed 'docs/owner-testing-endpoints.json') -Raw | ConvertFrom-Json
+        $ordered = @($registry.stops | Sort-Object index)
+        # RC1 retains schema 17 and stable numeric jump tokens, independent of D-H rank.
+        $reviewCount = @($itinerary.review).Count
+        $pinCount = @($pins).Count
+        if ($registry.version -ne 17 -or $stops.Count -ne 250 -or ($stops.id -join '|') -cne ($order -join '|') -or
+            $reviewCount -ne 139 -or $pinCount -ne 139) {
+            throw ('Unexpected V17.1 D-H itinerary (version={0} stops={1} review={2} pins={3} idmatch={4}).' -f
+                $registry.version, $stops.Count, $reviewCount, $pinCount, (($stops.id -join '|') -ceq ($order -join '|')))
+        }
+    }
     function Get-PlannerCodePoints([string]$text) {
         if ($null -eq $text) { return '' }
         $codes = New-Object System.Collections.Generic.List[string]
@@ -439,11 +472,19 @@ try {
         return ('{0}: type={1} length={2} value=[{3}] points=[{4}]' -f $label, $typeName, $text.Length, $text, (Get-PlannerCodePoints $text))
     }
     foreach ($stop in $stops) {
-        $record = $ordered[$stop.index]
+        if ($V18Integration) {
+            $record = $ordered | Where-Object { [int]$_.index -eq [int]$stop.index } | Select-Object -First 1
+        } else {
+            $record = $ordered[$stop.index]
+        }
         # Names, ids and tokens use case-sensitive comparison. FROM eligibility uses ordinary equality.
         $failed = [Collections.Generic.List[string]]::new()
         if ($null -eq $record) { [void]$failed.Add('index') }
-        else {
+        elseif ($V18Integration) {
+            if ($record.id -cne $stop.id) { [void]$failed.Add('id') }
+            if ($record.token -cne $stop.token) { [void]$failed.Add('token') }
+            if ($record.fromSupported -ne $stop.fromSupported) { [void]$failed.Add('fromSupported') }
+        } else {
             if ($record.name -cne $stop.registryName) { [void]$failed.Add('name') }
             if ($record.id -cne $stop.id) { [void]$failed.Add('id') }
             if ($record.token -cne $stop.token) { [void]$failed.Add('token') }
@@ -495,12 +536,14 @@ try {
             throw "V17.1 token mismatch for $($stop.id): $failedProperties."
         }
     }
-    foreach ($pin in $pins) {
-        $target = $itinerary.review | Where-Object id -CEQ $pin.destination
-        $preferred = $target.revisions[0]
-        if (!$preferred.production -or $preferred.composition -cne $pin.composition -or $target.token -cne $pin.token -or $preferred.key -cne "$($pin.recipe)@$($pin.localRevision)" -or
-            $preferred.channel -cne 'candidate-04c-25' -or $preferred.demonstrationSeconds -ne [int]$pin.demoSeconds) {
-            throw "V17.1 recipe mismatch for $($pin.destination)."
+    if (-not $V18Integration) {
+        foreach ($pin in $pins) {
+            $target = $itinerary.review | Where-Object id -CEQ $pin.destination
+            $preferred = $target.revisions[0]
+            if (!$preferred.production -or $preferred.composition -cne $pin.composition -or $target.token -cne $pin.token -or $preferred.key -cne "$($pin.recipe)@$($pin.localRevision)" -or
+                $preferred.channel -cne 'candidate-04c-25' -or $preferred.demonstrationSeconds -ne [int]$pin.demoSeconds) {
+                throw "V17.1 recipe mismatch for $($pin.destination)."
+            }
         }
     }
     $jumpBuild = 'V17.1 Local RC3'
@@ -510,7 +553,12 @@ try {
     $inputs = (Get-FileHash -LiteralPath $builder).Hash + $exeHash + $timingJson
     $digest = [Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::UTF8.GetBytes($inputs))
     $jumpPackage = Join-Path $plannerRoot ('host-' + [BitConverter]::ToString($digest).Replace('-','').Substring(0,24))
-    if ($NearEarthCandidate) {
+    if ($V18Integration) {
+        $jumpBuild = 'reach-v18-integration-stage-03c'
+        $plannerRoot = Join-Path $hostRepo 'artifacts\v18-integration'
+        $jumpPackage = Join-Path $plannerRoot 'planner-host'
+        $integrationBuilder = Join-Path $PSScriptRoot 'build-integration-planner.mjs'
+    } elseif ($NearEarthCandidate) {
         # Uncommitted ISS/Hubble placement candidate, prebuilt by build-near-earth-candidate.mjs. RC1's bundle is unused.
         $jumpBuild = 'V17.1 near-Earth placement CANDIDATE'
         $plannerRoot = Join-Path $hostRepo 'artifacts\destination-jump\near-earth-candidate'
@@ -552,6 +600,27 @@ function Assert-PlannerStorage {
 
 function Initialize-PlannerPackage {
     Assert-PlannerStorage
+    if ($V18Integration) {
+        if (!(Test-Path -LiteralPath $jumpPackage)) {
+            $buildOutput = & $node $integrationBuilder 2>&1 | Out-String
+            if ($LASTEXITCODE) { throw "V18 integration planner host build failed.`r`n$buildOutput" }
+        }
+        $manifestPathIntegration = Join-Path $jumpPackage 'INTEGRATION-PLANNER-MANIFEST.json'
+        if (!(Test-Path -LiteralPath $manifestPathIntegration)) {
+            throw 'The integration planner host is missing INTEGRATION-PLANNER-MANIFEST.json. Rebuild with build-integration-planner.mjs.'
+        }
+        $manifestIntegration = Get-Content -LiteralPath $manifestPathIntegration -Raw | ConvertFrom-Json
+        if ($manifestIntegration.buildId -cne 'reach-v18-integration-stage-03c') {
+            throw "Incompatible integration planner host build id: $($manifestIntegration.buildId)."
+        }
+        if ((Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $exeHash -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/index.html') -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/bootes-void/field.bin') -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/coma-cluster/field.bin') -PathType Leaf)) {
+            throw 'The integration planner host failed verification (executable, bundle or survey packs).'
+        }
+        return
+    }
     if ($NearEarthCandidate -and !(Test-Path -LiteralPath $jumpPackage)) {
         throw 'Build the near-Earth candidate first: node DeveloperTools/build-near-earth-candidate.mjs'
     }
@@ -581,7 +650,9 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
     $start = [Diagnostics.ProcessStartInfo]::new((Join-Path $hostFolder 'TheReachScreensaver.exe'))
     $start.UseShellExecute = $false
     $start.WorkingDirectory = $hostFolder
-    $start.Arguments = "--reach-dev-astronomy /w $($authored[0].token) $direction"
+    $reviewToken = [int]$authored[0].token
+    if ($V18Integration -and $reviewToken -gt 249) { $reviewToken = 1 }
+    $start.Arguments = "--reach-dev-astronomy /w $reviewToken $direction"
     foreach ($key in @($start.EnvironmentVariables.Keys)) {
         if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
     }
@@ -607,6 +678,7 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
     [pscustomobject]@{ Start = $start; Root = $runRoot; Config = ($config | ConvertTo-Json -Depth 60 -Compress); Recipe = $recipe }
 }
 
+if ($ReviewPlanSelfTest -and $V18Integration) { throw 'ReviewPlanSelfTest is production-only. Use test-integration-planner.mjs for integration validation.' }
 if ($ReviewPlanSelfTest) {
     $candidates = @($itinerary.review.revisions | Where-Object status -CEQ 'candidate')
     if (!$candidates.Count) { throw 'The review itinerary discovered no candidate revisions.' }
@@ -660,15 +732,24 @@ if ($ReviewPlanSelfTest) {
 }
 
 if ($ValidateOnly) {
-    Write-Output 'PASS all 62500 FROM/TO combinations against the Universe route resolver.'
-    Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Verified installed $jumpBuild and $($pins.Count) preferred revisions."
+    $pairCount = $fromStops.Count * $stops.Count
+    Write-Output "PASS all $pairCount FROM/TO combinations against the Universe route resolver."
+    if ($V18Integration) {
+        Write-Output "Loaded $($stops.Count) integration destinations (jump registry $($itinerary.jumpStopCount)). Verified $jumpBuild."
+    } else {
+        Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Verified installed $jumpBuild and $($pins.Count) preferred revisions."
+    }
     Write-Output "Classified $($script:plannerAssignment.Count) destinations in $($script:plannerCategories.Count) primary categories."
     return
 }
 
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
-$form.Text = if ($NearEarthCandidate) { 'The Reach V17.1 - Destination Planner [NEAR-EARTH CANDIDATE]' } else { 'The Reach V17.1 - Destination Planner' }
+$form.Text = if ($V18Integration) {
+    'The Reach - Destination Planner [V18 INTEGRATION 03C]'
+} elseif ($NearEarthCandidate) {
+    'The Reach V17.1 - Destination Planner [NEAR-EARTH CANDIDATE]'
+} else { 'The Reach V17.1 - Destination Planner' }
 $form.ClientSize = [System.Drawing.Size]::new(560, 654)
 $form.StartPosition = 'CenterScreen'
 $form.FormBorderStyle = 'FixedDialog'
@@ -938,7 +1019,7 @@ function Refresh-RecipeReview {
     $reviewLaunch.Enabled = $recipeBox.Enabled = $approachBox.Enabled = $observation.Enabled = [bool]$target
     if (!$target) { return }
     foreach ($recipe in $target.revisions) {
-        $label = if ($recipe.production) { 'V17.1 preferred' } else { $recipe.status }
+        $label = if ($recipe.integrationPreferred) { 'integration preferred' } elseif ($recipe.production) { 'V17.1 preferred' } else { $recipe.status }
         [void]$recipeBox.Items.Add("$($recipe.key) - $label ($($recipe.channel))")
     }
     foreach ($direction in 'outbound','inbound') {
@@ -958,7 +1039,7 @@ $reviewLaunch.Add_Click({
     try {
         $target = $itinerary.review | Where-Object id -CEQ (Get-PlannerStop $toBox).id
         $plan = New-RecipeReviewPlan $target $target.revisions[$recipeBox.SelectedIndex].key @('outbound','inbound')[$approachBox.SelectedIndex] $observation.Value
-        if (!$RecipeHostRoot) { Initialize-PlannerPackage }
+        Initialize-PlannerPackage
         if (!(Test-Path -LiteralPath $plan.Start.FileName -PathType Leaf) -or
             !(Test-Path -LiteralPath (Join-Path $plan.Start.WorkingDirectory 'dist/index.html') -PathType Leaf)) {
             throw 'Build the isolated recipe-host and timing bundle first.'

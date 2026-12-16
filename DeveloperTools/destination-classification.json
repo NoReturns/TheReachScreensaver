@@ -300,6 +300,38 @@
       "category": "sol-system",
       "subcategory": "asteroids-comets"
     },
+    "didymos": {
+      "category": "sol-system",
+      "subcategory": "asteroids-comets"
+    },
+    "hyperion": {
+      "category": "sol-system",
+      "subcategory": "moons"
+    },
+    "atlas3i": {
+      "category": "sol-system",
+      "subcategory": "asteroids-comets"
+    },
+    "chariklo": {
+      "category": "sol-system",
+      "subcategory": "asteroids-comets"
+    },
+    "l-v18-trappist1": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v18-wd1856": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v18-kepler16": {
+      "category": "milky-way",
+      "subcategory": "stars"
+    },
+    "l-v18-coma": {
+      "category": "extragalactic",
+      "subcategory": "clusters"
+    },
     "halley": {
       "category": "sol-system",
       "subcategory": "asteroids-comets"

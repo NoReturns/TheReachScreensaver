@@ -15,7 +15,7 @@ const root = resolve(repo, 'artifacts/destination-jump/near-earth-candidate');
 const host = resolve(root, 'host'), pending = resolve(root, 'building-' + Date.now());
 if (existsSync(host)) throw new Error('Candidate exists. Move it aside before rebuilding: ' + host);
 const timing = JSON.stringify(JSON.parse(execFileSync(process.execPath, [resolve(import.meta.dirname, 'list-destination-jumps.mjs'), web,
-  resolve(data, 'TheReachScreensaver/timing-v17.1.json')], { cwd: web, encoding: 'utf8', maxBuffer: 1 << 28 })).timing);
+  '--planner', resolve(data, 'TheReachScreensaver/timing-v17.1.json')], { cwd: web, encoding: 'utf8', maxBuffer: 1 << 28 })).timing);
 for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];
 Object.assign(process.env, { REACH_KERNEL_INPUT: resolve(installed, 'dist/reach-kernel'), VITE_REACH_ASTRONOMICAL_PILOT: '1',
   VITE_REACH_LONG_EPHEMERIS: '1', VITE_REACH_AUDIT02_DH: '1', BUILD_ID: 'reach-v17.1-near-earth-candidate' });
