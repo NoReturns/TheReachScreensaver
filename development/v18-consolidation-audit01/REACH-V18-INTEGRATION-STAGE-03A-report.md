@@ -8,10 +8,10 @@ Production catalogue and destination consolidation
 
 | Repository | Authorized checkpoints | HEAD at closeout |
 |------------|---------------------|------------------|
-| Universe | `31edde7` (Stage 02C), `0904257` (AGENTS) | `0904257` + Stage 03A working tree |
-| Screensaver | `c18afc9`, `bdb843d`, `0672420`, `eca903c` | `eca903c` + Stage 03A working tree |
+| Universe | `31edde7` (Stage 02C), `0904257` (AGENTS) | Stage 03A local checkpoint `ad00dbc` |
+| Screensaver | `c18afc9`, `bdb843d`, `0672420`, `eca903c` | Stage 03A integration checkpoint `9b0b61b` (+ closeout metadata commit on branch tip) |
 
-All listed ancestors verified before edits. Stage 02D native evidence (`REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json`) remains on disk unchanged; supplemental Edge CDP **not** rerun.
+All listed ancestors verified before edits. Stage 02D native evidence (`REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json`) remains the authoritative accepted receipt (restored from index after a bounded migration self-test against the 03A bundle; not superseded). Supplemental Edge CDP **not** rerun.
 
 ## 2. Final candidate destination count
 

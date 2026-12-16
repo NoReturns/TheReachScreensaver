@@ -2,7 +2,7 @@
   "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01R",
   "supersedes": "REACH-V18-CONSOLIDATION-AUDIT-01 obligation-register.json for corrected rows only",
   "repositoryCheckpoints": {
-    "screensaver": "local-stage-03a-closeout",
+    "screensaver": "9b0b61b",
     "universe": "ad00dbc"
   },
   "classifications": {
