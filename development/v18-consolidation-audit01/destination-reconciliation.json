@@ -1,0 +1,105 @@
+{
+  "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01",
+  "productionInstalled": {
+    "label": "V17.1 Local RC3",
+    "stopCount": 250,
+    "turnaround": "hercules-a",
+    "evidence": "Universe/src/reach/ReachAudit02Order.json"
+  },
+  "planningRegisterSource": "development/v18-destination-consolidation/README.md",
+  "scenarios": [
+    {
+      "id": "production_today",
+      "label": "Installed production",
+      "stopCount": 250,
+      "derivation": "250 baseline catalogue stops Earth → Hercules A"
+    },
+    {
+      "id": "accepted_isolated_batches_only",
+      "label": "250 + closed Batches 1–3 (not Coma)",
+      "stopCount": 257,
+      "derivation": "250 + 3 (Batch1) + 3 (Batch2) + 1 (Batch3)"
+    },
+    {
+      "id": "accepted_batches_plus_coma",
+      "label": "250 + Batches 1–3 + Coma commitment",
+      "stopCount": 258,
+      "derivation": "257 + 1 Coma new destination"
+    },
+    {
+      "id": "planning_commitments_only",
+      "label": "Planning 'commitments only' (includes unbuilt Tabby + finale landmarks)",
+      "stopCount": 255,
+      "derivation": "250 + TRAPPIST-1 + Tabby's Star + Coma + CMB + particle horizon (planning table); overlaps Batch1 TRAPPIST; excludes WD1856/Kepler-16/Hyperion/etc. unless separately accepted",
+      "note": "Planning accounting document; NOT a proposed integration roster without owner reconciliation"
+    },
+    {
+      "id": "commitments_and_all_recommended",
+      "label": "Planning upper recommended set",
+      "stopCount": 282,
+      "derivation": "Planning README scenario table"
+    },
+    {
+      "id": "all_conditional_included",
+      "label": "Planning ceiling with all conditional candidates",
+      "stopCount": 306,
+      "derivation": "Planning README; explicitly not a goal"
+    }
+  ],
+  "proposedV18Roster": {
+    "status": "proposal_for_owner_review_not_auto_promoted",
+    "minimumCoherentScopeA": {
+      "stopCount": 258,
+      "includes": [
+        "250 production stops",
+        "Batch 1: TRAPPIST-1, WD 1856+534 b, Kepler-16 b",
+        "Batch 2: Hyperion, Didymos/Dimorphos, Chariklo",
+        "Batch 3: 3I/ATLAS",
+        "Coma Cluster new destination"
+      ],
+      "upgradesWithoutCountChange": [
+        "Sloan Great Wall encounter replacement",
+        "Boötes Void encounter replacement",
+        "Saturn stop: S1 appearance + optional S2 Treatment C choreography"
+      ],
+      "excludes": [
+        "Tabby's Star",
+        "All conditional register candidates",
+        "Local Sheet / Galactic Filament",
+        "Finale landmarks",
+        "Recommended-but-unbuilt entries from register (Altair, GRB rings, etc.)"
+      ]
+    },
+    "completeScopeB_adds": [
+      "Cosmic microwave background landmark",
+      "Observable particle horizon landmark",
+      "Tabby's Star if implemented and accepted",
+      "Owner-selected subset of conditional/recommended register",
+      "Journey Home sequence (future; not a simple destination count)"
+    ]
+  },
+  "routeImplications": {
+    "jumpTokens": "Batch 3 validation: atlas3i at token 256; Batch 2 uses 253–255; integration renumbers all downstream tokens and legs",
+    "checkpointVersion": "Route expansion requires migration tests with saved journeys; timing tables and ReachExpeditionTiming validation",
+    "scientificDistance": "Committed recommended set adds ~0.03% outbound distance; three conditional deep stops add ~34% if all accepted (DISTANCE-PLAN.md)",
+    "insertionOrder": "Batch 3: iapetus > atlas3i > halley; batches use v18StopsAfter pattern in ReachV18Registry",
+    "duplicates": "No duplicate destination IDs among accepted batches; Hyperion proto-supercluster explicitly deferred in register"
+  },
+  "unimplementedCommitted": [
+    {
+      "id": "tabby-star",
+      "status": "owner_supported_planning_only",
+      "implementation": "none"
+    },
+    {
+      "id": "cmb",
+      "status": "finale_planning_only",
+      "implementation": "none"
+    },
+    {
+      "id": "particle-horizon",
+      "status": "finale_planning_only",
+      "implementation": "none"
+    }
+  ]
+}

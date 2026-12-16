@@ -1,0 +1,314 @@
+{
+  "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01R",
+  "measuredAt": "2026-12-16",
+  "measurementNotes": "Logical sizes = sum of file lengths. Physical allocated size not collected per entry (NTFS compression/sparse rare in these trees). Git status from Screensaver .gitignore at f2d970a.",
+  "repositories": ["C:\\Storage\\Screensaver", "C:\\Storage\\Universe"],
+  "universeFootprint": {
+    "development": { "path": "C:\\Storage\\Universe\\development", "fileCount": 948, "gib": 0.266 },
+    "artifacts": { "exists": false, "note": "V18 host builds live under Screensaver artifacts" }
+  },
+  "summaryByClassification": {
+    "REMOVE_CANDIDATE": { "entryCount": 6, "logicalGib": 172.524, "note": "Aggregate rows; see dependency caveats" },
+    "REVIEW": { "entryCount": 8, "logicalGib": 18.892 },
+    "KEEP": { "entryCount": 12, "logicalGib": 45.2 },
+    "PROTECTED": { "entryCount": 10, "logicalGib": 36.1 }
+  },
+  "entries": [
+    {
+      "classification": "REMOVE_CANDIDATE",
+      "path": "C:\\Storage\\Screensaver\\development\\runs\\run-*",
+      "pathPattern": "202 discrete directories matching run-<guid>",
+      "logicalGib": 63.917,
+      "fileCount": 143643,
+      "physicalGiB": null,
+      "gitTracking": "ignored (/development/runs/ per .gitignore)",
+      "developmentStage": "AlignmentReview, timing, scratch-prod-verify, historical dev launches",
+      "removalReason": "Disposable per-run host outputs and WebView2 user-data trees; reproducible via DeveloperTools and stage scripts",
+      "survivingEquivalent": "Regenerate via documented stage run.mjs / Launch-DestinationJump.ps1; closeouts cite canonical artifacts/* hosts not run-* roots",
+      "dependencyVerification": "Grep development/**/*.md for runs/run- paths before batch delete; STAGE_B1 docs cite specific run GUIDs — exclude cited GUIDs or re-run validation",
+      "reclaimableGib": 63.917
+    },
+    {
+      "classification": "REMOVE_CANDIDATE",
+      "path": "C:\\Storage\\Screensaver\\development\\r*-runs",
+      "pathPattern": "r15-runs through r34-runs (aggregate)",
+      "logicalGib": 25.354,
+      "fileCount": 37108,
+      "physicalGiB": null,
+      "gitTracking": "ignored (/development/r[0-9]*-runs/)",
+      "developmentStage": "Historical headless scratch (V17 remediation, alignment)",
+      "removalReason": "Superseded scratch runs; same role as r*-runs gitignore intent",
+      "survivingEquivalent": "Re-run focused headless fixtures from remediation04-* packages",
+      "dependencyVerification": "No closeout in v18-* cites r15-runs; sample grep clean for v18 acceptance paths",
+      "reclaimableGib": 25.354
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\development\\runs\\v18-science",
+      "logicalGib": 11.139,
+      "fileCount": 33,
+      "gitTracking": "ignored under runs/",
+      "developmentStage": "05B-1 DESI gate / 05B-4a reproduction",
+      "removalReason": "N/A pending review",
+      "survivingEquivalent": "Re-download DESI Iron BGS_BRIGHT with new manifest if pin path changes",
+      "dependencyVerification": "v18-stage05b-4a/REPORT.md references BGS_BRIGHT_full.dat.fits at this path",
+      "reclaimableGib": 0,
+      "reviewOutcome": "KEEP until DESI pin re-recorded in RIGHTS manifest or pack superseded"
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\development\\runs\\v18-stage04c-b",
+      "logicalGib": 3.888,
+      "fileCount": 4543,
+      "gitTracking": "ignored",
+      "developmentStage": "Sloan 04C-B motion verification",
+      "removalReason": "Raw stills/video intermediates if canonical media retained in development/v18-stage04c-b/media",
+      "survivingEquivalent": "python prepare.py; node render.mjs; encode.ps1; verify.py per REPORT.md",
+      "dependencyVerification": "verify.py and compare.html reference ../runs/v18-stage04c-b/",
+      "reclaimableGib": 0,
+      "reviewOutcome": "Trim stills subfolders only after verify.py passes from development/v18-stage04c-b/media canonical set"
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\development\\runs\\v18-stage04b-final",
+      "logicalGib": 1.443,
+      "fileCount": 3924,
+      "gitTracking": "ignored",
+      "developmentStage": "04B captured frames",
+      "survivingEquivalent": "04B REPORT reproduction chain",
+      "dependencyVerification": "04C-B depends on 04B inputs",
+      "reviewOutcome": "KEEP until 04C-B pack acceptance frozen; then archive hashes only"
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\development\\runs\\v18-stage05b-2b",
+      "logicalGib": 1.275,
+      "fileCount": 5419,
+      "gitTracking": "ignored",
+      "developmentStage": "Boötes 05B-2B",
+      "dependencyVerification": "REPORT.md cites development/runs/v18-stage05b-2b",
+      "reviewOutcome": "Same as 04c-b pattern — defer DELETE until media canonical"
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\development\\runs\\v18-stage05b-3b",
+      "logicalGib": 0.925,
+      "fileCount": 5433,
+      "developmentStage": "Coma 05B-3B",
+      "dependencyVerification": "REPORT.md (~1 GB note)",
+      "reviewOutcome": "KEEP until Coma redistribution resolved (OBL-003)"
+    },
+    {
+      "classification": "REMOVE_CANDIDATE",
+      "path": "C:\\Storage\\Screensaver\\development\\b1-fixture-build-r2",
+      "logicalGib": 0.164,
+      "fileCount": 519,
+      "gitTracking": "ignored (b1-fixture-build-*)",
+      "developmentStage": "Batch 1 intermediate fixture",
+      "removalReason": "Superseded by artifacts/v18-batch01/host",
+      "survivingEquivalent": "DeveloperTools batch01 build → artifacts/v18-batch01/host",
+      "dependencyVerification": "v18-batch01 CLOSEOUT cites artifacts host",
+      "reclaimableGib": 0.164
+    },
+    {
+      "classification": "REMOVE_CANDIDATE",
+      "path": "C:\\Storage\\Screensaver\\development\\b1-fixture-build-r3b",
+      "logicalGib": 0.164,
+      "fileCount": 519,
+      "gitTracking": "ignored",
+      "removalReason": "Superseded by artifacts/v18-batch01/host",
+      "reclaimableGib": 0.164
+    },
+    {
+      "classification": "REMOVE_CANDIDATE",
+      "path": "C:\\Storage\\Screensaver\\development\\r9-fixture-dist",
+      "logicalGib": 0.164,
+      "fileCount": 519,
+      "gitTracking": "untracked dist scratch",
+      "removalReason": "Historical fixture dist copy",
+      "survivingEquivalent": "Rebuild from source",
+      "reclaimableGib": 0.164
+    },
+    {
+      "classification": "PROTECTED",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v17.1-local-rc3",
+      "logicalGib": 0.758,
+      "fileCount": 196,
+      "gitTracking": "ignored artifacts/",
+      "developmentStage": "Installed RC evidence",
+      "reason": "Installation receipt — owner production context"
+    },
+    {
+      "classification": "PROTECTED",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v18-batch01\\host",
+      "logicalGib": null,
+      "note": "Within artifacts/v18-batch01 (9.577 GiB total)",
+      "gitTracking": "ignored",
+      "developmentStage": "Batch 1 accepted gate",
+      "reason": "Canonical accepted build per CLOSEOUT-01R-FINAL"
+    },
+    {
+      "classification": "PROTECTED",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v18-batch02\\host",
+      "note": "Within 2.995 GiB tree",
+      "developmentStage": "Batch 2 accepted gate"
+    },
+    {
+      "classification": "PROTECTED",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v18-batch03\\host",
+      "note": "Within 8.715 GiB tree",
+      "developmentStage": "Batch 3 accepted gate"
+    },
+    {
+      "classification": "PROTECTED",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v18-saturn-rings\\host",
+      "pathAlt": "C:\\Storage\\Screensaver\\artifacts\\v18-saturn-rings\\host-s2",
+      "logicalGib": 6.03,
+      "fileCount": 30816,
+      "developmentStage": "Saturn S1+S2 rollback",
+      "reason": "CLOSEOUT-01 + baseline-s1-source regression contract"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\development\\v18-batch01",
+      "gitTracking": "tracked docs",
+      "logicalGib": null,
+      "reason": "Git closeouts, VALIDATION, SCIENCE"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\development\\v18-batch02",
+      "gitTracking": "tracked"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\development\\v18-batch03",
+      "gitTracking": "tracked (5 md files)"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\development\\v18-saturn-rings",
+      "gitTracking": "tracked docs + S2 verification"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\development\\v18-stage05b-1\\RIGHTS.md",
+      "reason": "Legal provenance register"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\development\\v18-consolidation-audit01",
+      "reason": "Audit record set including 01R"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Universe\\src\\reach\\ReachV18Batch*.ts",
+      "gitTracking": "tracked at 3eec246",
+      "reason": "Source of truth for V18 integration"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Universe\\src\\render\\saturn",
+      "gitTracking": "tracked"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Universe\\development",
+      "logicalGib": 0.266,
+      "fileCount": 948,
+      "reason": "Remediation review packages, tracked technical evidence"
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v10-integration",
+      "logicalGib": 2.304,
+      "fileCount": 7134,
+      "removalReason": "Pre-V17 historical integration host",
+      "survivingEquivalent": "v17.1-local-rc3 + v18 accepted hosts",
+      "reviewOutcome": "Balanced/aggressive scenario only after owner confirms no rollback to v10"
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v11-integration",
+      "logicalGib": 5.125,
+      "fileCount": 4690,
+      "reviewOutcome": "Same as v10-integration"
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v12-integration",
+      "logicalGib": 2.79,
+      "fileCount": 7963
+    },
+    {
+      "classification": "REVIEW",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v13-integration",
+      "logicalGib": 3.992,
+      "fileCount": 6622
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v17-consolidation",
+      "logicalGib": 11.986,
+      "reason": "V17 audit closeout evidence chain"
+    },
+    {
+      "classification": "KEEP",
+      "path": "C:\\Storage\\Screensaver\\artifacts\\destination-jump",
+      "logicalGib": 4.226,
+      "reason": "Jump regression tooling evidence"
+    },
+    {
+      "classification": "PROTECTED",
+      "path": "Owner installed payloads and WebView2 production profiles",
+      "note": "Outside this manifest scan; excluded per AGENTS.md owner data policy",
+      "reason": "Not in repository tree; never routine cleanup"
+    },
+    {
+      "classification": "PROTECTED",
+      "path": "Owner journey persistence stores",
+      "note": "Not enumerated; protected by policy"
+    }
+  ],
+  "cleanupScenarios": {
+    "conservative": {
+      "includes": [
+        "development/r15-runs",
+        "development/r16-runs",
+        "development/r34-runs",
+        "run-* folders with zero closeout references after grep audit"
+      ],
+      "excludes": [
+        "runs/v18-science",
+        "runs/v18-stage04c-b",
+        "all artifacts/v18-*",
+        "all artifacts/v17*"
+      ],
+      "estimatedReclaimGib": 12,
+      "risk": "Low if grep excludes cited run GUIDs"
+    },
+    "balanced": {
+      "includes": ["conservative", "all development/r*-runs aggregate", "b1-fixture-build-*", "majority of development/runs/run-* after per-GUID grep"],
+      "excludes": ["runs/v18-* science and stage capture trees", "artifacts/v18-* hosts", "v17-consolidation"],
+      "estimatedReclaimGib": 85,
+      "risk": "Medium — requires run GUID citation pass"
+    },
+    "aggressive": {
+      "includes": ["balanced", "artifacts/v10-integration through v13-integration", "trim runs/v18-stage0* micro-benches under 50MB each"],
+      "excludes": ["PROTECTED rows", "KEEP legal/scientific registers", "DESI pin until manifest updated"],
+      "estimatedReclaimGib": 98,
+      "risk": "High — historical rollback forensics lost; owner sign-off required"
+    }
+  },
+  "recommendedFirstBatch": {
+    "authorization": "Owner + Aster approve before any delete",
+    "steps": [
+      "Export grep report: closeout references to development/runs/run-* GUIDs",
+      "Delete development/r15-runs, r16-runs, r34-runs (9.039 GiB measured) — uniform REMOVE_CANDIDATE",
+      "Delete development/b1-fixture-build-r2 and b1-fixture-build-r3b (0.328 GiB) after confirming artifacts/v18-batch01/host present",
+      "Hold runs/v18-science, runs/v18-stage04c-b, artifacts/v18-* — PROTECTED/REVIEW"
+    ],
+    "estimatedReclaimGib": 9.4,
+    "validationAfterCleanup": "Re-run one Batch 1 -ValidateOnly and one 04C-B verify.py dry checklist (read-only) before closing housekeeping task"
+  }
+}

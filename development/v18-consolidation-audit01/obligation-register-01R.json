@@ -1,0 +1,215 @@
+{
+  "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01R",
+  "supersedes": "REACH-V18-CONSOLIDATION-AUDIT-01 obligation-register.json for corrected rows only",
+  "repositoryCheckpoints": {
+    "screensaver": "f2d970a266edfd954ca69ffc03b1b4272eaf0b22",
+    "universe": "3eec246caa758bd0fe84ad5b1eeb6228230fc0fc"
+  },
+  "classifications": {
+    "release_blocker": "Must resolve before any public V18 RC",
+    "pre_integration_correction": "Fix or decide before merging into production branch",
+    "pre_release_validation": "Required evidence gate before ship; may proceed in parallel with integration",
+    "owner_decision": "Scope or policy choice only the owner can make",
+    "acceptable_documented_limitation": "May ship with explicit card/notice if owner accepts",
+    "post_release_refinement": "Improve quality after RC; not required for minimum coherent release",
+    "future_game_only": "Explicitly for interactive game / Journey Home cinematic — out of screensaver RC scope",
+    "closed_implementation": "Accepted infrastructure exists in source; remaining work is integration or validation only"
+  },
+  "correctionsFrom01": [
+    "OBL-004 reconciled against Remediation 04 Stage 03 Gate A, Stage 04A and Stage 04A-R closeouts",
+    "OBL-024 split: ordinary screensaver return traversal is pre-release; Journey Home cinematic is future_game_only",
+    "OBL-014 / SAT-06: continuous clearance including displaced L3 geometry is mandatory pre-release if Saturn S2 ships",
+    "OBL-025 added: SAT-05 heap growth must be qualified before production release if Saturn S2 ships",
+    "OBL-026 added: Batch 3 separate Aster technical acceptance still outstanding"
+  ],
+  "obligations": [
+    {
+      "id": "OBL-001",
+      "title": "V18 content not production-integrated",
+      "classification": "release_blocker",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-002",
+      "title": "SDSS DR8 / astroML Sloan data — commercial redistribution not cleared",
+      "classification": "release_blocker",
+      "rationale": "Unchanged from 01. See scientific-redistribution-resolution-01R.md."
+    },
+    {
+      "id": "OBL-003",
+      "title": "Coma mixed-source redistribution hold",
+      "classification": "release_blocker",
+      "rationale": "Unchanged from 01. See scientific-redistribution-resolution-01R.md."
+    },
+    {
+      "id": "OBL-004",
+      "title": "Historical executable recipe compatibility",
+      "classification": "closed_implementation",
+      "provenance": [
+        "REACH-V17-REMEDIATION-04-STAGE-03-CLOSEOUT.md",
+        "REACH-V17-REMEDIATION-04-STAGE-04A.md",
+        "REACH-V17-REMEDIATION-04-STAGE-04A-R.md",
+        "Universe/src/reach/ReachRecipeRevisions.ts",
+        "Universe/src/reach/ReachVoyageDirector.ts"
+      ],
+      "rationale": "Revision-keyed executable dispatch (Gate A), per-revision spatial cameras, fail-closed unknown revisions, coexistence of revisions without inheritance, and incoming recipe pinning on departure/cruise (04A-R) are implemented and accepted in isolated development. Re-implementing this infrastructure is not a V18 requirement.",
+      "remainingForV18Adoption": [
+        "Journey migration tests when route expands (pairs with OBL-005) — pinned recipe@revision legs must restore on expanded roster",
+        "Explicit production policy for which revision new visits use when V18 batch recipes leave the candidate channel",
+        "Sync stale narrative in REACH-V17-TIMING-IMPLEMENTATION-01.md (written before Stage 03 Gate A) with current source truth",
+        "Endpoint approval registry remains empty for remediation candidates until Stage 04+ owner approvals — separate from dispatch mechanism"
+      ],
+      "doNotRecommend": "Rebuilding revision-keyed dispatch or unpinned restoration behavior"
+    },
+    {
+      "id": "OBL-005",
+      "title": "Route expansion journey migration / checkpoint version",
+      "classification": "pre_integration_correction",
+      "rationale": "Unchanged from 01; now the primary integration gate companion to OBL-004 remaining items."
+    },
+    {
+      "id": "OBL-006",
+      "title": "Stage 03 / Coma / Bootes unexplained first-pass compilation stalls",
+      "classification": "pre_release_validation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-007",
+      "title": "Live resource preparation and HDD sequential load behaviour",
+      "classification": "pre_release_validation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-008",
+      "title": "Aggregate-to-individual galaxy handoff (general)",
+      "classification": "post_release_refinement",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-009",
+      "title": "Native-host performance WebView2 three displays ordinary workload",
+      "classification": "pre_release_validation",
+      "rationale": "Owner environment: 3840x2160 + 2560x1440 + 1920x1080 (14,054,400 px total), not three 4K panels. Headless 5760x1080 GPU timing does not substitute for native three-context acceptance."
+    },
+    {
+      "id": "OBL-010",
+      "title": "Panorama continuity under preparation delay",
+      "classification": "pre_release_validation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-011",
+      "title": "Scientific coordinate and distance integrity at 15 Gpc anchor",
+      "classification": "pre_release_validation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-012",
+      "title": "Configurable observation/cruise timing — production adoption",
+      "classification": "owner_decision",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-013",
+      "title": "SAT-01–04 Saturn visual defects",
+      "classification": "acceptable_documented_limitation",
+      "rationale": "Cosmetic/visual deferrals at S2 closeout. Not interchangeable with SAT-05 heap qualification."
+    },
+    {
+      "id": "OBL-014",
+      "title": "SAT-06 continuous camera clearance proof",
+      "classification": "pre_release_validation",
+      "rationale": "Mandatory before release if Saturn S2 Treatment C ships. Sampled 0.25 s clearance and occasional native spot checks do not establish continuous clearance along the authored path, including displaced L3 fragment geometry. Integrate plan must schedule dense clearance evidence in native or deterministic probe runs, not treat SAT-06 as optional supplement."
+    },
+    {
+      "id": "OBL-015",
+      "title": "SAT-07 Saturn native-host certification",
+      "classification": "pre_release_validation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-016",
+      "title": "Boötes / Sloan survey footprint — incomplete coverage",
+      "classification": "acceptable_documented_limitation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-017",
+      "title": "Coma statistical membership and reconstructed depth",
+      "classification": "acceptable_documented_limitation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-018",
+      "title": "Owner scope: roster, Tabby, conditional detours, finale convention",
+      "classification": "owner_decision",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-019",
+      "title": "CMB / particle horizon / Journey Home implementation",
+      "classification": "owner_decision",
+      "rationale": "Finale landmarks and Journey Home cinematic remain owner scope. Distinct from ordinary screensaver return traversal (OBL-024)."
+    },
+    {
+      "id": "OBL-020",
+      "title": "Pack validation for all scientific populations (05B-4c rule)",
+      "classification": "pre_integration_correction",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-021",
+      "title": "Resource disposal and long-duration stability (general Reach)",
+      "classification": "pre_release_validation",
+      "rationale": "Batch headless disposal passed; multi-hour native endurance not equivalent. Saturn-specific heap line item is OBL-025."
+    },
+    {
+      "id": "OBL-022",
+      "title": "DESI attribution packaging for Boötes/Coma derived packs",
+      "classification": "pre_integration_correction",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-023",
+      "title": "Kepler-16 arrival revalidation after final insertions",
+      "classification": "pre_release_validation",
+      "rationale": "Unchanged from 01."
+    },
+    {
+      "id": "OBL-024",
+      "title": "Screensaver return traversal and Saturn encounter bidirectional compatibility",
+      "classification": "pre_release_validation",
+      "provenance": [
+        "Universe/src/reach/ReachVoyageDirector.ts inbound turn-back",
+        "REACH-DEVELOPMENT-ROADMAP.md V17 outbound and exact reverse order acceptance",
+        "v18-batch03/README.md -Inbound",
+        "REACH-V18-SATURN-RINGS-AUDIT-01.md reverse leg ring appearance"
+      ],
+      "rationale": "Production screensaver already runs outbound then exact reverse inbound. That is pre-release scope, not future game work. If Saturn S2 integrates, ring encounter must be validated on both outbound and inbound legs (phase from voyageSeconds, no time reseed). Distinct from the separately proposed Journey Home cinematic descent (OBL-024-JH)."
+    },
+    {
+      "id": "OBL-024-JH",
+      "title": "Journey Home cinematic sequence (~20 min descent)",
+      "classification": "future_game_only",
+      "provenance": ["REACH-V17-AUDIT-05-THE-JOURNEY-HOME-FEASIBILITY.md"],
+      "rationale": "Feasibility only; not authorized on roadmap. Does not excuse ordinary inbound Saturn parity."
+    },
+    {
+      "id": "OBL-025",
+      "title": "SAT-05 Saturn JS heap growth per corridor rebuild",
+      "classification": "pre_release_validation",
+      "provenance": [
+        "v18-saturn-rings/S2/VERIFICATION-01.md",
+        "v18-saturn-rings/S2/CLOSEOUT-01.md"
+      ],
+      "rationale": "Flat GPU geometry/texture/program counts do not exclude CPU-side retainment. ~12 KB/rebuild after warm-up is verified but mechanism, boundedness and multi-hour implications are unqualified. Required analysis before production release if S2 ships; not bundled with SAT-01–04 cosmetic deferrals."
+    },
+    {
+      "id": "OBL-026",
+      "title": "Batch 3 Aster technical acceptance",
+      "classification": "pre_release_validation",
+      "provenance": ["v18-batch03/README.md"],
+      "rationale": "Owner visual acceptance recorded; no separate Aster technical closeout. Outstanding before treating Batch 3 as fully certified for integration sign-off."
+    }
+  ]
+}

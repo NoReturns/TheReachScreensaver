@@ -1,0 +1,105 @@
+{
+  "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01",
+  "measuredAt": "2026-12-16",
+  "notes": "Read-only PowerShell recursive file size sums. Logical sizes = sum of file lengths.",
+  "screensaver": {
+    "development": {
+      "path": "C:\\Storage\\Screensaver\\development",
+      "fileCount": 210519,
+      "gib": 114.565,
+      "topSubfoldersGib": [
+        { "name": "runs", "gib": 83.253, "role": "scratch headless runs (gitignored)" },
+        { "name": "r16-runs", "gib": 3.494, "role": "historical scratch" },
+        { "name": "r15-runs", "gib": 3.494 },
+        { "name": "r34-runs", "gib": 3.051 },
+        { "name": "v18-stage04c-b", "gib": 0.854, "role": "Sloan acceptance media local" },
+        { "name": "v18-stage04c-a", "gib": 0.244 },
+        { "name": "v18-stage05b-2b", "gib": 0.176 }
+      ]
+    },
+    "artifacts": {
+      "path": "C:\\Storage\\Screensaver\\artifacts",
+      "fileCount": 736470,
+      "gib": 200.67,
+      "gitignored": true,
+      "topSubfoldersGib": [
+        { "name": "v17-consolidation", "gib": 11.986 },
+        { "name": "v17-stage3", "gib": 9.794 },
+        { "name": "v18-batch01", "gib": 9.577, "role": "accepted batch evidence + host build" },
+        { "name": "v18-batch03", "gib": 8.715 },
+        { "name": "v18-saturn-rings", "gib": 6.03, "role": "host, host-s2, captures (rollback/evidence)" },
+        { "name": "v18-batch02", "gib": 2.995 },
+        { "name": "destination-jump", "gib": 4.226 },
+        { "name": "v17.1-local-rc3", "gib": "present per roadmap", "role": "installation receipt — protected owner state context" }
+      ]
+    },
+    "gitignoreHighlights": [
+      "/artifacts/",
+      "/development/runs/",
+      "/development/r*-runs/",
+      "/development/b1-fixture-build-*/"
+    ],
+    "untrackedInGit": [
+      "development/v17.1-planner-sort/"
+    ]
+  },
+  "universe": {
+    "development": {
+      "path": "C:\\Storage\\Universe\\development",
+      "fileCount": 948,
+      "gib": 0.266
+    },
+    "artifacts": {
+      "path": "C:\\Storage\\Universe\\artifacts",
+      "exists": false,
+      "note": "Screensaver artifacts host V18 builds consumed by Universe checkout"
+    },
+    "trackedV18Source": [
+      "src/reach/ReachV18Batch*.ts",
+      "src/render/saturn/**",
+      "src/dev/saturn-*.ts"
+    ]
+  },
+  "categories": {
+    "essentialSourceAndEvidence": [
+      "development/v18-*/**.md JSON validation",
+      "development/v18-batch0*/ closeouts",
+      "development/v18-saturn-rings/",
+      "Universe src/reach/ReachV18*.ts",
+      "Universe src/render/saturn/",
+      "artifacts/v18-batch0*/host",
+      "artifacts/v18-saturn-rings/host and host-s2",
+      "artifacts/v18-saturn-rings/baseline-s1-source"
+    ],
+    "reproducibleGenerated": [
+      "DeveloperTools build scripts → artifacts/*/host",
+      "vite production scratch builds",
+      "development/runs/*"
+    ],
+    "supersededIntermediate": [
+      "development/v18-stage05b-4a superseded packs",
+      "v18-batch02 deleted A/B/C ring builds (removed per closeout)",
+      "treatment B volume 3I removed"
+    ],
+    "redundantCaptures": [
+      "multiple review-final captures in batch03",
+      "historical r*-runs fixture folders"
+    ],
+    "unnecessaryTemporary": [
+      "AlignmentReview headless-timing profiles",
+      "scratch-prod-verify per Saturn docs",
+      "browser profiles under development runs"
+    ],
+    "irreplaceableScientificSource": [
+      "local DESI hash-pinned extracts referenced in 05B manifests (outside git)",
+      "private SDSS Sloan extracts",
+      "05B scientific caches noted in stage reports"
+    ],
+    "protectedNotCleanupCandidates": [
+      "installed V17 payloads",
+      "rollback archives",
+      "owner journeys / WebView2 production profiles",
+      "v17.1-local-rc* installation evidence"
+    ]
+  }
+}

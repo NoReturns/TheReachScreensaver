@@ -1,0 +1,182 @@
+{
+  "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01",
+  "classifications": {
+    "release_blocker": "Must resolve before any public V18 RC",
+    "pre_integration_correction": "Fix or decide before merging into production branch",
+    "pre_release_validation": "Required evidence gate before ship; may proceed in parallel with integration",
+    "owner_decision": "Scope or policy choice only the owner can make",
+    "acceptable_documented_limitation": "May ship with explicit card/notice if owner accepts",
+    "post_release_refinement": "Improve quality after RC; not required for minimum coherent release",
+    "future_game_only": "Explicitly for interactive game / Journey Home — out of screensaver RC scope"
+  },
+  "obligations": [
+    {
+      "id": "OBL-001",
+      "title": "V18 content not production-integrated",
+      "provenance": ["REACH-DEVELOPMENT-ROADMAP.md", "batch closeouts", "saturn CLOSEOUT-01"],
+      "classification": "release_blocker",
+      "rationale": "No installable V18 candidate without merge, flags, route, recipes, packaging"
+    },
+    {
+      "id": "OBL-002",
+      "title": "SDSS DR8 / astroML Sloan data — commercial redistribution not cleared",
+      "provenance": ["v18-stage05b-1/RIGHTS.md", "v18-stage04a/REPORT.md", "05B-1 reject Sloan DESI replacement"],
+      "classification": "release_blocker",
+      "rationale": "Shipping Sloan upgrade requires cleared data path or private-only retention"
+    },
+    {
+      "id": "OBL-003",
+      "title": "Coma mixed-source redistribution hold",
+      "provenance": ["v18-stage05b-3a/REPORT.md", "v18-stage05b-3b/REPORT.md"],
+      "classification": "release_blocker",
+      "rationale": "Veale/Harris table rights not demonstrated for product; DESI layer alone insufficient"
+    },
+    {
+      "id": "OBL-004",
+      "title": "Historical executable recipe compatibility",
+      "provenance": ["REACH-V17-TIMING-IMPLEMENTATION-01.md", "REACH-V17-AUDIT-04-HANDOFF.md"],
+      "classification": "pre_integration_correction",
+      "rationale": "Only revision 1 executable in code; checkpoint restore of older revisions unimplemented"
+    },
+    {
+      "id": "OBL-005",
+      "title": "Route expansion journey migration / checkpoint version",
+      "provenance": ["v18-batch01 CLOSEOUT B01-02", "ReachExpeditionTiming validation scope"],
+      "classification": "pre_integration_correction",
+      "rationale": "258-stop route must not corrupt owner journeys; isolated fixtures required"
+    },
+    {
+      "id": "OBL-006",
+      "title": "Stage 03 / Coma / Bootes unexplained first-pass compilation stalls (~100–1080 ms)",
+      "provenance": ["v18-stage03/REPORT.md", "v18-stage05b-2b/REPORT.md", "v18-stage05b-3b/REPORT.md"],
+      "classification": "pre_release_validation",
+      "rationale": "May cause visible hitches in WebView2; root cause unknown"
+    },
+    {
+      "id": "OBL-007",
+      "title": "Live resource preparation and HDD sequential load behaviour",
+      "provenance": ["REACH-V18-AUDIT-01.md", "v18-stage02/03", "roadmap V18 open requirements"],
+      "classification": "pre_release_validation",
+      "rationale": "Loading policy prefers smooth playback; end-to-end HDD prep uncertified"
+    },
+    {
+      "id": "OBL-008",
+      "title": "Aggregate-to-individual galaxy handoff (general)",
+      "provenance": ["REACH-V18-AUDIT-01.md", "roadmap"],
+      "classification": "post_release_refinement",
+      "rationale": "Required for full cosmic-web vision; Sloan/Boötes/Coma use authored populations without general LOD identity"
+    },
+    {
+      "id": "OBL-009",
+      "title": "Native-host performance WebView2 three displays ordinary workload",
+      "provenance": ["AGENTS.md", "SAT-07", "batch closeouts", "cosmic stage reports"],
+      "classification": "pre_release_validation",
+      "rationale": "Owner acceptance environment; headless Edge insufficient"
+    },
+    {
+      "id": "OBL-010",
+      "title": "Panorama continuity under preparation delay",
+      "provenance": ["v18-stage02/REPORT.md", "v18-stage05b-3b panorama guard 51MB"],
+      "classification": "pre_release_validation",
+      "rationale": "Multi-context memory and seam alignment at native resolution"
+    },
+    {
+      "id": "OBL-011",
+      "title": "Scientific coordinate and distance integrity at 15 Gpc anchor",
+      "provenance": ["REACH-V17-AUDIT-01", "DISTANCE-PLAN deep stops"],
+      "classification": "pre_release_validation",
+      "rationale": "Deep conditional stops not exercised; finale cosmology mismatch"
+    },
+    {
+      "id": "OBL-012",
+      "title": "Configurable observation/cruise timing — production adoption",
+      "provenance": ["REACH-V17-TIMING-IMPLEMENTATION-01.md"],
+      "classification": "owner_decision",
+      "rationale": "Infrastructure accepted isolated; screensaver-power default; production unauthorized"
+    },
+    {
+      "id": "OBL-013",
+      "title": "SAT-01–05 Saturn visual defects",
+      "provenance": ["v18-saturn-rings/S2/CLOSEOUT-01.md"],
+      "classification": "acceptable_documented_limitation",
+      "rationale": "Owner accepted Treatment C with explicit deferral; may ship with limitation record if SAT-07 passes"
+    },
+    {
+      "id": "OBL-014",
+      "title": "SAT-06 continuous camera clearance proof",
+      "provenance": ["VERIFICATION-01.md"],
+      "classification": "pre_release_validation",
+      "rationale": "Sampled clearance only; L3 mesh extent not fully proven"
+    },
+    {
+      "id": "OBL-015",
+      "title": "SAT-07 Saturn native-host certification",
+      "provenance": ["CLOSEOUT-01.md"],
+      "classification": "pre_release_validation",
+      "rationale": "Mandatory if Saturn upgrade ships"
+    },
+    {
+      "id": "OBL-016",
+      "title": "Boötes / Sloan survey footprint — incomplete coverage",
+      "provenance": ["05B-2A/2B", "04C-B card labeling"],
+      "classification": "acceptable_documented_limitation",
+      "rationale": "Must label missing survey as data gap not physical void"
+    },
+    {
+      "id": "OBL-017",
+      "title": "Coma statistical membership and reconstructed depth",
+      "provenance": ["05B-3A/3B"],
+      "classification": "acceptable_documented_limitation",
+      "rationale": "Card/science record must distinguish inferred depth seed 67"
+    },
+    {
+      "id": "OBL-018",
+      "title": "Owner scope: roster, Tabby, conditional detours, finale convention",
+      "provenance": ["v18-destination-consolidation/README.md"],
+      "classification": "owner_decision",
+      "rationale": "Determines stop count and route length"
+    },
+    {
+      "id": "OBL-019",
+      "title": "CMB / particle horizon / Journey Home implementation",
+      "provenance": ["REACH-V17-AUDIT-05", "roadmap finale §"],
+      "classification": "owner_decision",
+      "rationale": "Scope B only; no implementation started"
+    },
+    {
+      "id": "OBL-020",
+      "title": "Pack validation for all scientific populations (05B-4c rule)",
+      "provenance": ["v18-stage05b-4c/PACK-VALIDATION.md"],
+      "classification": "pre_integration_correction",
+      "rationale": "Mandatory before any later population ships"
+    },
+    {
+      "id": "OBL-021",
+      "title": "Resource disposal and long-duration stability",
+      "provenance": ["AGENTS.md ordinary-workload policy", "batch disposal checks"],
+      "classification": "pre_release_validation",
+      "rationale": "Batch headless disposal passed; multi-hour native endurance not equivalent"
+    },
+    {
+      "id": "OBL-022",
+      "title": "DESI attribution packaging for Boötes/Coma derived packs",
+      "provenance": ["v18-stage05b-1/RIGHTS.md"],
+      "classification": "pre_integration_correction",
+      "rationale": "CC BY 4.0 requires full offline acknowledgement block in distributable"
+    },
+    {
+      "id": "OBL-023",
+      "title": "Kepler-16 arrival revalidation after final insertions",
+      "provenance": ["v18-batch01/CLOSEOUT-01R-FINAL.md"],
+      "classification": "pre_release_validation",
+      "rationale": "Neighbour legs change when route frozen"
+    },
+    {
+      "id": "OBL-024",
+      "title": "Journey Home reverse leg Saturn appearance parity",
+      "provenance": ["REACH-V18-SATURN-RINGS-AUDIT-01.md"],
+      "classification": "future_game_only",
+      "rationale": "Screensaver forward route primary; reverse leg not in V17 screensaver scope"
+    }
+  ]
+}
