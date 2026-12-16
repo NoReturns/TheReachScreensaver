@@ -1,0 +1,16 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-02B",
+  "method": "isolated_edge_cdp_localstorage",
+  "cases": [
+    {
+      "id": "native_persistence_harness",
+      "classification": "NOT RUN",
+      "error": "Uncaught"
+    }
+  ],
+  "stopCount": {
+    "baseline": 250,
+    "expanded": 257
+  },
+  "verdict": "not_run"
+}

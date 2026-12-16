@@ -205,7 +205,10 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   [REACH-V18-INTEGRATION-PREP-01-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-PREP-01-report.md).
   **Stage 02A (16 December 2026):** JourneyState metric-route expansion migration for isolated 257-stop successor —
   [REACH-V18-INTEGRATION-STAGE-02A-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02A-report.md)
-  (not production integration). See the [Batch 3 record](v18-batch03/README.md).
+  (not production integration).
+  **Stage 02B (16 December 2026):** Persistence recovery + transitional lifecycle + 04A-R fixture reconciliation +
+  itinerary successor audit — [REACH-V18-INTEGRATION-STAGE-02B-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02B-report.md).
+  See the [Batch 3 record](v18-batch03/README.md).
 - **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
   Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation
   records and evidence under `development/v18-saturn-rings/` (builds in `artifacts/v18-saturn-rings/`, outside Git).

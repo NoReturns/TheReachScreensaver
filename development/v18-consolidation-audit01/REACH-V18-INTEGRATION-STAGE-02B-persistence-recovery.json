@@ -1,0 +1,26 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-02B",
+  "cases": [
+    {
+      "id": "pre_migration_reject_preserves_bytes",
+      "verdict": "pass"
+    },
+    {
+      "id": "post_parse_save_restart",
+      "verdict": "pass"
+    },
+    {
+      "id": "interrupted_write_preserves_read",
+      "verdict": "pass"
+    },
+    {
+      "id": "downgrade_rejects_active_transition_on_baseline_route",
+      "verdict": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "fail": 0
+  },
+  "verdict": "pass"
+}

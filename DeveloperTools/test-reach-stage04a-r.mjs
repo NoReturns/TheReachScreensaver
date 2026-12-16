@@ -70,7 +70,8 @@ const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/Rea
   await kernel.ReachKernelEphemeris.open(read(resolve(kernelDir, 'index.json')),
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
 const wall = Date.parse('2026-12-03T12:00:00Z');
-const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: timing.REACH_TIMING_ROUTE_ID });
+// comet-67p@3 is a local:v17-1 approved endpoint only; the historical timing-route id rejects its dwell hold.
+const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: 'local:v17-1' });
 const capture = r => JSON.parse(JSON.stringify(r.director.capture()));
 const parse = (state, r) => journey.parseReachJourney(JSON.stringify(state), select(r.world), hasTarget(r));
 const angle = (a, b) => {

@@ -65,7 +65,11 @@
       "id": "OBL-005",
       "title": "Route expansion journey migration / checkpoint version",
       "classification": "pre_integration_correction",
-      "rationale": "REACH-V18-INTEGRATION-STAGE-02A implemented metric-route expansion migration (`transitionFromRouteLength`, baseline subsequence detection, remap) with 13/13 PREP harness passes (2 intentional fail-closed gates) and 15/15 stage tests. Production itinerary merge and live promotion remain blocked on OBL-001 and owner scope.",
+      "rationale": "Stage 02A migration plus Stage 02B synthetic persistence/transitional lifecycle validation complete. Native WebView2 profile certification on isolated expanded bundle remains outstanding (Edge CDP harness NOT RUN). Production merge still blocked on OBL-001 and owner scope.",
+      "remainingForV18Adoption": [
+        "Native WebView2 localStorage migration restart certification on isolated expanded local:v17-1 bundle",
+        "Owner Sloan/Coma scope before production successor activation"
+      ],
       "provenance": [
         "REACH-V18-INTEGRATION-STAGE-02A-report.md",
         "REACH-V18-INTEGRATION-STAGE-02A-migration-results.json",
