@@ -1,0 +1,81 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-02A",
+  "measuredAt": "2026-12-16",
+  "cases": [
+    {
+      "id": "unchanged_itinerary_compatibility",
+      "verdict": "pass",
+      "destinationId": "mars"
+    },
+    {
+      "id": "route_expansion_before_current",
+      "verdict": "pass",
+      "baselineIndex": 29,
+      "expandedIndex": 32
+    },
+    {
+      "id": "route_expansion_after_current",
+      "verdict": "pass",
+      "nextOnExpanded": "atlas3i",
+      "routeIndex": 30
+    },
+    {
+      "id": "migration_during_observation",
+      "verdict": "pass",
+      "schema": 2
+    },
+    {
+      "id": "migration_during_cruise",
+      "verdict": "pass",
+      "destinationId": "phobos"
+    },
+    {
+      "id": "migration_encounter_transition",
+      "verdict": "pass",
+      "transitionFromRouteLength": 250
+    },
+    {
+      "id": "restart_after_migration",
+      "verdict": "pass",
+      "routeIndex": 32
+    },
+    {
+      "id": "repeated_migration_idempotent",
+      "verdict": "pass"
+    },
+    {
+      "id": "missing_destination_identity",
+      "verdict": "pass"
+    },
+    {
+      "id": "duplicate_destination_identity",
+      "verdict": "pass"
+    },
+    {
+      "id": "corrupted_persistence_input",
+      "verdict": "pass"
+    },
+    {
+      "id": "unsupported_schema_handling",
+      "verdict": "pass"
+    },
+    {
+      "id": "interrupted_migration_persistence",
+      "verdict": "pass",
+      "canWrite": true
+    },
+    {
+      "id": "preserve_timing_history",
+      "verdict": "pass"
+    },
+    {
+      "id": "recipe_validation_fail_closed",
+      "verdict": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 15,
+    "fail": 0
+  },
+  "verdict": "pass"
+}

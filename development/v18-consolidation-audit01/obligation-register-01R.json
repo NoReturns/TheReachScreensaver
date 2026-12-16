@@ -65,7 +65,14 @@
       "id": "OBL-005",
       "title": "Route expansion journey migration / checkpoint version",
       "classification": "pre_integration_correction",
-      "rationale": "Unchanged from 01; now the primary integration gate companion to OBL-004 remaining items."
+      "rationale": "REACH-V18-INTEGRATION-STAGE-02A implemented metric-route expansion migration (`transitionFromRouteLength`, baseline subsequence detection, remap) with 13/13 PREP harness passes (2 intentional fail-closed gates) and 15/15 stage tests. Production itinerary merge and live promotion remain blocked on OBL-001 and owner scope.",
+      "provenance": [
+        "REACH-V18-INTEGRATION-STAGE-02A-report.md",
+        "REACH-V18-INTEGRATION-STAGE-02A-migration-results.json",
+        "REACH-V18-INTEGRATION-STAGE-02A-stage-tests.json",
+        "DeveloperTools/test-reach-v18-migration-stage02a.mjs",
+        "Universe/src/reach/JourneyState.ts"
+      ]
     },
     {
       "id": "OBL-006",
@@ -208,8 +215,8 @@
       "id": "OBL-026",
       "title": "Batch 3 Aster technical acceptance",
       "classification": "pre_release_validation",
-      "provenance": ["v18-batch03/README.md"],
-      "rationale": "Owner visual acceptance recorded; no separate Aster technical closeout. Outstanding before treating Batch 3 as fully certified for integration sign-off."
+      "provenance": ["v18-batch03/README.md", "REACH-V18-INTEGRATION-PREP-01-report.md"],
+      "rationale": "Closed 2026-12-16 for isolated Treatment A candidate (20/20 validate.mjs, PREINTEGRATION-01 review). Native fullscreen and production integration remain outside this acceptance."
     }
   ]
 }
