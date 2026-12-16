@@ -8,8 +8,8 @@ JourneyState metric-route expansion migration and persistence compatibility
 
 | Repository | Checkpoint | HEAD at closeout |
 |------------|------------|------------------|
-| Universe | Stellar S2 `944c7e9` (intact) | Pending local commit |
-| Screensaver | S2 closeout amend `6de3338` (intact) | Pending local commit |
+| Universe | Stellar S2 `944c7e9` (intact) | `40f45d6` (Stage 02A) |
+| Screensaver | S2 closeout amend `6de3338` (intact) | `e9e8aa6` (Stage 02A) |
 
 Stellar photosphere S2 closeout hashes remain valid on the parent commits cited above.
 
