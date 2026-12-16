@@ -65,7 +65,7 @@
       "id": "OBL-005",
       "title": "Route expansion journey migration / checkpoint version",
       "classification": "closed_implementation",
-      "rationale": "Stage 02A–02D: migration parse/remap, guarded `saveReachJourneyCheckpoint`, pre-expansion recovery slot, synthetic recovery (7/7), transitional lifecycle (13/13), and WinForms native certification PASS (persisted index 32, recovery bytes verified, restart, termination smoke). Stage 02D root cause was fixture panorama/kernel bundle input, not production persistence. Production catalogue activation still blocked on OBL-001 and owner Sloan/Coma scope.",
+      "rationale": "Stage 02A–02D: migration parse/remap, guarded `saveReachJourneyCheckpoint`, pre-expansion recovery slot, synthetic recovery (7/7), transitional lifecycle (13/13), and WinForms native certification PASS (persisted index 32, recovery bytes verified, restart, termination smoke). Stage 02D accepted; technical implementation closure approved 16 December 2026. Supplemental Edge CDP harness ABORTED (excessive runtime; not required for acceptance). Production catalogue activation still blocked on OBL-001 and owner Sloan/Coma scope.",
       "remainingForV18Adoption": [
         "Older-host binary downgrade rehearsal (parser-only PASS; archived host NOT RUN)",
         "Owner Sloan/Coma scope before production successor activation"
@@ -78,6 +78,7 @@
         "REACH-V18-INTEGRATION-STAGE-02C-persistence-recovery.json",
         "REACH-V18-INTEGRATION-STAGE-02C-native-persistence.json",
         "REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json",
+        "REACH-V18-INTEGRATION-STAGE-02D-supplemental-edge-cdp.json",
         "REACH-V18-INTEGRATION-STAGE-02C-transitional-lifecycle.json",
         "DeveloperTools/test-reach-v18-migration-stage02a.mjs",
         "Persistence/JourneyMigrationSelfTest.cs",

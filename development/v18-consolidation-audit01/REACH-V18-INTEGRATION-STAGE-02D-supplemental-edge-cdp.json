@@ -1,0 +1,22 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-02D-supplemental-edge-cdp",
+  "method": "isolated_edge_cdp_localstorage",
+  "harness": "DeveloperTools/test-reach-v18-migration-native.mjs",
+  "classification": "ABORTED",
+  "abortReason": "excessive_runtime",
+  "notes": "Terminated on owner supplemental stop after elapsed runtime exceeded 100 minutes. Not required for Stage 02D technical acceptance.",
+  "authoritativeCertification": {
+    "evidence": "REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json",
+    "method": "winforms_webview2_self_test",
+    "verdict": "pass"
+  },
+  "termination": {
+    "terminatedAt": "2026-12-16T20:58:00Z",
+    "processes": {
+      "nodePid": 44120,
+      "edgeRootPid": 41504
+    },
+    "orphanCheck": "no remaining node or Edge processes matching test-reach-v18-migration-native or reach-v18-migrate.example profile"
+  },
+  "futureTooling": "Add bounded execution timeouts to supplemental CDP validation; do not block WinForms certification."
+}

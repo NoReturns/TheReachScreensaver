@@ -100,8 +100,11 @@ Older-host binary rehearsal against an archived local171 build: **NOT RUN** (no 
 | Successor readiness | **PASS** 257 stops | verify-successor-readiness.mjs |
 | Restricted packaging scan | **PASS** | check-restricted-packaging.mjs |
 | Universe typecheck | **PASS** | `npm run typecheck` |
+| Supplemental Edge CDP migration (`test-reach-v18-migration-native.mjs`) | **ABORTED** — excessive runtime | Not required for acceptance; [supplemental record](REACH-V18-INTEGRATION-STAGE-02D-supplemental-edge-cdp.json) |
 
 Intentional fail-closed gates unchanged: `itinerary_version_mismatch`, `unknown_recipe_revision`.
+
+**Supplemental stop (16 December 2026):** Outstanding Edge CDP harness terminated (node **44120**, Edge root **41504** and owned children only). No orphaned test processes observed. Authoritative evidence unchanged: [REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json](REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json) (`verdict: pass`). Future supplemental tooling should enforce **bounded execution timeouts**; CDP harness optimization is out of scope for Stage 02D.
 
 ## 9. Changed-file inventory
 
@@ -116,9 +119,11 @@ Intentional fail-closed gates unchanged: `itinerary_version_mismatch`, `unknown_
 | `development/REACH-DEVELOPMENT-ROADMAP.md` | Screensaver |
 | `artifacts/v18-integration/web/dist/` | Screensaver (gitignored rebuild) |
 
-## 10. Obligation updates
+## 10. Acceptance and obligation updates
 
-- **OBL-005:** Recommended for **technical closure** — native persisted migration, verified recovery bytes, restart, and termination smoke **PASS**; synthetic and parser suites retained. Production merge remains blocked on **OBL-001** and owner Sloan/Coma scope.
+**Stage 02D:** Accepted (owner supplemental stop, 16 December 2026).
+
+- **OBL-005:** **Technical implementation closure approved** — WinForms native certification **PASS**; recovery bytes verified; regressions retained. Production merge remains blocked on **OBL-001** and owner Sloan/Coma scope.
 - **OBL-001:** Unchanged (no production activation).
 
 ## 11. Remaining limitations
