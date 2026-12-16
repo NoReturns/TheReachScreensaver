@@ -72,8 +72,9 @@
       ],
       "provenance": [
         "REACH-V18-INTEGRATION-STAGE-02A-report.md",
-        "REACH-V18-INTEGRATION-STAGE-02A-migration-results.json",
-        "REACH-V18-INTEGRATION-STAGE-02A-stage-tests.json",
+        "REACH-V18-INTEGRATION-STAGE-02B-report.md",
+        "REACH-V18-INTEGRATION-STAGE-02B-persistence-recovery.json",
+        "REACH-V18-INTEGRATION-STAGE-02B-transitional-lifecycle.json",
         "DeveloperTools/test-reach-v18-migration-stage02a.mjs",
         "Universe/src/reach/JourneyState.ts"
       ]
