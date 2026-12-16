@@ -218,18 +218,25 @@ Implementation, route, timing and catalogue changes each need separate authoriza
     (Batch 2) stay unchanged and separate from Saturn code.
 - Route optimization and finale design follow once the roster is settled.
 
-### Stellar photosphere pilot — S1 closed (isolated); not production-integrated
+### Stellar photosphere — S1 and S2 closed (isolated); V18 stellar feature freeze; not production-integrated
 
-**REACH-V18-STELLAR-PHOTOSPHERE-S1** closed **16 December 2026.** Owner accepted the Barnard's Star **candidate**
-photosphere visually; Aster technical acceptance covers isolated-development evidence only
-([CLOSEOUT-01](v18-stellar-photosphere/CLOSEOUT-01.md),
-[VERIFICATION-01](v18-stellar-photosphere/VERIFICATION-01.md)). Canonical build
-`artifacts/v18-stellar-photosphere/host` with checksums in
-`artifacts/v18-stellar-photosphere/reports/host-manifest.json`. New Universe modules under
-`src/render/stellar/` and the `stellar-photosphere.html` fixture are **not** in ordinary production
-builds. Deferred: STAR-01–06 in [stellar-refinement-register.json](v18-stellar-photosphere/stellar-refinement-register.json).
-Integration, catalogue correction (STAR-01), corona work (STAR-02/03), and native-host certification (STAR-06)
-need separate authorization. The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character reference;
+**REACH-V18-STELLAR-PHOTOSPHERE-S1** closed **16 December 2026** (Barnard pilot):
+[CLOSEOUT-01](v18-stellar-photosphere/CLOSEOUT-01.md),
+[VERIFICATION-01](v18-stellar-photosphere/VERIFICATION-01.md). Canonical build
+`artifacts/v18-stellar-photosphere/host`.
+
+**REACH-V18-STELLAR-PHOTOSPHERE-S2** closed **16 December 2026** (final adoption batch: Barnard, Sol, Epsilon Eridani,
+Sirius A): [S2-CLOSEOUT-01](v18-stellar-photosphere/S2-CLOSEOUT-01.md),
+[S2-VERIFICATION-01](v18-stellar-photosphere/S2-VERIFICATION-01.md). Canonical build
+`artifacts/v18-stellar-photosphere/host-s2`; accepted release direction Barnard **r2**, Sol **r2** at **7.2 R☉**, Epsilon
+Eridani **r1**, Sirius A **r1** (STAR-09 artistic deferral). **V18 stellar feature freeze** recorded — no further isolated
+stellar rendering work in V18.
+
+Universe modules under `src/render/stellar/` and dev fixtures are **not** in ordinary production builds. Integration
+obligations: STAR-04–06 and `openForIntegration` notes on STAR-01–03 in
+[stellar-refinement-register.json](v18-stellar-photosphere/stellar-refinement-register.json). Cosmetic deferrals
+STAR-07–10. Optimized validation harness on branch `claude/blissful-williams-f717b0` is provisional until after V18.
+The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character reference;
 [STELLAR-DIRECTION.md](v18-destination-consolidation/STELLAR-DIRECTION.md) holds broader overhaul goals.
 
 ## Current local production and owner checks

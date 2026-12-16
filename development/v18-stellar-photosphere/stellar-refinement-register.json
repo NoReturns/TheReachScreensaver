@@ -4,7 +4,19 @@
   "closedAt": null,
   "acceptance": {
     "ownerArtistic": "2026-12-16 Barnard's Star S1 candidate (windowed Destination Planner)",
-    "asterTechnicalIsolated": "2026-12-16 subject to independent verification (this closeout)"
+    "asterTechnicalIsolated": "2026-12-16 S1 subject to VERIFICATION-01",
+    "s2OwnerArtistic": "2026-12-16 V18 stellar artistic development concluded; Sirius A contrast explicitly deferred (STAR-09)",
+    "s2AsterTechnicalIsolated": "2026-12-16 report-level S2 acceptance subject to S2-VERIFICATION-01"
+  },
+  "v18StellarFeatureFreeze": {
+    "date": "2026-12-16",
+    "note": "No further stellar presets or rendering changes in V18 isolated development after S2 closeout."
+  },
+  "acceptedRelease": {
+    "barnard": { "revision": 2, "observationRadii": 7.218 },
+    "sol": { "revision": 2, "observationRadii": 7.2, "destinationId": "sun", "jumpToken": 6 },
+    "epsilon-eridani": { "revision": 1, "observationRadii": 7.218 },
+    "sirius": { "revision": 1, "observationRadii": 7.218, "deferredArtistic": ["STAR-09"] }
   },
   "items": [
     {
@@ -32,45 +44,141 @@
         "existingJourneyRestoration": "No journey or checkpoint schema changes in S1. Catalogue edits would affect restored voyages only after production integration and would require migration policy separate from S1.",
         "arrivalAndDeparture": "Arrival approach in the fixture (60 → 7.22 R) mirrors production radii choreography. Departure/cruise timing profiles for star:c80155 are unchanged. Spin angle uses body.rotationPeriodS; a rotation-period correction would be visually subtle at observation timescales but should align with published ~140 d when catalogue is updated."
       },
-      "scopeNote": "Do not correct catalogue values or navigation during S1 closeout."
+      "scopeNote": "Do not correct catalogue values or navigation during S1 closeout.",
+      "s2": {
+        "disposition": "resolved in isolated candidate; integration open",
+        "summary": "Published Teff 3195 +/- 28 K, R 0.185 +/- 0.006 Rsun, Prot 142 +/- 9 d (Gonzalez Hernandez et al. 2024, Table 2) applied in Barnard recipe revision 2 through Universe host overrides plus body rotation. Revision 1 remains the S1 candidate exactly. Observation stays 7.218 radii (apparent size preserved); stand-off km +76% (526,990 -> 928,996 km).",
+        "openForIntegration": "Catalogue override in production, revisioned recipe or checkpoint migration for restored mid-encounter journeys (old km stand-off = 4.1 new radii), odometer/card range regression."
+      }
     },
     {
       "id": "STAR-02",
       "topic": "Existing corona angular seam",
       "classification": "production_defect",
       "summary": "Production corona.frag streamer noise uses atan(c.y, c.x), producing a faint branch-cut seam on the billboard (visible at grazing limb in control and candidate).",
-      "evidence": ["Universe src/render/shaders/corona.frag:28", "README.md section 1"],
-      "scopeNote": "Out of S1 scope; affects every star."
+      "evidence": [
+        "Universe src/render/shaders/corona.frag:28",
+        "README.md section 1"
+      ],
+      "scopeNote": "Out of S1 scope; affects every star.",
+      "s2": {
+        "disposition": "resolved for the four S2 stars in isolation; shared fix open",
+        "summary": "Candidate corona samples streamers on the body-frame direction (no atan). Branch-cut row step: production 10-12x row median, candidate below 1x. Production corona.frag unchanged for all other stars.",
+        "openForIntegration": "Port direction-based sampling (uToBody from BodyView) into corona.frag with catalogue-wide regression, or keep the candidate corona per adopted star."
+      }
     },
     {
       "id": "STAR-03",
       "topic": "Corona colour and photosphere consistency",
       "classification": "presentation",
       "summary": "Production grey-white corona tint is unchanged while the S1 photosphere is deep orange–red from blackbody colour. Limb fringe temperature is derived from photosphere cooling, not chromospheric physics.",
-      "scopeNote": "Revisit with corona work; not modified in S1."
+      "scopeNote": "Revisit with corona work; not modified in S1.",
+      "s2": {
+        "disposition": "resolved for the four S2 stars in isolation",
+        "summary": "Corona tint is the photosphere blackbody colour at the limb temperature, lightly whitened (K-corona is scattered photospheric light); smooth power-law falloff continuous at the limb; streamers outer only; Sirius A faint and smooth.",
+        "openForIntegration": "Same as STAR-02."
+      }
     },
     {
       "id": "STAR-04",
       "topic": "Cruise-time shader preparation",
       "classification": "integration",
       "summary": "Cold first-frame preparation adds ~350 ms and two WebGL programs (12 → 14) versus control on a fresh profile. Production should prepare stellar photosphere programs during departure/cruise (prepareEncounterProgram / prepareScenePrograms pattern), not at arrival.",
-      "evidence": ["artifacts/v18-stellar-photosphere/reports/measure-host.json prepare block", "fixture stellar-photosphere.ts start()"],
-      "scopeNote": "No production integration in S1."
+      "evidence": [
+        "artifacts/v18-stellar-photosphere/reports/measure-host.json prepare block",
+        "fixture stellar-photosphere.ts start()"
+      ],
+      "scopeNote": "No production integration in S1.",
+      "s2": {
+        "disposition": "demonstrated in isolation; production integration open",
+        "summary": "Fixture compiles candidate programs during cruise via Engine.prepareEncounterProgram(candidate.probe()) before attaching; reveal frame adds no program on fresh profiles for all four stars.",
+        "openForIntegration": "Create StellarPhotosphere at system entry for the four stops and request preparation in departure/cruise (as stellarProgramProbe does)."
+      }
     },
     {
       "id": "STAR-05",
       "topic": "Production encounter-clock integration",
       "classification": "integration",
       "summary": "S1 drives presentation from a deterministic seconds clock in the fixture and replaces reachStarVisualDrift(Date.now()) for matched control review only. Production ordinary stars still use wall-clock drift for visible motion.",
-      "scopeNote": "Adoption must bind photosphereClock to encounter presentation time, not frame history or wall clock."
+      "scopeNote": "Adoption must bind photosphereClock to encounter presentation time, not frame history or wall clock.",
+      "s2": {
+        "disposition": "clock contract complete in isolation; production binding open",
+        "summary": "All photosphere and corona uniforms are pure functions of encounter presentation seconds; determinism, reconstruction after history and continuous endurance measured.",
+        "openForIntegration": "Drive update() from the Director's encounterSeconds (panorama frame field) and drop reachStarVisualDrift(Date.now()) for these stars."
+      }
     },
     {
       "id": "STAR-06",
       "topic": "Native-host performance and lifecycle validation",
       "classification": "native_certification",
       "summary": "All quantitative gates were measured headless Edge (ANGLE D3D11, RTX 4080 SUPER). No WebView2 fullscreen, three-monitor native pixel workload (14,054,400 combined), or ordinary-workload memory acceptance was run.",
-      "evidence": ["VALIDATION.md", "artifacts/v18-stellar-photosphere/reports/measure-host.json"],
-      "scopeNote": "Requires separate owner-authorized native validation batch."
+      "evidence": [
+        "VALIDATION.md",
+        "artifacts/v18-stellar-photosphere/reports/measure-host.json"
+      ],
+      "scopeNote": "Requires separate owner-authorized native validation batch.",
+      "s2": {
+        "disposition": "open for native certification",
+        "summary": "S2 measured headless Edge only (1080p and 4K GPU timers, 240 s continuous runs). No native WebView2, three-monitor or ordinary-workload memory acceptance. 30 FPS target retained.",
+        "openForIntegration": "Owner-authorised consolidated native validation batch."
+      }
+    },
+    {
+      "id": "STAR-07",
+      "topic": "Solar fine-detail speckling at normal observation distance",
+      "classification": "presentation_deferred",
+      "summary": "At Sol revision 2 observation pose, darker filament lanes break into fine dark speckle on a pale disc (board row 4; motion clip). Close inspection and limb read as intended. Likely presets-only or resolved()-threshold remedy; not implemented at S2 closeout.",
+      "scopeNote": "Deferred past V18 stellar freeze.",
+      "s2": { "disposition": "deferred", "openForIntegration": "Optional preset tweak before or during production integration of Sol r2." }
+    },
+    {
+      "id": "STAR-08",
+      "topic": "Epsilon Eridani large-scale luminance modulation",
+      "classification": "presentation_deferred",
+      "summary": "Disc-mean CV ~6.4% over 240 s region morph (slow breathing, not drift). Recorded in S2 validation; lower regionContrast if owner finds it visible at integration.",
+      "scopeNote": "Deferred; not changed at S2 closeout.",
+      "s2": { "disposition": "deferred", "openForIntegration": "Presentation tuning only." }
+    },
+    {
+      "id": "STAR-09",
+      "topic": "Sirius A overly white appearance and insufficient visible surface contrast",
+      "classification": "presentation_deferred",
+      "summary": "Owner explicitly deferred at V18 stellar closeout. Radiative-envelope preset remains revision 1 with faint illustrative mottling.",
+      "scopeNote": "Do not implement in V18 isolated work.",
+      "s2": { "disposition": "deferred", "openForIntegration": "Future artistic pass separate from navigation geometry." }
+    },
+    {
+      "id": "STAR-10",
+      "topic": "Missing physical Sirius B and generated planet discrepancy",
+      "classification": "catalogue_investigation",
+      "summary": "Production has no Sirius B (no Gl 244B); generated terrestrial planet s29786-p0 labelled 'Sirius b'. Photosphere attaches to Sirius A only. Binary geometry and catalogue correction require a separate authorized catalogue stage.",
+      "scopeNote": "Not part of photosphere S2 scope.",
+      "s2": { "disposition": "deferred", "openForIntegration": "Catalogue and system-generator investigation; not blocking isolated S2 acceptance." }
     }
-  ]
+  ],
+  "s2": {
+    "stage": "REACH-V18-STELLAR-PHOTOSPHERE-S2",
+    "date": "2026-12-16",
+    "closedAt": "2026-12-16",
+    "status": "closed (isolated development; not production-integrated)",
+    "closeout": ["S2-CLOSEOUT-01.md", "S2-VERIFICATION-01.md"],
+    "records": [
+      "S2-README.md",
+      "S2-VALIDATION.md",
+      "S2-stellar-parameters.json",
+      "artifacts/v18-stellar-photosphere/reports/measure-s2-host-s2.json"
+    ],
+    "validationToolingExperiment": {
+      "branch": "claude/blissful-williams-f717b0",
+      "status": "provisional; deferred until after V18",
+      "durationsReportedMinutes": { "originalFull": 45, "optimizedFullEarly": 27.5, "quickTierSeconds": 77.6 },
+      "fullRunEquivalence": "not established",
+      "policy": "Do not merge, cherry-pick, or weaken regression thresholds from mainline closeout."
+    },
+    "newFindings": [
+      "Sun stop observes from 40 radii (29 px disc at 1080p); revision 2 accepted at 7.218 radii for release direction.",
+      "Production has no Sirius B (no Gl 244B in the catalogue; generated planet s29786-p0 only).",
+      "Epsilon Eridani and Sirius A catalogue radii exceed published values by 10% and 8%; their rotation periods are generated (49.6 d vs 11.4 d; Sirius not measured). Recorded, not changed."
+    ]
+  }
 }

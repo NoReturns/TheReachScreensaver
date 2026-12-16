@@ -2,7 +2,8 @@
 
 Status: **S1 closed (2026-12-16).** Owner artistic acceptance and Aster technical acceptance for **isolated development** recorded in
 [CLOSEOUT-01](CLOSEOUT-01.md) and [VERIFICATION-01](VERIFICATION-01.md). Not production-integrated.
-Barnard's Star is the only star that uses the renderer. Outstanding refinements: STAR-01–06 in
+Barnard's Star is the S1 pilot star. **S2** extended the same renderer to Sol, Epsilon Eridani, and Sirius A in isolation;
+see [S2-README.md](S2-README.md) and [S2-CLOSEOUT-01](S2-CLOSEOUT-01.md). Refinements and deferrals: STAR-01–10 in
 [stellar-refinement-register.json](stellar-refinement-register.json).
 
 Baseline: Universe `3eec246`, Screensaver `366c2e1` (both verified at start). Canonical build: `artifacts\v18-stellar-photosphere\host`.

@@ -1,0 +1,62 @@
+{
+  "stage": "REACH-V18-STELLAR-PHOTOSPHERE-S2",
+  "recorded": "2026-12-16",
+  "note": "Catalogue values were read from the running fixture (production Universe.system / generateSystem path, catalogue stars.bin). Published values were read from the cited papers during S2. 'applied' says whether the S2 candidate uses the published value instead of the catalogue's.",
+  "stars": {
+    "barnard": {
+      "destinationId": "star:c80155", "jumpToken": 49, "systemId": "c80155",
+      "catalogue": { "temperatureK": 3691.2, "radiusKm": 73009, "radiusSolar": 0.105, "rotationPeriodH": 1420.8, "rotationSource": "generated (SystemGenerator rng)" },
+      "published": {
+        "temperatureK": { "value": 3195, "uncertainty": 28, "source": "Gonzalez Hernandez et al. 2024, A&A 690, A79, Table 2 (this work)", "url": "https://arxiv.org/abs/2410.00569" },
+        "radiusSolar": { "value": 0.185, "uncertainty": 0.006, "source": "same Table 2, citing Schweitzer et al. 2019; interferometric 0.187 +/- 0.001", "url": "https://arxiv.org/abs/2410.00569" },
+        "rotationDays": { "value": 142, "uncertainty": 9, "source": "same Table 2 (ESPRESSO, HARPS, HARPS-N FWHM and RV analysis)", "url": "https://arxiv.org/abs/2410.00569",
+          "corroboration": "Toledo-Padron et al. 2019, MNRAS 488, 5145: 145 +/- 15 d (https://arxiv.org/abs/1812.06712)" }
+      },
+      "applied": { "revision1": "none (S1 exactly: catalogue values)", "revision2": "temperature, radius and rotation (Universe host-override path + body rotation)" },
+      "geometryRevision2": { "observationRadii": 7.218, "observationKm": { "catalogue": 526990, "published": 928996 }, "arrivalRadii": 60,
+        "arrivalKm": { "catalogue": 4380547, "published": 7722300 }, "apparentDiscFraction": 0.30, "apparentSizeChange": "none (radii-normalised)" }
+    },
+    "sol": {
+      "destinationId": "sun", "jumpToken": 6, "systemId": "c0", "itineraryIndex": 6,
+      "catalogue": { "temperatureK": 5772, "radiusKm": 695700, "rotationPeriodH": 609.12, "source": "Universe src/data/solarSystem.ts (hand-made Solar System)" },
+      "published": {
+        "temperatureK": { "value": 5772, "source": "IAU 2015 Resolution B3 nominal solar effective temperature" },
+        "radiusKm": { "value": 695700, "source": "IAU 2015 Resolution B3 nominal solar radius" },
+        "rotationDays": { "value": 25.38, "source": "Carrington sidereal rotation period" }
+      },
+      "applied": "none needed (catalogue already nominal)",
+      "geometry": { "revision1": { "observationRadii": 40, "source": "production Sun stop: no starPresentation, ReachVoyageDirector default 40 radii", "discRadiusPx1080": 29.0 },
+        "revision2": { "observationRadii": 7.218, "proposal": "nearby-star convention (30% disc); camera geometry only, sightline unchanged", "discRadiusPx1080": 160.4 } }
+    },
+    "epsilon-eridani": {
+      "destinationId": "star:c15247", "jumpToken": 54, "systemId": "c15247",
+      "catalogue": { "temperatureK": 5047.9, "radiusKm": 566182, "radiusSolar": 0.814, "rotationPeriodH": 1189.9, "rotationSource": "generated (SystemGenerator rng)" },
+      "published": {
+        "temperatureK": { "value": 5039, "uncertainty": 126, "source": "Baines & Armstrong 2012, ApJ 744, 138 (NOI interferometry)", "url": "https://arxiv.org/abs/1112.0447" },
+        "radiusSolar": { "value": 0.74, "uncertainty": 0.01, "source": "Baines & Armstrong 2012", "url": "https://arxiv.org/abs/1112.0447" },
+        "rotationDays": { "value": "11.35-11.55", "source": "Croll et al. 2006, ApJ 648, 607 (MOST; two spot latitudes, differential rotation k ~ 0.11)", "url": "https://arxiv.org/abs/0711.0806" }
+      },
+      "applied": "none (existing composition retained as authorised); temperature agrees within 9 K",
+      "discrepancy": "catalogue radius 10% larger than published; catalogue rotation 49.6 d (generated) against 11.4 d. Recorded for a future catalogue stage; not changed in S2."
+    },
+    "sirius": {
+      "destinationId": "star:c29786", "jumpToken": 52, "systemId": "c29786",
+      "catalogue": { "temperatureK": 10014.3, "radiusKm": 1285372, "radiusSolar": 1.848, "rotationPeriodH": 278.7, "rotationSource": "generated (SystemGenerator rng)" },
+      "published": {
+        "temperatureK": { "value": 9845, "uncertainty": 64, "source": "Davis et al. 2011, PASA 28, 58", "url": "https://arxiv.org/abs/1010.3790" },
+        "radiusSolar": { "value": 1.713, "uncertainty": 0.009, "source": "Davis et al. 2011; Kervella et al. 2003 (A&A 408, 681): 1.711 +/- 0.013", "url": "https://arxiv.org/abs/1010.3790" },
+        "magneticField": { "value": "0.2 +/- 0.1 G longitudinal", "source": "Petit et al. 2011, A&A 532, L13 (first Am-star detection)", "url": "https://arxiv.org/abs/1106.5363" },
+        "rotationDays": { "value": null, "source": "not measured in the papers read" }
+      },
+      "applied": "none (existing composition retained as authorised); temperature within 2%",
+      "discrepancy": "catalogue radius 8% larger than published; rotation generated. Recorded, not changed.",
+      "siriusB": "No Sirius B exists in production: the HYG catalogue has no Gl 244B and the generated system holds only Sirius A and a generated terrestrial planet 's29786-p0' ('Sirius b'). The photosphere renderer is attached to Sirius A's view only; nothing is added or changed for B. Binary geometry: none in production."
+    }
+  },
+  "provenanceLabels": {
+    "measured": "published value read during S2 and applied by the candidate",
+    "catalogue": "production catalogue value used unchanged",
+    "modeled": "approximation consistent with published behaviour, not a fit (limb darkening, limb cooling, corona tint)",
+    "illustrative": "presentation only: structure scale, contrast, motion speed, active regions, spots, fringe, colour response range, corona brightness and streamers"
+  }
+}

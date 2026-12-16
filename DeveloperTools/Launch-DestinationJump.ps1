@@ -20,27 +20,39 @@ param(
     [ValidateSet('hyperion', 'didymos', 'chariklo')][string]$V18Batch2,
     [ValidateSet('atlas3i')][string]$V18Batch3,
     [ValidateSet('grains')][string]$Treatment,
-    [ValidateRange(1, 1)][int]$RecipeRevision = 1,
+    [ValidateRange(1, 2)][int]$RecipeRevision = 1,
     [ValidateRange(240, 3600)][int]$ObservationSeconds = 480,
     [ValidateSet('control', 'candidate', 'transition', 'traverse-a', 'traverse-b', 'traverse-c')][string]$SaturnRings,
-    [ValidateSet('control', 'candidate', 'inspect')][string]$StellarPhotosphere
+    [ValidateSet('control', 'candidate', 'inspect')][string]$StellarPhotosphere,
+    [ValidateSet('barnard', 'sol', 'epsilon-eridani', 'sirius')][string]$Star
 )
 
 $ErrorActionPreference = 'Stop'
+if ($Star -and !$StellarPhotosphere) { throw '-Star requires -StellarPhotosphere.' }
 if ($StellarPhotosphere) {
     # REACH-V18-STELLAR-PHOTOSPHERE-S1: isolated windowed review of Barnard's Star, built by v18-stellar-photosphere/build.mjs.
+    # REACH-V18-STELLAR-PHOTOSPHERE-S2: with -Star, the S2 build (host-s2) for barnard, sol, epsilon-eridani or sirius.
+    # Revisions: barnard 1 (S1 exactly) and 2 (published parameters, candidate corona); sol 1 (existing 40-radius Sun stop)
+    # and 2 (proposed 7.2-radius composition); epsilon-eridani 1; sirius 1. -Inbound observes from the inbound side.
     # control = production photosphere, candidate = S1 photosphere; both approach from 60 stellar radii to the Reach observation
     # distance, then hold the observation pose for -ObservationSeconds and loop. inspect = candidate diagnostic poses (close
     # inspection and grazing limb). Every launch gets a new browser profile under the build's sessions folder. No journey,
     # itinerary, setting or installed file is used.
     $allowed = 'StellarPhotosphere','ObservationSeconds','RecipeRevision','ValidateOnly'
+    if ($Star) { $allowed += 'Star','Inbound' }
     if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -StellarPhotosphere use only: $($allowed -join ', ')." }
+    $s2Revisions = @{ 'barnard' = 1, 2; 'sol' = 1, 2; 'epsilon-eridani' = @(1); 'sirius' = @(1) }
+    if (!$Star -and $RecipeRevision -ne 1) { throw 'S1 has revision 1 only. Use -Star for S2 revisions.' }
+    if ($Star -and $RecipeRevision -notin $s2Revisions[$Star]) { throw "$Star has revisions $($s2Revisions[$Star] -join ', ')." }
+    if ($Star -and !$PSBoundParameters.ContainsKey('RecipeRevision') -and $Star -eq 'barnard') { $RecipeRevision = 2 }
     $photoRoot = Join-Path (Split-Path -Parent $PSScriptRoot) 'artifacts\v18-stellar-photosphere'
-    $photoHost = Join-Path $photoRoot 'host'
+    $photoHost = Join-Path $photoRoot $(if ($Star) { 'host-s2' } else { 'host' })
     $photoExecutable = Join-Path $photoHost 'TheReachScreensaver.exe'
     $photoTiming = Join-Path $photoHost 'timing-defaults.json'
     foreach ($needed in $photoExecutable, $photoTiming, (Join-Path $photoHost 'dist\index.html')) {
-        if (!(Test-Path -LiteralPath $needed -PathType Leaf)) { throw 'Build the candidate first: node DeveloperTools/v18-stellar-photosphere/build.mjs' }
+        if (!(Test-Path -LiteralPath $needed -PathType Leaf)) {
+            throw $(if ($Star) { 'Build the candidate first: node DeveloperTools/v18-stellar-photosphere/build.mjs host-s2 stellar-photosphere-s2' } else { 'Build the candidate first: node DeveloperTools/v18-stellar-photosphere/build.mjs' })
+        }
     }
     $runRoot = Join-Path $photoRoot ('sessions\' + [Guid]::NewGuid().ToString('N'))
     $start = [Diagnostics.ProcessStartInfo]::new($photoExecutable)
@@ -51,18 +63,20 @@ if ($StellarPhotosphere) {
     }
     $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $runRoot
     $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $runRoot 'extraction'
-    $start.Arguments = '--reach-dev-astronomy /w 1 outbound'
+    $start.Arguments = "--reach-dev-astronomy /w 1 $(if ($Inbound) { 'inbound' } else { 'outbound' })"
     $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = 'default'
     $start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] = '1'
     $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = 'accepted'
-    $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = "stellar-photosphere-$StellarPhotosphere@$RecipeRevision"
+    $review = if ($Star) { "stellar-photosphere-s2-$Star-$StellarPhotosphere@$RecipeRevision" } else { "stellar-photosphere-$StellarPhotosphere@$RecipeRevision" }
+    $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = $review
+    $destination = if ($Star) { @{ 'barnard' = 'star:c80155'; 'sol' = 'sun'; 'epsilon-eridani' = 'star:c15247'; 'sirius' = 'star:c29786' }[$Star] } else { 'star:c80155' }
     $config = [IO.File]::ReadAllText($photoTiming) | ConvertFrom-Json
-    $config.revision = "v18-stellar-photosphere-s1-$StellarPhotosphere-r$RecipeRevision-$ObservationSeconds"
+    $config.revision = if ($Star) { "v18-stellar-photosphere-s2-$Star-$StellarPhotosphere-r$RecipeRevision-$ObservationSeconds" } else { "v18-stellar-photosphere-s1-$StellarPhotosphere-r$RecipeRevision-$ObservationSeconds" }
     foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
         if (!$set.destinationOverrides) {
             $set | Add-Member -NotePropertyName destinationOverrides -NotePropertyValue ([pscustomobject]@{}) -Force
         }
-        $set.destinationOverrides | Add-Member -NotePropertyName 'star:c80155' -Force -NotePropertyValue (
+        $set.destinationOverrides | Add-Member -NotePropertyName $destination -Force -NotePropertyValue (
             [pscustomobject]@{ observationSeconds = @($ObservationSeconds, $ObservationSeconds) })
     }
     $config = $config | ConvertTo-Json -Depth 60 -Compress
@@ -141,6 +155,7 @@ if ($V18Batch1 -or $V18Batch2 -or $V18Batch3) {
     # Batch 3 has one comet treatment, the accepted 'grains'. -Treatment grains is still accepted, as in the reviewed command.
     if ($batch -ne 3 -and $Treatment) { throw '-Treatment belongs to -V18Batch3.' }
     $allowed = "V18Batch$batch",'Treatment','RecipeRevision','ObservationSeconds','Inbound','Fullscreen','ValidateOnly'
+    if ($RecipeRevision -ne 1) { throw 'V18 batch reviews have revision 1 only.' }
     if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -V18Batch$batch use only: $($allowed -join ', ')." }
     if ($Fullscreen -and ($Inbound -or $PSBoundParameters.ContainsKey('ObservationSeconds'))) {
         throw 'A fullscreen jump always arrives outbound and uses the normal observation time.'
