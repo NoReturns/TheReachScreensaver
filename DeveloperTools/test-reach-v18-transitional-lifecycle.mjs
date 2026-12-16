@@ -6,9 +6,9 @@ import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 import { load as loadV18 } from './v18-batch03/load.mjs';
 
 const outPath = resolve(process.argv[2] || resolve(host,
-  'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02B-transitional-lifecycle.json'));
+  'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02C-transitional-lifecycle.json'));
 mkdirSync(dirname(outPath), { recursive: true });
-const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-02B', cases: [], summary: { pass: 0, fail: 0, blocked: 0 } };
+const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-02C', cases: [], summary: { pass: 0, fail: 0, blocked: 0 } };
 const record = (id, ok, detail = {}) => {
   report.cases.push({ id, verdict: ok ? 'pass' : 'fail', ...detail });
   ok ? report.summary.pass++ : report.summary.fail++;
@@ -48,6 +48,17 @@ const parse = (state, route = expandedRoute, run = live) =>
   journey.parseReachJourney(JSON.stringify(state), route, hasTarget(run));
 const capture = run => JSON.parse(JSON.stringify(run.director.capture()));
 
+function seekDeparture(before, after, limit = 12_000) {
+  draw = 1;
+  const run = make(null, selectControl, timer);
+  for (let g = 0; g < limit; g++) {
+    const s = capture(run);
+    if (s.destinationId === before && s.phase.kind === 'departure' && s.phase.nextId === after) return { leg: s, run };
+    step(run, Math.max(1e-3, s.phase.duration - s.phase.elapsed));
+  }
+  throw new Error('departure ' + before + ' -> ' + after);
+}
+
 const placements = batchModules.registry.V18_PLACEMENTS;
 assert.equal(placements.length, 6);
 assert.equal(expandedOrder.length, 257);
@@ -70,8 +81,14 @@ for (const { before, ids, after } of placements) {
     { before, after, routeIndex: migrated?.routeIndex });
 
   if (before.startsWith('star:') || before.startsWith('l-v')) {
-    blocked('transitional_departure_' + inserted,
-      'startAstronomicalApproach only supports adjacent solar-system development legs');
+    draw = 1;
+    const { leg, run: departureRun } = seekDeparture(before, after);
+    const migratedLeg = parse(leg, expandedRoute, departureRun);
+    const needsTransition = expandedOrder[expandedOrder.indexOf(before) + 1] !== after;
+    record('transitional_departure_' + inserted, migratedLeg !== null
+      && migratedLeg.phase.nextId === after
+      && (!needsTransition || migratedLeg.transitionFromRouteLength === baseline.length),
+      { needsTransition, transitionFromRouteLength: migratedLeg?.transitionFromRouteLength, method: 'full_voyage_director' });
   } else {
     draw = 1;
     const run2 = make(null, selectControl, timer);
@@ -83,7 +100,7 @@ for (const { before, ids, after } of placements) {
       step(run2, Math.max(1e-3, s.phase.duration - s.phase.elapsed));
     }
     assert.ok(leg, 'departure ' + before + ' -> ' + after);
-    const migratedLeg = parse(leg, expandedRoute);
+    const migratedLeg = parse(leg, expandedRoute, run2);
     const needsTransition = expandedOrder[expandedOrder.indexOf(before) + 1] !== after;
     record('transitional_departure_' + inserted, migratedLeg !== null
       && migratedLeg.phase.nextId === after

@@ -1,0 +1,96 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-02C",
+  "cases": [
+    {
+      "id": "rest_after_insertion_l-v18-trappist1+l-v18-wd1856",
+      "verdict": "pass",
+      "before": "star:c83130",
+      "after": "l-v17-hr8799",
+      "routeIndex": 66
+    },
+    {
+      "id": "transitional_departure_l-v18-trappist1+l-v18-wd1856",
+      "verdict": "pass",
+      "needsTransition": true,
+      "transitionFromRouteLength": 250,
+      "method": "full_voyage_director"
+    },
+    {
+      "id": "rest_after_insertion_l-v18-kepler16",
+      "verdict": "pass",
+      "before": "star:c10818",
+      "after": "l-m27",
+      "routeIndex": 86
+    },
+    {
+      "id": "transitional_departure_l-v18-kepler16",
+      "verdict": "pass",
+      "needsTransition": true,
+      "transitionFromRouteLength": 250,
+      "method": "full_voyage_director"
+    },
+    {
+      "id": "rest_after_insertion_didymos",
+      "verdict": "pass",
+      "before": "deimos",
+      "after": "vesta",
+      "routeIndex": 13
+    },
+    {
+      "id": "transitional_departure_didymos",
+      "verdict": "pass",
+      "needsTransition": true,
+      "transitionFromRouteLength": 250
+    },
+    {
+      "id": "rest_after_insertion_hyperion",
+      "verdict": "pass",
+      "before": "titan",
+      "after": "iapetus",
+      "routeIndex": 30
+    },
+    {
+      "id": "transitional_departure_hyperion",
+      "verdict": "pass",
+      "needsTransition": true,
+      "transitionFromRouteLength": 250
+    },
+    {
+      "id": "rest_after_insertion_chariklo",
+      "verdict": "pass",
+      "before": "halley",
+      "after": "uranus",
+      "routeIndex": 34
+    },
+    {
+      "id": "transitional_departure_chariklo",
+      "verdict": "pass",
+      "needsTransition": true,
+      "transitionFromRouteLength": 250
+    },
+    {
+      "id": "rest_after_insertion_atlas3i",
+      "verdict": "pass",
+      "before": "iapetus",
+      "after": "halley",
+      "routeIndex": 32
+    },
+    {
+      "id": "transitional_departure_atlas3i",
+      "verdict": "pass",
+      "needsTransition": true,
+      "transitionFromRouteLength": 250
+    },
+    {
+      "id": "transitional_lifecycle_halley_arrival",
+      "verdict": "pass",
+      "phase": "demonstration"
+    }
+  ],
+  "summary": {
+    "pass": 13,
+    "fail": 0,
+    "blocked": 0
+  },
+  "verdict": "pass"
+}

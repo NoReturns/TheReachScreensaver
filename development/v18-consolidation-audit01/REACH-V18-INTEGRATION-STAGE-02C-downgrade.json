@@ -1,0 +1,27 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-02C",
+  "method": "parser_only",
+  "cases": [
+    {
+      "id": "original_unmigrated_on_expanded",
+      "classification": "PASS"
+    },
+    {
+      "id": "migrated_at_rest_on_expanded",
+      "classification": "PASS"
+    },
+    {
+      "id": "migrated_transitional_on_expanded",
+      "classification": "PASS"
+    },
+    {
+      "id": "parser_downgrade_active_transition_on_baseline",
+      "classification": "PASS"
+    },
+    {
+      "id": "explicit_recovery_restores_original",
+      "classification": "PASS"
+    }
+  ],
+  "verdict": "pass"
+}

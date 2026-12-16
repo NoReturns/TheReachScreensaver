@@ -6,9 +6,9 @@ import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
 import { load as loadV18 } from './v18-batch03/load.mjs';
 
 const outPath = resolve(process.argv[2] || resolve(host,
-  'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02B-persistence-recovery.json'));
+  'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02C-persistence-recovery.json'));
 mkdirSync(dirname(outPath), { recursive: true });
-const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-02B', cases: [], summary: { pass: 0, fail: 0 } };
+const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-02C', cases: [], summary: { pass: 0, fail: 0 } };
 const record = (id, ok, detail = {}) => {
   report.cases.push({ id, verdict: ok ? 'pass' : 'fail', ...detail });
   ok ? report.summary.pass++ : report.summary.fail++;
@@ -31,12 +31,20 @@ const baseline = read(resolve(web, 'src/reach/ReachAudit02Order.json'));
 
 function memoryStore(initial = null) {
   let raw = initial;
+  let recovery = null;
   let writes = 0;
+  const journeyKey = 'the-reach:journey:local:v17-1:v10:reach-comoving-chord-v1';
   return {
+    journeyKey,
     read: () => raw,
     write: json => { writes++; raw = json; },
+    readRecovery: () => recovery,
+    writeRecovery: json => { recovery = json; },
+    readRejected: () => null,
+    writeRejected: () => {},
     writes,
     snapshot: () => raw,
+    recovery: () => recovery,
   };
 }
 
@@ -67,8 +75,9 @@ function memoryStore(initial = null) {
   const store = memoryStore(JSON.stringify(saved));
   const inspect = journey.inspectReachJourneyStore(store, expandedRoute, hasTarget(live));
   const ok = inspect.state !== null && inspect.canWrite
-    && journey.saveReachJourney(store, migrated)
-    && journey.parseReachJourney(store.read(), expandedRoute, hasTarget(live))?.routeIndex === migrated.routeIndex;
+    && journey.saveReachJourneyCheckpoint(store, expandedRoute, migrated, hasTarget(live))
+    && journey.parseReachJourney(store.read(), expandedRoute, hasTarget(live))?.routeIndex === migrated.routeIndex
+    && store.recovery() !== null && JSON.parse(store.recovery()).checkpointBytes === JSON.stringify(saved);
   record('post_parse_save_restart', ok);
 }
 
@@ -107,6 +116,63 @@ function memoryStore(initial = null) {
   assert.equal(controlOnly.stops.length, baseline.length);
   const downgraded = journey.parseReachJourney(JSON.stringify(transitional), controlOnly, hasTarget(live));
   record('downgrade_rejects_active_transition_on_baseline_route', downgraded === null);
+}
+
+// Recovery must not be replaced on subsequent checkpoints.
+{
+  draw = 1;
+  const run = make(null, selectRoute, timing.localProductionTiming());
+  run.director.startAstronomicalApproach('halley', 'outbound');
+  let saved = null;
+  for (let g = 0; g < 200; g++) {
+    const s = JSON.parse(JSON.stringify(run.director.capture()));
+    if (s.destinationId === 'halley' && s.phase.kind === 'dwell') { saved = s; break; }
+    step(run, Math.max(1e-3, s.phase.duration - s.phase.elapsed));
+  }
+  const migrated = journey.parseReachJourney(JSON.stringify(saved), expandedRoute, hasTarget(live));
+  const store = memoryStore(JSON.stringify(saved));
+  journey.saveReachJourneyCheckpoint(store, expandedRoute, migrated, hasTarget(live));
+  const firstRecovery = store.recovery();
+  journey.saveReachJourneyCheckpoint(store, expandedRoute, migrated, hasTarget(live));
+  record('recovery_not_overwritten_by_routine_checkpoint', store.recovery() === firstRecovery);
+}
+
+// Backup failure blocks migrated write.
+{
+  draw = 1;
+  const run = make(null, selectRoute, timing.localProductionTiming());
+  run.director.startAstronomicalApproach('halley', 'outbound');
+  let saved = null;
+  for (let g = 0; g < 200; g++) {
+    const s = JSON.parse(JSON.stringify(run.director.capture()));
+    if (s.destinationId === 'halley' && s.phase.kind === 'dwell') { saved = s; break; }
+    step(run, Math.max(1e-3, s.phase.duration - s.phase.elapsed));
+  }
+  const migrated = journey.parseReachJourney(JSON.stringify(saved), expandedRoute, hasTarget(live));
+  const store = memoryStore(JSON.stringify(saved));
+  store.writeRecovery = () => { throw new Error('recovery write failed'); };
+  const blocked = !journey.saveReachJourneyCheckpoint(store, expandedRoute, migrated, hasTarget(live))
+    && store.snapshot() === JSON.stringify(saved);
+  record('backup_failure_blocks_migrated_write', blocked);
+}
+
+// Explicit restore returns exact archived bytes.
+{
+  draw = 1;
+  const run = make(null, selectRoute, timing.localProductionTiming());
+  run.director.startAstronomicalApproach('halley', 'outbound');
+  let saved = null;
+  for (let g = 0; g < 200; g++) {
+    const s = JSON.parse(JSON.stringify(run.director.capture()));
+    if (s.destinationId === 'halley' && s.phase.kind === 'dwell') { saved = s; break; }
+    step(run, Math.max(1e-3, s.phase.duration - s.phase.elapsed));
+  }
+  const migrated = journey.parseReachJourney(JSON.stringify(saved), expandedRoute, hasTarget(live));
+  const store = memoryStore(JSON.stringify(saved));
+  journey.saveReachJourneyCheckpoint(store, expandedRoute, migrated, hasTarget(live));
+  const ok = journey.restorePreExpansionRecoveryCheckpoint(store)
+    && store.snapshot() === JSON.stringify(saved);
+  record('explicit_recovery_restore_original_bytes', ok);
 }
 
 report.verdict = report.summary.fail === 0 ? 'pass' : 'fail';

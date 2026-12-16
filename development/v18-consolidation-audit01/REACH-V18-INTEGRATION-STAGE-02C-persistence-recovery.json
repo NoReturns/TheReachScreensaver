@@ -1,0 +1,38 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-02C",
+  "cases": [
+    {
+      "id": "pre_migration_reject_preserves_bytes",
+      "verdict": "pass"
+    },
+    {
+      "id": "post_parse_save_restart",
+      "verdict": "pass"
+    },
+    {
+      "id": "interrupted_write_preserves_read",
+      "verdict": "pass"
+    },
+    {
+      "id": "downgrade_rejects_active_transition_on_baseline_route",
+      "verdict": "pass"
+    },
+    {
+      "id": "recovery_not_overwritten_by_routine_checkpoint",
+      "verdict": "pass"
+    },
+    {
+      "id": "backup_failure_blocks_migrated_write",
+      "verdict": "pass"
+    },
+    {
+      "id": "explicit_recovery_restore_original_bytes",
+      "verdict": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 7,
+    "fail": 0
+  },
+  "verdict": "pass"
+}

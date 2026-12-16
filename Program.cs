@@ -53,6 +53,8 @@ internal static class Program
         }
         if (args.Length == 1 && string.Equals(args[0], "--reach-journey-reset-self-test", StringComparison.OrdinalIgnoreCase))
             return JourneyResetSelfTest.Run();
+        if (args.Length == 1 && string.Equals(args[0], "--reach-v18-migration-self-test", StringComparison.OrdinalIgnoreCase))
+            return JourneyMigrationSelfTest.Run();
         if (args.Length == 1 && string.Equals(args[0], "--reach-journey-checkpoint-self-test", StringComparison.OrdinalIgnoreCase))
             return JourneyResetSelfTest.RunCheckpointValidation();
         if (args.Length == 1 && string.Equals(args[0], "--reach-web-display-self-test", StringComparison.OrdinalIgnoreCase))
