@@ -1,11 +1,12 @@
-// Release-intended V18 integration candidate: Batches 1–3 on local:v17-1 v10 (257-stop successor).
+// Release-intended V18 integration candidate: Batches 1–3 on local:v17-1 v10 (257/258-stop successor).
 // Sloan encounter remains production legacy; DR8 packs and blended Coma assets are excluded.
-// Usage: node DeveloperTools/v18-integration/build-integration-candidate.mjs [name]
-import { copyFileSync, mkdirSync, existsSync, renameSync } from 'node:fs';
+// Usage: node DeveloperTools/v18-integration/build-integration-candidate.mjs [name] [--coma]
+import { copyFileSync, mkdirSync, existsSync, renameSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const name = process.argv[2] ?? 'web';
+const comaEnabled = process.argv.includes('--coma') || process.env.REACH_INTEGRATION_COMA === '1';
+const name = process.argv.slice(2).find(a => a !== '--coma' && !a.startsWith('--')) ?? 'web';
 if (!/^[a-z0-9-]+$/.test(name)) throw new Error('Use a lowercase build name');
 const repo = resolve(import.meta.dirname, '../..');
 const web = resolve(repo, '../Universe');
@@ -19,7 +20,7 @@ for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(ke
 Object.assign(process.env, {
   VITE_REACH_LOCAL_171: '1',
   REACH_KERNEL_INPUT: kernelInput,
-  BUILD_ID: 'reach-v18-integration-stage-03a',
+  BUILD_ID: 'reach-v18-integration-stage-03b',
 });
 process.chdir(web);
 const { build } = await import(pathToFileURL(resolve(web, 'node_modules/vite/dist/node/index.js')));
@@ -31,7 +32,7 @@ await build({
     __REACH_V18_BATCH2__: 'true',
     __REACH_V18_BATCH3__: 'true',
     __REACH_V18_INTEGRATION_CANDIDATE__: 'true',
-    __REACH_V18_INTEGRATION_COMA__: 'false',
+    __REACH_V18_INTEGRATION_COMA__: comaEnabled ? 'true' : 'false',
   },
   build: { outDir: resolve(pending, 'dist'), emptyOutDir: false },
 });
@@ -42,11 +43,35 @@ for (const body of ['didymos', 'dimorphos', 'boulder', 'hyperion', 'chariklo'])
   copyFileSync(resolve(batch2, 'meshes', body + '.bin'), resolve(pending, 'dist/reach-smallbodies', body + '.bin'));
 for (const body of ['atlas3i', 'atlas3i-dust'])
   copyFileSync(resolve(batch3, 'meshes', body + '.bin'), resolve(pending, 'dist/reach-smallbodies', body + '.bin'));
+
+const bootesDir = resolve(pending, 'dist/reach-survey/bootes-void');
+mkdirSync(bootesDir, { recursive: true });
+const bootesLocal = resolve(repo, 'development/v18-stage05b-2a/local');
+copyFileSync(resolve(bootesLocal, 'field.bin'), resolve(bootesDir, 'field.bin'));
+const bootesManifest = JSON.parse(readFileSync(resolve(repo, 'development/v18-stage05b-2a/manifest.json'), 'utf8'));
+writeBootesManifest(bootesDir, bootesManifest);
+
+if (comaEnabled) {
+  const comaPack = resolve(repo, 'artifacts/v18-integration/coma-desi');
+  if (!existsSync(resolve(comaPack, 'field.bin'))) {
+    await import(pathToFileURL(resolve(repo, 'DeveloperTools/v18-integration/build-coma-desi-pack.mjs')));
+  }
+  const comaDir = resolve(pending, 'dist/reach-survey/coma-cluster');
+  mkdirSync(comaDir, { recursive: true });
+  copyFileSync(resolve(comaPack, 'field.bin'), resolve(comaDir, 'field.bin'));
+  copyFileSync(resolve(comaPack, 'manifest.json'), resolve(comaDir, 'manifest.json'));
+}
+
 renameSync(pending, host);
 console.log(JSON.stringify({
   buildId: process.env.BUILD_ID,
   bundle: host + '/dist',
-  stopCount: 257,
-  comaEnabled: false,
+  stopCount: 257 + (comaEnabled ? 1 : 0),
+  comaEnabled,
   kernelInput,
 }, null, 2));
+
+function writeBootesManifest(dir, meta) {
+  const slim = { rows: meta.rows, targetMpc: meta.targetMpc, hashes: { 'field.bin': meta.hashes['field.bin'] } };
+  writeFileSync(resolve(dir, 'manifest.json'), JSON.stringify(slim, null, 2) + '\n');
+}

@@ -1,0 +1,18 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-03B-coma-boundary",
+  "cases": [
+    {
+      "id": "transitional_departure_ngc4676_pinned_abell1367",
+      "verdict": "pass",
+      "transitionFromRouteLength": 250,
+      "nextId": "l-v14-abell1367",
+      "note": "inserted l-v18-coma visited during continued transitional departure"
+    },
+    {
+      "id": "rest_after_insertion_coma",
+      "verdict": "pass",
+      "routeIndex": 218
+    }
+  ],
+  "verdict": "pass"
+}

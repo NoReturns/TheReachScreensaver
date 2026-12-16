@@ -5,13 +5,14 @@ import { resolve } from 'node:path';
 import { load as loadV18 } from '../v18-batch03/load.mjs';
 import { directorFixture, host, read, web } from '../reach-timing-fixture.mjs';
 
-const out = resolve(host, 'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03A-successor-readiness.json');
+const out = resolve(host, 'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03B-successor-readiness.json');
 mkdirSync(resolve(out, '..'), { recursive: true });
+const coma = process.env.REACH_INTEGRATION_COMA === '1' || process.argv.includes('--coma');
 const batch = await loadV18([
   ['reach/ReachV18Registry.ts', '* as registry'],
   ['reach/ReachPilotRoute.ts', '* as pilot'],
   ['reach/ReachV18IntegrationGate.ts', '* as gate'],
-], 3);
+], 3, { candidate: true, coma });
 const { make, modules } = await directorFixture();
 const { pilot, solar, kernel, timing } = modules;
 const kernelDir = resolve(host, 'artifacts/v17-audit01-consolidation/final-rebuilt-kernel');
@@ -36,7 +37,7 @@ const baseline = read(resolve(web, 'src/reach/ReachAudit02Order.json'));
 assert.equal(ids.length, batch.gate.REACH_V18_SUCCESSOR_STOP_COUNT);
 assert.equal(batch.gate.REACH_V18_INTEGRATION_ITINERARY_VERSION, 10);
 assert.equal(batch.gate.reachV18ProductionItineraryLocked(baseline.length), true);
-const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-03A', stopCount: ids.length, expected: batch.gate.REACH_V18_SUCCESSOR_STOP_COUNT,
+const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-03B', stopCount: ids.length, expected: batch.gate.REACH_V18_SUCCESSOR_STOP_COUNT,
   placements: cases.length, cases, verdict: 'pass' };
 writeFileSync(out, JSON.stringify(report, null, 2));
 console.log(report.verdict, ids.length);

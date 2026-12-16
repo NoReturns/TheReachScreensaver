@@ -1,0 +1,26 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-03B",
+  "measuredAt": "2026-12-16",
+  "verdict": "pass_with_documented_limitations",
+  "suites": [
+    { "id": "universe_typecheck", "result": "PASS" },
+    { "id": "prep_migration", "result": "PASS", "detail": "13 pass, 2 expect-fail-closed", "evidence": "REACH-V18-INTEGRATION-STAGE-03B-migration-prep.json" },
+    { "id": "stage02a_migration", "result": "PASS", "detail": "15/15", "evidence": "REACH-V18-INTEGRATION-STAGE-02A-stage-tests.json" },
+    { "id": "persistence_recovery", "result": "PASS", "detail": "7/7" },
+    { "id": "transitional_lifecycle", "result": "PASS", "detail": "13/13 (250-stop expanded batch placements; Coma added via dedicated boundary suite)" },
+    { "id": "coma_insertion_boundary", "result": "PASS", "evidence": "REACH-V18-INTEGRATION-STAGE-03B-coma-insertion-boundary.json" },
+    { "id": "test_reach_journey", "result": "PASS" },
+    { "id": "batch03_validate", "result": "PASS", "detail": "20/20" },
+    { "id": "stage04a_r", "result": "PASS", "evidence": "REACH-V18-INTEGRATION-STAGE-03B-stage04a-r.json" },
+    { "id": "successor_readiness", "result": "PASS", "stopCount": 258, "evidence": "REACH-V18-INTEGRATION-STAGE-03B-successor-readiness.json" },
+    { "id": "catalogue_inventory", "result": "PASS", "stopCount": 258, "evidence": "REACH-V18-INTEGRATION-STAGE-03B-catalogue-inventory.json" },
+    { "id": "survey_pack_contracts", "result": "PASS", "evidence": "verify-survey-packs.mjs + verify-survey-integration-contracts.mjs" },
+    { "id": "restricted_packaging_scan", "result": "PASS" },
+    { "id": "candidate_payload_scan", "result": "PASS" },
+    { "id": "integrated_encounter_captures", "result": "NOT_RUN", "note": "Local171 integration bundle cannot enable astronomical-pilot host in same Vite profile; owner review via Destination Planner on integration dist (commands in Stage 03B report §4)" },
+    { "id": "supplemental_edge_cdp", "result": "NOT_RUN", "note": "per authorization" },
+    { "id": "stage02d_native_json", "result": "PRESERVED", "evidence": "REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json" },
+    { "id": "native_migration_self_test_smoke", "result": "NOT_RUN", "note": "Not rerun against 03B bundle this session; Stage 02D receipt preserved" }
+  ],
+  "failClosedGates": ["itinerary_version_mismatch", "unknown_recipe_revision"]
+}

@@ -2,8 +2,9 @@
   "auditId": "REACH-V18-CONSOLIDATION-AUDIT-01R",
   "supersedes": "REACH-V18-CONSOLIDATION-AUDIT-01 obligation-register.json for corrected rows only",
   "repositoryCheckpoints": {
-    "screensaver": "9b0b61b",
-    "universe": "ad00dbc"
+    "screensaver": "4a058d7",
+    "universe": "ad00dbc",
+    "stage03bCloseout": "2026-12-16 local (no push)"
   },
   "classifications": {
     "release_blocker": "Must resolve before any public V18 RC",
@@ -27,7 +28,7 @@
       "id": "OBL-001",
       "title": "V18 content not production-integrated",
       "classification": "release_blocker",
-      "rationale": "Stage 03A ships an isolated 257-stop integration candidate (`BUILD_ID` reach-v18-integration-stage-03a; `artifacts/v18-integration/web/dist`). Ordinary production entry and owner WebView2Local171 remain on 250-stop V17.1 RC3."
+      "rationale": "Stage 03B ships an isolated 258-stop integration candidate with Coma enabled (`BUILD_ID` reach-v18-integration-stage-03b; `artifacts/v18-integration/web/dist`). Ordinary production entry and owner WebView2Local171 remain on 250-stop V17.1 RC3."
     },
     {
       "id": "OBL-002",
@@ -39,7 +40,7 @@
       "id": "OBL-003",
       "title": "Coma mixed-source redistribution hold",
       "classification": "release_blocker",
-      "rationale": "05B-3B blended fixture remains private (mixed-source hold). DESI CC BY 4.0 covers DESI-only packs; Stage 03A wires optional `l-v18-coma` behind `__REACH_V18_INTEGRATION_COMA__` (default false) pending DESI-only pack conversion and 05B-3B encounter port (Stage 03B)."
+      "rationale": "05B-3B blended fixture remains private (mixed-source hold). DESI-only Coma pack and encounter port ship in Stage 03B candidate when `__REACH_V18_INTEGRATION_COMA__: true`; visual parity with blended acceptance not claimed."
     },
     {
       "id": "OBL-004",
@@ -185,7 +186,7 @@
       "id": "OBL-022",
       "title": "DESI attribution packaging for Boötes/Coma derived packs",
       "classification": "pre_integration_correction",
-      "rationale": "Boötes DESI manifest and verify pass archived (integration-evidence-archive.json). Verbatim acknowledgement and installer NOTICE still required at packaging; Boötes encounter wiring deferred to Stage 03B."
+      "rationale": "Boötes and Coma DESI manifests ship in Stage 03B integration bundle (`reach-survey/*`); NOTICE.md updated. Verbatim installer acknowledgement block and packaging/ATTRIBUTION.md freeze still required at public ship."
     },
     {
       "id": "OBL-023",

@@ -6,9 +6,15 @@ import { pathToFileURL } from 'node:url';
 export const web = resolve(process.env.REACH_WEB_ROOT ?? resolve(import.meta.dirname, '../../../Universe'));
 const { rolldown } = await import(pathToFileURL(resolve(web, 'node_modules/rolldown/dist/index.mjs')));
 export const THREE = await import(pathToFileURL(resolve(web, 'node_modules/three/build/three.module.js')));
-export async function load(files, batch = 3) {
+export async function load(files, batch = 3, integration = {}) {
   const bundle = await rolldown({ input: '\0entry', external: id => id === 'three' || id.includes('i18n'), logLevel: 'silent',
-    transform: { define: { __REACH_V18_BATCH1__: String(batch > 0), __REACH_V18_BATCH2__: String(batch > 1), __REACH_V18_BATCH3__: String(batch > 2) } },
+    transform: { define: {
+      __REACH_V18_BATCH1__: String(batch > 0),
+      __REACH_V18_BATCH2__: String(batch > 1),
+      __REACH_V18_BATCH3__: String(batch > 2),
+      __REACH_V18_INTEGRATION_CANDIDATE__: String(integration.candidate ?? false),
+      __REACH_V18_INTEGRATION_COMA__: String(integration.coma ?? false),
+    } },
     plugins: [{ name: 'entry',
       resolveId(id, importer) {
         if (id === '\0entry') return id;

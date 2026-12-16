@@ -5,16 +5,17 @@ import { resolve } from 'node:path';
 import { load as loadV18 } from '../v18-batch03/load.mjs';
 import { directorFixture, host, read, web } from '../reach-timing-fixture.mjs';
 
-const out = resolve(host, 'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03A-catalogue-inventory.json');
+const out = resolve(host, 'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03B-catalogue-inventory.json');
 mkdirSync(resolve(out, '..'), { recursive: true });
 
+const coma = process.env.REACH_INTEGRATION_COMA === '1' || process.argv.includes('--coma');
 const batch = await loadV18([
   ['reach/ReachV18Registry.ts', '* as registry'],
   ['reach/ReachV18IntegrationGate.ts', '* as gate'],
   ['reach/ReachPilotRoute.ts', '* as pilot'],
   ['reach/ReachRecipeRevisions.ts', '* as recipes'],
   ['reach/ReachExpeditionTiming.ts', '* as timing'],
-], 3);
+], 3, { candidate: true, coma });
 const baseline = read(resolve(web, 'src/reach/ReachAudit02Order.json'));
 const { make, modules } = await directorFixture();
 const { pilot, solar, kernel, timing } = modules;
@@ -63,7 +64,7 @@ const rows = ids.map((id, index) => {
 });
 
 const report = {
-  taskId: 'REACH-V18-INTEGRATION-STAGE-03A',
+  taskId: 'REACH-V18-INTEGRATION-STAGE-03B',
   measuredAt: new Date().toISOString(),
   productionBaselineCount: baseline.length,
   successorStopCount: ids.length,
@@ -71,8 +72,10 @@ const report = {
   placements: batch.registry.V18_PLACEMENTS,
   destinations: rows,
   upgradesWithoutNewStops: [
-    { id: 'l-v14-sloan', treatment: 'production-legacy-v14', distributableDr8Pack: false },
-    { id: 'l-v14-bootes', treatment: 'production-legacy-v14', desiPackPrepared: true, wiring: 'deferred-stage-03b' },
+    { id: 'l-v14-sloan', treatment: 'production-legacy-v14', distributableDr8Pack: false, arcInquirySent: '2026-12-16',
+      upgradedImplementation: 'awaiting-external-clearance' },
+    { id: 'l-v14-bootes', treatment: 'desi-survey-revision-3', desiPackShipped: true, recipe: 'l-v14-bootes@3' },
+    ...(coma ? [{ id: 'l-v18-coma', treatment: 'desi-survey-revision-1', desiPackShipped: true, recipe: 'l-v18-coma@1' }] : []),
   ],
   verdict: 'pass',
 };

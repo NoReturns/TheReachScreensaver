@@ -4,12 +4,13 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { readFileSync } from 'node:fs';
 import { directorFixture, host, read, web } from '../reach-timing-fixture.mjs';
+import { load as loadV18 } from '../v18-batch03/load.mjs';
 
 const outDir = resolve(host, 'development/v18-integration/fixtures');
 mkdirSync(outDir, { recursive: true });
 const kernelDir = resolve(host, 'artifacts/v17-audit01-consolidation/final-rebuilt-kernel');
-const { make, step, modules } = await directorFixture();
-const { pilot, solar, kernel, timing } = modules;
+const { make, step, hasTarget, modules } = await directorFixture();
+const { pilot, solar, kernel, timing, journey } = modules;
 const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/ReachSolarEphemerisData.json')),
   await kernel.ReachKernelEphemeris.open(read(resolve(kernelDir, 'index.json')),
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
@@ -50,4 +51,16 @@ writeFileSync(resolve(outDir, 'star-c83130-departure-hr8799-250.json'),
   JSON.stringify(await seekDeparture('star:c83130', 'l-v17-hr8799')));
 writeFileSync(resolve(outDir, 'star-c10818-departure-m27-250.json'),
   JSON.stringify(await seekDeparture('star:c10818', 'l-m27')));
+if (process.env.REACH_INTEGRATION_COMA === '1' || process.argv.includes('--coma')) {
+  const batch = await loadV18([['reach/ReachPilotRoute.ts', '* as pilot']], 3, { candidate: true, coma: true });
+  const controlRun = make(null, select, timing.localProductionTiming());
+  const expandedRoute = { ...batch.pilot.reachAstronomicalPilotRoute(controlRun.world, 'D-H', ephemeris, () => wall),
+    id: 'local:v17-1' };
+  const leg250 = await seekDeparture('l-v15-ngc4676', 'l-v14-abell1367');
+  const migrated = journey.parseReachJourney(JSON.stringify(leg250), expandedRoute, hasTarget(controlRun));
+  assert.ok(migrated);
+  assert.equal(migrated.phase.nextId, 'l-v14-abell1367');
+  assert.equal(migrated.transitionFromRouteLength, baseline.length);
+  writeFileSync(resolve(outDir, 'ngc4676-departure-coma-258.json'), JSON.stringify(migrated));
+}
 console.log('Wrote migration fixtures to', outDir);
