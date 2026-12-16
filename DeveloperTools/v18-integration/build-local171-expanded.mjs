@@ -12,8 +12,8 @@ const root = resolve(repo, 'artifacts/v18-integration');
 const host = resolve(root, name);
 const pending = resolve(root, 'building-' + Date.now());
 if (existsSync(host)) throw new Error('Build exists. Move aside first: ' + host);
-const kernelInput = resolve(repo, 'artifacts/v17-audit01-consolidation/final-rebuilt-kernel');
-if (!existsSync(kernelInput)) throw new Error('Missing REACH_KERNEL_INPUT tree: ' + kernelInput);
+const kernelInput = resolve(repo, 'artifacts/v18-batch03/kernel');
+if (!existsSync(kernelInput)) throw new Error('Missing V18 expanded kernel tree: ' + kernelInput);
 for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];
 Object.assign(process.env, {
   VITE_REACH_LOCAL_171: '1',

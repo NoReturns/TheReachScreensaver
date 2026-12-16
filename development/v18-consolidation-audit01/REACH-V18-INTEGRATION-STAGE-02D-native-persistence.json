@@ -1,0 +1,45 @@
+{
+  "verdict": "pass",
+  "completed": true,
+  "executable": "C:\\Storage\\Screensaver\\bin\\Release\\net10.0-windows\\TheReachScreensaver.exe",
+  "webView2Version": "159.0.4402.55",
+  "profilePath": "C:\\Users\\chaos\\AppData\\Local\\Temp\\ReachV18MigrationFixture-26db0675116f48ccaf822e960202dfd5\\WebView2V18Migration",
+  "checkpointKey": "the-reach:journey:local:v17-1:v10:reach-comoving-chord-v1",
+  "bundlePath": "C:\\Storage\\Screensaver\\artifacts\\v18-integration\\web\\dist",
+  "cases": [
+    {
+      "id": "fixture_halley_baseline",
+      "classification": "PASS",
+      "checkpointSha256": "011B93705BD8DD52842571C0A5FBB945AE20F85F891C9FB33D1E304907722D75",
+      "baselineIndex": 29
+    },
+    {
+      "id": "native_load_migrate_halley",
+      "classification": "PASS",
+      "routeIndex": 32,
+      "expectedRouteIndex": 32,
+      "checkpointSha256": "E6DF63B5C7730E335A33F88821080693033082FDD475AB2FC09D6FC48C887009"
+    },
+    {
+      "id": "pre_migration_recovery_copy",
+      "classification": "PASS",
+      "recoveryKey": "the-reach:journey:local:v17-1:v10:reach-comoving-chord-v1:pre-expansion-recovery:v1",
+      "recoverySha256": "011B93705BD8DD52842571C0A5FBB945AE20F85F891C9FB33D1E304907722D75"
+    },
+    {
+      "id": "native_restart_persists_migrated",
+      "classification": "PASS",
+      "routeIndex": 32
+    },
+    {
+      "id": "reject_invalid_checkpoint",
+      "classification": "PASS"
+    },
+    {
+      "id": "process_termination_after_migration",
+      "classification": "PASS",
+      "killed": true,
+      "profileRetained": true
+    }
+  ]
+}

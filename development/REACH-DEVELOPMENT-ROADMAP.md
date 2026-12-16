@@ -209,7 +209,9 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   **Stage 02B (16 December 2026):** Persistence recovery + transitional lifecycle + 04A-R fixture reconciliation +
   itinerary successor audit — [REACH-V18-INTEGRATION-STAGE-02B-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02B-report.md).
   **Stage 02C (16 December 2026):** Pre-migration recovery slot, WinForms WebView2 migration fixture (partial native cert),
-  stellar transitional lifecycle completion, successor gate — [REACH-V18-INTEGRATION-STAGE-02C-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02C-report.md).
+  stellar transitional lifecycle completion, successor gate — [REACH-V18-INTEGRATION-STAGE-02C-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02C-report.md).  
+  **Stage 02D (16 December 2026):** Native migration persistence remediation (panorama injection, V18 kernel bundle input,
+  fixture harness corrections); WinForms certification **PASS** — [REACH-V18-INTEGRATION-STAGE-02D-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02D-report.md). OBL-005 technical closure recommended.
   See the [Batch 3 record](v18-batch03/README.md).
 - **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
   Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation

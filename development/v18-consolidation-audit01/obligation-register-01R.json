@@ -64,18 +64,20 @@
     {
       "id": "OBL-005",
       "title": "Route expansion journey migration / checkpoint version",
-      "classification": "pre_integration_correction",
-      "rationale": "Stage 02A migration, Stage 02B synthetic suites, Stage 02C pre-expansion recovery (`saveReachJourneyCheckpoint`), full-voyage stellar transitional validation, and WinForms WebView2 fixture (partial: session restore PASS, persisted remapped checkpoint FAIL). Production merge still blocked on OBL-001 and owner scope.",
+      "classification": "closed_implementation",
+      "rationale": "Stage 02A–02D: migration parse/remap, guarded `saveReachJourneyCheckpoint`, pre-expansion recovery slot, synthetic recovery (7/7), transitional lifecycle (13/13), and WinForms native certification PASS (persisted index 32, recovery bytes verified, restart, termination smoke). Stage 02D root cause was fixture panorama/kernel bundle input, not production persistence. Production catalogue activation still blocked on OBL-001 and owner Sloan/Coma scope.",
       "remainingForV18Adoption": [
-        "Native WinForms persisted migration bytes and verified recovery slot after first save (02C fixture partial)",
+        "Older-host binary downgrade rehearsal (parser-only PASS; archived host NOT RUN)",
         "Owner Sloan/Coma scope before production successor activation"
       ],
       "provenance": [
         "REACH-V18-INTEGRATION-STAGE-02A-report.md",
         "REACH-V18-INTEGRATION-STAGE-02B-report.md",
         "REACH-V18-INTEGRATION-STAGE-02C-report.md",
+        "REACH-V18-INTEGRATION-STAGE-02D-report.md",
         "REACH-V18-INTEGRATION-STAGE-02C-persistence-recovery.json",
         "REACH-V18-INTEGRATION-STAGE-02C-native-persistence.json",
+        "REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json",
         "REACH-V18-INTEGRATION-STAGE-02C-transitional-lifecycle.json",
         "DeveloperTools/test-reach-v18-migration-stage02a.mjs",
         "Persistence/JourneyMigrationSelfTest.cs",

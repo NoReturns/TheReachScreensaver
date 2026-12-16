@@ -88,6 +88,12 @@ async function session(pass, seedScript) {
   const { sessionId } = await cdp.call('Target.attachToTarget', { targetId, flatten: true });
   await cdp.call('Page.enable', {}, sessionId);
   await cdp.call('Runtime.enable', {}, sessionId);
+  const panorama = 'window.__reachPanorama = ' + JSON.stringify({ schema: 1, sessionId: 'cafe'.repeat(8), isPrimaryDisplay: true,
+    monitorBounds: { x: 0, y: 0, width: 800, height: 600 },
+    virtualDesktopBounds: { x: 0, y: 0, width: 800, height: 600 },
+    viewportOffsetX: 0, viewportOffsetY: 0, viewportWidth: 800, viewportHeight: 600,
+    totalPanoramaWidth: 800, totalPanoramaHeight: 600, devicePixelRatio: 1 });
+  await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: panorama }, sessionId);
   if (seedScript) await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: seedScript }, sessionId);
   await cdp.call('Page.navigate', { url: origin + '/index.html?reach=1&panorama=1' }, sessionId);
   const status = await poll(async () => {

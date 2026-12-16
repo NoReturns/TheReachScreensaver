@@ -13,6 +13,15 @@ internal static class JourneyMigrationSelfTest
     private const string Host = "reach.example";
     private const string Url = "https://reach.example/index.html?reach=1&panorama=1";
 
+    // Production hosts inject this before the bundle boots; panorama=1 without it aborts Reach load.
+    private const string PrimaryPanoramaScript =
+        "Object.defineProperty(window, '__reachPanorama', { value: Object.freeze({"
+        + "schema:1,sessionId:'0123456789abcdef0123456789abcdef',isPrimaryDisplay:true,"
+        + "monitorBounds:{x:0,y:0,width:960,height:720},virtualDesktopBounds:{x:0,y:0,width:960,height:720},"
+        + "viewportOffsetX:0,viewportOffsetY:0,viewportWidth:960,viewportHeight:720,"
+        + "totalPanoramaWidth:960,totalPanoramaHeight:720,devicePixelRatio:1"
+        + "}), configurable: false });";
+
     private sealed record Evidence(
         string Executable,
         string WebView2Version,
@@ -31,7 +40,7 @@ internal static class JourneyMigrationSelfTest
         var root = Path.Combine(Path.GetTempPath(), "ReachV18MigrationFixture-" + Guid.NewGuid().ToString("N"));
         var evidenceDir = ResolveEvidenceDir();
         Directory.CreateDirectory(evidenceDir);
-        var evidencePath = Path.Combine(evidenceDir, "REACH-V18-INTEGRATION-STAGE-02C-native-persistence.json");
+        var evidencePath = Path.Combine(evidenceDir, "REACH-V18-INTEGRATION-STAGE-02D-native-persistence.json");
         var exePath = Environment.ProcessPath ?? Process.GetCurrentProcess().MainModule?.FileName ?? "unknown";
         var webViewVersion = GetWebView2Version();
         var cases = new List<object>();
@@ -66,7 +75,11 @@ internal static class JourneyMigrationSelfTest
                     completed = true;
                     result = 0;
                 }
-                catch (Exception ex) { Log.Error("Reach V18 migration fixture: FAIL", ex); }
+                catch (Exception ex)
+                {
+                    Log.Error("Reach V18 migration fixture: FAIL", ex);
+                    cases.Add(new { id = "orchestrator_error", classification = "FAIL", error = ex.Message });
+                }
                 finally { form.Close(); }
             };
             System.Windows.Forms.Application.Run(form);
@@ -108,29 +121,31 @@ internal static class JourneyMigrationSelfTest
         var halleyHash = Sha256Hex(halleyRaw);
         using var halleyDoc = JsonDocument.Parse(halleyRaw);
         var baselineIndex = halleyDoc.RootElement.GetProperty("routeIndex").GetInt32();
-        var expectedMigratedIndex = baselineIndex + 1;
+        // Seven V18 insertions before halley on the 257-stop successor move halley from token 29 to index 32.
+        const int expectedMigratedIndex = 32;
         cases.Add(new { id = "fixture_halley_baseline", classification = "PASS", checkpointSha256 = halleyHash, baselineIndex });
 
         var seed = await LoadSeededView(form, environment, bundle, halleyRaw);
+        await ForcePersistenceCheckpoint(seed.CoreWebView2);
         string? migrated = null;
         JsonElement migratedDoc = default;
-        for (var attempt = 0; attempt < 120; attempt++)
+        for (var attempt = 0; attempt < 40; attempt++)
         {
-            await seed.CoreWebView2.ExecuteScriptAsync(
-                "document.dispatchEvent(new Event('visibilitychange')); window.dispatchEvent(new Event('pagehide'));");
-            await Task.Delay(500);
+            await ForcePersistenceCheckpoint(seed.CoreWebView2);
+            await Task.Delay(attempt == 0 ? 1500 : 400);
             migrated = await ReadRawCheckpoint(seed.CoreWebView2);
             if (migrated is not null && migrated != halleyRaw)
             {
                 migratedDoc = await ReadCheckpoint(seed.CoreWebView2);
-                if (migratedDoc.GetProperty("routeIndex").GetInt32() == expectedMigratedIndex) break;
+                if (migratedDoc.GetProperty("destinationId").GetString() == "halley"
+                    && migratedDoc.GetProperty("routeIndex").GetInt32() == expectedMigratedIndex) break;
             }
         }
         Check(migrated is not null, "checkpoint present after migration polling");
         migratedDoc = await ReadCheckpoint(seed.CoreWebView2);
         Check(migratedDoc.GetProperty("destinationId").GetString() == "halley", "halley destination restored");
         var migratedIndex = migratedDoc.GetProperty("routeIndex").GetInt32();
-        var migrateOk = migratedIndex == expectedMigratedIndex;
+        var migrateOk = migratedIndex == expectedMigratedIndex && migrated != halleyRaw;
         cases.Add(new
         {
             id = "native_load_migrate_halley",
@@ -142,8 +157,15 @@ internal static class JourneyMigrationSelfTest
 
         var recoveryKey = JourneyReset.TimingCheckpointKey("local171") + ":pre-expansion-recovery:v1";
         var recoveryRaw = await ReadStorage(seed, recoveryKey);
-        var recoveryOk = recoveryRaw is not null && recoveryRaw.Contains(halleyRaw, StringComparison.Ordinal);
-        cases.Add(new { id = "pre_migration_recovery_copy", classification = recoveryOk ? "PASS" : "FAIL", recoveryKey });
+        var recoveryBytes = ParseRecoveryCheckpointBytes(recoveryRaw);
+        var recoveryOk = recoveryBytes == halleyRaw;
+        cases.Add(new
+        {
+            id = "pre_migration_recovery_copy",
+            classification = recoveryOk ? "PASS" : "FAIL",
+            recoveryKey,
+            recoverySha256 = recoveryBytes is null ? null : Sha256Hex(recoveryBytes)
+        });
 
         RemoveView(form, seed);
         await Task.Delay(500);
@@ -209,7 +231,7 @@ internal static class JourneyMigrationSelfTest
             ?? throw new InvalidOperationException("REACH_V18_MIGRATION_PROFILE is required");
         var bundle = ResolveBundleDist();
         var halleyRaw = File.ReadAllText(Environment.GetEnvironmentVariable("REACH_V18_MIGRATION_FIXTURE_HALLEY")
-            ?? throw new InvalidOperationException("REACH_V18_MIGRATION_FIXTURE_HALLEY is required"));
+            ?? throw new InvalidOperationException("REACH_V18_MIGRATION_FIXTURE_HALLEY is required")).Trim();
         var result = 1;
         System.Windows.Forms.Application.EnableVisualStyles();
         using var form = new Form { ShowInTaskbar = false, WindowState = FormWindowState.Minimized, Size = new Size(640, 480) };
@@ -290,6 +312,27 @@ internal static class JourneyMigrationSelfTest
     private static string Sha256Hex(string text)
         => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(text)));
 
+    private static async Task ForcePersistenceCheckpoint(CoreWebView2 core)
+    {
+        await core.ExecuteScriptAsync(
+            "(function(){ try {"
+            + "Object.defineProperty(document, 'hidden', { configurable: true, get: function() { return true; } });"
+            + "document.dispatchEvent(new Event('visibilitychange'));"
+            + "window.dispatchEvent(new Event('pagehide'));"
+            + "} catch (e) {} })()");
+    }
+
+    private static string? ParseRecoveryCheckpointBytes(string? recoveryRaw)
+    {
+        if (string.IsNullOrWhiteSpace(recoveryRaw)) return null;
+        try
+        {
+            using var document = JsonDocument.Parse(recoveryRaw);
+            return document.RootElement.GetProperty("checkpointBytes").GetString();
+        }
+        catch { return null; }
+    }
+
     private static void WaitForWebViewProcesses(string profile)
     {
         var full = Path.GetFullPath(profile);
@@ -309,6 +352,7 @@ internal static class JourneyMigrationSelfTest
         var view = new WebView2 { Dock = DockStyle.Fill };
         form.Controls.Add(view);
         await view.EnsureCoreWebView2Async(environment);
+        await view.CoreWebView2.AddScriptToExecuteOnDocumentCreatedAsync(PrimaryPanoramaScript);
         view.CoreWebView2.SetVirtualHostNameToFolderMapping(Host, contentRoot,
             CoreWebView2HostResourceAccessKind.DenyCors);
         return view;
@@ -341,9 +385,17 @@ internal static class JourneyMigrationSelfTest
         for (var attempt = 0; attempt < 480; attempt++)
         {
             var ready = await core.ExecuteScriptAsync(
-                "(function(){ if (document.getElementById('loader')?.classList.contains('done')) return true;"
+                "(function(){ if (document.documentElement.classList.contains('reach-load-error')) return 'error';"
+                + " if (document.getElementById('loader')?.classList.contains('done')) return true;"
                 + " if (typeof window.__reachPanoramaStatus === 'function' && window.__reachPanoramaStatus()?.sequence >= 3) return true;"
-                + " return !!localStorage.getItem(" + JsonSerializer.Serialize(key) + "); })()");
+                + " return false; })()");
+            if (ready == "\"error\"")
+            {
+                var detail = await core.ExecuteScriptAsync(
+                    "document.querySelector('#loader .loader-text')?.textContent ?? document.body?.innerText?.slice(0,400) ?? ''");
+                throw new InvalidOperationException("Reach load error in migration fixture: "
+                    + JsonSerializer.Deserialize<string>(detail));
+            }
             if (ready == "true") return;
             await Task.Delay(250);
         }
