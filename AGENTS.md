@@ -124,6 +124,36 @@ Stage 04B-1, 2026-12-10):
   Provide exact isolated candidate-preview commands with revision selection
   and observation-duration overrides, and avoid excessive captures.
 
+## Artifact retention and housekeeping
+
+Git-ignored development and artifact trees are not recoverable from the remote.
+Treat local evidence as authoritative only while it still exists on disk.
+
+At every substantial implementation closeout, complete an artifact-retention
+check before considering cleanup:
+
+- Record one canonical accepted build per meaningful acceptance checkpoint
+  (`artifacts/<stage>/host` or a documented successor), with checksum when the
+  closeout requires it. Additional host trees need a documented purpose.
+- Keep a purposeful, limited set of acceptance images and, where animation
+  matters, one representative motion clip at canonical settings.
+- Retain machine-readable measurements, validation receipts, and scientific
+  provenance in Git or in explicitly named local evidence paths cited by the
+  closeout.
+- Name superseded builds and disposable intermediates. Verify script, manifest,
+  JSON, and closeout dependencies before any path becomes cleanup-eligible.
+- Do not duplicate native host payloads without a documented reason.
+- Do not let disposable development profiles, raw frame ladders, or scratch
+  `runs/run-*` trees accumulate without documented purpose.
+
+Minimize generated evidence at creation time; do not rely on later bulk
+cleanup as the primary control.
+
+Never delete protected owner state, rollback archives, installed payloads,
+scientific inputs, or unique acceptance evidence. Permanent deletion of
+existing development artifacts requires explicit owner authorization and exact
+literal paths (no wildcards).
+
 Only the human owner may write to a remote. Agents must never run `git push`,
 `git push --tags`, remote merges, `gh release create` or upload, cloud deployment
 commands, or any other remote-write action. This rule has no implied exceptions.
