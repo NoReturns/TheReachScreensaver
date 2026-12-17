@@ -5,6 +5,8 @@
 //
 //   node replay-panorama.mjs --to 174 [--from 0] [--cruise 10] [--seconds 60] [--every 3] [--name bootes]
 //        [--dist <dir>] [--scale 0.25] [--layout owner|single] [--extra key=value&...] [--hold 1]
+//        [--timing <config.json>]  serve a timing configuration at /__reach_timing/config.json (observation overrides;
+//        pair with --extra reachTimingProfile=...; only D-H bundles accept a profile, integration bundles reject it)
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
@@ -60,9 +62,14 @@ const STATUS = `(() => {
 })()`;
 
 const probe = opt('probe', '') ? await readFile(resolve(opt('probe', '')), 'utf8') : null;
+const timing = opt('timing', '') ? await readFile(resolve(opt('timing', '')), 'utf8') : null;
 await mkdir(out, { recursive: true });
 const server = createServer(async (request, response) => {
   const path = new URL(request.url, 'http://localhost').pathname;
+  if (timing !== null && path === '/__reach_timing/config.json') {
+    response.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(timing);
+    return;
+  }
   const file = resolve(dist, '.' + decodeURIComponent(path));
   const info = file.startsWith(dist + sep) ? await stat(file).catch(() => null) : null;
   if (!info?.isFile()) { response.writeHead(404).end(); return; }

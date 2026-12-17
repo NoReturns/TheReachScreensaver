@@ -3,6 +3,10 @@
 **Status (17 December 2026):** implementation complete. Headless validation passes. The SAT-07 native session ran on
 17 December (results below). **Awaiting owner visual feedback.** Not accepted. Nothing was pushed.
 
+**Superseded for review by Stage 03D-R1** (`REACH-V18-INTEGRATION-STAGE-03D-R1-saturn-corrections.md`): owner feedback on
+particle motion, the end-of-sequence hold, Saturn's double halo and the Mimas stage. This 03D candidate is kept as the rollback
+baseline under `artifacts/v18-integration/*-stage03d-candidate-261217`.
+
 ## Scope
 
 The stage integrates the accepted S1 rings and the accepted S2 Treatment C ring-plane traversal (see

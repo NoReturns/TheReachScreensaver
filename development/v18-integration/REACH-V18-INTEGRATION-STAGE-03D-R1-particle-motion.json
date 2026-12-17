@@ -1,0 +1,197 @@
+{
+ "note": "CPU model; particles within 150 m of the camera, bins 3.6-28.8 m; 10 s windows; m and s",
+ "results": [
+  {
+   "equations": "03D",
+   "window": [
+    85,
+    95
+   ],
+   "particles": 70,
+   "movingOver3m": 68,
+   "curled": 43,
+   "peculiarPathM": {
+    "p50": 7.2,
+    "max": 40.5
+   },
+   "minClearanceM": 38.6,
+   "spinDegPerSMax": 2.76
+  },
+  {
+   "equations": "R1",
+   "window": [
+    85,
+    95
+   ],
+   "particles": 71,
+   "movingOver3m": 40,
+   "curled": 0,
+   "peculiarPathM": {
+    "p50": 3.3,
+    "max": 31.5
+   },
+   "minClearanceM": 38.4,
+   "spinDegPerSMax": 1.68
+  },
+  {
+   "equations": "03D",
+   "window": [
+    95,
+    105
+   ],
+   "particles": 112,
+   "movingOver3m": 95,
+   "curled": 17,
+   "peculiarPathM": {
+    "p50": 5.4,
+    "max": 19.4
+   },
+   "minClearanceM": 20.5,
+   "spinDegPerSMax": 2.76
+  },
+  {
+   "equations": "R1",
+   "window": [
+    95,
+    105
+   ],
+   "particles": 112,
+   "movingOver3m": 54,
+   "curled": 0,
+   "peculiarPathM": {
+    "p50": 2.9,
+    "max": 25.4
+   },
+   "minClearanceM": 22,
+   "spinDegPerSMax": 1.68
+  },
+  {
+   "equations": "03D",
+   "window": [
+    105,
+    115
+   ],
+   "particles": 164,
+   "movingOver3m": 127,
+   "curled": 2,
+   "peculiarPathM": {
+    "p50": 4.3,
+    "max": 51.3
+   },
+   "minClearanceM": 23,
+   "spinDegPerSMax": 2.76
+  },
+  {
+   "equations": "R1",
+   "window": [
+    105,
+    115
+   ],
+   "particles": 157,
+   "movingOver3m": 82,
+   "curled": 0,
+   "peculiarPathM": {
+    "p50": 3.1,
+    "max": 19.8
+   },
+   "minClearanceM": 17.1,
+   "spinDegPerSMax": 1.75
+  },
+  {
+   "equations": "03D",
+   "window": [
+    120,
+    130
+   ],
+   "particles": 215,
+   "movingOver3m": 201,
+   "curled": 0,
+   "peculiarPathM": {
+    "p50": 8.2,
+    "max": 30.3
+   },
+   "minClearanceM": 8.3,
+   "spinDegPerSMax": 2.75
+  },
+  {
+   "equations": "R1",
+   "window": [
+    120,
+    130
+   ],
+   "particles": 213,
+   "movingOver3m": 129,
+   "curled": 0,
+   "peculiarPathM": {
+    "p50": 3.7,
+    "max": 14.6
+   },
+   "minClearanceM": 16.5,
+   "spinDegPerSMax": 1.75
+  },
+  {
+   "equations": "03D",
+   "window": [
+    140,
+    150
+   ],
+   "particles": 131,
+   "movingOver3m": 127,
+   "curled": 13,
+   "peculiarPathM": {
+    "p50": 9.1,
+    "max": 90.7
+   },
+   "minClearanceM": 21,
+   "spinDegPerSMax": 2.75
+  },
+  {
+   "equations": "R1",
+   "window": [
+    140,
+    150
+   ],
+   "particles": 149,
+   "movingOver3m": 143,
+   "curled": 0,
+   "peculiarPathM": {
+    "p50": 5.8,
+    "max": 25.1
+   },
+   "minClearanceM": 18.2,
+   "spinDegPerSMax": 1.81
+  },
+  {
+   "equations": "03D",
+   "window": [
+    155,
+    165
+   ],
+   "particles": 79,
+   "movingOver3m": 76,
+   "curled": 4,
+   "peculiarPathM": {
+    "p50": 11.6,
+    "max": 31.9
+   },
+   "minClearanceM": 34,
+   "spinDegPerSMax": 2.74
+  },
+  {
+   "equations": "R1",
+   "window": [
+    155,
+    165
+   ],
+   "particles": 80,
+   "movingOver3m": 70,
+   "curled": 0,
+   "peculiarPathM": {
+    "p50": 5.9,
+    "max": 23.7
+   },
+   "minClearanceM": 34.9,
+   "spinDegPerSMax": 1.74
+  }
+ ]
+}

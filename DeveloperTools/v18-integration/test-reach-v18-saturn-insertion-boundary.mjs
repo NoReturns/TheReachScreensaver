@@ -119,7 +119,8 @@ for (const [label, elevation, side] of [['sun_south_2026', -5.6, -1], ['sun_nort
   const line = [Math.cos(g) * Math.cos(yaw), -Math.cos(g) * Math.sin(yaw), side * Math.sin(g)];
   let prev = null, maxStep = 0, maxStepAt = 0, minRadius = Infinity, maxOffLine = 0, inLayer = 0, firstZ = null;
   const dt = 0.01;
-  for (let t = 0; t <= plan.total + 5; t += dt) {
+  // Stage 03D-R1: past the 240 s sequence the camera drifts about the pole (saturnRingsDriftAngle); cover two minutes of it.
+  for (let t = 0; t <= plan.total + 120; t += dt) {
     const pose = S.saturnRingsPose(toSun, t);
     for (const v of [pose.offset, pose.aim, pose.up]) assert.ok(Number.isFinite(v.x + v.y + v.z), `finite pose at ${t}`);
     const radius = pose.offset.length();
@@ -127,7 +128,8 @@ for (const [label, elevation, side] of [['sun_south_2026', -5.6, -1], ['sun_nort
     if (prev) {
       const stepKm = pose.offset.distanceTo(prev);
       // Path speed is at most 40,000 km over the approach; allow its exponential ease plus orbital co-motion of the anchor.
-      const allowed = (pose.path.speed + v18.treatments.CORRIDOR_OMEGA * radius) * dt * 1.05 + 1e-9;
+      const drift = (S.saturnRingsDriftAngle(t) - S.saturnRingsDriftAngle(t - dt)) / dt;
+      const allowed = (pose.path.speed + (v18.treatments.CORRIDOR_OMEGA + drift) * radius) * dt * 1.05 + 1e-9;
       if (stepKm / allowed > maxStep) { maxStep = stepKm / allowed; maxStepAt = t; }
     }
     prev = pose.offset;
@@ -148,6 +150,17 @@ for (const [label, elevation, side] of [['sun_south_2026', -5.6, -1], ['sun_nort
   // Continuous clearance: inside the reach of any particle the camera stays on the clearance line, so every particle's bounding
   // sphere stays at least the clearance radius away at every instant (the tube remap holds them out of radius need, GLSL).
   assert.ok(maxOffLine < 1e-6, `${label}: camera ${maxOffLine} km off the clearance line`);
+  // Stage 03D-R1 observation continuity: the retreat ends at rest, the drift starts from rest and the camera's velocity and view
+  // turn rate are continuous across the end of the sequence (central differences on both sides of it).
+  const velocity = t => S.saturnRingsPose(toSun, t + 0.005).offset.sub(S.saturnRingsPose(toSun, t - 0.005).offset).divideScalar(0.01);
+  const view = p => p.aim.clone().sub(p.offset).normalize();
+  const turn = t => view(S.saturnRingsPose(toSun, t - 0.005)).angleTo(view(S.saturnRingsPose(toSun, t + 0.005))) / 0.01;
+  const end = plan.total, coorbit = v18.treatments.CORRIDOR_OMEGA * S.saturnRingsPose(toSun, end).offset.length();
+  assert.ok(S.saturnRingsPath(end - 0.01).speed < 0.01 * S.saturnRingsPath(end - 14).speed, `${label}: the retreat eases to rest`);
+  assert.ok(velocity(end - 0.02).length() < 1.05 * coorbit && velocity(end + 0.02).length() < 1.05 * coorbit, `${label}: rest at the end`);
+  assert.ok(Math.abs(turn(end - 0.02) - turn(end + 0.02)) < 1e-4, `${label}: view turn rate continuous`);
+  const steady = S.saturnRingsTurnRate(toSun, end + 100);
+  assert.ok(Math.abs(Math.abs(steady) - (S.SATURN_RINGS_DRIFT.rate + v18.treatments.CORRIDOR_OMEGA)) < 1e-6, `${label}: steady drift rate`);
   pass('path_' + label, { side, minRadiusKm: Math.round(minRadius), maxStepRatio: +maxStep.toFixed(4),
     samplesWithinParticleReach: inLayer, maxOffClearanceLineKm: maxOffLine });
 }

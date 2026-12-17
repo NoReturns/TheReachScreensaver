@@ -24,7 +24,7 @@
       "side": -1,
       "minRadiusKm": 112689,
       "maxStepRatio": 0.9518,
-      "samplesWithinParticleReach": 10765,
+      "samplesWithinParticleReach": 10678,
       "maxOffClearanceLineKm": 3.866147103025644e-11
     },
     {
@@ -33,7 +33,7 @@
       "side": 1,
       "minRadiusKm": 112689,
       "maxStepRatio": 0.9518,
-      "samplesWithinParticleReach": 10765,
+      "samplesWithinParticleReach": 10678,
       "maxOffClearanceLineKm": 3.928292783881797e-11
     },
     {

@@ -24,6 +24,8 @@ param(
     [ValidateRange(1, 2)][int]$RecipeRevision = 1,
     [ValidateRange(240, 3600)][int]$ObservationSeconds = 480,
     [ValidateSet('control', 'candidate', 'transition', 'traverse-a', 'traverse-b', 'traverse-c')][string]$SaturnRings,
+    # Stage 03D-R1: a review build under artifacts\v18-saturn-rings other than the default host (S1) or host-s2 (S2).
+    [ValidatePattern('^host[a-z0-9-]*$')][string]$SaturnRingsHost,
     [ValidateSet('control', 'candidate', 'inspect')][string]$StellarPhotosphere,
     [ValidateSet('barnard', 'sol', 'epsilon-eridani', 'sirius')][string]$Star
 )
@@ -105,11 +107,11 @@ if ($SaturnRings) {
     # control = production rings (fixture tour), candidate = S1 rings (same tour), transition = continuous L0-L1 approach and retreat.
     # REACH-V18-SATURN-RINGS-S2: traverse-a|b|c = the ring-plane traversal corridor in treatment A, B or C (build host-s2).
     # Every launch gets a new browser profile under the build's sessions folder. No journey, itinerary or installed file is used.
-    $allowed = 'SaturnRings','ObservationSeconds','ValidateOnly'
+    $allowed = 'SaturnRings','SaturnRingsHost','ObservationSeconds','ValidateOnly'
     if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -SaturnRings use only: $($allowed -join ', ')." }
     $ringsRoot = Join-Path (Split-Path -Parent $PSScriptRoot) 'artifacts\v18-saturn-rings'
     $s2 = $SaturnRings -like 'traverse-*'
-    $ringsHost = Join-Path $ringsRoot ($(if ($s2) { 'host-s2' } else { 'host' }))
+    $ringsHost = Join-Path $ringsRoot ($(if ($SaturnRingsHost) { $SaturnRingsHost } elseif ($s2) { 'host-s2' } else { 'host' }))
     $ringsExecutable = Join-Path $ringsHost 'TheReachScreensaver.exe'
     $ringsTiming = Join-Path $ringsHost 'timing-defaults.json'
     foreach ($needed in $ringsExecutable, $ringsTiming, (Join-Path $ringsHost 'dist\index.html')) {
