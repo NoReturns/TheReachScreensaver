@@ -222,6 +222,30 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   reach-v18-integration-stage-03c): Barnard/Sol **@2**, Epsilon Eridani/Sirius **@1**, candidate corona for four stars only; STAR-06 native
   certification still open —
   [REACH-V18-INTEGRATION-STAGE-03C-report.md](v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-03C-report.md).
+  **Stage 03C recovery and owner acceptance (16 December 2026, accepted):** Corrective recovery is complete. The fixes cover:
+  - the survey shader layering that froze Boötes and Coma;
+  - the Coma 05B-3B camera path and fade extent;
+  - the 3I/ATLAS gas-march NaN on the 1440-line display;
+  - S2 attach from approach for Sol, Sirius, Barnard and Epsilon Eridani;
+  - stale-package detection.
+
+  **Native owner visual acceptance: PASS.** The owner reviewed the result on their three-monitor, mixed-resolution, mixed-DPI
+  configuration. Mixed-resolution and mixed-DPI native playback is owner-verified.
+
+  All seven reviewed encounters are accepted: Boötes Void, Coma Cluster — Inside the Crowd, 3I/ATLAS, Sol, Sirius A, Barnard's
+  Star and Epsilon Eridani. Survey brightness is accepted as presented, with no further changes.
+
+  This is owner visual acceptance, not automated native certification. Native endurance, memory and performance certification
+  (including STAR-06) remain unperformed.
+
+  Carried forward:
+  - The Sloan survey clearance restriction is retained.
+  - TRAPPIST-1 orbital guides are deferred as a separate refinement.
+
+  Universe `a12cf8c` + `47005ea`; Screensaver `14ee3ec` + the closeout commit. The record is
+  [REACH-V18-INTEGRATION-STAGE-03C-recovery-report.md](v18-integration/REACH-V18-INTEGRATION-STAGE-03C-recovery-report.md).
+
+  **Next: Stage 03D — Saturn ring integration** (Treatment C, below). Its starting baseline is the accepted Stage 03C candidate.
   See the [Batch 3 record](v18-batch03/README.md).
 - **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
   Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation

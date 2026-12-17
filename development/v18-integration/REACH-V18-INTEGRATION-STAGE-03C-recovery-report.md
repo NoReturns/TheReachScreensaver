@@ -2,16 +2,35 @@
 
 **Build:** `reach-v18-integration-stage-03c`
 **Baselines:** Universe `ab5ae31`, Screensaver `9a15660`
-**Recovery commits (local, not pushed):** Universe `a12cf8c`, Screensaver: the commit that adds this report
-**Status:** Corrected and packaged. Validation is headless only; native WebView2 playback was **NOT RUN**.
-Stage 03C remains **unaccepted** until the owner confirms native visual correctness.
+**Recovery commits (local, not pushed):** Universe `a12cf8c`, Screensaver `14ee3ec`
+**Closeout commits (local, not pushed):** Universe `47005ea` (Stage 03B registration completing `366384e`), Screensaver: the commit that adds this closeout
+**Status:** **ACCEPTED, 16 December 2026: native owner visual acceptance PASS.** See [Owner acceptance](#owner-acceptance).
+
+## Owner acceptance
+
+| Item | Result |
+|---|---|
+| Native owner visual acceptance, owner's three-monitor, mixed-resolution, mixed-DPI configuration | **PASS** |
+| Boötes Void, Coma Cluster — Inside the Crowd, 3I/ATLAS, Sol, Sirius A, Barnard's Star, Epsilon Eridani | All seven **accepted** |
+| Mixed-resolution and mixed-DPI native playback | Verified by the owner |
+| Survey brightness | Accepted as presented; no exposure or artistic changes requested |
+| Corrective recovery (REC-01 … REC-05) | Complete |
+| Sloan survey clearance restriction | Retained (written clearance still pending) |
+| TRAPPIST-1 orbital guides | Deferred as a separate refinement |
+| Native endurance, memory and performance certification | **Not performed** |
+| Next stage | Stage 03D — Saturn ring integration |
+
+The owner singled out Barnard's Star and Epsilon Eridani for praise.
+
+This is owner visual acceptance of native playback. It is not automated native certification. No automated native run, endurance
+run or ordinary-workload memory/performance measurement was performed for Stage 03C.
 
 ## Root causes (confirmed)
 
 | Finding | Root cause | Evidence |
 |---|---|---|
 | REC-03 Coma shows nothing / REC-04 Boötes freezes after ~1 s | `SurveyMemberSprites` applied the Stage 04B layer edits to a stock `GalaxySprites` shader. The Stage 01 batch edits were never ported, and the layer's anchor `col = mix(col, vColor, small);` comes from Stage 01. The layer threw `Survey fragment boundary` on every frame inside the survey `update()`. That runs after panorama publication and HUD updates but before `eng.render()`, so the canvas held its last frame while the timer kept running. | Native logs: Coma `87d736e6` 1588 exceptions, Boötes `971ee57f` 1005 exceptions on all three displays. In the earlier round `fecabd5`, only the primary threw because followers lacked `activeRecipeKey`, hence "centre frozen, sides moving". Reproduced headlessly at about 1028 exceptions per display (`recovery/before-bootes-174`). |
-| REC-03, found after the shader fix | 1. Coma's camera sat on the cluster centre for the whole demonstration and dwell. `reachDeveloperPose` has no non-choreography Coma pose (zero offset), and the dwell branch only applied a 0° composition turn, so the 05B-3B path ran only during departure. 2. The survey distance fade divided by the Coma landmark's `radiusPc` (`1_500_000 / PC_KM`, about 5×10⁻⁸ pc, a marker size). Members were visible only while the camera sat exactly on the centre. | `recovery/after-coma-257` (members visible, camera static) and `after-coma-257-motion` (camera moving, survey `visible:false`) |
+| REC-03, found after the shader fix | 1. Coma's camera sat on the cluster centre for the whole demonstration and dwell. `reachDeveloperPose` has no non-choreography Coma pose (zero offset), and the dwell branch only applied a 0° composition turn, so the 05B-3B path ran only during departure. 2. The survey distance fade divided by the Coma landmark's `radiusPc` (`1_500_000 / PC_KM`, about 5×10⁻⁸ pc, a marker size). Members were visible only while the camera sat exactly on the centre. | Runs `recovery/after-coma-257` (members visible, camera static) and `after-coma-257-motion` (camera moving, survey `visible:false`). These superseded runs were deleted after acceptance at the owner's request. |
 | REC-05 3I/ATLAS partial screen | The gas-march shader used the built-in `asinh`. ANGLE/D3D evaluates it as `log(x + sqrt(x*x+1))`, which cancels to `log(0) = -Inf` for large negative ray-entry arguments. Single pixels then sampled NaN positions. A full-frame HDR scan found 6 NaN values on 2 pixels (x=1638, y=1079–1080, DISPLAY1), all from the gas box. UnrealBloomPass blurs and composites its mips back into the scene buffer, spreading the NaN into the block from x≈495. The transparent canvas shows the page background `#090b0f`. | `recovery/diag-atlas-full2` (per-object bisection) and `diag-atlas-asinh` (0 NaN/Inf on all displays, t=0–60 s) |
 | REC-01 Sol legacy during approach, S2 at observation | S2 attached only when the odometer was stationary (observe). | `recovery/after-star-6`: S2 attached at NEXT on all displays |
 | REC-02 Sirius legacy | The upcoming binding was adopted onto the *departing* system's star view during the cruise countdown. `adopt()` then treated later calls as "same" because it ignored the view. | `recovery/after-star-52`: S2 attached at NEXT on all displays, legacy surface hidden |
@@ -89,8 +108,8 @@ All rendering evidence is headless Edge (`--use-angle=d3d11`) on the owner geome
 | `Launch-DestinationJump.ps1 -V18Integration -ValidateOnly` | PASS (258 destinations, 28,380 routes) |
 | `Launch-DestinationJump.ps1 -ValidateOnly` (production planner) | PASS (installed V17.1 RC3 verified, 26,500 routes) |
 | Universe `tsc --noEmit` | PASS |
-| Native WebView2 fullscreen playback on the owner panorama | NOT RUN (needs owner authorization under the fullscreen testing policy) |
-| Ordinary-workload memory/performance measurement | NOT RUN |
+| Native WebView2 fullscreen playback on the owner panorama | Owner visual acceptance **PASS** (owner-run; no automated native run) |
+| Ordinary-workload memory/performance and endurance certification | NOT RUN |
 
 ### Evidence (`artifacts/v18-integration/recovery/`, local, git-ignored)
 
@@ -107,40 +126,73 @@ All rendering evidence is headless Edge (`--use-angle=d3d11`) on the owner geome
 - **Regression:** `regress-*`, written by `--replay`.
 - **Diagnostics behind the REC-05 conclusion:** `diag-atlas-full2`, `diag-atlas-asinh`, `diag-atlas-comp`.
 
-## Packaged provenance
+## Packaged provenance (final, owner-accepted payload)
 
-`node DeveloperTools/ensure-integration-planner.mjs --check` exits 0. `-V18Integration` still rebuilds automatically when the package is stale, now for any `src/` edit.
+The accepted package was rebuilt after the closeout commit to Universe `47005ea`. The rendered payload is byte-identical to the
+one the owner accepted. Only the manifest digests changed, because they include the Universe HEAD.
+
+`node DeveloperTools/ensure-integration-planner.mjs --check` exits 0. `-V18Integration` rebuilds automatically when any file
+under Universe `src/` changes.
 
 | Item | Value |
 |---|---|
-| Universe HEAD in both manifests | `a12cf8c550e3acc52d219ff14a1476f0d9aa5ac6` |
-| `universeReachDigest` (whole `src/`, working tree) | `29d15b45c92328420c60c87d5636e8d451afa74c8058e4a195d46156a41c0cec` |
-| Candidate package digest | `dc8ec2a8725d130525e40b5f562133f2165abe8b187193954f0443f0cfc863d8` |
-| Planner package digest | `5852f6254212e8511997f6a14016aaa638dec8de57fe2eda9a7886428096451a` |
-| Planner `dist/assets/index-CSySUmH_.js` SHA-256 | `3eb622bab840e617307d73063c4b2399d0f09551d68702408236a528b8d95014` |
+| Universe HEAD in both manifests | `47005ea731a7ba7b32236421cac3499dba14fbb9` |
+| `universeReachDigest` (whole `src/`) | `29d15b45c92328420c60c87d5636e8d451afa74c8058e4a195d46156a41c0cec` (unchanged from the accepted package) |
+| Candidate package digest | `b8e42e10bb8af2e1b0613a3d6121ff89d000f9802f9b355e78cf3264f4f6725c` |
+| Planner package digest | `bc8c01fa3f274e9ca2d6520038802e7f92606e905eefdf6be8945007ecd914f4` |
+| Planner `dist/assets/index-CSySUmH_.js` SHA-256 | `3eb622bab840e617307d73063c4b2399d0f09551d68702408236a528b8d95014` (identical to the accepted package) |
+| Planner `dist/index.html` SHA-256 | `714f182c66938d00e671083ce60d0399c9b88deacf2145922d5c2d30853abe55` (identical) |
 | Installed host exe (V17.1 RC3, unchanged) | `D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF` |
+
+The source is fully committed, so the package is reproducible from Universe `47005ea`. The working tree is clean, and the
+documented build inputs are the Boötes 05B-2A field, the Coma DESI pack, the Batch 3 kernel and the installed V17.1 RC3 host.
+Building requires `node DeveloperTools/ensure-integration-planner.mjs`.
+
+Focused closeout validation passed:
+- `test-integration-stage03c-recovery.mjs` (unit and package);
+- `test-integration-stage03c-corrections.mjs`;
+- `test-integration-planner.mjs`;
+- `Launch-DestinationJump.ps1 -V18Integration -ValidateOnly` (258 destinations, 28,380 routes);
+- Universe typecheck.
+
+No visual capture suites were repeated.
 
 No production installation, V17.1 RC3 file, Windows setting, journey or owner profile was modified.
 
-## Remaining risks and blockers
+## Known limitations carried forward
 
-1. **Native WebView2 is unverified.** The NaN came from a driver-specific `asinh`. Native WebView2 uses the same ANGLE/D3D11 path as the headless runs, but GPU and driver differences remain possible.
-2. **Survey exposure:** members are dimmer than in the accepted 04B/05B media (see the comparison above). This is an owner visual decision.
-3. **Coma DESI-only population:** no Sersic/SGA display data, by policy.
-4. **Restored visit inside Barnard's system:** after the one-time measured reload, `universe.current` can remain the previous object. This is pre-existing, and the measured override is applied once.
-5. **Follower attach:** followers attach from the primary's synced `attached` flag, so the first S2 frame can lag the primary by one sync interval.
-6. **Disposable artifacts (not deleted; deletion needs owner authorization with literal paths):**
-   - `artifacts/v18-integration/diag/` (185 MB diagnostic build).
-   - `recovery/diag-atlas*`.
-   - Superseded runs: `recovery/after-coma-257`, `after-coma-257-motion`, `after-coma-257-motion2`, `after-atlas-256`, `after-atlas-256-cap`.
-   - `artifacts/v18-integration/planner-startup-*` (left by `test-integration-planner-deliverable.mjs`).
-   - `building-planner-*` and `edge-profile-*` from earlier rounds.
+1. **Native certification:** owner visual acceptance covers appearance only. Endurance, memory and performance certification, and
+   STAR-06, remain unperformed.
+2. **Coma DESI-only population:** no Sersic/SGA display data, by policy. The Sloan survey clearance restriction is retained.
+3. **TRAPPIST-1 orbital guides:** deferred as a separate refinement.
+4. **Restored visit inside Barnard's system:** after the one-time measured reload, `universe.current` can remain the previous
+   object. This is pre-existing and was not observed by the owner.
+5. **Follower attach:** followers attach from the primary's synced `attached` flag, so the first S2 frame can lag the primary by one
+   sync interval. This was not observed by the owner.
 
-## Owner checklist (native, one consolidated session)
+## Artifact retention
 
-1. Run `powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration`. No manual build is needed; the package is current.
-2. **Boötes (174):** the population stays live after the first second and keeps moving through observation on all three monitors. Judge the brightness against the accepted 05B-2B look.
-3. **Coma (257):** members are visible on all monitors and the camera visibly moves into the crowd during observation.
-4. **3I/ATLAS (256):** the centre monitor is fully rendered through approach and observation, with no flat blue-grey block.
-5. **Sol (6), Barnard (49), Sirius (52), Epsilon Eridani (54):** the same S2 surface from approach into observation, with no swap when observation starts. Sirius is intentionally near-uniform.
-6. Confirm the HUD timer and the image stay in step on every monitor.
+- **Kept as acceptance evidence** (`artifacts/v18-integration/recovery/`):
+  - `before-*`, `before-planner-manifest.json`;
+  - `after-bootes-174`, `after-bootes-full`, `after-coma-257-motion3`, `after-atlas-256-final`, `after-star-{6,49,52,54}`;
+  - `regress-*`;
+  - `diag-atlas-full2`, `diag-atlas-asinh`, `diag-atlas-comp` (the REC-05 root-cause chain).
+- **Canonical accepted build:** `artifacts/v18-integration/web` and `artifacts/v18-integration/planner-host`.
+- **Deleted after acceptance, at the owner's request (16 December 2026):**
+  - `artifacts/v18-integration/diag/` (185 MB diagnostic build);
+  - `recovery/after-coma-257`, `recovery/after-coma-257-motion`, `recovery/after-coma-257-motion2`;
+  - `recovery/after-atlas-256`, `recovery/after-atlas-256-cap`.
+- **Cleanup candidates for later review (not deleted):**
+  - the remaining `recovery/diag-atlas*` (rejected REC-05 hypotheses);
+  - `artifacts/v18-integration/planner-startup-*`, `building-planner-*`, `edge-profile-*`, `edge-stellar-*`;
+  - the earlier `web-prior-*` / `web-stage*` / `web-prev-*` trees;
+  - `development/v18-integration/native-run-*`, `development/v18-consolidation-audit01/diag-profile-*`, `probe-*` (browser profiles);
+  - `development/v18-integration/deliverable-last.json`.
+
+## Retained working-tree items (not committed)
+
+- **Four `development/v18-integration/fixtures/*-250.json` files:** regenerated with only a new random timing `seed`; there is no
+  content change. The committed versions remain authoritative.
+- **`REACH-HOUSEKEEPING-01/02` records, `_REACH-HOUSEKEEPING-02-inventory.ps1` and `development/v17.1-planner-sort/`:** a separate
+  housekeeping workstream, outside this closeout.
+- **Browser profiles, probe directories, `native-run-*` and `deliverable-last.json`:** disposable test output.

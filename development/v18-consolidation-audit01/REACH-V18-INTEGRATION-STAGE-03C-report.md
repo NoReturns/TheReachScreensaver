@@ -2,6 +2,7 @@
 
 Stellar photosphere and corona **production integration** (integration candidate only)  
 **Date:** 16 December 2026  
+**Outcome:** **Accepted** on 16 December 2026 by native owner visual review, after recovery. See [the recovery report](../v18-integration/REACH-V18-INTEGRATION-STAGE-03C-recovery-report.md). This was not automated native certification.  
 **Authorization:** Integrate accepted S2 treatments on the 258-stop integration candidate. No installation, live journey migration, push, or Saturn/Boötes/Coma artwork changes.
 
 ## 1. Baseline repository identities

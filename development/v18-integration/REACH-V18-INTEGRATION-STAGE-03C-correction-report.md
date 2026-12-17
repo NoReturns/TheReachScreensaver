@@ -1,8 +1,9 @@
 # REACH-V18 Integration Stage 03C — Corrective Implementation
 
 **Build:** `reach-v18-integration-stage-03c`  
-**Baselines:** Universe `296c56b`, Screensaver `79e34b6` (ancestor; corrective commits local only)  
-**Status:** Packaged for owner visual review. Stage 03C remains **pending owner visual acceptance**.
+**Baselines:** Universe `296c56b`, Screensaver `79e34b6` (ancestors)  
+**Corrective commits (local):** Universe `ab5ae31`, Screensaver `9a15660`  
+**Status:** Superseded by the recovery: after two failed native reviews, [REACH-V18-INTEGRATION-STAGE-03C-recovery-report.md](REACH-V18-INTEGRATION-STAGE-03C-recovery-report.md) corrected REC-01…05. Stage 03C **accepted** on 16 December 2026 by native owner visual review (not automated native certification).
 
 ## Root causes (confirmed)
 
