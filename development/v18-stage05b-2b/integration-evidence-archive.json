@@ -1,0 +1,49 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-PREP-01",
+  "packId": "bootesVoid_05B2",
+  "authoritativeManifestPath": "development/v18-stage05b-2a/manifest.json",
+  "verificationPath": "development/v18-stage05b-2a/verification.json",
+  "validationPath": "development/v18-stage05b-2a/validation.json",
+  "artisticCloseoutPath": "development/v18-stage05b-2b/REPORT.md",
+  "verifiedAt": "2026-12-16",
+  "sourceRelease": {
+    "survey": "DESI DR1",
+    "release": "Iron v1.5 main BGS_BRIGHT",
+    "tables": "LSScats v1.5 + tiles-iron.csv",
+    "inputHashes": "development/v18-stage05b-1/inputs.sha256",
+    "sdssRowsInPack": 0
+  },
+  "manifestSummary": {
+    "rows": 16860,
+    "bytes": 944160,
+    "supportedDeg2": 503.58,
+    "uniqueParent": 517406,
+    "fileHashes": {
+      "science.npy": "76f50bad2d271542f33a9de8a5f1ea700b0cdd2cb1dd0e4c4e7e68152cd69ece",
+      "position.npy": "73ec6e908e7002811e9b8629b8501a7b1f3dda8af06509ca463f470eacdb0ea1",
+      "field.bin": "98ccd84b9cc3afa27625fe06a653be7f3ee601bd715b921cc338e840e23b50ea",
+      "support.npy": "7c140a6806734d70fc2ba14770ffa0db4257fc841b4ce9fe7c4d0d1117f65fe4",
+      "tiles.npy": "4f3a9d65446806344d03039259ace6b1e010e89106611a0148d9296cfdeead28"
+    }
+  },
+  "validationSummary": {
+    "prepareMs": 291.8,
+    "pointsPerSlice": 16860,
+    "verifyScript": "development/v18-stage05b-2a/verify.py",
+    "verifyResult": "pass_byte_match_2026-12-16",
+    "maxAstropyErrorMpc": 2.91e-11
+  },
+  "fieldDistinctions": {
+    "measured": "RA, Dec, z, DESI fluxes and shape metadata in science.npy",
+    "inferred": "Void topology diagnostics (cell support fractions, volume density contrast)",
+    "illustrative": "Display photometry, orientations, 04B light transfer, disc size proxies"
+  },
+  "footprintLimitation": "OBL-016 survey footprint; partial void coverage documented in 05B-2A REPORT",
+  "packagingRequirements": {
+    "offlineAcknowledgement": "Verbatim DESI DR1 acknowledgement block per data.desi.lbl.gov at pack ship (OBL-022)",
+    "attribution": "DESI Collaboration et al. 2026; Hahn; Ross; sample-definition papers per 05B-2A REPORT",
+    "licence": "CC BY 4.0 for DESI data; Reach packaging notice required",
+    "changeNotice": "Record cuts, coordinate conversion, illustrative photometry in installer NOTICE"
+  },
+  "productionWiring": "not_authorized_in_PREP-01"
+}

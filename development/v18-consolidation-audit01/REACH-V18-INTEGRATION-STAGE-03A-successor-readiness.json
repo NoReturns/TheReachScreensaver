@@ -1,8 +1,8 @@
 {
   "taskId": "REACH-V18-INTEGRATION-STAGE-03A",
-  "stopCount": 257,
-  "expected": 257,
-  "placements": 6,
+  "stopCount": 258,
+  "expected": 258,
+  "placements": 7,
   "cases": [
     {
       "placement": "star:c83130+l-v18-trappist1+l-v18-wd1856",
@@ -26,6 +26,10 @@
     },
     {
       "placement": "iapetus+atlas3i",
+      "pass": true
+    },
+    {
+      "placement": "l-v15-ngc4676+l-v18-coma",
       "pass": true
     }
   ],

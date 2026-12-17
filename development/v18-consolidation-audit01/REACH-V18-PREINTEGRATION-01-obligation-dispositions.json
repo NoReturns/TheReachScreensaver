@@ -1,0 +1,90 @@
+{
+  "taskId": "REACH-V18-PREINTEGRATION-01",
+  "measuredAt": "2026-12-16",
+  "repositoryCheckpoints": {
+    "screensaver": "366c2e1d4f58e274d196bd97aaa9d69e3f489027",
+    "universe": "3eec246caa758bd0fe84ad5b1eeb6228230fc0fc"
+  },
+  "scientificPopulations": {
+    "sloanGreatWall_04AB": {
+      "verdict": "unresolved_retain_privately",
+      "notSuitableForPublicRedistribution": true,
+      "primaryBlocker": "SDSS DR8 ARC commercial approval; astroML extract packaging",
+      "eligibleForIntegration": false,
+      "minimalResolution": ["defer_sloan_upgrade", "arc_written_clearance", "desi_reselection_stage", "illustrative_only_population"]
+    },
+    "comaCluster_05B3": {
+      "verdict": "cleared_subject_to_attribution_DESI_only_subset",
+      "blendedAcceptedFixture": "unresolved_retain_privately",
+      "eligibleForIntegration": "owner_scope_desi_only_or_defer",
+      "minimalResolution": ["desi_only_pack", "per_table_literature_clearance", "defer_coma_destination"]
+    },
+    "bootesVoid_05B2": {
+      "verdict": "cleared_subject_to_attribution_and_packaging",
+      "eligibleForIntegration": true,
+      "footprintLimitation": "OBL-016 acceptable_documented_limitation",
+      "minimalResolution": ["archive_manifest_and_verification_in_git", "verbatim_desi_acknowledgement_at_packaging"],
+      "prep01Evidence": "development/v18-stage05b-2b/integration-evidence-archive.json"
+    }
+  },
+  "batch3Technical": {
+    "obl026Recommendation": "closed_aster_technical_acceptance_treatment_a_grains_isolated_candidate",
+    "obl026ClosedAt": "2026-12-16",
+    "prep01Task": "REACH-V18-INTEGRATION-PREP-01",
+    "validateMjsThisSession": "20_of_20_pass",
+    "disposalMjsThisSession": "pass_release_by_150s_into_next_cruise",
+    "nativeFullscreenCertification": "not_verified_remains_pre_release",
+    "ownerVisualAcceptance": "recorded_2026_12_15_reported"
+  },
+  "obligationUpdates": [
+    {
+      "id": "OBL-002",
+      "classification": "release_blocker",
+      "disposition": "unchanged",
+      "note": "PREINTEGRATION-01 confirms private retention; Sloan inquiry draft prepared in PREP-01, not sent"
+    },
+    {
+      "id": "OBL-003",
+      "classification": "release_blocker",
+      "disposition": "unchanged_with_desi_only_path_documented",
+      "note": "Blended Coma pack still blocked; DESI-only proposal in PREP-01"
+    },
+    {
+      "id": "OBL-016",
+      "classification": "acceptable_documented_limitation",
+      "disposition": "unchanged",
+      "note": "Boötes survey footprint; not a redistribution veto"
+    },
+    {
+      "id": "OBL-020",
+      "classification": "pre_integration_correction",
+      "disposition": "ready_to_execute_when_ship_pack_chosen",
+      "note": "Boötes evidence archived; packaging not wired"
+    },
+    {
+      "id": "OBL-022",
+      "classification": "pre_integration_correction",
+      "disposition": "required_for_bootes_and_desi_coma_ship",
+      "note": "Acknowledgement requirements recorded in integration-evidence-archive.json"
+    },
+    {
+      "id": "OBL-026",
+      "classification": "pre_release_validation",
+      "disposition": "closed",
+      "note": "Aster technical acceptance for Batch 3 Treatment A (isolated); native fullscreen not in scope"
+    },
+    {
+      "id": "OBL-001",
+      "classification": "release_blocker",
+      "disposition": "unchanged",
+      "note": "No production integration in PREP-01"
+    },
+    {
+      "id": "OBL-005",
+      "classification": "pre_integration_correction",
+      "disposition": "tests_executed_parser_gap_remains",
+      "note": "PREP-01 migration harness pass_with_documented_gaps; JourneyState expansion migration required before merge"
+    }
+  ],
+  "recommendedImmediateTask": "REACH-V18-INTEGRATION-STAGE-02: JourneyState route-expansion migration + owner Sloan/Coma scope + itinerary merge authorization"
+}

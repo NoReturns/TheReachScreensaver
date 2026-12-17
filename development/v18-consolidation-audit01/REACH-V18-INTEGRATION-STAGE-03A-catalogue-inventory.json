@@ -1,9 +1,9 @@
 {
   "taskId": "REACH-V18-INTEGRATION-STAGE-03A",
-  "measuredAt": "2026-12-16T21:02:06.318Z",
+  "measuredAt": "2026-12-16T21:18:39.295Z",
   "productionBaselineCount": 250,
-  "successorStopCount": 257,
-  "integrationComaFlag": false,
+  "successorStopCount": 258,
+  "integrationComaFlag": true,
   "placements": [
     {
       "before": "star:c83130",
@@ -47,6 +47,13 @@
         "atlas3i"
       ],
       "after": "halley"
+    },
+    {
+      "before": "l-v15-ngc4676",
+      "ids": [
+        "l-v18-coma"
+      ],
+      "after": "l-v14-abell1367"
     }
   ],
   "destinations": [
@@ -2655,9 +2662,21 @@
       "redistribution": null
     },
     {
+      "destinationId": "l-v18-coma",
+      "displayName": "Coma Cluster — Inside the Crowd",
+      "routeIndex": 217,
+      "classification": "v18-batch-or-coma",
+      "added": true,
+      "profile": "landmark",
+      "developerEncounter": "coma-inside-crowd",
+      "recipeBinding": "l-v18-coma@1",
+      "kernelDependency": null,
+      "redistribution": "desi-only-when-enabled"
+    },
+    {
       "destinationId": "l-v14-abell1367",
       "displayName": "Abell 1367 orphan cloud",
-      "routeIndex": 217,
+      "routeIndex": 218,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2669,7 +2688,7 @@
     {
       "destinationId": "l-v16-penguin-egg",
       "displayName": "Penguin and Egg",
-      "routeIndex": 218,
+      "routeIndex": 219,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2681,7 +2700,7 @@
     {
       "destinationId": "l-v16-at2019qiz",
       "displayName": "AT 2019qiz",
-      "routeIndex": 219,
+      "routeIndex": 220,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2693,7 +2712,7 @@
     {
       "destinationId": "l-v17-threec75",
       "displayName": "3C 75",
-      "routeIndex": 220,
+      "routeIndex": 221,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2705,7 +2724,7 @@
     {
       "destinationId": "l-v14-ngc1275",
       "displayName": "NGC 1275",
-      "routeIndex": 221,
+      "routeIndex": 222,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2717,7 +2736,7 @@
     {
       "destinationId": "l-v16-taffy",
       "displayName": "Taffy Galaxies",
-      "routeIndex": 222,
+      "routeIndex": 223,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2729,7 +2748,7 @@
     {
       "destinationId": "galaxy:g56",
       "displayName": "Stephan's Quintet",
-      "routeIndex": 223,
+      "routeIndex": 224,
       "classification": "production-baseline",
       "added": false,
       "profile": "galaxy",
@@ -2741,7 +2760,7 @@
     {
       "destinationId": "l-v14-ugc3697",
       "displayName": "Integral Sign Galaxy (UGC 3697)",
-      "routeIndex": 224,
+      "routeIndex": 225,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2753,7 +2772,7 @@
     {
       "destinationId": "l-v15-am0644",
       "displayName": "AM 0644-741",
-      "routeIndex": 225,
+      "routeIndex": 226,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2765,7 +2784,7 @@
     {
       "destinationId": "l-v15-pictora",
       "displayName": "Pictor A",
-      "routeIndex": 226,
+      "routeIndex": 227,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2777,7 +2796,7 @@
     {
       "destinationId": "l-v14-abell3376",
       "displayName": "Abell 3376",
-      "routeIndex": 227,
+      "routeIndex": 228,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2789,7 +2808,7 @@
     {
       "destinationId": "galaxy:g55",
       "displayName": "Cartwheel Galaxy",
-      "routeIndex": 228,
+      "routeIndex": 229,
       "classification": "production-baseline",
       "added": false,
       "profile": "galaxy",
@@ -2801,7 +2820,7 @@
     {
       "destinationId": "l-v14-einsteincross",
       "displayName": "Einstein Cross",
-      "routeIndex": 229,
+      "routeIndex": 230,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2813,7 +2832,7 @@
     {
       "destinationId": "l-v15-jo206",
       "displayName": "JO206",
-      "routeIndex": 230,
+      "routeIndex": 231,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2825,7 +2844,7 @@
     {
       "destinationId": "l-v14-bootes",
       "displayName": "Boötes Void",
-      "routeIndex": 231,
+      "routeIndex": 232,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2837,7 +2856,7 @@
     {
       "destinationId": "l-v14-sloan",
       "displayName": "Sloan Great Wall",
-      "routeIndex": 232,
+      "routeIndex": 233,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2849,7 +2868,7 @@
     {
       "destinationId": "l-v16-3c321",
       "displayName": "3C 321",
-      "routeIndex": 233,
+      "routeIndex": 234,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2861,7 +2880,7 @@
     {
       "destinationId": "l-tadpole",
       "displayName": "Tadpole Galaxy",
-      "routeIndex": 234,
+      "routeIndex": 235,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2873,7 +2892,7 @@
     {
       "destinationId": "l-v15-arp194",
       "displayName": "Arp 194",
-      "routeIndex": 235,
+      "routeIndex": 236,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2885,7 +2904,7 @@
     {
       "destinationId": "l-v14-hannysvoorwerp",
       "displayName": "Hanny's Voorwerp",
-      "routeIndex": 236,
+      "routeIndex": 237,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2897,7 +2916,7 @@
     {
       "destinationId": "l-v16-3c236",
       "displayName": "3C 236",
-      "routeIndex": 237,
+      "routeIndex": 238,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2909,7 +2928,7 @@
     {
       "destinationId": "l-v14-quipu",
       "displayName": "Quipu",
-      "routeIndex": 238,
+      "routeIndex": 239,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2921,7 +2940,7 @@
     {
       "destinationId": "l-v14-3c273",
       "displayName": "3C 273",
-      "routeIndex": 239,
+      "routeIndex": 240,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2933,7 +2952,7 @@
     {
       "destinationId": "l-v16-zigzag",
       "displayName": "Einstein Zigzag",
-      "routeIndex": 240,
+      "routeIndex": 241,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2945,7 +2964,7 @@
     {
       "destinationId": "l-v17-j1531",
       "displayName": "SDSS J1531+3414",
-      "routeIndex": 241,
+      "routeIndex": 242,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2957,7 +2976,7 @@
     {
       "destinationId": "galaxy:g57",
       "displayName": "Cosmic Horseshoe",
-      "routeIndex": 242,
+      "routeIndex": 243,
       "classification": "production-baseline",
       "added": false,
       "profile": "galaxy",
@@ -2969,7 +2988,7 @@
     {
       "destinationId": "l-v14-refsdal",
       "displayName": "Supernova Refsdal",
-      "routeIndex": 243,
+      "routeIndex": 244,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2981,7 +3000,7 @@
     {
       "destinationId": "l-v16-3c279",
       "displayName": "3C 279",
-      "routeIndex": 244,
+      "routeIndex": 245,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -2993,7 +3012,7 @@
     {
       "destinationId": "l-v14-sunburst",
       "displayName": "Sunburst Arc",
-      "routeIndex": 245,
+      "routeIndex": 246,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3005,7 +3024,7 @@
     {
       "destinationId": "l-v14-bullet",
       "displayName": "Bullet Cluster",
-      "routeIndex": 246,
+      "routeIndex": 247,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3017,7 +3036,7 @@
     {
       "destinationId": "l-v14-at2022tsd",
       "displayName": "AT2022tsd (Tasmanian Devil)",
-      "routeIndex": 247,
+      "routeIndex": 248,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3029,7 +3048,7 @@
     {
       "destinationId": "l-v16-dragon-arc",
       "displayName": "Dragon Arc",
-      "routeIndex": 248,
+      "routeIndex": 249,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3041,7 +3060,7 @@
     {
       "destinationId": "l-v15-rbh1",
       "displayName": "RBH-1",
-      "routeIndex": 249,
+      "routeIndex": 250,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3053,7 +3072,7 @@
     {
       "destinationId": "l-v14-j0313",
       "displayName": "J0313-1806",
-      "routeIndex": 250,
+      "routeIndex": 251,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3065,7 +3084,7 @@
     {
       "destinationId": "l-v17-slug",
       "displayName": "Slug Nebula",
-      "routeIndex": 251,
+      "routeIndex": 252,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3077,7 +3096,7 @@
     {
       "destinationId": "l-v15-orc1",
       "displayName": "ORC-1 (ORC J2103-6200)",
-      "routeIndex": 252,
+      "routeIndex": 253,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3089,7 +3108,7 @@
     {
       "destinationId": "l-v15-infinity",
       "displayName": "Infinity Galaxy (Cosmic Owl)",
-      "routeIndex": 253,
+      "routeIndex": 254,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3101,7 +3120,7 @@
     {
       "destinationId": "l-v15-at2022cmc",
       "displayName": "AT2022cmc",
-      "routeIndex": 254,
+      "routeIndex": 255,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3113,7 +3132,7 @@
     {
       "destinationId": "l-hoag",
       "displayName": "Hoag's Object",
-      "routeIndex": 255,
+      "routeIndex": 256,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
@@ -3125,7 +3144,7 @@
     {
       "destinationId": "l-v14-herculesa",
       "displayName": "Hercules A",
-      "routeIndex": 256,
+      "routeIndex": 257,
       "classification": "production-baseline",
       "added": false,
       "profile": "landmark",
