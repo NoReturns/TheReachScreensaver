@@ -1,7 +1,7 @@
 # REACH-V18-INTEGRATION-STAGE-03D: Saturn ring integration
 
-**Status (17 December 2026):** implementation complete. Headless validation passes. **Awaiting owner visual review and the
-owner-authorized SAT-07 native three-display session.** Not accepted. Nothing was pushed.
+**Status (17 December 2026):** implementation complete. Headless validation passes. The SAT-07 native session ran on
+17 December (results below). **Awaiting owner visual feedback.** Not accepted. Nothing was pushed.
 
 ## Scope
 
@@ -36,7 +36,7 @@ choreography. The fixes are corrections inside it.
 | SAT-04 resolved/unresolved transmission | Particle shapes are triaxial, and their mean projected area is 1.0415 times the equal-volume sphere's (Cauchy's formula). Slot occupancy is divided by this factor and particle light multiplied by it, so radiance is conserved. | Treatment C transmission ratios are 0.933–0.982 (accepted S2: 0.935–0.990). Radiance ratios are 0.970–1.043. The de-clumping in SAT-02 costs about 2%, which the shape correction recovers. The peak frame-to-frame step along the path is 0.0147 (accepted: 0.0145). Residual: up to −6.7% transmission in the shallowest view, with no visible step. |
 | SAT-05 heap growth per rebuild | No application leak. | Heap-snapshot diff (`heapdiff.mjs`): each rebuild creates 3 GL programs and deletes 3. The retained `WebGLProgram` wrappers sit in a Blink vector on the WebGL context and stop growing at saturation: 0 extra over 40 rebuilds after 60. The rest (about 4 KB per rebuild) is V8 compiled code. Production rebuilds the corridor once per traversal visit. |
 | SAT-06 continuous clearance | The clearance remap is analytic in every frame, so clearance holds continuously as long as the camera stays on the clearance line. | Node test at 10 ms resolution: the production camera stays within 4e-11 km of the line wherever a particle can reach it. Headless production replay: within 1e-7 km. The L3 displacement factor of 1.28 lies within the 1.3 bounding radius. Fixture probe minimum is 7.11 m against the 6 m radius (accepted: 7.24 m). |
-| SAT-07 native three-display validation | **Pending owner authorization.** | Headless owner-geometry replays only (below). |
+| SAT-07 native three-display validation | Owner-authorized native session, 17 December. | See [SAT-07 native session](#sat-07-native-session). |
 
 Another defect was found and fixed in this stage. The corridor placement had quantized the Sun azimuth to 1°. An encounter
 crossing a quantization step would have moved the camera about 2,200 km. The placement is now continuous. The azimuth drifts
@@ -120,3 +120,40 @@ Do not retry an interrupted run.
   This cannot happen before then.
 - The traversal reuses Saturn's anchor and is filed with Saturn under planets in the planner classification. There is no ring
   subcategory.
+
+## SAT-07 native session
+
+**Run:** 17 December 2026, 22:10–22:22 UTC, owner present. The owner's ordinary background workload was left running. This
+was native WebView2 fullscreen of `artifacts/v18-integration/planner-host` (the 03D candidate, unchanged) on the three owner
+displays.
+- **Launch:** `--reach-dev-queue 20 258,21,20 12 /s` with a disposable staged profile, as the Destination Planner launches it.
+- **Tooling:** `DeveloperTools/v18-integration/native-sat07.mjs`, with sampler `DeveloperTools/native/sample-memory.ps1`.
+- **Captures:** taken by `native-sat07-captures.mjs`, because the driver matched `OBSERVE:` while body encounters show
+  `OBSERVING:`. The driver now matches both.
+- **End:** the owner ended the session on purpose by moving the mouse, about 60 s into the final Saturn observation. The host
+  exited gracefully (code 0) and no WebView2 profile processes remained. No retry.
+- **Evidence:** `artifacts/v18-integration/stage03d/native-sat07/`, holding `results.json`, `memory.jsonl`, `analysis.json`,
+  `captures/` and `captures.jsonl`.
+
+| Measure | Result |
+|---|---|
+| Frame pacing (app render timestamps, all three displays) | 30.0–30.2 fps in every stage. Outside the layer, p95 is 34–40 ms with no frame over 50 ms (apart from one frame at encounter start). **Inside the particle field (about 100–141 s of the traversal),** p95 reaches 61–69 ms and the worst frame is 92.5 ms. Frames over 50 ms number 104, 53 and 33 of about 12,800 per display (1920×1080, 3840×2160, 2560×1440). No frame exceeded 100 ms. |
+| Panorama synchronization | Frame-sequence spread across displays: at most 1 in every stage except the traversal, where it is at most 2 (p95 1). |
+| Mixed-DPI seams | In captures where all displays were on the same frame (75 s and 175 s), the best vertical alignment is 0 px. Correlation across the edge is 0.96–0.997, and the step across the edge equals the step between neighbouring columns inside each display. At 105 s and 140 s, one display was a frame ahead (33 ms); near fragments, a few metres from the camera, then jump by tens of pixels at the seam. This follows from the one-frame synchronization tolerance, not from misprojection. |
+| Rendering errors | None: no exceptions, no console errors, no WebGL context loss, no corridor errors. The near plane was lowered in 80 of 223 traversal polls (inside the layer only). The only console output was the known X4000 shader-compiler warning. |
+| Memory: Reach process tree | Startup transient: 4.51 GB private. Steady state: 3.86–3.98 GB private. GPU process 2.30 GB private and 0.53 GB private working set; three renderers 0.62–0.76 GB each; host 18 MB. Dedicated GPU memory 1.80–1.86 GB. Leaving the traversal freed only about 100 MB of private memory. |
+| Memory: system | Commit went from 19.4 GB (baseline) to a 23.9 GB peak (limit 75.6 GB), then back to 19.8 GB after shutdown. Available memory never fell below 41.3 GB. Memory compression stayed negligible (0.5 MB). GPU used 1.7 → 3.6 → 1.7 GB of 16 GB. |
+| Paging | One burst of hard page reads, up to 2,368/s (49,000 pages/s), from 22:19:18 to 22:19:48, at arrival at and departure from Mimas. This is file-backed reads, not memory pressure: commit was flat and available memory above 41 GB. Pacing in that window had a maximum frame of 40 ms. |
+
+**Observed behaviour, reported without correction:**
+- The traversal stop stayed in OBSERVING for 429 s. The 240 s sequence ended and the final pose (the retreat, looking back at
+  the rings) then held for about 189 s, until the drawn observation time ran out.
+- In the queue, Mimas went from NEXT to DEPART with no OBSERVE stage. It has not been established whether this happens for
+  every intermediate moon in a queue.
+- The corridor's particle programs compiled about 45 s into the observation (X4000 lines at 22:12:19 and 22:12:31). They were
+  not compiled during the preceding cruise, but no slow frames coincided with the compile.
+- The capture companion's DevTools call timed out once during the cruise to Mimas. The driver's polls continued without a gap
+  and the pacing was normal, so this was a tooling fault.
+
+**Not determined:** whether the 83.7 MB coefficient buffer is shared or allocated per display. The renderers differ by
+0.14 GB, which does not settle it.
