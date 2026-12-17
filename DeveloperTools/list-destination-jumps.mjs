@@ -33,6 +33,7 @@ const defines = integration ? {
   __REACH_V18_BATCH3__: 'true',
   __REACH_V18_INTEGRATION_CANDIDATE__: 'true',
   __REACH_V18_INTEGRATION_COMA__: 'true',
+  __REACH_V18_INTEGRATION_SATURN__: 'true',
 } : undefined;
 
 const bundle = await rolldown({
@@ -149,7 +150,7 @@ if (planner) {
   for (const stop of stops) {
     stop.registryName = stop.name;
     stop.name = labels[stop.id] ?? stop.name;
-    stop.content = integration ? 'reach-v18-integration-stage-03c' : 'V17.1 production';
+    stop.content = integration ? 'reach-v18-integration-stage-03d' : 'V17.1 production';
   }
   if (!integration) stops.sort((a, b) => audit02ReviewOrder.indexOf(a.id) - audit02ReviewOrder.indexOf(b.id));
 }
@@ -240,7 +241,7 @@ const integrationChecks = integration ? Object.fromEntries([
 
 process.stdout.write(JSON.stringify({
   mode: integration ? 'v18-integration' : 'production',
-  buildId: integration ? 'reach-v18-integration-stage-03c' : 'reach-v17.1-planner',
+  buildId: integration ? 'reach-v18-integration-stage-03d' : 'reach-v17.1-planner',
   expectedStopCount,
   version: REACH_PRODUCTION_ROUTE.version,
   jumpStopCount: REACH_DESTINATION_JUMP_STOPS.length,

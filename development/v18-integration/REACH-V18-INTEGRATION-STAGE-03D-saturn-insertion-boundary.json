@@ -1,0 +1,52 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-STAGE-03D-saturn-boundary",
+  "evidence": "Node, real Universe modules, synthetic voyages",
+  "cases": [
+    {
+      "id": "itinerary_saturn_rings_between_saturn_and_mimas",
+      "verdict": "pass",
+      "index": 23,
+      "stops": 259
+    },
+    {
+      "id": "transitional_departure_saturn_pinned_mimas",
+      "verdict": "pass",
+      "transitionFromRouteLength": 250
+    },
+    {
+      "id": "rest_after_insertion_mimas",
+      "verdict": "pass",
+      "routeIndex": 24
+    },
+    {
+      "id": "path_sun_south_2026",
+      "verdict": "pass",
+      "side": -1,
+      "minRadiusKm": 112689,
+      "maxStepRatio": 0.9518,
+      "samplesWithinParticleReach": 10765,
+      "maxOffClearanceLineKm": 3.866147103025644e-11
+    },
+    {
+      "id": "path_sun_north",
+      "verdict": "pass",
+      "side": 1,
+      "minRadiusKm": 112689,
+      "maxStepRatio": 0.9518,
+      "samplesWithinParticleReach": 10765,
+      "maxOffClearanceLineKm": 3.928292783881797e-11
+    },
+    {
+      "id": "l3_displacement_within_bound",
+      "verdict": "pass",
+      "maxExtentFactor": 1.28,
+      "boundFactor": 1.3
+    },
+    {
+      "id": "frame_continuous_in_sun_direction",
+      "verdict": "pass",
+      "deltaRad": 0.0000034906585044680583
+    }
+  ],
+  "verdict": "pass"
+}

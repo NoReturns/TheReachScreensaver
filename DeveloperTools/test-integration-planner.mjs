@@ -34,11 +34,19 @@ try {
 
 if (integration) {
   try {
-    assert.equal(integration.expectedStopCount, 258);
-    assert.equal(integration.stops.length, 258);
-    assert.equal(new Set(integration.stops.map(s => s.id)).size, 258);
-    pass('integration_stop_count_258');
-  } catch (e) { fail('integration_stop_count_258', e.message); }
+    // Stage 03D: 258 accepted stops plus Saturn's A-ring traversal.
+    assert.equal(integration.expectedStopCount, 259);
+    assert.equal(integration.stops.length, 259);
+    assert.equal(new Set(integration.stops.map(s => s.id)).size, 259);
+    pass('integration_stop_count_259');
+  } catch (e) { fail('integration_stop_count_259', e.message); }
+
+  try {
+    const ids = integration.stops.map(s => s.id), at = ids.indexOf('saturn-rings');
+    assert.ok(at > 0, 'saturn-rings missing');
+    assert.deepEqual(ids.slice(at - 1, at + 2), ['saturn', 'saturn-rings', 'mimas']);
+    pass('saturn_rings_between_saturn_and_mimas');
+  } catch (e) { fail('saturn_rings_between_saturn_and_mimas', e.message); }
 
   const review = id => integration.review.find(r => r.id === id);
   const pref = id => {
@@ -79,7 +87,7 @@ if (integration) {
       cwd: repo, stdio: 'pipe', maxBuffer: 1 << 28,
     });
     const manifest = JSON.parse(readFileSync(resolve(host, 'INTEGRATION-PLANNER-MANIFEST.json'), 'utf8'));
-    assert.equal(manifest.buildId, 'reach-v18-integration-stage-03c');
+    assert.equal(manifest.buildId, 'reach-v18-integration-stage-03d');
     assert.ok(manifest.packageDigest);
     for (const rel of ['TheReachScreensaver.exe', 'dist/index.html',
       'dist/reach-survey/bootes-void/field.bin', 'dist/reach-survey/coma-cluster/field.bin']) {

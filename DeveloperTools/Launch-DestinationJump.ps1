@@ -8,7 +8,7 @@ param(
     [switch]$NearEarthCandidate,
     [switch]$V18Integration,
     [string]$CaptureSortModes,
-    [ValidateRange(0, 257)][int]$StagedToken,
+    [ValidateRange(0, 258)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
     [string]$AstronomicalPilotRoot,
     [switch]$Inbound,
@@ -426,7 +426,7 @@ try {
     $ordered = $null
     $pins = @()
     if ($V18Integration) {
-        if ($itinerary.mode -cne 'v18-integration' -or $itinerary.buildId -cne 'reach-v18-integration-stage-03c') {
+        if ($itinerary.mode -cne 'v18-integration' -or $itinerary.buildId -cne 'reach-v18-integration-stage-03d') {
             throw 'Unexpected V18 integration itinerary metadata.'
         }
         if ($stops.Count -ne $itinerary.expectedStopCount) {
@@ -554,7 +554,7 @@ try {
     $digest = [Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::UTF8.GetBytes($inputs))
     $jumpPackage = Join-Path $plannerRoot ('host-' + [BitConverter]::ToString($digest).Replace('-','').Substring(0,24))
     if ($V18Integration) {
-        $jumpBuild = 'reach-v18-integration-stage-03c'
+        $jumpBuild = 'reach-v18-integration-stage-03d'
         $plannerRoot = Join-Path $hostRepo 'artifacts\v18-integration'
         $jumpPackage = Join-Path $plannerRoot 'planner-host'
         $integrationEnsurer = Join-Path $PSScriptRoot 'ensure-integration-planner.mjs'
@@ -610,7 +610,7 @@ function Initialize-PlannerPackage {
             throw 'The integration planner host is missing INTEGRATION-PLANNER-MANIFEST.json after packaging.'
         }
         $manifestIntegration = Get-Content -LiteralPath $manifestPathIntegration -Raw | ConvertFrom-Json
-        if ($manifestIntegration.buildId -cne 'reach-v18-integration-stage-03c') {
+        if ($manifestIntegration.buildId -cne 'reach-v18-integration-stage-03d') {
             throw "Incompatible integration planner host build id: $($manifestIntegration.buildId)."
         }
         $installedExeHash = ($manifest.Files | Where-Object Path -CEQ 'TheReachScreensaver.exe').SHA256

@@ -1,5 +1,6 @@
 // Technical measurements of the S2 ring-plane traversal candidate (headless, real renderer of the built candidate).
 //   node measure-s2.mjs [--build host-s2] [--only determinism,continuity,cells,seam,clearance,lifecycle,cold,perf] [--size 1920x1080] [--live 70]
+//        [--rebuilds 24] (lifecycle: corridor rebuilds, sampled after a forced collection every sixth)
 // Writes artifacts/v18-saturn-rings/reports/measure-s2-<build>.json. Headless results only: not native-host certification.
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -288,7 +289,7 @@ if (only.includes('lifecycle')) {
     const sample = async () => ({ ...(await page.js('(() => { const s = __saturn.stats(); return { geometries: s.geometries, textures: s.textures, programs: s.programs }; })()')),
       heapMB: (await session.cdp.call('Runtime.getHeapUsage', {}, page.sessionId)).usedSize / 1048576 });
     const rows = [await sample()];
-    for (let i = 0; i < 24; i++) {
+    for (let i = 0; i < Number(option('rebuilds', '24')); i++) {
       await patient(page, '__saturn.rebuild(60000)'); await at(page, 60 + (i % 6) * 15);
       if (i % 6 === 5) { await session.cdp.call('HeapProfiler.collectGarbage', {}, page.sessionId); rows.push(await sample()); }
     }

@@ -4,7 +4,7 @@ import { createReadStream, existsSync, readdirSync, readFileSync } from 'node:fs
 import { execFileSync } from 'node:child_process';
 import { relative, resolve, sep } from 'node:path';
 
-const expectedBuildId = 'reach-v18-integration-stage-03c';
+const expectedBuildId = 'reach-v18-integration-stage-03d';
 
 export { expectedBuildId };
 

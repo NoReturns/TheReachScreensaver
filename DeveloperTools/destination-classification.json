@@ -232,6 +232,10 @@
       "category": "sol-system",
       "subcategory": "moons"
     },
+    "saturn-rings": {
+      "category": "sol-system",
+      "subcategory": "planets"
+    },
     "mimas": {
       "category": "sol-system",
       "subcategory": "moons"
@@ -1182,6 +1186,10 @@
     }
   },
   "review": [
+    {
+      "id": "saturn-rings",
+      "note": "The A-ring traversal of Saturn shares Saturn's navigation anchor. Filed with Saturn under planets; there is no ring subcategory."
+    },
     {
       "id": "l-v16-mira",
       "note": "The destination includes Mira and its ultraviolet wake. Classified with the binary as a stellar system."

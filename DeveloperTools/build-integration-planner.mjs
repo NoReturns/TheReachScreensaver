@@ -58,6 +58,7 @@ await build({
     __REACH_V18_BATCH3__: 'true',
     __REACH_V18_INTEGRATION_CANDIDATE__: 'true',
     __REACH_V18_INTEGRATION_COMA__: 'true',
+    __REACH_V18_INTEGRATION_SATURN__: 'true',
   },
   build: { outDir: resolve(pending, 'dist'), emptyOutDir: false },
   plugins: [{ name: 'reach-integration-planner', enforce: 'pre',
