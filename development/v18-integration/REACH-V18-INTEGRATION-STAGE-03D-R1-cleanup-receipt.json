@@ -1,0 +1,100 @@
+{
+ "stage": "REACH-V18-INTEGRATION-STAGE-03D-R1",
+ "date": "2026-12-17",
+ "authorization": "Owner, Stage 03D-R1 closeout: remove the explicitly identified disposable artifacts (R1 record, Artifact retention, cleanup-eligible list); retain final builds, rollback packages and motion evidence.",
+ "removedDirectories": [
+  {
+   "path": "artifacts/v18-saturn-rings/host-s3dr1",
+   "files": 15,
+   "bytes": 129777742
+  },
+  {
+   "path": "artifacts/v18-saturn-rings/host-s3dr1b",
+   "files": 15,
+   "bytes": 129778382
+  },
+  {
+   "path": "artifacts/v18-integration/building-1797547468244",
+   "files": 84,
+   "bytes": 192966441
+  },
+  {
+   "path": "artifacts/v18-integration/stage03d-r1/probe300",
+   "files": 1,
+   "bytes": 1434
+  }
+ ],
+ "removedFrameLadders": [
+  {
+   "folder": "artifacts/v18-saturn-rings/captures/r1-sat02-03d",
+   "jpegFiles": 528,
+   "first": "f00000.jpg",
+   "last": "f00527.jpg",
+   "bytes": 113186001
+  },
+  {
+   "folder": "artifacts/v18-saturn-rings/captures/r1-sat02-r1",
+   "jpegFiles": 528,
+   "first": "f00000.jpg",
+   "last": "f00527.jpg",
+   "bytes": 113560540
+  },
+  {
+   "folder": "artifacts/v18-saturn-rings/captures/r1-ending-03d",
+   "jpegFiles": 720,
+   "first": "f00000.jpg",
+   "last": "f00719.jpg",
+   "bytes": 53332400
+  },
+  {
+   "folder": "artifacts/v18-saturn-rings/captures/r1-ending-r1",
+   "jpegFiles": 720,
+   "first": "f00000.jpg",
+   "last": "f00719.jpg",
+   "bytes": 107132835
+  },
+  {
+   "folder": "artifacts/v18-saturn-rings/captures/r1-ending-03d-held",
+   "jpegFiles": 720,
+   "first": "f00000.jpg",
+   "last": "f00719.jpg",
+   "bytes": 102990904
+  }
+ ],
+ "retained": [
+  {
+   "path": "artifacts/v18-saturn-rings/captures/r1-sat02-03d/r1-sat02-03d.mp4",
+   "sha256": "733b66eb4c329f0e0b208710728b07a96d45e7c36b18fc77d87f63f8bd4d9f0a",
+   "alsoKept": [
+    "record.json"
+   ]
+  },
+  {
+   "path": "artifacts/v18-saturn-rings/captures/r1-sat02-r1/r1-sat02-r1.mp4",
+   "sha256": "f7ebe7f2243e503e22ac9ed81e5c8754c021b669f40ea2954e6d6ba9c4db5398",
+   "alsoKept": [
+    "record.json"
+   ]
+  },
+  {
+   "path": "artifacts/v18-saturn-rings/captures/r1-ending-03d/r1-ending-03d.mp4",
+   "sha256": "694d7224680da55213629ad4ad8522180bd016bb9a4ba81cf57e49826342a99b",
+   "alsoKept": [
+    "record.json"
+   ]
+  },
+  {
+   "path": "artifacts/v18-saturn-rings/captures/r1-ending-r1/r1-ending-r1.mp4",
+   "sha256": "5a7394ae884a55552446e2cea81f6b58a73d2d9a84094872104d5f7e5977e7a0",
+   "alsoKept": [
+    "record.json"
+   ]
+  },
+  {
+   "path": "artifacts/v18-saturn-rings/captures/r1-ending-03d-held/r1-ending-03d-held.mp4",
+   "sha256": "cd1e4327975016e900950bc55f10a06d76c1d4dc194b34c240fe11c9c4be56a2",
+   "alsoKept": []
+  }
+ ],
+ "totalBytesRemoved": 942726679
+}

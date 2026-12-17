@@ -1,7 +1,10 @@
 # REACH-V18-INTEGRATION-STAGE-03D-R1: Saturn corrections after SAT-07
 
-**Status (17 December 2026):** implementation complete and validated with targeted checks. **Awaiting owner visual review.**
-Not accepted. Nothing was pushed.
+**Status (17 December 2026): CLOSED, accepted.**
+- **Owner visual acceptance:** granted for Stage 03D-R1.
+- **Aster technical acceptance:** granted with the documented limitations (see [Acceptance](#acceptance-and-closeout)).
+
+Nothing was pushed.
 
 SAT-07 native system stability is provisionally accepted (owner, 17 December). Owner visual acceptance of Stage 03D is still
 pending. R1 addresses four owner observations:
@@ -211,6 +214,47 @@ ends. The drift only shows when an observation is longer than 240 s, as in SAT-0
   - the fixture launcher with `-ObservationSeconds`.
 - The integration path, including the departure, has not been run past 240 s.
 
+## Acceptance and closeout
+
+**Accepted 17 December 2026.**
+- **Owner visual acceptance:** granted.
+- **Aster technical acceptance:** granted, with these documented limitations:
+  - The integration path has not been run past a 240 s observation, so the drift and the departure after a longer observation
+    are covered only by pose checks and the fixture (see [Integration replay](#integration-replay)).
+  - The particle statistics come from the CPU model; the clearance figure is from the real renderer.
+  - The R1 changes have not been run on the native host. SAT-07 native system stability, provisionally accepted on the 03D
+    candidate, is carried forward.
+  - Native endurance, memory and performance certification is not performed.
+
+**Carried to the post-integration polish pass** (no further Saturn changes in this stage):
+- the remaining minor visual issues;
+- the particle and layer wake-renewal mismatch (87 s against 29 s);
+- the drift's rate and direction, a presentation choice.
+
+**Mimas:** moon flybys without an observation stage are the itinerary design. Any change is a separate, itinerary-wide stage.
+
+**Local acceptance checkpoints** (never pushed):
+
+| Repository | Branch | Stage 03D | Stage 03D-R1 |
+|---|---|---|---|
+| Universe | `dev/2026-11-15-rendering-checkpoint` | `083c1ee` | `a892e27` |
+| Screensaver | `dev/2026-11-15-host-checkpoint` | `b95691f`, `04fad14` (SAT-07) | `1250c73` and this closeout commit |
+
+**Accepted builds:**
+- Integration candidate `artifacts/v18-integration/web`: package digest
+  `00c522dfd88581863264ee8bf8e95c544df7d8e3d2367f8e1ff1d3a1b2048bb5`.
+- Planner host `artifacts/v18-integration/planner-host`: package digest
+  `822147bbebaca098a43ea9eeb58928d6db165869b2be5640e0fba5a4bf6a441f`.
+- The build id stays `reach-v18-integration-stage-03d`.
+
+**Rollback:** the 03D candidate, under `artifacts/v18-integration/*-stage03d-candidate-261217`.
+
+**Cleanup:**
+- Done on owner authorization at closeout: 899 MiB removed.
+- Receipt: `REACH-V18-INTEGRATION-STAGE-03D-R1-cleanup-receipt.json`.
+- It records the four removed directories, the JPEG frame ladders removed from the five capture folders, and the SHA-256 of
+  every retained motion clip.
+
 ## Constraints kept
 
 - Treatment C parameters, the S1 rings and the accepted framing are unchanged:
@@ -287,13 +331,13 @@ Screensaver:
 **Evidence:** the `.mp4` files listed above; `artifacts/v18-integration/stage03d-r1/`;
 `artifacts/v18-saturn-rings/reports/measure-s2-host-s3dr1*.json`.
 
-**Cleanup-eligible, pending owner authorization:**
-- `artifacts/v18-saturn-rings/host-s3dr1` and `host-s3dr1b`: intermediate fixtures.
-- The JPEG frame ladders inside `artifacts/v18-saturn-rings/captures/`, about 550 MB. Keep the `.mp4` in each:
-  - `r1-sat02-03d`, `r1-sat02-r1`;
-  - `r1-ending-03d`, `r1-ending-r1`, `r1-ending-03d-held`.
-- `artifacts/v18-integration/building-1797547468244`: the remains of a failed build run without `--coma`.
-- `artifacts/v18-integration/stage03d-r1/probe300`: a rejected timing-override probe.
+**Removed at closeout** (owner authorization; see the cleanup receipt):
+- `artifacts/v18-saturn-rings/host-s3dr1` and `host-s3dr1b`;
+- `artifacts/v18-integration/building-1797547468244`;
+- `artifacts/v18-integration/stage03d-r1/probe300`;
+- the JPEG frame ladders of `r1-sat02-03d`, `r1-sat02-r1`, `r1-ending-03d`, `r1-ending-r1` and `r1-ending-03d-held`.
+
+The `.mp4` clip and `record.json` in each of those folders are kept.
 
 ## Risks and unverified points
 

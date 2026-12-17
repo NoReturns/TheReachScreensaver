@@ -1,9 +1,13 @@
 # REACH-V18-INTEGRATION-STAGE-03D: Saturn ring integration
 
-**Status (17 December 2026):** implementation complete. Headless validation passes. The SAT-07 native session ran on
-17 December (results below). **Awaiting owner visual feedback.** Not accepted. Nothing was pushed.
+**Status (17 December 2026): CLOSED through Stage 03D-R1.**
+- SAT-07 native system stability: provisionally accepted.
+- Owner visual acceptance and Aster technical acceptance: granted on the R1 corrections, with limitations documented in the R1
+  record.
 
-**Superseded for review by Stage 03D-R1** (`REACH-V18-INTEGRATION-STAGE-03D-R1-saturn-corrections.md`): owner feedback on
+Nothing was pushed.
+
+**Corrected and accepted as Stage 03D-R1** (`REACH-V18-INTEGRATION-STAGE-03D-R1-saturn-corrections.md`): owner feedback on
 particle motion, the end-of-sequence hold, Saturn's double halo and the Mimas stage. This 03D candidate is kept as the rollback
 baseline under `artifacts/v18-integration/*-stage03d-candidate-261217`.
 

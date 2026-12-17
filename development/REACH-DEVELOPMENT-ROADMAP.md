@@ -247,7 +247,33 @@ Implementation, route, timing and catalogue changes each need separate authoriza
 
   **Next: Stage 03D — Saturn ring integration** (Treatment C, below). Its starting baseline is the accepted Stage 03C candidate.
   See the [Batch 3 record](v18-batch03/README.md).
-- **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C selected; not production-integrated.**
+  **Stage 03D: Saturn ring integration (17 December 2026; closed through R1).**
+  - Built behind `__REACH_V18_INTEGRATION_SATURN__` on the 03C baseline (`BUILD_ID` reach-v18-integration-stage-03d).
+  - Every Saturn view in the integration build now draws the S1 rings.
+  - A new encounter, **Saturn — Through the A Ring** (`saturn-rings`, token 258), plays the Treatment C traversal. It sits
+    between Saturn and Mimas, giving **259 stops**, and shares Saturn's navigation anchor.
+  - SAT-01 to SAT-06 refinements are in.
+  - The SAT-07 native session on the owner's three displays: system stability provisionally accepted.
+  - Record: [REACH-V18-INTEGRATION-STAGE-03D-saturn-rings.md](v18-integration/REACH-V18-INTEGRATION-STAGE-03D-saturn-rings.md).
+
+  **Stage 03D-R1 (17 December 2026, accepted).** Owner visual acceptance and Aster technical acceptance, with documented
+  limitations. Corrections:
+  - SAT-02 particle motion: no looping about empty points, and spin scales with size.
+  - The traversal eases to rest, then drifts continuously for any observation length and hands over smoothly to the departure.
+  - Saturn's spherical atmosphere shell is removed on the S1 globe; it had formed a detached second halo.
+
+  Findings and limitations:
+  - **Mimas:** the skipped observation stage is the moon-flyby itinerary design, not a regression; unchanged.
+  - **Limitations:** the integration path has not been run past a 240 s observation; the R1 changes have not been run
+    natively; native endurance, memory and performance certification is not performed.
+
+  The remaining minor visual issues go to the **post-integration polish pass**. No further Saturn changes are in scope until
+  then.
+
+  The 03D candidate is kept as the rollback baseline. Checkpoints: Universe `083c1ee` and `a892e27`; Screensaver `b95691f`,
+  `04fad14`, `1250c73` and the closeout commit. Record:
+  [REACH-V18-INTEGRATION-STAGE-03D-R1-saturn-corrections.md](v18-integration/REACH-V18-INTEGRATION-STAGE-03D-R1-saturn-corrections.md).
+- **Saturn ring reconstruction - S1 and S2 isolated stages closed; Treatment C integrated in the V18 integration candidate (Stage 03D/03D-R1, accepted 17 December 2026).**
   Architecture audit: [REACH-V18-SATURN-RINGS-AUDIT-01](REACH-V18-SATURN-RINGS-AUDIT-01.md) (2026-12-15). Implementation
   records and evidence under `development/v18-saturn-rings/` (builds in `artifacts/v18-saturn-rings/`, outside Git).
   - **S1 (accepted foundation):** L0 radial τ(r) sheet + L1 B-ring sector swarms; headless gates and accepted build
@@ -256,8 +282,12 @@ Implementation, route, timing and catalogue changes each need separate authoriza
     treatments A/B/C. Owner selected **Treatment C**; A and B remain comparison candidates. Aster technical acceptance
     and deferred defects SAT-01–07: [v18-saturn-rings/S2/CLOSEOUT-01.md](v18-saturn-rings/S2/CLOSEOUT-01.md),
     [VERIFICATION-01](v18-saturn-rings/S2/VERIFICATION-01.md). Candidate build `host-s2` (`saturn-traverse` fixture).
-  - **Outstanding:** production `BodyRenderer` routing, native-host performance on the owner's three displays
-    (14,054,400 native pixels combined), installation, itinerary choreography, SAT-01–07 refinements. Chariklo rings
+  - **Outstanding:**
+    - the post-integration polish pass;
+    - native endurance and performance certification on the owner's three displays (14,054,400 native pixels combined);
+    - installation.
+
+    Stage 03D/03D-R1 closed `BodyRenderer` routing, itinerary choreography and SAT-01–07. Chariklo rings
     (Batch 2) stay unchanged and separate from Saturn code.
 - Route optimization and finale design follow once the roster is settled.
 
