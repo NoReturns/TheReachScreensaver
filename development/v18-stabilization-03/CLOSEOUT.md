@@ -59,10 +59,10 @@ Receipt: [native-migration-receipt.json](native-migration-receipt.json). Harness
 
 ## 7. Changed files and commits
 
-Recorded at closeout commit SHAs in `regression-results.json` after local commits on:
+Local commits (not pushed):
 
-- **Screensaver** `dev/2026-11-15-host-checkpoint`
-- **Universe** `dev/2026-11-15-rendering-checkpoint`
+- **Screensaver** `cf9b9512c84985123b568a19c6b69a57e3105067` on `dev/2026-11-15-host-checkpoint`
+- **Universe** `19541c2b8cc4cadbd4e1b3a63a20c8fa3888b2d6` on `dev/2026-11-15-rendering-checkpoint`
 
 ## Restrictions observed
 

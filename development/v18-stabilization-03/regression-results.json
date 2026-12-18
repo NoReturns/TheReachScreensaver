@@ -1,6 +1,10 @@
 {
   "taskId": "REACH-V18-STABILIZATION-03",
   "measuredAt": "2026-12-18",
+  "repositoryCheckpoints": {
+    "screensaver": "cf9b9512c84985123b568a19c6b69a57e3105067",
+    "universe": "19541c2b8cc4cadbd4e1b3a63a20c8fa3888b2d6"
+  },
   "suites": [
     { "id": "production_route_migration", "path": "development/v18-stabilization-03/production-route-migration.json", "verdict": "pass" },
     { "id": "migration_prep", "path": "development/v18-stabilization-03/migration-prep-results.json", "verdict": "pass_with_documented_gaps", "expectFail": 2 },
