@@ -470,9 +470,10 @@ try {
     $manifestHash = (Get-FileHash -LiteralPath $manifestPath).Hash
     $rc3Manifest = '57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA'
     $v18LocalRc1Manifest = 'DE2ED6B4757F8DDCA1FD4696EEE3C3532FA254798366843542AD865B2E46A92F'
-    $v18LocalRc2Manifest = '4BB95425704C4FD0B058C00AA3A5AC6EC5692C56196F42E0278ADF889F75CC0C'
+    $v18LocalRc2Manifest = 'C0D45463BE96AB15EE0732D19C713027402D72EC8DA8E2967D1610C8998AED07'
+    $v18LocalRc2PriorManifest = '4BB95425704C4FD0B058C00AA3A5AC6EC5692C56196F42E0278ADF889F75CC0C'
     if ($V18ProductionSuccessor -or $V18Integration) {
-        if ($manifestHash -notin @($rc3Manifest, $v18LocalRc1Manifest, $v18LocalRc2Manifest)) {
+        if ($manifestHash -notin @($rc3Manifest, $v18LocalRc1Manifest, $v18LocalRc2Manifest, $v18LocalRc2PriorManifest)) {
             throw 'The installed package is not V17.1 Local RC3 or V18 Local RC1/RC2.'
         }
     } elseif ($manifestHash -cne $rc3Manifest) {

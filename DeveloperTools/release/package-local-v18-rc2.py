@@ -84,9 +84,36 @@ if digest(kernel / 'positions.bin').lower() != json.loads((kernel / 'index.json'
     sys.exit('Kernel positions digest mismatch')
 if list(dist.rglob('*.bsp')):
     sys.exit('Unexpected BSP ephemeris in package')
-forbidden = [p for p in dist.rglob('*') if p.is_file() and ('cmb-journey' in p.as_posix().lower() or 'wmap' in p.name.lower())]
-if forbidden:
-    sys.exit('Excluded upgrade assets present: ' + ', '.join(str(p.relative_to(dist)) for p in forbidden[:5]))
+wmap_leaks = [p for p in dist.rglob('*') if p.is_file() and 'wmap' in p.name.lower()]
+if wmap_leaks:
+    sys.exit('WMAP-named files are not permitted in RC2 dist: ' + ', '.join(str(p.relative_to(dist)) for p in wmap_leaks[:5]))
+finale_names = ['cmb-512.f16', 'web.bin', 'web.json']
+accepted_sha256 = {
+    'cmb-512.f16': '100D659A4F1336FA2AA143E99AADEF96F4180B2967EEC03C5774082E7696DA31',
+    'web.bin': 'E438D98298F58E4DD5DF1025626660D60B7DD4DEA4DA58476F19819A530E5454',
+    'web.json': 'A9657AB7E0D8DDDF6F78A29B89434A54D15C7906588E9DBF0CDDC938BD975BC8',
+}
+cmb_dir = dist / 'cmb-journey'
+if not cmb_dir.is_dir():
+    sys.exit('Private RC2 requires dist/cmb-journey with accepted R3 finale assets')
+present = {p.name: p for p in cmb_dir.iterdir() if p.is_file()}
+extra = sorted(set(present) - set(finale_names))
+missing = [name for name in finale_names if name not in present]
+if missing or extra:
+    sys.exit('dist/cmb-journey must contain exactly ' + ', '.join(finale_names)
+             + (('; missing: ' + ', '.join(missing)) if missing else '')
+             + (('; extra: ' + ', '.join(extra)) if extra else ''))
+for name in finale_names:
+    if digest(present[name]) != accepted_sha256[name]:
+        sys.exit(f'Finale asset hash mismatch for cmb-journey/{name}')
+(provenance := dest / 'docs' / 'PRIVATE-FINALE-ASSET-SHA256.json').parent.mkdir(parents=True, exist_ok=True)
+provenance.write_text(json.dumps({
+    'schema': 'reach.v18-local-rc2-private-finale-assets.v1',
+    'nonDistributable': True,
+    'wmapRedistributionClearance': 'outstanding',
+    'reference': 'artifacts/v18-finale-03-private-local/dist/cmb-journey',
+    'files': {name: accepted_sha256[name] for name in finale_names},
+}, indent=2) + '\n', encoding='utf8')
 
 screensaver_head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=screensaver, text=True).strip()
 universe_head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=web, text=True).strip()
@@ -96,7 +123,8 @@ Build ID reach-v18-local-rc2. Production successor digest {manifest['packageDige
 Screensaver {screensaver_head}. Universe {universe_head}.
 win-x64 self-contained ReachLocal171 host. 259-stop REACH_PRODUCTION_ROUTE with V18 batches, Boötes, DESI Coma, Saturn rings, legacy Sloan Great Wall.
 FINALE-04 expedition lifecycle enabled: terminal stop → direct Earth return → integrated R3 cosmic-scale finale (2700/20/2700 s) → next expedition.
-Checkpoint migration from V17.1 metric journey on first launch. No WMAP redistribution; CMB R2 remains development-only.
+Checkpoint migration from V17.1 metric journey on first launch.
+Private-local dist/cmb-journey (cmb-512.f16, web.bin, web.json) matches accepted FINALE-03 candidate SHA-256. WMAP redistribution clearance outstanding; not for publication.
 """, encoding='utf8')
 (dest / 'RELEASE-NOTES.md').write_text("""# The Reach V18 Local RC2
 
@@ -106,7 +134,7 @@ Promotes accepted FINALE-04 over V18 Local RC1 while preserving owner settings, 
 Uses WebView2Local171 and the metric expedition key. V18 production successor route (259 destinations).
 Integrated cosmic-scale finale uses owner-local timing 2700 s outward, 20 s horizon, 2700 s return.
 
-Batch 11 CMB / WMAP redistribution packages remain excluded from this private install.
+Includes git-ignored WMAP-derived finale bytes under dist/cmb-journey for this owner only. Public-release and production-candidate packaging still exclude these assets. WMAP redistribution clearance outstanding.
 """, encoding='utf8')
 
 for option in [[], ['--check']]:

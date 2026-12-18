@@ -80,6 +80,7 @@ Test-Payload $p
 Test-Payload $t
 Test-Payload $rc3
 node DeveloperTools/release/verify-v18-local-rc2-timing.mjs "$p\docs\timing-v17.1.example.json"
+node DeveloperTools/release/verify-v18-local-rc2-finale-assets.mjs $p
 if (-not $Install) { Write-Host 'Preflight OK (use -Install to apply)'; return }
 Assert-Idle
 $journeyBackup = Join-Path $stage ('journey-backup-' + (Get-Date -Format 'yyyyMMddTHHmmssZ'))
@@ -98,6 +99,7 @@ try { Assert-Selected } catch {
   throw
 }
 Test-Payload $t
+node DeveloperTools/release/verify-v18-local-rc2-finale-assets.mjs $t
 foreach ($dir in $r.Backup, $r.MovedOriginal) {
   Test-Payload $dir
   $files = (Get-Content $r.Manifest -Raw | ConvertFrom-Json).Files
@@ -126,5 +128,8 @@ $metaLines = @(Get-Content "$t\RELEASE-METADATA.txt" -TotalCount 6)
   RollbackRc3Package = (Resolve-Path $rc3).Path
   ResetRequested = $false
   Task = 'REACH-V18-LOCAL-RC2'
-} | ConvertTo-Json -Depth 6 | Set-Content (Join-Path $stage 'installation.json') -Encoding utf8
+  FinaleAssetReference = 'artifacts/v18-finale-03-private-local/dist/cmb-journey'
+  FinaleAssets = (Get-Content "$p\docs\PRIVATE-FINALE-ASSET-SHA256.json" -Raw | ConvertFrom-Json).files
+} | ConvertTo-Json -Depth 6 | Set-Content (Join-Path $stage 'installation-summary.json') -Encoding utf8
+(Get-Content (Join-Path $stage 'installation-summary.json') -Raw) | Set-Content (Join-Path $stage 'installation.json') -Encoding utf8
 Write-Host 'Verified V18 Local RC2 installation and owner state'

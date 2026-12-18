@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { expectedBuildId, manifestCurrent, productionBundleDigest, productionBundleInputs, readJson } from '../production-candidate-provenance.mjs';
+import { assertFinaleAssetInputsPresent, FINALE_ASSET_NAMES, FINALE_ASSET_SOURCE_DIR } from '../release/v18-local-rc2-finale-assets.mjs';
 
 const repo = resolve(import.meta.dirname, '../..');
 const web = resolve(repo, '../Universe');
@@ -57,6 +58,11 @@ for (const file of ['index.json', 'positions.bin']) {
 }
 for (const rel of ['reach-smallbodies', 'reach-survey']) {
   cpSync(resolve(referenceDist, rel), resolve(distDir, rel), { recursive: true });
+}
+assertFinaleAssetInputsPresent();
+mkdirSync(resolve(distDir, 'cmb-journey'), { recursive: true });
+for (const file of FINALE_ASSET_NAMES) {
+  copyFileSync(resolve(FINALE_ASSET_SOURCE_DIR, file), resolve(distDir, 'cmb-journey', file));
 }
 
 const jump = JSON.parse(execFileSync(process.execPath, [
