@@ -3,9 +3,9 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const host = resolve(import.meta.dirname, '../..');
-const dist = resolve(host, 'artifacts/v18-integration/web/dist');
+const dist = resolve(process.argv[2] || resolve(host, 'artifacts/v18-integration/web/dist'));
 if (!existsSync(dist)) {
-  console.log(JSON.stringify({ taskId: 'REACH-V18-INTEGRATION-STAGE-03B', verdict: 'skip', reason: 'bundle not built', dist }, null, 2));
+  console.log(JSON.stringify({ taskId: 'REACH-V18-PAYLOAD-SCAN', verdict: 'skip', reason: 'bundle not built', dist }, null, 2));
   process.exit(0);
 }
 const forbiddenNames = [/dr8/i, /sdss.*astroML/i, /sloan.*population/i, /coma.*literature/i, /restricted-population/i];
@@ -28,5 +28,5 @@ const walk = dir => {
 };
 walk(dist);
 const verdict = hits.length === 0 ? 'PASS' : 'FAIL';
-console.log(JSON.stringify({ taskId: 'REACH-V18-INTEGRATION-STAGE-03B', verdict, dist, hits }, null, 2));
+console.log(JSON.stringify({ taskId: 'REACH-V18-PAYLOAD-SCAN', verdict, dist, hits }, null, 2));
 if (verdict === 'FAIL') process.exit(1);

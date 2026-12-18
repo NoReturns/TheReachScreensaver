@@ -1,6 +1,6 @@
 {
   "taskId": "REACH-V18-STABILIZATION-02-ROUTE-MIGRATION",
-  "measuredAt": "2026-12-18T15:23:29.596Z",
+  "measuredAt": "2026-12-18T15:51:55.171Z",
   "cases": [
     {
       "id": "stop_count_259",
@@ -16,8 +16,8 @@
     {
       "id": "kepler16_neighbours",
       "verdict": "pass",
-      "outbound": "star:c10818",
-      "inbound": "l-v16-red-rectangle",
+      "previousDestinationId": "star:c10818",
+      "nextDestinationId": "l-v16-red-rectangle",
       "index": 72,
       "note": "Batch 01 closeout cited l-m27; later insertions shifted inbound leg."
     },

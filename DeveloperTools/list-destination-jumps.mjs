@@ -8,6 +8,7 @@ const argv = process.argv.slice(2);
 const universe = argv[0] ? resolve(argv[0]) : resolve(here, '../../Universe');
 const flags = new Set(argv.slice(1).filter(a => a.startsWith('--')));
 const integration = flags.has('--integration');
+const productionSuccessor = flags.has('--production-successor');
 const planner = flags.has('--planner');
 const validate = flags.has('--validate');
 const timingPath = argv.slice(1).find(a => !a.startsWith('--'));
@@ -32,6 +33,13 @@ const defines = integration ? {
   __REACH_V18_BATCH2__: 'true',
   __REACH_V18_BATCH3__: 'true',
   __REACH_V18_INTEGRATION_CANDIDATE__: 'true',
+  __REACH_V18_INTEGRATION_COMA__: 'true',
+  __REACH_V18_INTEGRATION_SATURN__: 'true',
+} : productionSuccessor ? {
+  __REACH_V18_BATCH1__: 'true',
+  __REACH_V18_BATCH2__: 'true',
+  __REACH_V18_BATCH3__: 'true',
+  __REACH_V18_PRODUCTION_SUCCESSOR__: 'true',
   __REACH_V18_INTEGRATION_COMA__: 'true',
   __REACH_V18_INTEGRATION_SATURN__: 'true',
 } : undefined;
@@ -77,7 +85,8 @@ function plannerDistanceKm(id) {
 
 const jumpById = new Map(REACH_DESTINATION_JUMP_STOPS.map((stop, index) => [stop.id, index]));
 const routeStops = REACH_PRODUCTION_ROUTE.stops;
-const expectedStopCount = integration ? REACH_V18_SUCCESSOR_STOP_COUNT : routeStops.length;
+const successorRoute = integration || productionSuccessor;
+const expectedStopCount = successorRoute ? REACH_V18_SUCCESSOR_STOP_COUNT : routeStops.length;
 
 if (routeStops.length !== expectedStopCount) {
   throw new Error(`Itinerary stop count ${routeStops.length} does not match expected ${expectedStopCount}.`);
@@ -99,14 +108,14 @@ const stops = routeStops.map((stop, journeyIndex) => ({
   index: jumpById.get(stop.id),
   id: stop.id,
   token: String(jumpById.get(stop.id)),
-  content: integration ? 'V18 integration' : `V${REACH_PRODUCTION_ROUTE.version} production`,
+  content: integration ? 'V18 integration' : productionSuccessor ? 'V18 production successor' : `V${REACH_PRODUCTION_ROUTE.version} production`,
   name: stop.label ?? stop.id.replace(/(^|[-:])([a-z])/g,
     (_, separator, letter) => `${separator === ':' ? ' ' : separator}${letter.toUpperCase()}`),
   fromSupported: destinationRef(stop).kind !== 'landmark',
 }));
 
 let development = [];
-if (!integration) {
+if (!successorRoute) {
   const stages = [...[1, 2, 3, 4].map(stage => [`v9-stage${stage}`, `V9 stage ${stage} DEV`]),
     ['v10-stage1', 'V10 stage 1 DEV'], ['v10-stage2', 'V10 stage 2 DEV'], ['v10-stage3', 'V10 stage 3 DEV'],
     ...[1, 2, 3].map(stage => [`v11-stage${stage}`, `V11 stage ${stage} DEV`])];
@@ -134,9 +143,9 @@ if (integration) development.push({ id: 'cmb-journey', name: 'Cosmic Microwave B
   content: 'V18 Batch 11 DEV', token: 'cmb-journey' });
 
 const { recipes, reviewOrder: audit02ReviewOrder, REACH_TIMING_LIMITS, localProductionTiming } = module.exports;
-const reviewOrder = integration ? routeStops.map(s => s.id) : audit02ReviewOrder;
+const reviewOrder = successorRoute ? routeStops.map(s => s.id) : audit02ReviewOrder;
 
-const timer = planner && !integration ? localProductionTiming() : undefined;
+const timer = planner && !successorRoute ? localProductionTiming() : undefined;
 let timing = planner ? JSON.parse(readFileSync(resolve(universe, 'src/reach/ReachTimingDefaults.json'), 'utf8')) : undefined;
 if (timingPath && existsSync(timingPath)) {
   try {
@@ -154,9 +163,9 @@ if (planner) {
   for (const stop of stops) {
     stop.registryName = stop.name;
     stop.name = labels[stop.id] ?? stop.name;
-    stop.content = integration ? 'reach-v18-integration-stage-03d' : 'V17.1 production';
+    stop.content = integration ? 'reach-v18-integration-stage-03d' : productionSuccessor ? 'reach-v18-production-successor' : 'V17.1 production';
   }
-  if (!integration) stops.sort((a, b) => audit02ReviewOrder.indexOf(a.id) - audit02ReviewOrder.indexOf(b.id));
+  if (!successorRoute) stops.sort((a, b) => audit02ReviewOrder.indexOf(a.id) - audit02ReviewOrder.indexOf(b.id));
 }
 
 function integrationDefaultChannel(destinationId, revisions) {
@@ -189,7 +198,7 @@ const review = stops.flatMap(stop => {
       });
     }
   }
-  const pin = !integration ? timer?.selectRecipe(stop.id) : null;
+  const pin = !successorRoute ? timer?.selectRecipe(stop.id) : null;
   if (pin) {
     const preferred = revisions.get(pin.revision);
     if (!preferred || preferred.key !== recipes.recipeKey(pin)) throw new Error('Missing preferred recipe ' + stop.id);
@@ -244,8 +253,8 @@ const integrationChecks = integration ? Object.fromEntries([
 })) : undefined;
 
 process.stdout.write(JSON.stringify({
-  mode: integration ? 'v18-integration' : 'production',
-  buildId: integration ? 'reach-v18-integration-stage-03d' : 'reach-v17.1-planner',
+  mode: integration ? 'v18-integration' : productionSuccessor ? 'v18-production-successor' : 'production',
+  buildId: integration ? 'reach-v18-integration-stage-03d' : productionSuccessor ? 'reach-v18-production-candidate-stabilization-03' : 'reach-v17.1-planner',
   expectedStopCount,
   version: REACH_PRODUCTION_ROUTE.version,
   jumpStopCount: REACH_DESTINATION_JUMP_STOPS.length,

@@ -11,10 +11,10 @@ Batch 01 closeout and `DeveloperTools/v18-batch01/validate.mjs` recorded neighbo
 
 Measured on the distance-ordered integration catalogue (`list-destination-jumps.mjs --integration`, 2026-12-18):
 
-| Direction | Stop id | Display |
-|-----------|---------|---------|
-| Outbound | `star:c10818` | Stellar gateway (unchanged) |
-| Inbound | `l-v16-red-rectangle` | Red Rectangle Nebula |
+| Field | Destination id |
+|-------|------------------|
+| `previousDestinationId` | `star:c10818` |
+| `nextDestinationId` | `l-v16-red-rectangle` |
 
 Index **72** on the 259-stop route: `… → star:c10818 → l-v18-kepler16 → l-v16-red-rectangle → …`
 

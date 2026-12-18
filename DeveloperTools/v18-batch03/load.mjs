@@ -13,6 +13,7 @@ export async function load(files, batch = 3, integration = {}) {
       __REACH_V18_BATCH2__: String(batch > 1),
       __REACH_V18_BATCH3__: String(batch > 2),
       __REACH_V18_INTEGRATION_CANDIDATE__: String(integration.candidate ?? false),
+      __REACH_V18_PRODUCTION_SUCCESSOR__: String(integration.productionSuccessor ?? false),
       __REACH_V18_INTEGRATION_COMA__: String(integration.coma ?? false),
       __REACH_V18_INTEGRATION_SATURN__: String(integration.saturn ?? false),
     } },

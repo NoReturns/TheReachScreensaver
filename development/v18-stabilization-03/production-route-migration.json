@@ -1,0 +1,49 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-03-PRODUCTION-ROUTE-MIGRATION",
+  "cases": [
+    {
+      "id": "production_route_259_reordered",
+      "verdict": "pass",
+      "stopCount": 259,
+      "dhOrderDiffers": true
+    },
+    {
+      "id": "baseline_multiset_preserved",
+      "verdict": "pass",
+      "baseline": 250,
+      "production": 259
+    },
+    {
+      "id": "fixture_production_halley-dwell-250",
+      "verdict": "pass",
+      "routeIndex": 33
+    },
+    {
+      "id": "fixture_production_iapetus-departure-halley-250",
+      "verdict": "pass",
+      "routeIndex": 31
+    },
+    {
+      "id": "fixture_production_star-c83130-departure-hr8799-250",
+      "verdict": "pass",
+      "routeIndex": 64
+    },
+    {
+      "id": "fixture_production_star-c10818-departure-m27-250",
+      "verdict": "pass",
+      "routeIndex": 71
+    },
+    {
+      "id": "fixture_production_ngc4676-departure-coma-258_static",
+      "verdict": "pass",
+      "restored": false,
+      "reason": "Expected skip: 258-stop snapshot vs 259-stop Saturn successor"
+    },
+    {
+      "id": "fixture_production_ngc4676_transitional_live",
+      "verdict": "pass",
+      "routeIndex": 243
+    }
+  ],
+  "verdict": "pass"
+}

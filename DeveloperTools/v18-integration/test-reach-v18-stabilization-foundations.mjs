@@ -35,7 +35,7 @@ try {
   const ki = ids.indexOf('l-v18-kepler16');
   assert.equal(ids[ki - 1], 'star:c10818');
   assert.equal(ids[ki + 1], 'l-v16-red-rectangle');
-  pass('kepler16_neighbours', { outbound: 'star:c10818', inbound: 'l-v16-red-rectangle', index: ki,
+  pass('kepler16_neighbours', { previousDestinationId: 'star:c10818', nextDestinationId: 'l-v16-red-rectangle', index: ki,
     note: 'Batch 01 closeout cited l-m27; later insertions shifted inbound leg.' });
 } catch (e) { fail('kepler16_neighbours', { error: e.message }); }
 

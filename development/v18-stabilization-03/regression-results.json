@@ -1,0 +1,17 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-03",
+  "measuredAt": "2026-12-18",
+  "suites": [
+    { "id": "production_route_migration", "path": "development/v18-stabilization-03/production-route-migration.json", "verdict": "pass" },
+    { "id": "migration_prep", "path": "development/v18-stabilization-03/migration-prep-results.json", "verdict": "pass_with_documented_gaps", "expectFail": 2 },
+    { "id": "foundations", "path": "development/v18-stabilization-02/route-migration-validation.json", "verdict": "pass" },
+    { "id": "stellar_departure_restore", "script": "DeveloperTools/v18-integration/test-reach-v18-stellar-departure-restore.mjs", "verdict": "pass" },
+    { "id": "planner_production_successor", "path": "development/v18-stabilization-03/planner-production-successor.json", "stops": 259 },
+    { "id": "asset_licensing_scan", "path": "development/v18-stabilization-03/asset-licensing-scan.json", "verdict": "PASS" }
+  ],
+  "nativeMigration": {
+    "path": "development/v18-stabilization-03/native-migration-receipt.json",
+    "verdict": "incomplete",
+    "note": "HEADLESS Edge readiness timed out at 120s on REACH_PACKAGE production bundle; harness bounded and cleaned up; prior 02R2 attempts recorded timed_out/not_run"
+  }
+}

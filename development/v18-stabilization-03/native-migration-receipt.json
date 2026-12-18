@@ -1,0 +1,35 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-03",
+  "method": "isolated_edge_cdp_localstorage",
+  "bundle": "C:\\Storage\\Screensaver\\artifacts\\v18-production-candidate\\web",
+  "priorAttempts": [
+    {
+      "taskId": "REACH-V18-STABILIZATION-02R2",
+      "verdict": "not_run",
+      "note": "360s readiness poll timed out; five hung Edge/Node processes killed by owner"
+    },
+    {
+      "taskId": "REACH-V18-INTEGRATION-STAGE-02B",
+      "verdict": "incomplete",
+      "note": "recorded as pass in error before timeout correction"
+    }
+  ],
+  "bounds": {
+    "readinessMs": 120000,
+    "launchMs": 25000,
+    "shutdownMs": 15000
+  },
+  "cases": [
+    {
+      "id": "native_persistence_harness",
+      "classification": "INCOMPLETE",
+      "error": "Timed out: reach ready migrate"
+    }
+  ],
+  "stopCount": {
+    "baseline": 250,
+    "production": 259,
+    "halleyIndexProduction": 33
+  },
+  "verdict": "incomplete"
+}

@@ -1,0 +1,42 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-03",
+  "buildId": "reach-v18-production-candidate-stabilization-03",
+  "route": {
+    "id": "local:v17-1",
+    "version": 10,
+    "stopCount": 259,
+    "source": "REACH_PRODUCTION_ROUTE with __REACH_V18_BATCH1–3__, __REACH_V18_PRODUCTION_SUCCESSOR__, Coma, Saturn traversal",
+    "order": "Production V16 insertion order + V18 placements (distance-ordered catalogue); differs from D–H integration planner order"
+  },
+  "compileFlags": {
+    "productionSuccessor": true,
+    "integrationCandidate": false,
+    "integrationComa": true,
+    "integrationSaturn": true,
+    "local171": false,
+    "reachPackage": true
+  },
+  "recipeChannel": "accepted (extended via PRODUCTION_SUCCESSOR_ACCEPTED + promotion to accepted status)",
+  "promotedRevisions": [
+    { "destinationId": "l-v18-trappist1", "acceptedRevision": 1 },
+    { "destinationId": "l-v18-wd1856", "acceptedRevision": 1 },
+    { "destinationId": "l-v18-kepler16", "acceptedRevision": 1 },
+    { "destinationId": "hyperion", "acceptedRevision": 1 },
+    { "destinationId": "didymos", "acceptedRevision": 1 },
+    { "destinationId": "chariklo", "acceptedRevision": 1 },
+    { "destinationId": "atlas3i", "acceptedRevision": 1 },
+    { "destinationId": "l-v14-bootes", "acceptedRevision": 3 },
+    { "destinationId": "l-v18-coma", "acceptedRevision": 1 },
+    { "destinationId": "saturn-rings", "acceptedRevision": 1 },
+    { "destinationId": "sun", "acceptedRevision": 2 },
+    { "destinationId": "star:c80155", "acceptedRevision": 2 },
+    { "destinationId": "star:c15247", "acceptedRevision": 1 },
+    { "destinationId": "star:c29786", "acceptedRevision": 1 }
+  ],
+  "retainedLegacy": [
+    { "destinationId": "l-v14-sloan", "policy": "V17.1 production revision until DR8 redistribution cleared (OBL-002)" }
+  ],
+  "runtimeGates": "REACH_V18_SUCCESSOR_RUNTIME activates stellar host, survey, and Saturn-adjacent features without integration-candidate planner flag",
+  "excludedFromBundle": ["cmb-journey finale tree", "uncleared Sloan DR8 / WMAP distributable packs"],
+  "preservedIntegrationBuild": "artifacts/v18-integration/web (reach-v18-integration-stage-03d) unchanged"
+}

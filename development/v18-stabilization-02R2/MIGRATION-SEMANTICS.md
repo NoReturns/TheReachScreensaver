@@ -8,7 +8,7 @@
 Migration runs at parse/restore time when all of the following hold:
 
 - Route is the metric expedition (`reach-comoving-chord-v1`), itinerary `local:v17-1`, version `10`.
-- Active stop list is a **subsequence expansion** of the 250-stop `ReachAudit02Order.json` baseline (every baseline id appears in order; additional ids may be inserted).
+- Active stop list is a **metric successor** of the 250-stop baseline: strict subsequence insertions (integration D–H) **or** baseline multiset with reordered production catalogue (STABILIZATION-03 — see `development/v18-stabilization-03/MIGRATION-SEMANTICS.md`).
 - Saved checkpoint `cycleItineraryVersion` equals route version `10` (no silent version bump).
 - Saved `schema` is `2` with valid timing, simulation, camera, and odometer fields.
 
