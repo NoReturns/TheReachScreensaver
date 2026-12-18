@@ -1,6 +1,7 @@
 # CMB journey, revision 2
 
-Date: 2026-12-18. Development only. **Awaiting owner visual acceptance.**
+Date: 2026-12-18. Development only. **Owner visual acceptance granted**; open requirements and the deferred
+refinement are in [ACCEPTANCE.md](ACCEPTANCE.md).
 
 Owner direction: keep the screensaver's own departure and flight, go to its furthest destination, zoom out from there to the
 filaments, slowly overlay the measured CMB, then zoom out a little to the particle horizon. Revision 1 (`../journey`) was a

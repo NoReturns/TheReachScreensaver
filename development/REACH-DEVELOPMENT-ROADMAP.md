@@ -289,7 +289,18 @@ Implementation, route, timing and catalogue changes each need separate authoriza
 
     Stage 03D/03D-R1 closed `BodyRenderer` routing, itinerary choreography and SAT-01–07. Chariklo rings
     (Batch 2) stay unchanged and separate from Saturn code.
-- Route optimization and finale design follow once the roster is settled.
+- **Batch 11 - CMB journey, revision 2 (18 December 2026): owner visual acceptance granted; development only.**
+  The owner accepted the revised cosmic web, the CMB, the particle horizon and the illustrative fog outside it. It runs from the
+  planner's CMB [DEV] entry. It is not a route stop and is not in production.
+  - **Deferred refinement:** the intended finale is one continuous zoom-out from Sol through progressively larger astronomical
+    scales to the CMB and particle horizon, without a dedicated J0313-1806 observation stop. The current journey is accepted
+    despite this discrepancy and is not to be changed without a new authorized stage.
+  - **Technical validation open:** native fullscreen run and memory measurement of the accepted build, mouse and key exit, long
+    sessions, flight hitches.
+  - **Licensing open, blocks release:** written confirmation that the WMAP nine-year ILC map may be redistributed. Its derived
+    assets stay out of Git until then.
+  - Record: [ACCEPTANCE.md](v18-batch11-stage04/finale/ACCEPTANCE.md).
+- Route optimization and finale design follow once the roster is settled. The finale direction is the continuous zoom-out above.
 
 ### Stellar photosphere — S1 and S2 closed (isolated); V18 stellar feature freeze; not production-integrated
 
