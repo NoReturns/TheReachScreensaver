@@ -81,6 +81,7 @@ Not run in native fullscreen since this change.
 ## Fallback and artifacts
 
 - Revision 1: tag `v18-cmb-journey-r1-fallback`, host `artifacts/v18-integration/planner-host-cmb-r1-fallback-261218`.
-- Canonical host: `artifacts/v18-integration/planner-host`.
+- Accepted host, preserved: `artifacts/v18-integration/planner-host-cmb-r2-accepted-261218`. Checksums: [accepted-host.sha256](accepted-host.sha256).
+- Working host, used by the launcher: `artifacts/v18-integration/planner-host`. The next planner build replaces it.
 - Evidence: `artifacts/v18-integration/cmb-journey/{play-r2c,s7,s8,window-r2,native-r2,play-r3,s9,s10}`.
 - Disposable, not deleted: `cmb-journey/{f1,f2,f3,f4,f5,f6,play-r2,play-r2b}` and `artifacts/v18-integration/building-planner-*`.

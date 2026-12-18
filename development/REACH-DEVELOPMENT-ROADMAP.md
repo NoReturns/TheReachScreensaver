@@ -299,6 +299,7 @@ Implementation, route, timing and catalogue changes each need separate authoriza
     sessions, flight hitches.
   - **Licensing open, blocks release:** written confirmation that the WMAP nine-year ILC map may be redistributed. Its derived
     assets stay out of Git until then.
+  - Accepted build, preserved and verified: `artifacts/v18-integration/planner-host-cmb-r2-accepted-261218`.
   - Record: [ACCEPTANCE.md](v18-batch11-stage04/finale/ACCEPTANCE.md).
 - Route optimization and finale design follow once the roster is settled. The finale direction is the continuous zoom-out above.
 
