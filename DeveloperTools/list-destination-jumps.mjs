@@ -129,6 +129,10 @@ if (!integration) {
   }
 }
 
+// Development only: the Batch 11 scale journey from Sol. It is not a stop, so the itinerary, jump tokens and checkpoints are unchanged.
+if (integration) development.push({ id: 'cmb-journey', name: 'Cosmic Microwave Background — Scale Journey from Sol',
+  content: 'V18 Batch 11 DEV', token: 'cmb-journey' });
+
 const { recipes, reviewOrder: audit02ReviewOrder, REACH_TIMING_LIMITS, localProductionTiming } = module.exports;
 const reviewOrder = integration ? routeStops.map(s => s.id) : audit02ReviewOrder;
 

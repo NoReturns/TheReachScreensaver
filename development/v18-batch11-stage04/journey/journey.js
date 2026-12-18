@@ -18,12 +18,18 @@ const route=V18_PLACEMENTS.reduce((ids,p)=>{
 if(route.length!==259||route.at(-1)!=='l-v14-herculesa'||!REACH_CONSOLIDATED_CATALOGUE)throw Error('frozen roster')
 
 const V=T.Vector3,MPC=1e6,S=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)}
-const renderer=new T.WebGLRenderer({preserveDrawingBuffer:true,antialias:false})
+// The Reach host page supplies canvas#scene; the headless fixture page has none and reads its pixels back.
+const hosted=document.getElementById('scene')
+const renderer=new T.WebGLRenderer(hosted?{canvas:hosted,antialias:false,alpha:false,powerPreference:'high-performance'}:{preserveDrawingBuffer:true,antialias:false})
 const gl=renderer.getContext(),limit=Math.min(512,gl.getParameter(gl.ALIASED_POINT_SIZE_RANGE)[1])
 const scene=new T.Scene(),screen=new T.Scene(),camera=new T.PerspectiveCamera(50,16/9,1e-7,1e13)
-// The whole view (every display together) at reduced size: its mean web column normalises all slices alike.
+// The reviewed 16:9 view at reduced size. Its mean web column normalises every slice alike, so a wide
+// panorama keeps the contrast the 16:9 view was tuned for.
 const overview=new T.PerspectiveCamera(50,16/9,1e-7,1e13),OVERVIEW_W=640
-let W,H,pad=0,total=0,target,webTarget,meanTarget,tone,sky,skyPass,layers=[],clouds=[],pixels,index
+// Pixel sizes and fluxes were tuned at 720 lines. P = lines of the whole view / 720 keeps the same angular
+// size and surface brightness at any resolution.
+const LINES=720
+let W,H,P=1,pad=0,total=0,target,webTarget,meanTarget,tone,sky,skyPass,layers=[],clouds=[],pixels,index
 const webScene=new T.Scene()
 
 /* ---------------------------------------------------------------- points */
@@ -31,7 +37,7 @@ const webScene=new T.Scene()
 // from a Sol-centred eye, so precision follows the camera's own scale.
 const VERT=`
 attribute float flux;attribute vec3 tint;attribute vec3 axisA,axisB,axisC;attribute float gid;
-uniform vec3 eye;uniform float post,F,gain,gamma,sigma0,maxPx,front,peakMax,nearR,redden,cut,blurPx,capPx;
+uniform vec3 eye;uniform float px2,post,F,gain,gamma,sigma0,maxPx,front,peakMax,nearR,redden,cut,blurPx,capPx;
 uniform vec4 cloudId,cloudW;uniform vec2 band;
 varying vec3 vCol;varying vec3 vInv;varying float vSize;
 void main(){
@@ -64,7 +70,7 @@ void main(){
   #ifdef STAR
    phi=pow(phi,gamma)*post;s0*=1.+.42*log2(1.+phi); // fades act after the exposure curve
   #endif
-  float peak=phi;
+  float peak=phi*px2;
   peak*=smoothstep(nearR*2.,nearR*6.,r);
  #endif
  mat2 Sg=mat2(s0*s0,0.,0.,s0*s0)+outerProduct(pa,pa)+outerProduct(pb,pb)+outerProduct(pe,pe);
@@ -110,13 +116,13 @@ function layer(name,n,fill,kind,u={}){
  const A=new Float32Array(n*3),B=new Float32Array(n*3),C=new Float32Array(n*3),gid=new Float32Array(n).fill(-1)
  fill({pos,flux,tint,A,B,C,gid})
  for(const [k,a,s] of [['position',pos,3],['flux',flux,1],['tint',tint,3],['axisA',A,3],['axisB',B,3],['axisC',C,3],['gid',gid,1]])g.setAttribute(k,new T.BufferAttribute(a,s))
- const uniforms={post:{value:1},eye:{value:new V()},F:{value:1},gain:{value:1},gamma:{value:1},sigma0:{value:.62},maxPx:{value:limit},front:{value:1e12},
+ const uniforms={px2:{value:1},post:{value:1},eye:{value:new V()},F:{value:1},gain:{value:1},gamma:{value:1},sigma0:{value:.62},maxPx:{value:limit},front:{value:1e12},
   peakMax:{value:2},nearR:{value:0},blurPx:{value:1e9},capPx:{value:1e9},redden:{value:0},cut:{value:1e12},band:{value:new T.Vector2(-2,-1)},
   cloudId:{value:new T.Vector4(-9,-9,-9,-9)},cloudW:{value:new T.Vector4()}}
  for(const k in u)uniforms[k].value=u[k]
  const m=new T.ShaderMaterial({vertexShader:VERT,fragmentShader:FRAG,uniforms,defines:{[kind]:1},
   transparent:true,depthTest:false,depthWrite:false,blending:T.AdditiveBlending})
- const p=new T.Points(g,m);p.frustumCulled=false;p.name=name;(kind==='SURFACE'?webScene:scene).add(p);layers.push(p)
+ const p=new T.Points(g,m);p.frustumCulled=false;p.name=name;p.userData={sigma0:uniforms.sigma0.value,capPx:uniforms.capPx.value,maxPx:uniforms.maxPx.value,blurPx:uniforms.blurPx.value};(kind==='SURFACE'?webScene:scene).add(p);layers.push(p)
  return p
 }
 const BV=[[-.3,.62,.71,1],[0,.80,.85,1],[.3,.95,.95,1],[.6,1,.95,.86],[.9,1,.87,.70],[1.2,1,.79,.56],[1.7,1,.68,.42]]
@@ -234,14 +240,14 @@ function microwaveSky(full,coarse){
  const toGal=new T.Matrix3().set(...GAL_X.toArray(),...GAL_Y.toArray(),...GAL_NORTH.toArray())
  const m=new T.ShaderMaterial({uniforms:{full:{value:full},coarse:{value:coarse},toGal:{value:toGal},
   proj:{value:new T.Matrix4()},rot:{value:new T.Matrix3()},eye:{value:new V()},glow:{value:0},focus:{value:0},
-  cold:{value:new V(...PALETTE.cold)},mid:{value:new V(...PALETTE.mid)},hot:{value:new V(...PALETTE.hot)},size:{value:new T.Vector2()}},
+  cold:{value:new V(...PALETTE.cold)},mid:{value:new V(...PALETTE.mid)},hot:{value:new V(...PALETTE.hot)},size:{value:new T.Vector2()},pad:{value:0}},
   depthTest:false,depthWrite:false,
   vertexShader:'void main(){gl_Position=vec4(position.xy,0.,1.);}',
   fragmentShader:`uniform samplerCube full,coarse;uniform mat3 toGal,rot;uniform mat4 proj;uniform vec3 eye,cold,mid,hot;
-  uniform float glow,focus;uniform vec2 size;
+  uniform float glow,focus,pad;uniform vec2 size;
   void main(){
    // View ray from the projection terms directly (an inverse at extreme near/far loses precision).
-   vec2 ndc=gl_FragCoord.xy/size*2.-1.;
+   vec2 ndc=(gl_FragCoord.xy+pad)/size*2.-1.;
    vec3 d=normalize(rot*vec3((ndc.x+proj[2][0])/proj[0][0],(ndc.y+proj[2][1])/proj[1][1],-1.));
    // Ray from the eye to the Sol-centred last-scattering sphere (Gpc): true parallax, no drawn edge.
    float b=dot(eye,d),t=-b+sqrt(b*b-dot(eye,eye)+${(LAST_SCATTERING_GPC**2).toFixed(4)});
@@ -261,22 +267,24 @@ function microwaveSky(full,coarse){
 }
 
 /* ---------------------------------------------------------------- frame */
+// w,h: canvas pixels. slice (optional) places them in a larger view: {total,totalH,x,y,pad}, same pixels.
 function size(w,h,slice){
  W=w;H=h;pad=slice?.pad||0;total=slice?.total||w
- renderer.setSize(W,H);target?.dispose();webTarget?.dispose();meanTarget?.dispose()
- target=new T.WebGLRenderTarget(W+2*pad,H+2*pad,{type:T.HalfFloatType,depthBuffer:false})
- // Web column density. Its own mip chain gives the frame mean, which normalises the contrast curve.
- webTarget=new T.WebGLRenderTarget(W+2*pad,H+2*pad,{type:T.HalfFloatType,depthBuffer:false})
- meanTarget=new T.WebGLRenderTarget(OVERVIEW_W,Math.round(OVERVIEW_W*H/total),{type:T.HalfFloatType,depthBuffer:false,generateMipmaps:true,minFilter:T.LinearMipmapLinearFilter})
- overview.aspect=total/H;overview.updateProjectionMatrix()
- camera.aspect=total/H
- if(slice)camera.setViewOffset(total,H,(slice.x||0)-pad,-pad,W+2*pad,H+2*pad);else camera.clearViewOffset()
- camera.updateProjectionMatrix();pixels=new Uint8Array(W*H*4)
- if(tone){const u=tone.uniforms;u.field.value=target.texture;u.web.value=webTarget.texture;u.mean.value=meanTarget.texture;u.pad.value=pad}
+ const totalH=slice?.totalH||h;P=totalH/LINES
+ renderer.setSize(W,H,!hosted);target?.dispose();webTarget?.dispose();meanTarget??=new T.WebGLRenderTarget(OVERVIEW_W,OVERVIEW_W*9/16,
+  {type:T.HalfFloatType,depthBuffer:false,generateMipmaps:true,minFilter:T.LinearMipmapLinearFilter})
+ // Points are clipped by their centre. The viewport (not the target) is padded, so a splat centred on the
+ // neighbouring display still draws here, at no extra pixel cost.
+ const make=()=>{const t=new T.WebGLRenderTarget(W,H,{type:T.HalfFloatType,depthBuffer:false});t.viewport.set(-pad,-pad,W+2*pad,H+2*pad);return t}
+ target=make();webTarget=make() // scene light; web column density
+ camera.aspect=total/totalH
+ if(slice)camera.setViewOffset(total,totalH,(slice.x||0)-pad,(slice.y||0)-pad,W+2*pad,H+2*pad);else camera.clearViewOffset()
+ camera.updateProjectionMatrix();pixels=hosted?null:new Uint8Array(W*H*4)
+ if(tone){const u=tone.uniforms;u.field.value=target.texture;u.web.value=webTarget.texture}
 }
-async function setup(w=1280,h=720){
+async function setup(w=1280,h=720,slice){
  const t0=performance.now()
- size(w,h)
+ size(w,h,slice)
  index=new GalaxyIndex(undefined,true,true);const universe=new FarUniverse(),[web,deep]=universe.tiers
  const tData=performance.now()-t0
  await stars()
@@ -289,18 +297,18 @@ async function setup(w=1280,h=720){
  far(deep,'groups-deep','CLOUD',0,{nearR:30*MPC,redden:1,peakMax:1,cut:FIRST_GALAXIES_GPC*1e9},[1,.9,.78])
  far(deep,'web-deep','SURFACE',90*MPC,{nearR:90*MPC,maxPx:220,capPx:8,cut:FIRST_GALAXIES_GPC*1e9},DEEP)
  const t1=performance.now()
- const get=async f=>(await fetch('/assets/'+f)).arrayBuffer()
+ const get=async f=>(await fetch((hosted?'/cmb-journey/':'/assets/')+f)).arrayBuffer()
  const [full,coarse]=await Promise.all([get('cmb-512.f16'),get('cmb-coarse-96.f16')])
  sky={full:cube(full,512),coarse:cube(coarse,96),bytes:full.byteLength+coarse.byteLength}
  skyPass=microwaveSky(sky.full,sky.coarse);scene.add(skyPass)
- tone=new T.ShaderMaterial({uniforms:{field:{value:target.texture},web:{value:webTarget.texture},mean:{value:meanTarget.texture},pad:{value:pad},top:{value:Math.floor(Math.log2(OVERVIEW_W))},
+ tone=new T.ShaderMaterial({uniforms:{field:{value:target.texture},web:{value:webTarget.texture},mean:{value:meanTarget.texture},top:{value:Math.floor(Math.log2(OVERVIEW_W))},
   webVis:{value:0},webHue:{value:new V(...pre([.44,.38,.95]))},webHot:{value:new V(...pre([.86,.88,1]))},deepHue:{value:new V(...pre([.20,.24,.62]))}},
   vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',
-  fragmentShader:`varying vec2 v;uniform sampler2D field,web,mean;uniform float pad,top,webVis;uniform vec3 webHue,webHot,deepHue;
+  fragmentShader:`varying vec2 v;uniform sampler2D field,web,mean;uniform float top,webVis;uniform vec3 webHue,webHot,deepHue;
   float hash(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
   void main(){
-   vec3 x=pad>0.?texelFetch(field,ivec2(gl_FragCoord.xy+pad),0).rgb:texture2D(field,v).rgb;
-   vec2 wd=pad>0.?texelFetch(web,ivec2(gl_FragCoord.xy+pad),0).rg:texture2D(web,v).rg;
+   vec3 x=texture2D(field,v).rgb;
+   vec2 wd=texture2D(web,v).rg;
    float w=wd.x,old=wd.y/max(w,1e-9);
    float m=max(textureLod(mean,vec2(.5),top).r,1e-6);
    // Filaments, not fog: column density relative to the frame mean, raised to steepen ridges over voids.
@@ -313,12 +321,12 @@ async function setup(w=1280,h=720){
    gl_FragColor.rgb+=(hash(gl_FragCoord.xy+4096.)-.5)/255.;
   }`})
  screen.add(new T.Mesh(new T.PlaneGeometry(2,2),tone))
- frame(TURN);frame(0) // compile and upload before the first visible pose
+ frame(TURN,{all:true});frame(0,{all:true}) // compile and upload every layer before the first visible pose
  const ext=gl.getExtension('WEBGL_debug_renderer_info')
  return {gpu:ext&&gl.getParameter(ext.UNMASKED_RENDERER_WEBGL),dataMs:tData,skyMs:performance.now()-t1,readyMs:performance.now()-t0,
   roster:route.length,lastAnchor:route.at(-1),points:Object.fromEntries(layers.map(p=>[p.name,p.geometry.attributes.position.count])),
   bufferBytes:layers.reduce((n,p)=>n+Object.values(p.geometry.attributes).reduce((m,a)=>m+a.array.byteLength,0),0),
-  skyBytes:sky.bytes,targetBytes:(W+2*pad)*(H+2*pad)*8,limit,
+  skyBytes:sky.bytes,targetBytes:W*H*8,limit,
   programErrors:renderer.info.programs.filter(p=>p.diagnostics).map(p=>p.diagnostics)}
 }
 const eye=new V(),dir=new V()
@@ -329,19 +337,25 @@ const EXPO=x=>{const k=[[5.2,0],[6,1.5],[6.7,2.6],[7.5,3.2],[8.5,4.0],[9.2,4.6]]
  return k.at(-1)[1]}
 function frame(n,options={}){
  const s=state(n),D=s.D
+ if(options.turn)s.az+=options.turn // observation drift about Galactic north (host.js)
  // The camera stays inside the observable universe: at most ~1.3 Gpc from Sol, always looking back at it.
  dir.copy(GAL_NORTH).multiplyScalar(Math.cos(s.el))
   .addScaledVector(GAL_X,-Math.sin(s.el)*Math.cos(s.az)).addScaledVector(GAL_Y,Math.sin(s.el)*Math.sin(s.az))
  eye.copy(dir).multiplyScalar(D)
- camera.position.set(0,0,0);camera.up.copy(GAL_NORTH);camera.lookAt(dir.clone().negate());camera.updateMatrixWorld()
- const F=camera.projectionMatrix.elements[5]*target.height/2
+ camera.position.set(0,0,0);camera.up.copy(GAL_NORTH);camera.lookAt(dir.clone().negate())
+ overview.quaternion.copy(camera.quaternion);overview.updateMatrixWorld()
+ if(options.pitch)camera.rotateX(options.pitch) // one shared pitch centres the composition on the primary display (host.js)
+ camera.updateMatrixWorld()
+ const F=camera.projectionMatrix.elements[5]*(H+2*pad)/2
  const logD=Math.log10(D),expo=10**EXPO(logD)
  // Exposure adapts to the brightest source: once the microwave sky is up, foreground light steps back.
  const veil=1-.72*s.cmb
  // Point-source exposure for the star catalogue: stars near the camera's own scale stay visible.
  const starExpo=Math.max(1,D)**1.2*22
  for(const p of layers){
-  const u=p.material.uniforms;u.eye.value.copy(eye);u.F.value=F;u.front.value=s.front
+  const u=p.material.uniforms,b=p.userData
+  u.eye.value.copy(eye);u.F.value=F;u.front.value=s.front
+  u.px2.value=P*P;u.sigma0.value=b.sigma0*P;u.capPx.value=b.capPx*P;u.blurPx.value=b.blurPx*P;u.maxPx.value=Math.min(limit,b.maxPx*P)
  }
  const L=Object.fromEntries(layers.map(p=>[p.name,p.material.uniforms]))
  L.stars.gain.value=starExpo;L.stars.post.value=1-S(1.7,2.75,logD) // before the catalogue's own extent can show
@@ -352,11 +366,11 @@ function frame(n,options={}){
   // Inside the disc only the distant band remains; diffuse nearby light would read as a murky veil.
   // A distant cloud draws a prefix of its (randomly ordered) samples in proportion to its apparent
   // area, with flux scaled to match, so a galaxy a few pixels wide does not cost a million points.
-  const r=eye.distanceTo(c.centre),px=c.R/Math.max(r,1)*F,N=c.p.geometry.attributes.position.count
+  const r=eye.distanceTo(c.centre),px=c.R/Math.max(r,1)*F/P,N=c.p.geometry.attributes.position.count
   const draw=Math.min(N,Math.max(20000,Math.ceil(N*(px/400)**2)));c.p.geometry.setDrawRange(0,draw)
   L['cloud-'+c.gi].gain.value=K*(c.gi===0?S(1.75,2.7,logD):1)*N/draw;c.w=1
   // Once above the disc, nearby star light may stay soft without becoming a veil.
-  L['cloud-'+c.gi].blurPx.value=1e9;L['cloud-'+c.gi].capPx.value=1.1+1e3*S(3.9,4.5,logD)
+  L['cloud-'+c.gi].blurPx.value=1e9;L['cloud-'+c.gi].capPx.value=(1.1+1e3*S(3.9,4.5,logD))*P
  }
  L.galaxies.cloudId.value.set(...clouds.map(c=>c.gi),-9);L.galaxies.cloudW.value.set(...clouds.map(c=>c.w),0)
  // Local catalogue volume (250 Mpc) hands over to the production web tier as the camera passes ~400 Mpc.
@@ -373,21 +387,24 @@ function frame(n,options={}){
  tone.uniforms.webVis.value=S(7.3,8.0,logD)*(1-.85*s.cmb)
  const u=skyPass.material.uniforms
  u.proj.value.copy(camera.projectionMatrix);u.rot.value.setFromMatrix4(camera.matrixWorld)
- u.eye.value.copy(eye).multiplyScalar(1e-9);u.glow.value=s.cmb;u.focus.value=s.focus;u.size.value.set(target.width,target.height)
+ u.eye.value.copy(eye).multiplyScalar(1e-9);u.glow.value=s.cmb;u.focus.value=s.focus;u.size.value.set(W+2*pad,H+2*pad);u.pad.value=pad
  skyPass.visible=s.cmb>0
- if(options.cmbOnly){for(const p of layers)p.visible=false}else for(const p of layers)p.visible=true
+ if(options.cmbOnly){for(const p of layers)p.visible=false}else for(const p of layers){
+  // A layer whose gain is zero, or that starts beyond the visible depth, adds no light: skip its vertices.
+  const u=p.material.uniforms;p.visible=!!options.all||u.gain.value!==0&&u.post.value!==0&&u.front.value>u.band.value.x
+ }
  if(options.hide)for(const p of layers)if(options.hide.includes(p.name))p.visible=false
  if(options.cmbOnly)tone.uniforms.webVis.value=0
  renderer.setClearColor(0,1)
- overview.quaternion.copy(camera.quaternion);overview.updateMatrixWorld()
- const ratio=OVERVIEW_W/total,px=['F','sigma0','capPx','maxPx'],keep=layers.map(p=>px.map(k=>p.material.uniforms[k].value))
- for(const p of layers){const u=p.material.uniforms;u.F.value=overview.projectionMatrix.elements[5]*meanTarget.height/2;u.sigma0.value*=ratio;u.capPx.value*=ratio;u.maxPx.value*=ratio}
- renderer.setRenderTarget(meanTarget);renderer.clear();renderer.render(webScene,overview)
+ const web=options.all||tone.uniforms.webVis.value>0
+ const ratio=meanTarget.height/LINES,px=['F','sigma0','capPx','maxPx'],keep=layers.map(p=>px.map(k=>p.material.uniforms[k].value))
+ for(const p of layers){const u=p.material.uniforms,b=p.userData;u.F.value=overview.projectionMatrix.elements[5]*meanTarget.height/2;for(const k of ['sigma0','capPx','maxPx'])u[k].value=b[k]*ratio}
+ if(web){renderer.setRenderTarget(meanTarget);renderer.clear();renderer.render(webScene,overview)}
  layers.forEach((p,i)=>px.forEach((k,j)=>p.material.uniforms[k].value=keep[i][j]))
- renderer.setRenderTarget(webTarget);renderer.clear();renderer.render(webScene,camera)
+ if(web){renderer.setRenderTarget(webTarget);renderer.clear();renderer.render(webScene,camera)}
  renderer.setRenderTarget(target);renderer.clear();renderer.render(scene,camera);renderer.setRenderTarget(null)
  renderer.render(screen,camera)
- return {n,state:s,eye:eye.toArray(),px:options.measure===false?null:measure(),
+ return {n,state:s,eye:eye.toArray(),px:options.measure===false||!pixels?null:measure(),
   geometries:renderer.info.memory.geometries,textures:renderer.info.memory.textures,
   image:options.capture&&renderer.domElement.toDataURL('image/png').split(',')[1]}
 }
@@ -431,4 +448,19 @@ async function profile(n){
  }
  return r
 }
-window.fixture={setup,size,frame,pace,profile,dispose,TURN,LAST}
+/** Drop the CPU copies once the GPU has them (host only): about half of each display's private memory. */
+function release(){for(const p of layers){if(!p.geometry.boundingSphere)p.geometry.computeBoundingSphere();for(const a of Object.values(p.geometry.attributes))a.array=new Float32Array(0)}index=null}
+/** GPU milliseconds of one draw (validation). */
+async function gpuTime(draw){
+ const ext=gl.getExtension('EXT_disjoint_timer_query_webgl2');if(!ext)return null
+ const q=gl.createQuery();gl.beginQuery(ext.TIME_ELAPSED_EXT,q);draw();gl.endQuery(ext.TIME_ELAPSED_EXT);gl.flush()
+ for(let k=0;k<400&&!gl.getQueryParameter(q,gl.QUERY_RESULT_AVAILABLE);k++)await new Promise(ok=>setTimeout(ok,5))
+ const ms=gl.getQueryParameter(q,gl.QUERY_RESULT)/1e6;gl.deleteQuery(q);return gl.getParameter(ext.GPU_DISJOINT_EXT)?null:ms
+}
+/** The unpadded slice the camera really applies, in view pixels. */
+function applied(){
+ const v=camera.view
+ return v?.enabled?{fullWidth:v.fullWidth,fullHeight:v.fullHeight,offsetX:v.offsetX+pad,offsetY:v.offsetY+pad,width:v.width-2*pad,height:v.height-2*pad}:null
+}
+export const journey={setup,size,frame,dispose,release,applied,gpuTime,camera,renderer,TURN,state}
+if(!hosted)window.fixture={setup,size,frame,pace,profile,dispose,TURN,LAST}

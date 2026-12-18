@@ -5,6 +5,8 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { plannerTransform } from './build-destination-planner.mjs';
 import {
+  cmbJourneyAssets,
+  cmbJourneyFolder,
   distSurveyHashes,
   expectedBuildId,
   plannerHostDigest,
@@ -85,6 +87,22 @@ async function attachCandidateAssets(distDir) {
 }
 
 await attachCandidateAssets(resolve(pending, 'dist'));
+
+// The CMB scale journey is a separate script. The application's own tag is written as before, so every other
+// destination loads the same bundle in the same way; only the cmb-journey development profile selects the journey.
+{
+  const { bundleJourney } = await import(pathToFileURL(resolve(repo, cmbJourneyFolder, 'journey/bundle.mjs')));
+  const folder = resolve(pending, 'dist/cmb-journey');
+  mkdirSync(folder, { recursive: true });
+  writeFileSync(resolve(folder, 'journey.js'), await bundleJourney('host.js'));
+  for (const name of cmbJourneyAssets) copyFileSync(resolve(repo, cmbJourneyFolder, 'assets', name), resolve(folder, name));
+  const page = resolve(pending, 'dist/index.html');
+  const html = readFileSync(page, 'utf8');
+  const tags = html.match(/<script type="module" crossorigin src="\/assets\/index-[\w-]+\.js"><\/script>/g);
+  if (tags?.length !== 1) throw new Error('Expected one application script in the planner page.');
+  const source = /src="([^"]+)"/.exec(tags[0])[1];
+  writeFileSync(page, html.replace(tags[0], () => `<script>document.write('<script type="module" crossorigin src="' + (/^cmb-journey-/.test(new URLSearchParams(location.search).get('reachTimingProfile') || '') ? '/cmb-journey/journey.js' : '${source}') + '"><\\/script>')</script>`));
+}
 
 const indexHtml = readFileSync(resolve(pending, 'dist/index.html'), 'utf8');
 if (!indexHtml.includes(expectedBuildId) && !existsSync(resolve(pending, 'dist', 'assets'))) {

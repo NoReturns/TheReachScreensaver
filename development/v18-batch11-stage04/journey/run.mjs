@@ -3,20 +3,15 @@ import {join,resolve} from 'node:path'
 import {spawn,spawnSync} from 'node:child_process'
 import {createServer} from 'node:http'
 import {fileURLToPath} from 'node:url'
-import {rolldown} from '../../../../Universe/node_modules/rolldown/dist/index.mjs'
+import {bundleJourney} from './bundle.mjs'
 process.chdir(fileURLToPath(new URL('.',import.meta.url)))
-// node run.mjs still 0,400,900 [w,h] | motion | checks | memory
+// node run.mjs still 0,400,900 [w,h] | motion | checks | memory | same (pixel identity with the reviewed clip)
 const [mode,list='',dims='']=process.argv.slice(2)
-if(!['still','motion','checks','memory','pace'].includes(mode))throw Error('unknown mode')
+if(!['still','motion','checks','memory','pace','same'].includes(mode))throw Error('unknown mode')
 mkdirSync('evidence',{recursive:true});mkdirSync('../private/journey',{recursive:true})
 const U='../../../../Universe/'
-const bundle=await rolldown({input:'journey.js',platform:'browser',
- resolve:{alias:{three:resolve(U+'node_modules/three/build/three.module.js')}},
- transform:{define:Object.fromEntries(['BATCH1','BATCH2','BATCH3','INTEGRATION_COMA','INTEGRATION_SATURN','INTEGRATION_CANDIDATE'].map(k=>['__REACH_V18_'+k+'__','true']))},
- plugins:[{name:'raw',load(id){if(id.endsWith('?raw'))return 'export default '+JSON.stringify(read(id.slice(0,-4),'utf8'))}}]})
-const code=(await bundle.generate({format:'es',codeSplitting:false})).output[0].code
-await bundle.close()
-const files=new Map([['/journey.js','import.meta.env={DEV:false};import.meta.glob=()=>({});'+code],['/','<script type=module src="/journey.js"></script>'],
+const code=await bundleJourney('journey.js')
+const files=new Map([['/journey.js',code],['/','<script type=module src="/journey.js"></script>'],
  ['/data/stars.bin',read(U+'public/data/stars.bin')],...['cmb-512.f16','cmb-coarse-96.f16'].map(f=>['/assets/'+f,read('../assets/'+f)])])
 const server=createServer((req,res)=>{
  if(!files.has(req.url)){res.writeHead(404).end();return}
@@ -60,6 +55,11 @@ try{
  if(mode==='still')for(const n of list.split(',').map(Number)){
   const r=await frame(n,{capture:true,cmbOnly:!!process.env.CMBONLY});write(`../private/journey/f${String(n).padStart(4,'0')}.png`,Buffer.from(r.image,'base64'))
   console.log(n,'D',r.state.D.toExponential(2),JSON.stringify(r.px))
+ }
+ if(mode==='same'){
+  const trace=JSON.parse(read('evidence/motion.json','utf8')).trace,diff=[],N=turn/10
+  for(let n=0;n<=turn;n+=10){const r=await frame(n);if(r.px.hash!==trace[n].px.hash)diff.push([n,+trace[n].px.Y.toPrecision(5),+r.px.Y.toPrecision(5)])}
+  console.log('same',N+1-diff.length,'of',N+1,JSON.stringify(diff.slice(0,20)))
  }
  if(mode==='motion'){
   const ff=spawn(process.env.FFMPEG||join(process.env.USERPROFILE,'Downloads/ffmpeg/ffmpeg.exe'),['-v','error','-y','-f','image2pipe','-framerate','30','-c:v','png','-i','-',

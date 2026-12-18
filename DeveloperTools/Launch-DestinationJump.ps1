@@ -22,7 +22,10 @@ param(
     [ValidateSet('atlas3i')][string]$V18Batch3,
     [ValidateSet('grains')][string]$Treatment,
     [ValidateRange(1, 2)][int]$RecipeRevision = 1,
-    [ValidateRange(240, 3600)][int]$ObservationSeconds = 480,
+    [ValidateRange(5, 3600)][int]$ObservationSeconds = 480,
+    # REACH-V18-BATCH11: the Sol-to-CMB scale journey, with -V18Integration. -JourneySeconds is the outward time (reviewed pace: 60).
+    [switch]$CmbJourney,
+    [ValidateRange(20, 1800)][int]$JourneySeconds = 60,
     [ValidateSet('control', 'candidate', 'transition', 'traverse-a', 'traverse-b', 'traverse-c')][string]$SaturnRings,
     # Stage 03D-R1: a review build under artifacts\v18-saturn-rings other than the default host (S1) or host-s2 (S2).
     [ValidatePattern('^host[a-z0-9-]*$')][string]$SaturnRingsHost,
@@ -31,6 +34,13 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+if ($CmbJourney) {
+    $allowed = 'V18Integration','CmbJourney','JourneySeconds','ObservationSeconds','Fullscreen','ValidateOnly'
+    if (!$V18Integration) { throw '-CmbJourney requires -V18Integration.' }
+    if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -CmbJourney use only: $($allowed -join ', ')." }
+    if (!$PSBoundParameters.ContainsKey('ObservationSeconds')) { $ObservationSeconds = 60 }
+} elseif ($PSBoundParameters.ContainsKey('JourneySeconds')) { throw '-JourneySeconds requires -CmbJourney.' }
+elseif ($ObservationSeconds -lt 240) { throw '-ObservationSeconds accepts 240 to 3600 here.' }
 if ($V18Integration -and ($NearEarthCandidate -or $PSBoundParameters.ContainsKey('RecipeHostRoot'))) {
     throw 'Use -V18Integration alone for the unified integration planner.'
 }
@@ -281,7 +291,7 @@ if ($AstronomicalPilotHost) {
     }
     return
 }
-if ($AstronomicalPilotRoot -or $Inbound -or $Fullscreen -or $TimingProfile -or $TimingArrival -or $ResetTimingJourney -or $TimingMode -ne 'screensaver') { throw 'These options require AstronomicalPilotHost.' }
+if ($AstronomicalPilotRoot -or $Inbound -or ($Fullscreen -and !$CmbJourney) -or $TimingProfile -or $TimingArrival -or $ResetTimingJourney -or $TimingMode -ne 'screensaver') { throw 'These options require AstronomicalPilotHost.' }
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 
@@ -619,6 +629,7 @@ function Initialize-PlannerPackage {
         if ($manifestIntegration.exeHash -cne $installedExeHash -or
             (Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $installedExeHash -or
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/index.html') -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/cmb-journey/journey.js') -PathType Leaf) -or
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/bootes-void/field.bin') -PathType Leaf) -or
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/coma-cluster/field.bin') -PathType Leaf)) {
             throw 'The integration planner host failed post-build verification (executable, bundle or survey packs).'
@@ -680,6 +691,40 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
             Add-Member -NotePropertyName observationSeconds -NotePropertyValue @($budget, $budget) -Force
     }
     [pscustomobject]@{ Start = $start; Root = $runRoot; Config = ($config | ConvertTo-Json -Depth 60 -Compress); Recipe = $recipe }
+}
+
+function New-CmbJourneyStartInfo([int]$journey, [int]$hold, [bool]$full) {
+    # The pinned host passes the development profile id to every display, in fullscreen and windowed mode alike.
+    # The id selects the journey page and its durations. The root is new for each launch and holds the only browser profile.
+    if ($journey -lt 20 -or $journey -gt 1800 -or $hold -lt 5 -or $hold -gt 3600) { throw 'Journey accepts 20 to 1800 s and observation 5 to 3600 s.' }
+    Assert-PlannerStorage
+    $start = [Diagnostics.ProcessStartInfo]::new($jumpExecutable)
+    $start.UseShellExecute = $false
+    $start.WorkingDirectory = $jumpPackage
+    $start.Arguments = "--reach-dev-astronomy $(if ($full) { '/s' } else { '/w' })"
+    foreach ($key in @($start.EnvironmentVariables.Keys)) {
+        if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
+    }
+    $root = Join-Path $plannerRoot ([Guid]::NewGuid().ToString('N'))
+    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $root
+    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $root 'extraction'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = "cmb-journey-$journey-$hold"
+    return $start
+}
+
+if ($CmbJourney) {
+    $start = New-CmbJourneyStartInfo $JourneySeconds $ObservationSeconds $Fullscreen
+    Initialize-PlannerPackage
+    if ($ValidateOnly) {
+        $settings = [ordered]@{}
+        foreach ($key in @($start.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|DOTNET_BUNDLE|WEBVIEW2_)' } | Sort-Object)) {
+            $settings[$key] = $start.EnvironmentVariables[$key]
+        }
+        return [pscustomobject]@{ FileName = $start.FileName; Arguments = $start.Arguments; Environment = $settings }
+    }
+    $process = [Diagnostics.Process]::Start($start)
+    if ($null -eq $process) { throw 'Windows did not start the CMB journey.' }
+    try { return [pscustomobject]@{ ProcessId = $process.Id; Root = $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] } } finally { $process.Dispose() }
 }
 
 if ($ReviewPlanSelfTest -and $V18Integration) { throw 'ReviewPlanSelfTest is production-only. Use test-integration-planner.mjs for integration validation.' }
@@ -751,7 +796,7 @@ if ($ValidateOnly) {
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
 $form.Text = if ($V18Integration) {
-    'The Reach - Destination Planner [V18 INTEGRATION 03C]'
+    'The Reach - Destination Planner [V18 INTEGRATION]'
 } elseif ($NearEarthCandidate) {
     'The Reach V17.1 - Destination Planner [NEAR-EARTH CANDIDATE]'
 } else { 'The Reach V17.1 - Destination Planner' }
@@ -963,6 +1008,7 @@ function Add-QueueButton($text, $top, $action) {
 $addQueueButton = Add-QueueButton 'Add' 210 {
     $stop = Get-PlannerStop $toBox
     if (-not $stop) { return }
+    if ($stop.id -ceq 'cmb-journey') { $status.Text = 'The CMB journey plays on its own. Use Launch single.'; return }
     [void]$queue.Add([pscustomobject]@{ Token = $stop.token; Id = $stop.id; Name = (Get-DestinationDisplayName $stop) })
     Refresh-Queue
 }
@@ -1016,12 +1062,37 @@ $reviewLaunch.Text = 'Preview recipe'
 $reviewLaunch.SetBounds(280, 522, 150, 30)
 $form.Controls.Add($reviewLaunch)
 
+$script:cmbPrevious = $null
+function Update-CmbControls {
+    # The CMB journey departs from Sol only. CRUISE DURATION is its outward time and OBSERVATION its time at the CMB;
+    # leaving the entry restores the previous values.
+    $selected = Get-PlannerStop $toBox
+    $cmb = $selected -and $selected.id -ceq 'cmb-journey'
+    if ($cmb -and !$script:cmbPrevious) {
+        $script:cmbPrevious = @{ From = (Get-PlannerStop $fromBox).id; Cruise = $duration.Value; Observation = $observation.Value }
+        Select-PlannerStop $fromBox 'sun'
+        $fromBox.Enabled = $false
+        $duration.Maximum = 1800; $duration.Minimum = 20; $duration.Value = 60
+        $observation.Minimum = 5; $observation.Value = 60
+        $status.Text = 'CMB scale journey: CRUISE DURATION sets Sol to CMB (20-1800 s; 60 is the reviewed pace), OBSERVATION the time at the CMB (5-3600 s). Use Launch single. It loops until you move the mouse or press a key.'
+    } elseif (!$cmb -and $script:cmbPrevious) {
+        $previous = $script:cmbPrevious
+        $script:cmbPrevious = $null
+        $fromBox.Enabled = $true
+        Select-PlannerStop $fromBox $previous.From
+        $duration.Minimum = 2; $duration.Value = $previous.Cruise; $duration.Maximum = 120
+        $observation.Minimum = 1; $observation.Value = $previous.Observation
+        $status.Text = "Isolated $jumpBuild jumps. Move the mouse or press a key to exit fullscreen."
+    }
+    if ($cmb) { $observation.Enabled = $true }
+}
 function Refresh-RecipeReview {
     $recipeBox.Items.Clear()
     $approachBox.Items.Clear()
     $selected = Get-PlannerStop $toBox
     $target = if ($selected) { $itinerary.review | Where-Object id -CEQ $selected.id } else { $null }
     $reviewLaunch.Enabled = $recipeBox.Enabled = $approachBox.Enabled = $observation.Enabled = [bool]$target
+    Update-CmbControls
     if (!$target) { return }
     foreach ($recipe in $target.revisions) {
         $label = if ($recipe.integrationPreferred) { 'integration preferred' } elseif ($recipe.production) { 'V17.1 preferred' } else { $recipe.status }
@@ -1142,6 +1213,15 @@ function Start-DestinationTest($isQueue) {
     $launchQueue.Enabled = $false
     try {
         $from = Get-PlannerStop $fromBox
+        if (!$isQueue -and (Get-PlannerStop $toBox).id -ceq 'cmb-journey') {
+            $start = New-CmbJourneyStartInfo ([int]$duration.Value) ([int]$observation.Value) $true
+            Initialize-PlannerPackage
+            $process = [Diagnostics.Process]::Start($start)
+            if ($null -eq $process) { throw 'Windows did not start the CMB journey.' }
+            try { $status.Text = "Launched the CMB journey ($($duration.Value) s outward, $($observation.Value) s at the CMB), process $($process.Id). Move the mouse or press a key to exit." }
+            finally { $process.Dispose() }
+            return
+        }
         if (-not $from.fromSupported) {
             throw "$($from.name) cannot be a FROM stop. Its photographic landmark has no initial body camera pose."
         }
@@ -1267,6 +1347,30 @@ if ($UiSelfTest) {
         }
         if ($sortBox.SelectedIndex -ne 0 -or $toBox.Items[0].Kind -cne 'heading' -or $toBox.Items[0].Label -cne 'Sol System') {
             throw 'Grouped sort is not the default.'
+        }
+        if ($V18Integration) {
+            # The remaining checks describe the V17.1 planner. test-integration-planner.mjs covers the integration roster.
+            $before = "$((Get-PlannerStop $fromBox).id) $($duration.Value) $($observation.Value) $($duration.Minimum)-$($duration.Maximum) $($observation.Minimum)-$($observation.Maximum)"
+            foreach ($sort in 0..($sortBox.Items.Count - 1)) {
+                $sortBox.SelectedIndex = $sort
+                if (@((Get-PlannerLabels $toBox) -match '^Cosmic Microwave Background .*\[DEV\]$').Count -ne 1) { throw "The CMB journey is missing from sort $sort." }
+                Select-PlannerStop $toBox 'cmb-journey'
+                if ((Get-PlannerStop $fromBox).id -cne 'sun' -or $fromBox.Enabled -or !$observation.Enabled -or
+                    $duration.Value -ne 60 -or $duration.Minimum -ne 20 -or $duration.Maximum -ne 1800 -or
+                    $observation.Value -ne 60 -or $observation.Minimum -ne 5 -or $observation.Maximum -ne 3600) { throw 'Selecting the CMB journey did not set its controls.' }
+                $addQueueButton.PerformClick()
+                if ($queue.Count) { throw 'The queue accepted the CMB journey.' }
+                Select-PlannerStop $toBox 'moon'
+                $after = "$((Get-PlannerStop $fromBox).id) $($duration.Value) $($observation.Value) $($duration.Minimum)-$($duration.Maximum) $($observation.Minimum)-$($observation.Maximum)"
+                if ($after -cne $before -or !$fromBox.Enabled) { throw "Leaving the CMB journey did not restore the controls: $before / $after" }
+            }
+            $plans = @((New-CmbJourneyStartInfo 60 60 $true), (New-CmbJourneyStartInfo 300 600 $false))
+            $cmbRoots = @($plans | ForEach-Object { $_.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] })
+            if ($plans[0].Arguments -cne '--reach-dev-astronomy /s' -or $plans[1].Arguments -cne '--reach-dev-astronomy /w' -or
+                $plans[1].EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] -cne 'cmb-journey-300-600' -or $cmbRoots[0] -ceq $cmbRoots[1] -or
+                @($cmbRoots | Where-Object { (Split-Path -Parent $_) -cne $plannerRoot -or (Test-Path -LiteralPath $_) }).Count) { throw 'Incorrect CMB journey launch plan.' }
+            Write-Output 'PASS V18 planner: CMB journey selection, controls, queue refusal, restore and isolated launch plans'
+            return
         }
         $reviewTarget = $itinerary.review | Where-Object id -CEQ 'comet-67p'
         if ($reviewTarget) {

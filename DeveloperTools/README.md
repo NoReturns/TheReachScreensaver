@@ -12,6 +12,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\Devel
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration
 ```
 
+The Sol-to-CMB scale journey is the planner's CMB [DEV] entry, or directly:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration -CmbJourney -JourneySeconds 60 -ObservationSeconds 60 -Fullscreen
+```
+
+See `development/v18-batch11-stage04/journey/INTEGRATION.md`.
+
 The first launch builds `artifacts\v18-integration\planner-host` when missing
 (`node DeveloperTools\build-integration-planner.mjs`). Requires the 03C candidate
 bundle at `artifacts\v18-integration\web\dist`, the V18 expanded kernel, and the

@@ -19,9 +19,11 @@ const inside = (parent, child) => {
 /**
  * packagePath holds TheReachScreensaver.exe and dist. Evidence and disposable profiles go under workRoot.
  * staged selects the packaged numeric Destination Jump profile. Pass profile to resume an earlier fixture.
+ * windowed skips the panorama checks for a /w launch.
+ * --reach-dev-astronomy sessions use their own origin and profileFolder, and reject a preset WebView2 profile.
  */
 export async function nativeRun(packagePath, callback, { workRoot, displays, args = ['/s'], profile,
-  port = 9254, staged = false, environment: extra = {} } = {}) {
+  port = 9254, staged = false, environment: extra = {}, origin = 'https://reach.example/', profileFolder = 'WebView2', windowed = false } = {}) {
   assert.ok(workRoot && displays?.length, 'workRoot and displays are required');
   packagePath = resolve(packagePath);
   workRoot = resolve(workRoot);
@@ -35,13 +37,13 @@ export async function nativeRun(packagePath, callback, { workRoot, displays, arg
   assert.equal(await listening(), false, `Debug port ${port} is in use`);
   await mkdir(workRoot, { recursive: true });
   const fixture = await mkdtemp(join(workRoot, 'native-'));
-  profile = staged ? join(fixture, 'WebView2') : resolve(profile ?? join(fixture, 'profile'));
+  profile = staged ? join(fixture, profileFolder) : resolve(profile ?? join(fixture, 'profile'));
   const executable = join(packagePath, 'TheReachScreensaver.exe');
   const inherited = Object.fromEntries(Object.entries(process.env)
     .filter(([name]) => !/^(?:REACH_|VITE_REACH_|WEBVIEW2_)/i.test(name)));
   const host = spawn(executable, args, {
-    cwd: packagePath, windowsHide: true, stdio: ['ignore', 'ignore', 'pipe'],
-    env: { ...inherited, WEBVIEW2_USER_DATA_FOLDER: profile,
+    cwd: packagePath, windowsHide: !windowed, stdio: ['ignore', 'ignore', 'pipe'],
+    env: { ...inherited, ...(profileFolder === 'WebView2' ? { WEBVIEW2_USER_DATA_FOLDER: profile } : {}),
       WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${port}`,
       ...(staged ? { REACH_STAGED_JUMP_ROOT: fixture } : {}), ...extra },
   });
@@ -60,7 +62,7 @@ export async function nativeRun(packagePath, callback, { workRoot, displays, arg
       if (host.exitCode !== null) throw new Error(`Host exited ${host.exitCode}`);
       try {
         const all = await (await fetch(endpoint + '/json/list')).json();
-        const matching = all.filter(tab => tab.type === 'page' && tab.url.startsWith('https://reach.example/'));
+        const matching = all.filter(tab => tab.type === 'page' && tab.url.startsWith(origin));
         return matching.length === displays.length && matching;
       } catch { return null; }
     }, `${displays.length} display pages`);
@@ -70,6 +72,7 @@ export async function nativeRun(packagePath, callback, { workRoot, displays, arg
       await client.call('Runtime.enable');
       await client.call('Page.enable');
     }
+    if (windowed) return await callback({ clients, pages, host, profile }); // one ordinary window, no panorama contract
     const rows = await poll(async () => {
       const all = await Promise.all(clients.map(client => evaluate(client, 'window.__reachPanoramaStatus?.() ?? null')));
       return all.every(view => view?.sequence > 0) && all;

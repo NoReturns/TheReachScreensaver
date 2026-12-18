@@ -68,6 +68,21 @@ export function plannerToolingDigest(repo) {
   return hashText(files.map(rel => readFileSync(resolve(repo, rel), 'utf8')).join('\n'));
 }
 
+/** CMB scale journey (Batch 11 Stage 04): bundled beside the planner application, development only. */
+export const cmbJourneyFolder = 'development/v18-batch11-stage04';
+export const cmbJourneyAssets = ['cmb-512.f16', 'cmb-coarse-96.f16', 'cmb.json'];
+export function cmbJourneyDigest(repo) {
+  const files = ['bundle.mjs', 'host.js', 'journey.js', 'timeline.js'].map(f => 'journey/' + f)
+    .concat(cmbJourneyAssets.map(f => 'assets/' + f));
+  const hash = createHash('sha256');
+  for (const rel of files) {
+    const path = resolve(repo, cmbJourneyFolder, rel);
+    if (!existsSync(path)) throw new Error('Missing CMB journey input: ' + path);
+    hash.update(rel + '\0').update(readFileSync(path)).update('\0');
+  }
+  return hash.digest('hex');
+}
+
 export function surveySourceHashes(repo) {
   const bootesField = resolve(repo, 'development/v18-stage05b-2a/local/field.bin');
   const bootesManifest = resolve(repo, 'development/v18-stage05b-2a/manifest.json');
@@ -136,6 +151,7 @@ export async function plannerHostInputs(repo, web, exeHash, timingJson, referenc
     universeHead: gitHead(web),
     universeReachDigest: universeReachDigest(web),
     toolingDigest: plannerToolingDigest(repo),
+    cmbJourney: cmbJourneyDigest(repo),
     candidatePackageDigest,
     exeHash,
     timingDigest: hashText(timingJson),
