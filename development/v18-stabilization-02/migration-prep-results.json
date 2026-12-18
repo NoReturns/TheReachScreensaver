@@ -1,0 +1,113 @@
+{
+  "taskId": "REACH-V18-INTEGRATION-PREP-01",
+  "measuredAt": "2026-12-18",
+  "repositoryCheckpoints": {
+    "screensaver": "366c2e1d4f58e274d196bd97aaa9d69e3f489027",
+    "universe": "3eec246caa758bd0fe84ad5b1eeb6228230fc0fc"
+  },
+  "cases": [
+    {
+      "id": "jump_tokens_0_249",
+      "verdict": "pass",
+      "stopCount": 250,
+      "turnaroundToken": 176,
+      "turnaroundId": "l-v14-herculesa"
+    },
+    {
+      "id": "expanded_route_order",
+      "verdict": "pass",
+      "stopCount": 257,
+      "atlas3iIndex": 31,
+      "placement": "iapetus>atlas3i>halley"
+    },
+    {
+      "id": "batch_recipe_revisions",
+      "verdict": "pass",
+      "atlas3i": "candidate@1",
+      "unknownRevisionFailsClosed": true
+    },
+    {
+      "id": "departure_cruise_mars_phobos",
+      "verdict": "pass",
+      "nextId": "phobos",
+      "pinned": null
+    },
+    {
+      "id": "restore_observation_l-v14-bootes",
+      "verdict": "pass",
+      "schema": 2,
+      "recipe": {
+        "recipeId": "l-v14-bootes",
+        "revision": 2
+      }
+    },
+    {
+      "id": "restore_observation_l-v14-sloan",
+      "verdict": "pass",
+      "schema": 2,
+      "recipe": {
+        "recipeId": "l-v14-sloan",
+        "revision": 2
+      }
+    },
+    {
+      "id": "restore_observation_comet-67p",
+      "verdict": "pass",
+      "schema": 2,
+      "recipe": {
+        "recipeId": "comet-67p",
+        "revision": 3
+      }
+    },
+    {
+      "id": "restore_observation_l-v14-herculesa",
+      "verdict": "pass",
+      "schema": 2,
+      "recipe": {
+        "recipeId": "l-v14-herculesa",
+        "revision": 2
+      }
+    },
+    {
+      "id": "traversal_reload_outbound",
+      "verdict": "pass",
+      "reloads": 59
+    },
+    {
+      "id": "traversal_reload_inbound",
+      "verdict": "pass",
+      "reloads": 58
+    },
+    {
+      "id": "expanded_rest_halley",
+      "verdict": "pass",
+      "routeIndex": 32
+    },
+    {
+      "id": "expanded_inflight_iapetus_halley",
+      "verdict": "pass",
+      "nextId": "halley"
+    },
+    {
+      "id": "itinerary_version_mismatch",
+      "verdict": "expect_fail",
+      "reason": "fail-closed on cycleItineraryVersion !== route.version"
+    },
+    {
+      "id": "unknown_recipe_revision",
+      "verdict": "expect_fail",
+      "revision": 999
+    },
+    {
+      "id": "recipe_registry_stable",
+      "verdict": "pass",
+      "sha256": "6b755d7c0f26e1766fe18abca91fdd8dc78ed105d15f3fe282cf32d96c5397f2"
+    }
+  ],
+  "summary": {
+    "pass": 13,
+    "fail": 0,
+    "expectFail": 2
+  },
+  "verdict": "pass_with_documented_gaps"
+}

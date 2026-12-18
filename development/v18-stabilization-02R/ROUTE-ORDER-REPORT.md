@@ -1,0 +1,209 @@
+# V17.1 production (250) vs V18 integration (259) — route order
+
+Measured: 2026-12-18T14:51:29.632Z
+
+Baseline: 250 stops. Integration: 259 stops.
+New destinations (9): didymos, saturn-rings, hyperion, atlas3i, chariklo, l-v18-trappist1, l-v18-wd1856, l-v18-kepler16, l-v18-coma
+All baseline ids present.
+Strict subsequence prefix match: 9 / 250.
+
+## Insertions
+- **didymos** @ V18 index 12: after `deimos`, before `vesta`
+- **saturn-rings** @ V18 index 23: after `saturn`, before `mimas`
+- **hyperion** @ V18 index 30: after `titan`, before `iapetus`
+- **atlas3i** @ V18 index 32: after `iapetus`, before `halley`
+- **chariklo** @ V18 index 34: after `halley`, before `uranus`
+- **l-v18-trappist1** @ V18 index 65: after `star:c83130`, before `l-v18-wd1856`
+- **l-v18-wd1856** @ V18 index 66: after `l-v18-trappist1`, before `l-v16-ar-scorpii`
+- **l-v18-kepler16** @ V18 index 72: after `star:c10818`, before `l-v16-red-rectangle`
+- **l-v18-coma** @ V18 index 244: after `l-v15-ngc4676`, before `l-v14-abell1367`
+
+## Reordered baseline destinations (neighbour / index changes)
+- **jwst** 4→4: V17 neighbours [`hubble`, `sun`] → V18 [`hubble`, `mars`] — _incidental_subsequence_drift_
+- **sun** 5→6: V17 neighbours [`jwst`, `parker`] → V18 [`mars`, `parker`] — _intentional_distance_order_
+- **venus** 8→9: V17 neighbours [`mercury`, `mars`] → V18 [`mercury`, `phobos`] — _incidental_subsequence_drift_
+- **mars** 9→5: V17 neighbours [`venus`, `phobos`] → V18 [`jwst`, `sun`] — _intentional_distance_order_
+- **phobos** 10→10: V17 neighbours [`mars`, `deimos`] → V18 [`venus`, `deimos`] — _incidental_subsequence_drift_
+- **deimos** 11→11: V17 neighbours [`phobos`, `vesta`] → V18 [`phobos`, `didymos`] — _incidental_subsequence_drift_
+- **vesta** 12→13: V17 neighbours [`deimos`, `ceres`] → V18 [`didymos`, `ceres`] — _incidental_subsequence_drift_
+- **saturn** 21→22: V17 neighbours [`comet-67p`, `mimas`] → V18 [`comet-67p`, `saturn-rings`] — _incidental_subsequence_drift_
+- **mimas** 22→24: V17 neighbours [`saturn`, `enceladus`] → V18 [`saturn-rings`, `enceladus`] — _incidental_subsequence_drift_
+- **titan** 27→29: V17 neighbours [`rhea`, `iapetus`] → V18 [`rhea`, `hyperion`] — _incidental_subsequence_drift_
+- **iapetus** 28→31: V17 neighbours [`titan`, `halley`] → V18 [`hyperion`, `atlas3i`] — _incidental_subsequence_drift_
+- **halley** 29→33: V17 neighbours [`iapetus`, `uranus`] → V18 [`atlas3i`, `chariklo`] — _incidental_subsequence_drift_
+- **uranus** 30→35: V17 neighbours [`halley`, `miranda`] → V18 [`chariklo`, `miranda`] — _incidental_subsequence_drift_
+- **alpha-centauri-ab** 50→55: V17 neighbours [`star:c64548`, `l-v17-luhman16`] → V18 [`star:c64548`, `star:c80155`] — _incidental_subsequence_drift_
+- **l-v17-luhman16** 51→57: V17 neighbours [`alpha-centauri-ab`, `star:c108500`] → V18 [`star:c80155`, `star:c108500`] — _incidental_subsequence_drift_
+- **star:c29786** 54→60: V17 neighbours [`star:c49269`, `star:c15247`] → V18 [`star:c49269`, `star:c109365`] — _incidental_subsequence_drift_
+- **star:c15247** 55→62: V17 neighbours [`star:c29786`, `star:c7458`] → V18 [`star:c109365`, `star:c7458`] — _incidental_subsequence_drift_
+- **star:c7458** 56→63: V17 neighbours [`star:c15247`, `star:c109365`] → V18 [`star:c15247`, `star:c83130`] — _incidental_subsequence_drift_
+- **star:c109365** 57→61: V17 neighbours [`star:c7458`, `star:c80155`] → V18 [`star:c29786`, `star:c15247`] — _incidental_subsequence_drift_
+- **star:c80155** 58→56: V17 neighbours [`star:c109365`, `star:c83130`] → V18 [`alpha-centauri-ab`, `l-v17-luhman16`] — _incidental_subsequence_drift_
+- **star:c83130** 59→64: V17 neighbours [`star:c80155`, `l-v17-hr8799`] → V18 [`star:c7458`, `l-v18-trappist1`] — _incidental_subsequence_drift_
+- **l-v17-hr8799** 60→69: V17 neighbours [`star:c83130`, `star:c19796`] → V18 [`star:c19796`, `l-v16-mira`] — _incidental_subsequence_drift_
+- **star:c19796** 61→68: V17 neighbours [`l-v17-hr8799`, `l-v16-mira`] → V18 [`l-v16-ar-scorpii`, `l-v17-hr8799`] — _incidental_subsequence_drift_
+- **l-v16-mira** 62→70: V17 neighbours [`star:c19796`, `l-pleiades`] → V18 [`l-v17-hr8799`, `star:c10818`] — _incidental_subsequence_drift_
+- **l-pleiades** 63→75: V17 neighbours [`l-v16-mira`, `star:c25822`] → V18 [`l-v17-gworionis`, `star:c25822`] — _incidental_subsequence_drift_
+- **star:c25822** 64→76: V17 neighbours [`l-pleiades`, `l-v17-gworionis`] → V18 [`l-pleiades`, `l-v17-barnard68`] — _incidental_subsequence_drift_
+- **l-v17-gworionis** 65→74: V17 neighbours [`star:c25822`, `star:c22577`] → V18 [`l-v16-red-rectangle`, `l-pleiades`] — _incidental_subsequence_drift_
+- **star:c22577** 66→86: V17 neighbours [`l-v17-gworionis`, `l-m42`] → V18 [`l-m27`, `l-m42`] — _incidental_subsequence_drift_
+- **l-m42** 67→87: V17 neighbours [`star:c22577`, `l-v17-wasp121`] → V18 [`star:c22577`, `l-v17-hh211`] — _incidental_subsequence_drift_
+- **l-v17-wasp121** 68→81: V17 neighbours [`l-m42`, `l-vela`] → V18 [`l-v16-double-pulsar`, `l-helix`] — _incidental_subsequence_drift_
+- **l-vela** 69→84: V17 neighbours [`l-v17-wasp121`, `l-v17-pds70`] → V18 [`l-v16-r-aquarii`, `l-m27`] — _incidental_subsequence_drift_
+- **l-v17-pds70** 70→79: V17 neighbours [`l-vela`, `l-v16-ar-scorpii`] → V18 [`star:c73646`, `l-v16-double-pulsar`] — _incidental_subsequence_drift_
+- **l-v16-ar-scorpii** 71→67: V17 neighbours [`l-v17-pds70`, `l-v17-barnard68`] → V18 [`l-v18-wd1856`, `star:c19796`] — _incidental_subsequence_drift_
+- **l-v17-barnard68** 72→77: V17 neighbours [`l-v16-ar-scorpii`, `star:c73646`] → V18 [`star:c25822`, `star:c73646`] — _incidental_subsequence_drift_
+- **star:c73646** 73→78: V17 neighbours [`l-v17-barnard68`, `l-helix`] → V18 [`l-v17-barnard68`, `l-v17-pds70`] — _incidental_subsequence_drift_
+- **l-helix** 74→82: V17 neighbours [`star:c73646`, `l-v16-r-aquarii`] → V18 [`l-v17-wasp121`, `l-v16-r-aquarii`] — _incidental_subsequence_drift_
+- **l-v16-r-aquarii** 75→83: V17 neighbours [`l-helix`, `l-v17-radcliffe`] → V18 [`l-helix`, `l-vela`] — _incidental_subsequence_drift_
+- **l-v17-radcliffe** 76→90: V17 neighbours [`l-v16-r-aquarii`, `l-v17-hh211`] → V18 [`star:c92866`, `l-v16-spaghetti`] — _incidental_subsequence_drift_
+- **l-v17-hh211** 77→88: V17 neighbours [`l-v17-radcliffe`, `star:c10818`] → V18 [`l-m42`, `star:c92866`] — _incidental_subsequence_drift_
+- **star:c10818** 78→71: V17 neighbours [`l-v17-hh211`, `l-m27`] → V18 [`l-v16-mira`, `l-v18-kepler16`] — _batch01_kepler16_gateway_insertion_
+- **l-m27** 79→85: V17 neighbours [`star:c10818`, `l-m57`] → V18 [`l-vela`, `star:c22577`] — _incidental_subsequence_drift_
+- **l-m57** 80→95: V17 neighbours [`l-m27`, `star:c92866`] → V18 [`l-v16-guitar-nebula`, `l-v13-boomerang`] — _incidental_subsequence_drift_
+- **star:c92866** 81→89: V17 neighbours [`l-m57`, `l-v16-guitar-nebula`] → V18 [`l-v17-hh211`, `l-v17-radcliffe`] — _incidental_subsequence_drift_
+- **l-v16-guitar-nebula** 82→94: V17 neighbours [`star:c92866`, `l-v17-epsaur`] → V18 [`l-lich`, `l-m57`] — _incidental_subsequence_drift_
+- **l-v17-epsaur** 83→92: V17 neighbours [`l-v16-guitar-nebula`, `l-v16-spaghetti`] → V18 [`l-v16-spaghetti`, `l-lich`] — _incidental_subsequence_drift_
+- **l-v16-spaghetti** 84→91: V17 neighbours [`l-v17-epsaur`, `a0620`] → V18 [`l-v17-radcliffe`, `l-v17-epsaur`] — _incidental_subsequence_drift_
+- **a0620** 85→98: V17 neighbours [`l-v16-spaghetti`, `l-v16-red-rectangle`] → V18 [`l-v16-fleming1`, `l-m8`] — _incidental_subsequence_drift_
+- **l-v16-red-rectangle** 86→73: V17 neighbours [`a0620`, `l-v16-double-pulsar`] → V18 [`l-v18-kepler16`, `l-v17-gworionis`] — _batch01_kepler16_gateway_insertion_
+- **l-v16-double-pulsar** 87→80: V17 neighbours [`l-v16-red-rectangle`, `l-lich`] → V18 [`l-v17-pds70`, `l-v17-wasp121`] — _incidental_subsequence_drift_
+- **l-lich** 88→93: V17 neighbours [`l-v16-double-pulsar`, `l-m8`] → V18 [`l-v17-epsaur`, `l-v16-guitar-nebula`] — _incidental_subsequence_drift_
+- **l-m8** 89→99: V17 neighbours [`l-lich`, `l-m16`] → V18 [`a0620`, `l-m16`] — _incidental_subsequence_drift_
+- **l-m16** 90→100: V17 neighbours [`l-m8`, `l-v17-wr140`] → V18 [`l-m8`, `l-m1`] — _incidental_subsequence_drift_
+- **l-v17-wr140** 91→105: V17 neighbours [`l-m16`, `l-v17-llpegasi`] → V18 [`cygx1`, `l-v16-ck-vul`] — _incidental_subsequence_drift_
+- **l-v17-llpegasi** 92→112: V17 neighbours [`l-v17-wr140`, `l-v13-boomerang`] → V18 [`l-carina`, `l-casa`] — _incidental_subsequence_drift_
+- **l-v13-boomerang** 93→96: V17 neighbours [`l-v17-llpegasi`, `l-v16-sn1006`] → V18 [`l-m57`, `l-v16-fleming1`] — _incidental_subsequence_drift_
+- **l-v16-sn1006** 94→103: V17 neighbours [`l-v13-boomerang`, `l-v16-fleming1`] → V18 [`l-crabpsr`, `cygx1`] — _incidental_subsequence_drift_
+- **l-v16-fleming1** 95→97: V17 neighbours [`l-v16-sn1006`, `star:l3`] → V18 [`l-v13-boomerang`, `a0620`] — _incidental_subsequence_drift_
+- **star:l3** 96→109: V17 neighbours [`l-v16-fleming1`, `l-carina`] → V18 [`l-v838-echo`, `v404`] — _incidental_subsequence_drift_
+- **l-carina** 97→111: V17 neighbours [`star:l3`, `l-omegacen`] → V18 [`v404`, `l-v17-llpegasi`] — _incidental_subsequence_drift_
+- **l-omegacen** 98→115: V17 neighbours [`l-carina`, `l-v17-ss433`] → V18 [`l-v17-ss433`, `sgra`] — _incidental_subsequence_drift_
+- **l-v17-ss433** 99→114: V17 neighbours [`l-omegacen`, `l-v16-ck-vul`] → V18 [`l-casa`, `l-omegacen`] — _incidental_subsequence_drift_
+- **l-v16-ck-vul** 100→106: V17 neighbours [`l-v17-ss433`, `v404`] → V18 [`l-v17-wr140`, `l-v17-pa30`] — _incidental_subsequence_drift_
+- **v404** 101→110: V17 neighbours [`l-v16-ck-vul`, `cygx1`] → V18 [`star:l3`, `l-carina`] — _incidental_subsequence_drift_
+- **cygx1** 102→104: V17 neighbours [`v404`, `l-v17-pa30`] → V18 [`l-v16-sn1006`, `l-v17-wr140`] — _incidental_subsequence_drift_
+- **l-v17-pa30** 103→107: V17 neighbours [`cygx1`, `l-casa`] → V18 [`l-v16-ck-vul`, `l-v838-echo`] — _incidental_subsequence_drift_
+- **l-casa** 104→113: V17 neighbours [`l-v17-pa30`, `l-m1`] → V18 [`l-v17-llpegasi`, `l-v17-ss433`] — _incidental_subsequence_drift_
+- **l-m1** 105→101: V17 neighbours [`l-casa`, `l-crabpsr`] → V18 [`l-m16`, `l-crabpsr`] — _incidental_subsequence_drift_
+- **l-crabpsr** 106→102: V17 neighbours [`l-m1`, `l-v838-echo`] → V18 [`l-m1`, `l-v16-sn1006`] — _incidental_subsequence_drift_
+- **l-v838-echo** 107→108: V17 neighbours [`l-crabpsr`, `l-v17-africa`] → V18 [`l-v17-pa30`, `star:l3`] — _incidental_subsequence_drift_
+- **l-v17-africa** 108→120: V17 neighbours [`l-v838-echo`, `l-sgr-stream`] → V18 [`l-sgr-stream`, `galaxy:g0`] — _incidental_subsequence_drift_
+- **l-sgr-stream** 109→119: V17 neighbours [`l-v17-africa`, `l-v13-fermi`] → V18 [`l-v13-fermi`, `l-v17-africa`] — _incidental_subsequence_drift_
+- **l-v13-fermi** 110→118: V17 neighbours [`l-sgr-stream`, `l-v17-radioarc`] → V18 [`l-v17-radioarc`, `l-sgr-stream`] — _incidental_subsequence_drift_
+- **l-v17-radioarc** 111→117: V17 neighbours [`l-v13-fermi`, `sgra`] → V18 [`sgra`, `l-v13-fermi`] — _incidental_subsequence_drift_
+- **sgra** 112→116: V17 neighbours [`l-v17-radioarc`, `galaxy:g0`] → V18 [`l-omegacen`, `l-v17-radioarc`] — _incidental_subsequence_drift_
+- **galaxy:g0** 113→121: V17 neighbours [`sgra`, `l-v16-magellanic-stream`] → V18 [`l-v17-africa`, `star:l15`] — _incidental_subsequence_drift_
+- **l-v16-magellanic-stream** 114→136: V17 neighbours [`galaxy:g0`, `galaxy:g4`] → V18 [`l-v13-hh1177`, `galaxy:g4`] — _incidental_subsequence_drift_
+- **l-ngc602** 119→141: V17 neighbours [`l-v13-smcx1`, `galaxy:g3`] → V18 [`l-v13-smcx1`, `l-v13-fornax5`] — _incidental_subsequence_drift_
+- **galaxy:g3** 120→130: V17 neighbours [`l-ngc602`, `l-30dor`] → V18 [`l-v13-snr0540`, `l-v12-n44`] — _incidental_subsequence_drift_
+- **l-30dor** 121→123: V17 neighbours [`galaxy:g3`, `star:l15`] → V18 [`star:l15`, `l-v14-vfts352`] — _incidental_subsequence_drift_
+- **star:l15** 122→122: V17 neighbours [`l-30dor`, `l-v14-vfts352`] → V18 [`galaxy:g0`, `l-30dor`] — _incidental_subsequence_drift_
+- **l-v14-vfts352** 123→124: V17 neighbours [`star:l15`, `l-sn1987a`] → V18 [`l-30dor`, `l-sn1987a`] — _incidental_subsequence_drift_
+- **l-v13-snr0540** 128→129: V17 neighbours [`star:l17`, `l-v12-n44`] → V18 [`star:l17`, `galaxy:g3`] — _incidental_subsequence_drift_
+- **l-v12-n44** 129→131: V17 neighbours [`l-v13-snr0540`, `lmcx1`] → V18 [`galaxy:g3`, `lmcx1`] — _incidental_subsequence_drift_
+- **lmcx1** 130→132: V17 neighbours [`l-v12-n44`, `l-ngc1850`] → V18 [`l-v12-n44`, `lmcx3`] — _incidental_subsequence_drift_
+- **l-ngc1850** 131→134: V17 neighbours [`lmcx1`, `lmcx3`] → V18 [`lmcx3`, `l-v13-hh1177`] — _incidental_subsequence_drift_
+- **lmcx3** 132→133: V17 neighbours [`l-ngc1850`, `l-v13-hh1177`] → V18 [`lmcx1`, `l-ngc1850`] — _incidental_subsequence_drift_
+- **l-v13-hh1177** 133→135: V17 neighbours [`lmcx3`, `l-v13-fornax5`] → V18 [`l-ngc1850`, `l-v16-magellanic-stream`] — _incidental_subsequence_drift_
+- **l-v13-fornax5** 134→142: V17 neighbours [`l-v13-hh1177`, `l-v12-ngc6822`] → V18 [`l-ngc602`, `l-v12-ngc6822`] — _incidental_subsequence_drift_
+- **l-v12-ngc6822** 135→143: V17 neighbours [`l-v13-fornax5`, `l-v13-ngc185`] → V18 [`l-v13-fornax5`, `galaxy:g5`] — _incidental_subsequence_drift_
+- **l-v13-ngc185** 136→145: V17 neighbours [`l-v12-ngc6822`, `galaxy:g1`] → V18 [`galaxy:g5`, `galaxy:g1`] — _incidental_subsequence_drift_
+- **galaxy:g1** 137→146: V17 neighbours [`l-v13-ngc185`, `m31star`] → V18 [`l-v13-ngc185`, `l-g1`] — _incidental_subsequence_drift_
+- **m31star** 138→152: V17 neighbours [`galaxy:g1`, `l-g1`] → V18 [`l-v13-sn1885a`, `galaxy:g6`] — _incidental_subsequence_drift_
+- **l-g1** 139→147: V17 neighbours [`m31star`, `l-ngc206`] → V18 [`galaxy:g1`, `l-ngc206`] — _incidental_subsequence_drift_
+- **l-v13-sn1885a** 143→151: V17 neighbours [`star:l23`, `galaxy:g5`] → V18 [`star:l23`, `m31star`] — _incidental_subsequence_drift_
+- **galaxy:g5** 144→144: V17 neighbours [`l-v13-sn1885a`, `galaxy:g6`] → V18 [`l-v12-ngc6822`, `l-v13-ngc185`] — _incidental_subsequence_drift_
+- **galaxy:g6** 145→153: V17 neighbours [`galaxy:g5`, `galaxy:g2`] → V18 [`m31star`, `galaxy:g2`] — _incidental_subsequence_drift_
+- **l-v13-ngc247** 155→163: V17 neighbours [`galaxy:g14`, `l-v12-ic342`] → V18 [`galaxy:g14`, `l-v12-m77`] — _incidental_subsequence_drift_
+- **l-v12-ic342** 156→206: V17 neighbours [`l-v13-ngc247`, `l-v15-ngc1569`] → V18 [`l-v15-ngc1569`, `l-v12-ngc404`] — _incidental_subsequence_drift_
+- **l-v15-ngc1569** 157→205: V17 neighbours [`l-v12-ic342`, `l-v13-mrk71`] → V18 [`l-v13-mrk71`, `l-v12-ic342`] — _incidental_subsequence_drift_
+- **l-v13-mrk71** 158→204: V17 neighbours [`l-v15-ngc1569`, `galaxy:g19`] → V18 [`l-v15-holmberg2x1`, `l-v15-ngc1569`] — _incidental_subsequence_drift_
+- **galaxy:g19** 159→201: V17 neighbours [`l-v13-mrk71`, `l-v13-sn1993j`] → V18 [`l-v13-sn1993j`, `galaxy:g20`] — _incidental_subsequence_drift_
+- **l-v13-sn1993j** 160→200: V17 neighbours [`galaxy:g19`, `galaxy:g20`] → V18 [`l-v13-frb20200120e`, `galaxy:g19`] — _incidental_subsequence_drift_
+- **galaxy:g20** 161→202: V17 neighbours [`l-v13-sn1993j`, `l-v13-frb20200120e`] → V18 [`galaxy:g19`, `l-v15-holmberg2x1`] — _incidental_subsequence_drift_
+- **l-v13-frb20200120e** 162→199: V17 neighbours [`galaxy:g20`, `l-v15-holmberg2x1`] → V18 [`l-v15-ngc4214`, `l-v13-sn1993j`] — _incidental_subsequence_drift_
+- **l-v15-holmberg2x1** 163→203: V17 neighbours [`l-v13-frb20200120e`, `l-v12-ngc4449`] → V18 [`galaxy:g20`, `l-v13-mrk71`] — _incidental_subsequence_drift_
+- **l-v12-ngc4449** 164→197: V17 neighbours [`l-v15-holmberg2x1`, `l-v15-cloud9`] → V18 [`l-v15-cloud9`, `l-v15-ngc4214`] — _incidental_subsequence_drift_
+- **l-v15-cloud9** 165→196: V17 neighbours [`l-v12-ngc4449`, `galaxy:g33`] → V18 [`galaxy:g33`, `l-v12-ngc4449`] — _incidental_subsequence_drift_
+- **galaxy:g33** 166→195: V17 neighbours [`l-v15-cloud9`, `l-v15-ngc4214`] → V18 [`l-v13-ngc4631`, `l-v15-cloud9`] — _incidental_subsequence_drift_
+- **l-v15-ngc4214** 167→198: V17 neighbours [`galaxy:g33`, `l-v15-ngc4490`] → V18 [`l-v12-ngc4449`, `l-v13-frb20200120e`] — _incidental_subsequence_drift_
+- **l-v15-ngc4490** 168→193: V17 neighbours [`l-v15-ngc4214`, `galaxy:g36`] → V18 [`galaxy:g36`, `l-v13-ngc4631`] — _incidental_subsequence_drift_
+- **galaxy:g36** 169→192: V17 neighbours [`l-v15-ngc4490`, `galaxy:g23`] → V18 [`galaxy:g22`, `l-v15-ngc4490`] — _incidental_subsequence_drift_
+- **galaxy:g23** 170→189: V17 neighbours [`galaxy:g36`, `l-v12-ngc5474`] → V18 [`l-v12-ngc4625`, `l-v12-ngc5474`] — _incidental_subsequence_drift_
+- **galaxy:g22** 172→191: V17 neighbours [`l-v12-ngc5474`, `l-v13-ngc4631`] → V18 [`l-v12-ngc5474`, `galaxy:g36`] — _incidental_subsequence_drift_
+- **l-v13-ngc4631** 173→194: V17 neighbours [`galaxy:g22`, `galaxy:g24`] → V18 [`l-v15-ngc4490`, `galaxy:g33`] — _incidental_subsequence_drift_
+- **galaxy:g24** 174→173: V17 neighbours [`l-v13-ngc4631`, `l-v12-ngc5253`] → V18 [`l-v12-ngc5253`, `galaxy:g54`] — _incidental_subsequence_drift_
+- **l-v12-ngc5253** 175→172: V17 neighbours [`galaxy:g24`, `galaxy:g17`] → V18 [`galaxy:g17`, `galaxy:g24`] — _incidental_subsequence_drift_
+- **galaxy:g17** 176→171: V17 neighbours [`l-v12-ngc5253`, `cenastar`] → V18 [`cenastar`, `l-v12-ngc5253`] — _incidental_subsequence_drift_
+- **cenastar** 177→170: V17 neighbours [`galaxy:g17`, `l-v13-circinusmasers`] → V18 [`l-v13-circinusmasers`, `galaxy:g17`] — _incidental_subsequence_drift_
+- **l-v13-circinusmasers** 178→169: V17 neighbours [`cenastar`, `l-v12-ngc404`] → V18 [`galaxy:g51`, `cenastar`] — _incidental_subsequence_drift_
+- **l-v12-ngc404** 179→207: V17 neighbours [`l-v13-circinusmasers`, `l-v12-ngc6946`] → V18 [`l-v12-ic342`, `l-v15-n6946bh1`] — _incidental_subsequence_drift_
+- **l-v12-ngc6946** 180→209: V17 neighbours [`l-v12-ngc404`, `l-v15-n6946bh1`] → V18 [`l-v15-n6946bh1`, `l-v15-ngc3079`] — _incidental_subsequence_drift_
+- **l-v15-n6946bh1** 181→208: V17 neighbours [`l-v12-ngc6946`, `galaxy:g48`] → V18 [`l-v12-ngc404`, `l-v12-ngc6946`] — _incidental_subsequence_drift_
+- **galaxy:g48** 182→186: V17 neighbours [`l-v15-n6946bh1`, `l-v12-ngc4625`] → V18 [`l-v12-ngc4532`, `l-v16-ngc4622`] — _incidental_subsequence_drift_
+- **l-v12-ngc4625** 183→188: V17 neighbours [`galaxy:g48`, `l-v13-ngc4522`] → V18 [`l-v16-ngc4622`, `galaxy:g23`] — _incidental_subsequence_drift_
+- **l-v13-ngc4522** 184→175: V17 neighbours [`l-v12-ngc4625`, `l-v12-m60ucd1`] → V18 [`galaxy:g54`, `l-v15-ngc4651`] — _incidental_subsequence_drift_
+- **l-v12-m60ucd1** 185→177: V17 neighbours [`l-v13-ngc4522`, `l-v13-ngc4550`] → V18 [`l-v15-ngc4651`, `l-v13-ngc4550`] — _incidental_subsequence_drift_
+- **l-v12-ngc4532** 193→185: V17 neighbours [`l-v16-virgo-bridge`, `galaxy:g54`] → V18 [`l-v16-virgo-bridge`, `galaxy:g48`] — _incidental_subsequence_drift_
+- **galaxy:g54** 194→174: V17 neighbours [`l-v12-ngc4532`, `l-v15-ngc4651`] → V18 [`galaxy:g24`, `l-v13-ngc4522`] — _incidental_subsequence_drift_
+- **l-v15-ngc4651** 195→176: V17 neighbours [`galaxy:g54`, `l-v15-ngc3079`] → V18 [`l-v13-ngc4522`, `l-v12-m60ucd1`] — _incidental_subsequence_drift_
+- **l-v15-ngc3079** 196→210: V17 neighbours [`l-v15-ngc4651`, `l-v12-m77`] → V18 [`l-v12-ngc6946`, `l-v14-ugc3697`] — _incidental_subsequence_drift_
+- **l-v12-m77** 197→164: V17 neighbours [`l-v15-ngc3079`, `galaxy:g49`] → V18 [`l-v13-ngc247`, `l-v14-df2`] — _incidental_subsequence_drift_
+- **galaxy:g49** 198→167: V17 neighbours [`l-v12-m77`, `l-v15-leda074886`] → V18 [`l-v15-leda074886`, `galaxy:g51`] — _incidental_subsequence_drift_
+- **l-v15-leda074886** 199→166: V17 neighbours [`galaxy:g49`, `l-v14-df2`] → V18 [`l-v14-df2`, `galaxy:g49`] — _incidental_subsequence_drift_
+- **l-v14-df2** 200→165: V17 neighbours [`l-v15-leda074886`, `galaxy:g51`] → V18 [`l-v12-m77`, `l-v15-leda074886`] — _incidental_subsequence_drift_
+- **galaxy:g51** 201→168: V17 neighbours [`l-v14-df2`, `l-v15-ngc3314`] → V18 [`galaxy:g49`, `l-v13-circinusmasers`] — _incidental_subsequence_drift_
+- **l-v15-ngc3314** 202→246: V17 neighbours [`galaxy:g51`, `l-ngc4650a`] → V18 [`l-v14-abell1367`, `l-v16-penguin-egg`] — _incidental_subsequence_drift_
+- **l-ngc4650a** 203→250: V17 neighbours [`l-v15-ngc3314`, `l-v14-gw170817`] → V18 [`l-v16-at2019qiz`, `l-v14-ngc5291`] — _incidental_subsequence_drift_
+- **l-v14-gw170817** 204→248: V17 neighbours [`l-ngc4650a`, `l-v16-ngc4622`] → V18 [`l-v16-penguin-egg`, `l-v16-at2019qiz`] — _incidental_subsequence_drift_
+- **l-v16-ngc4622** 205→187: V17 neighbours [`l-v14-gw170817`, `l-v14-ngc5291`] → V18 [`galaxy:g48`, `l-v12-ngc4625`] — _incidental_subsequence_drift_
+- **l-v14-ngc5291** 206→251: V17 neighbours [`l-v16-ngc4622`, `l-v15-at2018cow`] → V18 [`l-ngc4650a`, `l-v15-at2018cow`] — _incidental_subsequence_drift_
+- **l-v14-ngc6240** 208→253: V17 neighbours [`l-v15-at2018cow`, `l-v15-ngc4676`] → V18 [`l-v15-at2018cow`, `l-tadpole`] — _incidental_subsequence_drift_
+- **l-v15-ngc4676** 209→243: V17 neighbours [`l-v14-ngc6240`, `l-v14-abell1367`] → V18 [`l-v16-taffy`, `l-v18-coma`] — _incidental_subsequence_drift_
+- **l-v14-abell1367** 210→245: V17 neighbours [`l-v15-ngc4676`, `l-v16-penguin-egg`] → V18 [`l-v18-coma`, `l-v15-ngc3314`] — _incidental_subsequence_drift_
+- **l-v16-penguin-egg** 211→247: V17 neighbours [`l-v14-abell1367`, `l-v16-at2019qiz`] → V18 [`l-v15-ngc3314`, `l-v14-gw170817`] — _incidental_subsequence_drift_
+- **l-v16-at2019qiz** 212→249: V17 neighbours [`l-v16-penguin-egg`, `l-v17-threec75`] → V18 [`l-v14-gw170817`, `l-ngc4650a`] — _incidental_subsequence_drift_
+- **l-v17-threec75** 213→213: V17 neighbours [`l-v16-at2019qiz`, `l-v14-ngc1275`] → V18 [`l-v14-ngc1275`, `galaxy:g56`] — _incidental_subsequence_drift_
+- **l-v14-ngc1275** 214→212: V17 neighbours [`l-v17-threec75`, `l-v16-taffy`] → V18 [`l-v14-ugc3697`, `l-v17-threec75`] — _incidental_subsequence_drift_
+- **l-v16-taffy** 215→242: V17 neighbours [`l-v14-ngc1275`, `galaxy:g56`] → V18 [`l-v15-arp194`, `l-v15-ngc4676`] — _incidental_subsequence_drift_
+- **galaxy:g56** 216→214: V17 neighbours [`l-v16-taffy`, `l-v14-ugc3697`] → V18 [`l-v17-threec75`, `l-v15-jo206`] — _incidental_subsequence_drift_
+- **l-v14-ugc3697** 217→211: V17 neighbours [`galaxy:g56`, `l-v15-am0644`] → V18 [`l-v15-ngc3079`, `l-v14-ngc1275`] — _incidental_subsequence_drift_
+- **l-v15-am0644** 218→218: V17 neighbours [`l-v14-ugc3697`, `l-v15-pictora`] → V18 [`galaxy:g55`, `l-v15-pictora`] — _incidental_subsequence_drift_
+- **l-v15-pictora** 219→219: V17 neighbours [`l-v15-am0644`, `l-v14-abell3376`] → V18 [`l-v15-am0644`, `l-v16-3c321`] — _incidental_subsequence_drift_
+- **l-v14-abell3376** 220→221: V17 neighbours [`l-v15-pictora`, `galaxy:g55`] → V18 [`l-v16-3c321`, `l-v14-quipu`] — _incidental_subsequence_drift_
+- **galaxy:g55** 221→217: V17 neighbours [`l-v14-abell3376`, `l-v14-einsteincross`] → V18 [`l-v14-einsteincross`, `l-v15-am0644`] — _incidental_subsequence_drift_
+- **l-v14-einsteincross** 222→216: V17 neighbours [`galaxy:g55`, `l-v15-jo206`] → V18 [`l-v15-jo206`, `galaxy:g55`] — _incidental_subsequence_drift_
+- **l-v15-jo206** 223→215: V17 neighbours [`l-v14-einsteincross`, `l-v14-bootes`] → V18 [`galaxy:g56`, `l-v14-einsteincross`] — _incidental_subsequence_drift_
+- **l-v14-bootes** 224→256: V17 neighbours [`l-v15-jo206`, `l-v14-sloan`] → V18 [`l-v16-3c236`, `l-hoag`] — _incidental_subsequence_drift_
+- **l-v14-sloan** 225→239: V17 neighbours [`l-v14-bootes`, `l-v16-3c321`] → V18 [`l-v14-3c273`, `l-v14-hannysvoorwerp`] — _incidental_subsequence_drift_
+- **l-v16-3c321** 226→220: V17 neighbours [`l-v14-sloan`, `l-tadpole`] → V18 [`l-v15-pictora`, `l-v14-abell3376`] — _incidental_subsequence_drift_
+- **l-tadpole** 227→254: V17 neighbours [`l-v16-3c321`, `l-v15-arp194`] → V18 [`l-v14-ngc6240`, `l-v16-3c236`] — _incidental_subsequence_drift_
+- **l-v15-arp194** 228→241: V17 neighbours [`l-tadpole`, `l-v14-hannysvoorwerp`] → V18 [`l-v14-hannysvoorwerp`, `l-v16-taffy`] — _incidental_subsequence_drift_
+- **l-v14-hannysvoorwerp** 229→240: V17 neighbours [`l-v15-arp194`, `l-v16-3c236`] → V18 [`l-v14-sloan`, `l-v15-arp194`] — _incidental_subsequence_drift_
+- **l-v16-3c236** 230→255: V17 neighbours [`l-v14-hannysvoorwerp`, `l-v14-quipu`] → V18 [`l-tadpole`, `l-v14-bootes`] — _incidental_subsequence_drift_
+- **l-v14-quipu** 231→222: V17 neighbours [`l-v16-3c236`, `l-v14-3c273`] → V18 [`l-v14-abell3376`, `l-v14-at2022tsd`] — _incidental_subsequence_drift_
+- **l-v14-3c273** 232→238: V17 neighbours [`l-v14-quipu`, `l-v16-zigzag`] → V18 [`l-v17-j1531`, `l-v14-sloan`] — _incidental_subsequence_drift_
+- **l-v16-zigzag** 233→231: V17 neighbours [`l-v14-3c273`, `l-v17-j1531`] → V18 [`l-v14-sunburst`, `l-v15-infinity`] — _incidental_subsequence_drift_
+- **l-v17-j1531** 234→237: V17 neighbours [`l-v16-zigzag`, `galaxy:g57`] → V18 [`galaxy:g57`, `l-v14-3c273`] — _incidental_subsequence_drift_
+- **galaxy:g57** 235→236: V17 neighbours [`l-v17-j1531`, `l-v14-refsdal`] → V18 [`l-v14-refsdal`, `l-v17-j1531`] — _incidental_subsequence_drift_
+- **l-v14-refsdal** 236→235: V17 neighbours [`galaxy:g57`, `l-v16-3c279`] → V18 [`l-v16-3c279`, `galaxy:g57`] — _incidental_subsequence_drift_
+- **l-v16-3c279** 237→234: V17 neighbours [`l-v14-refsdal`, `l-v14-sunburst`] → V18 [`l-v15-at2022cmc`, `l-v14-refsdal`] — _incidental_subsequence_drift_
+- **l-v14-sunburst** 238→230: V17 neighbours [`l-v16-3c279`, `l-v14-bullet`] → V18 [`l-v15-orc1`, `l-v16-zigzag`] — _incidental_subsequence_drift_
+- **l-v14-bullet** 239→228: V17 neighbours [`l-v14-sunburst`, `l-v14-at2022tsd`] → V18 [`l-v14-j0313`, `l-v15-orc1`] — _incidental_subsequence_drift_
+- **l-v14-at2022tsd** 240→223: V17 neighbours [`l-v14-bullet`, `l-v16-dragon-arc`] → V18 [`l-v14-quipu`, `l-v16-dragon-arc`] — _incidental_subsequence_drift_
+- **l-v16-dragon-arc** 241→224: V17 neighbours [`l-v14-at2022tsd`, `l-v15-rbh1`] → V18 [`l-v14-at2022tsd`, `l-v17-slug`] — _incidental_subsequence_drift_
+- **l-v15-rbh1** 242→226: V17 neighbours [`l-v16-dragon-arc`, `l-v14-j0313`] → V18 [`l-v17-slug`, `l-v14-j0313`] — _incidental_subsequence_drift_
+- **l-v14-j0313** 243→227: V17 neighbours [`l-v15-rbh1`, `l-v17-slug`] → V18 [`l-v15-rbh1`, `l-v14-bullet`] — _incidental_subsequence_drift_
+- **l-v17-slug** 244→225: V17 neighbours [`l-v14-j0313`, `l-v15-orc1`] → V18 [`l-v16-dragon-arc`, `l-v15-rbh1`] — _incidental_subsequence_drift_
+- **l-v15-orc1** 245→229: V17 neighbours [`l-v17-slug`, `l-v15-infinity`] → V18 [`l-v14-bullet`, `l-v14-sunburst`] — _incidental_subsequence_drift_
+- **l-v15-infinity** 246→232: V17 neighbours [`l-v15-orc1`, `l-v15-at2022cmc`] → V18 [`l-v16-zigzag`, `l-v15-at2022cmc`] — _incidental_subsequence_drift_
+- **l-v15-at2022cmc** 247→233: V17 neighbours [`l-v15-infinity`, `l-hoag`] → V18 [`l-v15-infinity`, `l-v16-3c279`] — _incidental_subsequence_drift_
+- **l-hoag** 248→257: V17 neighbours [`l-v15-at2022cmc`, `l-v14-herculesa`] → V18 [`l-v14-bootes`, `l-v14-herculesa`] — _incidental_subsequence_drift_
+
+## Journey state (no silent repair)
+- **Completed** stops remain valid ids; index remapping applies only when the active checkpoint is remapped by parse.
+- **Current** outbound/inbound legs pinned to baseline successors require `transitionFromRouteLength: 250` on the 259-stop route.
+- **Pending** destinations after the active leg follow expanded metric order; strict subsequence is not preserved.
+
+Full machine-readable detail: `route-order-diff.json`.

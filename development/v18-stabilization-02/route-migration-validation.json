@@ -1,0 +1,73 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-02-ROUTE-MIGRATION",
+  "measuredAt": "2026-12-18T14:52:17.314Z",
+  "cases": [
+    {
+      "id": "stop_count_259",
+      "verdict": "pass",
+      "count": 259
+    },
+    {
+      "id": "unique_ids_and_tokens",
+      "verdict": "pass",
+      "tokenMin": 0,
+      "tokenMax": 258
+    },
+    {
+      "id": "kepler16_neighbours",
+      "verdict": "pass",
+      "outbound": "star:c10818",
+      "inbound": "l-v16-red-rectangle",
+      "index": 72,
+      "note": "Batch 01 closeout cited l-m27; later insertions shifted inbound leg."
+    },
+    {
+      "id": "saturn_traversal_insertion",
+      "verdict": "pass",
+      "index": 23
+    },
+    {
+      "id": "baseline_id_preservation",
+      "verdict": "pass",
+      "baseline": 250,
+      "extra": 9,
+      "strictSubsequencePrefix": 9,
+      "reorderNote": "Only 9 prefix matches strict subsequence; mars/sun swap and batch insertions reorder legs."
+    },
+    {
+      "id": "fixture_restore_250_halley-dwell-250",
+      "verdict": "pass",
+      "destinationId": "halley",
+      "routeIndex": 29
+    },
+    {
+      "id": "fixture_restore_250_iapetus-departure-halley-250",
+      "verdict": "pass",
+      "destinationId": "iapetus",
+      "routeIndex": 28
+    },
+    {
+      "id": "fixture_restore_250_star-c83130-departure-hr8799-250",
+      "verdict": "pass",
+      "destinationId": "star:c83130",
+      "phase": "departure"
+    },
+    {
+      "id": "fixture_restore_250_star-c10818-departure-m27-250",
+      "verdict": "pass",
+      "destinationId": "star:c10818",
+      "phase": "departure"
+    },
+    {
+      "id": "fixture_coma_258_transitional",
+      "verdict": "pass",
+      "transitionFromRouteLength": 250
+    },
+    {
+      "id": "recipe_mapping_sloan_legacy",
+      "verdict": "pass",
+      "key": "l-v14-sloan@2"
+    }
+  ],
+  "verdict": "pass"
+}

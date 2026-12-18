@@ -128,6 +128,15 @@ export async function directorFixture() {
   return import('data:text/javascript;base64,' + Buffer.from(fixture).toString('base64'));
 }
 
+/** Production-aligned checkpoint parse (primes star frame, resolves gateway star body ids). */
+export function parseReachCheckpoint(journey, run, routeInput, state) {
+  const raw = typeof state === 'string' ? state : JSON.stringify(state);
+  const stops = Array.isArray(routeInput) ? routeInput : routeInput.stops;
+  journey.primeUniverseForReachCheckpoint(run.world, raw, 0);
+  const hasBody = journey.reachCheckpointHasBody(run.world, stops);
+  return journey.parseReachJourney(raw, routeInput, hasBody);
+}
+
 /**
  * Elapsed playback budget of one accepted D-H round trip, without real-time traversal.
  * Each outgoing leg is charged its origin hold, departure and cruise at draws 0, 0.5 and 1.

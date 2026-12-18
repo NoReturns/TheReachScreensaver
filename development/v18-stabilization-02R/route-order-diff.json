@@ -1,0 +1,2441 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-02R-ROUTE-ORDER",
+  "measuredAt": "2026-12-18T14:51:29.632Z",
+  "baselineStopCount": 250,
+  "integrationStopCount": 259,
+  "extraCount": 9,
+  "missing": [],
+  "extra": [
+    "didymos",
+    "saturn-rings",
+    "hyperion",
+    "atlas3i",
+    "chariklo",
+    "l-v18-trappist1",
+    "l-v18-wd1856",
+    "l-v18-kepler16",
+    "l-v18-coma"
+  ],
+  "insertions": [
+    {
+      "id": "didymos",
+      "newIndex": 12,
+      "inbound": "deimos",
+      "outbound": "vesta",
+      "baselinePredecessor": "deimos"
+    },
+    {
+      "id": "saturn-rings",
+      "newIndex": 23,
+      "inbound": "saturn",
+      "outbound": "mimas",
+      "baselinePredecessor": "saturn"
+    },
+    {
+      "id": "hyperion",
+      "newIndex": 30,
+      "inbound": "titan",
+      "outbound": "iapetus",
+      "baselinePredecessor": "titan"
+    },
+    {
+      "id": "atlas3i",
+      "newIndex": 32,
+      "inbound": "iapetus",
+      "outbound": "halley",
+      "baselinePredecessor": "iapetus"
+    },
+    {
+      "id": "chariklo",
+      "newIndex": 34,
+      "inbound": "halley",
+      "outbound": "uranus",
+      "baselinePredecessor": "halley"
+    },
+    {
+      "id": "l-v18-trappist1",
+      "newIndex": 65,
+      "inbound": "star:c83130",
+      "outbound": "l-v18-wd1856",
+      "baselinePredecessor": "star:c83130"
+    },
+    {
+      "id": "l-v18-wd1856",
+      "newIndex": 66,
+      "inbound": "l-v18-trappist1",
+      "outbound": "l-v16-ar-scorpii",
+      "baselinePredecessor": "star:c83130"
+    },
+    {
+      "id": "l-v18-kepler16",
+      "newIndex": 72,
+      "inbound": "star:c10818",
+      "outbound": "l-v16-red-rectangle",
+      "baselinePredecessor": "star:c10818"
+    },
+    {
+      "id": "l-v18-coma",
+      "newIndex": 244,
+      "inbound": "l-v15-ngc4676",
+      "outbound": "l-v14-abell1367",
+      "baselinePredecessor": "l-v15-at2022cmc"
+    }
+  ],
+  "reorderMoves": [
+    {
+      "id": "jwst",
+      "oldIndex": 4,
+      "newIndex": 4,
+      "oldBefore": "hubble",
+      "oldAfter": "sun",
+      "newBefore": "hubble",
+      "newAfter": "mars",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": []
+    },
+    {
+      "id": "sun",
+      "oldIndex": 5,
+      "newIndex": 6,
+      "oldBefore": "jwst",
+      "oldAfter": "parker",
+      "newBefore": "mars",
+      "newAfter": "parker",
+      "intent": "intentional_distance_order",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "inner-solar distance-order reconciliation (epoch-aware D-H)"
+      ]
+    },
+    {
+      "id": "venus",
+      "oldIndex": 8,
+      "newIndex": 9,
+      "oldBefore": "mercury",
+      "oldAfter": "mars",
+      "newBefore": "mercury",
+      "newAfter": "phobos",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "mars",
+      "oldIndex": 9,
+      "newIndex": 5,
+      "oldBefore": "venus",
+      "oldAfter": "phobos",
+      "newBefore": "jwst",
+      "newAfter": "sun",
+      "intent": "intentional_distance_order",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "inner-solar distance-order reconciliation (epoch-aware D-H)"
+      ]
+    },
+    {
+      "id": "phobos",
+      "oldIndex": 10,
+      "newIndex": 10,
+      "oldBefore": "mars",
+      "oldAfter": "deimos",
+      "newBefore": "venus",
+      "newAfter": "deimos",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": []
+    },
+    {
+      "id": "deimos",
+      "oldIndex": 11,
+      "newIndex": 11,
+      "oldBefore": "phobos",
+      "oldAfter": "vesta",
+      "newBefore": "phobos",
+      "newAfter": "didymos",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": []
+    },
+    {
+      "id": "vesta",
+      "oldIndex": 12,
+      "newIndex": 13,
+      "oldBefore": "deimos",
+      "oldAfter": "ceres",
+      "newBefore": "didymos",
+      "newAfter": "ceres",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "saturn",
+      "oldIndex": 21,
+      "newIndex": 22,
+      "oldBefore": "comet-67p",
+      "oldAfter": "mimas",
+      "newBefore": "comet-67p",
+      "newAfter": "saturn-rings",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "mimas",
+      "oldIndex": 22,
+      "newIndex": 24,
+      "oldBefore": "saturn",
+      "oldAfter": "enceladus",
+      "newBefore": "saturn-rings",
+      "newAfter": "enceladus",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "titan",
+      "oldIndex": 27,
+      "newIndex": 29,
+      "oldBefore": "rhea",
+      "oldAfter": "iapetus",
+      "newBefore": "rhea",
+      "newAfter": "hyperion",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "iapetus",
+      "oldIndex": 28,
+      "newIndex": 31,
+      "oldBefore": "titan",
+      "oldAfter": "halley",
+      "newBefore": "hyperion",
+      "newAfter": "atlas3i",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "halley",
+      "oldIndex": 29,
+      "newIndex": 33,
+      "oldBefore": "iapetus",
+      "oldAfter": "uranus",
+      "newBefore": "atlas3i",
+      "newAfter": "chariklo",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "uranus",
+      "oldIndex": 30,
+      "newIndex": 35,
+      "oldBefore": "halley",
+      "oldAfter": "miranda",
+      "newBefore": "chariklo",
+      "newAfter": "miranda",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "alpha-centauri-ab",
+      "oldIndex": 50,
+      "newIndex": 55,
+      "oldBefore": "star:c64548",
+      "oldAfter": "l-v17-luhman16",
+      "newBefore": "star:c64548",
+      "newAfter": "star:c80155",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-luhman16",
+      "oldIndex": 51,
+      "newIndex": 57,
+      "oldBefore": "alpha-centauri-ab",
+      "oldAfter": "star:c108500",
+      "newBefore": "star:c80155",
+      "newAfter": "star:c108500",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:c29786",
+      "oldIndex": 54,
+      "newIndex": 60,
+      "oldBefore": "star:c49269",
+      "oldAfter": "star:c15247",
+      "newBefore": "star:c49269",
+      "newAfter": "star:c109365",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "star:c15247",
+      "oldIndex": 55,
+      "newIndex": 62,
+      "oldBefore": "star:c29786",
+      "oldAfter": "star:c7458",
+      "newBefore": "star:c109365",
+      "newAfter": "star:c7458",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "star:c7458",
+      "oldIndex": 56,
+      "newIndex": 63,
+      "oldBefore": "star:c15247",
+      "oldAfter": "star:c109365",
+      "newBefore": "star:c15247",
+      "newAfter": "star:c83130",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "star:c109365",
+      "oldIndex": 57,
+      "newIndex": 61,
+      "oldBefore": "star:c7458",
+      "oldAfter": "star:c80155",
+      "newBefore": "star:c29786",
+      "newAfter": "star:c15247",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "star:c80155",
+      "oldIndex": 58,
+      "newIndex": 56,
+      "oldBefore": "star:c109365",
+      "oldAfter": "star:c83130",
+      "newBefore": "alpha-centauri-ab",
+      "newAfter": "l-v17-luhman16",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "star:c83130",
+      "oldIndex": 59,
+      "newIndex": 64,
+      "oldBefore": "star:c80155",
+      "oldAfter": "l-v17-hr8799",
+      "newBefore": "star:c7458",
+      "newAfter": "l-v18-trappist1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-v17-hr8799",
+      "oldIndex": 60,
+      "newIndex": 69,
+      "oldBefore": "star:c83130",
+      "oldAfter": "star:c19796",
+      "newBefore": "star:c19796",
+      "newAfter": "l-v16-mira",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:c19796",
+      "oldIndex": 61,
+      "newIndex": 68,
+      "oldBefore": "l-v17-hr8799",
+      "oldAfter": "l-v16-mira",
+      "newBefore": "l-v16-ar-scorpii",
+      "newAfter": "l-v17-hr8799",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-v16-mira",
+      "oldIndex": 62,
+      "newIndex": 70,
+      "oldBefore": "star:c19796",
+      "oldAfter": "l-pleiades",
+      "newBefore": "l-v17-hr8799",
+      "newAfter": "star:c10818",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-pleiades",
+      "oldIndex": 63,
+      "newIndex": 75,
+      "oldBefore": "l-v16-mira",
+      "oldAfter": "star:c25822",
+      "newBefore": "l-v17-gworionis",
+      "newAfter": "star:c25822",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:c25822",
+      "oldIndex": 64,
+      "newIndex": 76,
+      "oldBefore": "l-pleiades",
+      "oldAfter": "l-v17-gworionis",
+      "newBefore": "l-pleiades",
+      "newAfter": "l-v17-barnard68",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-v17-gworionis",
+      "oldIndex": 65,
+      "newIndex": 74,
+      "oldBefore": "star:c25822",
+      "oldAfter": "star:c22577",
+      "newBefore": "l-v16-red-rectangle",
+      "newAfter": "l-pleiades",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:c22577",
+      "oldIndex": 66,
+      "newIndex": 86,
+      "oldBefore": "l-v17-gworionis",
+      "oldAfter": "l-m42",
+      "newBefore": "l-m27",
+      "newAfter": "l-m42",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-m42",
+      "oldIndex": 67,
+      "newIndex": 87,
+      "oldBefore": "star:c22577",
+      "oldAfter": "l-v17-wasp121",
+      "newBefore": "star:c22577",
+      "newAfter": "l-v17-hh211",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-wasp121",
+      "oldIndex": 68,
+      "newIndex": 81,
+      "oldBefore": "l-m42",
+      "oldAfter": "l-vela",
+      "newBefore": "l-v16-double-pulsar",
+      "newAfter": "l-helix",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-vela",
+      "oldIndex": 69,
+      "newIndex": 84,
+      "oldBefore": "l-v17-wasp121",
+      "oldAfter": "l-v17-pds70",
+      "newBefore": "l-v16-r-aquarii",
+      "newAfter": "l-m27",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-pds70",
+      "oldIndex": 70,
+      "newIndex": 79,
+      "oldBefore": "l-vela",
+      "oldAfter": "l-v16-ar-scorpii",
+      "newBefore": "star:c73646",
+      "newAfter": "l-v16-double-pulsar",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-ar-scorpii",
+      "oldIndex": 71,
+      "newIndex": 67,
+      "oldBefore": "l-v17-pds70",
+      "oldAfter": "l-v17-barnard68",
+      "newBefore": "l-v18-wd1856",
+      "newAfter": "star:c19796",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-barnard68",
+      "oldIndex": 72,
+      "newIndex": 77,
+      "oldBefore": "l-v16-ar-scorpii",
+      "oldAfter": "star:c73646",
+      "newBefore": "star:c25822",
+      "newAfter": "star:c73646",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:c73646",
+      "oldIndex": 73,
+      "newIndex": 78,
+      "oldBefore": "l-v17-barnard68",
+      "oldAfter": "l-helix",
+      "newBefore": "l-v17-barnard68",
+      "newAfter": "l-v17-pds70",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-helix",
+      "oldIndex": 74,
+      "newIndex": 82,
+      "oldBefore": "star:c73646",
+      "oldAfter": "l-v16-r-aquarii",
+      "newBefore": "l-v17-wasp121",
+      "newAfter": "l-v16-r-aquarii",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-r-aquarii",
+      "oldIndex": 75,
+      "newIndex": 83,
+      "oldBefore": "l-helix",
+      "oldAfter": "l-v17-radcliffe",
+      "newBefore": "l-helix",
+      "newAfter": "l-vela",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-radcliffe",
+      "oldIndex": 76,
+      "newIndex": 90,
+      "oldBefore": "l-v16-r-aquarii",
+      "oldAfter": "l-v17-hh211",
+      "newBefore": "star:c92866",
+      "newAfter": "l-v16-spaghetti",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-hh211",
+      "oldIndex": 77,
+      "newIndex": 88,
+      "oldBefore": "l-v17-radcliffe",
+      "oldAfter": "star:c10818",
+      "newBefore": "l-m42",
+      "newAfter": "star:c92866",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:c10818",
+      "oldIndex": 78,
+      "newIndex": 71,
+      "oldBefore": "l-v17-hh211",
+      "oldAfter": "l-m27",
+      "newBefore": "l-v16-mira",
+      "newAfter": "l-v18-kepler16",
+      "intent": "batch01_kepler16_gateway_insertion",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-m27",
+      "oldIndex": 79,
+      "newIndex": 85,
+      "oldBefore": "star:c10818",
+      "oldAfter": "l-m57",
+      "newBefore": "l-vela",
+      "newAfter": "star:c22577",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-m57",
+      "oldIndex": 80,
+      "newIndex": 95,
+      "oldBefore": "l-m27",
+      "oldAfter": "star:c92866",
+      "newBefore": "l-v16-guitar-nebula",
+      "newAfter": "l-v13-boomerang",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:c92866",
+      "oldIndex": 81,
+      "newIndex": 89,
+      "oldBefore": "l-m57",
+      "oldAfter": "l-v16-guitar-nebula",
+      "newBefore": "l-v17-hh211",
+      "newAfter": "l-v17-radcliffe",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-v16-guitar-nebula",
+      "oldIndex": 82,
+      "newIndex": 94,
+      "oldBefore": "star:c92866",
+      "oldAfter": "l-v17-epsaur",
+      "newBefore": "l-lich",
+      "newAfter": "l-m57",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-epsaur",
+      "oldIndex": 83,
+      "newIndex": 92,
+      "oldBefore": "l-v16-guitar-nebula",
+      "oldAfter": "l-v16-spaghetti",
+      "newBefore": "l-v16-spaghetti",
+      "newAfter": "l-lich",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-spaghetti",
+      "oldIndex": 84,
+      "newIndex": 91,
+      "oldBefore": "l-v17-epsaur",
+      "oldAfter": "a0620",
+      "newBefore": "l-v17-radcliffe",
+      "newAfter": "l-v17-epsaur",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "a0620",
+      "oldIndex": 85,
+      "newIndex": 98,
+      "oldBefore": "l-v16-spaghetti",
+      "oldAfter": "l-v16-red-rectangle",
+      "newBefore": "l-v16-fleming1",
+      "newAfter": "l-m8",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-red-rectangle",
+      "oldIndex": 86,
+      "newIndex": 73,
+      "oldBefore": "a0620",
+      "oldAfter": "l-v16-double-pulsar",
+      "newBefore": "l-v18-kepler16",
+      "newAfter": "l-v17-gworionis",
+      "intent": "batch01_kepler16_gateway_insertion",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-double-pulsar",
+      "oldIndex": 87,
+      "newIndex": 80,
+      "oldBefore": "l-v16-red-rectangle",
+      "oldAfter": "l-lich",
+      "newBefore": "l-v17-pds70",
+      "newAfter": "l-v17-wasp121",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-lich",
+      "oldIndex": 88,
+      "newIndex": 93,
+      "oldBefore": "l-v16-double-pulsar",
+      "oldAfter": "l-m8",
+      "newBefore": "l-v17-epsaur",
+      "newAfter": "l-v16-guitar-nebula",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-m8",
+      "oldIndex": 89,
+      "newIndex": 99,
+      "oldBefore": "l-lich",
+      "oldAfter": "l-m16",
+      "newBefore": "a0620",
+      "newAfter": "l-m16",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-m16",
+      "oldIndex": 90,
+      "newIndex": 100,
+      "oldBefore": "l-m8",
+      "oldAfter": "l-v17-wr140",
+      "newBefore": "l-m8",
+      "newAfter": "l-m1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-wr140",
+      "oldIndex": 91,
+      "newIndex": 105,
+      "oldBefore": "l-m16",
+      "oldAfter": "l-v17-llpegasi",
+      "newBefore": "cygx1",
+      "newAfter": "l-v16-ck-vul",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-llpegasi",
+      "oldIndex": 92,
+      "newIndex": 112,
+      "oldBefore": "l-v17-wr140",
+      "oldAfter": "l-v13-boomerang",
+      "newBefore": "l-carina",
+      "newAfter": "l-casa",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-boomerang",
+      "oldIndex": 93,
+      "newIndex": 96,
+      "oldBefore": "l-v17-llpegasi",
+      "oldAfter": "l-v16-sn1006",
+      "newBefore": "l-m57",
+      "newAfter": "l-v16-fleming1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-sn1006",
+      "oldIndex": 94,
+      "newIndex": 103,
+      "oldBefore": "l-v13-boomerang",
+      "oldAfter": "l-v16-fleming1",
+      "newBefore": "l-crabpsr",
+      "newAfter": "cygx1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-fleming1",
+      "oldIndex": 95,
+      "newIndex": 97,
+      "oldBefore": "l-v16-sn1006",
+      "oldAfter": "star:l3",
+      "newBefore": "l-v13-boomerang",
+      "newAfter": "a0620",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:l3",
+      "oldIndex": 96,
+      "newIndex": 109,
+      "oldBefore": "l-v16-fleming1",
+      "oldAfter": "l-carina",
+      "newBefore": "l-v838-echo",
+      "newAfter": "v404",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending",
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-carina",
+      "oldIndex": 97,
+      "newIndex": 111,
+      "oldBefore": "star:l3",
+      "oldAfter": "l-omegacen",
+      "newBefore": "v404",
+      "newAfter": "l-v17-llpegasi",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-omegacen",
+      "oldIndex": 98,
+      "newIndex": 115,
+      "oldBefore": "l-carina",
+      "oldAfter": "l-v17-ss433",
+      "newBefore": "l-v17-ss433",
+      "newAfter": "sgra",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-ss433",
+      "oldIndex": 99,
+      "newIndex": 114,
+      "oldBefore": "l-omegacen",
+      "oldAfter": "l-v16-ck-vul",
+      "newBefore": "l-casa",
+      "newAfter": "l-omegacen",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-ck-vul",
+      "oldIndex": 100,
+      "newIndex": 106,
+      "oldBefore": "l-v17-ss433",
+      "oldAfter": "v404",
+      "newBefore": "l-v17-wr140",
+      "newAfter": "l-v17-pa30",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "v404",
+      "oldIndex": 101,
+      "newIndex": 110,
+      "oldBefore": "l-v16-ck-vul",
+      "oldAfter": "cygx1",
+      "newBefore": "star:l3",
+      "newAfter": "l-carina",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "cygx1",
+      "oldIndex": 102,
+      "newIndex": 104,
+      "oldBefore": "v404",
+      "oldAfter": "l-v17-pa30",
+      "newBefore": "l-v16-sn1006",
+      "newAfter": "l-v17-wr140",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-pa30",
+      "oldIndex": 103,
+      "newIndex": 107,
+      "oldBefore": "cygx1",
+      "oldAfter": "l-casa",
+      "newBefore": "l-v16-ck-vul",
+      "newAfter": "l-v838-echo",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-casa",
+      "oldIndex": 104,
+      "newIndex": 113,
+      "oldBefore": "l-v17-pa30",
+      "oldAfter": "l-m1",
+      "newBefore": "l-v17-llpegasi",
+      "newAfter": "l-v17-ss433",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-m1",
+      "oldIndex": 105,
+      "newIndex": 101,
+      "oldBefore": "l-casa",
+      "oldAfter": "l-crabpsr",
+      "newBefore": "l-m16",
+      "newAfter": "l-crabpsr",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-crabpsr",
+      "oldIndex": 106,
+      "newIndex": 102,
+      "oldBefore": "l-m1",
+      "oldAfter": "l-v838-echo",
+      "newBefore": "l-m1",
+      "newAfter": "l-v16-sn1006",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v838-echo",
+      "oldIndex": 107,
+      "newIndex": 108,
+      "oldBefore": "l-crabpsr",
+      "oldAfter": "l-v17-africa",
+      "newBefore": "l-v17-pa30",
+      "newAfter": "star:l3",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-africa",
+      "oldIndex": 108,
+      "newIndex": 120,
+      "oldBefore": "l-v838-echo",
+      "oldAfter": "l-sgr-stream",
+      "newBefore": "l-sgr-stream",
+      "newAfter": "galaxy:g0",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-sgr-stream",
+      "oldIndex": 109,
+      "newIndex": 119,
+      "oldBefore": "l-v17-africa",
+      "oldAfter": "l-v13-fermi",
+      "newBefore": "l-v13-fermi",
+      "newAfter": "l-v17-africa",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-fermi",
+      "oldIndex": 110,
+      "newIndex": 118,
+      "oldBefore": "l-sgr-stream",
+      "oldAfter": "l-v17-radioarc",
+      "newBefore": "l-v17-radioarc",
+      "newAfter": "l-sgr-stream",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-radioarc",
+      "oldIndex": 111,
+      "newIndex": 117,
+      "oldBefore": "l-v13-fermi",
+      "oldAfter": "sgra",
+      "newBefore": "sgra",
+      "newAfter": "l-v13-fermi",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "sgra",
+      "oldIndex": 112,
+      "newIndex": 116,
+      "oldBefore": "l-v17-radioarc",
+      "oldAfter": "galaxy:g0",
+      "newBefore": "l-omegacen",
+      "newAfter": "l-v17-radioarc",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g0",
+      "oldIndex": 113,
+      "newIndex": 121,
+      "oldBefore": "sgra",
+      "oldAfter": "l-v16-magellanic-stream",
+      "newBefore": "l-v17-africa",
+      "newAfter": "star:l15",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-magellanic-stream",
+      "oldIndex": 114,
+      "newIndex": 136,
+      "oldBefore": "galaxy:g0",
+      "oldAfter": "galaxy:g4",
+      "newBefore": "l-v13-hh1177",
+      "newAfter": "galaxy:g4",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-ngc602",
+      "oldIndex": 119,
+      "newIndex": 141,
+      "oldBefore": "l-v13-smcx1",
+      "oldAfter": "galaxy:g3",
+      "newBefore": "l-v13-smcx1",
+      "newAfter": "l-v13-fornax5",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g3",
+      "oldIndex": 120,
+      "newIndex": 130,
+      "oldBefore": "l-ngc602",
+      "oldAfter": "l-30dor",
+      "newBefore": "l-v13-snr0540",
+      "newAfter": "l-v12-n44",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-30dor",
+      "oldIndex": 121,
+      "newIndex": 123,
+      "oldBefore": "galaxy:g3",
+      "oldAfter": "star:l15",
+      "newBefore": "star:l15",
+      "newAfter": "l-v14-vfts352",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "star:l15",
+      "oldIndex": 122,
+      "newIndex": 122,
+      "oldBefore": "l-30dor",
+      "oldAfter": "l-v14-vfts352",
+      "newBefore": "galaxy:g0",
+      "newAfter": "l-30dor",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "stellar outbound leg uses transitional restore when pinned to baseline successor"
+      ]
+    },
+    {
+      "id": "l-v14-vfts352",
+      "oldIndex": 123,
+      "newIndex": 124,
+      "oldBefore": "star:l15",
+      "oldAfter": "l-sn1987a",
+      "newBefore": "l-30dor",
+      "newAfter": "l-sn1987a",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-snr0540",
+      "oldIndex": 128,
+      "newIndex": 129,
+      "oldBefore": "star:l17",
+      "oldAfter": "l-v12-n44",
+      "newBefore": "star:l17",
+      "newAfter": "galaxy:g3",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-n44",
+      "oldIndex": 129,
+      "newIndex": 131,
+      "oldBefore": "l-v13-snr0540",
+      "oldAfter": "lmcx1",
+      "newBefore": "galaxy:g3",
+      "newAfter": "lmcx1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "lmcx1",
+      "oldIndex": 130,
+      "newIndex": 132,
+      "oldBefore": "l-v12-n44",
+      "oldAfter": "l-ngc1850",
+      "newBefore": "l-v12-n44",
+      "newAfter": "lmcx3",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-ngc1850",
+      "oldIndex": 131,
+      "newIndex": 134,
+      "oldBefore": "lmcx1",
+      "oldAfter": "lmcx3",
+      "newBefore": "lmcx3",
+      "newAfter": "l-v13-hh1177",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "lmcx3",
+      "oldIndex": 132,
+      "newIndex": 133,
+      "oldBefore": "l-ngc1850",
+      "oldAfter": "l-v13-hh1177",
+      "newBefore": "lmcx1",
+      "newAfter": "l-ngc1850",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-hh1177",
+      "oldIndex": 133,
+      "newIndex": 135,
+      "oldBefore": "lmcx3",
+      "oldAfter": "l-v13-fornax5",
+      "newBefore": "l-ngc1850",
+      "newAfter": "l-v16-magellanic-stream",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-fornax5",
+      "oldIndex": 134,
+      "newIndex": 142,
+      "oldBefore": "l-v13-hh1177",
+      "oldAfter": "l-v12-ngc6822",
+      "newBefore": "l-ngc602",
+      "newAfter": "l-v12-ngc6822",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ngc6822",
+      "oldIndex": 135,
+      "newIndex": 143,
+      "oldBefore": "l-v13-fornax5",
+      "oldAfter": "l-v13-ngc185",
+      "newBefore": "l-v13-fornax5",
+      "newAfter": "galaxy:g5",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-ngc185",
+      "oldIndex": 136,
+      "newIndex": 145,
+      "oldBefore": "l-v12-ngc6822",
+      "oldAfter": "galaxy:g1",
+      "newBefore": "galaxy:g5",
+      "newAfter": "galaxy:g1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g1",
+      "oldIndex": 137,
+      "newIndex": 146,
+      "oldBefore": "l-v13-ngc185",
+      "oldAfter": "m31star",
+      "newBefore": "l-v13-ngc185",
+      "newAfter": "l-g1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "m31star",
+      "oldIndex": 138,
+      "newIndex": 152,
+      "oldBefore": "galaxy:g1",
+      "oldAfter": "l-g1",
+      "newBefore": "l-v13-sn1885a",
+      "newAfter": "galaxy:g6",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-g1",
+      "oldIndex": 139,
+      "newIndex": 147,
+      "oldBefore": "m31star",
+      "oldAfter": "l-ngc206",
+      "newBefore": "galaxy:g1",
+      "newAfter": "l-ngc206",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-sn1885a",
+      "oldIndex": 143,
+      "newIndex": 151,
+      "oldBefore": "star:l23",
+      "oldAfter": "galaxy:g5",
+      "newBefore": "star:l23",
+      "newAfter": "m31star",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g5",
+      "oldIndex": 144,
+      "newIndex": 144,
+      "oldBefore": "l-v13-sn1885a",
+      "oldAfter": "galaxy:g6",
+      "newBefore": "l-v12-ngc6822",
+      "newAfter": "l-v13-ngc185",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": []
+    },
+    {
+      "id": "galaxy:g6",
+      "oldIndex": 145,
+      "newIndex": 153,
+      "oldBefore": "galaxy:g5",
+      "oldAfter": "galaxy:g2",
+      "newBefore": "m31star",
+      "newAfter": "galaxy:g2",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-ngc247",
+      "oldIndex": 155,
+      "newIndex": 163,
+      "oldBefore": "galaxy:g14",
+      "oldAfter": "l-v12-ic342",
+      "newBefore": "galaxy:g14",
+      "newAfter": "l-v12-m77",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ic342",
+      "oldIndex": 156,
+      "newIndex": 206,
+      "oldBefore": "l-v13-ngc247",
+      "oldAfter": "l-v15-ngc1569",
+      "newBefore": "l-v15-ngc1569",
+      "newAfter": "l-v12-ngc404",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-ngc1569",
+      "oldIndex": 157,
+      "newIndex": 205,
+      "oldBefore": "l-v12-ic342",
+      "oldAfter": "l-v13-mrk71",
+      "newBefore": "l-v13-mrk71",
+      "newAfter": "l-v12-ic342",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-mrk71",
+      "oldIndex": 158,
+      "newIndex": 204,
+      "oldBefore": "l-v15-ngc1569",
+      "oldAfter": "galaxy:g19",
+      "newBefore": "l-v15-holmberg2x1",
+      "newAfter": "l-v15-ngc1569",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g19",
+      "oldIndex": 159,
+      "newIndex": 201,
+      "oldBefore": "l-v13-mrk71",
+      "oldAfter": "l-v13-sn1993j",
+      "newBefore": "l-v13-sn1993j",
+      "newAfter": "galaxy:g20",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-sn1993j",
+      "oldIndex": 160,
+      "newIndex": 200,
+      "oldBefore": "galaxy:g19",
+      "oldAfter": "galaxy:g20",
+      "newBefore": "l-v13-frb20200120e",
+      "newAfter": "galaxy:g19",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g20",
+      "oldIndex": 161,
+      "newIndex": 202,
+      "oldBefore": "l-v13-sn1993j",
+      "oldAfter": "l-v13-frb20200120e",
+      "newBefore": "galaxy:g19",
+      "newAfter": "l-v15-holmberg2x1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-frb20200120e",
+      "oldIndex": 162,
+      "newIndex": 199,
+      "oldBefore": "galaxy:g20",
+      "oldAfter": "l-v15-holmberg2x1",
+      "newBefore": "l-v15-ngc4214",
+      "newAfter": "l-v13-sn1993j",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-holmberg2x1",
+      "oldIndex": 163,
+      "newIndex": 203,
+      "oldBefore": "l-v13-frb20200120e",
+      "oldAfter": "l-v12-ngc4449",
+      "newBefore": "galaxy:g20",
+      "newAfter": "l-v13-mrk71",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ngc4449",
+      "oldIndex": 164,
+      "newIndex": 197,
+      "oldBefore": "l-v15-holmberg2x1",
+      "oldAfter": "l-v15-cloud9",
+      "newBefore": "l-v15-cloud9",
+      "newAfter": "l-v15-ngc4214",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-cloud9",
+      "oldIndex": 165,
+      "newIndex": 196,
+      "oldBefore": "l-v12-ngc4449",
+      "oldAfter": "galaxy:g33",
+      "newBefore": "galaxy:g33",
+      "newAfter": "l-v12-ngc4449",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g33",
+      "oldIndex": 166,
+      "newIndex": 195,
+      "oldBefore": "l-v15-cloud9",
+      "oldAfter": "l-v15-ngc4214",
+      "newBefore": "l-v13-ngc4631",
+      "newAfter": "l-v15-cloud9",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-ngc4214",
+      "oldIndex": 167,
+      "newIndex": 198,
+      "oldBefore": "galaxy:g33",
+      "oldAfter": "l-v15-ngc4490",
+      "newBefore": "l-v12-ngc4449",
+      "newAfter": "l-v13-frb20200120e",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-ngc4490",
+      "oldIndex": 168,
+      "newIndex": 193,
+      "oldBefore": "l-v15-ngc4214",
+      "oldAfter": "galaxy:g36",
+      "newBefore": "galaxy:g36",
+      "newAfter": "l-v13-ngc4631",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g36",
+      "oldIndex": 169,
+      "newIndex": 192,
+      "oldBefore": "l-v15-ngc4490",
+      "oldAfter": "galaxy:g23",
+      "newBefore": "galaxy:g22",
+      "newAfter": "l-v15-ngc4490",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g23",
+      "oldIndex": 170,
+      "newIndex": 189,
+      "oldBefore": "galaxy:g36",
+      "oldAfter": "l-v12-ngc5474",
+      "newBefore": "l-v12-ngc4625",
+      "newAfter": "l-v12-ngc5474",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g22",
+      "oldIndex": 172,
+      "newIndex": 191,
+      "oldBefore": "l-v12-ngc5474",
+      "oldAfter": "l-v13-ngc4631",
+      "newBefore": "l-v12-ngc5474",
+      "newAfter": "galaxy:g36",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-ngc4631",
+      "oldIndex": 173,
+      "newIndex": 194,
+      "oldBefore": "galaxy:g22",
+      "oldAfter": "galaxy:g24",
+      "newBefore": "l-v15-ngc4490",
+      "newAfter": "galaxy:g33",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g24",
+      "oldIndex": 174,
+      "newIndex": 173,
+      "oldBefore": "l-v13-ngc4631",
+      "oldAfter": "l-v12-ngc5253",
+      "newBefore": "l-v12-ngc5253",
+      "newAfter": "galaxy:g54",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ngc5253",
+      "oldIndex": 175,
+      "newIndex": 172,
+      "oldBefore": "galaxy:g24",
+      "oldAfter": "galaxy:g17",
+      "newBefore": "galaxy:g17",
+      "newAfter": "galaxy:g24",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g17",
+      "oldIndex": 176,
+      "newIndex": 171,
+      "oldBefore": "l-v12-ngc5253",
+      "oldAfter": "cenastar",
+      "newBefore": "cenastar",
+      "newAfter": "l-v12-ngc5253",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "cenastar",
+      "oldIndex": 177,
+      "newIndex": 170,
+      "oldBefore": "galaxy:g17",
+      "oldAfter": "l-v13-circinusmasers",
+      "newBefore": "l-v13-circinusmasers",
+      "newAfter": "galaxy:g17",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-circinusmasers",
+      "oldIndex": 178,
+      "newIndex": 169,
+      "oldBefore": "cenastar",
+      "oldAfter": "l-v12-ngc404",
+      "newBefore": "galaxy:g51",
+      "newAfter": "cenastar",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ngc404",
+      "oldIndex": 179,
+      "newIndex": 207,
+      "oldBefore": "l-v13-circinusmasers",
+      "oldAfter": "l-v12-ngc6946",
+      "newBefore": "l-v12-ic342",
+      "newAfter": "l-v15-n6946bh1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ngc6946",
+      "oldIndex": 180,
+      "newIndex": 209,
+      "oldBefore": "l-v12-ngc404",
+      "oldAfter": "l-v15-n6946bh1",
+      "newBefore": "l-v15-n6946bh1",
+      "newAfter": "l-v15-ngc3079",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-n6946bh1",
+      "oldIndex": 181,
+      "newIndex": 208,
+      "oldBefore": "l-v12-ngc6946",
+      "oldAfter": "galaxy:g48",
+      "newBefore": "l-v12-ngc404",
+      "newAfter": "l-v12-ngc6946",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g48",
+      "oldIndex": 182,
+      "newIndex": 186,
+      "oldBefore": "l-v15-n6946bh1",
+      "oldAfter": "l-v12-ngc4625",
+      "newBefore": "l-v12-ngc4532",
+      "newAfter": "l-v16-ngc4622",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ngc4625",
+      "oldIndex": 183,
+      "newIndex": 188,
+      "oldBefore": "galaxy:g48",
+      "oldAfter": "l-v13-ngc4522",
+      "newBefore": "l-v16-ngc4622",
+      "newAfter": "galaxy:g23",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v13-ngc4522",
+      "oldIndex": 184,
+      "newIndex": 175,
+      "oldBefore": "l-v12-ngc4625",
+      "oldAfter": "l-v12-m60ucd1",
+      "newBefore": "galaxy:g54",
+      "newAfter": "l-v15-ngc4651",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-m60ucd1",
+      "oldIndex": 185,
+      "newIndex": 177,
+      "oldBefore": "l-v13-ngc4522",
+      "oldAfter": "l-v13-ngc4550",
+      "newBefore": "l-v15-ngc4651",
+      "newAfter": "l-v13-ngc4550",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-ngc4532",
+      "oldIndex": 193,
+      "newIndex": 185,
+      "oldBefore": "l-v16-virgo-bridge",
+      "oldAfter": "galaxy:g54",
+      "newBefore": "l-v16-virgo-bridge",
+      "newAfter": "galaxy:g48",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g54",
+      "oldIndex": 194,
+      "newIndex": 174,
+      "oldBefore": "l-v12-ngc4532",
+      "oldAfter": "l-v15-ngc4651",
+      "newBefore": "galaxy:g24",
+      "newAfter": "l-v13-ngc4522",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-ngc4651",
+      "oldIndex": 195,
+      "newIndex": 176,
+      "oldBefore": "galaxy:g54",
+      "oldAfter": "l-v15-ngc3079",
+      "newBefore": "l-v13-ngc4522",
+      "newAfter": "l-v12-m60ucd1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-ngc3079",
+      "oldIndex": 196,
+      "newIndex": 210,
+      "oldBefore": "l-v15-ngc4651",
+      "oldAfter": "l-v12-m77",
+      "newBefore": "l-v12-ngc6946",
+      "newAfter": "l-v14-ugc3697",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v12-m77",
+      "oldIndex": 197,
+      "newIndex": 164,
+      "oldBefore": "l-v15-ngc3079",
+      "oldAfter": "galaxy:g49",
+      "newBefore": "l-v13-ngc247",
+      "newAfter": "l-v14-df2",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g49",
+      "oldIndex": 198,
+      "newIndex": 167,
+      "oldBefore": "l-v12-m77",
+      "oldAfter": "l-v15-leda074886",
+      "newBefore": "l-v15-leda074886",
+      "newAfter": "galaxy:g51",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-leda074886",
+      "oldIndex": 199,
+      "newIndex": 166,
+      "oldBefore": "galaxy:g49",
+      "oldAfter": "l-v14-df2",
+      "newBefore": "l-v14-df2",
+      "newAfter": "galaxy:g49",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-df2",
+      "oldIndex": 200,
+      "newIndex": 165,
+      "oldBefore": "l-v15-leda074886",
+      "oldAfter": "galaxy:g51",
+      "newBefore": "l-v12-m77",
+      "newAfter": "l-v15-leda074886",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g51",
+      "oldIndex": 201,
+      "newIndex": 168,
+      "oldBefore": "l-v14-df2",
+      "oldAfter": "l-v15-ngc3314",
+      "newBefore": "galaxy:g49",
+      "newAfter": "l-v13-circinusmasers",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-ngc3314",
+      "oldIndex": 202,
+      "newIndex": 246,
+      "oldBefore": "galaxy:g51",
+      "oldAfter": "l-ngc4650a",
+      "newBefore": "l-v14-abell1367",
+      "newAfter": "l-v16-penguin-egg",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-ngc4650a",
+      "oldIndex": 203,
+      "newIndex": 250,
+      "oldBefore": "l-v15-ngc3314",
+      "oldAfter": "l-v14-gw170817",
+      "newBefore": "l-v16-at2019qiz",
+      "newAfter": "l-v14-ngc5291",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-gw170817",
+      "oldIndex": 204,
+      "newIndex": 248,
+      "oldBefore": "l-ngc4650a",
+      "oldAfter": "l-v16-ngc4622",
+      "newBefore": "l-v16-penguin-egg",
+      "newAfter": "l-v16-at2019qiz",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-ngc4622",
+      "oldIndex": 205,
+      "newIndex": 187,
+      "oldBefore": "l-v14-gw170817",
+      "oldAfter": "l-v14-ngc5291",
+      "newBefore": "galaxy:g48",
+      "newAfter": "l-v12-ngc4625",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-ngc5291",
+      "oldIndex": 206,
+      "newIndex": 251,
+      "oldBefore": "l-v16-ngc4622",
+      "oldAfter": "l-v15-at2018cow",
+      "newBefore": "l-ngc4650a",
+      "newAfter": "l-v15-at2018cow",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-ngc6240",
+      "oldIndex": 208,
+      "newIndex": 253,
+      "oldBefore": "l-v15-at2018cow",
+      "oldAfter": "l-v15-ngc4676",
+      "newBefore": "l-v15-at2018cow",
+      "newAfter": "l-tadpole",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-ngc4676",
+      "oldIndex": 209,
+      "newIndex": 243,
+      "oldBefore": "l-v14-ngc6240",
+      "oldAfter": "l-v14-abell1367",
+      "newBefore": "l-v16-taffy",
+      "newAfter": "l-v18-coma",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-abell1367",
+      "oldIndex": 210,
+      "newIndex": 245,
+      "oldBefore": "l-v15-ngc4676",
+      "oldAfter": "l-v16-penguin-egg",
+      "newBefore": "l-v18-coma",
+      "newAfter": "l-v15-ngc3314",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-penguin-egg",
+      "oldIndex": 211,
+      "newIndex": 247,
+      "oldBefore": "l-v14-abell1367",
+      "oldAfter": "l-v16-at2019qiz",
+      "newBefore": "l-v15-ngc3314",
+      "newAfter": "l-v14-gw170817",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-at2019qiz",
+      "oldIndex": 212,
+      "newIndex": 249,
+      "oldBefore": "l-v16-penguin-egg",
+      "oldAfter": "l-v17-threec75",
+      "newBefore": "l-v14-gw170817",
+      "newAfter": "l-ngc4650a",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-threec75",
+      "oldIndex": 213,
+      "newIndex": 213,
+      "oldBefore": "l-v16-at2019qiz",
+      "oldAfter": "l-v14-ngc1275",
+      "newBefore": "l-v14-ngc1275",
+      "newAfter": "galaxy:g56",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": []
+    },
+    {
+      "id": "l-v14-ngc1275",
+      "oldIndex": 214,
+      "newIndex": 212,
+      "oldBefore": "l-v17-threec75",
+      "oldAfter": "l-v16-taffy",
+      "newBefore": "l-v14-ugc3697",
+      "newAfter": "l-v17-threec75",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-taffy",
+      "oldIndex": 215,
+      "newIndex": 242,
+      "oldBefore": "l-v14-ngc1275",
+      "oldAfter": "galaxy:g56",
+      "newBefore": "l-v15-arp194",
+      "newAfter": "l-v15-ngc4676",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g56",
+      "oldIndex": 216,
+      "newIndex": 214,
+      "oldBefore": "l-v16-taffy",
+      "oldAfter": "l-v14-ugc3697",
+      "newBefore": "l-v17-threec75",
+      "newAfter": "l-v15-jo206",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-ugc3697",
+      "oldIndex": 217,
+      "newIndex": 211,
+      "oldBefore": "galaxy:g56",
+      "oldAfter": "l-v15-am0644",
+      "newBefore": "l-v15-ngc3079",
+      "newAfter": "l-v14-ngc1275",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-am0644",
+      "oldIndex": 218,
+      "newIndex": 218,
+      "oldBefore": "l-v14-ugc3697",
+      "oldAfter": "l-v15-pictora",
+      "newBefore": "galaxy:g55",
+      "newAfter": "l-v15-pictora",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": []
+    },
+    {
+      "id": "l-v15-pictora",
+      "oldIndex": 219,
+      "newIndex": 219,
+      "oldBefore": "l-v15-am0644",
+      "oldAfter": "l-v14-abell3376",
+      "newBefore": "l-v15-am0644",
+      "newAfter": "l-v16-3c321",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": []
+    },
+    {
+      "id": "l-v14-abell3376",
+      "oldIndex": 220,
+      "newIndex": 221,
+      "oldBefore": "l-v15-pictora",
+      "oldAfter": "galaxy:g55",
+      "newBefore": "l-v16-3c321",
+      "newAfter": "l-v14-quipu",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g55",
+      "oldIndex": 221,
+      "newIndex": 217,
+      "oldBefore": "l-v14-abell3376",
+      "oldAfter": "l-v14-einsteincross",
+      "newBefore": "l-v14-einsteincross",
+      "newAfter": "l-v15-am0644",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-einsteincross",
+      "oldIndex": 222,
+      "newIndex": 216,
+      "oldBefore": "galaxy:g55",
+      "oldAfter": "l-v15-jo206",
+      "newBefore": "l-v15-jo206",
+      "newAfter": "galaxy:g55",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-jo206",
+      "oldIndex": 223,
+      "newIndex": 215,
+      "oldBefore": "l-v14-einsteincross",
+      "oldAfter": "l-v14-bootes",
+      "newBefore": "galaxy:g56",
+      "newAfter": "l-v14-einsteincross",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-bootes",
+      "oldIndex": 224,
+      "newIndex": 256,
+      "oldBefore": "l-v15-jo206",
+      "oldAfter": "l-v14-sloan",
+      "newBefore": "l-v16-3c236",
+      "newAfter": "l-hoag",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-sloan",
+      "oldIndex": 225,
+      "newIndex": 239,
+      "oldBefore": "l-v14-bootes",
+      "oldAfter": "l-v16-3c321",
+      "newBefore": "l-v14-3c273",
+      "newAfter": "l-v14-hannysvoorwerp",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-3c321",
+      "oldIndex": 226,
+      "newIndex": 220,
+      "oldBefore": "l-v14-sloan",
+      "oldAfter": "l-tadpole",
+      "newBefore": "l-v15-pictora",
+      "newAfter": "l-v14-abell3376",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-tadpole",
+      "oldIndex": 227,
+      "newIndex": 254,
+      "oldBefore": "l-v16-3c321",
+      "oldAfter": "l-v15-arp194",
+      "newBefore": "l-v14-ngc6240",
+      "newAfter": "l-v16-3c236",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-arp194",
+      "oldIndex": 228,
+      "newIndex": 241,
+      "oldBefore": "l-tadpole",
+      "oldAfter": "l-v14-hannysvoorwerp",
+      "newBefore": "l-v14-hannysvoorwerp",
+      "newAfter": "l-v16-taffy",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-hannysvoorwerp",
+      "oldIndex": 229,
+      "newIndex": 240,
+      "oldBefore": "l-v15-arp194",
+      "oldAfter": "l-v16-3c236",
+      "newBefore": "l-v14-sloan",
+      "newAfter": "l-v15-arp194",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-3c236",
+      "oldIndex": 230,
+      "newIndex": 255,
+      "oldBefore": "l-v14-hannysvoorwerp",
+      "oldAfter": "l-v14-quipu",
+      "newBefore": "l-tadpole",
+      "newAfter": "l-v14-bootes",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-quipu",
+      "oldIndex": 231,
+      "newIndex": 222,
+      "oldBefore": "l-v16-3c236",
+      "oldAfter": "l-v14-3c273",
+      "newBefore": "l-v14-abell3376",
+      "newAfter": "l-v14-at2022tsd",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-3c273",
+      "oldIndex": 232,
+      "newIndex": 238,
+      "oldBefore": "l-v14-quipu",
+      "oldAfter": "l-v16-zigzag",
+      "newBefore": "l-v17-j1531",
+      "newAfter": "l-v14-sloan",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-zigzag",
+      "oldIndex": 233,
+      "newIndex": 231,
+      "oldBefore": "l-v14-3c273",
+      "oldAfter": "l-v17-j1531",
+      "newBefore": "l-v14-sunburst",
+      "newAfter": "l-v15-infinity",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-j1531",
+      "oldIndex": 234,
+      "newIndex": 237,
+      "oldBefore": "l-v16-zigzag",
+      "oldAfter": "galaxy:g57",
+      "newBefore": "galaxy:g57",
+      "newAfter": "l-v14-3c273",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "galaxy:g57",
+      "oldIndex": 235,
+      "newIndex": 236,
+      "oldBefore": "l-v17-j1531",
+      "oldAfter": "l-v14-refsdal",
+      "newBefore": "l-v14-refsdal",
+      "newAfter": "l-v17-j1531",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-refsdal",
+      "oldIndex": 236,
+      "newIndex": 235,
+      "oldBefore": "galaxy:g57",
+      "oldAfter": "l-v16-3c279",
+      "newBefore": "l-v16-3c279",
+      "newAfter": "galaxy:g57",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-3c279",
+      "oldIndex": 237,
+      "newIndex": 234,
+      "oldBefore": "l-v14-refsdal",
+      "oldAfter": "l-v14-sunburst",
+      "newBefore": "l-v15-at2022cmc",
+      "newAfter": "l-v14-refsdal",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-sunburst",
+      "oldIndex": 238,
+      "newIndex": 230,
+      "oldBefore": "l-v16-3c279",
+      "oldAfter": "l-v14-bullet",
+      "newBefore": "l-v15-orc1",
+      "newAfter": "l-v16-zigzag",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-bullet",
+      "oldIndex": 239,
+      "newIndex": 228,
+      "oldBefore": "l-v14-sunburst",
+      "oldAfter": "l-v14-at2022tsd",
+      "newBefore": "l-v14-j0313",
+      "newAfter": "l-v15-orc1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-at2022tsd",
+      "oldIndex": 240,
+      "newIndex": 223,
+      "oldBefore": "l-v14-bullet",
+      "oldAfter": "l-v16-dragon-arc",
+      "newBefore": "l-v14-quipu",
+      "newAfter": "l-v16-dragon-arc",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v16-dragon-arc",
+      "oldIndex": 241,
+      "newIndex": 224,
+      "oldBefore": "l-v14-at2022tsd",
+      "oldAfter": "l-v15-rbh1",
+      "newBefore": "l-v14-at2022tsd",
+      "newAfter": "l-v17-slug",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-rbh1",
+      "oldIndex": 242,
+      "newIndex": 226,
+      "oldBefore": "l-v16-dragon-arc",
+      "oldAfter": "l-v14-j0313",
+      "newBefore": "l-v17-slug",
+      "newAfter": "l-v14-j0313",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v14-j0313",
+      "oldIndex": 243,
+      "newIndex": 227,
+      "oldBefore": "l-v15-rbh1",
+      "oldAfter": "l-v17-slug",
+      "newBefore": "l-v15-rbh1",
+      "newAfter": "l-v14-bullet",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v17-slug",
+      "oldIndex": 244,
+      "newIndex": 225,
+      "oldBefore": "l-v14-j0313",
+      "oldAfter": "l-v15-orc1",
+      "newBefore": "l-v16-dragon-arc",
+      "newAfter": "l-v15-rbh1",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-orc1",
+      "oldIndex": 245,
+      "newIndex": 229,
+      "oldBefore": "l-v17-slug",
+      "oldAfter": "l-v15-infinity",
+      "newBefore": "l-v14-bullet",
+      "newAfter": "l-v14-sunburst",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-infinity",
+      "oldIndex": 246,
+      "newIndex": 232,
+      "oldBefore": "l-v15-orc1",
+      "oldAfter": "l-v15-at2022cmc",
+      "newBefore": "l-v16-zigzag",
+      "newAfter": "l-v15-at2022cmc",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-v15-at2022cmc",
+      "oldIndex": 247,
+      "newIndex": 233,
+      "oldBefore": "l-v15-infinity",
+      "oldAfter": "l-hoag",
+      "newBefore": "l-v15-infinity",
+      "newAfter": "l-v16-3c279",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    },
+    {
+      "id": "l-hoag",
+      "oldIndex": 248,
+      "newIndex": 257,
+      "oldBefore": "l-v15-at2022cmc",
+      "oldAfter": "l-v14-herculesa",
+      "newBefore": "l-v14-bootes",
+      "newAfter": "l-v14-herculesa",
+      "intent": "incidental_subsequence_drift",
+      "journeyConsequences": [
+        "routeIndex remapped on migration if destination is current or pending"
+      ]
+    }
+  ],
+  "strictSubsequencePrefix": 9
+}

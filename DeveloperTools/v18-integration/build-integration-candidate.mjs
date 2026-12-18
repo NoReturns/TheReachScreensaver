@@ -1,4 +1,4 @@
-// Release-intended V18 integration candidate: Batches 1–3 on local:v17-1 v10 (257/258-stop successor).
+// Release-intended V18 integration candidate: Batches 1–3 + Coma + Saturn traversal on local:v17-1 v10 (259-stop successor).
 // Sloan encounter remains production legacy; DR8 packs and blended Coma assets are excluded.
 // Usage: node DeveloperTools/v18-integration/build-integration-candidate.mjs [name] [--coma]
 import { copyFileSync, mkdirSync, existsSync, renameSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -84,7 +84,7 @@ console.log(JSON.stringify({
   buildId: expectedBuildId,
   packageDigest,
   bundle: host + '/dist',
-  stopCount: 257 + (comaEnabled ? 1 : 0),
+  stopCount: 257 + (comaEnabled ? 1 : 0) + 1, // +1 Saturn A-ring traversal (always enabled in this build)
   comaEnabled,
   kernelInput,
 }, null, 2));

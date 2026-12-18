@@ -1,0 +1,3903 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-02",
+  "generatedAt": "2026-12-18T14:51:29.420Z",
+  "policy": "development/v18-stabilization-02/PRODUCTION-RECIPE-POLICY.md",
+  "successorStopCount": 259,
+  "destinations": [
+    {
+      "destinationId": "earth",
+      "routeIndex": 0,
+      "jumpToken": 0,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "iss",
+      "routeIndex": 1,
+      "jumpToken": 1,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "moon",
+      "routeIndex": 2,
+      "jumpToken": 2,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "hubble",
+      "routeIndex": 3,
+      "jumpToken": 3,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "jwst",
+      "routeIndex": 4,
+      "jumpToken": 4,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "mars",
+      "routeIndex": 5,
+      "jumpToken": 5,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "sun",
+      "routeIndex": 6,
+      "jumpToken": 6,
+      "neighbours": {
+        "outbound": "mars",
+        "inbound": "parker"
+      },
+      "category": "v18-stellar-upgrade",
+      "intendedProductionRevision": "sun@2",
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "parker",
+      "routeIndex": 7,
+      "jumpToken": 7,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "mercury",
+      "routeIndex": 8,
+      "jumpToken": 8,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "venus",
+      "routeIndex": 9,
+      "jumpToken": 9,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "phobos",
+      "routeIndex": 10,
+      "jumpToken": 10,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "deimos",
+      "routeIndex": 11,
+      "jumpToken": 11,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "didymos",
+      "routeIndex": 12,
+      "jumpToken": 253,
+      "neighbours": {
+        "outbound": "deimos",
+        "inbound": "vesta"
+      },
+      "category": "v18-batch",
+      "intendedProductionRevision": "didymos@1",
+      "integrationPlannerPreferred": "didymos@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": true,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "vesta",
+      "routeIndex": 13,
+      "jumpToken": 12,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "ceres",
+      "routeIndex": 14,
+      "jumpToken": 13,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "jupiter",
+      "routeIndex": 15,
+      "jumpToken": 14,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "juno",
+      "routeIndex": 16,
+      "jumpToken": 15,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "io",
+      "routeIndex": 17,
+      "jumpToken": 16,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "europa",
+      "routeIndex": 18,
+      "jumpToken": 17,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "ganymede",
+      "routeIndex": 19,
+      "jumpToken": 18,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "callisto",
+      "routeIndex": 20,
+      "jumpToken": 19,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "comet-67p",
+      "routeIndex": 21,
+      "jumpToken": 230,
+      "neighbours": {
+        "outbound": "callisto",
+        "inbound": "saturn"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "comet-67p@3",
+      "integrationPlannerPreferred": "comet-67p@2",
+      "currentProductionV171": "comet-67p@3",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "saturn",
+      "routeIndex": 22,
+      "jumpToken": 20,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "saturn-rings",
+      "routeIndex": 23,
+      "jumpToken": 258,
+      "neighbours": {
+        "outbound": "saturn",
+        "inbound": "mimas"
+      },
+      "category": "v18-new-stop",
+      "intendedProductionRevision": "saturn-rings@1",
+      "integrationPlannerPreferred": "saturn-rings@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "mimas",
+      "routeIndex": 24,
+      "jumpToken": 21,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "enceladus",
+      "routeIndex": 25,
+      "jumpToken": 22,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "tethys",
+      "routeIndex": 26,
+      "jumpToken": 23,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "dione",
+      "routeIndex": 27,
+      "jumpToken": 24,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "rhea",
+      "routeIndex": 28,
+      "jumpToken": 25,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "titan",
+      "routeIndex": 29,
+      "jumpToken": 26,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "hyperion",
+      "routeIndex": 30,
+      "jumpToken": 254,
+      "neighbours": {
+        "outbound": "titan",
+        "inbound": "iapetus"
+      },
+      "category": "v18-batch",
+      "intendedProductionRevision": "hyperion@1",
+      "integrationPlannerPreferred": "hyperion@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": true,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "iapetus",
+      "routeIndex": 31,
+      "jumpToken": 27,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "atlas3i",
+      "routeIndex": 32,
+      "jumpToken": 256,
+      "neighbours": {
+        "outbound": "iapetus",
+        "inbound": "halley"
+      },
+      "category": "v18-batch",
+      "intendedProductionRevision": "atlas3i@1",
+      "integrationPlannerPreferred": "atlas3i@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": true,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "halley",
+      "routeIndex": 33,
+      "jumpToken": 28,
+      "neighbours": {
+        "outbound": "atlas3i",
+        "inbound": "chariklo"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "halley@2",
+      "integrationPlannerPreferred": "halley@1",
+      "currentProductionV171": "halley@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "chariklo",
+      "routeIndex": 34,
+      "jumpToken": 255,
+      "neighbours": {
+        "outbound": "halley",
+        "inbound": "uranus"
+      },
+      "category": "v18-batch",
+      "intendedProductionRevision": "chariklo@1",
+      "integrationPlannerPreferred": "chariklo@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": true,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "uranus",
+      "routeIndex": 35,
+      "jumpToken": 29,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "miranda",
+      "routeIndex": 36,
+      "jumpToken": 30,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "ariel",
+      "routeIndex": 37,
+      "jumpToken": 31,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "umbriel",
+      "routeIndex": 38,
+      "jumpToken": 32,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "titania",
+      "routeIndex": 39,
+      "jumpToken": 33,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "oberon",
+      "routeIndex": 40,
+      "jumpToken": 34,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "neptune",
+      "routeIndex": 41,
+      "jumpToken": 35,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "triton",
+      "routeIndex": 42,
+      "jumpToken": 36,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "pluto",
+      "routeIndex": 43,
+      "jumpToken": 37,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "charon",
+      "routeIndex": 44,
+      "jumpToken": 38,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "haumea",
+      "routeIndex": 45,
+      "jumpToken": 39,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "makemake",
+      "routeIndex": 46,
+      "jumpToken": 40,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "newhorizons",
+      "routeIndex": 47,
+      "jumpToken": 41,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "arrokoth",
+      "routeIndex": 48,
+      "jumpToken": 231,
+      "neighbours": {
+        "outbound": "newhorizons",
+        "inbound": "eris"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "arrokoth@2",
+      "integrationPlannerPreferred": "arrokoth@1",
+      "currentProductionV171": "arrokoth@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "eris",
+      "routeIndex": 49,
+      "jumpToken": 42,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "pioneer11",
+      "routeIndex": 50,
+      "jumpToken": 43,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "pioneer10",
+      "routeIndex": 51,
+      "jumpToken": 44,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "voyager2",
+      "routeIndex": 52,
+      "jumpToken": 45,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "voyager1",
+      "routeIndex": 53,
+      "jumpToken": 46,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c64548",
+      "routeIndex": 54,
+      "jumpToken": 47,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "alpha-centauri-ab",
+      "routeIndex": 55,
+      "jumpToken": 48,
+      "neighbours": {
+        "outbound": "star:c64548",
+        "inbound": "star:c80155"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "alpha-binary@3",
+      "integrationPlannerPreferred": "alpha-binary@2",
+      "currentProductionV171": "alpha-binary@3",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c80155",
+      "routeIndex": 56,
+      "jumpToken": 49,
+      "neighbours": {
+        "outbound": "alpha-centauri-ab",
+        "inbound": "l-v17-luhman16"
+      },
+      "category": "v18-stellar-upgrade",
+      "intendedProductionRevision": "star:c80155@2",
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-luhman16",
+      "routeIndex": 57,
+      "jumpToken": 232,
+      "neighbours": {
+        "outbound": "star:c80155",
+        "inbound": "star:c108500"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-luhman16@2",
+      "integrationPlannerPreferred": "l-v17-luhman16@1",
+      "currentProductionV171": "l-v17-luhman16@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c108500",
+      "routeIndex": 58,
+      "jumpToken": 50,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c49269",
+      "routeIndex": 59,
+      "jumpToken": 51,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c29786",
+      "routeIndex": 60,
+      "jumpToken": 52,
+      "neighbours": {
+        "outbound": "star:c49269",
+        "inbound": "star:c109365"
+      },
+      "category": "v18-stellar-upgrade",
+      "intendedProductionRevision": "star:c29786@1",
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c109365",
+      "routeIndex": 61,
+      "jumpToken": 53,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c15247",
+      "routeIndex": 62,
+      "jumpToken": 54,
+      "neighbours": {
+        "outbound": "star:c109365",
+        "inbound": "star:c7458"
+      },
+      "category": "v18-stellar-upgrade",
+      "intendedProductionRevision": "star:c15247@1",
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c7458",
+      "routeIndex": 63,
+      "jumpToken": 55,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c83130",
+      "routeIndex": 64,
+      "jumpToken": 56,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v18-trappist1",
+      "routeIndex": 65,
+      "jumpToken": 251,
+      "neighbours": {
+        "outbound": "star:c83130",
+        "inbound": "l-v18-wd1856"
+      },
+      "category": "v18-batch",
+      "intendedProductionRevision": "l-v18-trappist1@1",
+      "integrationPlannerPreferred": "l-v18-trappist1@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": true,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v18-wd1856",
+      "routeIndex": 66,
+      "jumpToken": 250,
+      "neighbours": {
+        "outbound": "l-v18-trappist1",
+        "inbound": "l-v16-ar-scorpii"
+      },
+      "category": "v18-batch",
+      "intendedProductionRevision": "l-v18-wd1856@1",
+      "integrationPlannerPreferred": "l-v18-wd1856@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": true,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-ar-scorpii",
+      "routeIndex": 67,
+      "jumpToken": 207,
+      "neighbours": {
+        "outbound": "l-v18-wd1856",
+        "inbound": "star:c19796"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-ar-scorpii@2",
+      "integrationPlannerPreferred": "l-v16-ar-scorpii@1",
+      "currentProductionV171": "l-v16-ar-scorpii@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c19796",
+      "routeIndex": 68,
+      "jumpToken": 57,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-hr8799",
+      "routeIndex": 69,
+      "jumpToken": 233,
+      "neighbours": {
+        "outbound": "star:c19796",
+        "inbound": "l-v16-mira"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-hr8799@2",
+      "integrationPlannerPreferred": "l-v17-hr8799@1",
+      "currentProductionV171": "l-v17-hr8799@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-mira",
+      "routeIndex": 70,
+      "jumpToken": 208,
+      "neighbours": {
+        "outbound": "l-v17-hr8799",
+        "inbound": "star:c10818"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-mira@2",
+      "integrationPlannerPreferred": "l-v16-mira@1",
+      "currentProductionV171": "l-v16-mira@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c10818",
+      "routeIndex": 71,
+      "jumpToken": 58,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v18-kepler16",
+      "routeIndex": 72,
+      "jumpToken": 252,
+      "neighbours": {
+        "outbound": "star:c10818",
+        "inbound": "l-v16-red-rectangle"
+      },
+      "category": "v18-batch",
+      "intendedProductionRevision": "l-v18-kepler16@1",
+      "integrationPlannerPreferred": "l-v18-kepler16@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": true,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-red-rectangle",
+      "routeIndex": 73,
+      "jumpToken": 209,
+      "neighbours": {
+        "outbound": "l-v18-kepler16",
+        "inbound": "l-v17-gworionis"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-red-rectangle@2",
+      "integrationPlannerPreferred": "l-v16-red-rectangle@1",
+      "currentProductionV171": "l-v16-red-rectangle@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-gworionis",
+      "routeIndex": 74,
+      "jumpToken": 234,
+      "neighbours": {
+        "outbound": "l-v16-red-rectangle",
+        "inbound": "l-pleiades"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-gworionis@2",
+      "integrationPlannerPreferred": "l-v17-gworionis@1",
+      "currentProductionV171": "l-v17-gworionis@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-pleiades",
+      "routeIndex": 75,
+      "jumpToken": 59,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c25822",
+      "routeIndex": 76,
+      "jumpToken": 60,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-barnard68",
+      "routeIndex": 77,
+      "jumpToken": 235,
+      "neighbours": {
+        "outbound": "star:c25822",
+        "inbound": "star:c73646"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-barnard68@2",
+      "integrationPlannerPreferred": "l-v17-barnard68@1",
+      "currentProductionV171": "l-v17-barnard68@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c73646",
+      "routeIndex": 78,
+      "jumpToken": 61,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-pds70",
+      "routeIndex": 79,
+      "jumpToken": 236,
+      "neighbours": {
+        "outbound": "star:c73646",
+        "inbound": "l-v16-double-pulsar"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-pds70@2",
+      "integrationPlannerPreferred": "l-v17-pds70@1",
+      "currentProductionV171": "l-v17-pds70@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-double-pulsar",
+      "routeIndex": 80,
+      "jumpToken": 210,
+      "neighbours": {
+        "outbound": "l-v17-pds70",
+        "inbound": "l-v17-wasp121"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-double-pulsar@2",
+      "integrationPlannerPreferred": "l-v16-double-pulsar@1",
+      "currentProductionV171": "l-v16-double-pulsar@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-wasp121",
+      "routeIndex": 81,
+      "jumpToken": 237,
+      "neighbours": {
+        "outbound": "l-v16-double-pulsar",
+        "inbound": "l-helix"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-wasp121@2",
+      "integrationPlannerPreferred": "l-v17-wasp121@1",
+      "currentProductionV171": "l-v17-wasp121@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-helix",
+      "routeIndex": 82,
+      "jumpToken": 62,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-r-aquarii",
+      "routeIndex": 83,
+      "jumpToken": 211,
+      "neighbours": {
+        "outbound": "l-helix",
+        "inbound": "l-vela"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-r-aquarii@2",
+      "integrationPlannerPreferred": "l-v16-r-aquarii@1",
+      "currentProductionV171": "l-v16-r-aquarii@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-vela",
+      "routeIndex": 84,
+      "jumpToken": 63,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-m27",
+      "routeIndex": 85,
+      "jumpToken": 64,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c22577",
+      "routeIndex": 86,
+      "jumpToken": 65,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-m42",
+      "routeIndex": 87,
+      "jumpToken": 66,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-hh211",
+      "routeIndex": 88,
+      "jumpToken": 238,
+      "neighbours": {
+        "outbound": "l-m42",
+        "inbound": "star:c92866"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-hh211@2",
+      "integrationPlannerPreferred": "l-v17-hh211@1",
+      "currentProductionV171": "l-v17-hh211@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:c92866",
+      "routeIndex": 89,
+      "jumpToken": 67,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-radcliffe",
+      "routeIndex": 90,
+      "jumpToken": 239,
+      "neighbours": {
+        "outbound": "star:c92866",
+        "inbound": "l-v16-spaghetti"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-radcliffe@2",
+      "integrationPlannerPreferred": "l-v17-radcliffe@1",
+      "currentProductionV171": "l-v17-radcliffe@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-spaghetti",
+      "routeIndex": 91,
+      "jumpToken": 212,
+      "neighbours": {
+        "outbound": "l-v17-radcliffe",
+        "inbound": "l-v17-epsaur"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-spaghetti@2",
+      "integrationPlannerPreferred": "l-v16-spaghetti@1",
+      "currentProductionV171": "l-v16-spaghetti@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-epsaur",
+      "routeIndex": 92,
+      "jumpToken": 240,
+      "neighbours": {
+        "outbound": "l-v16-spaghetti",
+        "inbound": "l-lich"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-epsaur@2",
+      "integrationPlannerPreferred": "l-v17-epsaur@1",
+      "currentProductionV171": "l-v17-epsaur@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-lich",
+      "routeIndex": 93,
+      "jumpToken": 68,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-guitar-nebula",
+      "routeIndex": 94,
+      "jumpToken": 213,
+      "neighbours": {
+        "outbound": "l-lich",
+        "inbound": "l-m57"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-guitar-nebula@2",
+      "integrationPlannerPreferred": "l-v16-guitar-nebula@1",
+      "currentProductionV171": "l-v16-guitar-nebula@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-m57",
+      "routeIndex": 95,
+      "jumpToken": 69,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-boomerang",
+      "routeIndex": 96,
+      "jumpToken": 144,
+      "neighbours": {
+        "outbound": "l-m57",
+        "inbound": "l-v16-fleming1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-boomerang@2",
+      "integrationPlannerPreferred": "l-v13-boomerang@1",
+      "currentProductionV171": "l-v13-boomerang@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-fleming1",
+      "routeIndex": 97,
+      "jumpToken": 214,
+      "neighbours": {
+        "outbound": "l-v13-boomerang",
+        "inbound": "a0620"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-fleming1@2",
+      "integrationPlannerPreferred": "l-v16-fleming1@1",
+      "currentProductionV171": "l-v16-fleming1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "a0620",
+      "routeIndex": 98,
+      "jumpToken": 70,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-m8",
+      "routeIndex": 99,
+      "jumpToken": 71,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-m16",
+      "routeIndex": 100,
+      "jumpToken": 72,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-m1",
+      "routeIndex": 101,
+      "jumpToken": 73,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-crabpsr",
+      "routeIndex": 102,
+      "jumpToken": 74,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-sn1006",
+      "routeIndex": 103,
+      "jumpToken": 215,
+      "neighbours": {
+        "outbound": "l-crabpsr",
+        "inbound": "cygx1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-sn1006@2",
+      "integrationPlannerPreferred": "l-v16-sn1006@1",
+      "currentProductionV171": "l-v16-sn1006@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "cygx1",
+      "routeIndex": 104,
+      "jumpToken": 75,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-wr140",
+      "routeIndex": 105,
+      "jumpToken": 241,
+      "neighbours": {
+        "outbound": "cygx1",
+        "inbound": "l-v16-ck-vul"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-wr140@2",
+      "integrationPlannerPreferred": "l-v17-wr140@1",
+      "currentProductionV171": "l-v17-wr140@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-ck-vul",
+      "routeIndex": 106,
+      "jumpToken": 216,
+      "neighbours": {
+        "outbound": "l-v17-wr140",
+        "inbound": "l-v17-pa30"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-ck-vul@2",
+      "integrationPlannerPreferred": "l-v16-ck-vul@1",
+      "currentProductionV171": "l-v16-ck-vul@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-pa30",
+      "routeIndex": 107,
+      "jumpToken": 242,
+      "neighbours": {
+        "outbound": "l-v16-ck-vul",
+        "inbound": "l-v838-echo"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-pa30@2",
+      "integrationPlannerPreferred": "l-v17-pa30@1",
+      "currentProductionV171": "l-v17-pa30@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v838-echo",
+      "routeIndex": 108,
+      "jumpToken": 119,
+      "neighbours": {
+        "outbound": "l-v17-pa30",
+        "inbound": "star:l3"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v838-echo@2",
+      "integrationPlannerPreferred": "l-v838-echo@1",
+      "currentProductionV171": "l-v838-echo@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:l3",
+      "routeIndex": 109,
+      "jumpToken": 76,
+      "neighbours": {
+        "outbound": "l-v838-echo",
+        "inbound": "v404"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "star:l3@2",
+      "integrationPlannerPreferred": "star:l3@1",
+      "currentProductionV171": "star:l3@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "v404",
+      "routeIndex": 110,
+      "jumpToken": 77,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-carina",
+      "routeIndex": 111,
+      "jumpToken": 78,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-llpegasi",
+      "routeIndex": 112,
+      "jumpToken": 243,
+      "neighbours": {
+        "outbound": "l-carina",
+        "inbound": "l-casa"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-llpegasi@2",
+      "integrationPlannerPreferred": "l-v17-llpegasi@1",
+      "currentProductionV171": "l-v17-llpegasi@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-casa",
+      "routeIndex": 113,
+      "jumpToken": 79,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-ss433",
+      "routeIndex": 114,
+      "jumpToken": 244,
+      "neighbours": {
+        "outbound": "l-casa",
+        "inbound": "l-omegacen"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-ss433@2",
+      "integrationPlannerPreferred": "l-v17-ss433@1",
+      "currentProductionV171": "l-v17-ss433@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-omegacen",
+      "routeIndex": 115,
+      "jumpToken": 80,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "sgra",
+      "routeIndex": 116,
+      "jumpToken": 81,
+      "neighbours": {
+        "outbound": "l-omegacen",
+        "inbound": "l-v17-radioarc"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "sagittarius-a@2",
+      "integrationPlannerPreferred": "sagittarius-a@2",
+      "currentProductionV171": "sagittarius-a@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-radioarc",
+      "routeIndex": 117,
+      "jumpToken": 245,
+      "neighbours": {
+        "outbound": "sgra",
+        "inbound": "l-v13-fermi"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-radioarc@2",
+      "integrationPlannerPreferred": "l-v17-radioarc@1",
+      "currentProductionV171": "l-v17-radioarc@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-fermi",
+      "routeIndex": 118,
+      "jumpToken": 145,
+      "neighbours": {
+        "outbound": "l-v17-radioarc",
+        "inbound": "l-sgr-stream"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-fermi@2",
+      "integrationPlannerPreferred": "l-v13-fermi@1",
+      "currentProductionV171": "l-v13-fermi@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-sgr-stream",
+      "routeIndex": 119,
+      "jumpToken": 120,
+      "neighbours": {
+        "outbound": "l-v13-fermi",
+        "inbound": "l-v17-africa"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-sgr-stream@2",
+      "integrationPlannerPreferred": "l-sgr-stream@1",
+      "currentProductionV171": "l-sgr-stream@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-africa",
+      "routeIndex": 120,
+      "jumpToken": 246,
+      "neighbours": {
+        "outbound": "l-sgr-stream",
+        "inbound": "galaxy:g0"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-africa@2",
+      "integrationPlannerPreferred": "l-v17-africa@1",
+      "currentProductionV171": "l-v17-africa@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g0",
+      "routeIndex": 121,
+      "jumpToken": 217,
+      "neighbours": {
+        "outbound": "l-v17-africa",
+        "inbound": "star:l15"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": "galaxy:g0@1",
+      "currentProductionV171": "galaxy:g0@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:l15",
+      "routeIndex": 122,
+      "jumpToken": 82,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-30dor",
+      "routeIndex": 123,
+      "jumpToken": 83,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-vfts352",
+      "routeIndex": 124,
+      "jumpToken": 164,
+      "neighbours": {
+        "outbound": "l-30dor",
+        "inbound": "l-sn1987a"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-vfts352@2",
+      "integrationPlannerPreferred": "l-v14-vfts352@1",
+      "currentProductionV171": "l-v14-vfts352@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-sn1987a",
+      "routeIndex": 125,
+      "jumpToken": 84,
+      "neighbours": {
+        "outbound": "l-v14-vfts352",
+        "inbound": "l-v16-snr0509"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-sn1987a@2",
+      "integrationPlannerPreferred": "l-sn1987a@1",
+      "currentProductionV171": "l-sn1987a@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-snr0509",
+      "routeIndex": 126,
+      "jumpToken": 218,
+      "neighbours": {
+        "outbound": "l-sn1987a",
+        "inbound": "l-v12-n49"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-snr0509@2",
+      "integrationPlannerPreferred": "l-v16-snr0509@1",
+      "currentProductionV171": "l-v16-snr0509@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-n49",
+      "routeIndex": 127,
+      "jumpToken": 129,
+      "neighbours": {
+        "outbound": "l-v16-snr0509",
+        "inbound": "star:l17"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-n49@2",
+      "integrationPlannerPreferred": "l-v12-n49@1",
+      "currentProductionV171": "l-v12-n49@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:l17",
+      "routeIndex": 128,
+      "jumpToken": 85,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-snr0540",
+      "routeIndex": 129,
+      "jumpToken": 146,
+      "neighbours": {
+        "outbound": "star:l17",
+        "inbound": "galaxy:g3"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-snr0540@2",
+      "integrationPlannerPreferred": "l-v13-snr0540@1",
+      "currentProductionV171": "l-v13-snr0540@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g3",
+      "routeIndex": 130,
+      "jumpToken": 86,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-n44",
+      "routeIndex": 131,
+      "jumpToken": 130,
+      "neighbours": {
+        "outbound": "galaxy:g3",
+        "inbound": "lmcx1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-n44@2",
+      "integrationPlannerPreferred": "l-v12-n44@1",
+      "currentProductionV171": "l-v12-n44@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "lmcx1",
+      "routeIndex": 132,
+      "jumpToken": 87,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "lmcx3",
+      "routeIndex": 133,
+      "jumpToken": 88,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-ngc1850",
+      "routeIndex": 134,
+      "jumpToken": 89,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-hh1177",
+      "routeIndex": 135,
+      "jumpToken": 147,
+      "neighbours": {
+        "outbound": "l-ngc1850",
+        "inbound": "l-v16-magellanic-stream"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-hh1177@2",
+      "integrationPlannerPreferred": "l-v13-hh1177@1",
+      "currentProductionV171": "l-v13-hh1177@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-magellanic-stream",
+      "routeIndex": 136,
+      "jumpToken": 219,
+      "neighbours": {
+        "outbound": "l-v13-hh1177",
+        "inbound": "galaxy:g4"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-magellanic-stream@2",
+      "integrationPlannerPreferred": "l-v16-magellanic-stream@1",
+      "currentProductionV171": "l-v16-magellanic-stream@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g4",
+      "routeIndex": 137,
+      "jumpToken": 90,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-e0102",
+      "routeIndex": 138,
+      "jumpToken": 148,
+      "neighbours": {
+        "outbound": "galaxy:g4",
+        "inbound": "l-ngc346"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-e0102@2",
+      "integrationPlannerPreferred": "l-v13-e0102@1",
+      "currentProductionV171": "l-v13-e0102@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-ngc346",
+      "routeIndex": 139,
+      "jumpToken": 91,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-smcx1",
+      "routeIndex": 140,
+      "jumpToken": 149,
+      "neighbours": {
+        "outbound": "l-ngc346",
+        "inbound": "l-ngc602"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-smcx1@2",
+      "integrationPlannerPreferred": "l-v13-smcx1@1",
+      "currentProductionV171": "l-v13-smcx1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-ngc602",
+      "routeIndex": 141,
+      "jumpToken": 121,
+      "neighbours": {
+        "outbound": "l-v13-smcx1",
+        "inbound": "l-v13-fornax5"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-ngc602@2",
+      "integrationPlannerPreferred": "l-ngc602@1",
+      "currentProductionV171": "l-ngc602@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-fornax5",
+      "routeIndex": 142,
+      "jumpToken": 150,
+      "neighbours": {
+        "outbound": "l-ngc602",
+        "inbound": "l-v12-ngc6822"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-fornax5@2",
+      "integrationPlannerPreferred": "l-v13-fornax5@1",
+      "currentProductionV171": "l-v13-fornax5@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc6822",
+      "routeIndex": 143,
+      "jumpToken": 131,
+      "neighbours": {
+        "outbound": "l-v13-fornax5",
+        "inbound": "galaxy:g5"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc6822@2",
+      "integrationPlannerPreferred": "l-v12-ngc6822@1",
+      "currentProductionV171": "l-v12-ngc6822@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g5",
+      "routeIndex": 144,
+      "jumpToken": 92,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-ngc185",
+      "routeIndex": 145,
+      "jumpToken": 151,
+      "neighbours": {
+        "outbound": "galaxy:g5",
+        "inbound": "galaxy:g1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-ngc185@2",
+      "integrationPlannerPreferred": "l-v13-ngc185@1",
+      "currentProductionV171": "l-v13-ngc185@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g1",
+      "routeIndex": 146,
+      "jumpToken": 93,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-g1",
+      "routeIndex": 147,
+      "jumpToken": 94,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-ngc206",
+      "routeIndex": 148,
+      "jumpToken": 95,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-m31nova",
+      "routeIndex": 149,
+      "jumpToken": 132,
+      "neighbours": {
+        "outbound": "l-ngc206",
+        "inbound": "star:l23"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-m31nova@2",
+      "integrationPlannerPreferred": "l-v12-m31nova@1",
+      "currentProductionV171": "l-v12-m31nova@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "star:l23",
+      "routeIndex": 150,
+      "jumpToken": 96,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-sn1885a",
+      "routeIndex": 151,
+      "jumpToken": 152,
+      "neighbours": {
+        "outbound": "star:l23",
+        "inbound": "m31star"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-sn1885a@2",
+      "integrationPlannerPreferred": "l-v13-sn1885a@1",
+      "currentProductionV171": "l-v13-sn1885a@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "m31star",
+      "routeIndex": 152,
+      "jumpToken": 97,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g6",
+      "routeIndex": 153,
+      "jumpToken": 98,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g2",
+      "routeIndex": 154,
+      "jumpToken": 99,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-ngc604",
+      "routeIndex": 155,
+      "jumpToken": 100,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "m33x7",
+      "routeIndex": 156,
+      "jumpToken": 122,
+      "neighbours": {
+        "outbound": "l-ngc604",
+        "inbound": "l-v12-wlm"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "m33x7@2",
+      "integrationPlannerPreferred": "m33x7@1",
+      "currentProductionV171": "m33x7@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-wlm",
+      "routeIndex": 157,
+      "jumpToken": 133,
+      "neighbours": {
+        "outbound": "m33x7",
+        "inbound": "l-v13-ngc300ulx1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-wlm@2",
+      "integrationPlannerPreferred": "l-v12-wlm@1",
+      "currentProductionV171": "l-v12-wlm@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-ngc300ulx1",
+      "routeIndex": 158,
+      "jumpToken": 153,
+      "neighbours": {
+        "outbound": "l-v12-wlm",
+        "inbound": "galaxy:g16"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-ngc300ulx1@2",
+      "integrationPlannerPreferred": "l-v13-ngc300ulx1@1",
+      "currentProductionV171": "l-v13-ngc300ulx1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g16",
+      "routeIndex": 159,
+      "jumpToken": 101,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc55",
+      "routeIndex": 160,
+      "jumpToken": 189,
+      "neighbours": {
+        "outbound": "galaxy:g16",
+        "inbound": "l-v13-s26"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc55@2",
+      "integrationPlannerPreferred": "l-v15-ngc55@1",
+      "currentProductionV171": "l-v15-ngc55@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-s26",
+      "routeIndex": 161,
+      "jumpToken": 155,
+      "neighbours": {
+        "outbound": "l-v15-ngc55",
+        "inbound": "galaxy:g14"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-s26@2",
+      "integrationPlannerPreferred": "l-v13-s26@1",
+      "currentProductionV171": "l-v13-s26@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g14",
+      "routeIndex": 162,
+      "jumpToken": 102,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-ngc247",
+      "routeIndex": 163,
+      "jumpToken": 154,
+      "neighbours": {
+        "outbound": "galaxy:g14",
+        "inbound": "l-v12-m77"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-ngc247@2",
+      "integrationPlannerPreferred": "l-v13-ngc247@1",
+      "currentProductionV171": "l-v13-ngc247@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-m77",
+      "routeIndex": 164,
+      "jumpToken": 141,
+      "neighbours": {
+        "outbound": "l-v13-ngc247",
+        "inbound": "l-v14-df2"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-m77@2",
+      "integrationPlannerPreferred": "l-v12-m77@1",
+      "currentProductionV171": "l-v12-m77@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-df2",
+      "routeIndex": 165,
+      "jumpToken": 179,
+      "neighbours": {
+        "outbound": "l-v12-m77",
+        "inbound": "l-v15-leda074886"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-df2@2",
+      "integrationPlannerPreferred": "l-v14-df2@1",
+      "currentProductionV171": "l-v14-df2@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-leda074886",
+      "routeIndex": 166,
+      "jumpToken": 202,
+      "neighbours": {
+        "outbound": "l-v14-df2",
+        "inbound": "galaxy:g49"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-leda074886@2",
+      "integrationPlannerPreferred": "l-v15-leda074886@1",
+      "currentProductionV171": "l-v15-leda074886@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g49",
+      "routeIndex": 167,
+      "jumpToken": 112,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g51",
+      "routeIndex": 168,
+      "jumpToken": 124,
+      "neighbours": {
+        "outbound": "galaxy:g49",
+        "inbound": "l-v13-circinusmasers"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": "galaxy:g51@1",
+      "currentProductionV171": "galaxy:g51@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-circinusmasers",
+      "routeIndex": 169,
+      "jumpToken": 159,
+      "neighbours": {
+        "outbound": "galaxy:g51",
+        "inbound": "cenastar"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-circinusmasers@2",
+      "integrationPlannerPreferred": "l-v13-circinusmasers@1",
+      "currentProductionV171": "l-v13-circinusmasers@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "cenastar",
+      "routeIndex": 170,
+      "jumpToken": 106,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g17",
+      "routeIndex": 171,
+      "jumpToken": 105,
+      "neighbours": {
+        "outbound": "cenastar",
+        "inbound": "l-v12-ngc5253"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": "galaxy:g17@1",
+      "currentProductionV171": "galaxy:g17@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc5253",
+      "routeIndex": 172,
+      "jumpToken": 137,
+      "neighbours": {
+        "outbound": "galaxy:g17",
+        "inbound": "galaxy:g24"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc5253@2",
+      "integrationPlannerPreferred": "l-v12-ngc5253@1",
+      "currentProductionV171": "l-v12-ngc5253@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g24",
+      "routeIndex": 173,
+      "jumpToken": 111,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g54",
+      "routeIndex": 174,
+      "jumpToken": 123,
+      "neighbours": {
+        "outbound": "galaxy:g24",
+        "inbound": "l-v13-ngc4522"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": "galaxy:g54@1",
+      "currentProductionV171": "galaxy:g54@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-ngc4522",
+      "routeIndex": 175,
+      "jumpToken": 161,
+      "neighbours": {
+        "outbound": "galaxy:g54",
+        "inbound": "l-v15-ngc4651"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-ngc4522@2",
+      "integrationPlannerPreferred": "l-v13-ngc4522@1",
+      "currentProductionV171": "l-v13-ngc4522@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc4651",
+      "routeIndex": 176,
+      "jumpToken": 188,
+      "neighbours": {
+        "outbound": "l-v13-ngc4522",
+        "inbound": "l-v12-m60ucd1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc4651@2",
+      "integrationPlannerPreferred": "l-v15-ngc4651@1",
+      "currentProductionV171": "l-v15-ngc4651@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-m60ucd1",
+      "routeIndex": 177,
+      "jumpToken": 143,
+      "neighbours": {
+        "outbound": "l-v15-ngc4651",
+        "inbound": "l-v13-ngc4550"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-m60ucd1@2",
+      "integrationPlannerPreferred": "l-v12-m60ucd1@1",
+      "currentProductionV171": "l-v12-m60ucd1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-ngc4550",
+      "routeIndex": 178,
+      "jumpToken": 163,
+      "neighbours": {
+        "outbound": "l-v12-m60ucd1",
+        "inbound": "galaxy:g25"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-ngc4550@2",
+      "integrationPlannerPreferred": "l-v13-ngc4550@1",
+      "currentProductionV171": "l-v13-ngc4550@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g25",
+      "routeIndex": 179,
+      "jumpToken": 117,
+      "neighbours": {
+        "outbound": "l-v13-ngc4550",
+        "inbound": "m87star"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": "galaxy:g25@1",
+      "currentProductionV171": "galaxy:g25@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "m87star",
+      "routeIndex": 180,
+      "jumpToken": 118,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-markarian-chain",
+      "routeIndex": 181,
+      "jumpToken": 128,
+      "neighbours": {
+        "outbound": "m87star",
+        "inbound": "l-v15-ic3418"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-markarian-chain@2",
+      "integrationPlannerPreferred": "l-markarian-chain@1",
+      "currentProductionV171": "l-markarian-chain@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ic3418",
+      "routeIndex": 182,
+      "jumpToken": 193,
+      "neighbours": {
+        "outbound": "l-markarian-chain",
+        "inbound": "l-v13-m49"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ic3418@2",
+      "integrationPlannerPreferred": "l-v15-ic3418@1",
+      "currentProductionV171": "l-v15-ic3418@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-m49",
+      "routeIndex": 183,
+      "jumpToken": 162,
+      "neighbours": {
+        "outbound": "l-v15-ic3418",
+        "inbound": "l-v16-virgo-bridge"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-m49@2",
+      "integrationPlannerPreferred": "l-v13-m49@1",
+      "currentProductionV171": "l-v13-m49@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-virgo-bridge",
+      "routeIndex": 184,
+      "jumpToken": 220,
+      "neighbours": {
+        "outbound": "l-v13-m49",
+        "inbound": "l-v12-ngc4532"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-virgo-bridge@2",
+      "integrationPlannerPreferred": "l-v16-virgo-bridge@1",
+      "currentProductionV171": "l-v16-virgo-bridge@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc4532",
+      "routeIndex": 185,
+      "jumpToken": 142,
+      "neighbours": {
+        "outbound": "l-v16-virgo-bridge",
+        "inbound": "galaxy:g48"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc4532@2",
+      "integrationPlannerPreferred": "l-v12-ngc4532@1",
+      "currentProductionV171": "l-v12-ngc4532@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g48",
+      "routeIndex": 186,
+      "jumpToken": 113,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-ngc4622",
+      "routeIndex": 187,
+      "jumpToken": 221,
+      "neighbours": {
+        "outbound": "galaxy:g48",
+        "inbound": "l-v12-ngc4625"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-ngc4622@2",
+      "integrationPlannerPreferred": "l-v16-ngc4622@1",
+      "currentProductionV171": "l-v16-ngc4622@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc4625",
+      "routeIndex": 188,
+      "jumpToken": 140,
+      "neighbours": {
+        "outbound": "l-v16-ngc4622",
+        "inbound": "galaxy:g23"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc4625@2",
+      "integrationPlannerPreferred": "l-v12-ngc4625@1",
+      "currentProductionV171": "l-v12-ngc4625@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g23",
+      "routeIndex": 189,
+      "jumpToken": 110,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc5474",
+      "routeIndex": 190,
+      "jumpToken": 138,
+      "neighbours": {
+        "outbound": "galaxy:g23",
+        "inbound": "galaxy:g22"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc5474@2",
+      "integrationPlannerPreferred": "l-v12-ngc5474@1",
+      "currentProductionV171": "l-v12-ngc5474@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g22",
+      "routeIndex": 191,
+      "jumpToken": 108,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g36",
+      "routeIndex": 192,
+      "jumpToken": 109,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc4490",
+      "routeIndex": 193,
+      "jumpToken": 194,
+      "neighbours": {
+        "outbound": "galaxy:g36",
+        "inbound": "l-v13-ngc4631"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc4490@2",
+      "integrationPlannerPreferred": "l-v15-ngc4490@1",
+      "currentProductionV171": "l-v15-ngc4490@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-ngc4631",
+      "routeIndex": 194,
+      "jumpToken": 160,
+      "neighbours": {
+        "outbound": "l-v15-ngc4490",
+        "inbound": "galaxy:g33"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-ngc4631@2",
+      "integrationPlannerPreferred": "l-v13-ngc4631@1",
+      "currentProductionV171": "l-v13-ngc4631@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g33",
+      "routeIndex": 195,
+      "jumpToken": 107,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-cloud9",
+      "routeIndex": 196,
+      "jumpToken": 187,
+      "neighbours": {
+        "outbound": "galaxy:g33",
+        "inbound": "l-v12-ngc4449"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-cloud9@2",
+      "integrationPlannerPreferred": "l-v15-cloud9@1",
+      "currentProductionV171": "l-v15-cloud9@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc4449",
+      "routeIndex": 197,
+      "jumpToken": 136,
+      "neighbours": {
+        "outbound": "l-v15-cloud9",
+        "inbound": "l-v15-ngc4214"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc4449@2",
+      "integrationPlannerPreferred": "l-v12-ngc4449@1",
+      "currentProductionV171": "l-v12-ngc4449@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc4214",
+      "routeIndex": 198,
+      "jumpToken": 205,
+      "neighbours": {
+        "outbound": "l-v12-ngc4449",
+        "inbound": "l-v13-frb20200120e"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc4214@2",
+      "integrationPlannerPreferred": "l-v15-ngc4214@1",
+      "currentProductionV171": "l-v15-ngc4214@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-frb20200120e",
+      "routeIndex": 199,
+      "jumpToken": 156,
+      "neighbours": {
+        "outbound": "l-v15-ngc4214",
+        "inbound": "l-v13-sn1993j"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-frb20200120e@2",
+      "integrationPlannerPreferred": "l-v13-frb20200120e@1",
+      "currentProductionV171": "l-v13-frb20200120e@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-sn1993j",
+      "routeIndex": 200,
+      "jumpToken": 157,
+      "neighbours": {
+        "outbound": "l-v13-frb20200120e",
+        "inbound": "galaxy:g19"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-sn1993j@2",
+      "integrationPlannerPreferred": "l-v13-sn1993j@1",
+      "currentProductionV171": "l-v13-sn1993j@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g19",
+      "routeIndex": 201,
+      "jumpToken": 104,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g20",
+      "routeIndex": 202,
+      "jumpToken": 103,
+      "neighbours": {
+        "outbound": "galaxy:g19",
+        "inbound": "l-v15-holmberg2x1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": "galaxy:g20@1",
+      "currentProductionV171": "galaxy:g20@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-holmberg2x1",
+      "routeIndex": 203,
+      "jumpToken": 199,
+      "neighbours": {
+        "outbound": "galaxy:g20",
+        "inbound": "l-v13-mrk71"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-holmberg2x1@2",
+      "integrationPlannerPreferred": "l-v15-holmberg2x1@1",
+      "currentProductionV171": "l-v15-holmberg2x1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v13-mrk71",
+      "routeIndex": 204,
+      "jumpToken": 158,
+      "neighbours": {
+        "outbound": "l-v15-holmberg2x1",
+        "inbound": "l-v15-ngc1569"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v13-mrk71@2",
+      "integrationPlannerPreferred": "l-v13-mrk71@1",
+      "currentProductionV171": "l-v13-mrk71@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc1569",
+      "routeIndex": 205,
+      "jumpToken": 206,
+      "neighbours": {
+        "outbound": "l-v13-mrk71",
+        "inbound": "l-v12-ic342"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc1569@2",
+      "integrationPlannerPreferred": "l-v15-ngc1569@1",
+      "currentProductionV171": "l-v15-ngc1569@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ic342",
+      "routeIndex": 206,
+      "jumpToken": 134,
+      "neighbours": {
+        "outbound": "l-v15-ngc1569",
+        "inbound": "l-v12-ngc404"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ic342@2",
+      "integrationPlannerPreferred": "l-v12-ic342@1",
+      "currentProductionV171": "l-v12-ic342@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc404",
+      "routeIndex": 207,
+      "jumpToken": 135,
+      "neighbours": {
+        "outbound": "l-v12-ic342",
+        "inbound": "l-v15-n6946bh1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc404@2",
+      "integrationPlannerPreferred": "l-v12-ngc404@1",
+      "currentProductionV171": "l-v12-ngc404@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-n6946bh1",
+      "routeIndex": 208,
+      "jumpToken": 204,
+      "neighbours": {
+        "outbound": "l-v12-ngc404",
+        "inbound": "l-v12-ngc6946"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-n6946bh1@2",
+      "integrationPlannerPreferred": "l-v15-n6946bh1@1",
+      "currentProductionV171": "l-v15-n6946bh1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v12-ngc6946",
+      "routeIndex": 209,
+      "jumpToken": 139,
+      "neighbours": {
+        "outbound": "l-v15-n6946bh1",
+        "inbound": "l-v15-ngc3079"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v12-ngc6946@2",
+      "integrationPlannerPreferred": "l-v12-ngc6946@1",
+      "currentProductionV171": "l-v12-ngc6946@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc3079",
+      "routeIndex": 210,
+      "jumpToken": 197,
+      "neighbours": {
+        "outbound": "l-v12-ngc6946",
+        "inbound": "l-v14-ugc3697"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc3079@2",
+      "integrationPlannerPreferred": "l-v15-ngc3079@1",
+      "currentProductionV171": "l-v15-ngc3079@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-ugc3697",
+      "routeIndex": 211,
+      "jumpToken": 181,
+      "neighbours": {
+        "outbound": "l-v15-ngc3079",
+        "inbound": "l-v14-ngc1275"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-ugc3697@2",
+      "integrationPlannerPreferred": "l-v14-ugc3697@1",
+      "currentProductionV171": "l-v14-ugc3697@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-ngc1275",
+      "routeIndex": 212,
+      "jumpToken": 173,
+      "neighbours": {
+        "outbound": "l-v14-ugc3697",
+        "inbound": "l-v17-threec75"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-ngc1275@2",
+      "integrationPlannerPreferred": "l-v14-ngc1275@1",
+      "currentProductionV171": "l-v14-ngc1275@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-threec75",
+      "routeIndex": 213,
+      "jumpToken": 247,
+      "neighbours": {
+        "outbound": "l-v14-ngc1275",
+        "inbound": "galaxy:g56"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-threec75@2",
+      "integrationPlannerPreferred": "l-v17-threec75@1",
+      "currentProductionV171": "l-v17-threec75@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g56",
+      "routeIndex": 214,
+      "jumpToken": 114,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-jo206",
+      "routeIndex": 215,
+      "jumpToken": 192,
+      "neighbours": {
+        "outbound": "galaxy:g56",
+        "inbound": "l-v14-einsteincross"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-jo206@2",
+      "integrationPlannerPreferred": "l-v15-jo206@1",
+      "currentProductionV171": "l-v15-jo206@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-einsteincross",
+      "routeIndex": 216,
+      "jumpToken": 169,
+      "neighbours": {
+        "outbound": "l-v15-jo206",
+        "inbound": "galaxy:g55"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-einsteincross@2",
+      "integrationPlannerPreferred": "l-v14-einsteincross@1",
+      "currentProductionV171": "l-v14-einsteincross@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g55",
+      "routeIndex": 217,
+      "jumpToken": 115,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-am0644",
+      "routeIndex": 218,
+      "jumpToken": 190,
+      "neighbours": {
+        "outbound": "galaxy:g55",
+        "inbound": "l-v15-pictora"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-am0644@2",
+      "integrationPlannerPreferred": "l-v15-am0644@1",
+      "currentProductionV171": "l-v15-am0644@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-pictora",
+      "routeIndex": 219,
+      "jumpToken": 198,
+      "neighbours": {
+        "outbound": "l-v15-am0644",
+        "inbound": "l-v16-3c321"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-pictora@2",
+      "integrationPlannerPreferred": "l-v15-pictora@1",
+      "currentProductionV171": "l-v15-pictora@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-3c321",
+      "routeIndex": 220,
+      "jumpToken": 222,
+      "neighbours": {
+        "outbound": "l-v15-pictora",
+        "inbound": "l-v14-abell3376"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-3c321@2",
+      "integrationPlannerPreferred": "l-v16-3c321@1",
+      "currentProductionV171": "l-v16-3c321@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-abell3376",
+      "routeIndex": 221,
+      "jumpToken": 170,
+      "neighbours": {
+        "outbound": "l-v16-3c321",
+        "inbound": "l-v14-quipu"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-abell3376@2",
+      "integrationPlannerPreferred": "l-v14-abell3376@1",
+      "currentProductionV171": "l-v14-abell3376@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-quipu",
+      "routeIndex": 222,
+      "jumpToken": 166,
+      "neighbours": {
+        "outbound": "l-v14-abell3376",
+        "inbound": "l-v14-at2022tsd"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-quipu@2",
+      "integrationPlannerPreferred": "l-v14-quipu@1",
+      "currentProductionV171": "l-v14-quipu@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-at2022tsd",
+      "routeIndex": 223,
+      "jumpToken": 184,
+      "neighbours": {
+        "outbound": "l-v14-quipu",
+        "inbound": "l-v16-dragon-arc"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-at2022tsd@2",
+      "integrationPlannerPreferred": "l-v14-at2022tsd@1",
+      "currentProductionV171": "l-v14-at2022tsd@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-dragon-arc",
+      "routeIndex": 224,
+      "jumpToken": 223,
+      "neighbours": {
+        "outbound": "l-v14-at2022tsd",
+        "inbound": "l-v17-slug"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-dragon-arc@2",
+      "integrationPlannerPreferred": "l-v16-dragon-arc@1",
+      "currentProductionV171": "l-v16-dragon-arc@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-slug",
+      "routeIndex": 225,
+      "jumpToken": 248,
+      "neighbours": {
+        "outbound": "l-v16-dragon-arc",
+        "inbound": "l-v15-rbh1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-slug@2",
+      "integrationPlannerPreferred": "l-v17-slug@1",
+      "currentProductionV171": "l-v17-slug@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-rbh1",
+      "routeIndex": 226,
+      "jumpToken": 203,
+      "neighbours": {
+        "outbound": "l-v17-slug",
+        "inbound": "l-v14-j0313"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-rbh1@2",
+      "integrationPlannerPreferred": "l-v15-rbh1@1",
+      "currentProductionV171": "l-v15-rbh1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-j0313",
+      "routeIndex": 227,
+      "jumpToken": 178,
+      "neighbours": {
+        "outbound": "l-v15-rbh1",
+        "inbound": "l-v14-bullet"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-j0313@2",
+      "integrationPlannerPreferred": "l-v14-j0313@1",
+      "currentProductionV171": "l-v14-j0313@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-bullet",
+      "routeIndex": 228,
+      "jumpToken": 167,
+      "neighbours": {
+        "outbound": "l-v14-j0313",
+        "inbound": "l-v15-orc1"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-bullet@2",
+      "integrationPlannerPreferred": "l-v14-bullet@1",
+      "currentProductionV171": "l-v14-bullet@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-orc1",
+      "routeIndex": 229,
+      "jumpToken": 185,
+      "neighbours": {
+        "outbound": "l-v14-bullet",
+        "inbound": "l-v14-sunburst"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-orc1@2",
+      "integrationPlannerPreferred": "l-v15-orc1@1",
+      "currentProductionV171": "l-v15-orc1@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-sunburst",
+      "routeIndex": 230,
+      "jumpToken": 172,
+      "neighbours": {
+        "outbound": "l-v15-orc1",
+        "inbound": "l-v16-zigzag"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-sunburst@2",
+      "integrationPlannerPreferred": "l-v14-sunburst@1",
+      "currentProductionV171": "l-v14-sunburst@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-zigzag",
+      "routeIndex": 231,
+      "jumpToken": 224,
+      "neighbours": {
+        "outbound": "l-v14-sunburst",
+        "inbound": "l-v15-infinity"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-zigzag@2",
+      "integrationPlannerPreferred": "l-v16-zigzag@1",
+      "currentProductionV171": "l-v16-zigzag@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-infinity",
+      "routeIndex": 232,
+      "jumpToken": 201,
+      "neighbours": {
+        "outbound": "l-v16-zigzag",
+        "inbound": "l-v15-at2022cmc"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-infinity@2",
+      "integrationPlannerPreferred": "l-v15-infinity@1",
+      "currentProductionV171": "l-v15-infinity@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-at2022cmc",
+      "routeIndex": 233,
+      "jumpToken": 196,
+      "neighbours": {
+        "outbound": "l-v15-infinity",
+        "inbound": "l-v16-3c279"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-at2022cmc@2",
+      "integrationPlannerPreferred": "l-v15-at2022cmc@1",
+      "currentProductionV171": "l-v15-at2022cmc@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-3c279",
+      "routeIndex": 234,
+      "jumpToken": 225,
+      "neighbours": {
+        "outbound": "l-v15-at2022cmc",
+        "inbound": "l-v14-refsdal"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-3c279@2",
+      "integrationPlannerPreferred": "l-v16-3c279@1",
+      "currentProductionV171": "l-v16-3c279@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-refsdal",
+      "routeIndex": 235,
+      "jumpToken": 171,
+      "neighbours": {
+        "outbound": "l-v16-3c279",
+        "inbound": "galaxy:g57"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-refsdal@2",
+      "integrationPlannerPreferred": "l-v14-refsdal@1",
+      "currentProductionV171": "l-v14-refsdal@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "galaxy:g57",
+      "routeIndex": 236,
+      "jumpToken": 116,
+      "neighbours": {
+        "outbound": null,
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": null,
+      "integrationPlannerPreferred": null,
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v17-j1531",
+      "routeIndex": 237,
+      "jumpToken": 249,
+      "neighbours": {
+        "outbound": "galaxy:g57",
+        "inbound": "l-v14-3c273"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v17-j1531@2",
+      "integrationPlannerPreferred": "l-v17-j1531@1",
+      "currentProductionV171": "l-v17-j1531@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-3c273",
+      "routeIndex": 238,
+      "jumpToken": 177,
+      "neighbours": {
+        "outbound": "l-v17-j1531",
+        "inbound": "l-v14-sloan"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-3c273@2",
+      "integrationPlannerPreferred": "l-v14-3c273@1",
+      "currentProductionV171": "l-v14-3c273@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-sloan",
+      "routeIndex": 239,
+      "jumpToken": 175,
+      "neighbours": {
+        "outbound": "l-v14-3c273",
+        "inbound": "l-v14-hannysvoorwerp"
+      },
+      "category": "legacy-pending-sloan-clearance",
+      "intendedProductionRevision": "l-v14-sloan@2",
+      "integrationPlannerPreferred": "l-v14-sloan@1",
+      "currentProductionV171": "l-v14-sloan@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": [
+        "sloan-dr8-through-the-wall",
+        "sdss-astroML-pack"
+      ]
+    },
+    {
+      "destinationId": "l-v14-hannysvoorwerp",
+      "routeIndex": 240,
+      "jumpToken": 165,
+      "neighbours": {
+        "outbound": "l-v14-sloan",
+        "inbound": "l-v15-arp194"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-hannysvoorwerp@2",
+      "integrationPlannerPreferred": "l-v14-hannysvoorwerp@1",
+      "currentProductionV171": "l-v14-hannysvoorwerp@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-arp194",
+      "routeIndex": 241,
+      "jumpToken": 191,
+      "neighbours": {
+        "outbound": "l-v14-hannysvoorwerp",
+        "inbound": "l-v16-taffy"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-arp194@2",
+      "integrationPlannerPreferred": "l-v15-arp194@1",
+      "currentProductionV171": "l-v15-arp194@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-taffy",
+      "routeIndex": 242,
+      "jumpToken": 226,
+      "neighbours": {
+        "outbound": "l-v15-arp194",
+        "inbound": "l-v15-ngc4676"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-taffy@2",
+      "integrationPlannerPreferred": "l-v16-taffy@1",
+      "currentProductionV171": "l-v16-taffy@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc4676",
+      "routeIndex": 243,
+      "jumpToken": 195,
+      "neighbours": {
+        "outbound": "l-v16-taffy",
+        "inbound": "l-v18-coma"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc4676@2",
+      "integrationPlannerPreferred": "l-v15-ngc4676@1",
+      "currentProductionV171": "l-v15-ngc4676@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v18-coma",
+      "routeIndex": 244,
+      "jumpToken": 257,
+      "neighbours": {
+        "outbound": "l-v15-ngc4676",
+        "inbound": "l-v14-abell1367"
+      },
+      "category": "v18-new-stop",
+      "intendedProductionRevision": "l-v18-coma@1",
+      "integrationPlannerPreferred": "l-v18-coma@1",
+      "currentProductionV171": null,
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-abell1367",
+      "routeIndex": 245,
+      "jumpToken": 168,
+      "neighbours": {
+        "outbound": "l-v18-coma",
+        "inbound": "l-v15-ngc3314"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-abell1367@2",
+      "integrationPlannerPreferred": "l-v14-abell1367@1",
+      "currentProductionV171": "l-v14-abell1367@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-ngc3314",
+      "routeIndex": 246,
+      "jumpToken": 186,
+      "neighbours": {
+        "outbound": "l-v14-abell1367",
+        "inbound": "l-v16-penguin-egg"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-ngc3314@2",
+      "integrationPlannerPreferred": "l-v15-ngc3314@1",
+      "currentProductionV171": "l-v15-ngc3314@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-penguin-egg",
+      "routeIndex": 247,
+      "jumpToken": 227,
+      "neighbours": {
+        "outbound": "l-v15-ngc3314",
+        "inbound": "l-v14-gw170817"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-penguin-egg@2",
+      "integrationPlannerPreferred": "l-v16-penguin-egg@1",
+      "currentProductionV171": "l-v16-penguin-egg@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-gw170817",
+      "routeIndex": 248,
+      "jumpToken": 180,
+      "neighbours": {
+        "outbound": "l-v16-penguin-egg",
+        "inbound": "l-v16-at2019qiz"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-gw170817@2",
+      "integrationPlannerPreferred": "l-v14-gw170817@1",
+      "currentProductionV171": "l-v14-gw170817@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-at2019qiz",
+      "routeIndex": 249,
+      "jumpToken": 228,
+      "neighbours": {
+        "outbound": "l-v14-gw170817",
+        "inbound": "l-ngc4650a"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-at2019qiz@2",
+      "integrationPlannerPreferred": "l-v16-at2019qiz@1",
+      "currentProductionV171": "l-v16-at2019qiz@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-ngc4650a",
+      "routeIndex": 250,
+      "jumpToken": 125,
+      "neighbours": {
+        "outbound": "l-v16-at2019qiz",
+        "inbound": "l-v14-ngc5291"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-ngc4650a@2",
+      "integrationPlannerPreferred": "l-ngc4650a@1",
+      "currentProductionV171": "l-ngc4650a@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-ngc5291",
+      "routeIndex": 251,
+      "jumpToken": 182,
+      "neighbours": {
+        "outbound": "l-ngc4650a",
+        "inbound": "l-v15-at2018cow"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-ngc5291@2",
+      "integrationPlannerPreferred": "l-v14-ngc5291@1",
+      "currentProductionV171": "l-v14-ngc5291@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v15-at2018cow",
+      "routeIndex": 252,
+      "jumpToken": 200,
+      "neighbours": {
+        "outbound": "l-v14-ngc5291",
+        "inbound": "l-v14-ngc6240"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v15-at2018cow@2",
+      "integrationPlannerPreferred": "l-v15-at2018cow@1",
+      "currentProductionV171": "l-v15-at2018cow@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-ngc6240",
+      "routeIndex": 253,
+      "jumpToken": 183,
+      "neighbours": {
+        "outbound": "l-v15-at2018cow",
+        "inbound": "l-tadpole"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-ngc6240@2",
+      "integrationPlannerPreferred": "l-v14-ngc6240@1",
+      "currentProductionV171": "l-v14-ngc6240@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-tadpole",
+      "routeIndex": 254,
+      "jumpToken": 126,
+      "neighbours": {
+        "outbound": "l-v14-ngc6240",
+        "inbound": "l-v16-3c236"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-tadpole@2",
+      "integrationPlannerPreferred": "l-tadpole@1",
+      "currentProductionV171": "l-tadpole@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v16-3c236",
+      "routeIndex": 255,
+      "jumpToken": 229,
+      "neighbours": {
+        "outbound": "l-tadpole",
+        "inbound": "l-v14-bootes"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v16-3c236@2",
+      "integrationPlannerPreferred": "l-v16-3c236@1",
+      "currentProductionV171": "l-v16-3c236@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-bootes",
+      "routeIndex": 256,
+      "jumpToken": 174,
+      "neighbours": {
+        "outbound": "l-v16-3c236",
+        "inbound": "l-hoag"
+      },
+      "category": "v18-survey-upgrade",
+      "intendedProductionRevision": "l-v14-bootes@3",
+      "integrationPlannerPreferred": "l-v14-bootes@3",
+      "currentProductionV171": "l-v14-bootes@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-hoag",
+      "routeIndex": 257,
+      "jumpToken": 127,
+      "neighbours": {
+        "outbound": "l-v14-bootes",
+        "inbound": "l-v14-herculesa"
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-hoag@2",
+      "integrationPlannerPreferred": "l-hoag@1",
+      "currentProductionV171": "l-hoag@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    },
+    {
+      "destinationId": "l-v14-herculesa",
+      "routeIndex": 258,
+      "jumpToken": 176,
+      "neighbours": {
+        "outbound": "l-hoag",
+        "inbound": null
+      },
+      "category": "production-baseline",
+      "intendedProductionRevision": "l-v14-herculesa@2",
+      "integrationPlannerPreferred": "l-v14-herculesa@1",
+      "currentProductionV171": "l-v14-herculesa@2",
+      "promotionFromCandidate": false,
+      "excludedFromDistributable": []
+    }
+  ],
+  "rejectedNotForProduction": [
+    "sloan-04c-b-dr8-upgrade",
+    "saturn-ring-treatment-a",
+    "saturn-ring-treatment-b",
+    "atlas3i-treatment-b-volume",
+    "cmb-journey-wmap-assets"
+  ]
+}

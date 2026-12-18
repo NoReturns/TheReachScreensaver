@@ -6,7 +6,7 @@ Run from PowerShell:
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1
 ```
 
-**V18 integration candidate (258 stops, unified 03C bundle):**
+**V18 integration candidate (259 stops, unified 03D-R1 bundle):**
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration

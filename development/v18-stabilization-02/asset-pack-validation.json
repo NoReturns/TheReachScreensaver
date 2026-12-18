@@ -1,0 +1,149 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-02-ASSET-PACKS",
+  "measuredAt": "2026-12-18T14:52:17.230Z",
+  "inventory": {
+    "candidateDist": 86,
+    "plannerDist": 90,
+    "survey": [
+      {
+        "id": "bootes_field",
+        "rel": "reach-survey/bootes-void/field.bin",
+        "licence": "DESI-CC-BY-4.0",
+        "attribution": "Notice.md + DesiAttribution.ts",
+        "candidateSha256": "98ccd84b9cc3afa27625fe06a653be7f3ee601bd715b921cc338e840e23b50ea",
+        "plannerSha256": "98ccd84b9cc3afa27625fe06a653be7f3ee601bd715b921cc338e840e23b50ea"
+      },
+      {
+        "id": "bootes_manifest",
+        "rel": "reach-survey/bootes-void/manifest.json",
+        "licence": "DESI-CC-BY-4.0",
+        "attribution": "Notice.md + DesiAttribution.ts",
+        "candidateSha256": "98dc8d0b659196c609e9752a1339a859dc0458d6d21d8b2519b1b1005308e4ee",
+        "plannerSha256": "98dc8d0b659196c609e9752a1339a859dc0458d6d21d8b2519b1b1005308e4ee"
+      },
+      {
+        "id": "coma_field",
+        "rel": "reach-survey/coma-cluster/field.bin",
+        "licence": "DESI-CC-BY-4.0-owner-confirm",
+        "attribution": "Notice.md + DesiAttribution.ts",
+        "candidateSha256": "d87db2abb5d711a81c2baefaab8287fd9c0339af3c0b1d58575beb97b2cad26e",
+        "plannerSha256": "d87db2abb5d711a81c2baefaab8287fd9c0339af3c0b1d58575beb97b2cad26e"
+      },
+      {
+        "id": "coma_manifest",
+        "rel": "reach-survey/coma-cluster/manifest.json",
+        "licence": "DESI-CC-BY-4.0-owner-confirm",
+        "attribution": "Notice.md + DesiAttribution.ts",
+        "candidateSha256": "40e4e8f82f0a477f6616f75e2fd8d164b8162ea18277fe827aaec90ede46a0ae",
+        "plannerSha256": "40e4e8f82f0a477f6616f75e2fd8d164b8162ea18277fe827aaec90ede46a0ae"
+      }
+    ],
+    "sourceGenerated": [
+      {
+        "id": "bootes_field",
+        "source": "05B-2A manifest hash 98ccd84b…",
+        "builder": "DeveloperTools/v18-integration/build-integration-candidate.mjs"
+      },
+      {
+        "id": "coma_field",
+        "source": "05B-3A DESI-only scene",
+        "builder": "DeveloperTools/v18-integration/build-coma-desi-pack.mjs"
+      },
+      {
+        "id": "v18_kernel",
+        "source": "artifacts/v18-batch03/kernel",
+        "builder": "batch03 kernel build"
+      }
+    ],
+    "offlineAvailability": "All required runtime assets present under artifacts/v18-integration/*/dist when ensure-integration-planner succeeds",
+    "redistributionSummary": {
+      "desiBootesComa": "Favourable — full offline DESI acknowledgement required at packaging",
+      "sloanUpgrade": "Excluded until OBL-002 cleared",
+      "wmapCmb": "Excluded until written LAMBDA/SMD confirmation",
+      "cosmicWebBin": "Original simulation — not in route bundle; size-only gitignore"
+    }
+  },
+  "cases": [
+    {
+      "id": "candidate_manifest_digest",
+      "result": "PASS",
+      "digest": "f785387e11027f30…"
+    },
+    {
+      "id": "runtime_bootes_field_candidate",
+      "result": "PASS",
+      "bytes": 944160,
+      "sha256": "98ccd84b9cc3afa2…"
+    },
+    {
+      "id": "runtime_bootes_field_planner",
+      "result": "PASS",
+      "bytes": 944160,
+      "sha256": "98ccd84b9cc3afa2…"
+    },
+    {
+      "id": "runtime_bootes_manifest_candidate",
+      "result": "PASS",
+      "bytes": 165,
+      "sha256": "98dc8d0b659196c6…"
+    },
+    {
+      "id": "runtime_bootes_manifest_planner",
+      "result": "PASS",
+      "bytes": 165,
+      "sha256": "98dc8d0b659196c6…"
+    },
+    {
+      "id": "runtime_coma_field_candidate",
+      "result": "PASS",
+      "bytes": 61264,
+      "sha256": "d87db2abb5d711a8…"
+    },
+    {
+      "id": "runtime_coma_field_planner",
+      "result": "PASS",
+      "bytes": 61264,
+      "sha256": "d87db2abb5d711a8…"
+    },
+    {
+      "id": "runtime_coma_manifest_candidate",
+      "result": "PASS",
+      "bytes": 405,
+      "sha256": "40e4e8f82f0a477f…"
+    },
+    {
+      "id": "runtime_coma_manifest_planner",
+      "result": "PASS",
+      "bytes": 405,
+      "sha256": "40e4e8f82f0a477f…"
+    },
+    {
+      "id": "v18_kernel_source",
+      "result": "PASS",
+      "indexSha256": "977ffe538864714c…",
+      "positionsBytes": 85339512
+    },
+    {
+      "id": "excluded_wmap_cmb_texture",
+      "result": "PASS",
+      "note": "WMAP ILC — redistribution unresolved",
+      "plannerDevOnly": true
+    },
+    {
+      "id": "excluded_sloan_dr8_pack",
+      "result": "PASS",
+      "note": "OBL-002 — not cleared"
+    },
+    {
+      "id": "finale_assets_not_in_candidate_dist",
+      "result": "PASS",
+      "checked": [
+        "cmb-512.f16",
+        "cmb.json",
+        "web.bin",
+        "web.json"
+      ]
+    }
+  ],
+  "verdict": "pass"
+}
