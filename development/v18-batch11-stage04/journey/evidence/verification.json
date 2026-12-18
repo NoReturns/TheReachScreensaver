@@ -1,0 +1,283 @@
+{
+ "mirrorPairs": 1800,
+ "phases": {
+  "stars": {
+   "frames": [
+    0,
+    330
+   ],
+   "dPc": [
+    0.0005011872336272725,
+    79.43282347242814
+   ],
+   "meanY": 0.0034783878622423794,
+   "maxStep": 0.04167839132669613
+  },
+  "milkyWay": {
+   "frames": [
+    330,
+    640
+   ],
+   "dPc": [
+    79.43282347242814,
+    102160.65368130025
+   ],
+   "meanY": 0.044007316700047185,
+   "maxStep": 0.055654618137182275
+  },
+  "localGroup": {
+   "frames": [
+    640,
+    800
+   ],
+   "dPc": [
+    102160.65368130025,
+    9222341.562359437
+   ],
+   "meanY": 0.0006098119432414872,
+   "maxStep": 0.14163451908228106
+  },
+  "clustersAndWeb": {
+   "frames": [
+    800,
+    1100
+   ],
+   "dPc": [
+    9222341.562359437,
+    1000000000.0
+   ],
+   "meanY": 0.03194797423091246,
+   "maxStep": 0.10900924140587656
+  },
+  "lookback": {
+   "frames": [
+    1100,
+    1530
+   ],
+   "dPc": [
+    1000000000.0,
+    1267795682.066598
+   ],
+   "meanY": 0.04648116715492534,
+   "maxStep": 0.0070021634844479
+  },
+  "microwaveSky": {
+   "frames": [
+    1530,
+    1700
+   ],
+   "dPc": [
+    1267795682.066598,
+    1309456987.8271775
+   ],
+   "meanY": 0.24186813240487925,
+   "maxStep": 0.05258481564842545
+  },
+  "hold": {
+   "frames": [
+    1700,
+    1800
+   ],
+   "dPc": [
+    1309456987.8271775,
+    1318256738.5564048
+   ],
+   "meanY": 0.39081595100208705,
+   "maxStep": 2.0255814591829803e-05
+  }
+ },
+ "maxRelativeStep": 0.14163451908228106,
+ "maxStepFrame": 708,
+ "clip": {
+  "frames": 3601,
+  "seconds": 120.03333333333333,
+  "bytes": 98471110,
+  "spikeOverLocalMedian": 4.415973014700863
+ },
+ "coldRestore": [
+  3001,
+  90,
+  1800,
+  2450,
+  333,
+  1700,
+  3600,
+  1222,
+  0
+ ],
+ "pace": [
+  {
+   "n": 0,
+   "gpuMs": 5.088256,
+   "disjoint": false
+  },
+  {
+   "n": 300,
+   "gpuMs": 5.075968,
+   "disjoint": false
+  },
+  {
+   "n": 560,
+   "gpuMs": 6.08256,
+   "disjoint": false
+  },
+  {
+   "n": 800,
+   "gpuMs": 3.97312,
+   "disjoint": false
+  },
+  {
+   "n": 1000,
+   "gpuMs": 6.078464,
+   "disjoint": false
+  },
+  {
+   "n": 1150,
+   "gpuMs": 6.443008,
+   "disjoint": false
+  },
+  {
+   "n": 1400,
+   "gpuMs": 7.182336,
+   "disjoint": false
+  },
+  {
+   "n": 1650,
+   "gpuMs": 7.770112,
+   "disjoint": false
+  },
+  {
+   "n": 1800,
+   "gpuMs": 7.806976,
+   "disjoint": false
+  }
+ ],
+ "panorama": [
+  {
+   "n": 300,
+   "maxDiff": 2,
+   "pixelsOver2": 0,
+   "sliceY": [
+    0.0021983924053146646,
+    0.009747259431994596,
+    0.0026424748943062273
+   ]
+  },
+  {
+   "n": 700,
+   "maxDiff": 1,
+   "pixelsOver2": 0,
+   "sliceY": [
+    0,
+    0.000482474880329732,
+    0
+   ]
+  },
+  {
+   "n": 1100,
+   "maxDiff": 9,
+   "pixelsOver2": 12,
+   "sliceY": [
+    0.029014649775075247,
+    0.17897830670168632,
+    0.02509537130658038
+   ]
+  },
+  {
+   "n": 1800,
+   "maxDiff": 1,
+   "pixelsOver2": 0,
+   "sliceY": [
+    0.4164226225037897,
+    0.4075770357401152,
+    0.41017952941458524
+   ]
+  }
+ ],
+ "memory": {
+  "before": {
+   "processes": 0,
+   "privateMiB": 0.0,
+   "privateWorkingSetMiB": 0.0,
+   "availableMiB": 44334,
+   "committedGiB": 19.615367889404297,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "compressionMiB": 29.00390625,
+   "dedicatedGpuMiB": 1407.796875,
+   "sharedGpuMiB": 70.02734375
+  },
+  "0": {
+   "processes": 15,
+   "privateMiB": 1263.375,
+   "privateWorkingSetMiB": 801.16796875,
+   "availableMiB": 43069,
+   "committedGiB": 21.288501739501953,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "compressionMiB": 29.00390625,
+   "dedicatedGpuMiB": 1669.67578125,
+   "sharedGpuMiB": 261.10546875
+  },
+  "560": {
+   "processes": 16,
+   "privateMiB": 1270.54296875,
+   "privateWorkingSetMiB": 810.80078125,
+   "availableMiB": 43055,
+   "committedGiB": 21.285308837890625,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "compressionMiB": 29.00390625,
+   "dedicatedGpuMiB": 1669.42578125,
+   "sharedGpuMiB": 261.10546875
+  },
+  "1100": {
+   "processes": 16,
+   "privateMiB": 1241.44921875,
+   "privateWorkingSetMiB": 788.31640625,
+   "availableMiB": 43276,
+   "committedGiB": 21.253894805908203,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "compressionMiB": 29.00390625,
+   "dedicatedGpuMiB": 1669.17578125,
+   "sharedGpuMiB": 261.23046875
+  },
+  "1800": {
+   "processes": 16,
+   "privateMiB": 1258.1328125,
+   "privateWorkingSetMiB": 794.30078125,
+   "availableMiB": 43291,
+   "committedGiB": 21.260387420654297,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "compressionMiB": 29.00390625,
+   "dedicatedGpuMiB": 1674.05078125,
+   "sharedGpuMiB": 261.23046875
+  },
+  "3600": {
+   "processes": 16,
+   "privateMiB": 1255.29296875,
+   "privateWorkingSetMiB": 793.7265625,
+   "availableMiB": 43295,
+   "committedGiB": 21.248802185058594,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "compressionMiB": 29.00390625,
+   "dedicatedGpuMiB": 1674.05078125,
+   "sharedGpuMiB": 261.23046875
+  },
+  "after": {
+   "processes": 0,
+   "privateMiB": 0.0,
+   "privateWorkingSetMiB": 0.0,
+   "availableMiB": 44316,
+   "committedGiB": 19.687057495117188,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "compressionMiB": 29.00390625,
+   "dedicatedGpuMiB": 1407.671875,
+   "sharedGpuMiB": 69.65234375
+  }
+ }
+}

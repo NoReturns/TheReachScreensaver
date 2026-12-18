@@ -6,3 +6,7 @@ private/
 /evidence/*.jpg
 /evidence/motion-*.json
 /evidence/disposed-*.json
+/journey/evidence/*.mp4
+/journey/evidence/*.jpg
+/journey/evidence/motion.json
+/journey/evidence/disposed.json

@@ -1,5 +1,9 @@
 # REACH-V18-BATCH11-STAGE-04
 
+> **R1 (2026-12-17):** the owner rejected treatments A, B and C. A single Sol-to-CMB journey
+> replaces them for review: see [journey/REPORT.md](journey/REPORT.md). Everything below is kept as
+> the record of the first round and is unchanged.
+
 17 December 2026. CMB and particle horizon, isolated visual development. **Awaiting owner and Aster visual review. No treatment is selected.**
 
 ## What to watch
