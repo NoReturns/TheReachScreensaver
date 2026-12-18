@@ -1,0 +1,8 @@
+raw/
+private/
+# Derived from the WMAP map. Keep out of Git until redistribution is confirmed.
+/assets/*.f16
+/evidence/*.mp4
+/evidence/*.jpg
+/evidence/motion-*.json
+/evidence/disposed-*.json

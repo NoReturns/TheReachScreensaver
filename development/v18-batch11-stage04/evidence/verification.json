@@ -1,0 +1,765 @@
+{
+ "cosmologyGpc": {
+  "lastScattering": 13.864343733440354,
+  "particleHorizon": 14.144525046992927
+ },
+ "A": {
+  "mirrorPairs": 690,
+  "Y": {
+   "low": 0.00467039404042884,
+   "lowAt": 114,
+   "high": 0.06527249579977404,
+   "highAt": 440,
+   "maxStep": 0.0011384608726246331,
+   "stepAt": 311
+  },
+  "coverage": {
+   "low": 0.06518771701388888,
+   "lowAt": 24,
+   "high": 0.8968641493055556,
+   "highAt": 359,
+   "maxStep": 0.01632161458333331,
+   "stepAt": 306
+  },
+  "black": {
+   "low": 0.0,
+   "lowAt": 324,
+   "high": 0.8459798177083333,
+   "highAt": 23,
+   "maxStep": 0.024216579861111143,
+   "stepAt": 284
+  },
+  "hot": {
+   "low": 0.0,
+   "lowAt": 0,
+   "high": 9.765625e-06,
+   "highAt": 302,
+   "maxStep": 1.0850694444444447e-06,
+   "stepAt": 261
+  },
+  "blockContrast": {
+   "low": 0.37915716016098444,
+   "lowAt": 93,
+   "high": 0.956427214301084,
+   "highAt": 690,
+   "maxStep": 0.021543766477865822,
+   "stepAt": 54
+  },
+  "maxRelativeYStep": {
+   "value": 0.04151014119532137,
+   "at": 294
+  },
+  "phases": {
+   "stage03": {
+    "Y": 0.006256054046433098,
+    "coverage": 0.06978389033564815,
+    "blockContrast": 0.5964411584298287
+   },
+   "refinement": {
+    "Y": 0.007529153516131596,
+    "coverage": 0.09341364052854938,
+    "blockContrast": 0.5249851429330835
+   },
+   "reveal": {
+    "Y": 0.04410689142848209,
+    "coverage": 0.5967610243055556,
+    "blockContrast": 0.6646235926200597
+   },
+   "cmbHold": {
+    "Y": 0.06527249579977405,
+    "coverage": 0.8410177951388889,
+    "blockContrast": 0.6272258721877761
+   },
+   "horizon": {
+    "Y": 0.048830276802127134,
+    "coverage": 0.7111362847222223,
+    "blockContrast": 0.7673886935012763
+   },
+   "turn": {
+    "Y": 0.04173692650472233,
+    "coverage": 0.5854914930555556,
+    "blockContrast": 0.9395457787120651
+   }
+  },
+  "clip": {
+   "frames": 1381,
+   "seconds": 46.03333333333333,
+   "bytes": 38908539,
+   "sha256": "2f8fd1b0beef2f757bf71893dcf25df02fa52d3dd9860188345f85a166a5841a",
+   "minDecodedMean": 6.199814796447754,
+   "maxFrameDifference": 4.1564812660217285,
+   "maxAt": 48,
+   "largestSpikeOverLocalMedian": 1.6722932307564085
+  }
+ },
+ "B": {
+  "mirrorPairs": 690,
+  "Y": {
+   "low": 0.00467039404042884,
+   "lowAt": 114,
+   "high": 0.07687183171863136,
+   "highAt": 532,
+   "maxStep": 0.0014185172370872814,
+   "stepAt": 552
+  },
+  "coverage": {
+   "low": 0.06518771701388888,
+   "lowAt": 24,
+   "high": 1.0,
+   "highAt": 358,
+   "maxStep": 0.022197265625000018,
+   "stepAt": 536
+  },
+  "black": {
+   "low": 0.0,
+   "lowAt": 317,
+   "high": 0.8459798177083333,
+   "highAt": 23,
+   "maxStep": 0.025150824652777737,
+   "stepAt": 284
+  },
+  "hot": {
+   "low": 0.0,
+   "lowAt": 0,
+   "high": 0.00031901041666666666,
+   "highAt": 613,
+   "maxStep": 2.2786458333333345e-05,
+   "stepAt": 583
+  },
+  "blockContrast": {
+   "low": 0.37915716016098444,
+   "lowAt": 93,
+   "high": 1.6483746330586575,
+   "highAt": 609,
+   "maxStep": 0.02539521992213345,
+   "stepAt": 563
+  },
+  "maxRelativeYStep": {
+   "value": 0.04121382485526448,
+   "at": 296
+  },
+  "phases": {
+   "stage03": {
+    "Y": 0.006256054046433098,
+    "coverage": 0.06978389033564815,
+    "blockContrast": 0.5964411584298287
+   },
+   "refinement": {
+    "Y": 0.007529153516131596,
+    "coverage": 0.09341364052854938,
+    "blockContrast": 0.5249851429330835
+   },
+   "reveal": {
+    "Y": 0.04401850499150212,
+    "coverage": 0.6751978407118056,
+    "blockContrast": 0.5813516049008328
+   },
+   "cmbHold": {
+    "Y": 0.06587335595259,
+    "coverage": 1.0,
+    "blockContrast": 0.5002994353959546
+   },
+   "horizon": {
+    "Y": 0.04419754231453586,
+    "coverage": 0.49469575209223654,
+    "blockContrast": 1.1329284061603522
+   },
+   "turn": {
+    "Y": 0.019167514504497725,
+    "coverage": 0.14400177951388887,
+    "blockContrast": 1.6358109404199106
+   }
+  },
+  "clip": {
+   "frames": 1381,
+   "seconds": 46.03333333333333,
+   "bytes": 57005204,
+   "sha256": "d126d5d4fbe6de5e79052e311f693382b41552bcb89e3cf708ddfc3b6f2db857",
+   "minDecodedMean": 6.199814796447754,
+   "maxFrameDifference": 11.438565254211426,
+   "maxAt": 843,
+   "largestSpikeOverLocalMedian": 1.3996111894887395
+  }
+ },
+ "C": {
+  "mirrorPairs": 690,
+  "Y": {
+   "low": 0.00467039404042884,
+   "lowAt": 114,
+   "high": 0.07516876282976438,
+   "highAt": 451,
+   "maxStep": 0.0012750060483033773,
+   "stepAt": 311
+  },
+  "coverage": {
+   "low": 0.06518771701388888,
+   "lowAt": 24,
+   "high": 1.0,
+   "highAt": 373,
+   "maxStep": 0.021127387152777732,
+   "stepAt": 304
+  },
+  "black": {
+   "low": 0.0,
+   "lowAt": 318,
+   "high": 0.8459798177083333,
+   "highAt": 23,
+   "maxStep": 0.024979383680555578,
+   "stepAt": 284
+  },
+  "hot": {
+   "low": 0.0,
+   "lowAt": 0,
+   "high": 8.680555555555556e-06,
+   "highAt": 281,
+   "maxStep": 2.1701388888888893e-06,
+   "stepAt": 332
+  },
+  "blockContrast": {
+   "low": 0.37915716016098444,
+   "lowAt": 93,
+   "high": 0.8614615981123129,
+   "highAt": 297,
+   "maxStep": 0.021543766477865822,
+   "stepAt": 54
+  },
+  "maxRelativeYStep": {
+   "value": 0.043695427465582526,
+   "at": 295
+  },
+  "phases": {
+   "stage03": {
+    "Y": 0.006256054046433098,
+    "coverage": 0.06978389033564815,
+    "blockContrast": 0.5964411584298287
+   },
+   "refinement": {
+    "Y": 0.007529153516131596,
+    "coverage": 0.09341364052854938,
+    "blockContrast": 0.5249851429330835
+   },
+   "reveal": {
+    "Y": 0.04488556137616035,
+    "coverage": 0.6816277886284723,
+    "blockContrast": 0.5958171960834787
+   },
+   "cmbHold": {
+    "Y": 0.07378091246689848,
+    "coverage": 1.0,
+    "blockContrast": 0.4454195230622697
+   },
+   "horizon": {
+    "Y": 0.06644566845151374,
+    "coverage": 0.9234457187054844,
+    "blockContrast": 0.5069900552013406
+   },
+   "turn": {
+    "Y": 0.05854006670901495,
+    "coverage": 0.8397299479166667,
+    "blockContrast": 0.5300331958103466
+   }
+  },
+  "clip": {
+   "frames": 1381,
+   "seconds": 46.03333333333333,
+   "bytes": 51011592,
+   "sha256": "d6da7c449d34ec46c1c3e23daeb30d092645ee75f30993133d97d1c6697988c4",
+   "minDecodedMean": 6.199814796447754,
+   "maxFrameDifference": 8.243773460388184,
+   "maxAt": 929,
+   "largestSpikeOverLocalMedian": 1.3310747851367988
+  }
+ },
+ "cold": true,
+ "skyUploadMaxErrorUk": 0.04520730942846285,
+ "precision": [
+  {
+   "samples": 220116,
+   "maxPx": 8.802726789899272e-05
+  },
+  {
+   "samples": 371417,
+   "maxPx": 0.00013406162665389012
+  },
+  {
+   "samples": 47682,
+   "maxPx": 0.0015446923804834048
+  }
+ ],
+ "pace": {
+  "A": [
+   {
+    "n": 0,
+    "gpuMs": 0.154624,
+    "disjoint": false
+   },
+   {
+    "n": 200,
+    "gpuMs": 0.254912,
+    "disjoint": false
+   },
+   {
+    "n": 400,
+    "gpuMs": 0.237568,
+    "disjoint": false
+   },
+   {
+    "n": 560,
+    "gpuMs": 0.237568,
+    "disjoint": false
+   },
+   {
+    "n": 690,
+    "gpuMs": 0.236544,
+    "disjoint": false
+   }
+  ],
+  "B": [
+   {
+    "n": 0,
+    "gpuMs": 0.154496,
+    "disjoint": false
+   },
+   {
+    "n": 200,
+    "gpuMs": 0.257024,
+    "disjoint": false
+   },
+   {
+    "n": 400,
+    "gpuMs": 0.238592,
+    "disjoint": false
+   },
+   {
+    "n": 560,
+    "gpuMs": 0.256,
+    "disjoint": false
+   },
+   {
+    "n": 690,
+    "gpuMs": 0.26112,
+    "disjoint": false
+   }
+  ],
+  "C": [
+   {
+    "n": 0,
+    "gpuMs": 0.154624,
+    "disjoint": false
+   },
+   {
+    "n": 200,
+    "gpuMs": 0.256768,
+    "disjoint": false
+   },
+   {
+    "n": 400,
+    "gpuMs": 0.244736,
+    "disjoint": false
+   },
+   {
+    "n": 560,
+    "gpuMs": 0.30304,
+    "disjoint": false
+   },
+   {
+    "n": 690,
+    "gpuMs": 0.304128,
+    "disjoint": false
+   }
+  ]
+ },
+ "setup": {
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 SUPER (0x00002702) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "baseMs": 581.7000000011176,
+  "envMs": 217.89999999850988,
+  "skyMs": 21.5,
+  "readyMs": 946.0999999996275,
+  "roster": 259,
+  "lastAnchor": "l-v14-herculesa",
+  "lastAnchorMpc": 639.6413163971927,
+  "skyBytes": 3256320,
+  "envBytes": 2120232,
+  "spriteBytes": 40284408,
+  "targetBytes": 7372800,
+  "viewGalactic": {
+   "l": 224.74793818805028,
+   "b": -73.92603671262181
+  },
+  "programErrors": []
+ },
+ "stage03": [
+  {
+   "n": 0,
+   "stage03Frame": 200,
+   "offIdentical": true,
+   "onIdentical": true,
+   "Y": [
+    0.011707249049153035,
+    0.011707249049153035
+   ],
+   "coverage": [
+    0.11341242283950617,
+    0.11341242283950617
+   ],
+   "blockContrast": [
+    0.6265229437802389,
+    0.6265229437802389
+   ]
+  },
+  {
+   "n": 20,
+   "stage03Frame": 220,
+   "offIdentical": true,
+   "onIdentical": true,
+   "Y": [
+    0.010280243030113354,
+    0.010280243030113354
+   ],
+   "coverage": [
+    0.10368827160493826,
+    0.10368827160493826
+   ],
+   "blockContrast": [
+    0.6008190590109308,
+    0.6008190590109308
+   ]
+  },
+  {
+   "n": 40,
+   "stage03Frame": 240,
+   "offIdentical": true,
+   "onIdentical": true,
+   "Y": [
+    0.010551741430718064,
+    0.010551741430718064
+   ],
+   "coverage": [
+    0.10825424382716049,
+    0.10825424382716049
+   ],
+   "blockContrast": [
+    0.5753784998818842,
+    0.5753784998818842
+   ]
+  },
+  {
+   "n": 60,
+   "stage03Frame": 260,
+   "offIdentical": true,
+   "onIdentical": true,
+   "Y": [
+    0.011287418298053081,
+    0.011287418298053081
+   ],
+   "coverage": [
+    0.11597608024691358,
+    0.11597608024691358
+   ],
+   "blockContrast": [
+    0.5258533101962606,
+    0.5258533101962606
+   ]
+  },
+  {
+   "n": 90,
+   "stage03Frame": 290,
+   "offIdentical": true,
+   "onIdentical": false,
+   "Y": [
+    0.009276880147867369,
+    0.008046049177899925
+   ],
+   "coverage": [
+    0.11763310185185186,
+    0.12236304012345679
+   ],
+   "blockContrast": [
+    0.37619636522144323,
+    0.3866460355056835
+   ]
+  },
+  {
+   "n": 120,
+   "stage03Frame": 320,
+   "offIdentical": true,
+   "onIdentical": false,
+   "Y": [
+    0.0104953153341365,
+    0.008277409561431616
+   ],
+   "coverage": [
+    0.1173707561728395,
+    0.11769483024691359
+   ],
+   "blockContrast": [
+    0.35802325142108044,
+    0.5261155622918177
+   ]
+  },
+  {
+   "n": 160,
+   "stage03Frame": 360,
+   "offIdentical": true,
+   "onIdentical": false,
+   "Y": [
+    0.010952427655631149,
+    0.01433524419253855
+   ],
+   "coverage": [
+    0.12239390432098765,
+    0.16892939814814814
+   ],
+   "blockContrast": [
+    0.3538732426384488,
+    0.5567607588260912
+   ]
+  }
+ ],
+ "panorama": {
+  "A160": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00078125,
+   "elsewhereMean": 0.0009340715452847806
+  },
+  "A400": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00017361111111111112,
+   "elsewhereMean": 0.0002571341036414566
+  },
+  "A560": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00021701388888888888,
+   "elsewhereMean": 0.0002753705648926237
+  },
+  "A690": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00030381944444444445,
+   "elsewhereMean": 0.00033883345004668533
+  },
+  "B160": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00078125,
+   "elsewhereMean": 0.0009340715452847806
+  },
+  "B400": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00017361111111111112,
+   "elsewhereMean": 0.00025421626984126986
+  },
+  "B560": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.0,
+   "elsewhereMean": 0.0003359156162464986
+  },
+  "B690": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.0,
+   "elsewhereMean": 0.0003435749299719888
+  },
+  "C160": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00078125,
+   "elsewhereMean": 0.0009340715452847806
+  },
+  "C400": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.00047743055555555554,
+   "elsewhereMean": 0.0002512984360410831
+  },
+  "C560": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 0.0,
+   "elsewhereMean": 0.00047560690943043883
+  },
+  "C690": {
+   "maxCode": 1,
+   "differingPixels": 0,
+   "seamMean": 4.340277777777778e-05,
+   "elsewhereMean": 0.0005004084967320261
+  }
+ },
+ "memory": {
+  "before": {
+   "processes": 0,
+   "privateMiB": 0.0,
+   "privateWorkingSetMiB": 0.0,
+   "workingSetWithSharedDuplicatesMiB": 0.0,
+   "availableMiB": 44349,
+   "committedGiB": 19.806346893310547,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "pageReadsPerSecond": 0,
+   "compressionMiB": 33.42578125,
+   "cpuPercent": 0.01486548215354766,
+   "dedicatedGpuMiB": 1619.6796875,
+   "sharedGpuMiB": 71.18359375
+  },
+  "0": {
+   "processes": 14,
+   "privateMiB": 654.2265625,
+   "privateWorkingSetMiB": 374.05859375,
+   "workingSetWithSharedDuplicatesMiB": 1117.4453125,
+   "availableMiB": 43560,
+   "committedGiB": 20.843467712402344,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "pageReadsPerSecond": 1.970646238947754,
+   "compressionMiB": 33.42578125,
+   "cpuPercent": 3.0237478647984317,
+   "dedicatedGpuMiB": 1723.9765625,
+   "sharedGpuMiB": 113.51171875
+  },
+  "330": {
+   "processes": 16,
+   "privateMiB": 688.55859375,
+   "privateWorkingSetMiB": 393.921875,
+   "workingSetWithSharedDuplicatesMiB": 1185.01953125,
+   "availableMiB": 43532,
+   "committedGiB": 20.85826873779297,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "pageReadsPerSecond": 49.16227483678125,
+   "compressionMiB": 33.42578125,
+   "cpuPercent": 4.149832072029547,
+   "dedicatedGpuMiB": 1714.1015625,
+   "sharedGpuMiB": 113.13671875
+  },
+  "690": {
+   "processes": 16,
+   "privateMiB": 689.4609375,
+   "privateWorkingSetMiB": 403.75390625,
+   "workingSetWithSharedDuplicatesMiB": 1195.96875,
+   "availableMiB": 43551,
+   "committedGiB": 20.847583770751953,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "pageReadsPerSecond": 0,
+   "compressionMiB": 33.42578125,
+   "cpuPercent": 0.5012963909309054,
+   "dedicatedGpuMiB": 1713.8515625,
+   "sharedGpuMiB": 113.13671875
+  },
+  "1380": {
+   "processes": 16,
+   "privateMiB": 679.2109375,
+   "privateWorkingSetMiB": 396.76953125,
+   "workingSetWithSharedDuplicatesMiB": 1189.9375,
+   "availableMiB": 43570,
+   "committedGiB": 20.834007263183594,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "pageReadsPerSecond": 2.978427842820023,
+   "compressionMiB": 33.42578125,
+   "cpuPercent": 0.3419662064166329,
+   "dedicatedGpuMiB": 1722.76953125,
+   "sharedGpuMiB": 111.875
+  },
+  "after": {
+   "processes": 0,
+   "privateMiB": 0.0,
+   "privateWorkingSetMiB": 0.0,
+   "workingSetWithSharedDuplicatesMiB": 0.0,
+   "availableMiB": 44422,
+   "committedGiB": 19.802879333496094,
+   "commitLimitGiB": 70.38027572631836,
+   "pagesOutPerSecond": 0,
+   "pageReadsPerSecond": 0,
+   "compressionMiB": 33.42578125,
+   "cpuPercent": 0.7004346439109965,
+   "dedicatedGpuMiB": 1615.73828125,
+   "sharedGpuMiB": 69.515625
+  }
+ },
+ "outerDisplays": [
+  {
+   "n": 60,
+   "stage03": [
+    0.0011646032923969501,
+    0.006533949011208457,
+    0.0014603134715790447
+   ],
+   "refined": [
+    0.0011646032923969501,
+    0.006533949011208457,
+    0.0014603134715790447
+   ]
+  },
+  {
+   "n": 90,
+   "stage03": [
+    0.0011167705082991784,
+    0.005426380019121239,
+    0.0013835841121994233
+   ],
+   "refined": [
+    0.0009140493591806754,
+    0.004670880757992419,
+    0.001186590686895478
+   ]
+  },
+  {
+   "n": 120,
+   "stage03": [
+    0.0015036675287980904,
+    0.006222736499286889,
+    0.0016843076316652638
+   ],
+   "refined": [
+    0.0005391977116339437,
+    0.004764945526656526,
+    0.0010847873082257976
+   ]
+  },
+  {
+   "n": 160,
+   "stage03": [
+    0.0015513737793880129,
+    0.006492126611256455,
+    0.0017085468481201065
+   ],
+   "refined": [
+    0.0007969962576543885,
+    0.008295683389451554,
+    0.0014054781458428271
+   ]
+  },
+  {
+   "n": 200,
+   "stage03": [
+    0.0015513737793880129,
+    0.006492126611256455,
+    0.0017085468481201065
+   ],
+   "refined": [
+    0.0014574776485944182,
+    0.01045851323368162,
+    0.0017424768980670111
+   ]
+  },
+  {
+   "n": 239,
+   "stage03": [
+    0.0015513737793880129,
+    0.006492126611256455,
+    0.0017085468481201065
+   ],
+   "refined": [
+    0.002028920127841557,
+    0.009866717958465184,
+    0.002126339131062435
+   ]
+  }
+ ]
+}
