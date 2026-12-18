@@ -1,5 +1,7 @@
 # V18 CMB scale journey: launcher integration
 
+> Superseded on 2026-12-18 by revision 2, see `../finale/README.md`. This page records revision 1, kept as the fallback.
+
 Status: launchable for owner visual evaluation. Development only. Not artistically accepted.
 One owner-authorized native three-display fullscreen run has passed.
 

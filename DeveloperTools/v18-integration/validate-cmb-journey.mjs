@@ -1,8 +1,9 @@
-// Validates the packaged CMB scale journey (planner-host) on the owner's three-display layout.
-//   node validate-cmb-journey.mjs play  [--journey 20] [--observe 5] [--cycles 1] [--shots 0] [--scale 1]
-//   node validate-cmb-journey.mjs stills --at 0,15,25,60 (seconds of a 60 s journey) [--single]
-//   node validate-cmb-journey.mjs window [--journey 20] [--observe 5]   one 1280x720 native WebView2 window
-//   node validate-cmb-journey.mjs native [--journey 60] [--observe 20]   one fullscreen session, owner authorization needed
+// Validates the packaged CMB finale (planner-host) on the owner's three-display layout: the application's own flight from
+// Earth to J0313-1806, then the pull-back to the cosmic web, the microwave sky and the particle horizon.
+//   node validate-cmb-journey.mjs play   [--journey 20] [--finale 100] [--shots 0]   real-time playback
+//   node validate-cmb-journey.mjs stills --at 0.2,0.4 (fractions of the finale) [--flight 2,8] [--single]
+//   node validate-cmb-journey.mjs window [--journey 20] [--finale 60]   one 1280x720 native WebView2 window
+//   node validate-cmb-journey.mjs native [--journey 45] [--finale 100]  one fullscreen session, owner authorization needed
 // play and stills use headless Edge: browser evidence, not native WebView2. Output: artifacts/v18-integration/cmb-journey/<name>.
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
@@ -16,19 +17,19 @@ import { connect, evaluate, poll, screenshot } from '../native/cdp.mjs';
 import { nativeRun } from '../native/native-harness.mjs';
 
 const { values: o, positionals: [mode] } = parseArgs({ allowPositionals: true, options: {
-  journey: { type: 'string', default: '20' }, observe: { type: 'string', default: '5' }, cycles: { type: 'string', default: '1' },
-  shots: { type: 'string', default: '0' }, scale: { type: 'string' }, at: { type: 'string', default: '0' }, name: { type: 'string' },
-  single: { type: 'boolean', default: false }, whole: { type: 'boolean', default: false }, gpu: { type: 'boolean', default: false }, dist: { type: 'string' } } });
+  journey: { type: 'string', default: '20' }, finale: { type: 'string', default: '60' }, shots: { type: 'string', default: '0' },
+  at: { type: 'string', default: '' }, flight: { type: 'string', default: '' }, name: { type: 'string' },
+  single: { type: 'boolean', default: false }, dist: { type: 'string' } } });
 if (!['play', 'stills', 'window', 'native'].includes(mode)) throw new Error('Choose play, stills, window or native');
 const root = resolve(import.meta.dirname, '../../artifacts/v18-integration');
 const dist = resolve(o.dist ?? resolve(root, 'planner-host/dist'));
-const J = Number(o.journey), O = Number(o.observe), CYCLE = J + O + 2;
+const J = Number(o.journey), O = Number(o.finale);
 const out = resolve(root, 'cmb-journey', o.name ?? `${mode}-${J}-${O}`);
 mkdirSync(out, { recursive: true });
 
 // Owner layout from the native host log.
 const desktop = { x: -3840, y: -720, width: 8320, height: 2160 };
-const LAYOUT = o.whole ? [{ id: 'WHOLE', dpr: 1, primary: true, bounds: { ...desktop, } }] : o.single
+const LAYOUT = o.single
   ? [{ id: 'SINGLE', dpr: 1, primary: true, bounds: { x: 0, y: 0, width: 1920, height: 1080 } }] : [
     { id: 'LEFT', dpr: 1.5, primary: false, bounds: { x: -3840, y: -720, width: 3840, height: 2160 } },
     { id: 'CENTRE', dpr: 1, primary: true, bounds: { x: 0, y: 0, width: 2560, height: 1440 } },
@@ -52,33 +53,37 @@ const stats = list => { const s = list.toSorted((a, b) => a - b), q = p => +(s[M
 
 const record = { mode, J, O, evidence: mode === 'window' ? 'native WebView2 window' : mode === 'native' ? 'native WebView2 fullscreen' : 'headless Edge', errors: [], samples: [], pacing: {} };
 const save = () => writeFileSync(resolve(out, 'record.json'), JSON.stringify(record, null, 1));
-const STATUS = 'JSON.parse(JSON.stringify({...__reachCmbJourney.status(),opacity:document.getElementById("scene").style.opacity,hud:document.getElementById("reach-countdown")?.textContent,sub:document.getElementById("reach-odometer")?.textContent,intervals:__reachCmbJourney.intervals()}))';
+const STATUS = `JSON.parse(JSON.stringify({...__reachFinale.status(),test:document.body.lastElementChild?.textContent,hud:document.getElementById("reach-countdown")?.textContent,sequence:window.__reachPanoramaStatus?.().sequence,storage:Object.keys(localStorage).length,intervals:(window.__gaps??=[]).splice(0)}))`;
+const CLOCK = `(()=>{window.__gaps=[];let last=0;const f=t=>{if(last)__gaps.push(t-last);last=t;requestAnimationFrame(f)};requestAnimationFrame(f)})()`;
+const PHASES = [['quasar', 0], ['web', .10], ['reveal', .60], ['microwave', .80], ['horizon', .88], ['rest', 1]];
 
 /** Follow real-time playback. pages: [{id, js, shot}]. Samples every display together, once a second. */
-async function follow(pages, cycles, shots) {
-  const phases = Object.fromEntries(pages.map(p => [p.id, {}]));
-  let taken = new Set();
-  for (;;) {
+async function follow(pages, shots) {
+  const phases = Object.fromEntries(pages.map(p => [p.id, {}])), taken = new Set();
+  await Promise.all(pages.map(p => p.js(CLOCK)));
+  for (const limit = performance.now() + (J + O + 400) * 1000; ;) {
     const all = await Promise.all(pages.map(p => p.js(STATUS)));
-    const lead = all[pages.findIndex(p => p.primary)], n = lead.shown?.n ?? 0;
-    const phase = lead.t >= J ? 'observe' : ['solar-stars', 'milky-way', 'galaxies-web', 'lookback', 'microwave'][n < 400 ? 0 : n < 650 ? 1 : n < 1100 ? 2 : n < 1530 ? 3 : 4];
+    const lead = all[pages.findIndex(p => p.primary)];
+    if (lead.error) throw new Error(lead.error);
+    const phase = lead.clock <= 0 ? 'flight' : PHASES.findLast(x => lead.u >= x[1])[0];
     all.forEach((s, i) => (phases[pages[i].id][phase] ??= []).push(...s.intervals));
-    record.samples.push({ t: lead.t, cycle: lead.cycle, phase, displays: Object.fromEntries(all.map((s, i) => [pages[i].id,
-      { t: s.t, sequence: s.sequence, frames: s.frames, n: s.shown?.n, D: s.shown?.D, eye: s.shown?.eye, opacity: s.opacity, lost: s.lost, memory: s.memory, storage: s.storage, hud: s.hud, sub: s.sub }])) });
-    const slot = shots && Math.floor(lead.t / CYCLE * shots);
-    if (shots && lead.cycle === 0 && !taken.has(slot)) { taken.add(slot);
+    record.samples.push({ u: lead.u, phase, path: lead.path, displays: Object.fromEntries(all.map((s, i) => [pages[i].id,
+      { clock: s.clock, frames: s.frames, lost: s.lost, memory: s.memory, storage: s.storage, drawn: s.drawn, hud: s.hud, programs: s.programs }])) });
+    const slot = Math.floor(lead.u * shots);
+    if (shots && lead.clock > 0 && !taken.has(slot)) { taken.add(slot);
       await Promise.all(pages.map(p => p.shot(`play-${String(slot).padStart(2, '0')}-${p.id}`))); }
-    if (lead.cycle >= cycles && lead.t > 3) break;
+    if (lead.clock > O + 8) break;
+    if (performance.now() > limit) throw new Error('The finale did not finish: ' + JSON.stringify(lead));
     await delay(1000);
   }
   for (const p of pages) record.pacing[p.id] = Object.fromEntries(Object.entries(phases[p.id]).map(([k, v]) => [k, stats(v)]));
-  const lag = record.samples.flatMap(s => { const v = Object.values(s.displays); return [Math.max(...v.map(d => d.t)) - Math.min(...v.map(d => d.t))]; });
-  record.sync = { samples: lag.length, maxClockSpreadMs: +(1000 * Math.max(...lag.filter(x => x < 5))).toFixed(0) };
+  const lag = record.samples.filter(s => s.u > 0).map(s => { const v = Object.values(s.displays).map(d => d.clock); return Math.max(...v) - Math.min(...v); });
+  record.sync = { samples: lag.length, maxClockSpreadMs: +(1000 * Math.max(...lag)).toFixed(0) };
   // Every display must draw new frames between every pair of samples.
-  record.frozen = pages.flatMap(p => record.samples.slice(1).filter((s, i) => s.displays[p.id].frames <= record.samples[i].displays[p.id].frames).map(s => [p.id, s.t]));
+  record.frozen = pages.flatMap(p => record.samples.slice(1).filter((s, i) => s.displays[p.id].frames <= record.samples[i].displays[p.id].frames).map(s => [p.id, s.u]));
   save();
   for (const [id, v] of Object.entries(record.pacing)) console.log(id, Object.entries(v).map(([k, s]) => `${k} p50 ${s.p50} p95 ${s.p95} max ${s.max} >50:${s.over50}/${s.n}`).join(' | '));
-  console.log('sync', JSON.stringify(record.sync), 'frozen', JSON.stringify(record.frozen), 'memory', JSON.stringify(record.samples.at(-1).displays), 'errors', JSON.stringify(record.errors));
+  console.log('sync', JSON.stringify(record.sync), 'frozen', JSON.stringify(record.frozen), 'last', JSON.stringify(record.samples.at(-1)), 'errors', JSON.stringify(record.errors));
 }
 
 async function headless(run) {
@@ -117,15 +122,14 @@ async function headless(run) {
     const name = sid => pages.find(p => p.sessionId === sid)?.id;
     cdp.on('Runtime.exceptionThrown', (p, sid) => record.errors.push([name(sid), p.exceptionDetails?.exception?.description?.slice(0, 500)]));
     cdp.on('Runtime.consoleAPICalled', (p, sid) => { if (['error', 'warning'].includes(p.type)) record.errors.push([name(sid), p.type, p.args.map(a => a.value ?? a.description).join(' ').slice(0, 500)]); });
-    const url = `http://127.0.0.1:${server.address().port}/index.html?reach=1&reachAstronomicalPilot=1&reachTimingProfile=cmb-journey-${J}-${O}&reachTimingMode=screensaver${o.single ? '' : '&panorama=1'}${o.scale ? '&reachCmbScale=' + o.scale : ''}`;
+    const url = `http://127.0.0.1:${server.address().port}/index.html?reach=1&reachAstronomicalPilot=1&reachTimingProfile=cmb-journey-${J}-${O}&reachTimingMode=screensaver${o.single ? '' : '&panorama=1'}`;
     const began = performance.now();
     await Promise.all(pages.map(p => cdp.call('Page.navigate', { url }, p.sessionId)));
-    await poll(async () => { const s = await Promise.all(pages.map(p => p.js('window.__reachCmbJourney?.status().started??false').catch(() => false)));
+    await poll(async () => { const s = await Promise.all(pages.map(p => p.js('(window.__reachFinale?.status().frames??0)>2').catch(() => false)));
       if (await pages[0].js('document.documentElement.classList.contains("reach-load-error")').catch(() => false)) throw new Error('load error ' + JSON.stringify(record.errors)); return s.every(Boolean); }, 'journey start', 60000);
     record.startupMs = Math.round(performance.now() - began);
-    record.setup = await Promise.all(pages.map(p => p.js('(()=>{const s=__reachCmbJourney.status().setup;return {gpu:s.gpu,readyMs:s.readyMs,points:s.points}})()')));
     if (!o.single) { record.slices = await Promise.all(pages.map(p => p.js('__reachPanoramaStatus()'))); record.slices.forEach((s, i) => checkSlice(s, contract(pages[i]))); console.log('slices pass the native host rules'); }
-    console.log('started', record.startupMs, 'ms', JSON.stringify(record.setup.map(s => Math.round(s.readyMs))));
+    console.log('started', record.startupMs, 'ms');
     await run(pages, cdp);
     record.missing = requests.filter(r => r.startsWith('404')); record.requests = [...new Set(requests)];
     console.log('requests', record.requests.join(', '));
@@ -140,32 +144,30 @@ async function headless(run) {
   }
 }
 
-if (mode === 'play') await headless(pages => follow(pages, Number(o.cycles), Number(o.shots)));
+if (mode === 'play') await headless(pages => follow(pages, Number(o.shots)));
 if (mode === 'stills') await headless(async pages => {
-  const lead = pages.find(p => p.primary);
-  if (o.whole) await lead.js('__reachCmbJourney.compose(960,Math.atan(360/(1080/Math.tan(25*Math.PI/180))))');
-  for (const at of o.at.split(',').map(Number)) {
-    await lead.js(`__reachCmbJourney.hold(${at})`);
-    await poll(async () => (await Promise.all(pages.map(p => p.js('__reachCmbJourney.status().shown?.n')))).every(n => Math.abs(n - Math.min(1800, 1800 * at / J)) < 1e-6), 'held frame');
-    await delay(300);
-    if (o.gpu) { // each display alone, the others paused
-      await Promise.all(pages.map(p => p.js('__reachCmbJourney.pause(true)')));
-      const row = {};
-      for (const p of pages) { const v = (await p.js('__reachCmbJourney.gpu(8)')).filter(x => x !== null).sort((a, b) => a - b); row[p.id] = +v[v.length >> 1].toFixed(1); }
-      (record.gpuMs ??= {})[at] = row; console.log('gpu ms at', at, JSON.stringify(row), 'sum', Object.values(row).reduce((a, b) => a + b).toFixed(1));
-      await Promise.all(pages.map(p => p.js('__reachCmbJourney.pause(false)')));
-    }
-    for (const p of pages) await p.shot(`t${String(at).padStart(4, '0')}-${p.id}`);
+  const lead = pages.find(p => p.primary), list = v => v.split(',').filter(Boolean).map(Number), began = performance.now();
+  for (const at of list(o.flight)) { await delay(Math.max(0, at * 1000 - (performance.now() - began)));
+    await Promise.all(pages.map(p => p.shot(`flight${String(at).padStart(3, '0')}-${p.id}`))); }
+  const ats = list(o.at);
+  if (ats.length) await lead.js(`__reachFinale.hold(${ats[0] * O})`);
+  for (const at of ats) {
+    await lead.js(`__reachFinale.hold(${at * O})`);
+    await poll(async () => { const s = await Promise.all(pages.map(p => p.js('__reachFinale.status()')));
+      if (s.some(x => x.error || x.programs?.length)) throw new Error(JSON.stringify(s)); return s.every(x => Math.abs(x.u - at) < 1e-6); }, 'held frame', 120000);
+    await delay(700);
+    for (const p of pages) await p.shot(`u${at.toFixed(3)}-${p.id}`);
+    console.log(at, JSON.stringify((await lead.js('__reachFinale.status()')).drawn));
   }
   console.log(out, 'errors', JSON.stringify(record.errors));
 });
 if (mode === 'window') {
   await nativeRun(resolve(root, 'planner-host'), async ({ clients: [c] }) => {
     c.on('Runtime.consoleAPICalled', p => { if (['error', 'warning'].includes(p.type)) record.errors.push(['WINDOW', p.type, p.args.map(a => a.value ?? a.description).join(' ').slice(0, 500)]); });
-    await poll(() => evaluate(c, 'window.__reachCmbJourney?.status().started ?? false'), 'journey start', 60000);
-    record.page = await evaluate(c, '({href:location.href,canvas:[document.getElementById("scene").width,document.getElementById("scene").height],gpu:__reachCmbJourney.status().setup.gpu,agent:navigator.userAgent})');
+    await poll(() => evaluate(c, '(window.__reachFinale?.status().frames ?? 0) > 2'), 'journey start', 60000);
+    record.page = await evaluate(c, '({href:location.href,canvas:[document.getElementById("scene").width,document.getElementById("scene").height],agent:navigator.userAgent})');
     console.log(JSON.stringify(record.page));
-    await follow([{ id: 'WINDOW', primary: true, js: e => evaluate(c, e), shot: name => screenshot(c, resolve(out, name + '.jpg')) }], Number(o.cycles), Number(o.shots));
+    await follow([{ id: 'WINDOW', primary: true, js: e => evaluate(c, e), shot: name => screenshot(c, resolve(out, name + '.jpg')) }], Number(o.shots));
   }, { workRoot: out, displays: ['window'], args: ['--reach-dev-astronomy', '/w'], staged: true, windowed: true, profileFolder: 'WebView2TimingPilot',
     origin: 'https://reach-astronomy.example/', port: 9254, environment: { REACH_DEV_TIMING_PROFILE: `cmb-journey-${J}-${O}` } });
   save();
@@ -178,7 +180,7 @@ if (mode === 'native') {
     record.slices = rows;
     clients.forEach((c, i) => c.on('Runtime.consoleAPICalled', p => { if (['error', 'warning'].includes(p.type)) record.errors.push([rows[i].canvas.join('x'), p.type, p.args.map(a => a.value ?? a.description).join(' ').slice(0, 500)]); }));
     await follow(clients.map((c, i) => ({ id: ids[rows[i].canvas.join('x')], primary: rows[i].primary, js: e => evaluate(c, e),
-      shot: name => screenshot(c, resolve(out, name + '.jpg')) })), Number(o.cycles), Number(o.shots));
+      shot: name => screenshot(c, resolve(out, name + '.jpg')) })), Number(o.shots));
   }, { workRoot: out, displays: LAYOUT.map(d => `${d.bounds.width}x${d.bounds.height}`), args: ['--reach-dev-astronomy', '/s'], staged: true,
     profileFolder: 'WebView2TimingPilot', origin: 'https://reach-astronomy.example/', port: 9254, environment: { REACH_DEV_TIMING_PROFILE: `cmb-journey-${J}-${O}` } });
   save();

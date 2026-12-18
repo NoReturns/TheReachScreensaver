@@ -12,13 +12,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\Devel
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration
 ```
 
-The Sol-to-CMB scale journey is the planner's CMB [DEV] entry, or directly:
+The journey from Earth to J0313-1806, the cosmic web, the CMB and the particle horizon is the planner's CMB [DEV] entry, or directly:
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration -CmbJourney -JourneySeconds 60 -ObservationSeconds 60 -Fullscreen
+powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration -CmbJourney -JourneySeconds 45 -FinaleSeconds 100 -Fullscreen
 ```
 
-See `development/v18-batch11-stage04/journey/INTEGRATION.md`.
+See `development/v18-batch11-stage04/finale/README.md`.
 
 The first launch builds `artifacts\v18-integration\planner-host` when missing
 (`node DeveloperTools\build-integration-planner.mjs`). Requires the 03C candidate
