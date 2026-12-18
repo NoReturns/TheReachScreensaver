@@ -1,0 +1,78 @@
+// Private owner install bundle: local:v17-1 + V18 production successor (259 stops), local ephemeris kernel.
+// Usage: node DeveloperTools/v18-integration/build-local-v18-production.mjs
+import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { expectedBuildId, manifestCurrent, productionBundleDigest, productionBundleInputs, readJson } from '../production-candidate-provenance.mjs';
+
+const repo = resolve(import.meta.dirname, '../..');
+const web = resolve(repo, '../Universe');
+const outRoot = resolve(repo, 'artifacts/v18-local-rc1');
+const webDist = resolve(outRoot, 'web-dist');
+const referenceManifest = resolve(repo, 'artifacts/v18-production-candidate/web/PRODUCTION-CANDIDATE-MANIFEST.json');
+const referenceDist = resolve(repo, 'artifacts/v18-production-candidate/web/dist');
+const kernelInput = resolve(repo, 'artifacts/v18-batch03/kernel');
+if (!existsSync(kernelInput)) throw new Error('Missing V18 expanded kernel tree: ' + kernelInput);
+
+const expectedWebDigest = productionBundleDigest(productionBundleInputs(repo, web));
+if (!existsSync(referenceManifest) || !manifestCurrent(readJson(referenceManifest), expectedWebDigest) || !existsSync(referenceDist)) {
+  execFileSync(process.execPath, [resolve(import.meta.dirname, 'build-production-candidate.mjs'), 'web'], {
+    cwd: repo, stdio: 'inherit', maxBuffer: 1 << 28,
+  });
+}
+
+if (existsSync(webDist)) rmSync(webDist, { recursive: true, force: true });
+mkdirSync(outRoot, { recursive: true });
+const pending = resolve(outRoot, 'building-' + Date.now());
+mkdirSync(pending, { recursive: true });
+
+for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];
+Object.assign(process.env, {
+  VITE_REACH_LOCAL_171: '1',
+  REACH_KERNEL_INPUT: kernelInput,
+  BUILD_ID: 'reach-v18-local-rc1',
+});
+
+process.chdir(web);
+const { build } = await import(pathToFileURL(resolve(web, 'node_modules/vite/dist/node/index.js')));
+await build({
+  root: web, envDir: false, configLoader: 'runner', logLevel: 'warn',
+  define: {
+    __REACH_V18_BATCH1__: 'true',
+    __REACH_V18_BATCH2__: 'true',
+    __REACH_V18_BATCH3__: 'true',
+    __REACH_V18_PRODUCTION_SUCCESSOR__: 'true',
+    __REACH_V18_INTEGRATION_COMA__: 'true',
+    __REACH_V18_INTEGRATION_SATURN__: 'true',
+  },
+  build: { outDir: resolve(pending, 'dist'), emptyOutDir: false },
+});
+
+const distDir = resolve(pending, 'dist');
+mkdirSync(resolve(distDir, 'reach-kernel'), { recursive: true });
+for (const file of ['index.json', 'positions.bin']) {
+  copyFileSync(resolve(kernelInput, file), resolve(distDir, 'reach-kernel', file));
+}
+for (const rel of ['reach-smallbodies', 'reach-survey']) {
+  cpSync(resolve(referenceDist, rel), resolve(distDir, rel), { recursive: true });
+}
+
+const jump = JSON.parse(execFileSync(process.execPath, [
+  resolve(repo, 'DeveloperTools/list-destination-jumps.mjs'), web, '--production-successor', '--validate'],
+  { encoding: 'utf8', cwd: web, maxBuffer: 1 << 28 }));
+if (jump.stops.length !== 259) throw new Error('Expected 259 production successor stops, got ' + jump.stops.length);
+
+rmSync(webDist, { recursive: true, force: true });
+cpSync(distDir, webDist, { recursive: true });
+rmSync(pending, { recursive: true, force: true });
+
+writeFileSync(resolve(outRoot, 'web-build.json'), JSON.stringify({
+  buildId: 'reach-v18-local-rc1',
+  successorBuildId: expectedBuildId,
+  successorPackageDigest: expectedWebDigest,
+  stopCount: jump.stops.length,
+  webDist,
+  createdAt: new Date().toISOString(),
+}, null, 2) + '\n');
+console.log(JSON.stringify({ webDist, stopCount: jump.stops.length, successorPackageDigest: expectedWebDigest }, null, 2));

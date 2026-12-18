@@ -326,30 +326,35 @@ The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character refer
 
 ## Current local production and owner checks
 
-**V17.1 Local RC3 was installed on December 13, 2026** for
-[REACH-AUDIT-06A](REACH-AUDIT-06A-CLOSEOUT.md) (galaxy cloud artificial
-rim correction). Owner visual acceptance passed before integration. Prior
-RC2 installation receipt remains in `artifacts/v17.1-local-rc2/`.
+**V18 Local RC1 was installed on December 18, 2026** for owner daily-use testing
+([REACH-V18-LOCAL-RC1-INSTALLATION-RESULTS.md](REACH-V18-LOCAL-RC1-INSTALLATION-RESULTS.md)).
+Private local release only; not a public distribution. Replaces the V17.1 Local RC3
+**web payload** on the existing ReachLocal171 host while preserving owner settings.
 
-- Host version
-  `17.1.0-local.3+833dbac.833dbac3e44bb0f4a20f0ba118db2792478fe3b7`
-  from Screensaver `833dbac` publish; native source unchanged except release
-  packaging pins.
-- Web build `reach-v17.1-local-rc3` from Universe
-  `e198b63141b892ecdc964a0bd5de1ece05cd0ced`.
+- Installed label `reach-v18-local-rc1`; production successor digest
+  `6955b46f7d77660ea9446304076865cd0a95fb0e6c5e86213351dc95e58319e7`.
+- Screensaver `c0c4460780def266b1084b7477258d4bb6ff1aa4`, Universe
+  `327cbb2d86ef35cc24d381eb2f3174624fc468f4`.
 - Installed manifest SHA-256
-  `57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA`.
-- EXE and SCR SHA-256
+  `DE2ED6B4757F8DDCA1FD4696EEE3C3532FA254798366843542AD865B2E46A92F` (123 files,
+  259 destinations). EXE/SCR unchanged from RC3:
   `D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF`.
+- Host file version still `17.1.0-local.3+833dbac…`; `RELEASE-METADATA.txt`
+  carries V18 identity.
+- Windows selection, **55-minute** idle timeout, monitor settings, and owner
+  configuration hashes preserved (`artifacts/v18-local-rc1/installation.json`).
+- V17.1 rollback backup:
+  `DeploymentBackups/pre-inno-v1.0.0-20261218T192947Z-d4060be0c7554f6390e1dd86c8c0f5a0`
+  (+ `.original`). Reference package `artifacts/v17.1-local-rc3/package`.
+- Journey leveldb backed up to `artifacts/v18-local-rc1/journey-backup-20261218T142938Z/`.
+  Brief post-install `/s` resumed at sequence **109** (migration not reset).
+- Destination Planner `-V18ProductionSuccessor -ValidateOnly`: **28,749** route pairs,
+  259 stops. Batch 11 CMB finale **not** production-integrated; preserved separately.
 
-All 111 installed payload files matched the manifest. Windows selection,
-the 55-minute timeout, monitor settings, and owner journey configuration
-were preserved across the RC2 → RC3 swap (`artifacts/v17.1-local-rc3/installation.json`).
-No journey reset was requested or performed. RC2 rollback copy passed
-112 recovery checks.
-
-Destination Planner pins RC3 manifest and Universe `e198b63`. `-ValidateOnly`
-passed 62,500 route pairs and 139 preferred revisions.
+**Superseded (rollback target): V17.1 Local RC3** (December 13, 2026,
+[REACH-AUDIT-06A](REACH-AUDIT-06A-CLOSEOUT.md)). Receipt `artifacts/v17.1-local-rc3/installation.json`.
+Manifest `57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA`, 111 files,
+250-stop web build `reach-v17.1-local-rc3`.
 
 The remediation campaign is closed. Only observed production defects will
 drive corrections. The owner will observe activation, dismissal, resume,

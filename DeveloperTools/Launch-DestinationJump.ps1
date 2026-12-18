@@ -413,7 +413,14 @@ try {
     $localData = [Environment]::GetFolderPath('LocalApplicationData')
     $installed = Join-Path $localData 'Programs\TheReachScreensaver'
     $manifestPath = Join-Path $installed 'PAYLOAD-SHA256.json'
-    if ((Get-FileHash -LiteralPath $manifestPath).Hash -cne '57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA') {
+    $manifestHash = (Get-FileHash -LiteralPath $manifestPath).Hash
+    $rc3Manifest = '57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA'
+    $v18LocalRc1Manifest = 'DE2ED6B4757F8DDCA1FD4696EEE3C3532FA254798366843542AD865B2E46A92F'
+    if ($V18ProductionSuccessor) {
+        if ($manifestHash -notin @($rc3Manifest, $v18LocalRc1Manifest)) {
+            throw 'The installed package is not V17.1 Local RC3 or V18 Local RC1.'
+        }
+    } elseif ($manifestHash -cne $rc3Manifest) {
         throw 'The installed package is not the pinned V17.1 Local RC3 release.'
     }
     $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
