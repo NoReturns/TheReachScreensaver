@@ -1,0 +1,186 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-05",
+  "buildId": "reach-v18-production-candidate-stabilization-04",
+  "method": "native_webview2_mixed_panorama",
+  "baselineHeads": {
+    "screensaver": "aa467f8",
+    "universe": "327cbb2"
+  },
+  "heads": {
+    "screensaver": "aa467f8d05f0301120d925666ca44bea38de45ff",
+    "universe": "327cbb2d86ef35cc24d381eb2f3174624fc468f4"
+  },
+  "package": "C:\\Storage\\Screensaver\\artifacts\\v18-production-candidate\\native-host",
+  "bounds": {
+    "readinessMs": 240000,
+    "persistMs": 90000
+  },
+  "cases": [
+    {
+      "id": "provenance_heads_reconcile",
+      "classification": "PASS",
+      "webPackageDigest": "350268cd0695618744261bc23acc01016dcb504cbef463ea7b181735cccb3964",
+      "webDigestMatchesInputs": true,
+      "nativePackageDigest": "aedaa015dc3eb0f1b5b0c003c2ec6015def8f331c2941c5442cbdf9d94845469",
+      "nativeDigestMatchesInputs": true,
+      "preservedStabilization04": {
+        "webPackageDigest": "9646708437db91462ac7a7d389bd2cc22ea68b89c5387f526f9329f802fdec8e",
+        "nativeHostPackageDigest": "3ca3a82af3255745ef187519179f1647a9474bd3fd005473f8096308b2965beb",
+        "plannerHostPackageDigest": "0175a14228202d210ac6142e57f13af47b048bb8521d88e31dd5ac1ede284923",
+        "exeHash": "D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF",
+        "positionsBin": "6ee0ad65fcf49edd5f45f0751d62983bf7c45f9f18e3c03b324c78945fe7b108",
+        "headsAtAcceptance": {
+          "screensaver": "9b01e4b723ee7669e138ca5213d288b0a85deb58",
+          "universe": "19541c2b8cc4cadbd4e1b3a63a20c8fa3888b2d6"
+        }
+      }
+    },
+    {
+      "id": "native_payload_sha256",
+      "classification": "PASS"
+    },
+    {
+      "id": "synthetic_v17_production_route_migration",
+      "classification": "PASS",
+      "verdict": "pass",
+      "caseCount": 8
+    },
+    {
+      "id": "production_planner_integrity",
+      "classification": "PASS",
+      "verdict": "pass"
+    },
+    {
+      "id": "windowed_suite",
+      "classification": "SKIPPED",
+      "flag": "--skip-windowed"
+    },
+    {
+      "id": "fullscreen_panorama_init",
+      "classification": "PASS",
+      "displays": [
+        "1920x1080",
+        "3840x2160",
+        "2560x1440"
+      ],
+      "sessionId": "390b6cca9e5041adacf2bc9732c3980c"
+    },
+    {
+      "id": "panorama_cadence_sample",
+      "classification": "PASS",
+      "cadence": [
+        {
+          "display": "1920x1080",
+          "frames": 456,
+          "sequence": 465,
+          "fps": 29.93,
+          "p95Ms": 34
+        },
+        {
+          "display": "3840x2160",
+          "frames": 453,
+          "sequence": 465,
+          "fps": 30.04,
+          "p95Ms": 34.1
+        },
+        {
+          "display": "2560x1440",
+          "frames": 450,
+          "sequence": 465,
+          "fps": 30,
+          "p95Ms": 34.6
+        }
+      ]
+    },
+    {
+      "id": "fullscreen_production_journey_keys",
+      "classification": "PASS",
+      "keys": [
+        "the-reach:journey:v17"
+      ]
+    },
+    {
+      "id": "destination_jump_sun",
+      "classification": "PASS",
+      "token": "6",
+      "label": "sun",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_star:c29786",
+      "classification": "PASS",
+      "token": "52",
+      "label": "Sirius A",
+      "cardName": "",
+      "note": "Retry after Windows path fix; reachTestTo verified"
+    },
+    {
+      "id": "destination_jump_l-v18-trappist1",
+      "classification": "PASS",
+      "token": "251",
+      "label": "l-v18-trappist1",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_l-v18-kepler16",
+      "classification": "PASS",
+      "token": "252",
+      "label": "l-v18-kepler16",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_atlas3i",
+      "classification": "PASS",
+      "token": "256",
+      "label": "atlas3i",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_l-v14-bootes",
+      "classification": "PASS",
+      "token": "174",
+      "label": "l-v14-bootes",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_l-v18-coma",
+      "classification": "PASS",
+      "token": "257",
+      "label": "l-v18-coma",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_saturn",
+      "classification": "PASS",
+      "token": "20",
+      "label": "saturn",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_saturn-rings",
+      "classification": "PASS",
+      "token": "258",
+      "label": "saturn-rings",
+      "cardName": ""
+    },
+    {
+      "id": "destination_jump_halley",
+      "classification": "PASS",
+      "token": "28",
+      "label": "halley",
+      "cardName": ""
+    },
+    {
+      "id": "process_disposal",
+      "classification": "PASS",
+      "nativeExitLog": true
+    },
+    {
+      "id": "memory_sampler",
+      "classification": "PASS",
+      "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\memory.jsonl"
+    }
+  ],
+  "verdict": "partial",
+  "remaining": ["windowed_native_suite", "mouse_keyboard_exit", "endurance_30_60_min", "production_timing_phase_transitions"]
+}

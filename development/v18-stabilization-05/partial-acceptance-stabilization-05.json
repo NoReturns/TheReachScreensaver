@@ -1,0 +1,27 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-05",
+  "supersededBy": "REACH-V18-STABILIZATION-05R",
+  "acceptedAt": "2026-12-18T18:00:00-05:00",
+  "scope": "partial_technical_acceptance",
+  "acceptedResults": [
+    "fullscreen_panorama_initialization_mixed_dpi",
+    "panorama_sequence_synchronization",
+    "payload_sha256_and_planner_integrity",
+    "staged_risk_destination_routing",
+    "process_and_webview2_cleanup",
+    "harness_path_and_migration_receipt_fixes"
+  ],
+  "evidence": [
+    "development/v18-stabilization-05/native-certification-receipt.json",
+    "development/v18-stabilization-05/performance-summary.json",
+    "development/v18-stabilization-05/panorama-session/memory.jsonl"
+  ],
+  "notAcceptedWithout05R": [
+    "windowed_startup_persistence",
+    "native_webview2_halley_migration",
+    "mouse_keyboard_native_exit",
+    "preview_fullscreen_journey_isolation",
+    "phase_aware_encounter_playback",
+    "forty_five_minute_endurance"
+  ]
+}

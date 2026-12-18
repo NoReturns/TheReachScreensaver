@@ -1,0 +1,45 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-05",
+  "reconciledAt": "2026-12-18T16:42:59.650Z",
+  "heads": {
+    "screensaver": "aa467f8d05f0301120d925666ca44bea38de45ff",
+    "universe": "327cbb2d86ef35cc24d381eb2f3174624fc468f4"
+  },
+  "packages": {
+    "web": {
+      "packageDigest": "350268cd0695618744261bc23acc01016dcb504cbef463ea7b181735cccb3964",
+      "stopCount": 259
+    },
+    "nativeHost": {
+      "packageDigest": "aedaa015dc3eb0f1b5b0c003c2ec6015def8f331c2941c5442cbdf9d94845469",
+      "webPackageDigest": "350268cd0695618744261bc23acc01016dcb504cbef463ea7b181735cccb3964"
+    },
+    "plannerHost": {
+      "schema": "reach.v18-production-planner-host.v1",
+      "buildId": "reach-v18-production-candidate-stabilization-04",
+      "screensaverHead": "aa467f8d05f0301120d925666ca44bea38de45ff",
+      "universeHead": "327cbb2d86ef35cc24d381eb2f3174624fc468f4",
+      "universeReachDigest": "a720cf03b2278ab1a93ba445479c8132d3f7fc8a12d7bbcd38c87b9daa004326",
+      "toolingDigest": "4ae5ea0d1ae653242523e1e8cc4eb35e70377ef3e99ba070b114913fd7f8acef",
+      "webPackageDigest": "350268cd0695618744261bc23acc01016dcb504cbef463ea7b181735cccb3964",
+      "exeHash": "D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF",
+      "timingDigest": "8481d09ca445abfa1a395cbef35acfa1df8bc5fcceb298dc9c7364cfb5921edd",
+      "referenceBundle": "C:\\Storage\\Screensaver\\artifacts\\v18-production-candidate\\web\\dist",
+      "survey": {
+        "bootesField": "98ccd84b9cc3afa27625fe06a653be7f3ee601bd715b921cc338e840e23b50ea",
+        "bootesManifest": "98dc8d0b659196c609e9752a1339a859dc0458d6d21d8b2519b1b1005308e4ee",
+        "comaField": "d87db2abb5d711a81c2baefaab8287fd9c0339af3c0b1d58575beb97b2cad26e",
+        "comaManifest": "40e4e8f82f0a477f6616f75e2fd8d164b8162ea18277fe827aaec90ede46a0ae"
+      },
+      "kernel": {
+        "kernelInput": "C:\\Storage\\Screensaver\\artifacts\\v18-batch03\\kernel",
+        "index": "977ffe538864714c11922183bb44bf1d91a330c8c2184ff67937e3f584757695",
+        "positions": "6ee0ad65fcf49edd5f45f0751d62983bf7c45f9f18e3c03b324c78945fe7b108"
+      },
+      "packageDigest": "3e658bcc00d8007e379ce8c985a4efe2a8cc72bf4082f6ee32c19ef4713354f2",
+      "plannerStopCount": 259,
+      "createdAt": "2026-12-18T16:41:13.111Z"
+    }
+  },
+  "stabilization04PreservedDigests": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\preserved-stabilization-04-packages.json"
+}

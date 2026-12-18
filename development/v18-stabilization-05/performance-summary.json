@@ -1,0 +1,33 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-05",
+  "session": "development/v18-stabilization-05/panorama-session",
+  "layout": ["3840x2160 left", "2560x1440 primary centre", "1920x1080 right"],
+  "sampler": {
+    "intervalSeconds": 5,
+    "samples": 40,
+    "samplesWithReachProcess": 31,
+    "baselineSecondsBeforeLaunch": 30
+  },
+  "system": {
+    "availablePhysicalMiB": { "min": 41370, "p50": 41669, "max": 43900 },
+    "cpuPercentPeak": 72.4,
+    "memoryPressure": "low — ample available RAM on ordinary workload"
+  },
+  "gpu": {
+    "totalMiB": 16376,
+    "usedMiB": { "min": 1536, "p50": 3272, "max": 3479 }
+  },
+  "reachProcessTree": {
+    "privateMB": { "min": 2.6, "p50": 85.8, "max": 2538.3 },
+    "reachGpuDedicatedMB": { "p50": 1737.6 }
+  },
+  "panoramaCadence15s": {
+    "sequenceSpread": 3,
+    "fpsPerDisplay": [29.93, 30.04, 30],
+    "frameP95Ms": [34, 34.1, 34.6]
+  },
+  "endurance": {
+    "boundedSessionMinutes": 5,
+    "longRun30to60Min": "not_scheduled_this_session"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-05R",
+  "cases": [
+    {
+      "id": "windowed_startup_readiness",
+      "classification": "PASS",
+      "destinationId": "earth"
+    },
+    {
+      "id": "windowed_persistence_restart",
+      "classification": "PASS",
+      "beforeElapsed": 0.46109999999999474,
+      "afterElapsed": 28.872999999999898
+    },
+    {
+      "id": "native_webview2_halley_migration",
+      "classification": "PASS",
+      "routeIndex": 33,
+      "phase": "demonstration"
+    }
+  ],
+  "cadenceNote": null,
+  "verdict": "pass"
+}
