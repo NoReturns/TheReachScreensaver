@@ -292,16 +292,24 @@ Implementation, route, timing and catalogue changes each need separate authoriza
 - **Batch 11 - CMB journey, revision 2 (18 December 2026): owner visual acceptance granted; development only.**
   The owner accepted the revised cosmic web, the CMB, the particle horizon and the illustrative fog outside it. It runs from the
   planner's CMB [DEV] entry. It is not a route stop and is not in production.
-  - **Deferred refinement:** the intended finale is one continuous zoom-out from Sol through progressively larger astronomical
-    scales to the CMB and particle horizon, without a dedicated J0313-1806 observation stop. The current journey is accepted
-    despite this discrepancy and is not to be changed without a new authorized stage.
+  - **Deferred refinement, resolved by R3 below:** one continuous zoom-out from Sol to the CMB and particle horizon, without a
+    dedicated J0313-1806 observation stop. R2 itself is not to be changed.
   - **Technical validation open:** native fullscreen run and memory measurement of the accepted build, mouse and key exit, long
     sessions, flight hitches.
   - **Licensing open, blocks release:** written confirmation that the WMAP nine-year ILC map may be redistributed. Its derived
     assets stay out of Git until then.
   - Accepted build, preserved and verified: `artifacts/v18-integration/planner-host-cmb-r2-accepted-261218`.
   - Record: [ACCEPTANCE.md](v18-batch11-stage04/finale/ACCEPTANCE.md).
-- Route optimization and finale design follow once the roster is settled. The finale direction is the continuous zoom-out above.
+- **REACH-V18-FINALE-02 - continuous cosmic scale journey, R3 (18 December 2026): owner visual acceptance granted; development only.**
+  One continuous zoom from Earth to the particle horizon, a finite stay and the same way back. It runs from the planner's Cosmic Scale
+  Journey [DEV] entry or `-V18Integration -ScaleJourney`. It is not a route stop; the 259 stops are unchanged. No production integration yet.
+  - **Deferred until after the public 2.0 release:** further artistic refinement and pacing adjustments.
+  - **Native certification open:** fullscreen on the owner's three displays, mouse and key exit, memory and endurance. Only a short
+    native window run exists; the panorama results are from headless Edge.
+  - **Licensing open, blocks release:** the same WMAP confirmation as R2. Assets and derived media stay out of Git and packages.
+  - Accepted build, preserved and verified: `artifacts/v18-integration/planner-host-cmb-r3-candidate-261218`. R2 stays preserved.
+  - Record: [ACCEPTANCE.md](v18-finale-02/ACCEPTANCE.md).
+- Route optimization follows once the roster is settled. The accepted finale direction is R3 above.
 
 ### Stellar photosphere — S1 and S2 closed (isolated); V18 stellar feature freeze; not production-integrated
 
@@ -349,7 +357,7 @@ Private local release only; not a public distribution. Replaces the V17.1 Local 
 - Journey leveldb backed up to `artifacts/v18-local-rc1/journey-backup-20261218T142938Z/`.
   Brief post-install `/s` resumed at sequence **109** (migration not reset).
 - Destination Planner `-V18ProductionSuccessor -ValidateOnly`: **28,749** route pairs,
-  259 stops. Batch 11 CMB finale **not** production-integrated; preserved separately.
+  259 stops. The Batch 11 CMB finale (R2) and FINALE-02 (R3) are **not** production-integrated; preserved separately.
 
 **Superseded (rollback target): V17.1 Local RC3** (December 13, 2026,
 [REACH-AUDIT-06A](REACH-AUDIT-06A-CLOSEOUT.md)). Receipt `artifacts/v17.1-local-rc3/installation.json`.

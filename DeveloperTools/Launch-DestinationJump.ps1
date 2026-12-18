@@ -29,6 +29,14 @@ param(
     [switch]$CmbJourney,
     [ValidateRange(20, 120)][int]$JourneySeconds = 45,
     [ValidateRange(60, 600)][int]$FinaleSeconds = 100,
+    # REACH-V18-FINALE-02: the R3 candidate, one continuous zoom from Earth to the particle horizon and back. With -V18Integration.
+    # Review timing: -OutwardSeconds, -ObservationSeconds (20 by default here) and -ReturnSeconds are independent. It starts the
+    # prebuilt, checksummed host and never builds anything.
+    [switch]$ScaleJourney,
+    [ValidateRange(20, 1800)][int]$OutwardSeconds = 120,
+    [ValidateRange(20, 1800)][int]$ReturnSeconds = 120,
+    [ValidateRange(1, 20)][int]$PlaybackSpeed = 1,
+    [ValidateRange(0, 7200)][int]$StartSecond = 0,
     [ValidateSet('control', 'candidate', 'transition', 'traverse-a', 'traverse-b', 'traverse-c')][string]$SaturnRings,
     # Stage 03D-R1: a review build under artifacts\v18-saturn-rings other than the default host (S1) or host-s2 (S2).
     [ValidatePattern('^host[a-z0-9-]*$')][string]$SaturnRingsHost,
@@ -37,6 +45,52 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+$scaleHost = Join-Path (Split-Path -Parent $PSScriptRoot) 'artifacts\v18-integration\planner-host-cmb-r3-candidate-261218'
+function New-ScaleJourneyStartInfo([int]$outward, [int]$observe, [int]$return, [int]$speed, [int]$from, [bool]$full) {
+    # Checks every file of the prebuilt R3 host, then plans a launch with a new root that holds the only browser profile.
+    if ($outward -lt 20 -or $outward -gt 1800 -or $return -lt 20 -or $return -gt 1800 -or $observe -lt 5 -or $observe -gt 3600 -or
+        $speed -lt 1 -or $speed -gt 20 -or $from -lt 0 -or $from -ge $outward + $observe + $return) { throw 'The scale journey time is out of range.' }
+    foreach ($path in (Split-Path -Parent (Split-Path -Parent $scaleHost)), (Split-Path -Parent $scaleHost), $scaleHost) {
+        if (!(Test-Path -LiteralPath $path -PathType Container)) { throw "The R3 candidate is missing: $scaleHost" }
+        if ((Get-Item -LiteralPath $path -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw "Unexpected junction: $path" }
+    }
+    $scaleManifest = [IO.File]::ReadAllText((Join-Path $scaleHost 'FINALE-R3-MANIFEST.json')) | ConvertFrom-Json
+    if ($scaleManifest.buildId -cne 'reach-v18-finale-02-r3') { throw "Unexpected R3 build id: $($scaleManifest.buildId)." }
+    foreach ($file in $scaleManifest.files.PSObject.Properties) {
+        if ((Get-FileHash -LiteralPath (Join-Path $scaleHost $file.Name) -Algorithm SHA256).Hash -ne $file.Value) { throw "The R3 candidate has changed: $($file.Name)" }
+    }
+    $start = [Diagnostics.ProcessStartInfo]::new((Join-Path $scaleHost 'TheReachScreensaver.exe'))
+    $start.UseShellExecute = $false
+    $start.WorkingDirectory = $scaleHost
+    $start.Arguments = "--reach-dev-astronomy $(if ($full) { '/s' } else { '/w' })"
+    foreach ($key in @($start.EnvironmentVariables.Keys)) {
+        if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
+    }
+    $root = Join-Path (Split-Path -Parent $scaleHost) ([Guid]::NewGuid().ToString('N'))
+    $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = $root
+    $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $root 'extraction'
+    $start.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] = "cosmic-$outward-$observe-$return-x$speed-s$from"
+    return $start
+}
+$scaleOnly = 'OutwardSeconds','ReturnSeconds','PlaybackSpeed','StartSecond'
+if ($ScaleJourney) {
+    $allowed = @('V18Integration','ScaleJourney','ObservationSeconds','Fullscreen','ValidateOnly') + $scaleOnly
+    if (!$V18Integration) { throw '-ScaleJourney requires -V18Integration.' }
+    if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -ScaleJourney use only: $($allowed -join ', ')." }
+    if (!$PSBoundParameters.ContainsKey('ObservationSeconds')) { $ObservationSeconds = 20 }
+    $start = New-ScaleJourneyStartInfo $OutwardSeconds $ObservationSeconds $ReturnSeconds $PlaybackSpeed $StartSecond $Fullscreen
+    if ($ValidateOnly) {
+        $settings = [ordered]@{}
+        foreach ($key in @($start.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|DOTNET_BUNDLE|WEBVIEW2_)' } | Sort-Object)) {
+            $settings[$key] = $start.EnvironmentVariables[$key]
+        }
+        return [pscustomobject]@{ FileName = $start.FileName; Arguments = $start.Arguments; Environment = $settings }
+    }
+    $process = [Diagnostics.Process]::Start($start)
+    if ($null -eq $process) { throw 'Windows did not start the scale journey.' }
+    try { return [pscustomobject]@{ ProcessId = $process.Id; Root = $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] } } finally { $process.Dispose() }
+}
+if (@($PSBoundParameters.Keys | Where-Object { $_ -cin $scaleOnly }).Count) { throw "$(($scaleOnly | ForEach-Object { "-$_" }) -join ', ') require -ScaleJourney." }
 if ($CmbJourney) {
     $allowed = 'V18Integration','CmbJourney','JourneySeconds','FinaleSeconds','Fullscreen','ValidateOnly'
     if (!$V18Integration) { throw '-CmbJourney requires -V18Integration.' }
@@ -416,7 +470,7 @@ try {
     $manifestHash = (Get-FileHash -LiteralPath $manifestPath).Hash
     $rc3Manifest = '57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA'
     $v18LocalRc1Manifest = 'DE2ED6B4757F8DDCA1FD4696EEE3C3532FA254798366843542AD865B2E46A92F'
-    if ($V18ProductionSuccessor) {
+    if ($V18ProductionSuccessor -or $V18Integration) {
         if ($manifestHash -notin @($rc3Manifest, $v18LocalRc1Manifest)) {
             throw 'The installed package is not V17.1 Local RC3 or V18 Local RC1.'
         }
@@ -618,6 +672,7 @@ try {
     foreach ($stop in $stops) { [void]$seen.Add($stop.id) }
     # Use the latest listed preview for a DEV-only destination with multiple aliases.
     $previews = @($itinerary.development)
+    if ($V18Integration) { $previews += [pscustomobject]@{ id = 'scale-journey'; name = 'Cosmic Scale Journey - Earth to the horizon and back (R3)'; content = 'V18 Finale 02 DEV'; token = 'scale-journey' } }
     $devStops = @(for ($i = $previews.Count - 1; $i -ge 0; $i--) {
         if ($seen.Add($previews[$i].id)) { $previews[$i] }
     })
@@ -1075,7 +1130,7 @@ function Add-QueueButton($text, $top, $action) {
 $addQueueButton = Add-QueueButton 'Add' 210 {
     $stop = Get-PlannerStop $toBox
     if (-not $stop) { return }
-    if ($stop.id -ceq 'cmb-journey') { $status.Text = 'The CMB journey plays on its own. Use Launch single.'; return }
+    if ($stop.id -cin 'cmb-journey','scale-journey') { $status.Text = 'This journey plays on its own. Use Launch single.'; return }
     [void]$queue.Add([pscustomobject]@{ Token = $stop.token; Id = $stop.id; Name = (Get-DestinationDisplayName $stop) })
     Refresh-Queue
 }
@@ -1129,29 +1184,43 @@ $reviewLaunch.Text = 'Preview recipe'
 $reviewLaunch.SetBounds(280, 522, 150, 30)
 $form.Controls.Add($reviewLaunch)
 
+# Return time and playback speed of the scale journey; shown for that entry only.
+$returnLabel = [System.Windows.Forms.Label]::new(); $returnLabel.Text = 'RETURN (s)'; $returnLabel.SetBounds(20, 560, 155, 25)
+$returnTime = [System.Windows.Forms.NumericUpDown]::new(); $returnTime.Minimum = 20; $returnTime.Maximum = 1800; $returnTime.Value = 120; $returnTime.SetBounds(178, 556, 90, 28)
+$speedLabel = [System.Windows.Forms.Label]::new(); $speedLabel.Text = 'PLAYBACK SPEED (x)'; $speedLabel.SetBounds(290, 560, 150, 25)
+$speedBox = [System.Windows.Forms.NumericUpDown]::new(); $speedBox.Minimum = 1; $speedBox.Maximum = 20; $speedBox.Value = 1; $speedBox.SetBounds(448, 556, 90, 28)
+foreach ($control in @($returnLabel, $returnTime, $speedLabel, $speedBox)) { $control.Visible = $false; $form.Controls.Add($control) }
 $script:cmbPrevious = $null
 function Update-CmbControls {
-    # The CMB journey departs from Earth only. CRUISE DURATION is its flight to J0313-1806 and OBSERVATION the pull-back after it;
-    # leaving the entry restores the previous values.
+    # Both journeys depart from Earth only. CMB journey: CRUISE DURATION is its flight to J0313-1806 and OBSERVATION the pull-back
+    # after it. Scale journey: CRUISE DURATION is the way out. Leaving either entry restores the previous values.
     $selected = Get-PlannerStop $toBox
-    $cmb = $selected -and $selected.id -ceq 'cmb-journey'
-    if ($cmb -and !$script:cmbPrevious) {
-        $script:cmbPrevious = @{ From = (Get-PlannerStop $fromBox).id; Cruise = $duration.Value; Observation = $observation.Value }
-        Select-PlannerStop $fromBox 'earth'
-        $fromBox.Enabled = $false
-        $duration.Minimum = 20; $duration.Value = 45
-        $observation.Minimum = 60; $observation.Maximum = 600; $observation.Value = 100
-        $status.Text = 'CMB journey: CRUISE DURATION sets Earth to J0313-1806 (20-120 s), OBSERVATION the pull-back to the cosmic web, CMB and particle horizon (60-600 s). Use Launch single. It ends on the horizon view until you move the mouse or press a key.'
-    } elseif (!$cmb -and $script:cmbPrevious) {
+    $id = if ($selected -and $selected.id -cin 'cmb-journey','scale-journey') { $selected.id } else { $null }
+    if ($script:cmbPrevious -and $script:cmbPrevious.Id -cne $id) {
         $previous = $script:cmbPrevious
         $script:cmbPrevious = $null
         $fromBox.Enabled = $true
         Select-PlannerStop $fromBox $previous.From
-        $duration.Minimum = 2; $duration.Value = $previous.Cruise
+        $duration.Minimum = 2; $duration.Maximum = 120; $duration.Value = $previous.Cruise
         $observation.Minimum = 1; $observation.Maximum = 3600; $observation.Value = $previous.Observation
         $status.Text = "Isolated $jumpBuild jumps. Move the mouse or press a key to exit fullscreen."
     }
-    if ($cmb) { $observation.Enabled = $true }
+    if ($id -and !$script:cmbPrevious) {
+        $script:cmbPrevious = @{ Id = $id; From = (Get-PlannerStop $fromBox).id; Cruise = $duration.Value; Observation = $observation.Value }
+        Select-PlannerStop $fromBox 'earth'
+        $fromBox.Enabled = $false
+        if ($id -ceq 'cmb-journey') {
+            $duration.Minimum = 20; $duration.Value = 45
+            $observation.Minimum = 60; $observation.Maximum = 600; $observation.Value = 100
+            $status.Text = 'CMB journey: CRUISE DURATION sets Earth to J0313-1806 (20-120 s), OBSERVATION the pull-back to the cosmic web, CMB and particle horizon (60-600 s). Use Launch single. It ends on the horizon view until you move the mouse or press a key.'
+        } else {
+            $duration.Maximum = 1800; $duration.Value = 120; $duration.Minimum = 20
+            $observation.Maximum = 3600; $observation.Value = 20; $observation.Minimum = 5
+            $status.Text = 'R3 review: CRUISE DURATION sets the way out (20-1800 s), OBSERVATION the stay at the horizon (5-3600 s), RETURN the way back. Use Launch single. It ends at Earth until you move the mouse or press a key.'
+        }
+    }
+    foreach ($control in @($returnLabel, $returnTime, $speedLabel, $speedBox)) { $control.Visible = $id -ceq 'scale-journey' }
+    if ($id) { $observation.Enabled = $true }
 }
 function Refresh-RecipeReview {
     $recipeBox.Items.Clear()
@@ -1272,7 +1341,7 @@ function New-V17PreviewPlan($from, [string[]]$tokens, [int]$cruiseSeconds) {
 
 function Start-DestinationTest($isQueue) {
     if (@(Get-Process -Name TheReachScreensaver -ErrorAction SilentlyContinue |
-        Where-Object { $_.Path -in @($testExecutable, $v15Executable, $jumpExecutable) }).Count -gt 0) {
+        Where-Object { $_.Path -in @($testExecutable, $v15Executable, $jumpExecutable, (Join-Path $scaleHost 'TheReachScreensaver.exe')) }).Count -gt 0) {
         $status.Text = 'Exit the current test before starting another destination.'
         return
     }
@@ -1286,6 +1355,14 @@ function Start-DestinationTest($isQueue) {
             $process = [Diagnostics.Process]::Start($start)
             if ($null -eq $process) { throw 'Windows did not start the CMB journey.' }
             try { $status.Text = "Launched the CMB journey ($($duration.Value) s flight, $($observation.Value) s pull-back), process $($process.Id). Move the mouse or press a key to exit." }
+            finally { $process.Dispose() }
+            return
+        }
+        if (!$isQueue -and (Get-PlannerStop $toBox).id -ceq 'scale-journey') {
+            $start = New-ScaleJourneyStartInfo ([int]$duration.Value) ([int]$observation.Value) ([int]$returnTime.Value) ([int]$speedBox.Value) 0 $true
+            $process = [Diagnostics.Process]::Start($start)
+            if ($null -eq $process) { throw 'Windows did not start the scale journey.' }
+            try { $status.Text = "Launched the scale journey ($($duration.Value) + $($observation.Value) + $($returnTime.Value) s at $($speedBox.Value)x), process $($process.Id). Move the mouse or press a key to exit." }
             finally { $process.Dispose() }
             return
         }
@@ -1430,12 +1507,27 @@ if ($UiSelfTest) {
                 Select-PlannerStop $toBox 'moon'
                 $after = "$((Get-PlannerStop $fromBox).id) $($duration.Value) $($observation.Value) $($duration.Minimum)-$($duration.Maximum) $($observation.Minimum)-$($observation.Maximum)"
                 if ($after -cne $before -or !$fromBox.Enabled) { throw "Leaving the CMB journey did not restore the controls: $before / $after" }
+                # The R3 entry, reached from the CMB journey so that both sets of values are exchanged.
+                Select-PlannerStop $toBox 'cmb-journey'
+                Select-PlannerStop $toBox 'scale-journey'
+                if ($fromBox.Enabled -or $duration.Value -ne 120 -or $duration.Minimum -ne 20 -or $duration.Maximum -ne 1800 -or
+                    $observation.Value -ne 20 -or $observation.Minimum -ne 5 -or $observation.Maximum -ne 3600 -or
+                    !$returnTime.Visible -or !$speedBox.Visible -or $returnTime.Value -ne 120) { throw 'Selecting the scale journey did not set its controls.' }
+                $addQueueButton.PerformClick()
+                if ($queue.Count) { throw 'The queue accepted the scale journey.' }
+                Select-PlannerStop $toBox 'moon'
+                $after = "$((Get-PlannerStop $fromBox).id) $($duration.Value) $($observation.Value) $($duration.Minimum)-$($duration.Maximum) $($observation.Minimum)-$($observation.Maximum)"
+                if ($after -cne $before -or !$fromBox.Enabled -or $returnTime.Visible) { throw "Leaving the scale journey did not restore the controls: $before / $after" }
             }
             $plans = @((New-CmbJourneyStartInfo 45 100 $true), (New-CmbJourneyStartInfo 120 600 $false))
             $cmbRoots = @($plans | ForEach-Object { $_.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] })
             if ($plans[0].Arguments -cne '--reach-dev-astronomy /s' -or $plans[1].Arguments -cne '--reach-dev-astronomy /w' -or
                 $plans[1].EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] -cne 'cmb-journey-120-600' -or $cmbRoots[0] -ceq $cmbRoots[1] -or
                 @($cmbRoots | Where-Object { (Split-Path -Parent $_) -cne $plannerRoot -or (Test-Path -LiteralPath $_) }).Count) { throw 'Incorrect CMB journey launch plan.' }
+            $scale = New-ScaleJourneyStartInfo 120 20 90 4 15 $true
+            if ($scale.Arguments -cne '--reach-dev-astronomy /s' -or $scale.EnvironmentVariables['REACH_DEV_TIMING_PROFILE'] -cne 'cosmic-120-20-90-x4-s15' -or
+                $scale.FileName -cne (Join-Path $scaleHost 'TheReachScreensaver.exe') -or (Test-Path -LiteralPath $scale.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'])) { throw 'Incorrect scale journey launch plan.' }
+            Write-Output 'PASS V18 planner: scale journey selection, controls, queue refusal, restore and prebuilt launch plan'
             Write-Output 'PASS V18 planner: CMB journey selection, controls, queue refusal, restore and isolated launch plans'
             return
         }
