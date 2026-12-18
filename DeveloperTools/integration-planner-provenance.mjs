@@ -1,7 +1,7 @@
 // Shared provenance inputs for the V18 integration candidate bundle and planner host.
 import { createHash } from 'node:crypto';
 import { createReadStream, existsSync, readdirSync, readFileSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, execSync } from 'node:child_process';
 import { relative, resolve, sep } from 'node:path';
 
 const expectedBuildId = 'reach-v18-integration-stage-03d';
@@ -9,7 +9,19 @@ const expectedBuildId = 'reach-v18-integration-stage-03d';
 export { expectedBuildId };
 
 export function gitHead(cwd) {
-  return execFileSync('git', ['rev-parse', 'HEAD'], { cwd, encoding: 'utf8' }).trim();
+  const root = resolve(cwd);
+  try {
+    const head = readFileSync(resolve(root, '.git/HEAD'), 'utf8').trim();
+    if (head.startsWith('ref:')) {
+      return readFileSync(resolve(root, '.git', head.slice(4).trim()), 'utf8').trim();
+    }
+    return head;
+  } catch {
+    if (process.platform === 'win32') {
+      return execSync('git rev-parse HEAD', { cwd: root, encoding: 'utf8', shell: true }).trim();
+    }
+    return execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
+  }
 }
 
 export function hashBuffer(buf) {

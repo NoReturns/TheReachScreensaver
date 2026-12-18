@@ -7,6 +7,7 @@ param(
     [string]$RecipeHostRoot,
     [switch]$NearEarthCandidate,
     [switch]$V18Integration,
+    [switch]$V18ProductionSuccessor,
     [string]$CaptureSortModes,
     [ValidateRange(0, 258)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
@@ -42,11 +43,17 @@ if ($CmbJourney) {
     if (@($PSBoundParameters.Keys | Where-Object { $_ -cnotin $allowed }).Count) { throw "With -CmbJourney use only: $($allowed -join ', ')." }
 } elseif ($PSBoundParameters.ContainsKey('JourneySeconds') -or $PSBoundParameters.ContainsKey('FinaleSeconds')) { throw '-JourneySeconds and -FinaleSeconds require -CmbJourney.' }
 elseif ($ObservationSeconds -lt 240) { throw '-ObservationSeconds accepts 240 to 3600 here.' }
-if ($V18Integration -and ($NearEarthCandidate -or $PSBoundParameters.ContainsKey('RecipeHostRoot'))) {
-    throw 'Use -V18Integration alone for the unified integration planner.'
+if ($V18Integration -and $V18ProductionSuccessor) {
+    throw 'Use either -V18Integration or -V18ProductionSuccessor, not both.'
+}
+if (($V18Integration -or $V18ProductionSuccessor) -and ($NearEarthCandidate -or $PSBoundParameters.ContainsKey('RecipeHostRoot'))) {
+    throw 'Use -V18Integration or -V18ProductionSuccessor alone for unified planners.'
 }
 if ($V18Integration -and ($V18Batch1 -or $V18Batch2 -or $V18Batch3 -or $SaturnRings -or $StellarPhotosphere)) {
     throw 'Keep isolated batch, Saturn and stellar review switches separate from -V18Integration.'
+}
+if ($V18ProductionSuccessor -and ($V18Batch1 -or $V18Batch2 -or $V18Batch3 -or $SaturnRings -or $StellarPhotosphere -or $CmbJourney)) {
+    throw 'Use -V18ProductionSuccessor alone for the production successor planner.'
 }
 if ($Star -and !$StellarPhotosphere) { throw '-Star requires -StellarPhotosphere.' }
 if ($StellarPhotosphere) {
@@ -429,6 +436,7 @@ try {
     try {
         $listArgs = @($itineraryScript, $universeRepo, '--planner')
         if ($V18Integration) { $listArgs += '--integration' }
+        elseif ($V18ProductionSuccessor) { $listArgs += '--production-successor' }
         if ($ValidateOnly) { $listArgs += '--validate' }
         if ($timingPath) { $listArgs += $timingPath }
         $itineraryJson = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList $listArgs
@@ -450,6 +458,20 @@ try {
         foreach ($stop in $stops) {
             if ([int]$stop.index -lt 0 -or $stop.token -cne [string]$stop.index) {
                 throw "Integration jump token mismatch for $($stop.id)."
+            }
+        }
+    } elseif ($V18ProductionSuccessor) {
+        if ($itinerary.mode -cne 'v18-production-successor' -or $itinerary.buildId -cne 'reach-v18-production-candidate-stabilization-04') {
+            throw 'Unexpected V18 production successor itinerary metadata.'
+        }
+        if ($stops.Count -ne $itinerary.expectedStopCount) {
+            throw "Production successor itinerary has $($stops.Count) stops; expected $($itinerary.expectedStopCount)."
+        }
+        $ordered = @($null) * $stops.Count
+        foreach ($stop in $stops) { $ordered[[int]$stop.index] = $stop }
+        foreach ($stop in $stops) {
+            if ([int]$stop.index -lt 0 -or $stop.token -cne [string]$stop.index) {
+                throw "Production successor jump token mismatch for $($stop.id)."
             }
         }
     } else {
@@ -485,7 +507,7 @@ try {
         return ('{0}: type={1} length={2} value=[{3}] points=[{4}]' -f $label, $typeName, $text.Length, $text, (Get-PlannerCodePoints $text))
     }
     foreach ($stop in $stops) {
-        if ($V18Integration) {
+        if ($V18Integration -or $V18ProductionSuccessor) {
             $record = $ordered | Where-Object { [int]$_.index -eq [int]$stop.index } | Select-Object -First 1
         } else {
             $record = $ordered[$stop.index]
@@ -493,7 +515,7 @@ try {
         # Names, ids and tokens use case-sensitive comparison. FROM eligibility uses ordinary equality.
         $failed = [Collections.Generic.List[string]]::new()
         if ($null -eq $record) { [void]$failed.Add('index') }
-        elseif ($V18Integration) {
+        elseif ($V18Integration -or $V18ProductionSuccessor) {
             if ($record.id -cne $stop.id) { [void]$failed.Add('id') }
             if ($record.token -cne $stop.token) { [void]$failed.Add('token') }
             if ($record.fromSupported -ne $stop.fromSupported) { [void]$failed.Add('fromSupported') }
@@ -549,7 +571,7 @@ try {
             throw "V17.1 token mismatch for $($stop.id): $failedProperties."
         }
     }
-    if (-not $V18Integration) {
+    if (-not ($V18Integration -or $V18ProductionSuccessor)) {
         foreach ($pin in $pins) {
             $target = $itinerary.review | Where-Object id -CEQ $pin.destination
             $preferred = $target.revisions[0]
@@ -571,6 +593,11 @@ try {
         $plannerRoot = Join-Path $hostRepo 'artifacts\v18-integration'
         $jumpPackage = Join-Path $plannerRoot 'planner-host'
         $integrationEnsurer = Join-Path $PSScriptRoot 'ensure-integration-planner.mjs'
+    } elseif ($V18ProductionSuccessor) {
+        $jumpBuild = 'reach-v18-production-candidate-stabilization-04'
+        $plannerRoot = Join-Path $hostRepo 'artifacts\v18-production-candidate'
+        $jumpPackage = Join-Path $plannerRoot 'planner-host'
+        $productionEnsurer = Join-Path $PSScriptRoot 'ensure-production-planner.mjs'
     } elseif ($NearEarthCandidate) {
         # Uncommitted ISS/Hubble placement candidate, prebuilt by build-near-earth-candidate.mjs. RC1's bundle is unused.
         $jumpBuild = 'V17.1 near-Earth placement CANDIDATE'
@@ -635,6 +662,33 @@ function Initialize-PlannerPackage {
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/bootes-void/field.bin') -PathType Leaf) -or
             !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/coma-cluster/field.bin') -PathType Leaf)) {
             throw 'The integration planner host failed post-build verification (executable, bundle or survey packs).'
+        }
+        return
+    }
+    if ($V18ProductionSuccessor) {
+        if (!(Test-Path -LiteralPath (Join-Path $jumpPackage 'PRODUCTION-PLANNER-MANIFEST.json'))) {
+            $ensureOutput = & $node $productionEnsurer --quiet 2>&1 | Out-String
+            if ($LASTEXITCODE) {
+                throw "V18 production successor planner packaging failed.`r`n$ensureOutput"
+            }
+        }
+        $manifestPathProduction = Join-Path $jumpPackage 'PRODUCTION-PLANNER-MANIFEST.json'
+        if (!(Test-Path -LiteralPath $manifestPathProduction)) {
+            throw 'The production planner host is missing PRODUCTION-PLANNER-MANIFEST.json after packaging.'
+        }
+        $manifestProduction = Get-Content -LiteralPath $manifestPathProduction -Raw | ConvertFrom-Json
+        if ($manifestProduction.buildId -cne 'reach-v18-production-candidate-stabilization-04') {
+            throw "Incompatible production planner host build id: $($manifestProduction.buildId)."
+        }
+        $installedExeHash = ($manifest.Files | Where-Object Path -CEQ 'TheReachScreensaver.exe').SHA256
+        if ($manifestProduction.exeHash -cne $installedExeHash -or
+            (Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $installedExeHash -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/index.html') -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-kernel/positions.bin') -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/bootes-void/field.bin') -PathType Leaf) -or
+            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/coma-cluster/field.bin') -PathType Leaf) -or
+            (Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/cmb-journey') -PathType Container)) {
+            throw 'The production planner host failed post-build verification (executable, bundle, kernel, or survey packs).'
         }
         return
     }
@@ -783,11 +837,13 @@ if ($ReviewPlanSelfTest) {
 }
 
 if ($ValidateOnly) {
-    if ($V18Integration) { Initialize-PlannerPackage }
+    if ($V18Integration -or $V18ProductionSuccessor) { Initialize-PlannerPackage }
     $pairCount = $fromStops.Count * $stops.Count
     Write-Output "PASS all $pairCount FROM/TO combinations against the Universe route resolver."
     if ($V18Integration) {
         Write-Output "Loaded $($stops.Count) integration destinations (jump registry $($itinerary.jumpStopCount)). Verified $jumpBuild."
+    } elseif ($V18ProductionSuccessor) {
+        Write-Output "Loaded $($stops.Count) production successor destinations (jump registry $($itinerary.jumpStopCount)). Verified $jumpBuild."
     } else {
         Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Verified installed $jumpBuild and $($pins.Count) preferred revisions."
     }
@@ -799,6 +855,8 @@ if ($ValidateOnly) {
 $form = [System.Windows.Forms.Form]::new()
 $form.Text = if ($V18Integration) {
     'The Reach - Destination Planner [V18 INTEGRATION]'
+} elseif ($V18ProductionSuccessor) {
+    'The Reach - Destination Planner [V18 PRODUCTION SUCCESSOR]'
 } elseif ($NearEarthCandidate) {
     'The Reach V17.1 - Destination Planner [NEAR-EARTH CANDIDATE]'
 } else { 'The Reach V17.1 - Destination Planner' }

@@ -12,6 +12,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\Devel
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration
 ```
 
+**V18 production successor (259 stops, REACH_PRODUCTION_ROUTE, staged validation bundle):**
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18ProductionSuccessor
+```
+
+Staged native host (owner windowed evaluation, not installed): `artifacts/v18-production-candidate/native-host` with `--reach-web`. See `development/v18-stabilization-04/CLOSEOUT.md`.
+
 The journey from Earth to J0313-1806, the cosmic web, the CMB and the particle horizon is the planner's CMB [DEV] entry, or directly:
 
 ```powershell

@@ -4,6 +4,12 @@ import { copyFileSync, mkdirSync, existsSync, renameSync, readFileSync, rmSync, 
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import {
+  distSurveyHashes,
+  expectedBuildId,
+  productionBundleDigest,
+  productionBundleInputs,
+} from '../production-candidate-provenance.mjs';
 
 const name = process.argv[2] ?? 'web';
 if (!/^[a-z0-9-]+$/.test(name)) throw new Error('Use a lowercase build name');
@@ -18,10 +24,7 @@ const kernelInput = resolve(repo, 'artifacts/v18-batch03/kernel');
 if (!existsSync(kernelInput)) throw new Error('Missing V18 expanded kernel tree: ' + kernelInput);
 
 for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(key)) delete process.env[key];
-Object.assign(process.env, {
-  REACH_PACKAGE: '1',
-  BUILD_ID: 'reach-v18-production-candidate-stabilization-03',
-});
+Object.assign(process.env, { REACH_PACKAGE: '1', BUILD_ID: expectedBuildId });
 
 process.chdir(web);
 const { build } = await import(pathToFileURL(resolve(web, 'node_modules/vite/dist/node/index.js')));
@@ -38,6 +41,12 @@ await build({
   },
   build: { outDir: resolve(pending, 'dist'), emptyOutDir: false },
 });
+
+const kernelDir = resolve(pending, 'dist/reach-kernel');
+mkdirSync(kernelDir, { recursive: true });
+for (const file of ['index.json', 'positions.bin']) {
+  copyFileSync(resolve(kernelInput, file), resolve(kernelDir, file));
+}
 
 mkdirSync(resolve(pending, 'dist/reach-smallbodies'), { recursive: true });
 const batch2 = resolve(repo, 'artifacts/v18-batch02');
@@ -69,13 +78,17 @@ copyFileSync(resolve(comaPack, 'manifest.json'), resolve(comaDir, 'manifest.json
 const jump = JSON.parse(execFileSync(process.execPath, [
   resolve(repo, 'DeveloperTools/list-destination-jumps.mjs'), web, '--production-successor', '--validate'],
   { encoding: 'utf8', cwd: web }));
+
+const bundleInputs = productionBundleInputs(repo, web);
+const packageDigest = productionBundleDigest(bundleInputs);
+const survey = await distSurveyHashes(resolve(pending, 'dist'));
 renameSync(pending, host);
 writeFileSync(resolve(host, 'PRODUCTION-CANDIDATE-MANIFEST.json'), JSON.stringify({
-  schema: 'reach.v18-production-candidate.v1',
-  buildId: process.env.BUILD_ID,
+  ...bundleInputs,
+  packageDigest,
   stopCount: jump.stops.length,
-  universeHead: execFileSync('git', ['rev-parse', 'HEAD'], { cwd: web, encoding: 'utf8' }).trim(),
-  createdAt: new Date().toISOString(),
+  survey,
   bundle: resolve(host, 'dist'),
+  createdAt: new Date().toISOString(),
 }, null, 2) + '\n');
-console.log(JSON.stringify({ buildId: process.env.BUILD_ID, bundle: host + '/dist', stopCount: jump.stops.length }, null, 2));
+console.log(JSON.stringify({ buildId: expectedBuildId, packageDigest, bundle: host + '/dist', stopCount: jump.stops.length }, null, 2));

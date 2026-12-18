@@ -19,7 +19,7 @@ const v15Export = existsSync(v15Registry)
 const reviewExports = [
   ['ReachRecipeRevisions.ts', '* as recipes'],
   ['ReachAudit02Order.json', '{ default as reviewOrder }'],
-  ['ReachExpeditionTiming.ts', '{ REACH_TIMING_LIMITS, localProductionTiming }'],
+  ['ReachExpeditionTiming.ts', '{ REACH_TIMING_LIMITS, localProductionTiming, productionSuccessorPlannerTiming }'],
   ['ReachV18IntegrationGate.ts', '{ REACH_V18_SUCCESSOR_STOP_COUNT }'],
   ['ReachStellarPhotosphereIntegration.ts', '{ integrationStellarRecipeRevision }'],
 ].filter(([file]) => existsSync(resolve(universe, 'src/reach', file)))
@@ -145,7 +145,9 @@ if (integration) development.push({ id: 'cmb-journey', name: 'Cosmic Microwave B
 const { recipes, reviewOrder: audit02ReviewOrder, REACH_TIMING_LIMITS, localProductionTiming } = module.exports;
 const reviewOrder = successorRoute ? routeStops.map(s => s.id) : audit02ReviewOrder;
 
-const timer = planner && !successorRoute ? localProductionTiming() : undefined;
+const { productionSuccessorPlannerTiming } = module.exports;
+const timer = planner && !successorRoute ? localProductionTiming()
+  : planner && productionSuccessor && productionSuccessorPlannerTiming ? productionSuccessorPlannerTiming() : undefined;
 let timing = planner ? JSON.parse(readFileSync(resolve(universe, 'src/reach/ReachTimingDefaults.json'), 'utf8')) : undefined;
 if (timingPath && existsSync(timingPath)) {
   try {
@@ -254,7 +256,7 @@ const integrationChecks = integration ? Object.fromEntries([
 
 process.stdout.write(JSON.stringify({
   mode: integration ? 'v18-integration' : productionSuccessor ? 'v18-production-successor' : 'production',
-  buildId: integration ? 'reach-v18-integration-stage-03d' : productionSuccessor ? 'reach-v18-production-candidate-stabilization-03' : 'reach-v17.1-planner',
+  buildId: integration ? 'reach-v18-integration-stage-03d' : productionSuccessor ? 'reach-v18-production-candidate-stabilization-04' : 'reach-v17.1-planner',
   expectedStopCount,
   version: REACH_PRODUCTION_ROUTE.version,
   jumpStopCount: REACH_DESTINATION_JUMP_STOPS.length,

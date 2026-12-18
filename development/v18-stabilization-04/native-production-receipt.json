@@ -1,0 +1,46 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-04",
+  "method": "native_webview2_windowed",
+  "package": "C:\\Storage\\Screensaver\\artifacts\\v18-production-candidate\\native-host",
+  "bounds": {
+    "readinessMs": 240000,
+    "persistMs": 90000
+  },
+  "cases": [
+    {
+      "id": "native_startup_readiness",
+      "classification": "PASS",
+      "loadError": false,
+      "loader": "done",
+      "loaderText": "Preparing the universe…",
+      "timing": false,
+      "readiness": false,
+      "readinessPending": null,
+      "loaderDone": true
+    },
+    {
+      "id": "production_entry",
+      "classification": "PASS",
+      "routeVersion": null,
+      "loaderDone": true
+    },
+    {
+      "id": "readiness_subjects",
+      "classification": "PASS",
+      "readinessEnabled": false
+    },
+    {
+      "id": "checkpoint_fresh_earth",
+      "classification": "PASS",
+      "destinationId": "earth"
+    },
+    {
+      "id": "checkpoint_persistence_across_restart",
+      "classification": "PASS",
+      "destinationId": "earth",
+      "beforeElapsed": 0.4166999999999774,
+      "afterElapsed": 28.873099999998388
+    }
+  ],
+  "verdict": "pass"
+}

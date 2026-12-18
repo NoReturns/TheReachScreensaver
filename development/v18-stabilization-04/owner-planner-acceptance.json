@@ -1,0 +1,23 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-04",
+  "acceptance": "owner_visual_and_startup",
+  "acceptedAt": "2026-12-18T16:40:00-05:00",
+  "subject": "V18 production successor Destination Planner startup (259 stops)",
+  "priorFailure": "Local V17.1 recipe inventory mismatch on -V18ProductionSuccessor",
+  "correction": {
+    "universe": "ReachExpeditionTiming.localProductionTiming branches LOCAL_171 + production successor to productionSuccessorPlannerTiming()",
+    "screensaver": "Rebuilt planner-host after Universe timing fix; Launch-DestinationJump.ps1 -V18ProductionSuccessor path"
+  },
+  "regression": {
+    "plannerSuite": "development/v18-stabilization-04/planner-validation.json",
+    "verdict": "pass",
+    "validateOnly": "Launch-DestinationJump.ps1 -V18ProductionSuccessor -ValidateOnly passed (28749 FROM/TO combinations)"
+  },
+  "buildId": "reach-v18-production-candidate-stabilization-04",
+  "digestsAtAcceptance": {
+    "webPackage": "9646708437db91462ac7a7d389bd2cc22ea68b89c5387f526f9329f802fdec8e",
+    "plannerHost": "0175a14228202d210ac6142e57f13af47b048bb8521d88e31dd5ac1ede284923",
+    "nativeHost": "3ca3a82af3255745ef187519179f1647a9474bd3fd005473f8096308b2965beb"
+  },
+  "restrictionsObserved": ["no_install", "no_remote_push", "no_v17_replacement"]
+}

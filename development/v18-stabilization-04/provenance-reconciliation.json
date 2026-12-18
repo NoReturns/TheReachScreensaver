@@ -1,0 +1,41 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-04",
+  "reconciledAt": "2026-12-18T16:40:00-05:00",
+  "buildId": "reach-v18-production-candidate-stabilization-04",
+  "artifactRoot": "artifacts/v18-production-candidate",
+  "headsAtReconcile": {
+    "screensaver": "9b01e4b723ee7669e138ca5213d288b0a85deb58",
+    "universe": "19541c2b8cc4cadbd4e1b3a63a20c8fa3888b2d6"
+  },
+  "sharedWebPackageDigest": "9646708437db91462ac7a7d389bd2cc22ea68b89c5387f526f9329f802fdec8e",
+  "packages": {
+    "web": {
+      "path": "artifacts/v18-production-candidate/web/dist",
+      "manifest": "artifacts/v18-production-candidate/web/PRODUCTION-CANDIDATE-MANIFEST.json",
+      "packageDigest": "9646708437db91462ac7a7d389bd2cc22ea68b89c5387f526f9329f802fdec8e",
+      "stopCount": 259
+    },
+    "plannerHost": {
+      "path": "artifacts/v18-production-candidate/planner-host",
+      "manifest": "artifacts/v18-production-candidate/planner-host/PRODUCTION-PLANNER-MANIFEST.json",
+      "packageDigest": "0175a14228202d210ac6142e57f13af47b048bb8521d88e31dd5ac1ede284923",
+      "webPackageDigest": "9646708437db91462ac7a7d389bd2cc22ea68b89c5387f526f9329f802fdec8e"
+    },
+    "nativeHost": {
+      "path": "artifacts/v18-production-candidate/native-host",
+      "manifest": "artifacts/v18-production-candidate/native-host/PRODUCTION-NATIVE-MANIFEST.json",
+      "packageDigest": "3ca3a82af3255745ef187519179f1647a9474bd3fd005473f8096308b2965beb",
+      "webPackageDigest": "9646708437db91462ac7a7d389bd2cc22ea68b89c5387f526f932fdec8e",
+      "payloadCheck": "DeveloperTools/release/package-manifest.py native-host --check"
+    }
+  },
+  "rebuildOrder": [
+    "node DeveloperTools/v18-integration/build-production-candidate.mjs web",
+    "node DeveloperTools/build-production-planner.mjs",
+    "node DeveloperTools/v18-integration/stage-production-native.mjs"
+  ],
+  "integrityTests": {
+    "test-production-planner.mjs": "pass",
+    "test-reach-v18-production-native.mjs": "pass"
+  }
+}
