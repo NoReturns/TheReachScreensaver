@@ -29,7 +29,7 @@ Prior stage **02R** delivered stellar gateway framing, route diff evidence, and 
 3. **Native validation** — Harness updated (`test-reach-v18-migration-native.mjs` → `native-migration-receipt.json`); **not_run** in this session (integration bundle readiness timeout in headless Edge). Owner-authorized WinForms batch per [../v18-stabilization-02R/NATIVE-MIGRATION-VALIDATION.md](../v18-stabilization-02R/NATIVE-MIGRATION-VALIDATION.md) remains outstanding.
 4. **Kepler-16 documentation** — [KEPLER16-ROUTE-NEIGHBOURS.md](KEPLER16-ROUTE-NEIGHBOURS.md); addendum on [Batch 01 closeout](../v18-batch01/CLOSEOUT-01R-FINAL.md)
 5. **Remaining defects** — See below
-6. **Commits** — see git log after closeout commit on `dev/2026-11-15-host-checkpoint`; Universe unchanged for migration hook (already on `7fe87b4`)
+6. **Commits** — Screensaver `5df1080` on `dev/2026-11-15-host-checkpoint`; Universe `7fe87b4` (migration hook unchanged this stage)
 
 ## Remaining defects and limitations
 
