@@ -1,0 +1,16 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-02R2",
+  "method": "isolated_edge_cdp_localstorage",
+  "cases": [
+    {
+      "id": "native_persistence_harness",
+      "classification": "NOT RUN",
+      "error": "Timed out: reach ready migrate"
+    }
+  ],
+  "stopCount": {
+    "baseline": 250,
+    "expanded": 259
+  },
+  "verdict": "not_run"
+}

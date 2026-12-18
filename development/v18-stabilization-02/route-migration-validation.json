@@ -1,6 +1,6 @@
 {
   "taskId": "REACH-V18-STABILIZATION-02-ROUTE-MIGRATION",
-  "measuredAt": "2026-12-18T14:52:17.314Z",
+  "measuredAt": "2026-12-18T15:23:29.596Z",
   "cases": [
     {
       "id": "stop_count_259",
@@ -41,10 +41,22 @@
       "routeIndex": 29
     },
     {
+      "id": "fixture_migrate_259_halley-dwell-250",
+      "verdict": "pass",
+      "routeIndex": 33,
+      "transitionFromRouteLength": null
+    },
+    {
       "id": "fixture_restore_250_iapetus-departure-halley-250",
       "verdict": "pass",
       "destinationId": "iapetus",
       "routeIndex": 28
+    },
+    {
+      "id": "fixture_migrate_259_iapetus-departure-halley-250",
+      "verdict": "pass",
+      "routeIndex": 31,
+      "transitionFromRouteLength": 250
     },
     {
       "id": "fixture_restore_250_star-c83130-departure-hr8799-250",

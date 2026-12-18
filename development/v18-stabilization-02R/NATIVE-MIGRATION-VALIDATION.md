@@ -1,6 +1,6 @@
 # Isolated native migration validation (next authorized stage)
 
-**Task:** REACH-V18-STABILIZATION-02R prep — not executed in this closeout.
+**Task:** REACH-V18-STABILIZATION-02R/02R2 — automated harness updated in 02R2; WinForms batch not executed in 02R2 closeout.
 
 ## Preconditions
 
@@ -15,7 +15,7 @@
 3. Seed or restore **isolated** 250-stop checkpoint fixtures under `development/v18-integration/fixtures/`; never owner production `LocalStorage`.
 4. Launch WinForms host in **preview** or documented headless CDP harness (`DeveloperTools/native/cdp.mjs`); assert 259-stop route after expansion without rewriting stored bytes until migration hook runs.
 5. Validate: stellar departure fixtures restore; transitional `transitionFromRouteLength: 250` on expanded route; unknown recipe revision reject; Halley/Iapetus/coma boundary fixtures unchanged.
-6. Record stdout receipts to `development/v18-stabilization-02R/native-migration-receipt.json` (create at execution time).
+6. Record stdout receipts to `development/v18-stabilization-02R2/native-migration-receipt.json` (run `node DeveloperTools/test-reach-v18-migration-native.mjs`).
 7. Shutdown, confirm no write to installed `Programs/TheReachScreensaver` or production journey keys.
 
 ## Explicitly out of scope here

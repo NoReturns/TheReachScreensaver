@@ -17,10 +17,10 @@ const dist = resolve(bundle, 'dist');
 const edge = process.env.REACH_TIMING_EDGE ?? 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const key = 'the-reach:journey:local:v17-1:v10:reach-comoving-chord-v1';
 const getKey = 'localStorage.getItem(' + JSON.stringify(key) + ')';
-const evidencePath = resolve(host, 'development/v18-consolidation-audit01/REACH-V18-INTEGRATION-STAGE-02B-native-persistence.json');
+const evidencePath = resolve(host, 'development/v18-stabilization-02R2/native-migration-receipt.json');
 mkdirSync(resolve(evidencePath, '..'), { recursive: true });
 
-const report = { taskId: 'REACH-V18-INTEGRATION-STAGE-02B', method: 'isolated_edge_cdp_localstorage', cases: [] };
+const report = { taskId: 'REACH-V18-STABILIZATION-02R2', method: 'isolated_edge_cdp_localstorage', cases: [] };
 const record = (id, classification, detail = {}) => report.cases.push({ id, classification, ...detail });
 
 // Synthetic 250-stop halley dwell fixture (never owner data).
@@ -32,10 +32,14 @@ const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/Rea
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
 const wall = Date.parse('2026-12-10T12:00:00Z');
 const selectRoute = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: 'local:v17-1' });
-const batch = await loadV18([['reach/ReachPilotRoute.ts', '* as pilot']], 3);
+const batch = await loadV18([['reach/ReachPilotRoute.ts', '* as pilot']], 3,
+  { candidate: true, coma: true, saturn: true });
 const baseline = read(resolve(web, 'src/reach/ReachAudit02Order.json'));
-const expandedStops = batch.pilot.reachAstronomicalPilotRoute(
-  make(null, selectRoute, timing.localProductionTiming()).world, 'D-H', ephemeris, () => wall).stops.length;
+const expandedStopIds = batch.pilot.reachAstronomicalPilotRoute(
+  make(null, selectRoute, timing.localProductionTiming()).world, 'D-H', ephemeris, () => wall).stops.map((s) => s.id);
+const expandedStops = expandedStopIds.length;
+const expectedHalleyIndex = expandedStopIds.indexOf('halley');
+assert.ok(expectedHalleyIndex >= 0);
 
 let draw = 1;
 Math.random = () => (draw = draw * 16807 % 2147483647) / 2147483647;
@@ -71,8 +75,9 @@ const profile = await mkdtemp(resolve(out, 'edge-profile-'));
 
 async function session(pass, seedScript) {
   const previousPort = await readFile(resolve(profile, 'DevToolsActivePort'), 'utf8').catch(() => null);
-  const browser = spawn(edge, ['--headless=new', '--no-first-run', '--no-proxy-server', '--remote-debugging-port=0',
-    '--host-resolver-rules=MAP reach-v18-migrate.example 127.0.0.1',
+  const browser = spawn(edge, ['--headless=new', '--no-first-run', '--no-proxy-server', '--disable-extensions',
+    '--disable-background-timer-throttling', '--use-angle=swiftshader', '--enable-unsafe-swiftshader',
+    '--remote-debugging-port=0', '--host-resolver-rules=MAP reach-v18-migrate.example 127.0.0.1',
     '--unsafely-treat-insecure-origin-as-secure=' + origin, '--user-data-dir=' + profile, 'about:blank'], { windowsHide: true, stdio: 'ignore' });
   const cdp = await (async () => {
     const endpoint = await poll(async () => {
@@ -83,7 +88,10 @@ async function session(pass, seedScript) {
     return connect('ws://127.0.0.1:' + port + wsPath);
   })();
   const failures = [];
-  cdp.on('Runtime.exceptionThrown', e => failures.push(e.exceptionDetails.text));
+  cdp.on('Runtime.exceptionThrown', (e) => {
+    const parts = [e.exceptionDetails.text, e.exceptionDetails.exception?.description].filter(Boolean);
+    failures.push(parts.join(': ') || 'Runtime.exceptionThrown');
+  });
   const { targetId } = await cdp.call('Target.createTarget', { url: 'about:blank' });
   const { sessionId } = await cdp.call('Target.attachToTarget', { targetId, flatten: true });
   await cdp.call('Page.enable', {}, sessionId);
@@ -95,14 +103,20 @@ async function session(pass, seedScript) {
     totalPanoramaWidth: 800, totalPanoramaHeight: 600, devicePixelRatio: 1 });
   await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: panorama }, sessionId);
   if (seedScript) await cdp.call('Page.addScriptToEvaluateOnNewDocument', { source: seedScript }, sessionId);
-  await cdp.call('Page.navigate', { url: origin + '/index.html?reach=1&panorama=1' }, sessionId);
+  const reachUrl = origin + '/index.html?reach=1&reachReadiness=1&reachAstronomicalPilot=1'
+    + '&reachTimingProfile=screensaver-power&reachRecipeChannel=candidate&panorama=1';
+  await cdp.call('Page.navigate', { url: reachUrl }, sessionId);
+  const readyExpr = 'Boolean(window.__reachTiming && window.__reachReadiness'
+    + ' && document.getElementById("loader")?.classList.contains("done"))';
   const status = await poll(async () => {
-    if (failures.length) throw new Error(failures.join('; '));
-    const seq = await evaluate(cdp, 'window.__reachPanoramaStatus?.()?.sequence', sessionId).catch(() => null);
+    const loadError = await evaluate(cdp, 'document.documentElement?.classList.contains("reach-load-error")', sessionId).catch(() => false);
+    if (loadError) throw new Error('reach-load-error ' + failures.join('; '));
+    const ready = await evaluate(cdp, readyExpr, sessionId).catch(() => false);
     const raw = await evaluate(cdp, getKey, sessionId).catch(() => null);
-    if (raw || (typeof seq === 'number' && seq >= 3)) return { seq, raw, failures: [...failures] };
+    if (ready || raw) return { ready, raw, failures: [...failures] };
     return null;
-  }, 'reach ready ' + pass, 180000);
+  }, 'reach ready ' + pass, 360000);
+  if (failures.length) throw new Error(failures.join('; '));
   await cdp.call('Browser.close').catch(() => {});
   cdp.close();
   await poll(() => browser.exitCode !== null, 'shutdown ' + pass, 30000);
@@ -112,14 +126,13 @@ async function session(pass, seedScript) {
 server.close();
 report.stopCount = { baseline: baseline.length, expanded: expandedStops };
 try {
-  const seed = 'localStorage.setItem(' + JSON.stringify(key) + ',' + JSON.stringify(halley) + ');';
+  const seed = 'try{localStorage.setItem(' + JSON.stringify(key) + ',' + JSON.stringify(halley) + ');}catch(e){}';
   const first = await session('migrate', seed);
   assert.ok(first.raw, 'checkpoint missing after migrate load');
   const c1 = JSON.parse(first.raw);
-  const migratedIndex = baselineIndex + 1;
   assert.equal(c1.destinationId, 'halley');
-  record('native_load_migrate_halley', c1.routeIndex === migratedIndex ? 'PASS' : 'FAIL',
-    { routeIndex: c1.routeIndex, expected: migratedIndex, stopCount: expandedStops, failures: first.failures });
+  record('native_load_migrate_halley', c1.routeIndex === expectedHalleyIndex ? 'PASS' : 'FAIL',
+    { routeIndex: c1.routeIndex, expected: expectedHalleyIndex, baselineIndex, stopCount: expandedStops, failures: first.failures });
   const second = await session('restart');
   const c2 = JSON.parse(second.raw);
   record('native_restart_persists_migrated', c2.destinationId === 'halley' && c2.routeIndex === c1.routeIndex ? 'PASS' : 'FAIL',

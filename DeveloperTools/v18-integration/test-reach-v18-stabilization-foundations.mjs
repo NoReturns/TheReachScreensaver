@@ -82,12 +82,27 @@ const parseExpanded = (state, run = live) => parseReachCheckpoint(journey, run, 
 const fixtureDir = resolve(host, 'development/v18-integration/fixtures');
 
 for (const name of ['halley-dwell-250.json', 'iapetus-departure-halley-250.json']) {
+  const slug = name.replace('.json', '');
+  let snap;
   try {
-    const snap = JSON.parse(readFileSync(resolve(fixtureDir, name), 'utf8'));
+    snap = JSON.parse(readFileSync(resolve(fixtureDir, name), 'utf8'));
     const restored = parseControl(snap);
     assert.ok(restored, name);
-    pass('fixture_restore_250_' + name.replace('.json', ''), { destinationId: snap.destinationId, routeIndex: snap.routeIndex });
-  } catch (e) { fail('fixture_restore_250_' + name.replace('.json', ''), { error: e.message }); }
+    pass('fixture_restore_250_' + slug, { destinationId: snap.destinationId, routeIndex: snap.routeIndex });
+  } catch (e) { fail('fixture_restore_250_' + slug, { error: e.message }); continue; }
+  try {
+    const expanded = parseExpanded(snap);
+    assert.ok(expanded, name + ' on 259-stop expanded route');
+    const expectedIndex = expandedRoute.stops.findIndex((s) => s.id === snap.destinationId);
+    assert.equal(expanded.routeIndex, expectedIndex);
+    if (snap.phase?.kind === 'departure' && snap.phase.nextId === 'halley') {
+      assert.equal(expanded.phase.nextId, 'halley');
+      assert.equal(expanded.transitionFromRouteLength, 250);
+    }
+    pass('fixture_migrate_259_' + slug, {
+      routeIndex: expanded.routeIndex, transitionFromRouteLength: expanded.transitionFromRouteLength ?? null,
+    });
+  } catch (e) { fail('fixture_migrate_259_' + slug, { error: e.message }); }
 }
 for (const name of ['star-c83130-departure-hr8799-250.json', 'star-c10818-departure-m27-250.json']) {
   try {

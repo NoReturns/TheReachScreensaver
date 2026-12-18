@@ -83,6 +83,8 @@ the whole star now falls near 480 s, at the very end of the longest ordinary vis
 - **Carry forward:** repeat this at final route integration, because later insertions may change the neighbours:
   `node DeveloperTools/v18-batch01/arrival.mjs kepler16`
 
+**V18 integration neighbour correction (STABILIZATION-02R2, 2026-12-18).** The table above records acceptance against the 250-stop planning order (inbound neighbour `l-m27` / Dumbbell). On the approved **259-stop** distance-ordered integration route, inbound neighbour is **`l-v16-red-rectangle`** (outbound remains `star:c10818`). Scene acceptance is unchanged; see [Kepler-16 route neighbours](../v18-stabilization-02R2/KEPLER16-ROUTE-NEIGHBOURS.md).
+
 ## Checks repeated
 
 - Type check, and `validate.mjs`: 27 checks pass. One is new and tests the transit as the visit shows it.

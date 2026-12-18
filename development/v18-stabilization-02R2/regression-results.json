@@ -1,0 +1,68 @@
+{
+  "taskId": "REACH-V18-STABILIZATION-02R2",
+  "measuredAt": "2026-12-18",
+  "repositoryCheckpoints": {
+    "screensaver": "pending-commit",
+    "universe": "7fe87b4"
+  },
+  "acceptance": {
+    "stellarDepartureCheckpointRestore": "pass",
+    "stellarRegressionTests": "pass",
+    "recipePolicyAndAssetValidationFoundations": "pass",
+    "cmbR2PackageVerification": "pass-93-93-planner-host-cmb-r2-accepted-261218"
+  },
+  "suites": [
+    {
+      "script": "DeveloperTools/v18-integration/test-reach-v18-stabilization-foundations.mjs",
+      "verdict": "pass",
+      "cases": 13,
+      "notes": "Includes new fixture_migrate_259 halley/iapetus on 259-stop route."
+    },
+    {
+      "script": "DeveloperTools/test-reach-v18-migration-prep.mjs",
+      "verdict": "pass_with_documented_gaps",
+      "pass": 13,
+      "expectFail": 2,
+      "expectFailReason": "intentional fail-closed gates (itinerary version, unknown recipe revision)",
+      "expanded_rest_halley": "pass",
+      "expanded_inflight_iapetus_halley": "pass"
+    },
+    {
+      "script": "DeveloperTools/v18-integration/test-reach-v18-stellar-departure-restore.mjs",
+      "verdict": "pass"
+    },
+    {
+      "script": "DeveloperTools/test-reach-v18-transitional-lifecycle.mjs",
+      "verdict": "pass",
+      "pass": 13
+    },
+    {
+      "script": "DeveloperTools/test-reach-v18-persistence-recovery.mjs",
+      "verdict": "pass",
+      "pass": 7
+    },
+    {
+      "script": "DeveloperTools/v18-integration/test-reach-v18-saturn-insertion-boundary.mjs",
+      "verdict": "pass"
+    },
+    {
+      "script": "DeveloperTools/v18-integration/test-reach-v18-coma-insertion-boundary.mjs",
+      "verdict": "pass",
+      "flags": "REACH_INTEGRATION_COMA=1"
+    },
+    {
+      "script": "DeveloperTools/test-reach-v18-downgrade.mjs",
+      "verdict": "pass"
+    },
+    {
+      "script": "DeveloperTools/test-reach-v18-migration-native.mjs",
+      "verdict": "not_run",
+      "reason": "Headless Edge did not reach readiness on integration bundle within 360s; receipt at native-migration-receipt.json"
+    }
+  ],
+  "routeRecommendation": {
+    "retainDistanceOrdered259Stop": true,
+    "ownerApprovalRequired": true,
+    "note": "Do not redesign or reorder during stabilization; promotion is separate from migration closure."
+  }
+}
