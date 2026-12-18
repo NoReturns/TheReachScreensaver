@@ -52,14 +52,17 @@ WMAP redistribution is still unresolved, so the CMB asset stays out of Git and i
 | Three displays at the owner's layout, headless Edge, 20 s + 100 s | No errors, none frozen, clock spread at most 39 ms. Frame interval p95 at most 16.7 ms. Isolated frames over 50 ms: 1 per display in flight (max 133 ms), 1 to 3 in the web and 3 to 4 in the CMB fade (max 78 ms) |
 | Native WebView2 window, 1280x720, 20 s + 60 s | No errors. p95 5.7 ms. Two frames over 50 ms, both in flight (max 111 ms) |
 | Memory, native window | Reach private 1.27-1.44 GB; system commit 16.8 to 18.0-18.3 GB; 47 GB available |
+| **Native fullscreen, three displays, 45 s + 100 s** | Owner-authorized, one run. No errors, none frozen, clock spread at most 39 ms, exit code 0, no process left. Draws 60 frames/s except from about 53% to 65% of the pull-back, where it falls to about 28 for about 12 s with the GPU at 100% in the one sample there. Isolated frame intervals over 50 ms: 5 to 14 per display, max 117 ms |
+| Memory, native fullscreen | Reach private 4.6-5.0 GB; system commit 16.2 to 21.2-21.6 GB; available RAM 48.2 to 45.7-46.0 GB; total GPU memory 1.5 to 3.8-4.0 GB; no paging in. Commit back within 0.1 GB of baseline after closing |
 | Launcher | Planner self-tests (integration and production), launch plan, parameter limits: pass |
 | Integration planner and deliverable tests | pass |
 
-Not tested: native fullscreen with this revision; its memory use on three displays; mouse or key exit; a launch by clicking in
+The fullscreen run was closed by a window-close message and took seven sets of screenshots. Not tested: mouse or key exit; a launch by clicking in
 the planner window.
 
 ## Limits
 
+- The drop to about 28 frames/s described above, as the web gives way to the CMB, is not fixed.
 - The web thins into an even texture just before the CMB appears. That is how the real universe behaves at that scale.
 - Objects at the far left of the left display are stretched by perspective.
 
@@ -67,5 +70,5 @@ the planner window.
 
 - Revision 1: tag `v18-cmb-journey-r1-fallback`, host `artifacts/v18-integration/planner-host-cmb-r1-fallback-261218`.
 - Canonical host: `artifacts/v18-integration/planner-host`.
-- Evidence: `artifacts/v18-integration/cmb-journey/{play-r2c,s7,s8,window-r2}`.
+- Evidence: `artifacts/v18-integration/cmb-journey/{play-r2c,s7,s8,window-r2,native-r2}`.
 - Disposable, not deleted: `cmb-journey/{f1,f2,f3,f4,f5,f6,play-r2,play-r2b}` and `artifacts/v18-integration/building-planner-*`.
