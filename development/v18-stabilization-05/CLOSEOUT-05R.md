@@ -1,6 +1,6 @@
 # REACH-V18-STABILIZATION-05R — Native certification completion
 
-**Status:** In progress (fullscreen encounter battery + queued 45-minute endurance)  
+**Status:** Closed for automated certification — owner authorized **visual refinement** with incomplete fullscreen harness receipt  
 **Date:** 2026-12-18
 
 ## Partial acceptance (STABILIZATION-05)
@@ -18,12 +18,14 @@ Recorded in [partial-acceptance-stabilization-05.json](partial-acceptance-stabil
 | Mouse / keyboard native exit | **pass** (observed) | host log: `Reach panorama closing all windows: mouse movement` |
 | STABILIZATION-05 fullscreen panorama (prior session) | **accepted partial** | [native-certification-receipt.json](native-certification-receipt.json) |
 
-## In flight
+## Owner decision (stop automated certification)
 
-| Check | State |
-|-------|--------|
-| Phase-aware encounters (Sun, Sirius, 3I/ATLAS, Saturn queue) | Running under `--fullscreen` (production 120 s cruise staging) |
-| 45-minute production `/s` endurance | Scheduled after functional node exits (`REACH_ENDURANCE_AUTHORIZED`) |
+See [owner-visual-refinement-decision.json](owner-visual-refinement-decision.json). Proceed to **visual refinement** despite incomplete automated fullscreen certification. **No further native test sessions** unless explicitly re-authorized.
+
+| Check | Final state |
+|-------|-------------|
+| Phase-aware encounter battery | **incomplete** (harness/teardown; see [fullscreen-05r.log](fullscreen-05r.log)) |
+| 45-minute endurance | **not run** |
 
 ## 30 FPS cadence (preliminary)
 

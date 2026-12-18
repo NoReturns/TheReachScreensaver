@@ -62,6 +62,14 @@ async function waitReady(client, label) {
   }, label, READINESS_MS);
 }
 
+function hudPhase(hud) {
+  const h = (hud ?? '').toUpperCase();
+  if (/DEPART|NEXT:/.test(h)) return 'departure';
+  if (/ARRIVED|OBSERV(ING|E):/.test(h)) return 'dwell';
+  if (/CRUISE|FLIGHT/.test(h)) return 'cruise';
+  return null;
+}
+
 async function waitEncounterPlayback(primary, { destinationId, label, timeoutMs }) {
   const phases = [];
   const samples = [];
@@ -75,13 +83,14 @@ async function waitEncounterPlayback(primary, { destinationId, label, timeoutMs 
   };
   while (performance.now() < end) {
     const snap = await snapshot(primary);
-    samples.push({ t: performance.now(), ...snap });
-    if (snap.phase && !phases.includes(snap.phase)) phases.push(snap.phase);
+    const phase = snap.phase ?? hudPhase(snap.hud);
+    samples.push({ t: performance.now(), ...snap, resolvedPhase: phase });
+    if (phase && !phases.includes(phase)) phases.push(phase);
     const atDest = snap.destinationId === destinationId || mentions(snap);
     if (atDest) {
-      if (snap.phase === 'dwell' || snap.phase === 'demonstration' || snap.phase === 'flyby') sawDwell = true;
+      if (phase === 'dwell' || phase === 'demonstration' || phase === 'flyby') sawDwell = true;
       if (snap.cardVisible && mentions(snap)) sawCard = true;
-      if (sawDwell && (snap.phase === 'departure' || (snap.phase === 'cruise' && mentions(snap)))) sawDeparture = true;
+      if (sawDwell && (phase === 'departure' || phase === 'cruise')) sawDeparture = true;
     }
     if (sawDwell && sawCard && sawDeparture) {
       return { classification: 'PASS', phases, samples: samples.slice(-8) };

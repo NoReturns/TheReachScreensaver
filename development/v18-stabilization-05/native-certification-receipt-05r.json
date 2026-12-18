@@ -17,8 +17,49 @@
       "classification": "PASS",
       "routeIndex": 33,
       "phase": "demonstration"
+    },
+    {
+      "id": "preview_fullscreen_journey_isolation",
+      "classification": "INCONCLUSIVE",
+      "note": "Fullscreen batch: CDP evaluate timed out during staged jump; likely conflated with startup mouse filtering (50 moves ignored). Re-test with fixed harness."
+    },
+    {
+      "id": "mouse_keyboard_native_exit",
+      "classification": "INCONCLUSIVE",
+      "note": "Earlier run logged native mouse exit; this batch ended with debugging socket closed during teardown race."
+    },
+    {
+      "id": "phase_encounter_sun",
+      "classification": "FAIL",
+      "note": "Harness: no journey phase on staged profile within 900s; playback not confirmed.",
+      "harnessDefect": true
+    },
+    {
+      "id": "phase_encounter_star:c29786",
+      "classification": "PARTIAL",
+      "note": "Logs show ARRIVED: SIRIUS A and visible card; harness missed dwell because __reachTiming phase was null. Fixed HUD parsing in harness.",
+      "harnessDefect": true
+    },
+    {
+      "id": "phase_encounter_atlas3i",
+      "classification": "FAIL",
+      "error": "Runtime.evaluate timeout after prior host close"
+    },
+    {
+      "id": "phase_encounter_saturn_queue",
+      "classification": "FAIL",
+      "error": "Debugging socket closed"
+    },
+    {
+      "id": "endurance_45m_production_fullscreen",
+      "classification": "NOT_RUN",
+      "reason": "Chained launcher did not inherit REACH_ENDURANCE_AUTHORIZED; functional batch exited 1 first."
     }
   ],
   "cadenceNote": null,
-  "verdict": "pass"
+  "verdict": "incomplete",
+  "fullscreenRun": {
+    "exitCode": 1,
+    "log": "development/v18-stabilization-05/fullscreen-05r.log"
+  }
 }
