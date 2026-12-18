@@ -13,7 +13,7 @@ separate page with its own departure. It is no longer in the planner host.
 | Flight, 45 s by default | The application's own Earth departure, cruise, and J0313-1806 encounter (about 49 s) | unchanged |
 | Pull-back, 100 s by default | Galaxies, then the cosmic web | Modelled |
 | from 59% | The CMB fades in evenly over the whole view; the web fades out | Observed (WMAP) |
-| from 87% | Out past the CMB sphere to the particle horizon, then a slow drift until exit | Modelled |
+| from 87% | Out past the CMB sphere to the particle horizon, then a slow drift until exit. Moving fog fills the space beyond the horizon, never in front of the globe or its rim | Modelled; fog illustrative |
 
 Launch: `Launch-DestinationJump.ps1 -V18Integration -CmbJourney -JourneySeconds 45 -FinaleSeconds 100 -Fullscreen`, or the
 planner's CMB [DEV] entry.
@@ -36,7 +36,7 @@ planner's CMB [DEV] entry.
 - The CMB is the WMAP nine-year ILC map on a sphere of 13.86 Gpc (45.2 Gly) about Earth. The ILC map keeps some foreground
   residue near the galactic plane; the small dark red spot is an example.
 - The horizon shell is at 14.14 Gpc (46.1 Gly). It is a calculated limit, not a visible object. Seeing either sphere from
-  outside is illustrative.
+  outside is illustrative. So is the fog: nothing beyond the horizon is observable.
 
 ## Data
 
@@ -60,9 +60,20 @@ WMAP redistribution is still unresolved, so the CMB asset stays out of Git and i
 The fullscreen run was closed by a window-close message and took seven sets of screenshots. Not tested: mouse or key exit; a launch by clicking in
 the planner window.
 
+### After the fullscreen run: fog and slowdown fix
+
+The rows above describe the build before this change. The slowdown came from drawing the web at full size although its smallest
+splats did not need it. It now stays at half size on large panoramas.
+
+| Check | Result |
+|-|-|
+| Three displays, headless Edge, 20 s + 100 s | 60 drawn frames/s in every second of the pull-back, no interval over 12 ms from the web onward. One interval per display over 50 ms in flight (max 172 ms), one of 56 ms at the quasar. Clock spread at most 17 ms. No errors |
+| Integration planner, deliverable and launcher self-tests | pass |
+
+Not run in native fullscreen since this change.
+
 ## Limits
 
-- The drop to about 28 frames/s described above, as the web gives way to the CMB, is not fixed.
 - The web thins into an even texture just before the CMB appears. That is how the real universe behaves at that scale.
 - Objects at the far left of the left display are stretched by perspective.
 
@@ -70,5 +81,5 @@ the planner window.
 
 - Revision 1: tag `v18-cmb-journey-r1-fallback`, host `artifacts/v18-integration/planner-host-cmb-r1-fallback-261218`.
 - Canonical host: `artifacts/v18-integration/planner-host`.
-- Evidence: `artifacts/v18-integration/cmb-journey/{play-r2c,s7,s8,window-r2,native-r2}`.
+- Evidence: `artifacts/v18-integration/cmb-journey/{play-r2c,s7,s8,window-r2,native-r2,play-r3,s9,s10}`.
 - Disposable, not deleted: `cmb-journey/{f1,f2,f3,f4,f5,f6,play-r2,play-r2b}` and `artifacts/v18-integration/building-planner-*`.

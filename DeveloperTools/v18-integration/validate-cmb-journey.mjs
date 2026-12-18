@@ -155,9 +155,12 @@ if (mode === 'stills') await headless(async pages => {
     await lead.js(`__reachFinale.hold(${at * O})`);
     await poll(async () => { const s = await Promise.all(pages.map(p => p.js('__reachFinale.status()')));
       if (s.some(x => x.error || x.programs?.length)) throw new Error(JSON.stringify(s)); return s.every(x => Math.abs(x.u - at) < 1e-6); }, 'held frame', 120000);
-    await delay(700);
+    // Drawn frames a second while held: frames are drawn in full, only the clock stands still.
+    const drawn = () => Promise.all(pages.map(p => p.js('[__reachFinale.status().frames,performance.now()]')));
+    await delay(300); const f0 = await drawn(); await delay(2000); const f1 = await drawn();
+    const fps = Object.fromEntries(pages.map((p, i) => [p.id, Math.round((f1[i][0] - f0[i][0]) / (f1[i][1] - f0[i][1]) * 1000)]));
     for (const p of pages) await p.shot(`u${at.toFixed(3)}-${p.id}`);
-    console.log(at, JSON.stringify((await lead.js('__reachFinale.status()')).drawn));
+    console.log(at, JSON.stringify(fps), JSON.stringify((await lead.js('__reachFinale.status()')).drawn));
   }
   console.log(out, 'errors', JSON.stringify(record.errors));
 });
