@@ -172,3 +172,39 @@ the evidence and distance conventions.
 - Africa Nebula and Circinus X-1. [arXiv:2507.22998](https://arxiv.org/abs/2507.22998), [arXiv:2509.08951](https://arxiv.org/abs/2509.08951).
 - Slug Nebula. [arXiv:1401.4469](https://arxiv.org/abs/1401.4469), [arXiv:1811.11783](https://arxiv.org/abs/1811.11783).
 - Orbits of Arrokoth and 67P. JPL Horizons osculating elements, epoch 2026-12-04.
+
+## Cosmic microwave background — WMAP-derived texture
+
+Packages that include the cosmic-scale finale sky texture `cmb-512.f16` must retain the
+following acknowledgement in `CREDITS.txt` and any consolidated third-party notice file
+shipped with the host. Licensing determination: classification **A**, obligation
+**LIC-WMAP** closed 18 December 2026; record
+[`development/v18-licensing/REACH-LICENSING-WMAP-03-CLOSEOUT.md`](../development/v18-licensing/REACH-LICENSING-WMAP-03-CLOSEOUT.md).
+
+**Cosmic microwave background sky texture (derived)**
+
+Source map: WMAP nine-year Internal Linear Combination (ILC) temperature map,
+`wmap_ilc_9yr_v5.fits`, WMAP Data Release 5, from the Legacy Archive for Microwave
+Background Data Analysis (LAMBDA), NASA Goddard Space Flight Center / High Energy
+Astrophysics Science Archive Research Center (HEASARC).
+
+Retrieved from
+https://lambda.gsfc.nasa.gov/data/map/dr5/dfp/ilc/wmap_ilc_9yr_v5.fits
+
+We acknowledge the use of LAMBDA, part of HEASARC, Astrophysics Science Division,
+NASA Goddard Space Flight Center.
+
+Map science: Bennett, C. L., et al., “Nine-Year Wilkinson Microwave Anisotropy Probe
+(WMAP) Observations: Final Maps and Results,” *ApJS* 208, 20 (2013);
+https://arxiv.org/abs/1212.5225
+
+The Reach independently processed the original temperature measurements: thermodynamic
+values converted from the FITS file, fitted monopole and residual dipole removed in the
+Galactic frame, HEALPix nested sky resampled to a six-face cube map at 512×512 texels per
+face with 4×4 averaging, stored as half-precision floats scaled at 100 microkelvin per
+unit. Illustrative colours and timing are applied in software at runtime.
+
+Data usage terms (authoritative): https://registry.opendata.aws/nasa-lambda/
+
+**NASA and the WMAP Science Team do not endorse The Reach.** This is an independent
+project; no NASA sponsorship or endorsement is implied.

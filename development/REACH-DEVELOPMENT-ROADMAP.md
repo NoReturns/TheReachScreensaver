@@ -296,8 +296,9 @@ Implementation, route, timing and catalogue changes each need separate authoriza
     dedicated J0313-1806 observation stop. R2 itself is not to be changed.
   - **Technical validation open:** native fullscreen run and memory measurement of the accepted build, mouse and key exit, long
     sessions, flight hitches.
-  - **Licensing open, blocks release:** written confirmation that the WMAP nine-year ILC map may be redistributed. Its derived
-    assets stay out of Git until then.
+  - **Licensing (LIC-WMAP):** closed 18 December 2026 — classification **A**; individual written NASA permission not required under
+    documented terms ([REACH-LICENSING-WMAP-03-CLOSEOUT](v18-licensing/REACH-LICENSING-WMAP-03-CLOSEOUT.md)).
+    Derived bytes remain git-ignored and outside public packaging gates until a separate authorized ship stage.
   - Accepted build, preserved and verified: `artifacts/v18-integration/planner-host-cmb-r2-accepted-261218`.
   - Record: [ACCEPTANCE.md](v18-batch11-stage04/finale/ACCEPTANCE.md).
 - **REACH-V18-FINALE-02 - continuous cosmic scale journey, R3 (18 December 2026): owner visual acceptance granted; development only.**
@@ -306,7 +307,8 @@ Implementation, route, timing and catalogue changes each need separate authoriza
   - **Deferred until after the public 2.0 release:** further artistic refinement and pacing adjustments.
   - **Native certification open:** fullscreen on the owner's three displays, mouse and key exit, memory and endurance. Only a short
     native window run exists; the panorama results are from headless Edge.
-  - **Licensing open, blocks release:** the same WMAP confirmation as R2. Assets and derived media stay out of Git and packages.
+  - **Licensing (LIC-WMAP):** same determination as R2 (WMAP-03 closeout). Assets and derived media stay out of Git and public packages
+    until an authorized integration/packaging stage; LIC-WMAP is not a redistribution blocker.
   - Accepted build, preserved and verified: `artifacts/v18-integration/planner-host-cmb-r3-candidate-261218`. R2 stays preserved.
   - Record: [ACCEPTANCE.md](v18-finale-02/ACCEPTANCE.md).
 - Route optimization follows once the roster is settled. The accepted finale direction is R3 above.

@@ -1,0 +1,62 @@
+{
+  "registerId": "REACH-LICENSING-OBLIGATIONS",
+  "updated": "2026-12-18",
+  "notes": "Dataset-scoped licensing obligations distinct from REACH-V18-CONSOLIDATION-AUDIT-01 OBL-* integration register. Closure here does not imply whole-package clearance.",
+  "obligations": [
+    {
+      "id": "LIC-WMAP",
+      "title": "WMAP nine-year ILC map and derived CMB texture redistribution",
+      "assets": [
+        {
+          "role": "scientific_input",
+          "name": "wmap_ilc_9yr_v5.fits",
+          "bytes": 25174080,
+          "sha256": "4501090f824f9140e916339f9e8e490333f6ffe4257a6ee6a02526c8640099a9",
+          "url": "https://lambda.gsfc.nasa.gov/data/map/dr5/dfp/ilc/wmap_ilc_9yr_v5.fits"
+        },
+        {
+          "role": "runtime_derived",
+          "name": "cmb-512.f16",
+          "bytes": 3145728,
+          "sha256": "100d659a4f1336fa2aa143e99aadef96f4180b2967eec03c5774082e7696da31",
+          "provenance": "development/v18-batch11-stage04/assets/cmb.json"
+        }
+      ],
+      "classification": "closed",
+      "verdict": "A",
+      "verdictLabel": "Redistribution permitted under documented terms",
+      "blocksFreeInformationalPublicDistribution": false,
+      "individualWrittenPermissionRequired": false,
+      "individualWrittenPermissionNote": "Not considered necessary under published LAMBDA AWS Open Data, HEASARC, NASA Science Data, and related usage terms; see closeout.",
+      "ownerAcceptedClassificationA": "2026-12-18",
+      "closeoutTask": "REACH-LICENSING-WMAP-03",
+      "closeout": "development/v18-licensing/REACH-LICENSING-WMAP-03-CLOSEOUT.md",
+      "auditEvidence": [
+        {
+          "file": "Astra.md",
+          "task": "REACH-LICENSING-WMAP-02",
+          "auditDate": "2026-12-19T00:00:00Z"
+        },
+        {
+          "file": "Cursor.md",
+          "task": "REACH-LICENSING-WMAP-02",
+          "auditDate": "2026-12-18"
+        }
+      ],
+      "primaryLicenseUrls": [
+        "https://registry.opendata.aws/nasa-lambda/",
+        "https://lambda.gsfc.nasa.gov/product/aws/",
+        "https://heasarc.gsfc.nasa.gov/docs/heasarc/data_policy.html",
+        "https://science.data.nasa.gov/about/license"
+      ],
+      "attribution": "packaging/ATTRIBUTION.md",
+      "supplementaryEvidencePath": "development/v18-licensing/supplementary/",
+      "reassessIfContradictedBy": "Future NASA, LAMBDA, HEASARC, or SMD written correspondence",
+      "explicitlyNotCleared": [
+        "Sloan / SDSS-derived populations (OBL-002)",
+        "Coma mixed-source packs (OBL-003)",
+        "Other Reach assets without their own licensing closeout"
+      ]
+    }
+  ]
+}
