@@ -1,6 +1,6 @@
 # REACH-V18-VISUAL-01: Earth refinement
 
-Status: visually accepted by the owner on 2026-12-20. Native fullscreen is not yet checked.
+Status: visually accepted by the owner on 2026-12-20. Native fullscreen is checked in Basic mode only.
 Baseline is Universe `68665fc`. Images: `artifacts/v18-visual-01/`. Numbers: `measurements.json`.
 
 ## Audit
@@ -39,7 +39,11 @@ Rotation, navigation, timing and journey code are unchanged.
   and `test-reach-cosmic-scale-lifecycle` (checkpoint parse). Both fail at the same assertions on untouched `68665fc`.
 - GPU memory, three displays at Earth, three alternating pairs: +108 to 116 MB dedicated in total (about 37 MB a
   display), +52 to 60 MB shared. System-wide memory pressure was not assessed.
-- Not run: native WebView2 or fullscreen, the near-Earth placement test (needs kernel and control inputs),
+- Native fullscreen, one owner-authorized run on 2026-12-20, Earth to ISS, isolated profile: all three monitors covered
+  at 10, 20, 32 and 44 s, no warnings or errors in the log, closed 0.39 s after a simulated mouse move, no processes
+  left. Dedicated GPU memory peaked at 2,076 MB. Evidence: `artifacts/v18-visual-01/native-three-monitor-iss.jpg`.
+  The planner forces default settings and an empty asset folder, so this ran in Basic mode with the 2K Earth map.
+- Not run: native Enhanced mode, native frame rate, the near-Earth placement test (needs kernel and control inputs),
   ordinary-desktop memory acceptance, the explorer and the Procedural mode (unchanged by code inspection only).
 
 ## Licensing
