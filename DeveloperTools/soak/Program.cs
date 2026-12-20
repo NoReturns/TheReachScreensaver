@@ -129,8 +129,11 @@ internal static class Program
         var screens=Screen.AllScreens.OrderBy(s=>s.Bounds.X).Select(s=>new {
             id=s.DeviceName,primary=s.Primary,w=s.Bounds.Width,h=s.Bounds.Height,x=s.Bounds.X,y=s.Bounds.Y,
             dpi=SystemProbe.Dpi(s.Bounds.X,s.Bounds.Y) }).ToArray();
+        var metadata=JsonSerializer.Deserialize<JsonElement>(File.ReadAllText(Path.Combine(root,"metadata.json")));
+        // Optional session length from Soak.ps1 -Hours; 0 or absent records until the stop file appears.
+        var limit=metadata.TryGetProperty("hours",out var hours) && hours.GetDouble()>0 ? (long)(hours.GetDouble()*3600000) : long.MaxValue;
         log.Write("start",new { schema=1, local=DateTimeOffset.Now, fixture, settings, screens,
-            metadata=JsonSerializer.Deserialize<JsonElement>(File.ReadAllText(Path.Combine(root,"metadata.json"))),
+            metadata,
             inventory=all.Values.Where(e=>e.Id>0).Select(e=>new[]{e.privateWs,e.commit,e.user+e.kernel}).ToArray() });
         if (!fixture && SystemProbe.Host(all,target,false)!=null) throw new InvalidOperationException("Already running");
         log.Write("baseline",SystemProbe.Sample(all,new(),log.Free));
@@ -145,8 +148,10 @@ internal static class Program
         long next=0, nextStatus=0, detected=0;
         var missingLayout=false;
         var clock=Stopwatch.StartNew();
+        var timedOut=false;
         while (!File.Exists(Path.Combine(root,"stop")))
         {
+            if (clock.ElapsedMilliseconds>=limit) { timedOut=true; break; }
             if (listener.IsCompleted) await listener;
             long t=clock.ElapsedMilliseconds;
             all=SystemProbe.Snapshot();
@@ -209,9 +214,9 @@ internal static class Program
         }
         cancel.Cancel();
         try { await listener; } catch (OperationCanceledException) {}
-        log.Write("stop",new { active=host!=null });
+        log.Write("stop",new { active=host!=null, timedOut });
         log.Flush(true);
-        Status("stopped by owner");
+        Status(timedOut ? "stopped at session end" : "stopped by owner");
     }
     static async Task<int> Main(string[] args)
     {

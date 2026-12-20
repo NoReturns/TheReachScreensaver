@@ -247,7 +247,9 @@ for (const [i,file] of files.entries()) {
 }
 let status;
 try { status=JSON.parse(fs.readFileSync(join(root,'status.json'),'utf8')); } catch {}
-if (!stop || stop.active || status?.state!=='stopped by owner') gap('Interrupted session or missing clean stop');
+// A session that reaches its -Hours length may end while the screensaver is still running; that is a clean stop.
+if (!stop || (stop.active && !stop.timedOut)
+  || !['stopped by owner', 'stopped at session end'].includes(status?.state)) gap('Interrupted session or missing clean stop');
 const release=meta?.metadata?.release;
 const build=typeof release==='string'?release:typeof release?.value==='string'?release.value:null;
 if (!baseline || !build || !meta?.settings?.selected) gap('Incomplete preflight');

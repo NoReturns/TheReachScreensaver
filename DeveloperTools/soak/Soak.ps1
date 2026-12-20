@@ -2,6 +2,8 @@ param(
     [Parameter(Mandatory,Position=0)]
     [ValidateSet('Arm','Status','Stop','Report','Disable')] [string]$Action,
     [ValidateRange(1,1024)] [int]$ReserveGiB=2,
+    # Stop recording by itself after this many hours; 0 records until Stop.
+    [ValidateRange(0,72)] [double]$Hours=0,
     [string]$Session
 )
 $ErrorActionPreference='Stop'
@@ -12,7 +14,7 @@ $current=Join-Path $store 'current.txt'
 function Get-State {
     if (Test-Path "$dir\status.json") {
         $s=Get-Content "$dir\status.json" -Raw | ConvertFrom-Json
-        if ($s.state -notin 'stopped by owner','failed') {
+        if ($s.state -notin 'stopped by owner','stopped at session end','failed') {
             $p=Get-Process -Id $s.pid -ErrorAction SilentlyContinue
             if (!$p -or $p.Path -ne $exe) { $s.state='failed'; $s.reason='Recorder disappeared' }
             elseif ([DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()-$s.t -gt 20000) {
@@ -30,7 +32,11 @@ if ($Action -eq 'Arm') {
     $scr="$installed\TheReachScreensaver.scr"
     $manifest="$installed\PAYLOAD-SHA256.json"
     $meta=[IO.File]::ReadAllText("$installed\RELEASE-METADATA.txt")
-    if ($meta -notmatch 'REACH-SOAK-01 opt-in') { throw 'Instrumented installation required. Nothing armed.' }
+    # RC2 soak builds say so in their metadata. From V18 Local RC3 the committed host and web bundle carry the
+    # same dormant diagnostics, which connect only while this recorder is listening.
+    if ($meta -notmatch 'REACH-SOAK-01 opt-in' -and $meta -notmatch 'Build ID reach-v18-local-rc3\.') {
+        throw 'Instrumented installation required. Nothing armed.'
+    }
     $desktop=Get-Item 'HKCU:\Control Panel\Desktop'
     if ($desktop.GetValue('ScreenSaveActive') -ne '1') { throw 'Windows screensaver inactive' }
     python -I -c "import os,sys;sys.exit(int(not os.path.samefile(*sys.argv[1:])))" $desktop.GetValue('SCRNSAVE.EXE') $scr
@@ -56,7 +62,7 @@ if ($Action -eq 'Arm') {
         gpu=@((Get-CimInstance Win32_VideoController).Name)
         ram=(Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory
         timing=if (Test-Path $timing) { Get-Hash $timing } else { 'bundled' }
-        names=$names; interval=5; reserve=$ReserveGiB*1GB
+        names=$names; interval=5; reserve=$ReserveGiB*1GB; hours=$Hours
         enabled='Independent process, memory, disk and CPU; host lifecycle; renderer, panorama and checkpoint callbacks'
         optional='NVML device 0, Windows GPU process memory, JS heap and WebView2 frame mapping; null means unavailable'
         unavailable='Physical pixel output, compositor delivery, unique shared-page residency, per-tree GPU busy time, durable storage flush'
@@ -73,7 +79,7 @@ if ($Action -eq 'Arm') {
 }
 if ($Action -in 'Stop','Disable','Report') {
     if (!(Test-Path "$dir\stop")) { New-Item -ItemType File "$dir\stop" | Out-Null }
-    for ($i=0;$i -lt 60 -and (Get-State).state -notin 'stopped by owner','failed';$i++) { Start-Sleep -Milliseconds 250 }
+    for ($i=0;$i -lt 60 -and (Get-State).state -notin 'stopped by owner','stopped at session end','failed';$i++) { Start-Sleep -Milliseconds 250 }
     if ($Action -eq 'Report') {
         node "$PSScriptRoot\report.mjs" $dir
         if ($LASTEXITCODE) { throw 'Report failed' }

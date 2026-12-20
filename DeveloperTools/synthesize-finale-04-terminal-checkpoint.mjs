@@ -16,7 +16,8 @@ const successorRoster = JSON.parse(execFileSync(process.execPath, [
   { encoding: 'utf8', cwd: web, maxBuffer: 1 << 28 }));
 const terminalStopId = successorRoster.stops.at(-1).id;
 
-const { make, step, modules } = await directorFixture();
+// The V18 production build switches, as installed.
+const { make, step, modules } = await directorFixture(true);
 const { timing, journey, pilot, solar, kernel, nav } = modules;
 const { productionSuccessorPlannerTiming } = timing;
 const { reachAstronomicalPilotRoute } = pilot;
@@ -24,7 +25,8 @@ const { ReachSolarEphemeris } = solar;
 const { ReachKernelEphemeris } = kernel;
 const { REACH_LOCAL_ROUTE_ID } = nav;
 
-const kernelDir = resolve(hostRepo, 'artifacts/v17-audit01-consolidation/final-rebuilt-kernel');
+// The kernel V18 packages ship; the V17 kernel lacks the V18 bodies.
+const kernelDir = resolve(hostRepo, 'artifacts/v18-batch03/kernel');
 const kernelBin = readFileSync(resolve(kernelDir, 'positions.bin'));
 const ephemeris = new ReachSolarEphemeris(read(resolve(web, 'src/reach/ReachSolarEphemerisData.json')),
   await ReachKernelEphemeris.open(JSON.parse(readFileSync(resolve(kernelDir, 'index.json'), 'utf8')),

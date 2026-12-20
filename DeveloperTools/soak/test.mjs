@@ -129,6 +129,19 @@ const disk=await launch('disk',9000000000000);
 assert.equal(disk.summary.verdict,'INCONCLUSIVE');
 assert.equal(disk.summary.status.state,'failed');
 assert(disk.summary.missing.includes('diskGuard'));
+{
+  // -Hours: the recorder ends by itself, cleanly, without a stop file.
+  const dir=join(root,'timed');
+  prepare(dir);
+  fs.writeFileSync(join(dir,'metadata.json'),JSON.stringify({hours:3/3600}));
+  const p=spawn(exe,[dir,'10000000','fixture'],{windowsHide:true});
+  const code=await new Promise(r=>p.on('exit',r));
+  assert.equal(code,0);
+  assert(!fs.existsSync(join(dir,'stop')));
+  const timed=report(dir);
+  assert.equal(timed.status.state,'stopped at session end');
+  assert(!timed.missing.includes('Interrupted session or missing clean stop'));
+}
 const partial=join(root,'interrupted');
 fs.mkdirSync(partial);
 const sample=rows.find(x=>x.kind==='sample');

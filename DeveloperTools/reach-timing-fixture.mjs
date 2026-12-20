@@ -50,6 +50,10 @@ export function legContext(leg) {
     event: 'arrival', seed: 'audit03-midpoint', cycle: 0 };
 }
 
+// The build switches of the V18 production build. test-reach-v18-production-cycle.mjs checks this list against build-local-v18-rc3.mjs.
+export const V18_PRODUCTION_FLAGS = ['V18_BATCH1', 'V18_BATCH2', 'V18_BATCH3', 'V18_PRODUCTION_SUCCESSOR',
+  'V18_INTEGRATION_COMA', 'V18_INTEGRATION_SATURN', 'COSMIC_SCALE_FINALE'];
+
 export async function directorFixture(v18 = false) {
   const test = readFileSync(resolve(web, 'scripts/test-reach-production-cycle.mjs'), 'utf8');
   const end = test.indexOf('const run = make(null);');
@@ -138,15 +142,14 @@ export async function directorFixture(v18 = false) {
     .replaceAll('(0.5,', '(seconds,').replace('advance(0.5)', 'advance(seconds)');
   let selected = source;
   if (v18) {
-    const flags = ['V18_BATCH1', 'V18_BATCH2', 'V18_BATCH3', 'V18_PRODUCTION_SUCCESSOR',
-      'V18_INTEGRATION_COMA', 'V18_INTEGRATION_SATURN', 'COSMIC_SCALE_FINALE'];
     selected = source.replace('const landmarkModules = [', "const landmarkModules = ['ReachV17',")
-      .replace('define: {', 'define: { ' + flags.map(key => '__REACH_' + key + '__: "true",').join(''))
-      .replace('export * as director', "export * as cosmic from './src/reach/cosmicScale/ReachCosmicScaleRuntime.ts';\n  export * as director")
+      .replace('define: {', 'define: { ' + V18_PRODUCTION_FLAGS.map(key => '__REACH_' + key + '__: "true",').join(''))
+      .replace('export * as director', "export * as cosmic from './src/reach/cosmicScale/ReachCosmicScaleRuntime.ts';\n"
+        + "  export * as batch2 from './src/reach/ReachV18Batch2.ts';\n  export * as director")
       .replace(/assert.equal\(route.version[\s\S]*?const bin =/, "assert.equal(route.version, 17);\nconst bin =")
       .replace('assert.equal(expectedLegs.length, release.directedLegs);', 'assert.equal(ids.length, 259);');
   }
-  const fixture = selected + '\nexport { make, step, hasTarget, jumpIds, route }; export const modules = module.exports;';
+  const fixture = selected + '\nexport { make, step, same, hasTarget, jumpIds, route }; export const modules = module.exports;';
   return import('data:text/javascript;base64,' + Buffer.from(fixture).toString('base64'));
 }
 

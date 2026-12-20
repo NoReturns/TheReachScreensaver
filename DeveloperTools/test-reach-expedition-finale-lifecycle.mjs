@@ -8,7 +8,8 @@ import { execFileSync } from 'node:child_process';
 import { directorFixture, web, read, parseReachCheckpoint } from './reach-timing-fixture.mjs';
 
 const { values: options } = parseArgs({ options: { out: { type: 'string' } } });
-const out = resolve(options.out ?? join(import.meta.dirname, '..', 'development/v18-finale-04/evidence'));
+// V18 route evidence. development/v18-finale-04/evidence keeps the original run on the 250-stop route.
+const out = resolve(options.out ?? join(import.meta.dirname, '..', 'development/v18-local-rc3/finale-04-v18'));
 const hostRepo = resolve(import.meta.dirname, '..');
 const timingDefaults = read(resolve(web, 'src/reach/ReachTimingDefaults.json'));
 const seedNearPath = join(out, 'pre-terminal-observation-near-complete.json');
@@ -18,7 +19,8 @@ if (!existsSync(seedNearPath)) {
     { stdio: 'inherit', cwd: hostRepo, maxBuffer: 1 << 28 });
 }
 
-const { make, step, modules } = await directorFixture();
+// The V18 production build switches, as installed. Without them this ran on the 250-stop V17 route.
+const { make, step, modules } = await directorFixture(true);
 const { timing, journey, pilot, solar, kernel, nav } = modules;
 const { productionSuccessorPlannerTiming } = timing;
 const { parseReachJourney, reachCheckpointHasBody } = journey;
@@ -33,7 +35,8 @@ const successorRoster = JSON.parse(execFileSync(process.execPath, [
   { encoding: 'utf8', cwd: web, maxBuffer: 1 << 28 }));
 const terminalStopId = successorRoster.stops.at(-1).id;
 
-const kernelDir = resolve(hostRepo, 'artifacts/v17-audit01-consolidation/final-rebuilt-kernel');
+// The kernel V18 packages ship (RC2 and RC3 copy it); the V17 kernel lacks the V18 bodies.
+const kernelDir = resolve(hostRepo, 'artifacts/v18-batch03/kernel');
 const kernelBin = readFileSync(resolve(kernelDir, 'positions.bin'));
 const ephemeris = new ReachSolarEphemeris(read(resolve(web, 'src/reach/ReachSolarEphemerisData.json')),
   await ReachKernelEphemeris.open(JSON.parse(readFileSync(resolve(kernelDir, 'index.json'), 'utf8')),
@@ -155,7 +158,7 @@ for (const [label, snapshot] of [['synthetic_seed', seedNear], ['finale_complete
   record('rc1_timing_without_expedition_lifecycle_flag', !resumed.director.cosmicScaleActive);
 }
 
-record('route_stop_count_stable', select(makeRun(seedNear, enabledExpedition).world).stops.length >= 250);
+record('route_stop_count_stable', select(makeRun(seedNear, enabledExpedition).world).stops.length === 259);
 record('destination_reconciliation', true, 'cycleItineraryVersion ← route.version at finale close; metric successor remap in JourneyState.parseReachJourney — no new stops added in this task');
 
 mkdirSync(out, { recursive: true });

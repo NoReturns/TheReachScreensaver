@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "timing": {
+    "contract": 2,
+    "configSchemaVersion": 1,
+    "profileId": "screensaver-power",
+    "configRevision": "audit03-defaults-1",
+    "seed": "2a4e0307-b615-49a6-8aee-d064d9611eed"
+  },
+  "itinerary": {
+    "id": "local:v17-1",
+    "version": 10
+  },
+  "metric": "reach-comoving-chord-v1",
+  "destinationId": "earth",
+  "routeIndex": 0,
+  "direction": "outbound",
+  "cycleItineraryVersion": 10,
+  "phase": {
+    "kind": "cosmicScale",
+    "elapsed": 0,
+    "duration": 45,
+    "simulationEpoch": 2461378.962657027
+  },
+  "simulation": {
+    "jd": 2461378.962657027,
+    "rate": 1
+  },
+  "frame": {
+    "starId": "c0"
+  },
+  "odometer": {
+    "completedKm": 1.444100742909367e+24,
+    "roundTrips": 0,
+    "completedDistanceParts": [
+      305,
+      54991187558,
+      48347856165.05382
+    ],
+    "completedEstimatedLegs": 150,
+    "leg": null
+  },
+  "cosmicFinale": {
+    "latchRoundTrip": 0
+  },
+  "camera": {
+    "position": [
+      45728797.77355848,
+      1955.3742827855112,
+      -140156559.31197575
+    ],
+    "orientation": [
+      -0.2764128565719904,
+      0.06799193918608783,
+      0.6968049804849262,
+      0.6583584495537588
+    ],
+    "referenceId": "earth",
+    "targetId": "earth",
+    "autoOrbit": 0,
+    "flight": null,
+    "rollQuarterTurns": 1
+  }
+}
