@@ -398,18 +398,6 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
   - To settle in stabilization: confirm the cause with a minimal single-file program, then choose
     between a newer runtime, a publish setting that avoids extraction, and documentation.
 
-- **JOURNEY-01, journey defect: an older journey on its return leg travels the wrong way.** Priority: first.
-  Found by `DeveloperTools/test-reach-v18-migration-prep.mjs`, which fails with "inbound mid-voyage reload at juno".
-  - Since Universe `753cc19` (FINALE-04) a voyage runs outbound only and returns straight to Earth. A journey
-    saved inbound by an earlier build is still accepted as inbound, but the director now picks the outbound
-    neighbour. From Juno it goes to Io instead of Jupiter.
-  - Every save made while leaving or cruising is then rejected on the next start. The old save is kept, but a
-    fresh voyage starts and saving stays off. Saves made during an observation still restore.
-  - Reproduced in an isolated fixture with a synthetic inbound save. Builds with the cosmic finale are affected,
-    and the V18 Local RC2 build script enables it. New voyages never travel inbound. The owner's journey was not read.
-  - The test passed at `7fe87b4` and fails from `753cc19`.
-  - To settle: what an older inbound journey should do (finish its return, or go straight to Earth), then make the
-    director and the save check agree. Also check inbound approach previews, which use the same code.
 - **TEST-01, outdated expectations: `DeveloperTools/test-reach-timing.mjs`.** Two causes; no product fault found.
   - It stops with "glob is not a function". Reach code now reaches `src/i18n/index.ts`, whose Vite-only
     `import.meta.glob` the test bundle does not support. Passes at `fd6693b`, fails from `a892e27` or shortly before.
@@ -432,8 +420,8 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
     67P, these bodies use a distance measured at run time, so they belong on the test's exception list.
   - With both corrected in a scratch copy, the whole test passes.
 
-Exit condition for JOURNEY-01 and TEST-01 to TEST-03: each test passes, or is retired with a recorded reason, before
-the next production release. Recorded at VISUAL-02, which did not cause them: all four fail identically at `64dcbd2`.
+Exit condition for TEST-01 to TEST-03: each test passes, or is retired with a recorded reason, before
+the next production release. Recorded at VISUAL-02, which did not cause them: all three fail identically at `64dcbd2`.
 
 ### Evidence limitation: planner reviews before December 20, 2026
 
@@ -444,6 +432,22 @@ not evidence of Enhanced surface appearance for the Solar System bodies that hav
 
 Their acceptances stand. Reopen one only if an actual visual defect is found. Corrected in Screensaver
 `e5691ee`; the integration, V17.1 and other prebuilt planner hosts still have fixed imagery.
+
+### JOURNEY-01: older journeys could not continue - repaired December 20, 2026
+
+Repaired in Universe, not installed. The installed V18 Local RC2 still has both faults.
+
+- **Return leg.** Since FINALE-04 (`753cc19`) a journey saved on its way home went outward instead, and its saves were
+  refused. It now finishes the return stop by stop, closes the trip once on reaching Earth, observes Earth, and then
+  starts a one-way expedition. It has no finale of its own: the next one belongs to the next expedition.
+- **Wrong-way saves.** Saves the faulty build wrote while going the wrong way open. The journey finishes that leg, keeps
+  its distance and turns for home.
+- **V17.1 holds.** A V17.1 journey saved while holding a view after its demonstration was refused in either direction,
+  because the V18 build no longer listed V17.1's recipe revisions. Found while testing this repair.
+- **Failure.** A save that cannot be opened is kept byte for byte and a notice on screen says that the voyage is
+  temporary. The Reach also no longer overwrites a good save with one that it could not open again.
+- Test: `DeveloperTools/test-reach-legacy-inbound-journey.mjs`. Evidence:
+  [JOURNEY-01](v18-journey-01/README.md).
 
 ### Resolved validation backlog
 
