@@ -1,6 +1,6 @@
 # REACH-V18-VISUAL-01: Earth refinement
 
-Status: visually accepted by the owner on 2026-12-20. Native fullscreen rendering is checked in Basic and Enhanced modes; exit by mouse is checked in Basic only.
+Status: visually accepted by the owner on 2026-12-20. Native fullscreen rendering and exit by mouse are checked in Basic and Enhanced modes.
 Baseline is Universe `68665fc`. Images: `artifacts/v18-visual-01/`. Numbers: `measurements.json`.
 
 ## Audit
@@ -51,7 +51,10 @@ Rotation, navigation, timing and journey code are unchanged.
   (the file icon on the right monitor is a drag that was in progress on the desktop).
 - Exit was not tested in the Enhanced run. The test script had a faulty edit, so it never sent the mouse move, and its
   idle check did not work either. The script ended its own process by id. The host's exit code is unchanged.
-- Not run: native exit in Enhanced, native frame rate, the near-Earth placement test (needs kernel and control inputs),
+- Native exit in Enhanced, one further owner-authorized run on 2026-12-20 with `DeveloperTools/native/fullscreen-check.ps1`:
+  pass. 26 of 26 maps, all three monitors covered at each sample, no warnings or errors, closed 0.11 s after one simulated
+  mouse movement, logged as a mouse exit, no processes left. Receipt: `native-enhanced-exit.json`.
+- Not run: native frame rate, the near-Earth placement test (needs kernel and control inputs),
   ordinary-desktop memory acceptance, the explorer and the Procedural mode (unchanged by code inspection only).
 
 ## Licensing

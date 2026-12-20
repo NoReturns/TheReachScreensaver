@@ -1,0 +1,32 @@
+{
+  "token": 1,
+  "requestedImagery": "inherit",
+  "launched": true,
+  "reason": null,
+  "imagery": "Imagery: Enhanced, 26 of 26 maps.",
+  "monitors": 3,
+  "samples": [
+    {
+      "second": 10,
+      "covered": 3
+    },
+    {
+      "second": 20,
+      "covered": 3
+    },
+    {
+      "second": 32,
+      "covered": 3
+    },
+    {
+      "second": 44,
+      "covered": 3
+    }
+  ],
+  "exit": "pass",
+  "exitSeconds": 0.11,
+  "logProblems": [],
+  "leftover": [],
+  "verdict": "pass",
+  "root": "C:\\Storage\\Screensaver\\artifacts\\v18-planner\\1d5e086926b14baab4c7f84573b07147"
+}
