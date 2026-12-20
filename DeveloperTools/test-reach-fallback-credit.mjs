@@ -57,5 +57,5 @@ for (const id of new Set(assets.map(a => a.destinationBodyId))) {
   assert.equal(views[0].credit, selection.credit);
   for (const view of views) view.dispose();
 }
-assert.deepEqual(different.sort(), ['dione','enceladus','europa','io','mars','moon','rhea','tethys']);
+assert.deepEqual(different.sort(), ['dione','enceladus','europa','io','mars','mercury','moon','rhea','tethys']);
 console.log('Passed imagery credit selection, fallback, failed roots and view isolation:', different);

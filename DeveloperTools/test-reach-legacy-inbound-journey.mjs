@@ -237,6 +237,16 @@ for (const spoil of [c => { c.phase.nextId = 'sun'; }, c => { c.odometer.complet
   assert.equal(j.saveReachJourneyCheckpoint(kept, route, bad, has, durations), false);
   assert.equal(kept.read(), JSON.stringify(good));
 }
+// Release limitation: the faulty build could wrap round from the last stop and save at Earth while still marked
+// inbound. That save is refused, and must be kept, never discarded or overwritten.
+const arriving = open(old.saves.find(s => s.destinationId === 'earth' && s.phase.kind === 'cruise'), 'Earth arrival');
+end(arriving);
+const atEarth = capture(arriving);
+assert.ok(atEarth.destinationId === 'earth' && inspect(memory(JSON.stringify(atEarth))).state, 'the visit itself is valid');
+const wrapped = { ...atEarth, direction: 'inbound', odometer: { ...atEarth.odometer, roundTrips: 0 }, cosmicFinale: { latchRoundTrip: 0 } };
+const stranded = JSON.stringify(wrapped), strandedStore = memory(stranded), strandedOpen = inspect(strandedStore);
+assert.ok(strandedOpen.state === null && strandedOpen.canWrite === false);
+assert.equal(strandedStore.read(), stranded);
 const main = readFileSync(web + '/src/main.ts', 'utf8');
 assert.match(main, /if \(this\.reachStore && !this\.reachCheckpointWritable\) \{[\s\S]{0,700}Your saved journey could not be opened/);
 console.warn = warn;

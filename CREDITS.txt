@@ -28,6 +28,11 @@ NASA/JPL-Caltech/USGS Voyager and Galileo moon maps. The bundled Phobos and
 Deimos maps derive from Philip Stooke's Stooke Small Bodies Maps V3.0 (citation
 below), Mimas from NASA/JPL-Caltech/Space Science Institute PIA17214, and Triton
 from NASA/JPL-Caltech/USGS PIA18668, https://science.nasa.gov/photojournal/map-of-triton .
+Mercury derives from PIA15063, credit NASA/Johns Hopkins University Applied
+Physics Laboratory/Carnegie Institution of Washington,
+https://science.nasa.gov/photojournal/a-global-view-from-orbit/ . Callisto and
+Ganymede derive from public domain mosaics of Voyager and Galileo images by the
+USGS Astrogeology Science Center. Credit: U.S. Geological Survey, NASA/JPL.
 Triton's enhanced colour is reduced, and the third of its surface that Voyager 2
 did not see is a plain tone. The native host also
 embeds Earth Blue Marble, Viking Mars, Cassini Jupiter, and New Horizons
@@ -43,7 +48,7 @@ Optional enhanced maps are not included in the base package. Their individual
 source teams, image processing, known coverage limits, and pinned file hashes
 are recorded in the host repository's VisualAssets/REACH_IMAGERY_V1.md and
 VisualAssets/reach-assets.manifest.json. Redistribution terms for the DLR
-Ceres mosaic remain unverified. The exact enhanced Mercury JPEG source and
+Ceres mosaic remain unverified. The exact source of the optional enhanced Mercury JPEG and
 derivation also remain unverified. Both Ceres and both Mercury records are
 excluded from the public download offer; bundled or procedural fallback stays
 available. Existing local files are not deleted.

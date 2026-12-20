@@ -381,6 +381,16 @@ granted visual acceptance for [Option B](REACH-V17.1-JOURNEY-CAMERA-ALIGNMENT.md
 Departure pivots immediately. NEXT aligns over 20% of the flight, capped
 at 12 seconds. Local RC2 includes this accepted alignment.
 
+### V18 release limitations
+
+Carry these into the release notes of the first production release that contains the repair.
+
+- **JOURNEY-01, one save that cannot be resumed.** V18 Local RC2 could send a returning journey outward instead. If it
+  went all the way round and saved at Earth while still marked as returning, that save cannot be opened. The Reach keeps
+  it unchanged, shows a notice, and plays a temporary voyage that is not saved. It stays so at every start until the
+  owner chooses to reset the journey. It is never discarded or overwritten; `test-reach-legacy-inbound-journey.mjs`
+  checks this. Accepted by the owner on December 20, 2026.
+
 ### Production stabilization backlog
 
 Recorded on December 20, 2026. Open; no fix is authorized yet.
