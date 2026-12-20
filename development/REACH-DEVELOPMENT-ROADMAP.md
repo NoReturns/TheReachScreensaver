@@ -381,6 +381,33 @@ granted visual acceptance for [Option B](REACH-V17.1-JOURNEY-CAMERA-ALIGNMENT.md
 Departure pivots immediately. NEXT aligns over 20% of the flight, capped
 at 12 seconds. Local RC2 includes this accepted alignment.
 
+### Production stabilization backlog
+
+Recorded on December 20, 2026. Open; no fix is authorized yet.
+
+- **HOST-01, host reliability defect: crash on a forward-slash extraction folder.** With
+  `DOTNET_BUNDLE_EXTRACT_BASE_DIR` set to a path such as `C:/folder/new`, `TheReachScreensaver.exe`
+  ends with a stack overflow (`0xC00000FD`). If the folder already exists it ends with `0x80008089`
+  (CoreCLR not created). A path that starts `C:\` works, even with a forward slash later in it, and
+  so does leaving the variable unset.
+  - The installed V18 Local RC2 SOAK-02 program gives the same stack overflow as the planner's test host.
+  - It fails before `Main`, so The Reach writes no log. The likely source is the .NET single-file
+    launcher rather than this repository's code. That is an inference; no stack was captured.
+  - Ordinary activation is affected only if that variable is set for the user or the machine. The
+    Destination Planner always passes a backslash path.
+  - To settle in stabilization: confirm the cause with a minimal single-file program, then choose
+    between a newer runtime, a publish setting that avoids extraction, and documentation.
+
+### Evidence limitation: planner reviews before December 20, 2026
+
+Destination Planner launches in isolated profiles always used Basic imagery, whatever mode the owner
+had saved. Visual reviews made through them show the bundled maps, not the owner's Enhanced maps. They
+remain valid for composition, motion, timing, cards and destinations without Enhanced maps. They are
+not evidence of Enhanced surface appearance for the Solar System bodies that have such maps.
+
+Their acceptances stand. Reopen one only if an actual visual defect is found. Corrected in Screensaver
+`e5691ee`; the integration, V17.1 and other prebuilt planner hosts still have fixed imagery.
+
 ### Resolved validation backlog
 
 Aster technically accepted both corrections on December 13, 2026.
@@ -467,6 +494,7 @@ Effective December 5, 2026, after repeated fullscreen tests interrupted the owne
 - Do not terminate applications or ordinary production screensaver sessions to obtain desktop access.
 - Do not change Windows screensaver settings to make development testing easier.
 - Use targeted regression checks while iterating, and complete regression runs at meaningful acceptance milestones.
+- Run automated fullscreen checks through `DeveloperTools/native/fullscreen-check.ps1`, after its `-SelfTest` passes. It launches once, only when the desktop is idle and simulated input is proven to work, and reports an exit it did not exercise as not tested.
 
 This policy governs development tools and agents. It does not change ordinary Windows screensaver activation or production behavior. Both repositories' `AGENTS.md` files carry it.
 

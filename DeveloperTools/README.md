@@ -27,6 +27,12 @@ is still accepted and selects the same planner.
   planners use prebuilt hosts and still do.
 - The planner does not write to the kept packages in `artifacts\v18-production-candidate`.
 
+`native/fullscreen-check.ps1` (PowerShell 7) runs one fullscreen planner test and checks coverage, the
+log, the imagery mode and exit by mouse movement. `-SelfTest` and `-Preflight` open no fullscreen
+window. `-OwnerAuthorized -Out <folder>` launches once and needs the owner's approval for that session.
+It launches only after 60 idle seconds with no button held, no fullscreen window, no Reach process and
+a simulated movement that demonstrably arrives. It never retries.
+
 Package validation has two suites. Reports go to `development/v18-package-validation`.
 
 - `node DeveloperTools/test-production-planner.mjs` (current source) builds the web bundle and native
