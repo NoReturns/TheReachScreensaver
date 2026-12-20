@@ -24,7 +24,12 @@ dist/textures/reach-assets.manifest.json. They include NASA Earth Observatory
 Blue Marble Next Generation; NASA SVS, Ernie Wright, LROC/Arizona State
 University and LOLA Moon data; NASA/JPL-Caltech/USGS Viking Mars and moon
 maps; NASA/JPL/Space Science Institute Cassini Jupiter imagery; and
-NASA/JPL-Caltech/USGS Voyager and Galileo moon maps. The native host also
+NASA/JPL-Caltech/USGS Voyager and Galileo moon maps. The bundled Phobos and
+Deimos maps derive from Philip Stooke's Stooke Small Bodies Maps V3.0 (citation
+below), Mimas from NASA/JPL-Caltech/Space Science Institute PIA17214, and Triton
+from NASA/JPL-Caltech/USGS PIA18668, https://science.nasa.gov/photojournal/map-of-triton .
+Triton's enhanced colour is reduced, and the third of its surface that Voyager 2
+did not see is a plain tone. The native host also
 embeds Earth Blue Marble, Viking Mars, Cassini Jupiter, and New Horizons
 Pluto maps; their source products are recorded in the host repository's
 Assets/Planets/SOURCES.md. NASA, JPL, and USGS source credits do not imply

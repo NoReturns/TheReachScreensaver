@@ -420,8 +420,13 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
     67P, these bodies use a distance measured at run time, so they belong on the test's exception list.
   - With both corrected in a scratch copy, the whole test passes.
 
-Exit condition for TEST-01 to TEST-03: each test passes, or is retired with a recorded reason, before
-the next production release. Recorded at VISUAL-02, which did not cause them: all three fail identically at `64dcbd2`.
+- **TEST-04, outdated expectation: Universe `scripts/test-reach-mars-surface.mjs`.** Found during VISUAL-02 Pass 03,
+  which did not cause it. It searches `main.ts` for `!REACH_PREVIEW_ROUTE && !REACH_SURFACE_PREVIEW`; that line has
+  since gained a round-trip preview exception and still excludes the surface preview. The rest of the test has not run.
+
+Exit condition for TEST-01 to TEST-04: each test passes, or is retired with a recorded reason, before
+the next production release. Recorded at VISUAL-02, which did not cause them: TEST-01 to TEST-03 fail
+identically at `64dcbd2`, and TEST-04 at `0801de0`.
 
 ### Evidence limitation: planner reviews before December 20, 2026
 

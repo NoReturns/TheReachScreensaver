@@ -20,6 +20,10 @@ rights or prove a complete user download. On 2026-10-11, the Release asset
 list no longer contained either Ceres or Mercury file; uncached direct HEAD
 requests for all four returned HTTP 404. The source manifest retains their
 records for provenance, and the public loader excludes them.
+Since VISUAL-02 Pass 03 the web bundle itself carries 3072 x 1536 Phobos, Deimos,
+Mimas and Triton maps, prepared from the same originals by Universe's
+`scripts/prepare-reach-moon-maps.py`. They need no download. The bundled texture
+manifest records their credit, terms, changes and hashes.
 The Release also hosts six Phobos, Deimos, and Mimas JPEGs outside the v1.0
 app manifest. They are not included in the offline package or the app's public
 download offer. Their Phase 4G-F source and approved output records are in
