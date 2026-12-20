@@ -34,7 +34,16 @@ https://science.nasa.gov/photojournal/a-global-view-from-orbit/ . Callisto and
 Ganymede derive from public domain mosaics of Voyager and Galileo images by the
 USGS Astrogeology Science Center. Credit: U.S. Geological Survey, NASA/JPL.
 Triton's enhanced colour is reduced, and the third of its surface that Voyager 2
-did not see is a plain tone. The native host also
+did not see is a plain tone. Miranda, Ariel, Umbriel, Titania and Oberon derive
+from NASA/JPL-Caltech/USGS Voyager 2 global mosaics (https://maps.jpl.nasa.gov/);
+Voyager 2 saw only their southern hemispheres in 1986, and the rest is a plain
+tone. Charon derives from the NASA/JHUAPL/SwRI New Horizons LORRI and MVIC global
+mosaic distributed by the USGS Astrogeology Science Center; its southern area,
+dark during the 2015 flyby, is a plain tone. Earth's cloud and city-light layers
+derive from NASA GIBS VIIRS Corrected Reflectance (NOAA-20 and Suomi NPP) and
+VIIRS Black Marble imagery. We acknowledge the use of imagery provided by services
+from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science
+Data and Information System (ESDIS). The native host also
 embeds Earth Blue Marble, Viking Mars, Cassini Jupiter, and New Horizons
 Pluto maps; their source products are recorded in the host repository's
 Assets/Planets/SOURCES.md. NASA, JPL, and USGS source credits do not imply

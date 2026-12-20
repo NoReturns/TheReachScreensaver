@@ -90,7 +90,10 @@ function samePhase(run, rebuilt, tag) {
 function restoreCheckpoint(state, expedition) {
   const seed = makeRun(state, expedition);
   const route = select(seed.world);
-  const parsed = parseReachJourney(JSON.stringify(state), route, reachCheckpointHasBody(seed.world, route.stops));
+  // Production passes the configured finale durations (main.ts, reachFinaleDurations); since SOAK-02 a finale
+  // checkpoint whose length matches neither them nor a built-in profile is refused.
+  const parsed = parseReachJourney(JSON.stringify(state), route, reachCheckpointHasBody(seed.world, route.stops),
+    expedition.cosmicScaleFinale()?.durations);
   assert.ok(parsed, 'checkpoint parses');
   return makeRun(parsed, expedition);
 }
@@ -189,6 +192,13 @@ record('no_finale_on_post_departure', postDepart.phase.kind === 'departure');
   record('rc1_absent_latch_no_retroactive_finale',
     state.phase.kind === 'departure' && !resumed.director.cosmicScaleActive,
     'latch defaults to current roundTrips');
+}
+
+{
+  const route = select(makeRun(preFinale, enabledExpedition).world);
+  record('finale_restore_requires_configured_durations',
+    parseReachJourney(JSON.stringify(preFinale), route, reachCheckpointHasBody(makeRun(preFinale, enabledExpedition).world, route.stops)) === null,
+    `${totalFinale} s matches neither configuration nor a built-in profile`);
 }
 
 for (const [label, snapshot] of [
