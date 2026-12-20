@@ -1,0 +1,62 @@
+{
+  "taskId": "REACH-V18-CURRENT-SOURCE-VALIDATION",
+  "buildId": "reach-v18-production-candidate-stabilization-04",
+  "cases": [
+    {
+      "name": "planner_host_build",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "web_build",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "native_host_staging",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "production_successor_validate",
+      "result": "PASS",
+      "detail": "259"
+    },
+    {
+      "name": "stop_count_259_unique_tokens",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "saturn_rings_neighbours",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "planner_inventory",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "web_manifest_provenance",
+      "result": "PASS",
+      "detail": "f01d99f30cb77895…"
+    },
+    {
+      "name": "planner_host_packaged",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "native_host_integrity",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "licensing_payload_scan",
+      "result": "PASS",
+      "detail": ""
+    }
+  ],
+  "verdict": "pass"
+}

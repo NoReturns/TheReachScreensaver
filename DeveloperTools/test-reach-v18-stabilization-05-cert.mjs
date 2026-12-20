@@ -104,7 +104,7 @@ try {
 try {
   execFileSync(process.execPath, [resolve(import.meta.dirname, 'test-production-planner.mjs')],
     { cwd: repo, stdio: 'pipe', maxBuffer: 1 << 28 });
-  const pv = readJson(resolve(repo, 'development/v18-stabilization-04/planner-validation.json'));
+  const pv = readJson(resolve(repo, 'development/v18-package-validation/current-source.json'));
   writeFileSync(resolve(evidenceDir, 'planner-validation.json'), JSON.stringify(pv, null, 2) + '\n');
   record('production_planner_integrity', pv.verdict === 'pass' ? 'PASS' : 'FAIL', { verdict: pv.verdict });
 } catch (error) {
@@ -183,7 +183,7 @@ try {
     resolve(repo, 'development/v18-integration/fixtures/halley-dwell-250.json'), 'utf8'));
   const successor = readJson(resolve(evidenceDir, 'planner-validation.json'));
   const halleyStop = successor?.stops?.find(s => s.id === 'halley') ?? readJson(
-    resolve(repo, 'development/v18-stabilization-04/planner-production-successor.json')).stops.find(s => s.id === 'halley');
+    resolve(repo, 'development/v18-package-validation/planner-production-successor.json')).stops.find(s => s.id === 'halley');
   const seed = JSON.stringify({ ...halley, routeIndex: halleyStop?.routeIndex ?? halley.routeIndex });
   await nativeRun(nativeHost, async ({ clients }) => {
     const client = clients[0];

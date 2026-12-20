@@ -1,5 +1,5 @@
 // Isolated V18 production-build candidate: REACH_PACKAGE with successor route (259 stops), no integration planner gate.
-// Usage: node DeveloperTools/v18-integration/build-production-candidate.mjs [name]
+// Usage: node DeveloperTools/v18-integration/build-production-candidate.mjs [name] [output root]
 import { copyFileSync, mkdirSync, existsSync, renameSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { resolve } from 'node:path';
@@ -15,7 +15,7 @@ const name = process.argv[2] ?? 'web';
 if (!/^[a-z0-9-]+$/.test(name)) throw new Error('Use a lowercase build name');
 const repo = resolve(import.meta.dirname, '../..');
 const web = resolve(repo, '../Universe');
-const root = resolve(repo, 'artifacts/v18-production-candidate');
+const root = resolve(repo, process.argv[3] ?? 'artifacts/v18-production-candidate');
 const host = resolve(root, name);
 const pending = resolve(root, 'building-' + Date.now());
 if (existsSync(host)) rmSync(host, { recursive: true, force: true });

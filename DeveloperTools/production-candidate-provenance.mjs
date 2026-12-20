@@ -59,7 +59,7 @@ export function productionBundleDigest(inputs) {
 
 export async function productionNativeInputs(repo, web, exeHash, referenceDist) {
   const survey = await distSurveyHashes(referenceDist);
-  const manifestPath = resolve(repo, 'artifacts/v18-production-candidate/web/PRODUCTION-CANDIDATE-MANIFEST.json');
+  const manifestPath = resolve(referenceDist, '../PRODUCTION-CANDIDATE-MANIFEST.json');
   const webPackageDigest = existsSync(manifestPath) ? readJson(manifestPath).packageDigest : null;
   const kernelIndex = hashFileSync(resolve(referenceDist, 'reach-kernel/index.json'));
   const kernelPositions = hashFileSync(resolve(referenceDist, 'reach-kernel/positions.bin'));

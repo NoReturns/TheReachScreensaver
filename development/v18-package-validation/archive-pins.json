@@ -1,0 +1,40 @@
+{
+  "schema": "reach.archived-package-pins.v1",
+  "root": "artifacts/v18-production-candidate",
+  "buildId": "reach-v18-production-candidate-stabilization-04",
+  "note": "packageDigest values come from the record named in digestSource. treeDigest and payloadManifest were first recorded on 2026-12-20, when no archived file was newer than 2026-12-18 18:53. They detect later changes and are not build-time evidence. Update a pin only when the archive is deliberately replaced.",
+  "packages": {
+    "web": {
+      "role": "Reference web bundle for V18 Local RC2 and SOAK-02",
+      "digestSource": "development/REACH-V18-LOCAL-RC2-INSTALLATION-RESULTS.md",
+      "manifest": "PRODUCTION-CANDIDATE-MANIFEST.json",
+      "packageDigest": "aa7e949646bf88e43979f3ee1d461e2057fb721c3216bd73e4527ef0025edc36",
+      "screensaverHead": "dbff1acf7a561ba55b9d27ca9f0b98c4e0a8b999",
+      "universeHead": "327cbb2d86ef35cc24d381eb2f3174624fc468f4",
+      "treeDigest": "d0698434145e1a26d0d77ca013e9b8cc067f08d5100299746a7f0b448c027575"
+    },
+    "native-host": {
+      "role": "Stabilization-05 staged native host",
+      "digestSource": "development/v18-stabilization-05/provenance-reconciliation.json",
+      "manifest": "PRODUCTION-NATIVE-MANIFEST.json",
+      "packageDigest": "aedaa015dc3eb0f1b5b0c003c2ec6015def8f331c2941c5442cbdf9d94845469",
+      "webPackageDigest": "350268cd0695618744261bc23acc01016dcb504cbef463ea7b181735cccb3964",
+      "screensaverHead": "aa467f8d05f0301120d925666ca44bea38de45ff",
+      "universeHead": "327cbb2d86ef35cc24d381eb2f3174624fc468f4",
+      "exeHash": "D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF",
+      "payloadManifest": "0e482e30260655a73148492b107fc41fb05dbf5a5fb0b7091f925717bf10ed89",
+      "treeDigest": "f95db3bd5185eb98f7913df41c4e3ae67824dc27f08172890d77ad9a367f7f61"
+    },
+    "planner-host": {
+      "role": "Stabilization-05 planner host",
+      "digestSource": "development/v18-stabilization-05/provenance-reconciliation.json",
+      "manifest": "PRODUCTION-PLANNER-MANIFEST.json",
+      "packageDigest": "3e658bcc00d8007e379ce8c985a4efe2a8cc72bf4082f6ee32c19ef4713354f2",
+      "webPackageDigest": "350268cd0695618744261bc23acc01016dcb504cbef463ea7b181735cccb3964",
+      "screensaverHead": "aa467f8d05f0301120d925666ca44bea38de45ff",
+      "universeHead": "327cbb2d86ef35cc24d381eb2f3174624fc468f4",
+      "exeHash": "D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF",
+      "treeDigest": "39ccf05d78a42205f2e98bc0876493ac194756f24465afa9ff99a349402dc0b8"
+    }
+  }
+}

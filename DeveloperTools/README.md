@@ -20,6 +20,16 @@ is still accepted and selects the same planner.
   jump uses a new profile, so the installed screensaver's journey is not involved.
 - The planner does not write to the kept packages in `artifacts\v18-production-candidate`.
 
+Package validation has two suites. Reports go to `development/v18-package-validation`.
+
+- `node DeveloperTools/test-production-planner.mjs` (current source) builds the web bundle and native
+  host in `artifacts\v18-current-source`, refreshes the planner host, and requires each to match
+  today's Universe exactly. The staging folder is removed after a pass and kept after a failure.
+- `node DeveloperTools/test-archived-packages.mjs` (archive) requires the kept packages to match
+  `archive-pins.json` file by file. They are older than the current source by design: `web` is the RC2
+  reference, `native-host` and `planner-host` are from Stabilization-05. Change a pin only when an
+  archive is deliberately replaced.
+
 `-V171` opens the legacy planner. It needs the installed V17.1 Local RC3 package and Universe at e198b63.
 
 **V18 integration candidate (259 stops, unified 03D-R1 bundle):**

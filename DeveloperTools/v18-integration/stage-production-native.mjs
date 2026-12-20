@@ -1,5 +1,5 @@
 // Stage an isolated native host package for V18 production successor validation (no installation).
-// Usage: node DeveloperTools/v18-integration/stage-production-native.mjs
+// Usage: node DeveloperTools/v18-integration/stage-production-native.mjs [output root]
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -16,7 +16,7 @@ import {
 
 const repo = resolve(import.meta.dirname, '../..');
 const web = resolve(repo, '../Universe');
-const root = resolve(repo, 'artifacts/v18-production-candidate');
+const root = resolve(repo, process.argv[2] ?? 'artifacts/v18-production-candidate');
 const webRoot = resolve(root, 'web');
 const webDist = resolve(webRoot, 'dist');
 const nativeHost = resolve(root, 'native-host');
@@ -42,7 +42,7 @@ if (existsSync(resolve(webRoot, 'PRODUCTION-CANDIDATE-MANIFEST.json')) && exists
   webOk = manifestCurrent(manifest, expectedWebDigest)
     && existsSync(resolve(webDist, 'reach-kernel/positions.bin'));
 }
-if (!webOk) run('build-production-candidate.mjs', ['web']);
+if (!webOk) run('build-production-candidate.mjs', ['web', root]);
 
 const installedPayload = readJson(manifestPath);
 const exeEntry = installedPayload.Files.find(f => f.Path === 'TheReachScreensaver.exe');

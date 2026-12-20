@@ -1,0 +1,87 @@
+{
+  "taskId": "REACH-V18-ARCHIVE-VALIDATION",
+  "root": "artifacts/v18-production-candidate",
+  "cases": [
+    {
+      "name": "web_identity",
+      "result": "PASS",
+      "detail": "aa7e949646bf88e4"
+    },
+    {
+      "name": "web_provenance_reproduces_digest",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "web_all_files_unchanged",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "web_recorded_assets",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "web_licensing",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "native-host_identity",
+      "result": "PASS",
+      "detail": "aedaa015dc3eb0f1"
+    },
+    {
+      "name": "native-host_provenance_reproduces_digest",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "native-host_all_files_unchanged",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "native-host_recorded_assets",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "native-host_licensing",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "planner-host_identity",
+      "result": "PASS",
+      "detail": "3e658bcc00d8007e"
+    },
+    {
+      "name": "planner-host_provenance_reproduces_digest",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "planner-host_all_files_unchanged",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "planner-host_recorded_assets",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "planner-host_licensing",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "native-host_payload_manifest",
+      "result": "PASS",
+      "detail": "PASS 101 package files; EXE and SCR D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF; manifest 0E482E30260655A73148492B107FC41FB05DBF5A5FB0B7091F925717BF10ED89"
+    }
+  ],
+  "verdict": "pass"
+}
