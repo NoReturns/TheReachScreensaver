@@ -460,6 +460,15 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
   one display and across all of them: framing with the longer lens on JWST, Juno and Parker, the same camera on every
   display, and frame times and memory on the ordinary desktop. The owner also judges there whether some craft look too
   small and whether Juno is too dark over a full turn. No size or brightness change before that.
+  Passes 07 and 08 join the same session: moon cards at the owner's display sizes and on panoramic displays (the card is
+  on the primary display only), and frame times on the first flybys that load the six new maps.
+- **DATA-01, moon orbit direction (found in VISUAL-02 Pass 07).** The Uranian moons and Charon orbit opposite to their
+  planet's spin in The Reach: Uranus and Pluto have negative rotation periods, but their moons orbit prograde about the
+  same catalogue pole. Correcting it changes navigation geometry and the side of each moon facing its approach, so it needs
+  its own stage and a check of the moon maps afterwards.
+- **DATA-02, Eris rotation (found in VISUAL-02 Pass 07).** Its card gives a sidereal day of 25.9 h, an older estimate.
+  Later work reports about 15.8 days, locked to Dysnomia. Confirm from the literature before correcting. Eris is drawn
+  plain, so nothing visible depends on it.
 
 Exit condition for TEST-01 to TEST-07: each passes, or is retired with a recorded reason, before
 the next production release. VISUAL-02 did not cause them: TEST-01 to TEST-03 fail
