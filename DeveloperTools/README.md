@@ -1,24 +1,32 @@
-# V17.1 Destination Planner
+# Destination Planner
 
-Run from PowerShell:
+Right-click `Launch-DestinationJump.ps1` and choose **Run with PowerShell**, or run:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1
 ```
+
+The default is the V18 planner (259 stops, `REACH_PRODUCTION_ROUTE`). `-V18ProductionSuccessor`
+is still accepted and selects the same planner.
+
+- Every launch compares `artifacts\v18-planner\host` with the current Universe `src`, `public`,
+  `index.html`, `vite.config.ts` and `package-lock.json`, the planner tooling and the installed
+  package. Any difference, including an uncommitted edit, rebuilds the host. If the build fails,
+  the planner reports the error and does not start an older build.
+- The installed package must match a pinned manifest hash in `$releases`
+  (`Launch-DestinationJump.ps1`). After installing a new package, add its
+  `PAYLOAD-SHA256.json` hash there.
+- The installed executable, kernel, survey and mesh packs are copied, never changed. Each
+  jump uses a new profile, so the installed screensaver's journey is not involved.
+- The planner does not write to the kept packages in `artifacts\v18-production-candidate`.
+
+`-V171` opens the legacy planner. It needs the installed V17.1 Local RC3 package and Universe at e198b63.
 
 **V18 integration candidate (259 stops, unified 03D-R1 bundle):**
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18Integration
 ```
-
-**V18 production successor (259 stops, REACH_PRODUCTION_ROUTE, staged validation bundle):**
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\Launch-DestinationJump.ps1 -V18ProductionSuccessor
-```
-
-Staged native host (owner windowed evaluation, not installed): `artifacts/v18-production-candidate/native-host` with `--reach-web`. See `development/v18-stabilization-04/CLOSEOUT.md`.
 
 The journey from Earth to J0313-1806, the cosmic web, the CMB and the particle horizon is the planner's CMB [DEV] entry, or directly:
 
@@ -34,9 +42,8 @@ bundle at `artifacts\v18-integration\web\dist`, the V18 expanded kernel, and the
 installed V17.1 RC3 executable (copied, not modified). Isolated batch, Saturn,
 stellar, and near-Earth review switches stay available without `-V18Integration`.
 
-Requires the installed V17.1 Local RC1 package, Git, Node and the sibling
-Universe checkout at 65128e6 with its npm dependencies installed. Keep the
-Universe build inputs clean. Select a supported FROM and a different TO,
+Requires Git, Node and the sibling Universe checkout with its npm dependencies
+installed. Select a supported FROM and a different TO,
 then choose Launch single. Cruise defaults to 8 seconds and accepts
 2 to 120 seconds. Move the mouse or press a key to exit fullscreen. Exit the
 current test before launching another, including after reopening the launcher.
@@ -55,7 +62,9 @@ appears once per list. Centaurus A and Centaurus A* have separate jump tokens.
 Classification for the 250 production destinations is
 `destination-classification.json`, keyed by stable destination id.
 
-The planner verifies the installed RC1 manifest and inputs. It never falls back
+## Legacy V17.1 planner (`-V171`)
+
+The planner verifies the installed RC3 manifest and inputs. It never falls back
 to a staged V17 package. The installed host requires adjacent web assets for an
 isolated profile, and the installed preview bundle disables production timing.
 On first launch the planner builds a private bundle and pairs it with a

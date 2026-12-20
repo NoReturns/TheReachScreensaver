@@ -7,7 +7,10 @@ param(
     [string]$RecipeHostRoot,
     [switch]$NearEarthCandidate,
     [switch]$V18Integration,
+    # The default since V18. The switch is still accepted.
     [switch]$V18ProductionSuccessor,
+    # Legacy planner. It needs the installed V17.1 Local RC3 package and Universe at e198b63.
+    [switch]$V171,
     [string]$CaptureSortModes,
     [ValidateRange(0, 258)][int]$StagedToken,
     [string]$AstronomicalPilotHost,
@@ -100,6 +103,7 @@ elseif ($ObservationSeconds -lt 240) { throw '-ObservationSeconds accepts 240 to
 if ($V18Integration -and $V18ProductionSuccessor) {
     throw 'Use either -V18Integration or -V18ProductionSuccessor, not both.'
 }
+if ($V171 -and ($V18Integration -or $V18ProductionSuccessor)) { throw 'Use -V171 without a V18 switch.' }
 if (($V18Integration -or $V18ProductionSuccessor) -and ($NearEarthCandidate -or $PSBoundParameters.ContainsKey('RecipeHostRoot'))) {
     throw 'Use -V18Integration or -V18ProductionSuccessor alone for unified planners.'
 }
@@ -354,6 +358,11 @@ if ($AstronomicalPilotHost) {
     return
 }
 if ($AstronomicalPilotRoot -or $Inbound -or ($Fullscreen -and !$CmbJourney) -or $TimingProfile -or $TimingArrival -or $ResetTimingJourney -or $TimingMode -ne 'screensaver') { throw 'These options require AstronomicalPilotHost.' }
+# The isolated review modes have returned. Without a legacy option the planner is V18.
+if (!($V18Integration -or $V171 -or $NearEarthCandidate -or $RecipeHostRoot)) { $V18ProductionSuccessor = $true }
+$releaseName = if ($V18Integration -or $V18ProductionSuccessor) { 'V18' } else { 'V17.1' }
+$plannerTitle = "The Reach $releaseName - Destination Planner"
+if ($V18Integration) { $plannerTitle += ' [INTEGRATION]' } elseif ($NearEarthCandidate) { $plannerTitle += ' [NEAR-EARTH CANDIDATE]' }
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 
@@ -387,6 +396,7 @@ function Invoke-Utf8Process {
         [void]$process.WaitForExit()
         $stdout = $stdoutTask.GetAwaiter().GetResult()
         $stderr = $stderrTask.GetAwaiter().GetResult()
+        $script:processError = $stderr
         if ($stderr) { [Console]::Error.Write($stderr) }
         $global:LASTEXITCODE = $process.ExitCode
         return $stdout
@@ -468,30 +478,33 @@ try {
     $installed = Join-Path $localData 'Programs\TheReachScreensaver'
     $manifestPath = Join-Path $installed 'PAYLOAD-SHA256.json'
     $manifestHash = (Get-FileHash -LiteralPath $manifestPath).Hash
-    $rc3Manifest = '57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA'
-    $v18LocalRc1Manifest = 'DE2ED6B4757F8DDCA1FD4696EEE3C3532FA254798366843542AD865B2E46A92F'
-    $v18LocalRc2Manifest = 'C0D45463BE96AB15EE0732D19C713027402D72EC8DA8E2967D1610C8998AED07'
-    $v18LocalRc2PriorManifest = '4BB95425704C4FD0B058C00AA3A5AC6EC5692C56196F42E0278ADF889F75CC0C'
-    if ($V18ProductionSuccessor -or $V18Integration) {
-        if ($manifestHash -notin @($rc3Manifest, $v18LocalRc1Manifest, $v18LocalRc2Manifest, $v18LocalRc2PriorManifest)) {
-            throw 'The installed package is not V17.1 Local RC3 or V18 Local RC1/RC2.'
-        }
-    } elseif ($manifestHash -cne $rc3Manifest) {
-        throw 'The installed package is not the pinned V17.1 Local RC3 release.'
+    # Pin each installed release by its payload manifest. Add the new hash here after installing another package.
+    $releases = @{
+        '57FBB42BF83FD7DC85145DFE59FB57081C39D7C2F00BF91E9FEF7ACB5549B9AA' = 'V17.1 Local RC3'
+        'DE2ED6B4757F8DDCA1FD4696EEE3C3532FA254798366843542AD865B2E46A92F' = 'V18 Local RC1'
+        '4BB95425704C4FD0B058C00AA3A5AC6EC5692C56196F42E0278ADF889F75CC0C' = 'V18 Local RC2 (first package)'
+        'C0D45463BE96AB15EE0732D19C713027402D72EC8DA8E2967D1610C8998AED07' = 'V18 Local RC2'
+        'EB784F109BCA582BB385A93950FC394E65A715FED30AEC93B691C26B677BF162' = 'V18 Local RC2 SOAK-02'
     }
+    $installedRelease = $releases[$manifestHash]
+    if (!$installedRelease) {
+        throw "The planner does not recognize the installed package. Manifest SHA-256: $manifestHash. If you have just installed a new package, add this hash to `$releases in Launch-DestinationJump.ps1."
+    }
+    if ($V18ProductionSuccessor -and $installedRelease -notlike 'V18*') { throw "The V18 planner needs an installed V18 package. Found $installedRelease." }
+    if ($releaseName -ceq 'V17.1' -and $installedRelease -cne 'V17.1 Local RC3') { throw "The legacy planner needs V17.1 Local RC3. Found $installedRelease." }
     $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
     foreach ($name in 'TheReachScreensaver.exe','DESTINATION-JUMPS.json','docs/route.json',
         'docs/owner-testing-endpoints.json','docs/timing-v17.1.example.json','dist/index.html',
         'dist/reach-kernel/index.json','dist/reach-kernel/positions.bin') {
         $entry = @($manifest.Files | Where-Object Path -CEQ $name)
         if ($entry.Count -ne 1 -or (Get-FileHash -LiteralPath (Join-Path $installed $name)).Hash -cne $entry[0].SHA256) {
-            throw "V17.1 installed file mismatch: $name"
+            throw "The installed $installedRelease file does not match its manifest: $name"
         }
         if ($name -eq 'TheReachScreensaver.exe') { $exeHash = $entry[0].SHA256 }
     }
     if ((Get-FileHash -LiteralPath (Join-Path $universeRepo 'src/reach/ReachTimingDefaults.json')).Hash -cne
         ($manifest.Files | Where-Object Path -CEQ 'docs/timing-v17.1.example.json').SHA256) {
-        throw 'Universe timing defaults do not match V17.1.'
+        throw "Universe timing defaults do not match the installed $installedRelease package."
     }
     $timingPath = Join-Path $localData 'TheReachScreensaver\timing-v17.1.json'
     $node = (Get-Command node.exe -ErrorAction Stop).Source
@@ -597,7 +610,7 @@ try {
                 $nameFormC = [string]::Equals(([string]$installedName).Normalize([Text.NormalizationForm]::FormC), ([string]$itineraryName).Normalize([Text.NormalizationForm]::FormC), [StringComparison]::Ordinal)
                 $nameFormD = [string]::Equals(([string]$installedName).Normalize([Text.NormalizationForm]::FormD), ([string]$itineraryName).Normalize([Text.NormalizationForm]::FormD), [StringComparison]::Ordinal)
                 $report = @(
-                    'V17.1 token diagnostic. The comparison failed on the first D-H stop below. Later stops were not compared.'
+                    "$releaseName token diagnostic. The comparison failed on the first D-H stop below. Later stops were not compared."
                     ('PowerShell={0} edition={1}' -f $PSVersionTable.PSVersion, $PSVersionTable.PSEdition)
                     ('Culture={0} UICulture={1}' -f (Get-Culture).Name, (Get-UICulture).Name)
                     ('WorkingDirectory={0}' -f (Get-Location).Path)
@@ -626,12 +639,12 @@ try {
                     ('name -cne={0} id -cne={1} token -cne={2} fromSupported -ne={3}' -f $(if ($record) { $record.name -cne $stop.registryName } else { $true }), $(if ($record) { $record.id -cne $stop.id } else { $true }), $(if ($record) { $record.token -cne $stop.token } else { $true }), $(if ($record) { $record.fromSupported -ne $stop.fromSupported } else { $true }))
                     ('name ordinalEqual={0} nfcEqual={1} nfdEqual={2}' -f $nameOrdinal, $nameFormC, $nameFormD)
                 ) -join "`r`n"
-                $diagnosticPath = Join-Path $hostRepo 'artifacts\destination-jump\v17.1-token-diagnostic.txt'
+                $diagnosticPath = Join-Path $hostRepo 'artifacts\destination-jump\planner-token-diagnostic.txt'
                 [void][IO.Directory]::CreateDirectory((Split-Path -Parent $diagnosticPath))
                 [IO.File]::WriteAllText($diagnosticPath, $report + "`r`n", [Text.UTF8Encoding]::new($false))
-                throw "V17.1 token mismatch for $($stop.id): $failedProperties.`r`n$report`r`nDiagnostic file: $diagnosticPath"
+                throw "$releaseName token mismatch for $($stop.id): $failedProperties.`r`n$report`r`nDiagnostic file: $diagnosticPath"
             }
-            throw "V17.1 token mismatch for $($stop.id): $failedProperties."
+            throw "$releaseName token mismatch for $($stop.id): $failedProperties."
         }
     }
     if (-not ($V18Integration -or $V18ProductionSuccessor)) {
@@ -657,9 +670,9 @@ try {
         $jumpPackage = Join-Path $plannerRoot 'planner-host'
         $integrationEnsurer = Join-Path $PSScriptRoot 'ensure-integration-planner.mjs'
     } elseif ($V18ProductionSuccessor) {
-        $jumpBuild = 'reach-v18-production-candidate-stabilization-04'
-        $plannerRoot = Join-Path $hostRepo 'artifacts\v18-production-candidate'
-        $jumpPackage = Join-Path $plannerRoot 'planner-host'
+        $jumpBuild = 'V18 planner'
+        $plannerRoot = Join-Path $hostRepo 'artifacts\v18-planner'
+        $jumpPackage = Join-Path $plannerRoot 'host'
         $productionEnsurer = Join-Path $PSScriptRoot 'ensure-production-planner.mjs'
     } elseif ($NearEarthCandidate) {
         # Uncommitted ISS/Hubble placement candidate, prebuilt by build-near-earth-candidate.mjs. RC1's bundle is unused.
@@ -690,7 +703,7 @@ try {
     }
 } catch {
     if (-not ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest -or $PSBoundParameters.ContainsKey('StagedToken'))) {
-        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'V17.1 Destination Planner') | Out-Null
+        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, $plannerTitle) | Out-Null
     }
     throw
 }
@@ -730,29 +743,16 @@ function Initialize-PlannerPackage {
         return
     }
     if ($V18ProductionSuccessor) {
-        if (!(Test-Path -LiteralPath (Join-Path $jumpPackage 'PRODUCTION-PLANNER-MANIFEST.json'))) {
-            $ensureOutput = & $node $productionEnsurer --quiet 2>&1 | Out-String
-            if ($LASTEXITCODE) {
-                throw "V18 production successor planner packaging failed.`r`n$ensureOutput"
-            }
+        if ($status) {
+            $status.Text = 'Checking the renderer. It is rebuilt if Universe has changed.'
+            [System.Windows.Forms.Application]::DoEvents()
         }
-        $manifestPathProduction = Join-Path $jumpPackage 'PRODUCTION-PLANNER-MANIFEST.json'
-        if (!(Test-Path -LiteralPath $manifestPathProduction)) {
-            throw 'The production planner host is missing PRODUCTION-PLANNER-MANIFEST.json after packaging.'
-        }
-        $manifestProduction = Get-Content -LiteralPath $manifestPathProduction -Raw | ConvertFrom-Json
-        if ($manifestProduction.buildId -cne 'reach-v18-production-candidate-stabilization-04') {
-            throw "Incompatible production planner host build id: $($manifestProduction.buildId)."
-        }
-        $installedExeHash = ($manifest.Files | Where-Object Path -CEQ 'TheReachScreensaver.exe').SHA256
-        if ($manifestProduction.exeHash -cne $installedExeHash -or
-            (Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $installedExeHash -or
-            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/index.html') -PathType Leaf) -or
-            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-kernel/positions.bin') -PathType Leaf) -or
-            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/bootes-void/field.bin') -PathType Leaf) -or
-            !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/reach-survey/coma-cluster/field.bin') -PathType Leaf) -or
-            (Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/cmb-journey') -PathType Container)) {
-            throw 'The production planner host failed post-build verification (executable, bundle, kernel, or survey packs).'
+        # Compares the host with the current Universe files on every launch and rebuilds it when they differ. No fallback to an older build.
+        $null = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList @($productionEnsurer, $universeRepo)
+        if ($LASTEXITCODE) { throw "Could not build the V18 planner from Universe.`r`n$script:processError" }
+        $hostManifest = Get-Content -LiteralPath (Join-Path $jumpPackage 'PRODUCTION-PLANNER-MANIFEST.json') -Raw | ConvertFrom-Json
+        if ($hostManifest.exeHash -cne $exeHash -or (Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $exeHash) {
+            throw 'The V18 planner host does not match the installed executable.'
         }
         return
     }
@@ -786,7 +786,7 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
     $start.UseShellExecute = $false
     $start.WorkingDirectory = $hostFolder
     $reviewToken = [int]$authored[0].token
-    if ($V18Integration -and $reviewToken -gt 249) { $reviewToken = 1 }
+    if (($V18Integration -or $V18ProductionSuccessor) -and $reviewToken -gt 249) { $reviewToken = 1 }
     $start.Arguments = "--reach-dev-astronomy /w $reviewToken $direction"
     foreach ($key in @($start.EnvironmentVariables.Keys)) {
         if ($key -match '^(REACH_|WEBVIEW2_|VITE_REACH_)') { $start.EnvironmentVariables.Remove($key) }
@@ -907,7 +907,7 @@ if ($ValidateOnly) {
     if ($V18Integration) {
         Write-Output "Loaded $($stops.Count) integration destinations (jump registry $($itinerary.jumpStopCount)). Verified $jumpBuild."
     } elseif ($V18ProductionSuccessor) {
-        Write-Output "Loaded $($stops.Count) production successor destinations (jump registry $($itinerary.jumpStopCount)). Verified $jumpBuild."
+        Write-Output "Loaded $($stops.Count) V18 destinations. Verified installed $installedRelease and the planner host built from Universe."
     } else {
         Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Verified installed $jumpBuild and $($pins.Count) preferred revisions."
     }
@@ -917,13 +917,7 @@ if ($ValidateOnly) {
 
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
-$form.Text = if ($V18Integration) {
-    'The Reach - Destination Planner [V18 INTEGRATION]'
-} elseif ($V18ProductionSuccessor) {
-    'The Reach - Destination Planner [V18 PRODUCTION SUCCESSOR]'
-} elseif ($NearEarthCandidate) {
-    'The Reach V17.1 - Destination Planner [NEAR-EARTH CANDIDATE]'
-} else { 'The Reach V17.1 - Destination Planner' }
+$form.Text = $plannerTitle
 $form.ClientSize = [System.Drawing.Size]::new(560, 654)
 $form.StartPosition = 'CenterScreen'
 $form.FormBorderStyle = 'FixedDialog'
@@ -1161,7 +1155,9 @@ $launchQueue.SetBounds(330, 398, 140, 34)
 $form.Controls.Add($launchQueue)
 
 $status = [System.Windows.Forms.Label]::new()
-$status.Text = "Isolated $jumpBuild jumps. First launch builds the planner bundle. Move the mouse or press a key to exit fullscreen."
+$status.Text = if ($V18ProductionSuccessor) {
+    "Installed: $installedRelease. Each launch uses the current Universe files. The first launch after a change rebuilds the renderer. Move the mouse or press a key to exit fullscreen."
+} else { "Isolated $jumpBuild jumps. First launch builds the planner bundle. Move the mouse or press a key to exit fullscreen." }
 $status.SetBounds(20, 589, 520, 60)
 $form.Controls.Add($status)
 
@@ -1233,7 +1229,7 @@ function Refresh-RecipeReview {
     Update-CmbControls
     if (!$target) { return }
     foreach ($recipe in $target.revisions) {
-        $label = if ($recipe.integrationPreferred) { 'integration preferred' } elseif ($recipe.production) { 'V17.1 preferred' } else { $recipe.status }
+        $label = if ($recipe.integrationPreferred) { 'integration preferred' } elseif ($recipe.production) { "$releaseName preferred" } else { $recipe.status }
         [void]$recipeBox.Items.Add("$($recipe.key) - $label ($($recipe.channel))")
     }
     foreach ($direction in 'outbound','inbound') {
@@ -1477,7 +1473,7 @@ function Start-DestinationTest($isQueue) {
         $status.Text = "Launched test process $($process.Id). Move the mouse or press a key to exit."
     } catch {
         $status.Text = 'Launch failed.'
-        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'V17.1 Destination Planner') | Out-Null
+        [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, $plannerTitle) | Out-Null
     } finally { $launch.Enabled = $true; $launchQueue.Enabled = $true }
 }
 $launch.Add_Click({ Start-DestinationTest $false })
@@ -1537,7 +1533,7 @@ if ($UiSelfTest) {
         if ($reviewTarget) {
             Select-PlannerStop $toBox $reviewTarget.id
             if (!$reviewLaunch.Enabled -or $recipeBox.Items.Count -ne $reviewTarget.revisions.Count -or
-                $recipeBox.Items[0] -cnotmatch '^comet-67p@3 ' -or
+                !$recipeBox.Items[0].StartsWith("$($reviewTarget.revisions[0].key) - $releaseName preferred") -or
                 $approachBox.Items.Count -ne 2 -or $approachBox.Items[1] -cnotmatch '\(inbound\)$') {
                 throw 'Selecting a review destination failed to populate its revisions or approaches.'
             }
@@ -1574,7 +1570,7 @@ if ($UiSelfTest) {
         if ($queue.Count -ne 1) { throw 'Remove did not update the queue.' }
         $clearQueueButton.PerformClick()
         $roots = @()
-        foreach ($index in 0..249) {
+        foreach ($index in 0..($stops.Count - 1)) {
             $source = if ($index -eq 0) { '2' } else { '0' }
             $plan = New-StagedStartInfo $ordered[[int]$source] @([string]$index) 2 $false
             $root = $plan.EnvironmentVariables['REACH_STAGED_JUMP_ROOT']
@@ -1587,19 +1583,19 @@ if ($UiSelfTest) {
             $roots += $root
         }
         $plan = New-StagedStartInfo $ordered[2] @('230','249','0') 120 $true
-        if ($plan.Arguments -cne '--reach-dev-queue 2 230,249,0 120 /s') { throw 'Incorrect V17.1 queue.' }
-        foreach ($bad in @(@('0'), @('2','2'), @('250'), @('v17-stage1:l-test'))) {
+        if ($plan.Arguments -cne '--reach-dev-queue 2 230,249,0 120 /s') { throw "Incorrect $releaseName queue." }
+        foreach ($bad in @(@('0'), @('2','2'), @([string]$stops.Count), @('v17-stage1:l-test'))) {
             $rejected = $false
             try { $null = New-StagedStartInfo $ordered[0] $bad 8 $true } catch { $rejected = $true }
             if (!$rejected) { throw "Unexpectedly accepted queue $bad." }
         }
-        Write-Output "PASS $jumpBuild isolated launch plans for tokens 0-249 and queue"
+        Write-Output "PASS $jumpBuild isolated launch plans for tokens 0-$($stops.Count - 1) and queue"
         if ($queue.Count -ne 0 -or $queueBox.Items.Count -ne 0) { throw 'Clear did not empty the queue.' }
         foreach ($target in $stops) {
             Select-PlannerStop $toBox $target.id
             $review = $itinerary.review | Where-Object id -CEQ $target.id
-            if ($review -and ($recipeBox.SelectedIndex -ne 0 -or !$recipeBox.SelectedItem.StartsWith($review.revisions[0].key + ' - V17.1 preferred'))) {
-                throw "Missing preferred V17.1 recipe for $($target.id)."
+            if ($review -and ($recipeBox.SelectedIndex -ne 0 -or !$recipeBox.SelectedItem.StartsWith($review.revisions[0].key + " - $releaseName preferred"))) {
+                throw "Missing preferred $releaseName recipe for $($target.id)."
             }
             $addQueueButton.PerformClick()
             if ($queue[$queue.Count - 1].Id -ne $target.id -or $queue[$queue.Count - 1].Token -ne $target.token) {

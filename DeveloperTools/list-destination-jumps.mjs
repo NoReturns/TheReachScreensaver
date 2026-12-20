@@ -155,7 +155,7 @@ if (timingPath && existsSync(timingPath)) {
     const json = readFileSync(timingPath, 'utf8').replace(/^\uFEFF/, '');
     timer?.replace(json);
     timing = JSON.parse(json);
-  } catch (error) { console.error('Using V17.1 timing defaults:', error.message); }
+  } catch (error) { console.error('Using bundled timing defaults:', error.message); }
 }
 
 const labels = { iss: 'ISS', jwst: 'JWST', newhorizons: 'New Horizons', pioneer10: 'Pioneer 10',
@@ -200,7 +200,7 @@ const review = stops.flatMap(stop => {
       });
     }
   }
-  const pin = !successorRoute ? timer?.selectRecipe(stop.id) : null;
+  const pin = integration ? null : timer?.selectRecipe(stop.id);
   if (pin) {
     const preferred = revisions.get(pin.revision);
     if (!preferred || preferred.key !== recipes.recipeKey(pin)) throw new Error('Missing preferred recipe ' + stop.id);

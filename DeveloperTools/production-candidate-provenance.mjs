@@ -1,8 +1,8 @@
 // Provenance inputs for the V18 production successor web bundle and staged native host.
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { relative, resolve, sep } from 'node:path';
 import {
   digestRecord,
   distSurveyHashes,
@@ -31,6 +31,7 @@ function productionToolingDigest(repo) {
 function plannerToolingDigest(repo) {
   const files = [
     'DeveloperTools/build-production-planner.mjs',
+    'DeveloperTools/ensure-production-planner.mjs',
     'DeveloperTools/build-destination-planner.mjs',
     'DeveloperTools/list-destination-jumps.mjs',
     'DeveloperTools/production-candidate-provenance.mjs',
@@ -81,28 +82,40 @@ export function productionNativeDigest(inputs) {
   return digestRecord({ ...inputs, referenceBundle: undefined });
 }
 
-export async function productionPlannerInputs(repo, web, exeHash, timingJson, referenceDist) {
-  const survey = await distSurveyHashes(referenceDist);
-  const manifestPath = resolve(repo, 'artifacts/v18-production-candidate/web/PRODUCTION-CANDIDATE-MANIFEST.json');
-  const webPackageDigest = existsSync(manifestPath) ? readJson(manifestPath).packageDigest : null;
+/** Content digest of every file under the given files and folders, independent of commits and timestamps. */
+export function treeDigest(root, rels) {
+  const files = [];
+  const walk = path => {
+    if (!statSync(path).isDirectory()) files.push(path);
+    else for (const name of readdirSync(path)) walk(resolve(path, name));
+  };
+  for (const rel of rels) walk(resolve(root, rel));
+  const hash = createHash('sha256');
+  for (const path of files.map(f => relative(root, f).split(sep).join('/')).sort())
+    hash.update(path + '\0').update(readFileSync(resolve(root, path))).update('\0');
+  return hash.digest('hex');
+}
+
+/** Generated planner host. It is rebuilt in place and is never acceptance evidence. */
+export const plannerRoot = repo => resolve(repo, 'artifacts/v18-planner');
+/** Kernel, survey and mesh packs that the renderer needs. The planner takes them from the installed package. */
+export const plannerPacks = ['reach-kernel', 'reach-smallbodies', 'reach-survey'];
+
+/** Everything that changes what the planner shows, including uncommitted Universe source and texture edits. */
+export function productionPlannerInputs(repo, web, exeHash, timingJson, installedDist) {
   return {
-    schema: 'reach.v18-production-planner-host.v1',
+    schema: 'reach.v18-production-planner-host.v2',
     buildId: expectedBuildId,
-    screensaverHead: gitHead(resolve(repo, '.')),
-    universeHead: gitHead(web),
-    universeReachDigest: universeReachDigest(web),
+    universeDigest: treeDigest(web, ['src', 'public', 'index.html', 'vite.config.ts', 'package-lock.json']),
     toolingDigest: plannerToolingDigest(repo),
-    webPackageDigest,
     exeHash,
     timingDigest: hashText(timingJson),
-    referenceBundle: referenceDist,
-    survey,
-    kernel: kernelDigest(repo),
+    packs: treeDigest(installedDist, plannerPacks),
   };
 }
 
 export function productionPlannerDigest(inputs) {
-  return digestRecord({ ...inputs, referenceBundle: undefined });
+  return digestRecord(inputs);
 }
 
 export function manifestCurrent(manifest, expectedDigest) {

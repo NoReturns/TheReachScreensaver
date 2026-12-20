@@ -6,6 +6,7 @@ import { resolve } from 'node:path';
 import {
   expectedBuildId,
   manifestCurrent,
+  plannerRoot,
   productionBundleDigest,
   productionBundleInputs,
   productionNativeDigest,
@@ -29,11 +30,9 @@ function runList(args) {
   }));
 }
 
-if (!existsSync(resolve(repo, 'artifacts/v18-production-candidate/native-host/PAYLOAD-SHA256.json'))) {
-  execFileSync(process.execPath, [resolve(import.meta.dirname, 'ensure-production-planner.mjs'), '--quiet'], {
-    cwd: repo, stdio: 'pipe', maxBuffer: 1 << 28,
-  });
-}
+execFileSync(process.execPath, [resolve(import.meta.dirname, 'ensure-production-planner.mjs')], {
+  cwd: repo, stdio: 'pipe', maxBuffer: 1 << 28,
+});
 
 let successor;
 try {
@@ -83,11 +82,11 @@ try {
 } catch (e) { fail('web_manifest_provenance', e.message); }
 
 try {
-  const host = resolve(repo, 'artifacts/v18-production-candidate/planner-host');
+  const host = resolve(plannerRoot(repo), 'host');
   const timingJson = execFileSync(process.execPath,
     [listScript, web, '--planner', '--production-successor', '--validate'],
     { cwd: web, encoding: 'utf8', maxBuffer: 1 << 28 });
-  const expected = productionPlannerDigest(await productionPlannerInputs(repo, web, exeHash, timingJson, webDist));
+  const expected = productionPlannerDigest(productionPlannerInputs(repo, web, exeHash, timingJson, resolve(installed, 'dist')));
   const manifest = readJson(resolve(host, 'PRODUCTION-PLANNER-MANIFEST.json'));
   assert.equal(manifest.packageDigest, expected);
   assert.equal(manifest.plannerStopCount, 259);

@@ -7,7 +7,7 @@ import { pathToFileURL } from 'node:url';
 // path disables LOCAL_171. Adapt only the private planner build, never the checkout.
 export function plannerTransform(code, id, timing) {
   function change(before, after) {
-    if (code.split(before).length !== 2) throw new Error('V17.1 planner source mismatch: ' + before);
+    if (code.split(before).length !== 2) throw new Error('The planner no longer matches Universe source: ' + before);
     code = code.replace(before, () => after);
   }
   if (id.endsWith('/src/main.ts')) {
@@ -33,10 +33,12 @@ export function plannerTransform(code, id, timing) {
     change('if (maintenance) {', 'if (maintenance && queue.some(token => !/^\\d+$/.test(token))) {');
     change('if (!isExpeditionTimingRoute(route.id)', 'if ((!route.planner && !isExpeditionTimingRoute(route.id))');
     change('reachDevelopmentJourneyKey(route);', 'if (!route.planner) reachDevelopmentJourneyKey(route);');
-    change('import { reachDevelopmentJourneyKey,', 'import { REACH_LOCAL_ROUTE_ID, reachDevelopmentJourneyKey,');
+    if (!/import \{[^}]*\bREACH_LOCAL_ROUTE_ID\b[^}]*\}/.test(code)) change('import { reachDevelopmentJourneyKey,', 'import { REACH_LOCAL_ROUTE_ID, reachDevelopmentJourneyKey,');
     change('routeId: this.route.id,', 'routeId: this.route.planner ? REACH_LOCAL_ROUTE_ID : this.route.id,');
     change('canHoldTimingEndpoint(recipe, this.route.id)', 'canHoldTimingEndpoint(recipe, this.route.planner ? REACH_LOCAL_ROUTE_ID : this.route.id)');
-    change("this.resolveTiming('cruise') ??", "(this.route.planner ? undefined : this.resolveTiming('cruise')) ??");
+    // SOAK-02 moved cruise timing to the departure boundary. Keep the V17.1 form for the legacy planner.
+    if (code.includes("this.resolveTiming('cruise') ??")) change("this.resolveTiming('cruise') ??", "(this.route.planner ? undefined : this.resolveTiming('cruise')) ??");
+    else change('flightDuration = this.expeditionTiming', 'flightDuration = this.expeditionTiming && !this.route.planner');
   } else if (id.endsWith('/src/reach/ReachExpeditionTiming.ts')) {
     // Arbitrary jumps have no authored directed-leg entry. Keep destination rules.
     change("check(pair === undefined || leg, 'directed leg ' + pair);",
