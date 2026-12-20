@@ -10,6 +10,60 @@ import { directorFixture, read, web } from './reach-timing-fixture.mjs';
 
 const [kernelDir, controlRoot, output, worker] = process.argv.slice(2);
 const CLAMP_ALTITUDE = 6371 * 0.005;
+/**
+ * VISUAL-02 Pass 06A moved JWST from the Sun-Earth line to its real orbit and reframed it. These turn the control's
+ * records into what that change alone should give. Expected values are stated here, not read from Reach code, and
+ * everything else must still match the control exactly.
+ */
+const JWST = { arrivalKm: 4.5 * 0.011 * 0.75 * 8, sweepRad: 1.8 * Math.PI / 180, fitKm: 120_000,
+  /** Distance from Earth, JPL Horizons target -170: [JD TDB, km]. */
+  horizons: [[2461377.5, 1699776], [2461379.5, 1698936]] };
+function expectJwst(control, candidate) {
+  assert.equal(candidate.length, control.length);
+  let label, extraKm = 0, legExtraKm = 0, legs = 0, arrivals = 0;
+  const expected = control.map((old, i) => {
+    const now = candidate[i], want = structuredClone(old);
+    // Planner records restart the distance for each labelled route.
+    if (old.label !== label) { label = old.label; extraKm = legExtraKm = 0; }
+    if (old.destinationId === 'jwst' && old.kind === 'cruise') {
+      arrivals++;
+      assert.ok(Math.abs(now.endDistance / JWST.arrivalKm - 1) < 1e-9, 'JWST framing distance');
+      want.endDistance = now.endDistance;
+      delete want.rollDelta; // Its view sets its own up direction.
+    }
+    const leg = old.odometer.leg;
+    if (!leg) { extraKm += legExtraKm; legExtraKm = 0; } // The leg has been completed.
+    // Voyage legs use the astronomical snapshot, which was already right and must not change. Planner legs use the model.
+    if (leg?.distanceKm !== undefined && !leg.snapshot && (leg.fromId === 'jwst' || leg.toId === 'jwst')) {
+      legs++;
+      const km = now.odometer.leg.distanceKm, [before, after] = [0, 1].map(k =>
+        JWST.horizons[JWST.horizons.findIndex(([jd]) => jd > leg.departureJd) - 1 + k]);
+      const truth = before[1] + (after[1] - before[1]) * (leg.departureJd - before[0]) / (after[0] - before[0]);
+      assert.ok(Math.abs(km - truth) < JWST.fitKm, `JWST leg is ${km} km; Horizons gives ${truth}`);
+      want.odometer.leg.distanceKm = km;
+      legExtraKm = km - leg.distanceKm;
+    }
+    if (extraKm) {
+      assert.ok(Math.abs(now.odometer.completedKm - old.odometer.completedKm - extraKm) < 1e-3, 'distance total ' + old.label);
+      want.odometer.completedKm = now.odometer.completedKm;
+    }
+    return want;
+  });
+  assert.ok(arrivals > 0, 'JWST was visited');
+  if (control[0].label) assert.ok(legs > 0, 'JWST legs were compared');
+  return expected;
+}
+function expectArrival(old, now) {
+  // Added to every checkpoint after the control, by the cosmic finale.
+  const want = { ...structuredClone(old), cosmicFinale: { latchRoundTrip: 0 } };
+  if (old.destinationId !== 'jwst') return want;
+  assert.equal(now.camera.rollQuarterTurns, 0);
+  assert.ok(Math.abs(now.camera.autoOrbit * now.phase.duration / JWST.sweepRad - 1) < 1e-9, 'JWST sweep');
+  // The worker checks the pose itself beside the craft.
+  for (const key of ['position', 'orientation', 'autoOrbit', 'rollQuarterTurns']) want.camera[key] = now.camera[key];
+  return want;
+}
+
 if (!worker) {
   mkdirSync(output, { recursive: true });
   const run = (name, root) => {
@@ -20,12 +74,17 @@ if (!worker) {
   const control = run('control', controlRoot);
   const candidate = run('candidate');
   // Navigation, odometer, epochs, seeds, timing selections and phase order must match the control exactly.
-  assert.deepEqual(candidate.science, control.science);
-  assert.deepEqual(candidate.plannerScience, control.plannerScience);
-  assert.deepEqual(candidate.unaffected, control.unaffected);
+  // Only JWST's own corrected geometry is expected to differ; see expectJwst.
+  assert.deepEqual(candidate.science, expectJwst(control.science, candidate.science));
+  assert.deepEqual(candidate.plannerScience, expectJwst(control.plannerScience, candidate.plannerScience));
+  assert.deepEqual(candidate.unaffected, control.unaffected.map((old, i) => expectArrival(old, candidate.unaffected[i])));
   const rows = candidate.approaches.map((c, i) => {
     const b = control.approaches[i];
-    assert.deepEqual([c.leg, c.config, c.jd, c.cruiseSeconds], [b.leg, b.config, b.jd, b.cruiseSeconds]);
+    assert.deepEqual([c.leg, c.config, c.cruiseSeconds], [b.leg, b.config, b.cruiseSeconds]);
+    // Epochs are searched for a wanted geometry, so leaving JWST they may move: within the same Hubble orbit, or for
+    // its highest latitude, within the year searched.
+    if (c.leg.startsWith('jwst>')) assert.ok(Math.abs(c.jd - b.jd) < (c.config === 'high-latitude' ? 366 : 0.0661), 'epoch ' + c.config);
+    else assert.equal(c.jd, b.jd);
     assert.equal(c.clampFrames, 0, c.leg + ' ' + c.config);
     assert.ok(c.minUnclampedKm >= c.orbitAltitudeKm - 1, 'below orbit ' + c.leg);
     return { leg: c.leg, config: c.config, separationDeg: c.separationDeg, latitudeDeg: c.latitudeDeg, jd: c.jd,
@@ -363,6 +422,12 @@ for (const [id, direction] of [['jwst', 'outbound'], ['mars', 'outbound'], ['jws
   if (run.director.capture().odometer.leg.fromId === 'hubble') assert.ok(!offsetOf(run, 'hubble'));
   while (run.director.capture().destinationId !== id || run.camera.autopilot) step(run, DT);
   for (let i = 0; i < 40; i++) step(run, DT);
+  if (id === 'jwst' && isCandidate) {
+    const craft = sol(run).get('jwst'), away = craft.position.clone().sub(V(run));
+    assert.ok(Math.abs(away.length() / JWST.arrivalKm - 1) < 1e-4, 'JWST observing distance');
+    const ahead = away.clone().set(0, 0, -1).applyQuaternion(run.camera.quaternion);
+    assert.ok(ahead.angleTo(away) < 1e-4, 'JWST is centred');
+  }
   const { nearEarthPlacements, ...rest } = capture(run);
   assert.equal(nearEarthPlacements, undefined);
   unaffected.push(rest);

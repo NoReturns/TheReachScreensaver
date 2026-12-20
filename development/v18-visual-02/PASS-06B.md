@@ -1,6 +1,6 @@
 # REACH-V18-VISUAL-02: Pass 06B, spacecraft materials
 
-Status: implemented, awaiting owner review. Nothing installed or pushed. Universe commit: `039de20`, on top of 06A.
+Status: visually accepted by the owner on December 20, 2026, from captures. Native checks remain (NATIVE-01 in the roadmap). Nothing installed or pushed. Universe commit: `039de20`, on top of 06A.
 
 The five existing NASA models are kept, with no new assets.
 
@@ -32,5 +32,5 @@ small differences as noise. Memory and the owner's ordinary desktop workload wer
 ## Validation
 
 Type check clean. The spacecraft, journey, framing, persistence, visual-asset and destination tests pass on the final code; the
-full production cycle was run on 06A. Planner validation loads 259 destinations and passes all 28,749 routes. ISS and Hubble
+full production cycle was repeated on it: 250 destinations, 498 legs, 2,573 restorations. Planner validation loads 259 destinations and passes all 28,749 routes. ISS and Hubble
 were recaptured and their materials are untouched. Not checked: several displays together, and native fullscreen.

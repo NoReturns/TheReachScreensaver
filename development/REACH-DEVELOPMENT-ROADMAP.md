@@ -391,6 +391,10 @@ Carry these into the release notes of the first production release that contains
   owner chooses to reset the journey. It is never discarded or overwritten; `test-reach-legacy-inbound-journey.mjs`
   checks this. Accepted by the owner on December 20, 2026.
 
+- **New Horizons is drawn with the Pioneer model** (for the 2.0 release notes). Its shape is therefore wrong: the real
+  craft is a flat triangular body with one power source at its side. Its position, pointing and light are its own,
+  and the card says the model is representative. A correct model would remove this limitation.
+
 ### V18 release preparation, open items
 
 - **RIGHTS-01, Mercury map terms.** Open; resolve before any release, free or paid. The bundled Mercury map comes from NASA
@@ -451,6 +455,11 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
   `5d336bb`, before that pass. Neither has been diagnosed, so a product fault is not ruled out.
 - **PERF-01, stall when the Moon first comes into view.** On a flight from Earth to JWST, one frame took about 140 ms,
   or 260 ms with an empty shader cache, at 2560 x 1440. It is the Moon's shader and 4K map loading when first drawn.
+
+- **NATIVE-01, spacecraft on the owner's monitors (VISUAL-02 Pass 06).** Needs a session the owner authorizes. Check on
+  one display and across all of them: framing with the longer lens on JWST, Juno and Parker, the same camera on every
+  display, and frame times and memory on the ordinary desktop. The owner also judges there whether some craft look too
+  small and whether Juno is too dark over a full turn. No size or brightness change before that.
 
 Exit condition for TEST-01 to TEST-07: each passes, or is retired with a recorded reason, before
 the next production release. VISUAL-02 did not cause them: TEST-01 to TEST-03 fail
