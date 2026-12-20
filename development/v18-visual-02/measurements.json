@@ -1,0 +1,2159 @@
+{
+ "universe": "64dcbd2",
+ "viewport": "2560x1440 DPR 1",
+ "date": "2026-12-20",
+ "discBrightness8bit": {
+  "eris": {
+   "p1": 216,
+   "p50": 222,
+   "p99": 238
+  },
+  "haumea": {
+   "p1": 209,
+   "p50": 217,
+   "p99": 222
+  },
+  "mercury": {
+   "p1": 154,
+   "p50": 173,
+   "p99": 187
+  },
+  "neptuneMeanRGB": [
+   112,
+   161,
+   226
+  ],
+  "uranusMeanRGB": [
+   195,
+   219,
+   222
+  ],
+  "titanMeanRGB": [
+   216,
+   199,
+   164
+  ],
+  "venusMeanRGB": [
+   212,
+   209,
+   199
+  ]
+ },
+ "mapShiftVersusBundledDeg": {
+  "enceladus": 175,
+  "rhea": 179.5,
+  "dione": 177.75,
+  "tethys": 180.5,
+  "europa": 178,
+  "io": -0.75
+ },
+ "maps": [
+  {
+   "body": "callisto",
+   "kind": "basic",
+   "file": "reach-callisto-jpl.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 216624,
+   "sha256": "9659f85b76d5cb90cb709b32f3282f3ca94199be4d8b3b159d7d373a1887551c",
+   "seamStep": 13.1,
+   "neighbourStep": 10.57,
+   "ratio": 1.2,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 9
+  },
+  {
+   "body": "deimos",
+   "kind": "basic",
+   "file": "reach-deimos-jpl.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 71976,
+   "sha256": "e8902c5b34e634c5146e5d8d2bf352bb5f45181c715ed15644edb5f009826ed6",
+   "seamStep": 41.7,
+   "neighbourStep": 1.82,
+   "ratio": 22.9,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 3
+  },
+  {
+   "body": "phobos",
+   "kind": "basic",
+   "file": "reach-phobos-jpl.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 138689,
+   "sha256": "84eb21c08626a0558d1e88ccb666bd1e914606146423f9ebcf6c09953d7543af",
+   "seamStep": 31.6,
+   "neighbourStep": 5.29,
+   "ratio": 6.0,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 17
+  },
+  {
+   "body": "mimas",
+   "kind": "basic",
+   "file": "reach-mimas-jpl.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 111227,
+   "sha256": "c854a36beffc806bf1b86700f427c37d19f20f74e8e6275be2b4568e6c175a39",
+   "seamStep": 9.5,
+   "neighbourStep": 5.76,
+   "ratio": 1.6,
+   "unobservedAreaPct": 0.5,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 22
+  },
+  {
+   "body": "ganymede",
+   "kind": "basic",
+   "file": "reach-ganymede-jpl.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 183557,
+   "sha256": "626302a877528d7eab74f4229f6c7249fffc91be8e28e8edc040433aca98cc6d",
+   "seamStep": 24.1,
+   "neighbourStep": 8.39,
+   "ratio": 2.9,
+   "unobservedAreaPct": 0.1,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 10
+  },
+  {
+   "body": "rhea",
+   "kind": "basic",
+   "file": "reach-rhea-jpl.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 99961,
+   "sha256": "8dd523b908012edfcb52f03e37d54bc1358f75bd1e1c04cf6223a71f2c82624c",
+   "seamStep": 1.1,
+   "neighbourStep": 3.38,
+   "ratio": 0.3,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 26
+  },
+  {
+   "body": "enceladus",
+   "kind": "basic",
+   "file": "reach-enceladus-jpl.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 101190,
+   "sha256": "224b4510a75dc6554cfb0802507f9f1bb959c52848b8ec9286d4253d417d6dd2",
+   "seamStep": 4.7,
+   "neighbourStep": 4.65,
+   "ratio": 1.0,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 39
+  },
+  {
+   "body": "enceladus",
+   "kind": "enhanced4k",
+   "file": "enceladus-enhanced-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 4839351,
+   "sha256": "065aa51bcce14ab5f7a3d2e6ee8367e8c98049572aca65799e9bfdb695e087d8",
+   "seamStep": 35.9,
+   "neighbourStep": 17.14,
+   "ratio": 2.1,
+   "unobservedAreaPct": 0.4,
+   "colourSpread": 14.3,
+   "smoothBlocksPct": 15
+  },
+  {
+   "body": "iapetus",
+   "kind": "enhanced4k",
+   "file": "iapetus-enhanced-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 2522393,
+   "sha256": "fe8433c1f9253bc47628d4abc83b38737789dc6c8f411cf05b29f5a6d2a5bf69",
+   "seamStep": 2.4,
+   "neighbourStep": 5.11,
+   "ratio": 0.5,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 10.2,
+   "smoothBlocksPct": 23
+  },
+  {
+   "body": "pluto",
+   "kind": "enhanced4k",
+   "file": "pluto-new-horizons-3filter-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 1232024,
+   "sha256": "4784be2fe9629770359781f05711adae3cb663a4cee27691ab2314fe34b713f0",
+   "seamStep": 2.9,
+   "neighbourStep": 1.87,
+   "ratio": 1.5,
+   "unobservedAreaPct": 21.1,
+   "colourSpread": 21.8,
+   "smoothBlocksPct": 31
+  },
+  {
+   "body": "rhea",
+   "kind": "enhanced4k",
+   "file": "rhea-enhanced-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 4390026,
+   "sha256": "a3505f00b89f239b7acb464f1235704b7ae600443af2f1bda1d9c56bb1501d8b",
+   "seamStep": 67.9,
+   "neighbourStep": 14.27,
+   "ratio": 4.8,
+   "unobservedAreaPct": 0.1,
+   "colourSpread": 16.3,
+   "smoothBlocksPct": 14
+  },
+  {
+   "body": "dione",
+   "kind": "enhanced4k",
+   "file": "dione-enhanced-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 3748227,
+   "sha256": "e911f3af4761f54cd5e66005f9a456dcc32fef915ec4ebec8f3fb5b8ed519e73",
+   "seamStep": 6.1,
+   "neighbourStep": 8.67,
+   "ratio": 0.7,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 14.1,
+   "smoothBlocksPct": 15
+  },
+  {
+   "body": "tethys",
+   "kind": "enhanced4k",
+   "file": "tethys-enhanced-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 4041936,
+   "sha256": "9d19158a4a349905d8542296fc5832127f2f9d865369e5480ff93e13f5b9d114",
+   "seamStep": 9.3,
+   "neighbourStep": 11.99,
+   "ratio": 0.8,
+   "unobservedAreaPct": 0.1,
+   "colourSpread": 13.4,
+   "smoothBlocksPct": 17
+  },
+  {
+   "body": "titan",
+   "kind": "enhanced4k",
+   "file": "titan-surface-ir-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 1292471,
+   "sha256": "be406255aa6519a2f91d754f403c1fe882c9140b5813890c2b38305d53ed5fa2",
+   "seamStep": 2.3,
+   "neighbourStep": 1.35,
+   "ratio": 1.7,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 7
+  },
+  {
+   "body": "venus",
+   "kind": "enhanced4k",
+   "file": "venus-radar-synthetic-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 5597781,
+   "sha256": "4e65ff03a6e0c7251176fd0ddfe55e930c65e152b35008fe2c295feaccf56f2a",
+   "seamStep": 10.3,
+   "neighbourStep": 9.97,
+   "ratio": 1.0,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 146.2,
+   "smoothBlocksPct": 15
+  },
+  {
+   "body": "phobos",
+   "kind": "staged4k",
+   "file": "phobos-stooke-photomosaic-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 2445247,
+   "sha256": "ce4315adf88ca91379ee33b64ae52b524ca8f46faf027595da2a1bec9f517acc",
+   "seamStep": 7.5,
+   "neighbourStep": 5.71,
+   "ratio": 1.3,
+   "unobservedAreaPct": 0.1,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 17
+  },
+  {
+   "body": "deimos",
+   "kind": "staged4k",
+   "file": "deimos-stooke-photomosaic-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 1052745,
+   "sha256": "9d9be910e427db156831c4d6ba871d9b99192ace89bce9586e20704b8b13d86d",
+   "seamStep": 1.8,
+   "neighbourStep": 1.06,
+   "ratio": 1.7,
+   "unobservedAreaPct": 0.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 19
+  },
+  {
+   "body": "mimas",
+   "kind": "staged4k",
+   "file": "mimas-cassini-2017-grayscale-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 1814578,
+   "sha256": "474c87f9173f861d8abed409d7599d944b9817b11dd5b4f68bbbd9cc1db09707",
+   "seamStep": 13.2,
+   "neighbourStep": 4.93,
+   "ratio": 2.7,
+   "unobservedAreaPct": 0.1,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 15
+  },
+  {
+   "body": "mercury",
+   "kind": "staged4k",
+   "file": "mercury-enhanced-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 6459738,
+   "sha256": "03254525729f7cf4c1ae4d5d8315c89158c2a8d03781555df0e9511e35a073e8",
+   "seamStep": 8.7,
+   "neighbourStep": 12.43,
+   "ratio": 0.7,
+   "unobservedAreaPct": 0.3,
+   "colourSpread": 66.0,
+   "smoothBlocksPct": 4
+  },
+  {
+   "body": "triton",
+   "kind": "staged4k",
+   "file": "triton-voyager-enhanced-color-4k.jpg",
+   "size": [
+    4096,
+    2048
+   ],
+   "bytes": 1335056,
+   "sha256": "242b5e4e9e730452951fb448a1eb033718047aa68de5153f47831dcab3f2d254",
+   "seamStep": 19.5,
+   "neighbourStep": 2.39,
+   "ratio": 8.2,
+   "unobservedAreaPct": 33.0,
+   "colourSpread": 16.0,
+   "smoothBlocksPct": 38
+  },
+  {
+   "body": "titania",
+   "kind": "staged",
+   "file": "titania-jpl-voyager-native-1440x720.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 64502,
+   "sha256": "cde4432380f44d2cda56c0059ae8ad44b7029bc930aefadf2cbac91379dd41e7",
+   "seamStep": 5.8,
+   "neighbourStep": 1.54,
+   "ratio": 3.8,
+   "unobservedAreaPct": 68.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 0
+  },
+  {
+   "body": "oberon",
+   "kind": "staged",
+   "file": "oberon-jpl-voyager-native-1440x720.jpg",
+   "size": [
+    1440,
+    720
+   ],
+   "bytes": 51214,
+   "sha256": "ed29842e1b1fb96ee9626a62d4ee7bbf53756997ef33b1edda2dbead43383460",
+   "seamStep": 4.5,
+   "neighbourStep": 1.1,
+   "ratio": 4.0,
+   "unobservedAreaPct": 66.0,
+   "colourSpread": 0.0,
+   "smoothBlocksPct": 0
+  }
+ ],
+ "stops": [
+  {
+   "id": "ariel",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 23.3,
+   "cardShown": false,
+   "distanceRadii": 6.36,
+   "discRadiusPx": 243,
+   "phaseDeg": 94,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 86
+    }
+   ]
+  },
+  {
+   "id": "arrokoth",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 48,
+   "cardShown": true,
+   "distanceRadii": 4.34,
+   "discRadiusPx": 355,
+   "phaseDeg": 29,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.012,
+     "offAxisDeg": 147
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 146
+    }
+   ]
+  },
+  {
+   "id": "atlas3i",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 172,
+   "cardShown": true,
+   "distanceRadii": 964100.03,
+   "discRadiusPx": 0,
+   "phaseDeg": 28,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.037,
+     "offAxisDeg": 152
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 153
+    }
+   ]
+  },
+  {
+   "id": "callisto",
+   "stage": "flyby",
+   "atSeconds": 4.1,
+   "holdSeconds": 26.8,
+   "cardShown": false,
+   "distanceRadii": 5.34,
+   "discRadiusPx": 289,
+   "phaseDeg": 52,
+   "map": "reach-callisto-jpl.jpg",
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 4.294,
+     "offAxisDeg": 105
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 128
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 137
+    }
+   ]
+  },
+  {
+   "id": "callisto",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 26.8,
+   "cardShown": false,
+   "distanceRadii": 6.18,
+   "discRadiusPx": 250,
+   "phaseDeg": 51,
+   "map": "reach-callisto-jpl.jpg",
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 4.297,
+     "offAxisDeg": 108
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 129
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 137
+    }
+   ]
+  },
+  {
+   "id": "ceres",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 393.2,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 11,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.206,
+     "offAxisDeg": 169
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.002,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "chariklo",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 154,
+   "cardShown": true,
+   "distanceRadii": 10.25,
+   "discRadiusPx": 151,
+   "phaseDeg": 20,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.03,
+     "offAxisDeg": 160
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 162
+    }
+   ]
+  },
+  {
+   "id": "charon",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 17.8,
+   "cardShown": false,
+   "distanceRadii": 6.77,
+   "discRadiusPx": 228,
+   "phaseDeg": 37,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.015,
+     "offAxisDeg": 143
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 143
+    }
+   ]
+  },
+  {
+   "id": "comet-67p",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 52,
+   "cardShown": true,
+   "distanceRadii": 2.84,
+   "discRadiusPx": 544,
+   "phaseDeg": 49,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.128,
+     "offAxisDeg": 126
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 128
+    }
+   ]
+  },
+  {
+   "id": "deimos",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 26.4,
+   "cardShown": false,
+   "distanceRadii": 5.34,
+   "discRadiusPx": 289,
+   "phaseDeg": 56,
+   "map": "reach-deimos-jpl.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.325,
+     "offAxisDeg": 124
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.005,
+     "offAxisDeg": 99
+    }
+   ]
+  },
+  {
+   "id": "deimos",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 26.4,
+   "cardShown": false,
+   "distanceRadii": 6.2,
+   "discRadiusPx": 249,
+   "phaseDeg": 65,
+   "map": "reach-deimos-jpl.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.325,
+     "offAxisDeg": 115
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.005,
+     "offAxisDeg": 96
+    }
+   ]
+  },
+  {
+   "id": "didymos",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 172,
+   "cardShown": true,
+   "distanceRadii": 12.96,
+   "discRadiusPx": 119,
+   "phaseDeg": 62,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.518,
+     "offAxisDeg": 118
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.004,
+     "offAxisDeg": 69
+    }
+   ]
+  },
+  {
+   "id": "dione",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 26.7,
+   "cardShown": false,
+   "distanceRadii": 6.18,
+   "discRadiusPx": 250,
+   "phaseDeg": 81,
+   "map": "dione-enhanced-color-4k.jpg",
+   "background": []
+  },
+  {
+   "id": "earth",
+   "stage": "observe",
+   "atSeconds": 6.0,
+   "holdSeconds": 477.6,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 9,
+   "map": "earth-day-high.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.542,
+     "offAxisDeg": 171
+    }
+   ]
+  },
+  {
+   "id": "enceladus",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 25.0,
+   "cardShown": false,
+   "distanceRadii": 5.36,
+   "discRadiusPx": 288,
+   "phaseDeg": 52,
+   "map": "enceladus-enhanced-color-4k.jpg",
+   "background": []
+  },
+  {
+   "id": "enceladus",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 25.0,
+   "cardShown": false,
+   "distanceRadii": 6.27,
+   "discRadiusPx": 246,
+   "phaseDeg": 53,
+   "map": "enceladus-enhanced-color-4k.jpg",
+   "background": []
+  },
+  {
+   "id": "eris",
+   "stage": "observe",
+   "atSeconds": 4.1,
+   "holdSeconds": 407.3,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 3,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.006,
+     "offAxisDeg": 177
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 177
+    }
+   ]
+  },
+  {
+   "id": "eris",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 407.3,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 10,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.006,
+     "offAxisDeg": 170
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "europa",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 16.7,
+   "cardShown": false,
+   "distanceRadii": 6.89,
+   "discRadiusPx": 224,
+   "phaseDeg": 73,
+   "map": "europa-grayscale-4k.jpg",
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 12.084,
+     "offAxisDeg": 98
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 107
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 116
+    }
+   ]
+  },
+  {
+   "id": "ganymede",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 22.0,
+   "cardShown": false,
+   "distanceRadii": 5.41,
+   "discRadiusPx": 285,
+   "phaseDeg": 52,
+   "map": "reach-ganymede-jpl.jpg",
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 7.419,
+     "offAxisDeg": 51
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 128
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 137
+    }
+   ]
+  },
+  {
+   "id": "ganymede",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 22.0,
+   "cardShown": false,
+   "distanceRadii": 6.44,
+   "discRadiusPx": 240,
+   "phaseDeg": 51,
+   "map": "reach-ganymede-jpl.jpg",
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 7.416,
+     "offAxisDeg": 57
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 129
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 137
+    }
+   ]
+  },
+  {
+   "id": "halley",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 24,
+   "cardShown": true,
+   "distanceRadii": 174629.56,
+   "discRadiusPx": 0,
+   "phaseDeg": 117,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.015,
+     "offAxisDeg": 90
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 91
+    }
+   ]
+  },
+  {
+   "id": "haumea",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 431.9,
+   "cardShown": true,
+   "distanceRadii": 15.96,
+   "discRadiusPx": 97,
+   "phaseDeg": 9,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.011,
+     "offAxisDeg": 171
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "hubble",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 460.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 19,
+   "map": null,
+   "background": [
+    {
+     "id": "earth",
+     "diameterDeg": 135.129,
+     "offAxisDeg": 81
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.542,
+     "offAxisDeg": 161
+    }
+   ]
+  },
+  {
+   "id": "hyperion",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 146,
+   "cardShown": true,
+   "distanceRadii": 16.95,
+   "discRadiusPx": 91,
+   "phaseDeg": 77,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 103
+    }
+   ]
+  },
+  {
+   "id": "iapetus",
+   "stage": "flyby",
+   "atSeconds": 4.1,
+   "holdSeconds": 17.4,
+   "cardShown": false,
+   "distanceRadii": 5.53,
+   "discRadiusPx": 279,
+   "phaseDeg": 22,
+   "map": "iapetus-enhanced-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 158
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 162
+    }
+   ]
+  },
+  {
+   "id": "iapetus",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 17.4,
+   "cardShown": false,
+   "distanceRadii": 6.83,
+   "discRadiusPx": 226,
+   "phaseDeg": 35,
+   "map": "iapetus-enhanced-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 145
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 150
+    }
+   ]
+  },
+  {
+   "id": "io",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 27.1,
+   "cardShown": false,
+   "distanceRadii": 6.17,
+   "discRadiusPx": 250,
+   "phaseDeg": 6,
+   "map": "io-day-4k.jpg",
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 18.617,
+     "offAxisDeg": 20
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 174
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 166
+    }
+   ]
+  },
+  {
+   "id": "iss",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 480.9,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 14,
+   "map": null,
+   "background": [
+    {
+     "id": "earth",
+     "diameterDeg": 139.532,
+     "offAxisDeg": 66
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.542,
+     "offAxisDeg": 166
+    }
+   ]
+  },
+  {
+   "id": "juno",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 408.4,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 9,
+   "map": null,
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 1.175,
+     "offAxisDeg": 86
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 171
+    }
+   ]
+  },
+  {
+   "id": "juno",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 408.4,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 11,
+   "map": null,
+   "background": [
+    {
+     "id": "jupiter",
+     "diameterDeg": 1.175,
+     "offAxisDeg": 82
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 169
+    }
+   ]
+  },
+  {
+   "id": "jupiter",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 502.8,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 2,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.1,
+     "offAxisDeg": 178
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.001,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "jwst",
+   "stage": "observe",
+   "atSeconds": 100.0,
+   "holdSeconds": 407.0,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 33,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.536,
+     "offAxisDeg": 147
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.487,
+     "offAxisDeg": 147
+    }
+   ]
+  },
+  {
+   "id": "jwst",
+   "stage": "observe",
+   "atSeconds": 200.0,
+   "holdSeconds": 407.0,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 67,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.536,
+     "offAxisDeg": 113
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.487,
+     "offAxisDeg": 113
+    }
+   ]
+  },
+  {
+   "id": "jwst",
+   "stage": "observe",
+   "atSeconds": 300.1,
+   "holdSeconds": 407.0,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 102,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.536,
+     "offAxisDeg": 78
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.487,
+     "offAxisDeg": 78
+    }
+   ]
+  },
+  {
+   "id": "makemake",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 506.0,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 10,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.01,
+     "offAxisDeg": 170
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "mars",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 365.1,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 25,
+   "map": "mars-day-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.325,
+     "offAxisDeg": 155
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.005,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "mercury",
+   "stage": "observe",
+   "atSeconds": 4.1,
+   "holdSeconds": 378.5,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 15,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 1.147,
+     "offAxisDeg": 165
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 177
+    }
+   ]
+  },
+  {
+   "id": "mercury",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 378.5,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 18,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 1.147,
+     "offAxisDeg": 162
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "mimas",
+   "stage": "flyby",
+   "atSeconds": 4.1,
+   "holdSeconds": 18.7,
+   "cardShown": false,
+   "distanceRadii": 5.49,
+   "discRadiusPx": 281,
+   "phaseDeg": 11,
+   "map": "reach-mimas-jpl.jpg",
+   "background": []
+  },
+  {
+   "id": "mimas",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 18.7,
+   "cardShown": false,
+   "distanceRadii": 6.68,
+   "discRadiusPx": 231,
+   "phaseDeg": 16,
+   "map": "reach-mimas-jpl.jpg",
+   "background": []
+  },
+  {
+   "id": "miranda",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 27.5,
+   "cardShown": false,
+   "distanceRadii": 6.14,
+   "discRadiusPx": 251,
+   "phaseDeg": 64,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 116
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 27.4,
+   "cardShown": false,
+   "distanceRadii": 6.15,
+   "discRadiusPx": 251,
+   "phaseDeg": 24,
+   "map": "moon-day-4k.jpg",
+   "background": [
+    {
+     "id": "earth",
+     "diameterDeg": 1.932,
+     "offAxisDeg": 20
+    },
+    {
+     "id": "sun",
+     "diameterDeg": 0.543,
+     "offAxisDeg": 156
+    }
+   ]
+  },
+  {
+   "id": "neptune",
+   "stage": "observe",
+   "atSeconds": 4.1,
+   "holdSeconds": 452.7,
+   "cardShown": true,
+   "distanceRadii": 5.63,
+   "discRadiusPx": 274,
+   "phaseDeg": 3,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.018,
+     "offAxisDeg": 177
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 177
+    }
+   ]
+  },
+  {
+   "id": "neptune",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 452.7,
+   "cardShown": true,
+   "distanceRadii": 5.63,
+   "discRadiusPx": 274,
+   "phaseDeg": 9,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.018,
+     "offAxisDeg": 171
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "newhorizons",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 444.8,
+   "cardShown": true,
+   "distanceRadii": 4.51,
+   "discRadiusPx": 343,
+   "phaseDeg": 5,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.008,
+     "offAxisDeg": 175
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 175
+    }
+   ]
+  },
+  {
+   "id": "oberon",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 19.5,
+   "cardShown": false,
+   "distanceRadii": 5.46,
+   "discRadiusPx": 283,
+   "phaseDeg": 59,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 121
+    }
+   ]
+  },
+  {
+   "id": "oberon",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 19.5,
+   "cardShown": false,
+   "distanceRadii": 6.62,
+   "discRadiusPx": 233,
+   "phaseDeg": 73,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 107
+    }
+   ]
+  },
+  {
+   "id": "parker",
+   "stage": "observe",
+   "atSeconds": 100.0,
+   "holdSeconds": 479.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 40,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.872,
+     "offAxisDeg": 140
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 146
+    }
+   ]
+  },
+  {
+   "id": "parker",
+   "stage": "observe",
+   "atSeconds": 200.0,
+   "holdSeconds": 479.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 74,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.872,
+     "offAxisDeg": 106
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 111
+    }
+   ]
+  },
+  {
+   "id": "parker",
+   "stage": "observe",
+   "atSeconds": 300.0,
+   "holdSeconds": 479.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 109,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.872,
+     "offAxisDeg": 72
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 77
+    }
+   ]
+  },
+  {
+   "id": "phobos",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 21.5,
+   "cardShown": false,
+   "distanceRadii": 5.42,
+   "discRadiusPx": 285,
+   "phaseDeg": 48,
+   "map": "reach-phobos-jpl.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.325,
+     "offAxisDeg": 132
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.005,
+     "offAxisDeg": 101
+    }
+   ]
+  },
+  {
+   "id": "phobos",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 21.5,
+   "cardShown": false,
+   "distanceRadii": 6.47,
+   "discRadiusPx": 239,
+   "phaseDeg": 35,
+   "map": "reach-phobos-jpl.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.325,
+     "offAxisDeg": 145
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.005,
+     "offAxisDeg": 115
+    }
+   ]
+  },
+  {
+   "id": "pioneer10",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 436.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 0,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.004,
+     "offAxisDeg": 179
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 179
+    }
+   ]
+  },
+  {
+   "id": "pioneer10",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 436.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 0,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.004,
+     "offAxisDeg": 175
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 175
+    }
+   ]
+  },
+  {
+   "id": "pioneer11",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 421.3,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 0,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.004,
+     "offAxisDeg": 179
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 179
+    }
+   ]
+  },
+  {
+   "id": "pioneer11",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 421.3,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 0,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.004,
+     "offAxisDeg": 175
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 175
+    }
+   ]
+  },
+  {
+   "id": "pluto",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 476.2,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 3,
+   "map": "pluto-new-horizons-3filter-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.015,
+     "offAxisDeg": 177
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 177
+    }
+   ]
+  },
+  {
+   "id": "pluto",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 476.2,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 10,
+   "map": "pluto-new-horizons-3filter-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.015,
+     "offAxisDeg": 170
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "rhea",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 18.2,
+   "cardShown": false,
+   "distanceRadii": 5.5,
+   "discRadiusPx": 281,
+   "phaseDeg": 47,
+   "map": "rhea-enhanced-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 133
+    }
+   ]
+  },
+  {
+   "id": "rhea",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 18.2,
+   "cardShown": false,
+   "distanceRadii": 6.73,
+   "discRadiusPx": 229,
+   "phaseDeg": 33,
+   "map": "rhea-enhanced-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 147
+    }
+   ]
+  },
+  {
+   "id": "saturn-rings",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 240,
+   "cardShown": true,
+   "distanceRadii": null,
+   "discRadiusPx": null,
+   "phaseDeg": null,
+   "map": null,
+   "background": []
+  },
+  {
+   "id": "saturn",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 436.6,
+   "cardShown": true,
+   "distanceRadii": 5.3,
+   "discRadiusPx": 291,
+   "phaseDeg": 4,
+   "map": null,
+   "background": []
+  },
+  {
+   "id": "sun",
+   "stage": "observe",
+   "atSeconds": 3.0,
+   "holdSeconds": 322.5,
+   "cardShown": true,
+   "distanceRadii": 40.0,
+   "discRadiusPx": 29,
+   "phaseDeg": null,
+   "map": null,
+   "background": [
+    {
+     "id": "earth",
+     "diameterDeg": 0.006,
+     "offAxisDeg": 177
+    }
+   ]
+  },
+  {
+   "id": "tethys",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 26.3,
+   "cardShown": false,
+   "distanceRadii": 6.21,
+   "discRadiusPx": 249,
+   "phaseDeg": 73,
+   "map": "tethys-enhanced-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 107
+    }
+   ]
+  },
+  {
+   "id": "titan",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 19.8,
+   "cardShown": false,
+   "distanceRadii": 5.46,
+   "discRadiusPx": 283,
+   "phaseDeg": 47,
+   "map": "titan-surface-ir-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 133
+    }
+   ]
+  },
+  {
+   "id": "titan",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 19.8,
+   "cardShown": false,
+   "distanceRadii": 6.6,
+   "discRadiusPx": 234,
+   "phaseDeg": 33,
+   "map": "titan-surface-ir-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.057,
+     "offAxisDeg": 147
+    }
+   ]
+  },
+  {
+   "id": "titania",
+   "stage": "flyby",
+   "atSeconds": 4.0,
+   "holdSeconds": 23.5,
+   "cardShown": false,
+   "distanceRadii": 5.39,
+   "discRadiusPx": 287,
+   "phaseDeg": 53,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 127
+    }
+   ]
+  },
+  {
+   "id": "titania",
+   "stage": "flyby",
+   "atSeconds": 14.0,
+   "holdSeconds": 23.5,
+   "cardShown": false,
+   "distanceRadii": 6.35,
+   "discRadiusPx": 243,
+   "phaseDeg": 55,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 125
+    }
+   ]
+  },
+  {
+   "id": "triton",
+   "stage": "flyby",
+   "atSeconds": 4.1,
+   "holdSeconds": 25.4,
+   "cardShown": false,
+   "distanceRadii": 5.36,
+   "discRadiusPx": 288,
+   "phaseDeg": 44,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.018,
+     "offAxisDeg": 136
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 134
+    }
+   ]
+  },
+  {
+   "id": "triton",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 25.4,
+   "cardShown": false,
+   "distanceRadii": 6.25,
+   "discRadiusPx": 247,
+   "phaseDeg": 41,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.018,
+     "offAxisDeg": 139
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 137
+    }
+   ]
+  },
+  {
+   "id": "umbriel",
+   "stage": "flyby",
+   "atSeconds": 14.1,
+   "holdSeconds": 18.4,
+   "cardShown": false,
+   "distanceRadii": 6.72,
+   "discRadiusPx": 230,
+   "phaseDeg": 35,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 145
+    }
+   ]
+  },
+  {
+   "id": "uranus",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 461.3,
+   "cardShown": true,
+   "distanceRadii": 4.44,
+   "discRadiusPx": 348,
+   "phaseDeg": 3,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 177
+    }
+   ]
+  },
+  {
+   "id": "uranus",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 461.3,
+   "cardShown": true,
+   "distanceRadii": 4.44,
+   "discRadiusPx": 348,
+   "phaseDeg": 10,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.027,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 511.6,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 54,
+   "map": "venus-radar-synthetic-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.742,
+     "offAxisDeg": 126
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.009,
+     "offAxisDeg": 135
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 511.6,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 56,
+   "map": "venus-radar-synthetic-color-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.742,
+     "offAxisDeg": 124
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.009,
+     "offAxisDeg": 136
+    }
+   ]
+  },
+  {
+   "id": "vesta",
+   "stage": "observe",
+   "atSeconds": 14.0,
+   "holdSeconds": 345.1,
+   "cardShown": true,
+   "distanceRadii": 3.6,
+   "discRadiusPx": 429,
+   "phaseDeg": 12,
+   "map": "vesta-dawn-clear-filter-grayscale-4k.jpg",
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.207,
+     "offAxisDeg": 168
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 170
+    }
+   ]
+  },
+  {
+   "id": "voyager1",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 461.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 0,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 179
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 179
+    }
+   ]
+  },
+  {
+   "id": "voyager1",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 461.1,
+   "cardShown": true,
+   "distanceRadii": 4.5,
+   "discRadiusPx": 343,
+   "phaseDeg": 0,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.003,
+     "offAxisDeg": 175
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 175
+    }
+   ]
+  },
+  {
+   "id": "voyager2",
+   "stage": "observe",
+   "atSeconds": 4.0,
+   "holdSeconds": 334.1,
+   "cardShown": true,
+   "distanceRadii": 4.53,
+   "discRadiusPx": 341,
+   "phaseDeg": 1,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.004,
+     "offAxisDeg": 179
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 179
+    }
+   ]
+  },
+  {
+   "id": "voyager2",
+   "stage": "observe",
+   "atSeconds": 14.1,
+   "holdSeconds": 334.1,
+   "cardShown": true,
+   "distanceRadii": 4.61,
+   "discRadiusPx": 335,
+   "phaseDeg": 4,
+   "map": null,
+   "background": [
+    {
+     "id": "sun",
+     "diameterDeg": 0.004,
+     "offAxisDeg": 175
+    },
+    {
+     "id": "earth",
+     "diameterDeg": 0.0,
+     "offAxisDeg": 175
+    }
+   ]
+  }
+ ]
+}
