@@ -391,6 +391,14 @@ Carry these into the release notes of the first production release that contains
   owner chooses to reset the journey. It is never discarded or overwritten; `test-reach-legacy-inbound-journey.mjs`
   checks this. Accepted by the owner on December 20, 2026.
 
+### V18 release preparation, open items
+
+- **RIGHTS-01, Mercury map terms.** Open; resolve before any release, free or paid. The bundled Mercury map comes from NASA
+  PIA15063, whose page also points to the MESSENGER image use policy. That policy has not been read: its site did not
+  answer, and a search summary mentions non-commercial educational or public information use. Free distribution does not by
+  itself show compliance. Close this by reading the policy and recording that it permits this use, by written
+  permission, or by replacing the map with one whose terms are clear.
+
 ### Production stabilization backlog
 
 Recorded on December 20, 2026. Open; no fix is authorized yet.

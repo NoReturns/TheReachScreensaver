@@ -30,7 +30,8 @@ Universe commits: `ab7d12b` (Phobos, Deimos, Mimas, Triton) and `b94a490` (Mercu
 
 ## Limits
 
-- The Triton flyby passes the side opposite Neptune, where Voyager's images are coarse and much is unseen.
+- The Triton flyby first passed the side opposite Neptune, where much is unseen. Universe `4201bd3` moved it to the
+  photographed side at the owner's request; see [PASS-04.md](PASS-04.md).
 - The sharpness of Deimos varies, and faint joins remain.
 - Relief shading is part of all four source maps, so some crater shadows do not match the Sun.
 
