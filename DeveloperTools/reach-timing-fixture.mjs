@@ -16,7 +16,18 @@ export async function resolverModules() {
   const build = await rolldown({ input: {
     resolver: resolve(web, 'src/reach/ReachExpeditionTiming.ts'),
     seed: resolve(web, 'src/reach/ReachTimingSeed.ts'),
-  } });
+  }, plugins: [{
+    // Card text reaches the resolver through the route data. Timing never translates, so give
+    // the Vite-only locale glob no dictionaries instead of an import.meta it cannot evaluate.
+    name: 'reach-timing-no-locales',
+    transform(code, id) {
+      if (!/[\\/]src[\\/]i18n[\\/]index\.ts$/.test(id)) return null;
+      const stubbed = code.replace(/import\.meta\.glob<.*?>\(['"][^'"]*['"]\)/, '({})')
+        .replace(/import\.meta\.env\.DEV/g, 'false');
+      if (stubbed === code) throw new Error('i18n locale glob not found');
+      return stubbed;
+    },
+  }] });
   try {
     const { output } = await build.generate({ format: 'cjs' });
     const chunks = new Map(output.map(chunk => [chunk.fileName, chunk.code]));

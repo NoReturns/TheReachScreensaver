@@ -105,7 +105,9 @@ const bad = [
   v => { v.ruleSets.expedition.destinationOverrides['never-a-stop'] = {}; },
   v => { v.ruleSets.expedition.categoryObservationSeconds['not-a-category'] = [300, 600]; },
   v => { v.ruleSets.expedition.directedLegOverrides['earth|sgra'] = { kind: 'ordinary', travelSeconds: 900, reason: 'x' }; },
-  v => { delete v.ruleSets.expedition.directedLegOverrides['l-m1|l-crabpsr']; },
+  // Since SOAK-02 a coincident leg without its own rule takes coincidentDefaultSeconds; with no
+  // default it still needs one.
+  v => { delete v.ruleSets.expedition.directedLegOverrides['l-m1|l-crabpsr']; delete v.ruleSets.expedition.coincidentDefaultSeconds; },
   v => { v.ruleSets.expedition.directedLegOverrides['earth|iss'].reason = ' '; },
   v => { v.ruleSets.expedition.observationSeconds = [300, 3601]; },
   v => { v.profiles['screensaver-power'].travel.boundsSeconds = [600, 86401]; },
@@ -117,6 +119,13 @@ const bad = [
     destinationId: 'sgra', recipeId: 'sagittarius-a' };
     Object.assign(v.ruleSets.expedition.finaleOverrides, { first: finale, second: finale }); },
 ];
+{
+  const fallback = base();
+  assert.equal(fallback.ruleSets.expedition.coincidentDefaultSeconds, 12, 'coincident legs default to 12 s');
+  delete fallback.ruleSets.expedition.directedLegOverrides['l-m1|l-crabpsr'];
+  assert.doesNotThrow(() => new ReachExpeditionTiming('screensaver').replace(JSON.stringify(fallback)),
+    'a coincident leg may rely on the default');
+}
 power.replace(JSON.stringify(changed));
 for (const mutate of bad) {
   const invalid = base();
