@@ -441,6 +441,8 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
   - It then rejects the fallback distances of Didymos, Hyperion and Chariklo, written in miles. Like Arrokoth and
     67P, these bodies use a distance measured at run time, so they belong on the test's exception list.
   - With both corrected in a scratch copy, the whole test passes.
+  - Owner decision, 2026-12-20: when repairing it, add moon-card checks. All 21 moon flybys show the compact card,
+    it fades within the flyby, and flyby timing is unchanged (VISUAL-02 Pass 08).
 
 - **TEST-04, outdated expectation: Universe `scripts/test-reach-mars-surface.mjs`.** Found during VISUAL-02 Pass 03,
   which did not cause it. It searches `main.ts` for `!REACH_PREVIEW_ROUTE && !REACH_SURFACE_PREVIEW`; that line has
@@ -464,11 +466,12 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
   on the primary display only), and frame times on the first flybys that load the six new maps.
 - **DATA-01, moon orbit direction (found in VISUAL-02 Pass 07).** The Uranian moons and Charon orbit opposite to their
   planet's spin in The Reach: Uranus and Pluto have negative rotation periods, but their moons orbit prograde about the
-  same catalogue pole. Correcting it changes navigation geometry and the side of each moon facing its approach, so it needs
-  its own stage and a check of the moon maps afterwards.
-- **DATA-02, Eris rotation (found in VISUAL-02 Pass 07).** Its card gives a sidereal day of 25.9 h, an older estimate.
-  Later work reports about 15.8 days, locked to Dysnomia. Confirm from the literature before correcting. Eris is drawn
-  plain, so nothing visible depends on it.
+  same catalogue pole. Correcting it changes navigation geometry and the side of each moon facing its approach.
+  Owner decision, 2026-12-20: address it during production stabilization, with journey migration tests for saves made
+  before and during these flybys, and recheck the moon maps and approach directions afterwards.
+- **DATA-02, Eris rotation: resolved 2026-12-20, Universe `5becd63`.** The catalogue had 25.9 h. Eris turns in step with
+  Dysnomia's 15.78590-day orbit: light-curve periods of 15.771 +/- 0.008 d (Bernstein et al. 2023, PSJ 4, 115) and about
+  15.8 d (Szakats et al. 2023, A&A 669, L3). The card now shows 15.79 days. Eris is drawn plain, so nothing visible changes.
 
 Exit condition for TEST-01 to TEST-07: each passes, or is retired with a recorded reason, before
 the next production release. VISUAL-02 did not cause them: TEST-01 to TEST-03 fail

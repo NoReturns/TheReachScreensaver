@@ -1,6 +1,6 @@
 # REACH-V18-VISUAL-02: Pass 07, the remaining unmapped worlds
 
-Status: implemented, awaiting owner review. Nothing installed or pushed. Universe commit: `c1a04d0`.
+Status: technical approach accepted by the owner on December 20, 2026: keep the real imagery and the coverage disclosures, including the plain Uranian discs. Native checks remain (NATIVE-01). Nothing installed or pushed. Universe commit: `c1a04d0`.
 
 | Body | Before | After |
 |---|---|---|
@@ -38,7 +38,7 @@ This roughly doubles the observed share against the 80% rule.
 - No surface map exists. Eris is now one even tone with no generated relief, craters or noise, which caused the glints.
   Brightness is lowered slightly and stays the brightest of all bodies.
 - Its card gains one line: "Surface: Not mapped; shown as one even tone", in all four languages.
-- Noticed, not changed: the card's sidereal day of 25.9 h is an older estimate. Later work found about 15.8 days, locked to Dysnomia. Check before correcting.
+- The card's sidereal day of 25.9 h was an older estimate. Corrected afterwards to 15.79 days, locked to Dysnomia (DATA-02).
 
 ## Map orientation
 

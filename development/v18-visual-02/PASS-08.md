@@ -1,6 +1,6 @@
 # REACH-V18-VISUAL-02: Pass 08, moon cards
 
-Status: implemented, awaiting owner review. Nothing installed or pushed. Universe commit: `9d11ab4`, on top of Pass 07.
+Status: accepted by the owner on December 20, 2026. Native checks remain (NATIVE-01). Nothing installed or pushed. Universe commit: `9d11ab4`, on top of Pass 07.
 
 All 21 moon flybys now show a compact card: Moon, Phobos, Deimos, Io, Europa, Ganymede, Callisto, Mimas, Enceladus, Tethys,
 Dione, Rhea, Titan, Iapetus, Miranda, Ariel, Umbriel, Titania, Oberon, Triton and Charon.
