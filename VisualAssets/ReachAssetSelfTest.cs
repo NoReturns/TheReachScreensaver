@@ -123,6 +123,27 @@ internal static class ReachAssetSelfTest
             var persisted = ReachVisualConfiguration.Load(Path.Combine(root, "missing.ini"), settingsPath);
             Check(persisted.Mode == ReachVisualMode.Enhanced && !persisted.CountdownEnabled
                 && persisted.CountdownPosition == "bottom-right", "enhanced mode and existing preferences persist");
+            var stagedRoot = Path.Combine(root, "staged");
+            var ownerAssets = Path.Combine(root, "owner-assets");
+            ReachVisualConfiguration Staged(string? requested, ReachVisualMode ownerMode = ReachVisualMode.Enhanced) =>
+                ReachVisualConfiguration.ForStagedTest(stagedRoot, requested,
+                    () => persisted with { Mode = ownerMode, AssetDirectory = ownerAssets });
+            var unchanged = ReachVisualConfiguration.Default with { AssetDirectory = Path.Combine(stagedRoot, "Assets") };
+            Check(Staged(null) == unchanged && Staged("") == unchanged && Staged("basic") == unchanged,
+                "staged test without a request stays basic");
+            Check(Staged("inherit") == unchanged with { Mode = ReachVisualMode.Enhanced, AssetDirectory = ownerAssets },
+                "staged test inherits only the owner's mode and maps");
+            Check(Staged("inherit", ReachVisualMode.Procedural) == unchanged with { Mode = ReachVisualMode.Procedural }
+                && Staged("inherit", ReachVisualMode.Basic) == unchanged, "staged test follows each owner mode");
+            Check(Staged("procedural").Mode == ReachVisualMode.Procedural
+                && Staged("enhanced", ReachVisualMode.Basic) == Staged("inherit"), "staged override replaces the owner's mode");
+            foreach (var invalid in new[] { "Enhanced", "0", "cached", "other" })
+            {
+                var refused = false;
+                try { Staged(invalid); } catch (ArgumentException) { refused = true; }
+                Check(refused, $"staged test refuses mode {invalid}");
+            }
+            Check(!Directory.Exists(stagedRoot) && !Directory.Exists(ownerAssets), "staged configuration writes nothing");
             var bad = ReachVisualConfiguration.Parse("[Visuals]\nMode=garbage\n[Downloads]\nSourceBaseUrl=http://example.com\n[Storage]\nAssetDirectory=../escape");
             Check(bad.Mode == ReachVisualMode.Basic && bad.SourceBaseUrl is null
                 && bad.AssetDirectory == ReachVisualConfiguration.DefaultAssetDirectory, "invalid INI defaults");

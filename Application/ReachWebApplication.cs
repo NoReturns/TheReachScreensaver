@@ -85,13 +85,25 @@ internal static class ReachWebApplication
         }
         ReachVisualConfiguration configuration;
         IReadOnlyList<ReachAsset> verifiedAssets;
+        var stagedMode = test?.StagedRoot is null ? null
+            : Environment.GetEnvironmentVariable(ReachVisualConfiguration.StagedModeVariable);
         try
         {
             configuration = test?.StagedRoot is { } root
-                ? ReachVisualConfiguration.Default with { AssetDirectory = Path.Combine(root, "Assets") }
+                ? ReachVisualConfiguration.ForStagedTest(root, stagedMode, ReachVisualConfiguration.Load)
                 : ReachVisualConfiguration.Load();
-            verifiedAssets = new ReachAssetCache(ReachAssetManifest.LoadPinned(), configuration).VerifiedAssets();
+            var manifest = ReachAssetManifest.LoadPinned();
+            verifiedAssets = new ReachAssetCache(manifest, configuration).VerifiedAssets();
             Log.Info($"Reach visual mode: {configuration.Mode}; verified local assets: {verifiedAssets.Count}.");
+            // The Destination Planner reads this line to show the mode that the test really uses.
+            if (!string.IsNullOrEmpty(stagedMode))
+                Log.Info($"Reach staged imagery: requested={stagedMode} active={configuration.Mode} maps={verifiedAssets.Count}/{manifest.Assets.Length}");
+        }
+        catch (Exception ex) when (!string.IsNullOrEmpty(stagedMode))
+        {
+            // A test that asked for a mode must not continue in another one.
+            Log.Error($"The requested test imagery is unavailable: {ex.Message}");
+            return 1;
         }
         catch (Exception ex)
         {

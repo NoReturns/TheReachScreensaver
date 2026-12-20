@@ -13,6 +13,8 @@ param(
     [switch]$V171,
     [string]$CaptureSortModes,
     [ValidateRange(0, 258)][int]$StagedToken,
+    # V18 planner only. Tests use the imagery mode saved in The Reach's settings unless another mode is named here.
+    [ValidateSet('inherit', 'basic', 'procedural', 'enhanced')][string]$ImageryMode = 'inherit',
     [string]$AstronomicalPilotHost,
     [string]$AstronomicalPilotRoot,
     [switch]$Inbound,
@@ -360,6 +362,8 @@ if ($AstronomicalPilotHost) {
 if ($AstronomicalPilotRoot -or $Inbound -or ($Fullscreen -and !$CmbJourney) -or $TimingProfile -or $TimingArrival -or $ResetTimingJourney -or $TimingMode -ne 'screensaver') { throw 'These options require AstronomicalPilotHost.' }
 # The isolated review modes have returned. Without a legacy option the planner is V18.
 if (!($V18Integration -or $V171 -or $NearEarthCandidate -or $RecipeHostRoot)) { $V18ProductionSuccessor = $true }
+if (!$V18ProductionSuccessor -and $PSBoundParameters.ContainsKey('ImageryMode')) { throw '-ImageryMode applies to the V18 planner only. Other planners use prebuilt hosts with fixed imagery.' }
+$ImageryMode = $ImageryMode.ToLowerInvariant()
 $releaseName = if ($V18Integration -or $V18ProductionSuccessor) { 'V18' } else { 'V17.1' }
 $plannerTitle = "The Reach $releaseName - Destination Planner"
 if ($V18Integration) { $plannerTitle += ' [INTEGRATION]' } elseif ($NearEarthCandidate) { $plannerTitle += ' [NEAR-EARTH CANDIDATE]' }
@@ -751,8 +755,8 @@ function Initialize-PlannerPackage {
         $null = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList @($productionEnsurer, $universeRepo)
         if ($LASTEXITCODE) { throw "Could not build the V18 planner from Universe.`r`n$script:processError" }
         $hostManifest = Get-Content -LiteralPath (Join-Path $jumpPackage 'PRODUCTION-PLANNER-MANIFEST.json') -Raw | ConvertFrom-Json
-        if ($hostManifest.exeHash -cne $exeHash -or (Get-FileHash -LiteralPath $jumpExecutable).Hash -cne $exeHash) {
-            throw 'The V18 planner host does not match the installed executable.'
+        if (!$hostManifest.hostExeHash -or (Get-FileHash -LiteralPath $jumpExecutable).Hash -ne $hostManifest.hostExeHash) {
+            throw 'The V18 planner host does not match its build manifest.'
         }
         return
     }
@@ -770,6 +774,59 @@ function Initialize-PlannerPackage {
         !(Test-Path -LiteralPath (Join-Path $jumpPackage 'dist/index.html') -PathType Leaf)) {
         throw 'The isolated V17.1 planner package failed verification.'
     }
+}
+
+function Get-OwnerImageryMode {
+    # Display only, with the same order as ReachVisualConfiguration.Load. The test host reads the setting itself and reports what it used.
+    $settings = Join-Path $localData 'TheReachScreensaver\settings.json'
+    $ini = Join-Path $localData 'TheReachScreensaver\reach.ini'
+    $modes = 'Basic','Procedural','Enhanced'
+    try {
+        if (Test-Path -LiteralPath $settings) {
+            $saved = [string]([IO.File]::ReadAllText($settings) | ConvertFrom-Json).Mode
+            if ($saved -in $modes) { return $modes | Where-Object { $_ -eq $saved } }
+        }
+        if (Test-Path -LiteralPath $ini) {
+            $match = [regex]::Match([IO.File]::ReadAllText($ini), '(?ims)^\s*\[Visuals\][^\[]*?^\s*Mode\s*=\s*(\w+)')
+            if ($match.Success) {
+                $saved = $match.Groups[1].Value
+                if ($saved -in 'cached','download') { return 'Enhanced' }
+                if ($saved -in $modes) { return $modes | Where-Object { $_ -eq $saved } }
+            }
+        }
+    } catch { }
+    return 'Basic'
+}
+
+function Set-StagedImagery($start) {
+    if ($V18ProductionSuccessor) { $start.EnvironmentVariables['REACH_STAGED_VISUAL_MODE'] = $ImageryMode }
+}
+
+function Wait-StagedImagery([string]$root, $process) {
+    # The mode and map count that the running test logged, or $null if it did not report in time.
+    $clock = [Diagnostics.Stopwatch]::StartNew()
+    while ($clock.Elapsed.TotalSeconds -lt 20) {
+        $ended = $process.HasExited
+        foreach ($log in @(Get-ChildItem -Path (Join-Path $root 'logs\reach-*.log'), (Join-Path $root '*\logs\reach-*.log') -ErrorAction SilentlyContinue)) {
+            $stream = [IO.FileStream]::new($log.FullName, 'Open', 'Read', 'ReadWrite, Delete')
+            $reader = [IO.StreamReader]::new($stream)
+            try { $text = $reader.ReadToEnd() } finally { $reader.Dispose() }
+            if ($text -match 'Reach staged imagery: requested=(\w+) active=(\w+) maps=(\d+)/(\d+)') {
+                return [pscustomobject]@{ Requested = $Matches[1]; Mode = $Matches[2]; Maps = [int]$Matches[3]; Expected = [int]$Matches[4] }
+            }
+        }
+        if ($ended) { return $null }
+        [System.Windows.Forms.Application]::DoEvents()
+        [Threading.Thread]::Sleep(150)
+    }
+    return $null
+}
+
+function Format-StagedImagery($imagery) {
+    if (!$imagery) { return 'WARNING: the test did not report its imagery mode.' }
+    if ($imagery.Mode -cne 'Enhanced') { return "Imagery: $($imagery.Mode)." }
+    if ($imagery.Maps -lt $imagery.Expected) { return "WARNING: Enhanced imagery with only $($imagery.Maps) of $($imagery.Expected) maps." }
+    return "Imagery: Enhanced, $($imagery.Maps) of $($imagery.Expected) maps."
 }
 
 function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budget) {
@@ -797,6 +854,7 @@ function New-RecipeReviewPlan($target, $revision, [string]$direction, [int]$budg
     $start.EnvironmentVariables['REACH_DEV_TIMING_ARRIVAL'] = '1'
     $start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] = $recipe.channel
     $start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] = $recipe.key
+    if (!$RecipeHostRoot) { Set-StagedImagery $start }
     $config = $timingJson | ConvertFrom-Json
     $config | Add-Member -NotePropertyName revision -NotePropertyValue "planner-$($target.id)-$budget" -Force
     foreach ($set in $config.ruleSets.PSObject.Properties.Value) {
@@ -864,6 +922,7 @@ if ($ReviewPlanSelfTest) {
                 $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_REVIEW'] -cne $key -or
                 $plan.Start.EnvironmentVariables['REACH_DEV_RECIPE_CHANNEL'] -cne $candidate.channel -or
                 $plan.Start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] -cne $plan.Root -or
+                ($V18ProductionSuccessor -and $plan.Start.EnvironmentVariables['REACH_STAGED_VISUAL_MODE'] -cne $ImageryMode) -or
                 $plan.Start.EnvironmentVariables.ContainsKey('WEBVIEW2_USER_DATA_FOLDER') -or
                 $plan.Root -in $roots -or (Test-Path -LiteralPath $plan.Root)) {
                 throw "Unexpected isolated launch plan for $key $direction."
@@ -918,7 +977,7 @@ if ($ValidateOnly) {
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = [System.Windows.Forms.Form]::new()
 $form.Text = $plannerTitle
-$form.ClientSize = [System.Drawing.Size]::new(560, 654)
+$form.ClientSize = [System.Drawing.Size]::new(560, 690)
 $form.StartPosition = 'CenterScreen'
 $form.FormBorderStyle = 'FixedDialog'
 $form.MaximizeBox = $false
@@ -1156,10 +1215,29 @@ $form.Controls.Add($launchQueue)
 
 $status = [System.Windows.Forms.Label]::new()
 $status.Text = if ($V18ProductionSuccessor) {
-    "Installed: $installedRelease. Each launch uses the current Universe files. The first launch after a change rebuilds the renderer. Move the mouse or press a key to exit fullscreen."
+    "Installed: $installedRelease. Tests use the current Universe and host source. The first launch after a change rebuilds them. Move the mouse or press a key to exit fullscreen."
 } else { "Isolated $jumpBuild jumps. First launch builds the planner bundle. Move the mouse or press a key to exit fullscreen." }
-$status.SetBounds(20, 589, 520, 60)
+$status.SetBounds(20, 627, 520, 60)
 $form.Controls.Add($status)
+
+Add-Label 'IMAGERY' 594
+$imageryBox = [System.Windows.Forms.ComboBox]::new()
+$imageryBox.DropDownStyle = 'DropDownList'
+$imageryBox.SetBounds(178, 590, 360, 29)
+$imageryModes = 'inherit','basic','procedural','enhanced'
+if ($V18ProductionSuccessor) {
+    foreach ($label in "My setting: $(Get-OwnerImageryMode)", 'Basic (override)', 'Procedural (override)', 'Enhanced (override)') { [void]$imageryBox.Items.Add($label) }
+    $imageryBox.SelectedIndex = [Array]::IndexOf($imageryModes, $ImageryMode)
+    $imageryBox.Add_SelectedIndexChanged({ $script:ImageryMode = $imageryModes[$imageryBox.SelectedIndex] })
+    # The setting can change while the planner is open.
+    $imageryBox.Add_DropDown({ $imageryBox.Items[0] = "My setting: $(Get-OwnerImageryMode)" })
+    $form.Add_Activated({ $imageryBox.Items[0] = "My setting: $(Get-OwnerImageryMode)" })
+} else {
+    [void]$imageryBox.Items.Add('Fixed by this planner''s prebuilt host')
+    $imageryBox.SelectedIndex = 0
+    $imageryBox.Enabled = $false
+}
+$form.Controls.Add($imageryBox)
 
 Add-Label 'DEV RECIPE' 450
 Add-Label 'APPROACH FROM' 488
@@ -1258,8 +1336,10 @@ $reviewLaunch.Add_Click({
         [IO.File]::WriteAllText((Join-Path $plan.Root 'timing-profiles.json'), $plan.Config)
         $process = [Diagnostics.Process]::Start($plan.Start)
         if ($null -eq $process) { throw 'Windows did not start the isolated recipe host.' }
-        $process.Dispose()
-        $status.Text = "DEV $($plan.Recipe.key) ($($plan.Recipe.channel)). Budget $($observation.Value) s, including $($plan.Recipe.demonstrationSeconds) s demonstration."
+        $imageryText = ''
+        try { if ($V18ProductionSuccessor -and !$RecipeHostRoot) { $imageryText = ' ' + (Format-StagedImagery (Wait-StagedImagery $plan.Root $process)) } }
+        finally { $process.Dispose() }
+        $status.Text = "DEV $($plan.Recipe.key) ($($plan.Recipe.channel)). Budget $($observation.Value) s, including $($plan.Recipe.demonstrationSeconds) s demonstration.$imageryText"
     } catch { $status.Text = $_.Exception.Message }
 })
 
@@ -1288,6 +1368,7 @@ function New-StagedStartInfo($from, [string[]]$tokens, [int]$cruiseSeconds, [boo
     }
     $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] = Join-Path $plannerRoot ([Guid]::NewGuid().ToString('N'))
     $start.EnvironmentVariables['DOTNET_BUNDLE_EXTRACT_BASE_DIR'] = Join-Path $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] 'extraction'
+    Set-StagedImagery $start
     return $start
 }
 
@@ -1297,7 +1378,12 @@ if ($PSBoundParameters.ContainsKey('StagedToken')) {
     Initialize-PlannerPackage
     $process = [Diagnostics.Process]::Start($start)
     if ($null -eq $process) { throw "Windows did not start $jumpBuild." }
-    try { [pscustomobject]@{ ProcessId = $process.Id; Root = $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] } }
+    try {
+        $root = $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT']
+        $result = [pscustomobject]@{ ProcessId = $process.Id; Root = $root }
+        if ($V18ProductionSuccessor) { $result | Add-Member -NotePropertyName Imagery -NotePropertyValue (Format-StagedImagery (Wait-StagedImagery $root $process)) }
+        $result
+    }
     finally { $process.Dispose() }
     return
 }
@@ -1397,7 +1483,10 @@ function Start-DestinationTest($isQueue) {
             Initialize-PlannerPackage
             $process = [Diagnostics.Process]::Start($start)
             if ($null -eq $process) { throw "Windows did not start $jumpBuild." }
-            try { $status.Text = "Launched $jumpBuild test $($process.Id). Move the mouse or press a key to exit." }
+            try {
+                $imageryText = if ($V18ProductionSuccessor) { ' ' + (Format-StagedImagery (Wait-StagedImagery $start.EnvironmentVariables['REACH_STAGED_JUMP_ROOT'] $process)) } else { '' }
+                $status.Text = "Launched $jumpBuild test $($process.Id).$imageryText Move the mouse or press a key to exit."
+            }
             finally { $process.Dispose() }
             return
         }
@@ -1577,10 +1666,23 @@ if ($UiSelfTest) {
             if ($plan.FileName -cne $jumpExecutable -or $plan.WorkingDirectory -cne $jumpPackage -or
                 $plan.Arguments -cne "--reach-dev-route $source $index 2 /s" -or
                 (Split-Path -Parent $root) -cne $plannerRoot -or $root -in $roots -or (Test-Path -LiteralPath $root) -or
-                @($plan.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|WEBVIEW2_|VITE_REACH_)' -and $_ -ne 'REACH_STAGED_JUMP_ROOT' }).Count) {
+                @($plan.EnvironmentVariables.Keys | Where-Object { $_ -match '^(REACH_|WEBVIEW2_|VITE_REACH_)' -and $_ -notin 'REACH_STAGED_JUMP_ROOT','REACH_STAGED_VISUAL_MODE' }).Count -or
+                ($V18ProductionSuccessor -and $plan.EnvironmentVariables['REACH_STAGED_VISUAL_MODE'] -cne $ImageryMode) -or
+                (!$V18ProductionSuccessor -and $plan.EnvironmentVariables.ContainsKey('REACH_STAGED_VISUAL_MODE'))) {
                 throw "Incorrect $jumpBuild launch for token $index."
             }
             $roots += $root
+        }
+        if ($V18ProductionSuccessor) {
+            $opened = $imageryBox.SelectedIndex
+            if ($imageryBox.Items.Count -ne 4 -or $imageryBox.Items[0] -cne "My setting: $(Get-OwnerImageryMode)") { throw 'The planner does not show the saved imagery mode.' }
+            foreach ($index in 0..3) {
+                $imageryBox.SelectedIndex = $index
+                $plan = New-StagedStartInfo $ordered[0] @('1') 2 $false
+                if ($plan.EnvironmentVariables['REACH_STAGED_VISUAL_MODE'] -cne $imageryModes[$index]) { throw "The imagery choice $($imageryModes[$index]) did not reach the launch." }
+            }
+            $imageryBox.SelectedIndex = $opened
+            Write-Output "PASS imagery choices; $($imageryBox.Items[0])"
         }
         $plan = New-StagedStartInfo $ordered[2] @('230','249','0') 120 $true
         if ($plan.Arguments -cne '--reach-dev-queue 2 230,249,0 120 /s') { throw "Incorrect $releaseName queue." }

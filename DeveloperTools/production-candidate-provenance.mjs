@@ -15,7 +15,7 @@ import {
   universeReachDigest,
 } from './integration-planner-provenance.mjs';
 
-export { distSurveyHashes, gitHead, readJson } from './integration-planner-provenance.mjs';
+export { distSurveyHashes, gitHead, hashFileSync as hashFile, readJson } from './integration-planner-provenance.mjs';
 
 export const expectedBuildId = 'reach-v18-production-candidate-stabilization-04';
 
@@ -101,14 +101,19 @@ export const plannerRoot = repo => resolve(repo, 'artifacts/v18-planner');
 /** Kernel, survey and mesh packs that the renderer needs. The planner takes them from the installed package. */
 export const plannerPacks = ['reach-kernel', 'reach-smallbodies', 'reach-survey'];
 
-/** Everything that changes what the planner shows, including uncommitted Universe source and texture edits. */
-export function productionPlannerInputs(repo, web, exeHash, timingJson, installedDist) {
+/** Native host source, as listed by TheReachScreensaver.csproj. The planner builds its own executable from these files. */
+export const nativeHostSources = ['Application', 'Assets', 'Diagnostics', 'Display', 'Journey', 'Native', 'Persistence',
+  'Properties', 'Rendering', 'Shaders', 'VisualAssets', 'Program.cs', 'TheReachScreensaver.csproj', 'app.manifest', 'global.json',
+  'CREDITS.txt', 'LICENSE', 'PRIVACY.md'];
+
+/** Everything that changes what the planner shows, including uncommitted host and Universe source and texture edits. */
+export function productionPlannerInputs(repo, web, timingJson, installedDist) {
   return {
-    schema: 'reach.v18-production-planner-host.v2',
+    schema: 'reach.v18-production-planner-host.v3',
     buildId: expectedBuildId,
     universeDigest: treeDigest(web, ['src', 'public', 'index.html', 'vite.config.ts', 'package-lock.json']),
     toolingDigest: plannerToolingDigest(repo),
-    exeHash,
+    hostSourceDigest: treeDigest(repo, nativeHostSources),
     timingDigest: hashText(timingJson),
     packs: treeDigest(installedDist, plannerPacks),
   };

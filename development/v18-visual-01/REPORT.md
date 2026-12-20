@@ -1,6 +1,6 @@
 # REACH-V18-VISUAL-01: Earth refinement
 
-Status: visually accepted by the owner on 2026-12-20. Native fullscreen is checked in Basic mode only.
+Status: visually accepted by the owner on 2026-12-20. Native fullscreen rendering is checked in Basic and Enhanced modes; exit by mouse is checked in Basic only.
 Baseline is Universe `68665fc`. Images: `artifacts/v18-visual-01/`. Numbers: `measurements.json`.
 
 ## Audit
@@ -43,7 +43,15 @@ Rotation, navigation, timing and journey code are unchanged.
   at 10, 20, 32 and 44 s, no warnings or errors in the log, closed 0.39 s after a simulated mouse move, no processes
   left. Dedicated GPU memory peaked at 2,076 MB. Evidence: `artifacts/v18-visual-01/native-three-monitor-iss.jpg`.
   The planner forces default settings and an empty asset folder, so this ran in Basic mode with the 2K Earth map.
-- Not run: native Enhanced mode, native frame rate, the near-Earth placement test (needs kernel and control inputs),
+  Fixed the same day: planner tests now inherit the owner's imagery mode (see `DeveloperTools/README.md`).
+- Native fullscreen in Enhanced, one owner-authorized run on 2026-12-20, same test, planner host `7354e63a`: inherited
+  mode, 26 of 26 maps, the owner's `earth-day-high.jpg` loaded on all three displays, all three monitors covered at 10, 20,
+  32 and 44 s, no warnings or errors. Dedicated GPU memory peaked at 2,278 MB, against 2,076 MB in Basic. The station was
+  over the night side, so city lights were visible. Evidence: `artifacts/v18-visual-01/native-three-monitor-iss-enhanced.jpg`
+  (the file icon on the right monitor is a drag that was in progress on the desktop).
+- Exit was not tested in the Enhanced run. The test script had a faulty edit, so it never sent the mouse move, and its
+  idle check did not work either. The script ended its own process by id. The host's exit code is unchanged.
+- Not run: native exit in Enhanced, native frame rate, the near-Earth placement test (needs kernel and control inputs),
   ordinary-desktop memory acceptance, the explorer and the Procedural mode (unchanged by code inspection only).
 
 ## Licensing

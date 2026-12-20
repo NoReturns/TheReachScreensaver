@@ -10,14 +10,21 @@ The default is the V18 planner (259 stops, `REACH_PRODUCTION_ROUTE`). `-V18Produ
 is still accepted and selects the same planner.
 
 - Every launch compares `artifacts\v18-planner\host` with the current Universe `src`, `public`,
-  `index.html`, `vite.config.ts` and `package-lock.json`, the planner tooling and the installed
-  package. Any difference, including an uncommitted edit, rebuilds the host. If the build fails,
+  `index.html`, `vite.config.ts` and `package-lock.json`, the native host source, the planner tooling
+  and the installed package. Any difference, including an uncommitted edit, rebuilds the host. If the build fails,
   the planner reports the error and does not start an older build.
 - The installed package must match a pinned manifest hash in `$releases`
   (`Launch-DestinationJump.ps1`). After installing a new package, add its
   `PAYLOAD-SHA256.json` hash there.
-- The installed executable, kernel, survey and mesh packs are copied, never changed. Each
-  jump uses a new profile, so the installed screensaver's journey is not involved.
+- The planner publishes its own `TheReachScreensaver.exe` from the host source with the .NET SDK, and
+  keeps it until that source changes. The kernel, survey and mesh packs are copied from the installed
+  package. Nothing installed is changed. Each jump uses a new profile, so the installed screensaver's
+  journey is not involved.
+- IMAGERY (`-ImageryMode inherit|basic|procedural|enhanced`) defaults to the mode saved in The Reach's
+  settings and shows it. Enhanced reads the verified maps in the owner's asset folder and never writes
+  there. Other settings stay at their defaults. After a launch the planner reports the mode and map
+  count that the test itself logged. Before 2026-12-20 every planner test ran in Basic. The other
+  planners use prebuilt hosts and still do.
 - The planner does not write to the kept packages in `artifacts\v18-production-candidate`.
 
 Package validation has two suites. Reports go to `development/v18-package-validation`.

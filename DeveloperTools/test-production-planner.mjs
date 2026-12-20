@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { existsSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { plannerExecutableCurrent } from './build-production-planner.mjs';
 import {
   expectedBuildId,
   manifestCurrent,
@@ -97,10 +98,11 @@ try {
   const timingJson = execFileSync(process.execPath,
     [listScript, web, '--planner', '--production-successor', '--validate'],
     { cwd: web, encoding: 'utf8', maxBuffer: 1 << 28 });
-  const expected = productionPlannerDigest(productionPlannerInputs(repo, web, exeHash, timingJson, resolve(installed, 'dist')));
+  const expected = productionPlannerDigest(productionPlannerInputs(repo, web, timingJson, resolve(installed, 'dist')));
   const manifest = readJson(resolve(host, 'PRODUCTION-PLANNER-MANIFEST.json'));
   assert.equal(manifest.packageDigest, expected);
   assert.equal(manifest.plannerStopCount, 259);
+  assert.ok(plannerExecutableCurrent(host, manifest, manifest));
   for (const rel of ['TheReachScreensaver.exe', 'dist/index.html', 'dist/reach-kernel/positions.bin',
     'dist/reach-survey/coma-cluster/manifest.json']) {
     assert.ok(existsSync(resolve(host, rel)), rel);
