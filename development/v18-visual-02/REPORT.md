@@ -60,7 +60,7 @@ on-screen detail, and no map sharpens the far side.
 | Craft | Current rendering | Root cause | Class | Recommended disposition | Pass |
 | --- | --- | --- | --- | --- | --- |
 | Juno | Good 2048 px panel texture. Goes nearly black for most of the hold | Pointing not modelled. Camera swings to the unlit side | D, A | Point the dish at Earth. Frame Jupiter from the lit side | 6 |
-| JWST | Sun side of the shield fills the view; the gold mirror is never shown well | Model has no textures. Attitude is correct, the camera side is not | A | Side view showing shield and mirror | 6 |
+| JWST | Sun side of the shield fills the view; the gold mirror is never shown well | Model has no textures. ~~Attitude is correct, the camera side is not~~ Corrected in Pass 06A: the attitude was also wrong, with the mirror facing the Sun | A | Side view showing shield and mirror | 6 |
 | Parker | Flat-lit. Shield side-on to the Sun | Pointing not modelled | D | Point the shield at the Sun | 6 |
 | Pioneer 10, 11 | Edge-on dish, 8,200 triangles, 1024 px textures | Model aligned to its velocity, dish reversed | D | Point the dish at Earth. Model is adequate | 6 |
 | Voyager 1, 2 | Flat gold and white cut-out look | No textures or UVs. Light comes from directly behind the camera. Dish faces away from Earth | D, A | Point the dish at Earth, light from the side, improve materials | 6 |

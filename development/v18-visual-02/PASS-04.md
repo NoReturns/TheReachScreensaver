@@ -25,7 +25,7 @@ Status: implemented, awaiting owner review. Nothing installed or pushed.
 - The glow is a drawing choice fitted by eye, not a radiative model. The Venus height is general knowledge, as noted in
   the audit. Titan: [JPL PIA08137](https://www.jpl.nasa.gov/images/pia08137-haze-layers-on-titan). The layer's height
   has changed since; the first observed height is shown.
-- Pluto's backlit brightening was not captured, because the encounter is lit from the front.
+- Pluto's backlit brightening was not captured, because the encounter is lit from the front. Accepted as a minor evidence limitation.
 
 Evidence: `artifacts/v18-visual-02/passes/pass04-triton-venus-titan-pluto.jpg` (local, not in Git).
 Tokens: Venus 9, Titan 26, Triton 36, Pluto 37.

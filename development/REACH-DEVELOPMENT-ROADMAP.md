@@ -442,9 +442,24 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
   which did not cause it. It searches `main.ts` for `!REACH_PREVIEW_ROUTE && !REACH_SURFACE_PREVIEW`; that line has
   since gained a round-trip preview exception and still excludes the surface preview. The rest of the test has not run.
 
-Exit condition for TEST-01 to TEST-04: each test passes, or is retired with a recorded reason, before
-the next production release. Recorded at VISUAL-02, which did not cause them: TEST-01 to TEST-03 fail
+- **TEST-05, broken tool on Windows: Universe `scripts/i18n-check.mjs`.** The translation checker does not start. It
+  takes a folder from `new URL(...).pathname`, which is not a valid Windows path. Card text in the four languages has
+  had no automatic check on this machine. To settle: use `fileURLToPath`, run it, and fix what it finds.
+- **TEST-06, cause unknown: Universe `scripts/test-reach-roll.mjs`.** Stops at "view axis unchanged".
+- **TEST-07, cause unknown: Universe `scripts/test-reach-cinematic.mjs`.** Stops at "neptune: sky moves over 30
+  seconds during long cruise". Like TEST-06, it was found during VISUAL-02 Pass 06 and fails the same way at
+  `5d336bb`, before that pass. Neither has been diagnosed, so a product fault is not ruled out.
+- **PERF-01, stall when the Moon first comes into view.** On a flight from Earth to JWST, one frame took about 140 ms,
+  or 260 ms with an empty shader cache, at 2560 x 1440. It is the Moon's shader and 4K map loading when first drawn.
+
+Exit condition for TEST-01 to TEST-07: each passes, or is retired with a recorded reason, before
+the next production release. VISUAL-02 did not cause them: TEST-01 to TEST-03 fail
 identically at `64dcbd2`, and TEST-04 at `0801de0`.
+
+### Evidence limitation: Pluto lit from behind
+
+Minor, accepted by the owner. Pluto's blue haze is meant to brighten when the Sun is behind it (VISUAL-02 Pass 04). That
+view has never been captured, because the encounter is lit from the front.
 
 ### Evidence limitation: planner reviews before December 20, 2026
 
