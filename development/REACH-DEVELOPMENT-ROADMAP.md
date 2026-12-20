@@ -336,15 +336,19 @@ The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character refer
 
 ## Current local production and owner checks
 
-**Installed: V18 Local RC2 SOAK-02** (December 20, 2026). Build `reach-v18-local-rc2-soak02`, manifest
+**Installed: V18 Local RC3** (December 20, 2026, 22:25 UTC). Manifest
+`F1D4E9A21AF884619B1AC9C22A01F766F72BE573D35BDB0FB649605D5920A4B4` (137 files), host `18.0.0-local.3+5d33c32`, Universe
+`bd1f020`. Receipt `artifacts/v18-local-rc3/installation.json`; record, planner validation, soak runbook and rollback in
+[REACH-V18-LOCAL-RC3.md](REACH-V18-LOCAL-RC3.md). Release evidence now includes the 259-stop V18 production cycle
+(`DeveloperTools/test-reach-v18-production-cycle.mjs`); the 250-stop cycle is the V17 regression. Pending: overnight
+soak, NATIVE-01.
+
+**Superseded (rollback target): V18 Local RC2 SOAK-02** (December 20, 2026). Build `reach-v18-local-rc2-soak02`, manifest
 `EB784F109BCA582BB385A93950FC394E65A715FED30AEC93B691C26B677BF162` (127 files). Its web source matches Universe
 `68665fc` and its host source Screensaver `813f2b9`, although its metadata names `753cc19` and `fae4c86` "with local
 changes". Receipt `artifacts/reach-soak-02-repair/installation-summary.json`; it records an idle timeout of 300 s,
 not the 55 minutes recorded for RC1 below. Rollback backup
 `DeploymentBackups/pre-inno-v1.0.0-20261220T102023Z-a8528ce94a254a0bb1f43410605cc2c4`.
-
-**Candidate: V18 Local RC3**, built and rehearsed, not installed. Go/no-go, changes, tests and rollback:
-[REACH-V18-LOCAL-RC3.md](REACH-V18-LOCAL-RC3.md).
 
 The RC1 entry below is historical.
 

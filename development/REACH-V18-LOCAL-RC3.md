@@ -2,11 +2,12 @@
 
 REACH-V18-PRODUCTION-READINESS-01, December 20, 2026. Private local release for the owner's computer only.
 
-**Recommendation: go for local installation after the owner's review, with NATIVE-01 run in the first authorized
-session. No-go for any public release until RIGHTS-01 is closed and the private finale assets are removed.**
+**RC3 is installed (December 20, 2026, 22:25 UTC), after the owner's authorization and after the 259-stop V18
+production cycle passed.** NATIVE-01 is still to run in an owner-authorized session. No-go for any public release until
+RIGHTS-01 is closed and the private finale assets are removed.
 
-Nothing has been installed. Windows selection, the idle timeout, the installed program and the owner's journey are as
-they were.
+Windows selection, the 300 s idle timeout, `reach.ini`, `settings.json` and `state.json` are byte-identical before and
+after. The owner's journey continues; see [Installation](#installation).
 
 ## Installed build and candidate
 
@@ -91,10 +92,20 @@ Run on the final source: Universe `bd1f020` (roll rerun at the test-only `557336
 at `bcd24af`). No fullscreen
 launch: `test-reach-v18-production-native` ran the native host in a 1920 x 1080 window with an isolated profile.
 
-- Universe: 32 of 35 pass, including the 250-stop production cycle (498 legs, 2,573 restorations), journey,
+- **V18 production cycle, 259 stops** (`DeveloperTools/test-reach-v18-production-cycle.mjs`, added after the owner found
+  that the cycle tests counted only 250): the RC3 build switches, checked against `build-local-v18-rc3.mjs`; the package
+  kernel; production timing with shortened cruise and observation only. One whole expedition: 258 outward legs, the
+  direct Earth return, the finale at its shipped 2700/20/2700 s, and the first leg of the next expedition; 260 legs as the
+  V18 lifecycle defines them. 937 checkpoint restores through the production store path with the finale durations, each
+  continued beside the original: 105 on the nine V18 destinations (Didymos, Saturn Rings, Hyperion, 3I/ATLAS, Chariklo,
+  TRAPPIST-1, WD 1856+534, Kepler-16, Coma) in cruise, demonstration and departure, and 6 in the finale. One expedition is
+  counted once and the finale latch moves with it. Receipt `development/v18-local-rc3/v18-production-cycle.json`.
+  The FINALE-04 lifecycle test had the same gap; it now runs on the 259-stop route with the V18 kernel (14/14).
+- Universe: 32 of 35 pass, including the **V17** 250-stop production cycle (498 legs, 2,573 restorations), kept as the V17
+  regression; it builds without the V18 switches and so never covered the nine V18 destinations. Also journey,
   navigation persistence, visual assets, moon orbit sense, info card with moon cards, Mars surface and the finale defaults.
   Failing: cinematic (TEST-07), cosmic-scale lifecycle (older finale flow) and lens pilot (archived V17 fixtures).
-- Screensaver: 28 of 36 headless tests pass, including destination jumps (250), JOURNEY-01 legacy journeys,
+- Screensaver: 28 of 36 headless tests pass, including destination jumps (250, V17 route), JOURNEY-01 legacy journeys,
   the FINALE-04 expedition lifecycle (14/14), finale asset recovery, V18 migration, persistence and downgrade, alignment
   and binary departure on the V18 kernel, timing (TEST-01), and the DATA-01 save restore. Failing: the six TEST-02
   tests, the cosmic-scale lifecycle test and the stale planner bundle check. The finale runtime check passes 8 of 12,
@@ -148,26 +159,105 @@ checks the copy file by file.
 
 ## Remaining release blockers
 
-- Local RC3 installation: none from automated evidence. Owner review of this report is required first.
+- Local RC3: installed; none outstanding from automated evidence. The overnight soak is pending.
 - Owner acceptance of RC3: NATIVE-01 (one consolidated, owner-authorized native session on one display and on all
   displays: spacecraft framing, moon cards, first moon flybys, frame times and memory on the ordinary desktop).
 - Any public release: RIGHTS-01, removal of the private finale and ephemeris assets, and a decision on the TEST-02
   group.
 
-## Owner steps
+## Installation
 
-1. Optional: repeat the preflight against the real installation (passed on December 20). It changes nothing:
+Authorized by the owner on December 20, 2026, after the 259-stop suite passed. Receipt
+`artifacts/v18-local-rc3/installation.json`.
 
-   `powershell -ExecutionPolicy Bypass -File DeveloperTools\release\install-v18-local-rc3.ps1`
+- **Installed:** V18 Local RC3, host `18.0.0-local.3+5d33c32`, Universe `bd1f020`, manifest
+  `F1D4E9A21AF884619B1AC9C22A01F766F72BE573D35BDB0FB649605D5920A4B4`; all 137 files verified against it after install,
+  and again independently with `package-manifest.py --check`. No pending upgrade record.
+- **Replaced:** RC2 SOAK-02, manifest `EB784F...`. Program backup, verified:
+  `%LOCALAPPDATA%\TheReachScreensaver\DeploymentBackups\pre-inno-v1.0.0-20261220T222522Z-5edf838963904f48820482d81609961c`
+  (with `.original` and `.manifest.json`). Rollback package: `artifacts/reach-soak-02-repair/package`.
+- **Journey backup**, verified file by file: `artifacts/v18-local-rc3/journey-backup-20261220T222522Z` (the
+  `WebView2Local171` LevelDB store and the owner settings files, 16 files).
+- **Journey continuation.** Read only, from the backup copy, in memory: the newest save is outbound at Saturn Rings,
+  91 of 240 s into its demonstration, one expedition complete. RC3's production store path opens it, may keep saving
+  it, and runs it on through dwell and departure into the cruise to Mimas; the continued state saves and reopens. Nothing
+  was written, and the backup's hashes are unchanged. The production store was still byte-identical to the backup after
+  the planner checks. The store also keeps a checkpoint rejected on December 18 under its
+  `rejected-checkpoint` key, untouched (the JOURNEY-01 case; the current journey superseded it). The first activation
+  of the installed screensaver will show continuation on screen; the soak recorder logs it.
+- **Imagery, monitors, timing:** Enhanced is the saved mode; no owner timing file exists, so the bundled timing applies.
 
-2. Install, only with the owner's go-ahead. It backs up the program and the journey first, checks both, and keeps
-   the Windows selection and idle timeout:
+## Destination Planner
 
-   `powershell -ExecutionPolicy Bypass -File DeveloperTools\release\install-v18-local-rc3.ps1 -Install`
+Run with Windows PowerShell 5.1, as right-click "Run with PowerShell" does. Commit `3b26c06` adds the RC3 manifest to
+the planner's list of known installs.
 
-3. Rollback, if needed. The installer prints the exact command with its backup path:
+- `-ValidateOnly`: all 28,749 FROM/TO pairs, 259 V18 destinations, "Verified installed V18 Local RC3". Universe had
+  changed, so the planner rebuilt its renderer (`artifacts/v18-planner/host`, Universe `5573361`).
+- `-UiSelfTest`: 259 TO entries, sorts, queue, isolated launch plans for tokens 0 to 258, imagery choices with
+  "My setting: Enhanced".
+- `-ReviewPlanSelfTest`, also with `-ImageryMode basic`, `procedural` and `enhanced`: 279 isolated review plans, each
+  passing the explicit mode through.
+- **Parity with production:** same Universe source and V18 switches. Bundled maps (26 files including the manifest),
+  moon data and the ephemeris kernel are byte-identical to RC3. The planner also carries `dawn.glb` and `galileo.glb`,
+  used only by the non-Reach mission mode; production does not load them. By design the planner has no integrated
+  finale and uses the pilot route path.
+- **Isolation:** every launch plan gets a new root and its own WebView2 profile; the production journey store was
+  unchanged after all planner checks.
+- **Stale bundles:** none in use. The planner compares Universe on every launch and rebuilds `host`. Under
+  `artifacts/v18-planner` there are also 53 per-launch preview roots from earlier reviews today (about 6.4 GB). They are
+  disposable but deleting them needs the owner's authorization with exact paths.
+- **Coverage:** the 250-stop cycle and destination-jump tests are the V17 regression; the 259-stop V18 cycle above
+  covers production.
 
-   `& "$env:LOCALAPPDATA\Programs\TheReachScreensaver\windows\Complete-ReachUpgrade.ps1" -Recover -BackupPath "<printed DeploymentBackups path>"`
+## Overnight soak: RC3
 
-   The journey backup is under `artifacts/v18-local-rc3/journey-backup-<time>`. Restore it only if the journey itself
-   needs to go back, with the screensaver not running.
+`DeveloperTools/soak/Soak.ps1` and the SoakWatch recorder, changed in `3b26c06`:
+
+- It now arms on RC3. RC3's committed host and web bundle carry the same diagnostics as the SOAK-02 build. They are
+  dormant: the host connects only to a recorder that is already listening, and the page hook exists only while it does.
+  Nothing else in the production package changes.
+- `-Hours` ends a session by itself; the report counts that as a clean stop, even if the screensaver is still running.
+- Already in place: a sample every 5 s; 50 MB files that roll over to the next file; the process tree with private and
+  committed memory and CPU; system commit, available memory, compression, paging and disk; GPU memory, load and
+  temperature (NVML device 0); per-display frames, frozen frames, stalls (15 s without a beat), display sync, layout and
+  monitor settings; journey phase, destination and checkpoint writes; host exits with exit codes, unexpected
+  terminations and renderer failures. It keeps recording across a crash and picks up the next activation. A disk reserve
+  (2 GiB by default) stops it cleanly. Each Arm creates a new session folder; earlier sessions are kept.
+- Tests: the recorder fixture test passes, including a new timed-stop case. Smoke test on the installed RC3, without
+  activating the screensaver: armed for 40 s, 8 samples, stopped at session end. Session
+  `artifacts/soak-sessions/9f9690aeddbd44bd96bfc73f736f6eb4` (verdict inconclusive, as expected with no screensaver
+  activity). The link between the running screensaver and the recorder was covered by the fixture test, not by a live
+  activation.
+- The recorder is **not armed**. Its `current.txt` now names the smoke session; the next Arm replaces it.
+
+Owner steps for tonight, in this order, with nothing else running fullscreen:
+
+1. Arm a 10-hour session (the screensaver must not be running yet):
+
+   `powershell -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\soak\Soak.ps1 Arm -Hours 10`
+
+2. Set a one-minute screensaver timeout. This is the owner's Windows setting change; agents do not make it:
+
+   `Add-Type -Namespace W -Name S -MemberDefinition '[DllImport("user32.dll")] public static extern bool SystemParametersInfo(int a, int b, System.IntPtr c, int d);'; [W.S]::SystemParametersInfo(15, 60, [IntPtr]::Zero, 3)`
+
+3. Leave the computer.
+
+Tomorrow morning:
+
+1. Restore the 300 s timeout:
+
+   `Add-Type -Namespace W -Name S -MemberDefinition '[DllImport("user32.dll")] public static extern bool SystemParametersInfo(int a, int b, System.IntPtr c, int d);'; [W.S]::SystemParametersInfo(15, 300, [IntPtr]::Zero, 3)`
+
+2. Stop (if still running) and write the report:
+
+   `powershell -ExecutionPolicy Bypass -File C:\Storage\Screensaver\DeveloperTools\soak\Soak.ps1 Report`
+
+   The verdict and findings are in `report.md` and `summary.json` in the session folder the command prints.
+
+## Rollback
+
+`& "$env:LOCALAPPDATA\Programs\TheReachScreensaver\windows\Complete-ReachUpgrade.ps1" -Recover -BackupPath "$env:LOCALAPPDATA\TheReachScreensaver\DeploymentBackups\pre-inno-v1.0.0-20261220T222522Z-5edf838963904f48820482d81609961c"`
+
+It restores RC2 SOAK-02 byte for byte and leaves settings and the journey alone (rehearsed). Restore the journey backup
+only if the journey itself must go back, with the screensaver not running.
