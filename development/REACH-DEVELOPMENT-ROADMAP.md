@@ -336,6 +336,18 @@ The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character refer
 
 ## Current local production and owner checks
 
+**Installed: V18 Local RC2 SOAK-02** (December 20, 2026). Build `reach-v18-local-rc2-soak02`, manifest
+`EB784F109BCA582BB385A93950FC394E65A715FED30AEC93B691C26B677BF162` (127 files). Its web source matches Universe
+`68665fc` and its host source Screensaver `813f2b9`, although its metadata names `753cc19` and `fae4c86` "with local
+changes". Receipt `artifacts/reach-soak-02-repair/installation-summary.json`; it records an idle timeout of 300 s,
+not the 55 minutes recorded for RC1 below. Rollback backup
+`DeploymentBackups/pre-inno-v1.0.0-20261220T102023Z-a8528ce94a254a0bb1f43410605cc2c4`.
+
+**Candidate: V18 Local RC3**, built and rehearsed, not installed. Go/no-go, changes, tests and rollback:
+[REACH-V18-LOCAL-RC3.md](REACH-V18-LOCAL-RC3.md).
+
+The RC1 entry below is historical.
+
 **V18 Local RC1 was installed on December 18, 2026** for owner daily-use testing
 ([REACH-V18-LOCAL-RC1-INSTALLATION-RESULTS.md](REACH-V18-LOCAL-RC1-INSTALLATION-RESULTS.md)).
 Private local release only; not a public distribution. Replaces the V17.1 Local RC3
@@ -405,7 +417,17 @@ Carry these into the release notes of the first production release that contains
 
 ### Production stabilization backlog
 
-Recorded on December 20, 2026. Open; no fix is authorized yet.
+Recorded on December 20, 2026. Status after PRODUCTION-READINESS-01 (same day), with evidence in
+[REACH-V18-LOCAL-RC3.md](REACH-V18-LOCAL-RC3.md#backlog-classification):
+
+- Resolved: TEST-01, TEST-03 (with the moon-card checks), TEST-04, TEST-06, DATA-01, DATA-02. The TEST-05 checker now
+  runs; its finding, 28 card labels missing from every dictionary, is open.
+- Non-blocking, documented for RC3: HOST-01 (.NET single-file launcher, reproduced without Reach code), the TEST-02
+  group (V17 goldens; rebaseline only with owner acceptance), TEST-05 findings, TEST-07 (caused by the accepted
+  camera alignment), PERF-01, and the older finale flow the cosmic lifecycle test exercises.
+- Pending the owner: NATIVE-01. Blocks public release: RIGHTS-01.
+
+The entries below are the original findings.
 
 - **HOST-01, host reliability defect: crash on a forward-slash extraction folder.** With
   `DOTNET_BUNDLE_EXTRACT_BASE_DIR` set to a path such as `C:/folder/new`, `TheReachScreensaver.exe`
