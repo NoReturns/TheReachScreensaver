@@ -398,6 +398,43 @@ Recorded on December 20, 2026. Open; no fix is authorized yet.
   - To settle in stabilization: confirm the cause with a minimal single-file program, then choose
     between a newer runtime, a publish setting that avoids extraction, and documentation.
 
+- **JOURNEY-01, journey defect: an older journey on its return leg travels the wrong way.** Priority: first.
+  Found by `DeveloperTools/test-reach-v18-migration-prep.mjs`, which fails with "inbound mid-voyage reload at juno".
+  - Since Universe `753cc19` (FINALE-04) a voyage runs outbound only and returns straight to Earth. A journey
+    saved inbound by an earlier build is still accepted as inbound, but the director now picks the outbound
+    neighbour. From Juno it goes to Io instead of Jupiter.
+  - Every save made while leaving or cruising is then rejected on the next start. The old save is kept, but a
+    fresh voyage starts and saving stays off. Saves made during an observation still restore.
+  - Reproduced in an isolated fixture with a synthetic inbound save. Builds with the cosmic finale are affected,
+    and the V18 Local RC2 build script enables it. New voyages never travel inbound. The owner's journey was not read.
+  - The test passed at `7fe87b4` and fails from `753cc19`.
+  - To settle: what an older inbound journey should do (finish its return, or go straight to Earth), then make the
+    director and the save check agree. Also check inbound approach previews, which use the same code.
+- **TEST-01, outdated expectations: `DeveloperTools/test-reach-timing.mjs`.** Two causes; no product fault found.
+  - It stops with "glob is not a function". Reach code now reaches `src/i18n/index.ts`, whose Vite-only
+    `import.meta.glob` the test bundle does not support. Passes at `fd6693b`, fails from `a892e27` or shortly before.
+  - With that stubbed, one check still fails: deleting the M1 to Crab Pulsar timing override is no longer refused.
+    It was still refused at `753cc19`. SOAK-02 (`68665fc`) gave coincident legs a 12-second default, which is the
+    likely reason. Confirm that this is intended, then update the check.
+- **TEST-02, outdated reference data: `DeveloperTools/test-reach-recipes.mjs`.** Replaces the earlier notes in
+  `v18-batch01/VALIDATION.md` and the PREP-01 report. Failing since before V18 Batch 1.
+  - All 6 director entries differ from `recipe-golden-3b946ea.json`, only in the last three samples, when leaving:
+    camera orientation, and in three entries the recipe recorded for the next stop. All 137 pose paths and the
+    executable output still match.
+  - Likely reasons, not proven: the accepted V17.1 camera alignment and the Stage 04A-R recipe pinning.
+  - To settle: confirm those two reasons, then regenerate the reference data.
+  - Batch 1 also listed `test-reach-stage04a`, `04a-r`, `04b-1`, `04b-2` and `04b-3` as failing. They were not
+    rerun for this entry. Check them at the same time.
+- **TEST-03, outdated expectations: Universe `scripts/test-reach-info-card.mjs`.** Failing since `fd6693b` (V18
+  Batch 2). No product fault found.
+  - It searches `UI.ts` for `isReachV17Body(stage1)`, renamed `isReachBodyEncounter(stage1)` in that commit.
+  - It then rejects the fallback distances of Didymos, Hyperion and Chariklo, written in miles. Like Arrokoth and
+    67P, these bodies use a distance measured at run time, so they belong on the test's exception list.
+  - With both corrected in a scratch copy, the whole test passes.
+
+Exit condition for JOURNEY-01 and TEST-01 to TEST-03: each test passes, or is retired with a recorded reason, before
+the next production release. Recorded at VISUAL-02, which did not cause them: all four fail identically at `64dcbd2`.
+
 ### Evidence limitation: planner reviews before December 20, 2026
 
 Destination Planner launches in isolated profiles always used Basic imagery, whatever mode the owner

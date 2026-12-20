@@ -1,6 +1,7 @@
 # REACH-V18-VISUAL-02: Passes 01 and 02
 
-Status: implemented, waiting for owner acceptance. Nothing installed, no setting or journey changed, nothing pushed.
+Status: implemented. The owner previewed and accepted the Sun, Pluto and Rhea on 2026-12-20.
+The other corrected destinations have not been individually reviewed. Nothing installed, no setting or journey changed, nothing pushed.
 
 | Pass | Universe commit | Screensaver |
 |---|---|---|
@@ -69,7 +70,8 @@ Earth keeps its own shader, which was not touched.
 - Type check passes for both commits.
 - Pinned recipes: 14 recipes in 8 module orders, plus star visit length and restore. Fails on `64dcbd2`, passes now.
 - Pass 01: 17 existing tests gave the same result on `64dcbd2` and with the change. 13 pass. Four already failed before
-  it, with the same errors: recipes, timing, preparation and info card.
+  it, with the same errors: recipes, timing, preparation and info card. They are tracked in the
+  roadmap's production stabilization backlog as JOURNEY-01 and TEST-01 to TEST-03.
 - Pass 02: the six related Universe tests pass, including new orientation checks for 12 maps.
 - The production planner builds from this source and validates 259 destinations.
 
