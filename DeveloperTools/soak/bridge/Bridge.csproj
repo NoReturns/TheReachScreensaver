@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+    <Compile Include="..\..\..\Diagnostics\Soak.cs;..\..\..\Display\DisplayRegion.cs;..\..\..\Display\PixelRect.cs;..\Windows.cs" />
+    <EmbeddedResource Include="..\..\..\Diagnostics\soak.js" LogicalName="reach.soak.js" />
+  </ItemGroup>
+</Project>

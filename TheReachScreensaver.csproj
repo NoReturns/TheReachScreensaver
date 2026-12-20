@@ -14,6 +14,7 @@
     <Version Condition="'$(ReachLocal171)' == 'true'">17.1.0-local.1</Version>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <DebugType>embedded</DebugType>
+    <DefaultItemExcludes>$(DefaultItemExcludes);development\**;artifacts\**;DeveloperTools\soak\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(RuntimeIdentifier)' == 'win-x64'">
@@ -30,6 +31,7 @@
 
   <ItemGroup>
     <Compile Remove="artifacts\**\*.cs" />
+    <EmbeddedResource Include="Diagnostics\soak.js" LogicalName="reach.soak.js" />
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
     <PackageReference Include="OpenTK" Version="4.9.4" />
     <!-- Lightweight RGBA decoder for embedded planet albedo maps (single-file publish friendly). -->

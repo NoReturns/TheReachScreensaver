@@ -1,7 +1,11 @@
-param([switch]$Install)
+param([switch]$Install, [switch]$Soak, [switch]$SoakRepair, [switch]$Soak02)
 $ErrorActionPreference = 'Stop'
 $hostRepo = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 $stage = Join-Path $hostRepo 'artifacts\v18-local-rc2'
+if ($Soak) { $stage = Join-Path $hostRepo 'artifacts\reach-soak-01' }
+if ($SoakRepair) { $Soak = $true; $stage = Join-Path $hostRepo 'artifacts\reach-soak-01b' }
+if ($Soak02) { $Soak = $true; $stage = Join-Path $hostRepo 'artifacts\reach-soak-02-repair' }
+$soakId = if ($Soak02) { 'reach-v18-local-rc2-soak02' } elseif ($SoakRepair) { 'reach-v18-local-rc2-soak01b' } else { 'reach-v18-local-rc2-soak01' }
 $p = Join-Path $stage 'package'
 $rc1 = Join-Path $hostRepo 'artifacts\v18-local-rc1\package'
 $rc3 = Join-Path $hostRepo 'artifacts\v17.1-local-rc3\package'
@@ -58,6 +62,10 @@ function Backup-Journey($targetDir) {
     }
   }
   $leveldb = Join-Path $d 'WebView2\ReachScreensaver\EBWebView\Default\Local Storage\leveldb'
+  if ($Soak) {
+    $leveldb = Join-Path $d 'WebView2Local171\EBWebView\Default\Local Storage\leveldb'
+    if (-not (Test-Path -LiteralPath $leveldb)) { throw 'Production journey storage unavailable' }
+  }
   if (Test-Path $leveldb) {
     Copy-Item -LiteralPath $leveldb -Destination (Join-Path $targetDir 'leveldb') -Recurse -Force
   }
@@ -77,10 +85,13 @@ if ((Test-Path $pending) -or (Get-PSDrive C).Free -lt 5GB) { throw 'pending or d
 $before = Get-OwnerSnapshot
 Assert-Selected
 Test-Payload $p
+if ($Soak -and !(Select-String -LiteralPath "$p\RELEASE-METADATA.txt" -SimpleMatch "Build ID $soakId.")) { throw 'Missing soak build identity' }
 Test-Payload $t
 Test-Payload $rc3
 node DeveloperTools/release/verify-v18-local-rc2-timing.mjs "$p\docs\timing-v17.1.example.json"
+if ($LASTEXITCODE) { throw 'Timing verification failed' }
 node DeveloperTools/release/verify-v18-local-rc2-finale-assets.mjs $p
+if ($LASTEXITCODE) { throw 'Finale asset verification failed' }
 if (-not $Install) { Write-Host 'Preflight OK (use -Install to apply)'; return }
 Assert-Idle
 $journeyBackup = Join-Path $stage ('journey-backup-' + (Get-Date -Format 'yyyyMMddTHHmmssZ'))
@@ -113,7 +124,7 @@ $metaLines = @(Get-Content "$t\RELEASE-METADATA.txt" -TotalCount 6)
 [ordered]@{
   Time = Get-Date
   Version = (Get-Item "$t\TheReachScreensaver.exe").VersionInfo.ProductVersion
-  BuildId = 'reach-v18-local-rc2'
+  BuildId = if ($Soak) { $soakId } else { 'reach-v18-local-rc2' }
   Backup = $r.Backup
   Original = $r.MovedOriginal
   RecoveryManifest = $r.Manifest

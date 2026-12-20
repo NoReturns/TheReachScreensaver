@@ -121,6 +121,7 @@ internal static class ReachWebApplication
             if (fullscreen)
             {
                 var layout = DisplayLayout.Query();
+                if (test is null) Soak.Start(layout, configuration.Mode.ToString());
                 if (RequiresPanorama(layout))
                 {
                     using var context = new ReachWebMultiContext(dist, configuration, verifiedAssets, layout, test);
@@ -142,6 +143,7 @@ internal static class ReachWebApplication
             ConfigurationDialog.ShowError("Could not open Reach WebView2 window.\n\n" + ex.Message);
             return 1;
         }
+        finally { Log.FlushBrowserExceptions(); }
     }
 
     private static string? FindDist(bool packagedOnly = false)
@@ -235,6 +237,16 @@ internal static class ReachWebApplication
                 ? message.RootElement.GetProperty("type").GetString()
                 : message.RootElement.GetProperty("entry").GetProperty("level").GetString();
             if (level is not ("error" or "warning" or "assert")) return;
+            if (source == "browser log" && level == "error"
+                && message.RootElement.TryGetProperty("entry", out var entry)
+                && entry.TryGetProperty("source", out var origin) && origin.ToString() == "network"
+                && entry.TryGetProperty("url", out var url) && url.ToString() == "https://reach.example/favicon.ico"
+                && entry.TryGetProperty("text", out var text) && text.ToString() == "Failed to load resource: net::ERR_FILE_NOT_FOUND")
+            {
+                Log.Info($"Reach optional favicon missing on {displayName}.");
+                Soak.Send("missingFavicon", "ERR_FILE_NOT_FOUND", displayName);
+                return;
+            }
             Log.Error($"Reach {source} on {displayName}: {json[..Math.Min(json.Length, 16384)]}");
         }
         catch (Exception ex)
@@ -452,6 +464,7 @@ internal static class ReachWebApplication
             _closing = true;
             _armTimer.Stop();
             Log.Info($"Reach panorama closing all windows: {reason}.");
+            Soak.Send("closing", reason);
             _inputMonitor?.Dispose();
             foreach (var window in _windows)
                 if (!window.IsDisposed) window.Close();
@@ -628,7 +641,7 @@ internal static class ReachWebApplication
                     _inputMonitor = new ReachWebInputMonitor(reason =>
                     {
                         if (!IsDisposed)
-                            BeginInvoke((Action)(() => { Log.Info($"Reach WebView2 exit: {reason}."); Close(); }));
+                            BeginInvoke((Action)(() => { Soak.Send("closing", reason); Log.Info($"Reach WebView2 exit: {reason}."); Close(); }));
                     });
                     _inputMonitor.Start();
                     System.Windows.Forms.Cursor.Hide();
@@ -659,11 +672,12 @@ internal static class ReachWebApplication
                 core.Settings.AreHostObjectsAllowed = false;
                 core.Settings.IsWebMessageEnabled = false;
                 var displayName = _panorama?.Monitor.Name ?? "single display";
+                if (Soak.Active) await Soak.Attach(core, displayName);
                 try
                 {
                     core.GetDevToolsProtocolEventReceiver("Runtime.exceptionThrown")
                         .DevToolsProtocolEventReceived += (_, args) =>
-                            Log.Error($"Reach browser exception on {displayName}: {args.ParameterObjectAsJson}");
+                            Log.BrowserException(displayName, args.ParameterObjectAsJson);
                     core.GetDevToolsProtocolEventReceiver("Runtime.consoleAPICalled")
                         .DevToolsProtocolEventReceived += (_, args) =>
                             LogBrowserDiagnostic(displayName, "console", args.ParameterObjectAsJson);

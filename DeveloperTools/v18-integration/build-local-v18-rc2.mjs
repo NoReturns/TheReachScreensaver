@@ -9,15 +9,19 @@ import { assertFinaleAssetInputsPresent, FINALE_ASSET_NAMES, FINALE_ASSET_SOURCE
 
 const repo = resolve(import.meta.dirname, '../..');
 const web = resolve(repo, '../Universe');
-const outRoot = resolve(repo, 'artifacts/v18-local-rc2');
+const saturn = process.argv.includes('--soak-02');
+const repair = saturn || process.argv.includes('--soak-repair');
+const soak = repair || process.argv.includes('--soak');
+const outRoot = resolve(repo, saturn ? 'artifacts/reach-soak-02-repair' : repair ? 'artifacts/reach-soak-01b' : soak ? 'artifacts/reach-soak-01' : 'artifacts/v18-local-rc2');
+if (soak && existsSync(resolve(outRoot, 'web-dist'))) throw Error('Preserve existing soak build');
 const webDist = resolve(outRoot, 'web-dist');
 const referenceManifest = resolve(repo, 'artifacts/v18-production-candidate/web/PRODUCTION-CANDIDATE-MANIFEST.json');
-const referenceDist = resolve(repo, 'artifacts/v18-production-candidate/web/dist');
+const referenceDist = resolve(repo, soak ? 'artifacts/v18-local-rc2/package/dist' : 'artifacts/v18-production-candidate/web/dist');
 const kernelInput = resolve(repo, 'artifacts/v18-batch03/kernel');
 if (!existsSync(kernelInput)) throw new Error('Missing V18 expanded kernel tree: ' + kernelInput);
 
-const expectedWebDigest = productionBundleDigest(productionBundleInputs(repo, web));
-if (!existsSync(referenceManifest) || !manifestCurrent(readJson(referenceManifest), expectedWebDigest) || !existsSync(referenceDist)) {
+const expectedWebDigest = soak ? readJson(referenceManifest).packageDigest : productionBundleDigest(productionBundleInputs(repo, web));
+if (!soak && (!existsSync(referenceManifest) || !manifestCurrent(readJson(referenceManifest), expectedWebDigest) || !existsSync(referenceDist))) {
   execFileSync(process.execPath, [resolve(import.meta.dirname, 'build-production-candidate.mjs'), 'web'], {
     cwd: repo, stdio: 'inherit', maxBuffer: 1 << 28,
   });
@@ -32,7 +36,7 @@ for (const key of Object.keys(process.env)) if (/^(VITE_REACH_|REACH_)/i.test(ke
 Object.assign(process.env, {
   VITE_REACH_LOCAL_171: '1',
   REACH_KERNEL_INPUT: kernelInput,
-  BUILD_ID: 'reach-v18-local-rc2',
+  BUILD_ID: saturn ? 'reach-v18-local-rc2-soak02' : repair ? 'reach-v18-local-rc2-soak01b' : soak ? 'reach-v18-local-rc2-soak01' : 'reach-v18-local-rc2',
 });
 
 process.chdir(web);
@@ -75,7 +79,7 @@ cpSync(distDir, webDist, { recursive: true });
 rmSync(pending, { recursive: true, force: true });
 
 writeFileSync(resolve(outRoot, 'web-build.json'), JSON.stringify({
-  buildId: 'reach-v18-local-rc2',
+  buildId: process.env.BUILD_ID,
   successorBuildId: expectedBuildId,
   successorPackageDigest: expectedWebDigest,
   stopCount: jump.stops.length,

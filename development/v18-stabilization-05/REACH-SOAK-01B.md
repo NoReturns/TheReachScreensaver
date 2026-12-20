@@ -1,0 +1,32 @@
+# REACH-SOAK-01B | Finale checkpoint repair
+
+## Cause and contract
+
+The original smoke evidence remains under artifacts/soak-sessions/83cb1044e4be457abcd403c526a95976. See artifacts/reach-soak-01b/audit.md, predicate.json, before.json and after.json for the isolated storage reads. The backup and post-smoke active values matched. No owner journey was used as a regression fixture.
+
+Universe 753cc19 predates telemetry. JourneyState.parseReachJourney line 689 originally rejected compareReachDistance(completed, max) > 0. Earth index zero and zero trips gave a zero budget. The estimated-leg bound would also reject 141. ReachVoyageDirector.completeCosmicScaleFinale increments the trip only after the finale. inspectReachJourneyStore correctly disabled App.checkpointReach on rejection.
+
+JourneyState.ts now counts the completed outbound legs for the latched terminal departure and direct Earth cruise, then includes the direct flight during cosmicScale. The fresh Earth bound remains zero. The local finale requires the proper itinerary, direction, latch, positive accumulated distance, absent active leg and a recognized duration. It uses the existing finale time limit and a bounded camera envelope twice the cruise limit, allowing the horizon at roughly 60 Gpc on this panorama. Ordinary camera limits are unchanged.
+
+Option A retains elapsed time and epoch. ReachExpeditionTiming.restoredFinaleDurations selects the matching configured split or a known shipped total. The 260-second save finishes on 120/20/120. New finales use 2700/20/2700. An unknown total with no matching configuration fails closed. The format cannot distinguish custom splits with identical totals. ReachVoyageDirector.restore, main.ts, ReachPanorama.ts and cosmicScale/ReachCosmicScaleRuntime.ts share the selected split. cosmicScale/path.js accepts fractional starts and finale.js uses the saved epoch and allows later finale instances. No change to route, presentation assets, authored camera path, pacing or save schema.
+
+ReachWebApplication.LogBrowserDiagnostic classifies only the exact missing reach.example favicon network error as informational. Diagnostics/soak.js exposes completed distance, estimated legs and the shared finale split. DeveloperTools/soak/report.mjs identifies last-pass draw statistics. A single fullscreen triangle is consistent with the composer output pass. These counters cannot establish scene cost or visual correctness.
+
+## Evidence and retention
+
+From Screensaver, node DeveloperTools/soak/checkpoints.mjs uses the V18 mode of DeveloperTools/reach-timing-fixture.mjs. The 259-stop synthetic run passed 134 writes including re-saves and 43 rejections. It covered fresh Earth, ISS, terminal observation and departure, direct return, both schedules, fractional panorama clocks, horizon camera, completion and subsequent trips. The presentation test has no GPU draw. Eight existing production migration checks passed with output redirected to artifacts/reach-soak-01b/migration.json. Universe typecheck passed. Independent recorder fault and rotation tests passed in artifacts/reach-soak-01/test-LpvYsy.
+
+The canonical private build is artifacts/reach-soak-01b/package, build ID reach-v18-local-rc2-soak01b. The build-local-v18-rc2.mjs --soak-repair switch, package-local-v18-rc2.py artifacts/reach-soak-01b and install-v18-local-rc2.ps1 -SoakRepair select this stage. Do not rebuild over retained evidence. Keep publish and web-dist as assembly inputs, the prior packages and all deployment and journey backups. The isolated before and after profiles are private storage audit evidence.
+
+The preflight and installation verified 127 payload files, the binary pair, timing and private assets. Compared with SOAK-01, only the binary pair, JS bundle, HTML entry and metadata changed. installation-summary.json and install-verified.json record unchanged settings, both rollback copies and 11 matching journey files before playback. The secure resume flag was already 0. The installer left it unchanged. See REACH-SOAK-01.md for the separate 9.5-hour endurance gate.
+
+## Native idle smoke results
+
+Checkpoint smoke PASS. Endurance INCONCLUSIVE. Both runs used installed Windows idle activation, mouse dismissal, exit code 0 and clean recorder stop. Each session below has its own report.md and summary.json under artifacts/soak-sessions. See artifacts/reach-soak-01b/smoke1-evidence.json and smoke2-evidence.json for file hashes. The eight prior smoke files still match their hashes.
+
+- c2151db50e3648fabf444785190e03ee ran 189.104 seconds. Earth restored writable at 185.02170000002832 of 260 seconds with 141 estimated legs and 1.439192499344887e+24 km. All 48 finale beats carried 120/20/120. Earth departure advanced the latch and trip count to one. ISS cruise and dwell followed, reaching 142 estimated legs. Nine acknowledged writes. Left, centre and right renderer PIDs were 13328, 23644 and 2408. Each had 38 beats, mean FPS about 42 and mean interval p95 frame time about 29 ms.
+- d6ceafbc72964e6fbff5a8ec0e2f2a31 ran 59.803 seconds. ISS dwell resumed writable at 51.0016 seconds with one trip and 142 estimated legs, then saved through 79.0969 seconds. Two acknowledged writes. The first recorder saw a last periodic acknowledgement at 30.0343 seconds and a later heartbeat near 48.5 seconds. The restored time fits a dismissal save, whose exact write was not independently observed. Left, centre and right PIDs were 6516, 2520 and 16056 with 12 beats each. Mean FPS was about 29.94 and mean interval p95 about 35 ms. No arrival was expected within this dwell. Startup and the first unmeasurable intervals left 11 FPS and CPU values per series and about 53 seconds of renderer coverage, below the unchanged endurance coverage rules.
+
+No reported error, failed write, regression, context loss, crash, restart or sync anomaly. Three informational favicon events per run. The 38 and 12 active resource samples were spaced 4.997 to 5.016 seconds apart. Each run used one segment, 191578 and 77002 bytes respectively including waiting time. Dividing combined bytes by combined active time gives roughly 39 MB per ten hours, a rough projection only. No visual certification or long-term resource conclusion.
+
+All four Windows settings matched the installation baseline after the owner restored 55 minutes. The recorder is off. overnight-preparation.json reserves no session ID. Running .\DeveloperTools\soak\Soak.ps1 Arm from the Screensaver root creates a fresh session only on owner initiation.

@@ -12,6 +12,11 @@ root = Path(sys.argv[1]).resolve()
 publish = (root / 'publish') if len(sys.argv) < 3 else Path(sys.argv[2]).resolve()
 web_dist = root / 'web-dist'
 dest = root / 'package'
+saturn = root.name == 'reach-soak-02-repair'
+repair = saturn or root.name == 'reach-soak-01b'
+soak = repair or root.name == 'reach-soak-01'
+if soak and dest.exists():
+    sys.exit('Preserve existing soak package')
 web = screensaver / '../Universe'
 nuget = Path.home() / '.nuget/packages'
 wv = nuget / 'microsoft.web.webview2/1.0.4258.31'
@@ -119,7 +124,7 @@ screensaver_head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=scr
 universe_head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=web, text=True).strip()
 manifest = json.loads((screensaver / 'artifacts/v18-production-candidate/web/PRODUCTION-CANDIDATE-MANIFEST.json').read_text())
 (dest / 'RELEASE-METADATA.txt').write_text(f"""V18 Local RC2 for private owner testing only. No public distribution.
-Build ID reach-v18-local-rc2. Production successor digest {manifest['packageDigest']}.
+Build ID reach-v18-local-rc2{'-soak02' if saturn else '-soak01b' if repair else '-soak01' if soak else ''}. Production successor digest {manifest['packageDigest']}.
 Screensaver {screensaver_head}. Universe {universe_head}.
 win-x64 self-contained ReachLocal171 host. 259-stop REACH_PRODUCTION_ROUTE with V18 batches, Boötes, DESI Coma, Saturn rings, legacy Sloan Great Wall.
 FINALE-04 expedition lifecycle enabled: terminal stop → direct Earth return → integrated R3 cosmic-scale finale (2700/20/2700 s) → next expedition.
@@ -136,6 +141,17 @@ Integrated cosmic-scale finale uses owner-local timing 2700 s outward, 20 s hori
 
 Includes git-ignored WMAP-derived finale bytes under dist/cmb-journey for this owner only. Public-release and production-candidate packaging still exclude these assets. WMAP redistribution clearance outstanding.
 """, encoding='utf8')
+
+if soak:
+    with (dest / 'RELEASE-METADATA.txt').open('a', encoding='utf8') as metadata:
+        metadata.write('REACH-SOAK-01 opt-in diagnostics. Commits above are bases with local changes.\n')
+        for source in [screensaver/'Application/ReachWebApplication.cs', screensaver/'Diagnostics/Log.cs',
+                       screensaver/'Diagnostics/Soak.cs', screensaver/'Diagnostics/soak.js',
+                       web/'src/main.ts', web/'src/reach/ReachPanorama.ts'] + ([web/'src/reach'/name for name in (
+                           'JourneyState.ts', 'ReachVoyageDirector.ts', 'ReachExpeditionTiming.ts',
+                           'cosmicScale/path.js', 'cosmicScale/finale.js', 'cosmicScale/ReachCosmicScaleRuntime.ts'
+                       )] if repair else []) + ([web/'src/reach/ReachTimingRoster.ts', web/'src/reach/ReachTimingDefaults.json'] if saturn else []):
+            metadata.write(f'{source.name} SHA256 {digest(source)}\n')
 
 for option in [[], ['--check']]:
     subprocess.run([sys.executable, 'DeveloperTools/release/package-manifest.py', str(dest), *option], cwd=screensaver, check=True)
