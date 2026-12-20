@@ -1,0 +1,117 @@
+{
+ "method": "headless Edge, D3D11, RTX 4080 SUPER; three pages emulating the owner layout; not native WebView2",
+ "issObservationFps": {
+  "base1": {
+   "DISPLAY2": 123,
+   "DISPLAY1": 99,
+   "DISPLAY3": 129
+  },
+  "cand1": {
+   "DISPLAY2": 147,
+   "DISPLAY1": 118,
+   "DISPLAY3": 161
+  },
+  "base2": {
+   "DISPLAY2": 123,
+   "DISPLAY1": 102,
+   "DISPLAY3": 131
+  },
+  "cand2": {
+   "DISPLAY2": 156,
+   "DISPLAY1": 138,
+   "DISPLAY3": 168
+  },
+  "base3": {
+   "DISPLAY2": 123,
+   "DISPLAY1": 110,
+   "DISPLAY3": 132
+  },
+  "cand3": {
+   "DISPLAY2": 172,
+   "DISPLAY1": 155,
+   "DISPLAY3": 175
+  }
+ },
+ "earthGpuMs_off_on_median_2560x1440": {
+  "baseline": {
+   "daylight": [
+    1.19,
+    2.1
+   ],
+   "fullGlobe": [
+    [
+     0.952,
+     1.17
+    ],
+    [
+     1.529,
+     1.655
+    ]
+   ],
+   "lowOrbit": [
+    1.366,
+    3.354
+   ]
+  },
+  "candidate": {
+   "daylight": [
+    1.19,
+    1.622
+   ],
+   "fullGlobe": [
+    0.813,
+    0.963
+   ],
+   "lowOrbit": [
+    0.506,
+    0.714
+   ]
+  }
+ },
+ "otherBodiesChangedPixelsOf3686400": {
+  "mars": 20,
+  "venus": 17,
+  "jupiter": 0,
+  "saturn": 2,
+  "moon": 0,
+  "titan": 3,
+  "neptune": 11
+ },
+ "mapsSha256": {
+  "reach-earth-clouds-viirs.jpg": "5fc0434530b0e66443fc316141db62bce6b2b5973aeaa0b448391e0868442d3a",
+  "reach-earth-lights-viirs.jpg": "c4110f17d94715178fff918e9e815e1228807a9417c0b260734e02ab8e87ca5e"
+ },
+ "gpuMemoryMB_threeDisplays_candidateMinusBaseline": {
+  "method": "Windows GPU Process Memory counters for the isolated test browser GPU process; Earth, steady state, three alternating pairs",
+  "dedicated": [
+   116.1,
+   107.8,
+   109.7
+  ],
+  "shared": [
+   51.5,
+   59.1,
+   60.1
+  ],
+  "totalCommitted": [
+   167.1,
+   166.4,
+   169.5
+  ],
+  "browserPrivateCommitted": [
+   41.5,
+   183.0,
+   263.0
+  ],
+  "dedicatedBaseline": [
+   1971.8,
+   1985.9,
+   2017.0
+  ],
+  "dedicatedCandidate": [
+   2087.8,
+   2093.7,
+   2126.6
+  ]
+ }
+}
