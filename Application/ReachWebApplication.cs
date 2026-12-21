@@ -13,13 +13,44 @@ using TheReachScreensaver.Persistence;
 namespace TheReachScreensaver.Application;
 
 internal sealed record ReachDevTest(string PreviewId, int? FromIndex = null, int? ToIndex = null,
-    int? CruiseSeconds = null, string? Queue = null);
+    int? CruiseSeconds = null, string? Queue = null, string? StagedRoot = null,
+    bool AstronomicalPilot = false, bool AstronomicalInbound = false,
+    string? TimingProfile = null, string TimingMode = "screensaver", bool TimingArrival = false,
+    string? ReviewChannel = null, string? ReviewRecipe = null)
+{
+    public string? StagedProfile => StagedRoot is null ? null : Path.Combine(StagedRoot,
+        TimingProfile is not null ? "WebView2TimingPilot" : AstronomicalPilot ? "WebView2AstronomicalPilot" : "WebView2");
+}
 
 internal static class ReachWebApplication
 {
     private const string Host = "reach.example";
+    private const string AstronomicalPilotHost = "reach-astronomy.example";
+    private const string TimingConfigUrl = "https://reach-astronomy.example/__reach_timing/config.json";
     private const string AssetHost = "reach-assets.example";
     private const string StartUrl = "https://reach.example/index.html?reach=1";
+
+    private static CoreWebView2WebResourceResponse ReadTimingConfiguration(CoreWebView2Environment environment, string path)
+    {
+        const string headers = "Content-Type: application/json; charset=utf-8\r\nCache-Control: no-store";
+        const int maximumBytes = 512 * 1024;
+        try
+        {
+            using var file = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read | FileShare.Delete);
+            if (file.Length > maximumBytes)
+                return environment.CreateWebResourceResponse(null, 413, "Timing configuration too large", headers);
+            var bytes = new byte[(int)file.Length];
+            file.ReadExactly(bytes);
+            return environment.CreateWebResourceResponse(new MemoryStream(bytes, writable: false), 200, "OK", headers);
+        }
+        catch (FileNotFoundException) { return environment.CreateWebResourceResponse(null, 204, "No external configuration", headers); }
+        catch (DirectoryNotFoundException) { return environment.CreateWebResourceResponse(null, 204, "No external configuration", headers); }
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
+        {
+            Log.Warn($"Timing configuration could not be read: {exception.Message}");
+            return environment.CreateWebResourceResponse(null, 503, "Timing configuration unavailable", headers);
+        }
+    }
 
     public static int RunPreview(IntPtr parentHwnd)
     {
@@ -44,7 +75,7 @@ internal static class ReachWebApplication
             return 1;
         }
 
-        var dist = FindDist();
+        var dist = FindDist(packagedOnly: test?.StagedRoot is not null);
         if (dist is null)
         {
             const string message = "Reach web assets were not found. Place the built Universe dist folder beside the screensaver as dist, or set REACH_WEB_DIST to its absolute path. Build Universe with npm run build first.";
@@ -54,11 +85,25 @@ internal static class ReachWebApplication
         }
         ReachVisualConfiguration configuration;
         IReadOnlyList<ReachAsset> verifiedAssets;
+        var stagedMode = test?.StagedRoot is null ? null
+            : Environment.GetEnvironmentVariable(ReachVisualConfiguration.StagedModeVariable);
         try
         {
-            configuration = ReachVisualConfiguration.Load();
-            verifiedAssets = new ReachAssetCache(ReachAssetManifest.LoadPinned(), configuration).VerifiedAssets();
+            configuration = test?.StagedRoot is { } root
+                ? ReachVisualConfiguration.ForStagedTest(root, stagedMode, ReachVisualConfiguration.Load)
+                : ReachVisualConfiguration.Load();
+            var manifest = ReachAssetManifest.LoadPinned();
+            verifiedAssets = new ReachAssetCache(manifest, configuration).VerifiedAssets();
             Log.Info($"Reach visual mode: {configuration.Mode}; verified local assets: {verifiedAssets.Count}.");
+            // The Destination Planner reads this line to show the mode that the test really uses.
+            if (!string.IsNullOrEmpty(stagedMode))
+                Log.Info($"Reach staged imagery: requested={stagedMode} active={configuration.Mode} maps={verifiedAssets.Count}/{manifest.Assets.Length}");
+        }
+        catch (Exception ex) when (!string.IsNullOrEmpty(stagedMode))
+        {
+            // A test that asked for a mode must not continue in another one.
+            Log.Error($"The requested test imagery is unavailable: {ex.Message}");
+            return 1;
         }
         catch (Exception ex)
         {
@@ -88,6 +133,7 @@ internal static class ReachWebApplication
             if (fullscreen)
             {
                 var layout = DisplayLayout.Query();
+                if (test is null) Soak.Start(layout, configuration.Mode.ToString());
                 if (RequiresPanorama(layout))
                 {
                     using var context = new ReachWebMultiContext(dist, configuration, verifiedAssets, layout, test);
@@ -109,11 +155,12 @@ internal static class ReachWebApplication
             ConfigurationDialog.ShowError("Could not open Reach WebView2 window.\n\n" + ex.Message);
             return 1;
         }
+        finally { Log.FlushBrowserExceptions(); }
     }
 
-    private static string? FindDist()
+    private static string? FindDist(bool packagedOnly = false)
     {
-        var explicitPath = Environment.GetEnvironmentVariable("REACH_WEB_DIST");
+        var explicitPath = packagedOnly ? null : Environment.GetEnvironmentVariable("REACH_WEB_DIST");
         if (!string.IsNullOrWhiteSpace(explicitPath))
         {
             if (ValidDist(explicitPath)) return Path.GetFullPath(explicitPath);
@@ -128,6 +175,7 @@ internal static class ReachWebApplication
             Log.Info($"Reach packaged assets lookup: {packagedDist}.");
             if (ValidDist(packagedDist)) return packagedDist;
         }
+        if (packagedOnly) return null;
 
         var installedDist = Path.Combine(AppContext.BaseDirectory, "dist");
         if (ValidDist(installedDist)) return installedDist;
@@ -201,6 +249,16 @@ internal static class ReachWebApplication
                 ? message.RootElement.GetProperty("type").GetString()
                 : message.RootElement.GetProperty("entry").GetProperty("level").GetString();
             if (level is not ("error" or "warning" or "assert")) return;
+            if (source == "browser log" && level == "error"
+                && message.RootElement.TryGetProperty("entry", out var entry)
+                && entry.TryGetProperty("source", out var origin) && origin.ToString() == "network"
+                && entry.TryGetProperty("url", out var url) && url.ToString() == "https://reach.example/favicon.ico"
+                && entry.TryGetProperty("text", out var text) && text.ToString() == "Failed to load resource: net::ERR_FILE_NOT_FOUND")
+            {
+                Log.Info($"Reach optional favicon missing on {displayName}.");
+                Soak.Send("missingFavicon", "ERR_FILE_NOT_FOUND", displayName);
+                return;
+            }
             Log.Error($"Reach {source} on {displayName}: {json[..Math.Min(json.Length, 16384)]}");
         }
         catch (Exception ex)
@@ -352,8 +410,8 @@ internal static class ReachWebApplication
         private Task<CoreWebView2Environment> SharedEnvironment()
         {
             if (_environment is not null) return _environment;
-            var profile = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "TheReachScreensaver", _test is null ? "WebView2Prototype" : "WebView2DestinationTest");
+            var profile = _test?.StagedProfile ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "TheReachScreensaver", _test is null ? JourneyReset.ProductionProfile : "WebView2DestinationTest");
             Directory.CreateDirectory(profile);
             return _environment = CoreWebView2Environment.CreateAsync(userDataFolder: profile,
                 options: new CoreWebView2EnvironmentOptions("--no-proxy-server"));
@@ -418,6 +476,7 @@ internal static class ReachWebApplication
             _closing = true;
             _armTimer.Stop();
             Log.Info($"Reach panorama closing all windows: {reason}.");
+            Soak.Send("closing", reason);
             _inputMonitor?.Dispose();
             foreach (var window in _windows)
                 if (!window.IsDisposed) window.Close();
@@ -486,7 +545,9 @@ internal static class ReachWebApplication
             _verifiedAssets = verifiedAssets;
             foreach (var asset in verifiedAssets)
                 _assetUrls.Add($"https://{AssetHost}/{asset.LocalRelativePath}");
-            Text = "The Reach - WebView2 prototype";
+            Text = test?.ReviewRecipe is { } recipe
+                ? $"The Reach - DEV {recipe} ({test.ReviewChannel})"
+                : "The Reach - WebView2 prototype";
             BackColor = System.Drawing.Color.Black;
             StartPosition = System.Windows.Forms.FormStartPosition.Manual;
             if (fullscreen)
@@ -592,17 +653,17 @@ internal static class ReachWebApplication
                     _inputMonitor = new ReachWebInputMonitor(reason =>
                     {
                         if (!IsDisposed)
-                            BeginInvoke((Action)(() => { Log.Info($"Reach WebView2 exit: {reason}."); Close(); }));
+                            BeginInvoke((Action)(() => { Soak.Send("closing", reason); Log.Info($"Reach WebView2 exit: {reason}."); Close(); }));
                     });
                     _inputMonitor.Start();
                     System.Windows.Forms.Cursor.Hide();
                     _cursorHidden = true;
                     Activate();
                 }
-                var profile = Path.Combine(
+                var profile = _test?.StagedProfile ?? Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                     "TheReachScreensaver", _test is not null ? "WebView2DestinationTest"
-                        : _previewParent == IntPtr.Zero ? "WebView2Prototype" : "WebView2Preview");
+                        : _previewParent == IntPtr.Zero ? JourneyReset.ProductionProfile : "WebView2Preview");
                 if (_previewParent != IntPtr.Zero)
                     Log.Info($"Reach preview uses isolated WebView2 profile {profile}.");
                 Directory.CreateDirectory(profile);
@@ -623,11 +684,12 @@ internal static class ReachWebApplication
                 core.Settings.AreHostObjectsAllowed = false;
                 core.Settings.IsWebMessageEnabled = false;
                 var displayName = _panorama?.Monitor.Name ?? "single display";
+                if (Soak.Active) await Soak.Attach(core, displayName);
                 try
                 {
                     core.GetDevToolsProtocolEventReceiver("Runtime.exceptionThrown")
                         .DevToolsProtocolEventReceived += (_, args) =>
-                            Log.Error($"Reach browser exception on {displayName}: {args.ParameterObjectAsJson}");
+                            Log.BrowserException(displayName, args.ParameterObjectAsJson);
                     core.GetDevToolsProtocolEventReceiver("Runtime.consoleAPICalled")
                         .DevToolsProtocolEventReceived += (_, args) =>
                             LogBrowserDiagnostic(displayName, "console", args.ParameterObjectAsJson);
@@ -673,17 +735,21 @@ internal static class ReachWebApplication
                     {
                         try
                         {
+                            var timingMode = _test?.TimingProfile is not null ? _test.TimingMode : null;
+                            var probe = timingMode is null ? JourneyReset.ProbeScript
+                                : JourneyReset.ProbeScriptFor(JourneyReset.TimingCheckpointKey(timingMode));
                             var freshCheckpoint = false;
                             for (var attempt = 0; attempt < 60 && !_shutdownRequested; attempt++)
                             {
-                                if (JourneyReset.IsFreshCheckpoint(await core.ExecuteScriptAsync(JourneyReset.ProbeScript)))
+                                if (JourneyReset.IsFreshCheckpoint(await core.ExecuteScriptAsync(probe), timingMode ?? JourneyReset.ProductionTimingMode))
                                 {
                                     freshCheckpoint = true;
                                     break;
                                 }
                                 await Task.Delay(500);
                             }
-                            if (freshCheckpoint && JourneyReset.Complete(resetToken))
+                            if (freshCheckpoint && (timingMode is null ? JourneyReset.Complete(resetToken)
+                                : JourneyReset.Complete(resetToken, _test!.StagedRoot!, timingMode)))
                             {
                                 _pendingResetToken = null;
                                 Log.Info("Pending Reach journey reset completed with a fresh initial checkpoint.");
@@ -754,7 +820,7 @@ internal static class ReachWebApplication
                             await Task.Delay(3000);
                             if (!_shutdownRequested && !IsDisposed)
                             {
-                                var status = await core.ExecuteScriptAsync("JSON.stringify({canvas: [document.querySelector('canvas')?.width, document.querySelector('canvas')?.height], countdown: !!document.getElementById('reach-countdown'), panorama: !!window.__reachPanorama, journey: !!localStorage.getItem('the-reach:journey:v1')})");
+                                var status = await core.ExecuteScriptAsync("JSON.stringify({canvas: [document.querySelector('canvas')?.width, document.querySelector('canvas')?.height], countdown: !!document.getElementById('reach-countdown'), panorama: !!window.__reachPanorama, journey: !!localStorage.getItem('" + JourneyReset.CheckpointKey + "')})");
                                 Log.Info($"Reach preview rendered status: {status}");
                                 var captures = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
                                     "TheReachScreensaver", "logs", "preview-captures");
@@ -812,12 +878,47 @@ internal static class ReachWebApplication
                     """);
                 if (_fullscreen && _isPrimaryDisplay && _test is null)
                 {
+#if REACH_LOCAL_171
+                    var timingPath = Path.Combine(ReachVisualConfiguration.RootDirectory, "timing-v17.1.json");
+                    try
+                    {
+                        if (File.Exists(timingPath) && new FileInfo(timingPath).Length <= 1_048_576)
+                        {
+                            var json = JsonSerializer.Serialize(await File.ReadAllTextAsync(timingPath));
+                            await core.AddScriptToExecuteOnDocumentCreatedAsync("window.__reachLocalTiming = " + json + ";");
+                        }
+                    }
+                    catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+                    {
+                        Log.Warn("Using bundled timing defaults: " + ex.Message);
+                    }
+#endif
                     _pendingResetToken = JourneyReset.PendingToken();
                     if (!string.IsNullOrEmpty(_pendingResetToken))
                         await core.AddScriptToExecuteOnDocumentCreatedAsync(JourneyReset.RemovalScript);
                 }
+                if (_isPrimaryDisplay && _test is { TimingProfile: not null, StagedRoot: { } timingRoot })
+                {
+                    var mode = _test.TimingMode;
+                    var timingResetToken = JourneyReset.PendingToken(timingRoot, mode);
+                    if (timingResetToken is not null)
+                    {
+                        if (_test.ToIndex is not null) throw new InvalidOperationException("Finish the pending timing reset before a jump.");
+                        _pendingResetToken = timingResetToken;
+                        await core.AddScriptToExecuteOnDocumentCreatedAsync(
+                            JourneyReset.RemovalScriptFor(JourneyReset.TimingCheckpointKey(mode)));
+                    }
+                    var path = Path.Combine(timingRoot, "timing-profiles.json");
+                    core.AddWebResourceRequestedFilter(TimingConfigUrl, CoreWebView2WebResourceContext.Fetch,
+                        CoreWebView2WebResourceRequestSourceKinds.Document);
+                    core.WebResourceRequested += (_, args) =>
+                    {
+                        if (args.Request.Uri == TimingConfigUrl)
+                            args.Response = ReadTimingConfiguration(environment, path);
+                    };
+                }
                 if (Environment.GetEnvironmentVariable("REACH_WEB_VERIFY_CHECKPOINT") == "1")
-                    await core.AddScriptToExecuteOnDocumentCreatedAsync("window.__reachCheckpointAtStart = localStorage.getItem('the-reach:journey:v1');");
+                    await core.AddScriptToExecuteOnDocumentCreatedAsync("window.__reachCheckpointAtStart = localStorage.getItem('" + JourneyReset.CheckpointKey + "');");
                 if (_verifiedAssets.Count > 0)
                     core.SetVirtualHostNameToFolderMapping(AssetHost, _visualConfiguration.AssetDirectory,
                         CoreWebView2HostResourceAccessKind.Allow);
@@ -876,13 +977,24 @@ internal static class ReachWebApplication
                         "else document.addEventListener('DOMContentLoaded', markPanorama, { once: true });");
                     if (_shutdownRequested || IsDisposed) return;
                 }
-                core.SetVirtualHostNameToFolderMapping(Host, _dist, CoreWebView2HostResourceAccessKind.DenyCors);
-                var url = StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
+                core.SetVirtualHostNameToFolderMapping(LocalHost, _dist, CoreWebView2HostResourceAccessKind.DenyCors);
+                var url = (_test?.AstronomicalPilot == true
+                    ? $"https://{AstronomicalPilotHost}/index.html?reach=1&reachAstronomicalPilot=1"
+                        + (_test.ToIndex is int token ? $"&reachAstronomicalToken={token}" : "")
+                        + (_test.AstronomicalInbound ? "&reachAstronomicalDirection=inbound" : "")
+                        + (_test.TimingProfile is { } profileId
+                            ? $"&reachTimingProfile={Uri.EscapeDataString(profileId)}&reachTimingMode={_test.TimingMode}" : "")
+                        + (_test.TimingArrival ? "&reachTimingArrival=1" : "")
+                        + (_test.ReviewRecipe is { } reviewRecipe
+                            ? $"&reachRecipeChannel={Uri.EscapeDataString(_test.ReviewChannel!)}&reachEndpointReview={Uri.EscapeDataString(reviewRecipe)}&reachInitialReadiness=1"
+                            : "")
+                    : StartUrl + (_test is null ? "" : "&reachPreview=" + Uri.EscapeDataString(_test.PreviewId)
                     + "&reachTestStart=departure"
+                    + (_test.StagedRoot is not null ? $"&reachStagedJump={JourneyReset.ItineraryVersion}" : "")
                     + (_test.FromIndex is int from ? "&reachTestFrom=" + from : "")
                     + (_test.ToIndex is int to ? "&reachTestTo=" + to : "")
                     + (_test.CruiseSeconds is int cruise ? "&reachTestCruise=" + cruise : "")
-                    + (_test.Queue is { } queue ? "&reachTestQueue=" + Uri.EscapeDataString(queue) : ""))
+                    + (_test.Queue is { } queue ? "&reachTestQueue=" + Uri.EscapeDataString(queue) : "")))
                     + (_panorama is null ? "" : "&panorama=1");
                 core.Navigate(url);
                 Log.Info($"Navigating to {url} using local dist {_dist}.");
@@ -900,10 +1012,12 @@ internal static class ReachWebApplication
             }
         }
 
-        private static bool IsLocalUrl(string value) =>
+        private string LocalHost => _test?.AstronomicalPilot == true ? AstronomicalPilotHost : Host;
+
+        private bool IsLocalUrl(string value) =>
             Uri.TryCreate(value, UriKind.Absolute, out var uri) &&
             uri.Scheme == Uri.UriSchemeHttps &&
-            string.Equals(uri.Host, Host, StringComparison.OrdinalIgnoreCase);
+            string.Equals(uri.Host, LocalHost, StringComparison.OrdinalIgnoreCase);
 
         private async Task ProbeLocalAssets(CoreWebView2 core)
         {
@@ -951,7 +1065,7 @@ internal static class ReachWebApplication
                         await checkpoint;
                         Log.Info("Reach pagehide checkpoint event delivered before close.");
                         if (Environment.GetEnvironmentVariable("REACH_WEB_VERIFY_CHECKPOINT") == "1")
-                            await LogCheckpointFingerprint(core, "after pagehide", "localStorage.getItem('the-reach:journey:v1')");
+                            await LogCheckpointFingerprint(core, "after pagehide", "localStorage.getItem('" + JourneyReset.CheckpointKey + "')");
                     }
                     else Log.Warn("Reach pagehide checkpoint event timed out during close.");
                 }

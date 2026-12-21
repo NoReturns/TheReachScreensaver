@@ -11,3 +11,6 @@ artifacts/
 uploads/
 agent-tools/
 
+__pycache__/
+# Written by a Universe regression test.
+/development/v9-live-evidence/

@@ -8,38 +8,46 @@ This describes a Windows x64 build from the two public repositories:
 The original Universe project is https://github.com/berkcomba/youreyesinspace.
 
 Use the exact revisions selected for a release. The commands below
-assume sibling checkouts at `C:\Storage\Screensaver` and `C:\Storage\Universe`.
+assume sibling checkouts named `Screensaver` and `Universe`.
 Record both commit IDs and any working-tree changes with the release evidence.
-The v1.2.0 release uses host version 1.2.0. Build from the exact approved
-commits in both repositories; the Universe fork's upstream npm package version
-is independent of the Windows product version.
+The v2.0.0 release uses host version 2.0.0. Build from the exact approved
+commits in both repositories, listed in the package's `RELEASE-METADATA.txt`;
+the Universe fork's upstream npm package version is independent of the Windows
+product version.
 
 ## Tools
 
 Use Windows 10 or 11 x64, PowerShell, the .NET 10 SDK selected by
 `Screensaver/global.json` (currently 10.0.102), Node.js 24.14.0, and npm
 11.9.0. NuGet and npm packages must be available
-for the first restore. The final self-contained host does not need an installed
+for the first restore. Packaging also needs Python 3.12 or later. The final self-contained host does not need an installed
 .NET SDK or Node.js. Playback and preview require the separately installed
 Microsoft Edge WebView2 Evergreen Runtime and WebGL-capable graphics hardware.
 
 ## Build both repositories
 
-```powershell
-Set-Location C:\Storage\Universe
-npm ci
-$env:BUILD_ID = 'reach-v1.2.0'
-$env:REACH_PACKAGE = '1'
-npm run build
-Remove-Item Env:REACH_PACKAGE
-Remove-Item Env:BUILD_ID
+Git does not hold four generated data packs: the Solar System positions
+(`reach-kernel`), the finale (`cmb-journey`), and the survey and small-body
+packs (`reach-survey`, `reach-smallbodies`). Take them from the published portable ZIP of the same
+version: extract it and use its `dist` folder. The build checks each file
+against `DeveloperTools/release/public-release-data.json`.
 
-Set-Location C:\Storage\Screensaver
-dotnet restore .\TheReachScreensaver.csproj
-dotnet publish .\TheReachScreensaver.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o .\publish\win-x64
+Start in the root of the Screensaver checkout. Replace the `--data` path with
+your extracted package's `dist` folder.
+
+```powershell
+npm ci --prefix ..\Universe
+node DeveloperTools\release\build-public-web.mjs --version 2.0.0 --data C:\ReachPackage\dist --out artifacts\v2.0.0\web-dist
+dotnet publish .\TheReachScreensaver.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o artifacts\v2.0.0\publish
 ```
 
-Set a fixed `BUILD_ID` for a repeatable bundle reference. `npm ci` uses
+The web command runs Universe's own type check and Vite build with
+`REACH_PACKAGE=1`, the V18 route switches and the data packs. It refuses
+uncommitted Universe changes, an existing output folder and any other ephemeris
+pack. How the positions were made is described in
+`Universe/scripts/reach-ephemeris/README.md`. Publish the host from a clean checkout too.
+
+The build ID is `reach-v` followed by the version. `npm ci` uses
 Universe's lockfile. The Reach package build removes upstream logo, favicon,
 social preview, `robots.txt`, and `sitemap.xml` files from `dist`, removes
 their HTML references, and replaces the upstream help product claim with
@@ -53,112 +61,48 @@ published executable.
 Byte-for-byte reproducibility across machines has not been established;
 record the SDK, Node.js, npm, and source revisions used for each release.
 
-## Assemble an offline folder
+## Assemble the package, portable ZIP and installer
 
-Create a new folder with this layout before testing or distribution:
+```powershell
+python DeveloperTools\release\package-public.py artifacts\v2.0.0 --version 2.0.0
+```
+
+This stages `artifacts\v2.0.0\TheReachScreensaver-2.0.0-win-x64` from `web-dist`
+and `publish`, checks it, and writes `PAYLOAD-SHA256.json`. It refuses to
+replace an existing folder. The layout is:
 
 ```text
 TheReachScreensaver.scr
 TheReachScreensaver.exe
-LICENSE
-PRIVACY.md
-CREDITS.txt
-ATTRIBUTION.md
-INSTALL.md
-README.md
-BUILD_FROM_SOURCE.md
-dist\...                 (entire Reach package build output)
-licenses\Universe-LICENSE.txt
-licenses\Universe-NOTICE.md
-licenses\Three-LICENSE.txt
-licenses\OpenTK-LICENSE.txt
-licenses\WebView2-LICENSE.txt
-licenses\WebView2-NOTICE.txt
-licenses\DotNet-ThirdPartyNotices.txt
-windows\...              (production scripts from packaging/windows)
-docs\...                 (native map, imagery, and asset-manifest documentation)
-RELEASE-NOTES.md         (copy of Docs/Releases/v1.2.0.md)
-RELEASE-METADATA.txt    (release source and build identity)
+LICENSE, PRIVACY.md, CREDITS.txt, ATTRIBUTION.md
+README.md, INSTALL.md, BUILD_FROM_SOURCE.md
+RELEASE-NOTES.md         (copy of Docs/Releases/v2.0.0.md)
+RELEASE-METADATA.txt     (release source and build identity)
+DESTINATION-JUMPS.json   (list of the 259 stops)
 PAYLOAD-SHA256.json      (SHA-256 manifest for staged installer validation)
+dist\...                 (entire Reach package build output)
+licenses\...             (Universe, three.js, Basis, Draco, OpenTK, GLFW, WebView2, .NET)
+windows\...              (production scripts from packaging/windows)
+docs\...                 (map, imagery, route and timing documentation)
 ```
 
-For example, from PowerShell after both builds (choose a fresh destination):
-
-```powershell
-$hostRepo = 'C:\Storage\Screensaver'
-$webRepo = 'C:\Storage\Universe'
-$packageRoot = 'C:\Storage\Screensaver\artifacts\v1.2.0\TheReachScreensaver-1.2.0-win-x64'
-New-Item -ItemType Directory -Path $packageRoot, "$packageRoot\licenses", "$packageRoot\docs" | Out-Null
-Copy-Item "$hostRepo\publish\win-x64\TheReachScreensaver.scr", "$hostRepo\publish\win-x64\TheReachScreensaver.exe", "$hostRepo\publish\win-x64\LICENSE", "$hostRepo\publish\win-x64\PRIVACY.md", "$hostRepo\publish\win-x64\CREDITS.txt" -Destination $packageRoot
-Copy-Item "$hostRepo\README.md", "$hostRepo\BUILD_FROM_SOURCE.md" -Destination $packageRoot
-Copy-Item "$webRepo\dist" -Destination $packageRoot -Recurse
-Copy-Item "$hostRepo\packaging\ATTRIBUTION.md", "$hostRepo\packaging\INSTALL.md" -Destination $packageRoot
-Copy-Item "$hostRepo\packaging\windows" -Destination $packageRoot -Recurse
-Remove-Item "$packageRoot\windows\tests" -Recurse -Force
-Copy-Item "$hostRepo\Docs\Releases\v1.2.0.md" "$packageRoot\RELEASE-NOTES.md"
-Copy-Item "$hostRepo\Assets\Planets\SOURCES.md" "$packageRoot\docs\NativeMapSources.md"
-Copy-Item "$hostRepo\VisualAssets\reach-assets.manifest.json" "$packageRoot\docs\reach-assets.manifest.json"
-Copy-Item "$hostRepo\VisualAssets\REACH_IMAGERY_V1.md" "$packageRoot\docs\REACH_IMAGERY_V1.md"
-Copy-Item "$webRepo\LICENSE" "$packageRoot\licenses\Universe-LICENSE.txt"
-Copy-Item "$webRepo\NOTICE.md" "$packageRoot\licenses\Universe-NOTICE.md"
-Copy-Item "$webRepo\node_modules\three\LICENSE" "$packageRoot\licenses\Three-LICENSE.txt"
-Copy-Item "$hostRepo\packaging\OpenTK-LICENSE.txt" "$packageRoot\licenses\OpenTK-LICENSE.txt"
-$webView2 = Join-Path $env:USERPROFILE '.nuget\packages\microsoft.web.webview2\1.0.4258.31'
-Copy-Item "$webView2\LICENSE.txt" "$packageRoot\licenses\WebView2-LICENSE.txt"
-Copy-Item "$webView2\NOTICE.txt" "$packageRoot\licenses\WebView2-NOTICE.txt"
-$dotnetRoot = Split-Path (Get-Command dotnet).Source
-Copy-Item "$dotnetRoot\ThirdPartyNotices.txt" "$packageRoot\licenses\DotNet-ThirdPartyNotices.txt"
-$licenseSources = @{
-  'Universe-LICENSE.txt' = "$webRepo\LICENSE"
-  'Universe-NOTICE.md' = "$webRepo\NOTICE.md"
-  'Three-LICENSE.txt' = "$webRepo\node_modules\three\LICENSE"
-  'OpenTK-LICENSE.txt' = "$hostRepo\packaging\OpenTK-LICENSE.txt"
-  'WebView2-LICENSE.txt' = "$webView2\LICENSE.txt"
-  'WebView2-NOTICE.txt' = "$webView2\NOTICE.txt"
-  'DotNet-ThirdPartyNotices.txt' = "$dotnetRoot\ThirdPartyNotices.txt"
-}
-foreach ($name in $licenseSources.Keys) {
-  if ((Get-FileHash -LiteralPath $licenseSources[$name] -Algorithm SHA256).Hash -cne
-      (Get-FileHash -LiteralPath "$packageRoot\licenses\$name" -Algorithm SHA256).Hash) {
-    throw "License copy mismatch: $name"
-  }
-}
-if ((Get-Content "$packageRoot\CREDITS.txt" -Raw) -notmatch 'CC BY-SA 4\.0' -or
-    (Get-Content "$packageRoot\licenses\Universe-NOTICE.md" -Raw) -notmatch 'CC BY-SA 4\.0') {
-  throw 'HYG attribution is missing.'
-}
-$hostRevision = git -C $hostRepo rev-parse HEAD
-$webRevision = git -C $webRepo rev-parse HEAD
-@(
-  'The Reach Screensaver v1.2.0 source build'
-  "Native Screensaver: $hostRevision"
-  "Universe: $webRevision"
-  'Record any local changes, tool versions, and build ID alongside this package.'
-) | Set-Content "$packageRoot\RELEASE-METADATA.txt" -Encoding UTF8
-$prefix = [IO.Path]::GetFullPath($packageRoot).TrimEnd('\') + '\'
-$entries = @(Get-ChildItem -LiteralPath $packageRoot -File -Recurse | Sort-Object FullName | ForEach-Object {
-  [pscustomobject]@{
-    Path = $_.FullName.Substring($prefix.Length)
-    SHA256 = (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash
-  }
-})
-@{ Schema = 1; Files = $entries } | ConvertTo-Json -Depth 4 |
-  Set-Content "$packageRoot\PAYLOAD-SHA256.json" -Encoding UTF8
-```
+Add `--installer` to compile `packaging/windows/TheReachScreensaver.iss` with
+Inno Setup 7, and `--zip` to write the portable ZIP. Both take their files from the staged
+folder. `SHA256SUMS.txt` then lists both.
 
 The notice source is the .NET 10 runtime used for publish.
 StbImageSharp is public domain; its source and status are linked in
 `CREDITS.txt`. Do not use an old packaged Universe notice in place of the
 current checkout's notice.
 
-Check that `dist/index.html` exists, the `dist` folder has no upstream logo,
-favicon, or social preview image files, and every license file above is
-present. Run `windows/Install-ReachScreensaver.ps1 -PackagePath <folder>`
-without `-Apply` for its completeness check. This is a rehearsal only.
+Run `windows/Install-ReachScreensaver.ps1 -PackagePath <folder>` without
+`-Apply` for its completeness check. This is a rehearsal only.
 
 ## Run without changing Windows settings
 
-From the assembled folder, launch the `.exe` directly:
+From the assembled folder, launch the `.exe` directly. For development
+testing, run `/s` only with explicit owner authorization for that fullscreen
+session. See the [development testing policy](#development-testing-policy).
 
 ```powershell
 .\TheReachScreensaver.exe /c
@@ -180,3 +124,39 @@ $p.Arguments = '/s'
 Windows Screen Saver Settings provides `/p` preview after selection. The
 manual per-user install and separate selection path remains documented in
 `packaging/INSTALL.md`.
+
+## Development testing policy
+
+Use isolated development profiles and windowed native or automated panorama
+tests by default. Keep these performance scenarios distinct in test reports.
+
+- Immediate destination jumps and direct checkpoint restores exercise cold
+  entry, restoration and continuity.
+- Accelerated development playback exercises correctness, route coverage and
+  phase transitions. Shortened elapsed cruise can leave asynchronous encounter
+  preparation incomplete at arrival.
+- Ordinary continuous playback uses the full production cruise duration and
+  the existing asynchronous preparation mechanism. Use representative
+  full-duration approaches for cold-arrival performance acceptance. Reproduce
+  suspect accelerated hitches in this scenario before attributing them to
+  ordinary playback.
+
+For each measured approach, record whether the encounter participates in
+asynchronous preparation and whether that work finished before first render
+use. Preserve production travel and observation durations.
+
+### Temporary suppression of automatic activation
+
+Windows screensaver settings are owner data. Leave them alone unless the
+owner explicitly authorizes temporary suppression of automatic activation for
+the specific test session. Before suppression, verify that production
+screensaver playback is inactive. If production playback is active, wait or
+defer the test. Never terminate production playback to obtain desktop access.
+
+Record the original activation state, selected screensaver, idle timeout and
+secure-resume setting. Limit the change to automatic activation. Restore its
+original state in a `finally` block or equivalent cleanup path, including on
+failure or interruption. At closeout, verify and record that all four settings
+match preflight. This exception grants no fullscreen testing authorization.
+Physical fullscreen or three-monitor development testing requires its own
+explicit owner authorization for the session.

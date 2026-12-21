@@ -20,6 +20,27 @@ internal sealed record ReachVisualConfiguration(
 
     public static ReachVisualConfiguration Load() => Load(IniPath, SettingsPath);
 
+    public const string StagedModeVariable = "REACH_STAGED_VISUAL_MODE";
+
+    /// <summary>
+    /// Imagery for an isolated test. "inherit" takes the owner's saved mode; "basic", "procedural" and "enhanced" override it.
+    /// Enhanced reads the owner's verified maps in place. Every other setting keeps its default, and nothing is written.
+    /// Without a request the test stays Basic. An unknown request throws, so a test never runs in an unexpected mode.
+    /// </summary>
+    internal static ReachVisualConfiguration ForStagedTest(string root, string? requested, Func<ReachVisualConfiguration> loadOwner)
+    {
+        var isolated = Default with { AssetDirectory = Path.Combine(root, "Assets") };
+        if (string.IsNullOrEmpty(requested)) return isolated;
+        if (requested is not ("inherit" or "basic" or "procedural" or "enhanced"))
+            throw new ArgumentException($"Unknown {StagedModeVariable} value.", nameof(requested));
+        if (requested is "basic" or "procedural")
+            return isolated with { Mode = Enum.Parse<ReachVisualMode>(requested, true) };
+        var owner = loadOwner();
+        var mode = requested == "inherit" ? owner.Mode : ReachVisualMode.Enhanced;
+        return mode == ReachVisualMode.Enhanced
+            ? isolated with { Mode = mode, AssetDirectory = owner.AssetDirectory } : isolated with { Mode = mode };
+    }
+
     internal static ReachVisualConfiguration Load(string iniPath, string settingsPath)
     {
         var legacy = Default;

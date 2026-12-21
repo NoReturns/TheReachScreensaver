@@ -1,0 +1,22 @@
+{
+  "note": "Generated data that Git does not hold. The published package carries these files in its dist folder.",
+  "files": {
+    "cmb-journey/cmb-512.f16": "100d659a4f1336fa2aa143e99aadef96f4180b2967eec03c5774082e7696da31",
+    "cmb-journey/web.bin": "e438d98298f58e4dd5df1025626660d60b7dd4dea4da58476f19819a530e5454",
+    "cmb-journey/web.json": "a9657ab7e0d8dddf6f78a29b89434a54d15c7906588e9dbf0cddc938bd975bc8",
+    "reach-kernel/index.json": "2f95b882529865a024268623fea123e32c3033c950f1bcd66a296c3da9d3ce06",
+    "reach-kernel/positions.bin": "6ee0ad65fcf49edd5f45f0751d62983bf7c45f9f18e3c03b324c78945fe7b108",
+    "reach-kernel/PROVENANCE.txt": "0edd132d48ce1f48c778b0cfa655234db7f5bab6aea07380941bfc331a355e18",
+    "reach-smallbodies/atlas3i-dust.bin": "c9b38c66af9ee810a63be558e0e09ca95832c376b962be6182c95482b470fe8e",
+    "reach-smallbodies/atlas3i.bin": "33326789eed6df622443bb0fad0e36a9556372baad7cfa01dc29dbd9b9430aec",
+    "reach-smallbodies/boulder.bin": "f900169614e879c3c1252932d6702ac6d94c3e971f37d930b4953427fce92c3d",
+    "reach-smallbodies/chariklo.bin": "f86cf6ff073440d14d60f1bfed3cbe83f2045cbe1166df91eed088c2b7fc0f12",
+    "reach-smallbodies/didymos.bin": "cc1d6c0b55aedfe4f220b5b29104e3488edaf49ceac5a920674bc60b127c2ea7",
+    "reach-smallbodies/dimorphos.bin": "1d568937516a66cd8a8b5bb48eed62678c6a52bdcaa3cc70f4e7301b140d8666",
+    "reach-smallbodies/hyperion.bin": "32691c86a14ccbe59aa5baa905d0be1576b07e5045a115155a5350be3fddadef",
+    "reach-survey/bootes-void/field.bin": "98ccd84b9cc3afa27625fe06a653be7f3ee601bd715b921cc338e840e23b50ea",
+    "reach-survey/bootes-void/manifest.json": "98dc8d0b659196c609e9752a1339a859dc0458d6d21d8b2519b1b1005308e4ee",
+    "reach-survey/coma-cluster/field.bin": "d87db2abb5d711a81c2baefaab8287fd9c0339af3c0b1d58575beb97b2cad26e",
+    "reach-survey/coma-cluster/manifest.json": "40e4e8f82f0a477f6616f75e2fd8d164b8162ea18277fe827aaec90ede46a0ae"
+  }
+}

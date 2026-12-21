@@ -1,0 +1,744 @@
+{
+  "reviewed": "2026-12-21",
+  "package": "artifacts/v18-local-rc3/package",
+  "statuses": {
+    "cleared": "May ship with the stated credit",
+    "conditional": "May ship only under the stated condition",
+    "unresolved": "Needs an owner decision before it ships",
+    "exclude": "Does not belong in a public package"
+  },
+  "groups": [
+    {
+      "id": "nebula-carina",
+      "files": [
+        "dist/nebulae/carina.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://www.eso.org/public/images/eso0905a/",
+        "https://www.eso.org/public/outreach/copyright/"
+      ],
+      "credit": "ESO",
+      "notes": "",
+      "noticeText": [
+        "Carina Nebula",
+        "ESO"
+      ]
+    },
+    {
+      "id": "nebula-m16",
+      "files": [
+        "dist/nebulae/m16.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://www.eso.org/public/images/eso0926a/",
+        "https://www.eso.org/public/outreach/copyright/"
+      ],
+      "credit": "ESO",
+      "notes": "",
+      "noticeText": [
+        "Eagle Nebula",
+        "ESO"
+      ]
+    },
+    {
+      "id": "nebula-m27",
+      "files": [
+        "dist/nebulae/m27.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://www.eso.org/public/images/eso9846a/",
+        "https://www.eso.org/public/outreach/copyright/"
+      ],
+      "credit": "ESO",
+      "notes": "",
+      "noticeText": [
+        "Dumbbell Nebula",
+        "ESO"
+      ]
+    },
+    {
+      "id": "nebula-omegacen",
+      "files": [
+        "dist/nebulae/omegacen.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://www.eso.org/public/images/eso0844a/",
+        "https://www.eso.org/public/outreach/copyright/"
+      ],
+      "credit": "ESO",
+      "notes": "",
+      "noticeText": [
+        "Omega Centauri",
+        "ESO"
+      ]
+    },
+    {
+      "id": "nebula-30dor",
+      "files": [
+        "dist/nebulae/30dor.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://www.eso.org/public/images/eso1023a/",
+        "https://www.eso.org/public/outreach/copyright/"
+      ],
+      "credit": "TRAPPIST/E. Jehin/ESO",
+      "notes": "",
+      "noticeText": [
+        "Tarantula Nebula",
+        "TRAPPIST/E. Jehin/ESO"
+      ]
+    },
+    {
+      "id": "nebula-m8",
+      "files": [
+        "dist/nebulae/m8.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://www.eso.org/public/images/eso0936a/",
+        "https://www.eso.org/public/outreach/copyright/"
+      ],
+      "credit": "ESO",
+      "notes": "ESO credits its release eso0936a to ESO; the program and Wikimedia Commons add S. Guisard.",
+      "noticeText": [
+        "Lagoon Nebula: ESO."
+      ]
+    },
+    {
+      "id": "nebula-sn1987a",
+      "files": [
+        "dist/nebulae/sn1987a.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/potw1142a/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "ESA/Hubble & NASA",
+      "notes": "",
+      "noticeText": [
+        "SN 1987A"
+      ]
+    },
+    {
+      "id": "nebula-m42",
+      "files": [
+        "dist/nebulae/m42.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/heic0601a/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "notes": "",
+      "noticeText": [
+        "Orion Nebula"
+      ]
+    },
+    {
+      "id": "nebula-m1",
+      "files": [
+        "dist/nebulae/m1.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/heic0515a/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "NASA, ESA and Allison Loll/Jeff Hester (Arizona State University). Acknowledgement: Davide De Martin (ESA/Hubble)",
+      "notes": "",
+      "noticeText": [
+        "Crab Nebula"
+      ]
+    },
+    {
+      "id": "nebula-m57",
+      "files": [
+        "dist/nebulae/m57.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/opo9901a/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "Hubble Heritage Team (AURA/STScI/NASA/ESA)",
+      "notes": "",
+      "noticeText": [
+        "Ring Nebula"
+      ]
+    },
+    {
+      "id": "nebula-helix",
+      "files": [
+        "dist/nebulae/helix.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/opo0432d/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "NASA, ESA, C.R. O'Dell (Vanderbilt University), and M. Meixner, P. McCullough, and G. Bacon (Space Telescope Science Institute)",
+      "notes": "The credit line inside the program names NOAO/CTIO instead of the full team. Use the ESA/Hubble line in the notices.",
+      "noticeText": [
+        "Helix Nebula"
+      ]
+    },
+    {
+      "id": "nebula-pleiades",
+      "files": [
+        "dist/nebulae/pleiades.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/opo0420b/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "NASA, ESA and AURA/Caltech",
+      "notes": "The field comes from the Palomar sky survey, whose holders are AURA and Caltech; ESA/Hubble publishes this image, with that credit, under its CC BY 4.0 terms.",
+      "noticeText": [
+        "Pleiades"
+      ]
+    },
+    {
+      "id": "nebula-ngc346",
+      "files": [
+        "dist/nebulae/ngc346.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/heic2502a/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "ESA/Hubble & NASA, A. Nota, P. Massey, E. Sabbi, C. Murray, M. Zamani (ESA/Hubble)",
+      "notes": "",
+      "noticeText": [
+        "NGC 346"
+      ]
+    },
+    {
+      "id": "nebula-ngc604",
+      "files": [
+        "dist/nebulae/ngc604.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/opo9627c/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "Hui Yang (University of Illinois) and NASA/ESA",
+      "notes": "",
+      "noticeText": [
+        "NGC 604"
+      ]
+    },
+    {
+      "id": "nebula-ngc1850",
+      "files": [
+        "dist/nebulae/ngc1850.jpg"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0 (ESA/Hubble release)",
+      "evidence": [
+        "https://esahubble.org/images/heic0108a/",
+        "https://esahubble.org/copyright/"
+      ],
+      "credit": "ESA, NASA and Martino Romaniello (European Southern Observatory, Germany)",
+      "notes": "",
+      "noticeText": [
+        "NGC 1850"
+      ]
+    },
+    {
+      "id": "nebula-casa",
+      "files": [
+        "dist/nebulae/casa.jpg"
+      ],
+      "status": "cleared",
+      "licence": "JPL image use policy; NASA media guidelines",
+      "evidence": [
+        "https://science.nasa.gov/photojournal/cassiopeia-a-death-becomes-her/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "credit": "NASA/JPL-Caltech/STScI/CXC/SAO",
+      "notes": "Spitzer release ssc2005-14c (PIA03519). Combines Spitzer, Hubble and Chandra data.",
+      "noticeText": [
+        "Cassiopeia A"
+      ]
+    },
+    {
+      "id": "encounter-photographs",
+      "files": [
+        "dist/reach-encounters/m64.png",
+        "dist/reach-encounters/cartwheel.png",
+        "dist/reach-encounters/quintet.png",
+        "dist/reach-encounters/horseshoe.png",
+        "dist/reach-encounters/provenance.json"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://esahubble.org/copyright/",
+        "https://esawebb.org/copyright/"
+      ],
+      "credit": "Per image, in provenance.json",
+      "notes": "",
+      "noticeText": [
+        "M64",
+        "Cartwheel Galaxy",
+        "Stephan's Quintet",
+        "Cosmic Horseshoe"
+      ]
+    },
+    {
+      "id": "encounter-original",
+      "files": [
+        "dist/reach-encounters/v16-*.png"
+      ],
+      "status": "cleared",
+      "licence": "MIT, original work",
+      "evidence": [
+        "packaging/ATTRIBUTION.md, V16 production encounters"
+      ],
+      "credit": "None required",
+      "notes": "",
+      "noticeText": []
+    },
+    {
+      "id": "map-mercury",
+      "files": [
+        "dist/textures/reach-mercury-messenger.jpg"
+      ],
+      "status": "conditional",
+      "licence": "MESSENGER usage statement; NASA media guidelines",
+      "evidence": [
+        "https://messenger.jhuapl.edu/Explore/Usage-Statement.html",
+        "https://science.nasa.gov/photojournal/a-global-view-from-orbit/",
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_global_mosaic_250m"
+      ],
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+      "notes": "Owner decision, December 21, 2026: keep for the free release. Non-commercial educational or public-information use only.",
+      "noticeText": [
+        "Mercury derives from PIA15063",
+        "non-commercial educational and public information purposes"
+      ]
+    },
+    {
+      "id": "maps-jpl-tmaps",
+      "files": [
+        "dist/textures/*mars*",
+        "dist/textures/reach-io*",
+        "dist/textures/reach-europa*",
+        "dist/textures/reach-enceladus*",
+        "dist/textures/reach-tethys*",
+        "dist/textures/reach-dione*",
+        "dist/textures/reach-rhea*",
+        "dist/textures/reach-miranda*",
+        "dist/textures/reach-ariel*",
+        "dist/textures/reach-umbriel*",
+        "dist/textures/reach-titania*",
+        "dist/textures/reach-oberon*"
+      ],
+      "status": "cleared",
+      "licence": "JPL image use policy",
+      "evidence": [
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "credit": "NASA/JPL-Caltech/USGS",
+      "notes": "",
+      "noticeText": [
+        "NASA/JPL-Caltech/USGS"
+      ]
+    },
+    {
+      "id": "map-jupiter",
+      "files": [
+        "dist/textures/jupiter-pia07782.jpg"
+      ],
+      "status": "cleared",
+      "licence": "JPL image use policy",
+      "evidence": [
+        "https://photojournal.jpl.nasa.gov/catalog/PIA07782",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "credit": "NASA/JPL/Space Science Institute",
+      "notes": "",
+      "noticeText": [
+        "Space Science Institute Cassini Jupiter"
+      ]
+    },
+    {
+      "id": "maps-stooke",
+      "files": [
+        "dist/textures/reach-phobos*",
+        "dist/textures/reach-deimos*"
+      ],
+      "status": "cleared",
+      "licence": "Public domain with credit, stated in the PDS map guide",
+      "evidence": [
+        "https://sbnarchive.psi.edu/pds3/multi_mission/MULTI_SA_MULTI_6_STOOKEMAPS_V3_0/document/00_map_guide.html",
+        "https://sbn.psi.edu/pds/resource/stookemaps.html"
+      ],
+      "credit": "Stooke, P., Stooke Small Bodies Maps V3.0, NASA Planetary Data System, 2015",
+      "notes": "Guide read for an earlier release (CREDITS.txt); on 2026-12-21 the archive server refused automated reading, so it was not re-read.",
+      "noticeText": [
+        "Stooke Small Bodies Maps V3.0"
+      ]
+    },
+    {
+      "id": "maps-usgs",
+      "files": [
+        "dist/textures/reach-ganymede*",
+        "dist/textures/reach-callisto*"
+      ],
+      "status": "cleared",
+      "licence": "Public domain (USGS)",
+      "evidence": [
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      ],
+      "credit": "USGS Astrogeology Science Center, NASA/JPL",
+      "notes": "",
+      "noticeText": [
+        "U.S. Geological Survey"
+      ]
+    },
+    {
+      "id": "maps-nasa-photojournal",
+      "files": [
+        "dist/textures/reach-mimas*",
+        "dist/textures/reach-triton*"
+      ],
+      "status": "cleared",
+      "licence": "NASA media guidelines; JPL image use policy",
+      "evidence": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://www.jpl.nasa.gov/jpl-image-use-policy/"
+      ],
+      "credit": "Mimas: NASA/JPL-Caltech/Space Science Institute. Triton: NASA/JPL-Caltech/USGS",
+      "notes": "",
+      "noticeText": [
+        "PIA17214",
+        "PIA18668"
+      ]
+    },
+    {
+      "id": "map-charon",
+      "files": [
+        "dist/textures/reach-charon*"
+      ],
+      "status": "cleared",
+      "licence": "NASA media guidelines",
+      "evidence": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "https://astrogeology.usgs.gov/search/map/charon_new_horizons_global_mosaic_300m"
+      ],
+      "credit": "NASA/JHUAPL/SwRI, distributed by USGS Astrogeology",
+      "notes": "",
+      "noticeText": [
+        "New Horizons LORRI"
+      ]
+    },
+    {
+      "id": "maps-earth-moon",
+      "files": [
+        "dist/textures/*earth*",
+        "dist/textures/*moon*"
+      ],
+      "status": "cleared",
+      "licence": "NASA media guidelines; NASA GIBS (no fees or access constraints)",
+      "evidence": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      ],
+      "credit": "NASA Earth Observatory; NASA SVS, LROC/Arizona State University; NASA GIBS/ESDIS",
+      "notes": "",
+      "noticeText": [
+        "Blue Marble",
+        "LROC",
+        "GIBS"
+      ]
+    },
+    {
+      "id": "map-manifest",
+      "files": [
+        "dist/textures/reach-assets.manifest.json"
+      ],
+      "status": "cleared",
+      "licence": "MIT, project record",
+      "evidence": [],
+      "credit": "None required",
+      "notes": "Mercury's entry cites a policy that is now identified; update its wording with the next web build.",
+      "noticeText": []
+    },
+    {
+      "id": "maps-native",
+      "files": [
+        "TheReachScreensaver.exe",
+        "TheReachScreensaver.scr"
+      ],
+      "status": "cleared",
+      "licence": "Host code MIT; embedded maps under NASA and JPL terms; bundled libraries MIT, public domain, Microsoft and zlib/libpng",
+      "evidence": [
+        "Assets/Planets/SOURCES.md",
+        "docs of each library in licenses/"
+      ],
+      "credit": "See CREDITS.txt",
+      "notes": "Embedded: Earth Blue Marble, Viking Mars, Jupiter PIA07782, Pluto PIA11707, OpenTK 4.9.4, GLFW 3.4, StbImageSharp, WebView2 loader, .NET runtime.",
+      "noticeText": [
+        "Viking Mars",
+        "GLFW"
+      ]
+    },
+    {
+      "id": "stars",
+      "files": [
+        "dist/data/stars.bin",
+        "dist/data/star-names.json"
+      ],
+      "status": "cleared",
+      "licence": "CC BY-SA 4.0 (share-alike: the derived files stay under it)",
+      "evidence": [
+        "https://codeberg.org/astronexus/hyg"
+      ],
+      "credit": "HYG Database, David Nash (Astronexus)",
+      "notes": "",
+      "noticeText": [
+        "HYG Database",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "survey",
+      "files": [
+        "dist/reach-survey/*/*"
+      ],
+      "status": "cleared",
+      "licence": "CC BY 4.0",
+      "evidence": [
+        "https://data.desi.lbl.gov/doc/acknowledgments/"
+      ],
+      "credit": "Dark Energy Spectroscopic Instrument, Data Release 1",
+      "notes": "",
+      "noticeText": [
+        "Dark Energy Spectroscopic Instrument"
+      ]
+    },
+    {
+      "id": "small-bodies-didymos",
+      "files": [
+        "dist/reach-smallbodies/didymos.bin",
+        "dist/reach-smallbodies/dimorphos.bin"
+      ],
+      "status": "cleared",
+      "licence": "NASA-led mission data: CC0 unless marked otherwise; the DART labels carry no restriction",
+      "evidence": [
+        "https://science.data.nasa.gov/about/license",
+        "artifacts/v18-batch02/sources/shapes/*.xml"
+      ],
+      "credit": "DART shape models, NASA Planetary Data System",
+      "notes": "Our own meshes fitted to the published shape models, then sculpted.",
+      "noticeText": [
+        "DART"
+      ]
+    },
+    {
+      "id": "small-bodies-original",
+      "files": [
+        "dist/reach-smallbodies/hyperion.bin",
+        "dist/reach-smallbodies/chariklo.bin",
+        "dist/reach-smallbodies/boulder.bin",
+        "dist/reach-smallbodies/atlas3i.bin",
+        "dist/reach-smallbodies/atlas3i-dust.bin"
+      ],
+      "status": "cleared",
+      "licence": "MIT, original work",
+      "evidence": [
+        "development/v18-batch02/SCIENCE.md",
+        "development/v18-batch03/SCIENCE.md",
+        "DeveloperTools/v18-batch02/meshes.py",
+        "DeveloperTools/v18-batch03/nucleus.py",
+        "DeveloperTools/v18-batch03/dust.py"
+      ],
+      "credit": "None required",
+      "notes": "Generated from published measurements. No published mesh, image or table is in them.",
+      "noticeText": []
+    },
+    {
+      "id": "models",
+      "files": [
+        "dist/models/*.glb"
+      ],
+      "status": "cleared",
+      "licence": "NASA media guidelines (3D Resources: free to download and use)",
+      "evidence": [
+        "https://science.nasa.gov/3d-resources/",
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      ],
+      "credit": "NASA; NASA Visualization Technology Applications and Development (ISS)",
+      "notes": "",
+      "noticeText": [
+        "NASA 3D Resources"
+      ]
+    },
+    {
+      "id": "code-catalogue",
+      "files": [
+        "dist/assets/*.js",
+        "dist/assets/*.css",
+        "dist/index.html"
+      ],
+      "status": "cleared",
+      "licence": "MIT; three.js MIT; Basis and Draco Apache-2.0; 26 galaxy positions from OpenNGC, CC BY-SA 4.0",
+      "evidence": [
+        "https://github.com/mattiaverga/OpenNGC"
+      ],
+      "credit": "Your Eyes In Space (Berk Comba/BigBrains); OpenNGC (Mattia Verga); distances and orbits cited per entry",
+      "notes": "Positions and distances are single measured facts, cited in the source. OpenNGC is credited as its licence asks.",
+      "noticeText": [
+        "Your Eyes In Space",
+        "OpenNGC"
+      ]
+    },
+    {
+      "id": "decoders",
+      "files": [
+        "dist/assets/*.wasm",
+        "dist/basis/*"
+      ],
+      "status": "cleared",
+      "licence": "Apache-2.0",
+      "evidence": [
+        "packaging/Basis-LICENSE.txt",
+        "packaging/Draco-LICENSE.txt"
+      ],
+      "credit": "Binomial LLC; Google",
+      "notes": "",
+      "noticeText": [
+        "Apache-2.0"
+      ]
+    },
+    {
+      "id": "ephemeris",
+      "files": [
+        "dist/reach-kernel/*"
+      ],
+      "status": "unresolved",
+      "licence": "NAIF SPICE rules (seven kernels); JPL SSD public domain (eleven small bodies)",
+      "evidence": [
+        "https://naif.jpl.nasa.gov/naif/rules.html",
+        "https://ssd.jpl.nasa.gov/faq.html"
+      ],
+      "credit": "Produced by The Reach from NASA/JPL data: NAIF and Solar System Dynamics",
+      "notes": "Owner decision, December 21, 2026: keep provisionally, relabelled with The Reach as producer. NAIF is being asked whether its rules cover our own container format. Do not publish until that is answered or the pack is rebuilt.",
+      "noticeText": [
+        "a modified derivative, not an official NASA, JPL or NAIF product",
+        "DE440s, MAR099s, JUP365, SAT441, URA111L, NEP097"
+      ]
+    },
+    {
+      "id": "finale-sky",
+      "files": [
+        "dist/cmb-journey/cmb-512.f16"
+      ],
+      "status": "cleared",
+      "licence": "No restrictions (NASA LAMBDA open data)",
+      "evidence": [
+        "https://registry.opendata.aws/nasa-lambda/",
+        "development/v18-licensing/REACH-LICENSING-WMAP-03-CLOSEOUT.md"
+      ],
+      "credit": "WMAP Science Team; LAMBDA/HEASARC, NASA Goddard; Bennett et al. 2013",
+      "notes": "Held back by project policy, not by its licence.",
+      "noticeText": [
+        "WMAP"
+      ]
+    },
+    {
+      "id": "finale-web",
+      "files": [
+        "dist/cmb-journey/web.bin",
+        "dist/cmb-journey/web.json"
+      ],
+      "status": "cleared",
+      "licence": "MIT, original work",
+      "evidence": [
+        "development/v18-batch11-stage04/finale/README.md"
+      ],
+      "credit": "None required",
+      "notes": "Our own dark-matter simulation, seed 20261218.",
+      "noticeText": []
+    },
+    {
+      "id": "project-documents",
+      "files": [
+        "ATTRIBUTION.md",
+        "BUILD_FROM_SOURCE.md",
+        "CREDITS.txt",
+        "DESTINATION-JUMPS.json",
+        "INSTALL.md",
+        "LICENSE",
+        "PAYLOAD-SHA256.json",
+        "PRIVACY.md",
+        "README.md",
+        "RELEASE-METADATA.txt",
+        "RELEASE-NOTES.md",
+        "docs/NativeMapSources.md",
+        "docs/REACH_IMAGERY_V1.md",
+        "docs/reach-assets.manifest.json",
+        "docs/route.json",
+        "docs/timing-v17.1.example.json",
+        "windows/*"
+      ],
+      "status": "cleared",
+      "licence": "MIT, project work",
+      "evidence": [],
+      "credit": "None required",
+      "notes": "README, INSTALL, BUILD_FROM_SOURCE, RELEASE-NOTES and RELEASE-METADATA describe v1.2.0 or a private build and need public versions.",
+      "noticeText": []
+    },
+    {
+      "id": "private-documents",
+      "files": [
+        "docs/LocalDataRights.md",
+        "docs/PRIVATE-FINALE-ASSET-SHA256.json",
+        "docs/owner-testing-endpoints.json"
+      ],
+      "status": "exclude",
+      "licence": "Project work",
+      "evidence": [],
+      "credit": "None required",
+      "notes": "Owner-testing records. Leave them out of a public package.",
+      "noticeText": []
+    },
+    {
+      "id": "licence-texts",
+      "files": [
+        "licenses/*"
+      ],
+      "status": "cleared",
+      "licence": "Each its own",
+      "evidence": [],
+      "credit": "None required",
+      "notes": "Keep all nine.",
+      "noticeText": []
+    }
+  ]
+}

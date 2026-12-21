@@ -11,6 +11,10 @@ separate WebView2 profile. Logs can include local paths, runtime errors, and
 the host names of blocked web requests. Uninstall leaves this user data in
 place; you can remove it separately after closing the screensaver.
 
+The host also contains a dormant test recorder link. It carries playback and display diagnostics to
+a separate developer tool on the same computer, only if that tool is already
+running. The tool is not part of the package, and nothing leaves the computer.
+
 Playback uses a local Universe bundle through WebView2 and does not download
 imagery. Web resource requests to external hosts are blocked by the app. If
 you explicitly approve optional enhanced imagery, the native host requests

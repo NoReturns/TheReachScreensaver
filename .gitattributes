@@ -1,0 +1,16 @@
+# Line endings are part of the release: packaged files and the program's embedded sources are compared byte for byte.
+* text=auto eol=lf
+.github/workflows/build-windows.yml text eol=crlf
+Application/ConfigurationDialog.cs text eol=crlf
+CREDITS.txt text eol=crlf
+Persistence/JourneyMigrationSelfTest.cs text eol=crlf
+Rendering/SpaceRenderer.cs text eol=crlf
+Rendering/SpaceWindow.cs text eol=crlf
+Rendering/StarfieldRenderer.cs text eol=crlf
+Shaders/Stars.vert text eol=crlf
+VisualAssets/reach-assets.manifest.json text eol=crlf
+packaging/ATTRIBUTION.md text eol=crlf
+# These three were released with mixed line endings; Git must not touch them.
+Diagnostics/Soak.cs -text
+Diagnostics/soak.js -text
+packaging/windows/ReachInstall.Common.ps1 -text

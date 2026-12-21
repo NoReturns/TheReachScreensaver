@@ -24,7 +24,28 @@ dist/textures/reach-assets.manifest.json. They include NASA Earth Observatory
 Blue Marble Next Generation; NASA SVS, Ernie Wright, LROC/Arizona State
 University and LOLA Moon data; NASA/JPL-Caltech/USGS Viking Mars and moon
 maps; NASA/JPL/Space Science Institute Cassini Jupiter imagery; and
-NASA/JPL-Caltech/USGS Voyager and Galileo moon maps. The native host also
+NASA/JPL-Caltech/USGS Voyager and Galileo moon maps. The bundled Phobos and
+Deimos maps derive from Philip Stooke's Stooke Small Bodies Maps V3.0 (citation
+below), Mimas from NASA/JPL-Caltech/Space Science Institute PIA17214, and Triton
+from NASA/JPL-Caltech/USGS PIA18668, https://science.nasa.gov/photojournal/map-of-triton .
+Mercury derives from PIA15063, credit NASA/Johns Hopkins University Applied
+Physics Laboratory/Carnegie Institution of Washington,
+https://science.nasa.gov/photojournal/a-global-view-from-orbit/ . MESSENGER images
+are available without fee or permission for non-commercial educational and
+public information purposes: https://messenger.jhuapl.edu/Explore/Usage-Statement.html . Callisto and
+Ganymede derive from public domain mosaics of Voyager and Galileo images by the
+USGS Astrogeology Science Center. Credit: U.S. Geological Survey, NASA/JPL.
+Triton's enhanced colour is reduced, and the third of its surface that Voyager 2
+did not see is a plain tone. Miranda, Ariel, Umbriel, Titania and Oberon derive
+from NASA/JPL-Caltech/USGS Voyager 2 global mosaics (https://maps.jpl.nasa.gov/);
+Voyager 2 saw only their southern hemispheres in 1986, and the rest is a plain
+tone. Charon derives from the NASA/JHUAPL/SwRI New Horizons LORRI and MVIC global
+mosaic distributed by the USGS Astrogeology Science Center; its southern area,
+dark during the 2015 flyby, is a plain tone. Earth's cloud and city-light layers
+derive from NASA GIBS VIIRS Corrected Reflectance (NOAA-20 and Suomi NPP) and
+VIIRS Black Marble imagery. We acknowledge the use of imagery provided by services
+from NASA's Global Imagery Browse Services (GIBS), part of NASA's Earth Science
+Data and Information System (ESDIS). The native host also
 embeds Earth Blue Marble, Viking Mars, Cassini Jupiter, and New Horizons
 Pluto maps; their source products are recorded in the host repository's
 Assets/Planets/SOURCES.md. NASA, JPL, and USGS source credits do not imply
@@ -38,7 +59,7 @@ Optional enhanced maps are not included in the base package. Their individual
 source teams, image processing, known coverage limits, and pinned file hashes
 are recorded in the host repository's VisualAssets/REACH_IMAGERY_V1.md and
 VisualAssets/reach-assets.manifest.json. Redistribution terms for the DLR
-Ceres mosaic remain unverified. The exact enhanced Mercury JPEG source and
+Ceres mosaic remain unverified. The exact source of the optional enhanced Mercury JPEG and
 derivation also remain unverified. Both Ceres and both Mercury records are
 excluded from the public download offer; bundled or procedural fallback stays
 available. Existing local files are not deleted.
@@ -58,10 +79,76 @@ https://science.nasa.gov/photojournal/mimas-global-map-june-2017/
 Source files, export details, and image limitations are recorded in
 VisualAssets/REACH_IMAGERY_V1.md. These credits do not imply endorsement.
 
+Deep-sky photographs (dist/nebulae/)
+Cropped, resized to 512 px and JPEG-encoded. The clouds built from them are
+visual approximations. Not MIT assets.
+
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ , from the European
+Southern Observatory, https://www.eso.org/public/outreach/copyright/ :
+- Carina Nebula: ESO. https://www.eso.org/public/images/eso0905a/
+- Eagle Nebula: ESO. https://www.eso.org/public/images/eso0926a/
+- Dumbbell Nebula: ESO. https://www.eso.org/public/images/eso9846a/
+- Omega Centauri: ESO. https://www.eso.org/public/images/eso0844a/
+- Tarantula Nebula: TRAPPIST/E. Jehin/ESO.
+  https://www.eso.org/public/images/eso1023a/
+- Lagoon Nebula: ESO. https://www.eso.org/public/images/eso0936a/
+CC BY 4.0, from ESA/Hubble, https://esahubble.org/copyright/ :
+- SN 1987A: ESA/Hubble & NASA. https://esahubble.org/images/potw1142a/
+- Orion Nebula: NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA)
+  and the Hubble Space Telescope Orion Treasury Project Team.
+  https://esahubble.org/images/heic0601a/
+- Crab Nebula: NASA, ESA and Allison Loll/Jeff Hester (Arizona State
+  University). Acknowledgement: Davide De Martin (ESA/Hubble).
+  https://esahubble.org/images/heic0515a/
+- Ring Nebula: Hubble Heritage Team (AURA/STScI/NASA/ESA).
+  https://esahubble.org/images/opo9901a/
+- Helix Nebula: NASA, ESA, C.R. O'Dell (Vanderbilt University), and M. Meixner,
+  P. McCullough, and G. Bacon (Space Telescope Science Institute).
+  https://esahubble.org/images/opo0432d/
+- Pleiades: NASA, ESA and AURA/Caltech. https://esahubble.org/images/opo0420b/
+JPL image use policy, https://www.jpl.nasa.gov/jpl-image-use-policy/ :
+- Cassiopeia A: NASA/JPL-Caltech/STScI/CXC/SAO, PIA03519.
+  https://science.nasa.gov/photojournal/cassiopeia-a-death-becomes-her/
+NGC 346, NGC 604 and NGC 1850 are credited below and in
+licenses/Universe-NOTICE.md. No endorsement by any contributor is implied.
+
+Solar System positions (dist/reach-kernel/)
+Produced by The Reach Screensaver from NASA/JPL data. This is a modified
+derivative, not an official NASA, JPL or NAIF product. Planets, Sun and moons:
+coefficients clipped from JPL DE440s, MAR099s, JUP365, SAT441, URA111L, NEP097
+and PLU060, distributed by the Navigation and Ancillary Information Facility
+(NAIF), https://naif.jpl.nasa.gov/naif/rules.html . Small bodies: refitted from
+JPL Horizons, https://ssd.jpl.nasa.gov/faq.html . Changes and source hashes are
+in PROVENANCE.txt in that folder. Credit: NASA/JPL-Caltech.
+
+Finale (dist/cmb-journey/)
+The microwave sky is derived from the WMAP nine-year Internal Linear
+Combination map, WMAP Data Release 5, wmap_ilc_9yr_v5.fits. We acknowledge the
+use of the Legacy Archive for Microwave Background Data Analysis (LAMBDA), part
+of the High Energy Astrophysics Science Archive Research Center (HEASARC),
+Astrophysics Science Division, NASA Goddard Space Flight Center.
+https://lambda.gsfc.nasa.gov/ . Science: Bennett, C. L., et al., ApJS 208, 20
+(2013), https://arxiv.org/abs/1212.5225 . Terms:
+https://registry.opendata.aws/nasa-lambda/ . The monopole and dipole were
+removed and the map resampled; its colours are illustrative. NASA and the WMAP
+Science Team do not endorse The Reach.
+The cosmic web is The Reach's own simulation.
+
+Survey, shape and catalogue data
+- Galaxy positions around the Bootes Void and in the Coma Cluster:
+  Dark Energy Spectroscopic Instrument (DESI) Data Release 1, CC BY 4.0,
+  https://data.desi.lbl.gov/doc/acknowledgments/ . Selected and converted;
+  Coma depth is reconstructed statistically.
+- Didymos and Dimorphos: fitted to the DART shape models in the NASA Planetary
+  Data System, then sculpted.
+- Sky positions of 26 galaxies: OpenNGC by Mattia Verga, CC BY-SA 4.0,
+  https://github.com/mattiaverga/OpenNGC .
+
 Software shipped with the package:
 - three.js: MIT; licenses/Three-LICENSE.txt; https://threejs.org/
 - OpenTK 4.9.4: MIT; licenses/OpenTK-LICENSE.txt;
   https://github.com/opentk/opentk
+- GLFW 3.4 (in OpenTK): zlib/libpng license; https://www.glfw.org/license.html
 - StbImageSharp 2.30.15: public domain;
   https://github.com/StbSharp/StbImageSharp
 - Microsoft WebView2 SDK loader: Microsoft license and notice;
@@ -73,3 +160,17 @@ The WebView2 Evergreen Runtime is a separately installed prerequisite.
 Additional catalogue, model, and imagery sources are listed in
 licenses/Universe-NOTICE.md. NASA media guidance:
 https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+V9 photographic encounters (existing local assets)
+NGC 346: ESA/Hubble & NASA, A. Nota, P. Massey, E. Sabbi, C. Murray,
+M. Zamani (ESA/Hubble). https://esahubble.org/images/heic2502a/
+NGC 604: Hui Yang (University of Illinois) and NASA/ESA.
+https://esahubble.org/images/opo9627c/
+Both: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Terms: https://esahubble.org/copyright/
+Cropped, resized, JPEG-encoded; NGC 604 also rotated with an existing credit
+overlay. Image-derived 3D clouds are visual approximations. Not MIT assets.
+No NASA/ESA or contributor endorsement is implied.
+
+Basis Universal transcoder and Draco decoder: Apache-2.0.
+Full terms: licenses/Basis-LICENSE.txt and licenses/Draco-LICENSE.txt.
