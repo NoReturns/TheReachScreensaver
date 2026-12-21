@@ -154,6 +154,14 @@
       "summary": "Production has no Sirius B (no Gl 244B); generated terrestrial planet s29786-p0 labelled 'Sirius b'. Photosphere attaches to Sirius A only. Binary geometry and catalogue correction require a separate authorized catalogue stage.",
       "scopeNote": "Not part of photosphere S2 scope.",
       "s2": { "disposition": "deferred", "openForIntegration": "Catalogue and system-generator investigation; not blocking isolated S2 acceptance." }
+    },
+    {
+      "id": "STAR-11",
+      "topic": "Stellar renderer coverage on the production route",
+      "classification": "presentation_deferred",
+      "summary": "Owner saw Vega on the legacy shader (2026-12-21). Audit: intentional V18 scope, no open integration defect; 14 single stars deferred, four accepted photospheres unchanged in RC3.",
+      "evidence": ["development/star-11/README.md", "development/star-11/coverage.json"],
+      "scopeNote": "Recommended: STAR-11A Vega profile only, then STAR-11B nearby dwarfs. Each needs owner approval; not started."
     }
   ],
   "s2": {

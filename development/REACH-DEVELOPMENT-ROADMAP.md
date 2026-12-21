@@ -334,6 +334,11 @@ Optimized validation harness on branch `claude/blissful-williams-f717b0` is prov
 The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character reference;
 [STELLAR-DIRECTION.md](v18-destination-consolidation/STELLAR-DIRECTION.md) holds broader overhaul goals.
 
+**STAR-11, renderer coverage audit** (December 21, 2026): Vega's legacy surface is the recorded V18 scope, not a defect. The four
+accepted photospheres are unchanged in RC3. Fourteen single stars remain on `star.frag`, deferred. Recommended next, not
+started and awaiting owner approval: a Vega-only profile (STAR-11A), then the nearby dwarfs (STAR-11B).
+[Audit](star-11/README.md).
+
 ## Current local production and owner checks
 
 **Installed: V18 Local RC3** (December 20, 2026, 22:25 UTC). Manifest
