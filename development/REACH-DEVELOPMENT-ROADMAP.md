@@ -428,14 +428,19 @@ Carry these into the release notes of the first production release that contains
 Status on December 21, 2026. Full record, NATIVE-01 plan and checklist: [release-v18](release-v18/README.md).
 
 - **Candidate:** V18 RC4, public version 2.0.0, built December 21, 2026. [Checks and results](release-v18/RC4.md). RC3 stays installed.
-- **Blockers:** RIGHTS-02, the owner's VM test of the installer, NATIVE-01, an overnight soak of RC4, and a decision on whether the
+- **Windows 11 certification of RC4: not certified** ([record](release-v18/VM-CERTIFICATION.md)). The program passed, the installer did not.
+- **Blockers:** RIGHTS-02, INSTALL-01 and INSTALL-03 (new candidate and a repeated VM test), NATIVE-01, an overnight soak, and a decision on whether the
   development records go public with the source.
 - **RIGHTS-02, ephemeris pack.** Kept provisionally and relabelled (owner decision). [Request to NAIF](release-v18/NAIF-REQUEST.md)
   drafted, not sent. No publication until it is answered or the pack is rebuilt.
 - **RECIPE-01.** Closed by Universe `98678d3`. [Record](test-02/README.md#recipe-01-v18-shows-the-older-recipe-revisions).
 - **RIGHTS-01, Mercury.** Closed. Kept for the free, non-commercial release; a paid edition needs another map or permission.
 - **PUBLIC-BUILD-01.** Closed. The v1.2.0 process, extended.
-- **INSTALL-01.** Closed. Setup did not notice a screensaver or preview that Windows had started under its short name.
+- **INSTALL-01, reopened, blocking.** Setup now finds a running Reach under its short name but not as `TheReachScreensaver.scr`, the name it
+  has after being selected through Reach's own Setup or Start menu.
+- **INSTALL-03, open, blocking.** After Cancel during an upgrade, Setup refuses to run again until `-Recover` is used.
+- **INSTALL-04, open, fix with INSTALL-03.** A killed first installation cannot be repeated or recovered.
+- **INSTALL-05, open, not blocking.** After any upgrade the uninstaller cannot remove old backups (`.previous` files are not recognised).
 - **TEST-08.** Closed in source December 21, 2026. The self-test now uses the current request file and a real V18 save, and passes
   on RC4's web files. RC3's and RC4's programs still contain the old test. [Record](release-v18/RC4.md#checks-after-the-owners-review).
 - **PLANNER-01.** Closed December 21, 2026. The Destination Planner accepts RC4 and the public package layout.
@@ -465,7 +470,7 @@ The entries below are the original findings.
     back from 2.0.0 to v1.2.0, Windows Settings should still show 2.0.0. An installation by script has the same gap: the owner's
     computer runs V18 RC3 while Windows lists 1.2.0.
   - Effect: a misleading number. By code review the same uninstaller removes either version. The VM guide, part B, steps 9 and 10,
-    checks both statements; neither has been observed after a real Setup yet.
+    checks both statements. Both were observed on December 21, 2026 with the real Setup.
   - Possible repair: save the entry's `DisplayName` and `DisplayVersion` with the backup and write them back on recovery. That
     changes a packaged script, so it needs a new candidate or 2.0.1. Until then the release number is read from the files.
 - **DEPS-01, open, after 2.0.0:** `npm audit` reports faults in Vite 8.3.0 to 8.3.6 and `source-map-js`. Development server and build only;

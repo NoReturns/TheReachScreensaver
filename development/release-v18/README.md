@@ -1,11 +1,12 @@
 # Public V18 release preparation
 
-December 21, 2026. RC4 (public version 2.0.0) is built and waits for the owner's tests. RC3 stays installed. Nothing was published.
+December 21, 2026. RC4 (public version 2.0.0) failed its Windows 11 certification on two installer defects; a new candidate is needed. RC3 stays installed. Nothing was published.
 
 | Document | Question it answers |
 |---|---|
 | [RC4.md](RC4.md) | What RC4 is, and every check with its result |
 | [VM-TEST-GUIDE.md](VM-TEST-GUIDE.md) | Owner: how to test the installer |
+| [VM-CERTIFICATION.md](VM-CERTIFICATION.md) | Results of that test on RC4, defects and verdict |
 | [NAIF-REQUEST.md](NAIF-REQUEST.md) | Owner: the letter to send |
 | [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md) | What the two local release branches hold, and the proof that they give RC4 |
 | [PUBLICATION-PROCEDURE.md](PUBLICATION-PROCEDURE.md) | Owner: every step of publishing, with commands |

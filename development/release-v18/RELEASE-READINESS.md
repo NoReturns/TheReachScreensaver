@@ -1,20 +1,21 @@
 # V18 public release readiness
 
-December 21, 2026. Candidate: **V18 RC4, public version 2.0.0**, in `artifacts/v2.0.0-rc4`. Built, checked automatically and ready for the
-owner's tests. **Approved for isolated VM testing. Not ready to publish.** What was checked and how: [RC4.md](RC4.md). The RC4 files
-and hashes are unchanged since they were built; nothing found since needs a new candidate.
+December 21, 2026. Candidate: **V18 RC4, public version 2.0.0**, in `artifacts/v2.0.0-rc4`. **Not certified: the
+Windows 11 test found two blocking installer defects, so a new candidate is needed** ([record](VM-CERTIFICATION.md)). The program itself
+passed. What was checked before: [RC4.md](RC4.md). The RC4 files and hashes are unchanged since they were built.
 
 ## What still blocks publication
 
 | ID | Why it blocks | Who | Next step |
 |---|---|---|---|
 | **RIGHTS-02**, ephemeris | Redistribution is not cleared | Owner | Send the [NAIF request](NAIF-REQUEST.md). `audit-package-rights.py --public` fails until this is settled |
-| **Installer on a real Windows** | Setup.exe has never been run. Its scripts and contents were tested in sandbox folders | Owner | [VM test guide](VM-TEST-GUIDE.md) |
+| **INSTALL-03** | After a cancelled upgrade, Setup refuses to run again | Agent, once approved | Repair in a new candidate, then repeat the [VM test](VM-CERTIFICATION.md#next) |
+| **INSTALL-01**, reopened | Setup can install over a running Reach | Agent, once approved | Same candidate |
 | **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC4 |
 | **Endurance of RC4** | SOAK-03 measured RC3. RC4 draws moving scenes where RC3 drew still ones | Owner overnight | One soak on the same package |
 | **Source publication** | Local branches `release/2.0.0` are ready and [reproduce RC4](RELEASE-BRANCHES.md). Not pushed | Owner | Inspect them. Publish only by the [procedure](PUBLICATION-PROCEDURE.md), after NAIF's answer |
 
-NATIVE-01 and the soak need RC4 installed on the main computer, which needs its own approval.
+NATIVE-01 and the soak should use the new candidate. They need it installed on the main computer, which needs its own approval.
 
 ## Failed tests: one decision each
 
@@ -77,7 +78,7 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 - **RECIPE-01:** repaired in Universe `98678d3`. All 139 encounters use the accepted revisions; saved RC3 journeys continue.
 - **RIGHTS-01, Mercury:** owner confirmed the free, non-commercial use.
 - **PUBLIC-BUILD-01:** the v1.2.0 process, extended. See `BUILD_FROM_SOURCE.md`.
-- **INSTALL-01:** Setup did not notice a running screensaver, because Windows starts it as `THEREA~1.SCR`. Fixed (`c6b7602`).
+- **INSTALL-01:** Setup did not notice a running screensaver, because Windows starts it as `THEREA~1.SCR`. Fixed for that name only (`c6b7602`); reopened by the VM test.
 - **SOAK-03:** PASS. Limits: 39 of 259 stops, no finale, no exit observed.
 - **TEST-02:** all six tests pass on V18, with nothing loosened (`4ae24e0`).
 - **STAR-11:** audit only. No defect; nothing was changed.
@@ -86,8 +87,8 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 
 ## Order of work
 
-1. Send the NAIF request, and run the VM test. They do not depend on each other.
-2. If the VM test passes and the owner approves: install RC4 on the main computer, with RC3 kept as the way back.
+1. Send the NAIF request, and build the repaired candidate. They do not depend on each other.
+2. If its VM test passes and the owner approves: install it on the main computer, with RC3 kept as the way back.
 3. NATIVE-01, then an overnight soak, on that same package.
 4. When the ephemeris is cleared, record it and rerun the rights check. The package does not change.
 5. The owner publishes. Agents never push, tag or upload.
@@ -168,10 +169,11 @@ Images: at most one per scene, and one short clip of the finale's turn-around.
 **Installer**
 
 - [x] Installer version, file name and package folder updated from 1.2.0
-- [ ] Clean install, selection, preview, idle activation, restart, uninstall on Windows 11
-- [ ] Portable install and uninstall; missing WebView2
+- [ ] Clean install, selection, preview, idle activation, restart, uninstall on Windows 11: passed on RC4 except A4; repeat on the new candidate
+- [ ] Setup can be repeated after a cancelled or interrupted run: failed on RC4 (INSTALL-03, INSTALL-04)
+- [x] Portable install and uninstall; missing WebView2 (RC4)
 - [ ] Windows 10: upgrade and playback on the owner's computer (clean installation is not claimed)
-- [ ] Upgrade from v1.2.0: old journey files untouched, new voyage starts at Earth
+- [x] Upgrade from v1.2.0 (RC4): old journey files untouched, new voyage starts at Earth
 - [x] Upgrade from RC3 and rollback, in a sandbox
 - [x] Failed-upgrade recovery and backup clean-up scripts
 

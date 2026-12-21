@@ -1,7 +1,7 @@
 # RC4 test on the virtual machine
 
 For the owner. About two and a half hours, a third of it waiting. The parts are independent after "Prepare", so they can be done on
-different days. Setup.exe has not been run anywhere yet: this is its first real test.
+different days. Run on RC4 on December 21, 2026: [results](VM-CERTIFICATION.md), which also describe four recovery tests to repeat.
 
 **Machine:** `TheReach-v1.1-Cert`. Its first snapshot is a clean Windows 11 without Reach, and it has no network card, so every step
 is also the offline test. 3D acceleration is off, so expect slow, uneven pictures: **judge installation and behaviour here, not
@@ -66,7 +66,8 @@ smoothness or beauty.**
 Restore **2.0.0 files ready** first.
 
 1. Install v1.2.0, select it, press Preview and let it run until it has left Earth. Note the destination and distance.
-2. Change one thing in its Settings window, such as the countdown position.
+2. Change one setting. The Settings window has no countdown position, so save this as `%LOCALAPPDATA%\TheReachScreensaver\settings.json`:
+   `{"Version":1,"Mode":"Basic","CountdownEnabled":true,"CountdownPosition":"top-right"}`
 3. Record the old journey, with Reach closed:
 
    ```powershell

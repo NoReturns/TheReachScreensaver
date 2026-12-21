@@ -23,7 +23,8 @@ to the package that says "candidate", so the bytes that pass the tests can be th
 - Ephemeris: same coefficients, now labelled as made by The Reach, with `PROVENANCE.txt`. Credits for 13 photographs, the ephemeris and
   WMAP added; GLFW notice added.
 - Version, build ID and documents for the public; three private documents left out.
-- Setup, uninstall and recovery now notice a screensaver or preview that Windows started (`THEREA~1.SCR`). v1.2.0 did not.
+- Setup, uninstall and recovery now notice a screensaver or preview that Windows started as `THEREA~1.SCR`. v1.2.0 did not. The
+  [VM test](VM-CERTIFICATION.md) showed that the long name `TheReachScreensaver.scr` is still missed.
 
 The journey store is the one RC3 uses, so an RC3 journey continues.
 
@@ -103,9 +104,9 @@ observation time chosen there is probably ignored. Development only: ordinary pl
 
 ## Not verified
 
-- **Setup.exe itself has never been run.** Its wizard, shortcut, registry entries, screensaver selection and uninstall need the
-  [VM test](VM-TEST-GUIDE.md).
-- The program was not run as a screensaver. Appearance, frame rate and memory on real displays are NATIVE-01 and the soak.
+- Setup.exe and the screensaver were run later the same day in a [Windows 11 virtual machine](VM-CERTIFICATION.md): **not certified**, two
+  blocking installer defects.
+- Appearance, frame rate and memory on real displays are NATIVE-01 and the soak.
 - Windows 10 installation.
 - The image checks were made on RC3. RC4 changes which recipes play, not how they are drawn.
 
