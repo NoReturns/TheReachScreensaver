@@ -336,7 +336,7 @@ The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character refer
 
 **STAR-11, renderer coverage audit** (December 21, 2026): Vega's legacy surface is the recorded V18 scope, not a defect. The four
 accepted photospheres are unchanged in RC3. Fourteen single stars remain on `star.frag`, deferred. Recommended next, not
-started and awaiting owner approval: a Vega-only profile (STAR-11A), then the nearby dwarfs (STAR-11B).
+started: a Vega-only profile (STAR-11A), then the nearby dwarfs (STAR-11B). **Deferred by the owner until after V18.**
 [Audit](star-11/README.md).
 
 ## Current local production and owner checks
@@ -345,7 +345,8 @@ started and awaiting owner approval: a Vega-only profile (STAR-11A), then the ne
 `F1D4E9A21AF884619B1AC9C22A01F766F72BE573D35BDB0FB649605D5920A4B4` (137 files), host `18.0.0-local.3+5d33c32`, Universe
 `bd1f020`. Receipt `artifacts/v18-local-rc3/installation.json`; record, planner validation, soak runbook and rollback in
 [REACH-V18-LOCAL-RC3.md](REACH-V18-LOCAL-RC3.md). Release evidence now includes the 259-stop V18 production cycle
-(`DeveloperTools/test-reach-v18-production-cycle.mjs`); the 250-stop cycle is the V17 regression. Pending: NATIVE-01.
+(`DeveloperTools/test-reach-v18-production-cycle.mjs`); the 250-stop cycle is the V17 regression. RC3 is the accepted
+local endurance baseline. Public release: see [release readiness](release-v18/RELEASE-READINESS.md).
 
 **RC3 overnight soak: PASS** (SOAK-03, December 21, 2026). 9.96 h of verified continuous activity on three displays, one
 activation, 38 completed legs, 1,254 checkpoints, no failure, renderer replacement or context loss. The first report said
@@ -424,11 +425,20 @@ Carry these into the release notes of the first production release that contains
 
 ### V18 release preparation, open items
 
-- **RIGHTS-01, Mercury map terms.** Open; resolve before any release, free or paid. The bundled Mercury map comes from NASA
-  PIA15063, whose page also points to the MESSENGER image use policy. That policy has not been read: its site did not
-  answer, and a search summary mentions non-commercial educational or public information use. Free distribution does not by
-  itself show compliance. Close this by reading the policy and recording that it permits this use, by written
-  permission, or by replacing the map with one whose terms are clear.
+Status on December 21, 2026. Full record, NATIVE-01 plan and checklist: [release-v18](release-v18/README.md).
+
+- **Blockers:** RECIPE-01, RIGHTS-02, PUBLIC-BUILD-01, NATIVE-01, an overnight soak of the final package, and a clean install and
+  v1.2.0 upgrade on another computer. RC3 is not publishable; the release needs a new candidate.
+- **RECIPE-01, V18 shows the older recipe revisions.** Open, owner decision. New visits to 138 encounters use revision 1, so camera
+  and subject stay still after the opening sequence. V17.1 kept moving. Found by TEST-02; present in RC1 to RC3.
+  [Record](test-02/README.md#recipe-01-v18-shows-the-older-recipe-revisions).
+- **RIGHTS-01, Mercury map terms.** Answered. The MESSENGER usage statement allows non-commercial educational and public
+  information use, with credit and without a fee or written permission. That covers a free release if the owner agrees; it would
+  not cover a paid one. A USGS mosaic marked public domain is identified as a replacement, not applied. The audit now covers
+  every packaged file. It found 13 uncredited photographs, corrected in the sources for the next package.
+- **RIGHTS-02, ephemeris pack.** Open, owner decision. NAIF's rules appear to allow it but do not mention our format.
+- **PUBLIC-BUILD-01.** No script can produce a public V18 package. Needs owner approval.
+- **Finale assets.** Cleared (LIC-WMAP, and our own simulation). Earlier notes calling the clearance outstanding are out of date.
 
 ### Production stabilization backlog
 
@@ -437,10 +447,10 @@ Recorded on December 20, 2026. Status after PRODUCTION-READINESS-01 (same day), 
 
 - Resolved: TEST-01, TEST-03 (with the moon-card checks), TEST-04, TEST-06, DATA-01, DATA-02. The TEST-05 checker now
   runs; its finding, 28 card labels missing from every dictionary, is open.
-- Non-blocking, documented for RC3: HOST-01 (.NET single-file launcher, reproduced without Reach code), the TEST-02
-  group (V17 goldens; rebaseline only with owner acceptance), TEST-05 findings, TEST-07 (caused by the accepted
+- Resolved December 21, 2026: the TEST-02 group. All six tests pass on V18 ([record](test-02/README.md)).
+- Non-blocking, documented for RC3: HOST-01 (.NET single-file launcher, reproduced without Reach code), TEST-05 findings, TEST-07 (caused by the accepted
   camera alignment), PERF-01, and the older finale flow the cosmic lifecycle test exercises.
-- Pending the owner: NATIVE-01. Blocks public release: RIGHTS-01.
+- Pending the owner: NATIVE-01, now planned for the release candidate. Public release blockers are listed above.
 
 The entries below are the original findings.
 
@@ -463,7 +473,8 @@ The entries below are the original findings.
   - With that stubbed, one check still fails: deleting the M1 to Crab Pulsar timing override is no longer refused.
     It was still refused at `753cc19`. SOAK-02 (`68665fc`) gave coincident legs a 12-second default, which is the
     likely reason. Confirm that this is intended, then update the check.
-- **TEST-02, outdated reference data: `DeveloperTools/test-reach-recipes.mjs`.** Replaces the earlier notes in
+- **TEST-02, outdated reference data: `DeveloperTools/test-reach-recipes.mjs`.** Resolved December 21, 2026; original finding
+  follows. Replaces the earlier notes in
   `v18-batch01/VALIDATION.md` and the PREP-01 report. Failing since before V18 Batch 1.
   - All 6 director entries differ from `recipe-golden-3b946ea.json`, only in the last three samples, when leaving:
     camera orientation, and in three entries the recipe recorded for the next stop. All 137 pose paths and the

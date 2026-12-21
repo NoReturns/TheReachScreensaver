@@ -159,6 +159,9 @@ checks the copy file by file.
 
 ## Remaining release blockers
 
+**Superseded on December 21, 2026** by [release readiness](release-v18/RELEASE-READINESS.md): the soak and TEST-02 passed, the Mercury
+terms were read, the WMAP clearance noted here as private-only was already closed, and RECIPE-01 is new. The original list follows.
+
 - Local RC3: installed; none outstanding from automated evidence. The overnight soak is pending.
 - Owner acceptance of RC3: NATIVE-01 (one consolidated, owner-authorized native session on one display and on all
   displays: spacecraft framing, moon cards, first moon flybys, frame times and memory on the ordinary desktop).

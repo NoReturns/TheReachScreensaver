@@ -1,0 +1,57 @@
+{
+  "package": "artifacts/v18-local-rc3/package",
+  "kernelSha256": "6ee0ad65fcf49edd5f45f0751d62983bf7c45f9f18e3c03b324c78945fe7b108",
+  "revisionsDiffer": true,
+  "saves": [
+    "solarCruise",
+    "observation",
+    "deepCruise",
+    "returnToEarth",
+    "finale"
+  ],
+  "results": {
+    "unchanged package": {
+      "solarCruise": "continues (dwell, mars)",
+      "observation": "continues (dwell, mars)",
+      "deepCruise": "continues (dwell, star:c64548)",
+      "returnToEarth": "continues (cruise, earth)",
+      "finale": "continues (cosmicScale, earth)"
+    },
+    "ephemeris republished, same coefficients": {
+      "solarCruise": "continues (dwell, mars)",
+      "observation": "continues (dwell, mars)",
+      "deepCruise": "continues (dwell, star:c64548)",
+      "returnToEarth": "continues (cruise, earth)",
+      "finale": "continues (cosmicScale, earth)"
+    },
+    "ephemeris rebuilt, 5 km different": {
+      "solarCruise": "continues (dwell, mars)",
+      "observation": "continues (dwell, mars)",
+      "deepCruise": "continues (dwell, star:c64548)",
+      "returnToEarth": "continues (cruise, earth)",
+      "finale": "continues (cosmicScale, earth)"
+    },
+    "ephemeris removed, D-H route kept": {
+      "solarCruise": "throws: Stage 4G requires bundled kernel coefficients",
+      "observation": "throws: Stage 4G requires bundled kernel coefficients",
+      "deepCruise": "throws: Stage 4G requires bundled kernel coefficients",
+      "returnToEarth": "throws: Stage 4G requires bundled kernel coefficients",
+      "finale": "throws: Stage 4G requires bundled kernel coefficients"
+    },
+    "ephemeris removed, plain route used": {
+      "solarCruise": "throws: Expedition timing requires its isolated route and checkpoint namespace",
+      "observation": "throws: Expedition timing requires its isolated route and checkpoint namespace",
+      "deepCruise": "throws: Expedition timing requires its isolated route and checkpoint namespace",
+      "returnToEarth": "throws: Expedition timing requires its isolated route and checkpoint namespace",
+      "finale": "throws: Expedition timing requires its isolated route and checkpoint namespace"
+    },
+    "finale switched off in timing": {
+      "solarCruise": "continues (dwell, mars)",
+      "observation": "continues (dwell, mars)",
+      "deepCruise": "continues (dwell, star:c64548)",
+      "returnToEarth": "continues (cruise, earth)",
+      "finale": "continues (cosmicScale, earth)"
+    }
+  },
+  "seconds": 14
+}
