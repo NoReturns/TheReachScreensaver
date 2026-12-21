@@ -106,7 +106,11 @@ function Read-ReachRecord([string]$recordPath, [string]$target, [string]$stage, 
 }
 
 function Assert-NoReachProcesses {
-    if (@(Get-Process -Name 'TheReachScreensaver' -ErrorAction SilentlyContinue).Count -gt 0) {
+    # Windows starts a screensaver and its preview under the short name, for example THEREA~1.SCR.
+    # A rehearsal with -LocalDataRoot looks only at processes inside that folder.
+    $running = @(Get-Process -Name 'TheReachScreensaver', 'THEREA~*' -ErrorAction SilentlyContinue |
+        Where-Object { -not $LocalDataRoot -or $_.Path -like "$localData\*" })
+    if ($running.Count -gt 0) {
         throw 'Close all Reach playback, preview, and Settings processes before continuing.'
     }
 }
