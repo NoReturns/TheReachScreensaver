@@ -2,7 +2,8 @@ import fs from 'node:fs';
 import { join, basename } from 'node:path';
 import { createInterface } from 'node:readline';
 
-const root = process.argv[2], session = basename(root);
+// node report.mjs <session> [output folder]. With an output folder the session folder is only read.
+const root = process.argv[2], session = basename(root), out = process.argv[3] ?? root;
 const files = fs.readdirSync(root).filter(x => /^soak-\d+\.jsonl$/.test(x))
   .sort((a,b) => a.localeCompare(b,'en',{numeric:true}));
 const iso = t => Number.isFinite(t) ? new Date(t).toISOString() : null;
@@ -189,6 +190,7 @@ function read(row) {
   }
   if (kind==='sample' && active) {
     const s=d.sample;
+    if (s.tree.some(p=>p[0]===active.pid)) active.lastLive=t;
     for (const [id,stall] of silent) {
       const alive=s.tree.some(p=>p[0]===active.pid) && s.tree.some(p=>p[0]===stall.pid);
       if (!alive || t-stall.last>15000) stall.samples=0;
@@ -254,9 +256,30 @@ const release=meta?.metadata?.release;
 const build=typeof release==='string'?release:typeof release?.value==='string'?release.value:null;
 if (!baseline || !build || !meta?.settings?.selected) gap('Incomplete preflight');
 if (meta?.fixture || meta?.schema!==1 || !meta?.metadata?.executable || !meta?.metadata?.manifest) gap('Missing production identity or fixture');
-const seconds=r=>r.end ? (r.end-r.start)/1000 : null;
-const duration=runs.reduce((s,r)=>s+(seconds(r)??0),0);
-if (!runs.length || !runs.every(r=>r.end) || !runs.some(r=>seconds(r)>=34200)) gap('No uninterrupted 9.5-hour run');
+// Only an exit record says that the screensaver exited. A run without one is credited up to the last moment at which
+// the process was sampled alive and every display had reported a frame; the time after that is unknown, not an exit.
+const openRun=runs.find(r=>!r.end && r===runs.at(-1));
+const observedUntil=openRun ? (stop ? last : Math.max(lastSample??0,...[...monitors.values()].map(m=>m.beats.at(-1)?.t??0))) : runs.at(-1)?.end;
+for (const r of runs) {
+  if (r.end) {
+    r.verifiedUntil=r.end;
+    r.ending=r.code!==0 ? 'screensaver exited abnormally, code '+r.code
+      : r.normal ? 'screensaver exited on input' : 'screensaver exited, input not confirmed';
+  } else {
+    const beats=r===openRun ? [...monitors.values()].map(m=>m.beats.at(-1)?.t) : [];
+    const ends=[r.lastLive,...beats];
+    r.verifiedUntil=beats.length && ends.every(x=>x>=r.start) ? Math.min(...ends) : null;
+    r.ending=r!==openRun || !stop?.active ? 'telemetry interrupted, screensaver outcome unknown'
+      : r.reason ? 'screensaver closing ('+r.reason+'), exit not recorded'
+      : stop.timedOut ? 'observation ended on schedule, screensaver still running'
+      : 'observation stopped by owner, screensaver still running';
+    if (r===openRun && (!lastCp || observedUntil-lastCp>45000)) gap('Missing recent checkpoint at end of observation');
+  }
+  r.verifiedSeconds=r.verifiedUntil ? (r.verifiedUntil-r.start)/1000 : 0;
+}
+const duration=runs.reduce((s,r)=>s+r.verifiedSeconds,0);
+if (runs.some(r=>!r.end && !(r===openRun && stop?.active))) gap('Run without an exit record or a recorded end of observation');
+if (!runs.some(r=>r.verifiedSeconds>=34200)) gap('No uninterrupted 9.5-hour run');
 if (!restore || !writes || !arrivals || !visited.size) gap('Insufficient restoration, save or arrival evidence');
 const expected=[[3840,2160,false],[2560,1440,true],[1920,1080,false]];
 if (layout?.displays.length!==3 || meta?.screens?.length!==3 || monitors.size!==3 ||
@@ -279,7 +302,7 @@ for (const m of monitors.values()) {
     if (pairCount<primary.length*.95) gap('Insufficient simultaneous panorama samples',m.id);
   }
   if (!a.length || !m.mapped.length || !m.mapped.every(id=>processes.some(p=>p.id===id && p.role==='renderer'))
-      || a[0].t-runs[0]?.start>60000 || runs.at(-1)?.end-a.at(-1)?.t>15000 || m.uptime<duration*950)
+      || a[0].t-runs[0]?.start>60000 || observedUntil-a.at(-1)?.t>15000 || m.uptime<duration*950)
     gap('Incomplete renderer mapping or coverage',m.id);
   const metric=k=>stats(a.map(b=>b[k]));
   const fps=metric('fps'), frameP95=metric('p95');
@@ -295,7 +318,7 @@ for (const m of monitors.values()) {
     longFrames:a.reduce((s,b)=>s+b.long,0),heap:metric('heap'),calls:metric('calls'),triangles:metric('triangles')});
 }
 const resources={}, trends={}, changes=[];
-if (!samples.length || samples.length<duration/5*.95 || samples[0].t-runs[0]?.start>15000 || runs.at(-1)?.end-samples.at(-1)?.t>15000)
+if (!samples.length || samples.length<duration/5*.95 || samples[0].t-runs[0]?.start>15000 || observedUntil-samples.at(-1)?.t>15000)
   gap('Incomplete active sampling');
 for (const key of Object.keys(samples[0]?.values??{})) {
   const v=samples.map(s=>s.values[key]);
@@ -334,14 +357,15 @@ const result={session,verdict,failures:[...failures],missing:[...missing],warnin
   baseline,layout,settings:meta?.settings,screens:meta?.screens};
 const md=['# Reach overnight soak - '+verdict,'',session,iso(first)+' to '+iso(last),
   result.build??'Build unavailable','Manifest '+(result.manifest??'NA'),'SCR '+(result.executable??'NA'),
-  duration+' confirmed active seconds, '+runs.length+' activations, '+files.length+' segments, '+bytes+' bytes',
+  round(duration)+' confirmed active seconds, '+runs.length+' activations, '+files.length+' segments, '+bytes+' bytes',
   visited.size+' destinations, '+arrivals+' completed legs, '+result.transitions+' phase changes',
   writes+' checkpoint successes, '+failedWrites+' failures, '+regressions+' regressions',
   crashes+' process failures, '+restarts+' renderer replacements, '+losses+' context losses, '+sync+' sync observations',
   diagnostics.native+' native and '+diagnostics.javascript+' JavaScript diagnostics (channels may overlap)',
   '## Findings',...['failures','missing','warnings','unavailable'].map(k=>'- '+k+' - '+(result[k].join(', ')||'none')),
   limitations,'## Monitor status',status?.state??'unavailable',status?.reason??'',
-  '## Activations',...runs.map(r=>[iso(r.start),iso(r.end),r.pid,r.code,r.reason].join(' / ')),
+  '## Activations','Start | verified until | seconds | PID | ending | exit time | exit code','---|---|---|---|---|---|---',
+  ...runs.map(r=>[iso(r.start),iso(r.verifiedUntil)??'NA',round(r.verifiedSeconds),r.pid,r.ending,iso(r.end)??'none recorded',r.code??'none recorded'].join(' | ')),
   '## Displays','Display | PID | seconds | sync | FPS min / mean / p05 | mean window p95 ms | long frames',
   '---|---|---|---|---|---|---',...displays.map(m=>[m.id+(m.primary?' leader':' follower'),m.rendererPids.join(','),
     m.uptimeSeconds,m.sync,[m.fps?.min,m.fps?.mean,m.fps?.p05].map(x=>x??'NA').join(' / '),m.frameP95?.mean??'NA',m.longFrames].join(' | ')),
@@ -354,6 +378,7 @@ const md=['# Reach overnight soak - '+verdict,'',session,iso(first)+' to '+iso(l
   '## Incidents (first 50, full list in summary.json)',...incidents.slice(0,50).map(e=>'- '+JSON.stringify(e)),
   '## Journey UTC','Time | destination | index | direction | phase | duration s','---|---|---|---|---|---',
   ...history.map(s=>[s.utc,s.name+' ('+s.id+')',s.i,s.direction,(s.arrival?'arrival / ':'')+s.phase+' '+(s.shot??''),s.duration].join(' | '))];
-fs.writeFileSync(join(root,'summary.json'),JSON.stringify(result,null,2));
-fs.writeFileSync(join(root,'report.md'),md.join('\n')+'\n');
-console.log(verdict,join(root,'report.md'));
+fs.mkdirSync(out,{recursive:true});
+fs.writeFileSync(join(out,'summary.json'),JSON.stringify(result,null,2));
+fs.writeFileSync(join(out,'report.md'),md.join('\n')+'\n');
+console.log(verdict,join(out,'report.md'));

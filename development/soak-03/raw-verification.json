@@ -1,0 +1,164 @@
+{
+ "files": {
+  "soak-001.jsonl": "12ed5d904719dc03facdd0dd2a24bd8be83bd1bd493bfb9bcce01d9927659965"
+ },
+ "rows": 30236,
+ "sequenceContiguous": true,
+ "clockMonotonic": true,
+ "kinds": {
+  "start": 1,
+  "baseline": 1,
+  "armed": 1,
+  "sample": 7191,
+  "connected": 1,
+  "host": 23030,
+  "active": 1,
+  "created": 9,
+  "stop": 1
+ },
+ "hostEvents": {
+  "layout": 1,
+  "pageshow": 3,
+  "navigation": 3,
+  "mapping": 3,
+  "missingFavicon": 3,
+  "restore": 1,
+  "checkpoint": 1254,
+  "applied": 234,
+  "beat": 21528
+ },
+ "pid": 11412,
+ "processStart": "2026-12-20T23:24:34.851+00:00",
+ "recorderStop": {
+  "utc": "2026-12-21T09:22:23.279+00:00",
+  "active": true,
+  "timedOut": true
+ },
+ "exitRecords": 0,
+ "goneRecords": 0,
+ "liveSamples": 7164,
+ "samplesWithoutHost": 0,
+ "lastLiveSample": "2026-12-21T09:22:22.276+00:00",
+ "maxSampleGapMs": 5025,
+ "displays": {
+  "\\\\.\\DISPLAY3": {
+   "renderers": [
+    11884
+   ],
+   "beats": 7175,
+   "first": "2026-12-20T23:24:38.506+00:00",
+   "last": "2026-12-21T09:22:20.019+00:00",
+   "maxGapMs": 5003,
+   "spanSeconds": 35861.513,
+   "framesAlwaysAdvance": true,
+   "frames": 1075866,
+   "meanFpsFromCounter": 30.001,
+   "lowestWindowFps": 29.389419808868535,
+   "contextLost": 0,
+   "hidden": 0
+  },
+  "\\\\.\\DISPLAY1": {
+   "renderers": [
+    7964
+   ],
+   "beats": 7175,
+   "first": "2026-12-20T23:24:38.511+00:00",
+   "last": "2026-12-21T09:22:20.025+00:00",
+   "maxGapMs": 5035,
+   "spanSeconds": 35861.514,
+   "framesAlwaysAdvance": true,
+   "frames": 1075846,
+   "meanFpsFromCounter": 30.0,
+   "lowestWindowFps": 28.59885604575777,
+   "contextLost": 0,
+   "hidden": 0
+  },
+  "\\\\.\\DISPLAY2": {
+   "renderers": [
+    17252
+   ],
+   "beats": 7178,
+   "first": "2026-12-20T23:24:38.511+00:00",
+   "last": "2026-12-21T09:22:20.025+00:00",
+   "maxGapMs": 5042,
+   "spanSeconds": 35861.514,
+   "framesAlwaysAdvance": true,
+   "frames": 1075865,
+   "meanFpsFromCounter": 30.001,
+   "lowestWindowFps": 29.396472423310023,
+   "contextLost": 0,
+   "hidden": 0
+  }
+ },
+ "verifiedEnd": "2026-12-21T09:22:20.019+00:00",
+ "verifiedActiveSeconds": 35865.168,
+ "verifiedActiveHours": 9.9625,
+ "meetsNineAndAHalfHours": true,
+ "checkpoints": {
+  "count": 1254,
+  "failed": 0,
+  "serialContiguous": true,
+  "maxGapMs": 30035,
+  "last": "2026-12-21T09:21:55.052+00:00"
+ },
+ "journey": {
+  "firstIndex": 23,
+  "lastIndex": 62,
+  "indexNeverFalls": true,
+  "distinctStops": 40,
+  "arrivals": 38,
+  "first": "saturn-rings",
+  "last": "star:c109365",
+  "lastPhase": "cruise"
+ },
+ "hourlyMedianMiB": {
+  "resident": [
+   2325,
+   2506,
+   2493,
+   2499,
+   2659,
+   2772,
+   2787,
+   2148,
+   2132,
+   2128
+  ],
+  "commit": [
+   4928,
+   5454,
+   5303,
+   5366,
+   5748,
+   6147,
+   6171,
+   4473,
+   4454,
+   4455
+  ],
+  "dedicated": [
+   2392,
+   2721,
+   2599,
+   2659,
+   2879,
+   2966,
+   2969,
+   1933,
+   1930,
+   1938
+  ],
+  "available": [
+   51740,
+   51437,
+   51469,
+   51438,
+   51210,
+   51086,
+   51080,
+   51687,
+   51689,
+   51680
+  ]
+ }
+}

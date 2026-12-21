@@ -340,8 +340,14 @@ The owner's `artifacts/Sun-SolarActivity.mp4` remains the motion character refer
 `F1D4E9A21AF884619B1AC9C22A01F766F72BE573D35BDB0FB649605D5920A4B4` (137 files), host `18.0.0-local.3+5d33c32`, Universe
 `bd1f020`. Receipt `artifacts/v18-local-rc3/installation.json`; record, planner validation, soak runbook and rollback in
 [REACH-V18-LOCAL-RC3.md](REACH-V18-LOCAL-RC3.md). Release evidence now includes the 259-stop V18 production cycle
-(`DeveloperTools/test-reach-v18-production-cycle.mjs`); the 250-stop cycle is the V17 regression. Pending: overnight
-soak, NATIVE-01.
+(`DeveloperTools/test-reach-v18-production-cycle.mjs`); the 250-stop cycle is the V17 regression. Pending: NATIVE-01.
+
+**RC3 overnight soak: PASS** (SOAK-03, December 21, 2026). 9.96 h of verified continuous activity on three displays, one
+activation, 38 completed legs, 1,254 checkpoints, no failure, renderer replacement or context loss. The first report said
+INCONCLUSIVE with 0 seconds, because it counted a run only once it had exited; this recorder stopped on schedule with the
+screensaver still running. The reporter is corrected and tested, and the report regenerated from the untouched evidence.
+Limits: 39 of 259 stops, no finale, no exit observed, and frames counted rather than seen. Record:
+[SOAK-03](soak-03/README.md).
 
 **Superseded (rollback target): V18 Local RC2 SOAK-02** (December 20, 2026). Build `reach-v18-local-rc2-soak02`, manifest
 `EB784F109BCA582BB385A93950FC394E65A715FED30AEC93B691C26B677BF162` (127 files). Its web source matches Universe
