@@ -1,240 +1,108 @@
+# -Commit: Setup runs this when all files are in the staging folder. It verifies them and exchanges the versions.
+# -Recover: ends an interrupted installation. With -BackupPath it goes back to that retained version.
 param(
     [switch]$Commit,
     [switch]$Recover,
     [string]$BackupPath,
-    [string]$LocalDataRoot
+    [switch]$FromSetup,
+    [string]$DiagnosticFile,
+    [string]$LocalDataRoot,
+    [string]$RegistrationKey
 )
 
 $ErrorActionPreference = 'Stop'
 if ($Commit.IsPresent -eq $Recover.IsPresent) { throw 'Specify exactly one of -Commit or -Recover.' }
+. (Join-Path $PSScriptRoot 'ReachUpgrade.Common.ps1')
 
-function Get-ReachRelativePath([string]$root, [string]$path) {
-    if ($root -notmatch '\A[A-Za-z]:[\\/]' -or $path -notmatch '\A[A-Za-z]:[\\/]' -or
-        $root -match '[*?"<>|]' -or $path -match '[*?"<>|]' -or
-        $root.Substring(2) -match ':' -or $path.Substring(2) -match ':') {
-        throw 'Expected absolute local drive paths without invalid characters.'
-    }
-    $fullRoot = [IO.Path]::GetFullPath($root.Replace('/', '\'))
-    $fullPath = [IO.Path]::GetFullPath($path.Replace('/', '\'))
-    $prefix = $fullRoot.TrimEnd('\') + '\'
-    if (-not $fullPath.StartsWith($prefix, [StringComparison]::OrdinalIgnoreCase)) {
-        throw "Path is outside the source directory: $path"
-    }
-    return $fullPath.Substring($prefix.Length)
-}
-
-function Assert-ReachTree([string]$path) {
-    if (-not (Test-Path -LiteralPath $path -PathType Container)) { throw "Missing directory: $path" }
-    foreach ($item in @(Get-Item -LiteralPath $path -Force) +
-        @(Get-ChildItem -LiteralPath $path -Recurse -Force)) {
-        if ($item.Attributes -band [IO.FileAttributes]::ReparsePoint) {
-            throw "Reparse point is not allowed: $($item.FullName)"
-        }
-    }
-}
-
-function Assert-ReachDirectory([string]$path) {
-    $item = Get-Item -LiteralPath $path -Force
-    if (-not $item.PSIsContainer -or $item.Attributes -band [IO.FileAttributes]::ReparsePoint) {
-        throw "Unsafe directory: $path"
-    }
-}
-
-function Write-ReachRecord([string]$path, $record) {
-    $temp = $path + '.' + [Guid]::NewGuid().ToString('N') + '.tmp'
-    [IO.File]::WriteAllText($temp, ($record | ConvertTo-Json -Depth 5),
-        (New-Object System.Text.UTF8Encoding($false)))
-    if (Test-Path -LiteralPath $path) {
-        $previous = $path + '.' + [Guid]::NewGuid().ToString('N') + '.previous'
-        Move-Item -LiteralPath $path -Destination $previous
-        try { Move-Item -LiteralPath $temp -Destination $path }
-        catch {
-            Move-Item -LiteralPath $previous -Destination $path
-            throw
-        }
-    }
-    else { [IO.File]::Move($temp, $path) }
-}
-
-function Assert-ReachFiles([string]$path, [string]$manifestPath, [bool]$payload) {
-    Assert-ReachTree $path
-    $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
-    if ($manifest.Schema -ne 1) { throw "Unsupported file manifest: $manifestPath" }
-    $entries = @($manifest.Files)
-    if ($entries.Count -lt 1) { throw 'Empty file manifest.' }
-    $seen = @{}
-    foreach ($entry in $entries) {
-        $relative = [string]$entry.Path
-        if ([string]::IsNullOrWhiteSpace($relative) -or
-            [IO.Path]::IsPathRooted($relative) -or $relative -match '[:*?"<>|]' -or
-            $relative -match '(^|[\\/])\.\.?([\\/]|$)') {
-            throw "Unsafe manifest path: $relative"
-        }
-        $file = Join-Path $path $relative
-        if ((Get-ReachRelativePath $path $file) -cne $relative.Replace('/', '\') -or
-            $seen.ContainsKey($relative)) {
-            throw "Ambiguous manifest path: $relative"
-        }
-        $seen[$relative] = $true
-        if (-not (Test-Path -LiteralPath $file -PathType Leaf) -or
-            [string]$entry.SHA256 -notmatch '\A[0-9a-fA-F]{64}\z' -or
-            (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash -cne [string]$entry.SHA256) {
-            throw "File hash mismatch: $relative"
-        }
-    }
-    $actual = @(Get-ChildItem -LiteralPath $path -File -Recurse -Force)
-    $expectedCount = $entries.Count + [int]$payload
-    if ($actual.Count -ne $expectedCount) { throw 'File manifest count mismatch.' }
-    if ($payload -and -not (Test-Path -LiteralPath (Join-Path $path 'PAYLOAD-SHA256.json') -PathType Leaf)) {
-        throw 'Payload manifest is missing.'
-    }
-}
-
-function Read-ReachRecord([string]$recordPath, [string]$target, [string]$stage, [string]$backupRoot) {
-    if ((Get-Item -LiteralPath $recordPath -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) {
-        throw 'Upgrade recovery record is a reparse point.'
-    }
-    $record = Get-Content -LiteralPath $recordPath -Raw | ConvertFrom-Json
-    $relativeBackup = Get-ReachRelativePath $backupRoot ([string]$record.Backup)
-    if ($record.Schema -ne 1 -or $record.Target -ine $target -or $record.Stage -ine $stage -or
-        $relativeBackup -match '[\\/]' -or -not $relativeBackup.StartsWith('pre-inno-v1.0.0-', [StringComparison]::OrdinalIgnoreCase) -or
-        $record.Manifest -ine ($record.Backup + '.manifest.json') -or
-        $record.MovedOriginal -ine ($record.Backup + '.original')) {
-        throw 'Upgrade recovery record has unexpected paths.'
-    }
-    return $record
-}
-
-function Assert-NoReachProcesses {
-    # Windows starts a screensaver and its preview under the short name, for example THEREA~1.SCR.
-    # A rehearsal with -LocalDataRoot looks only at processes inside that folder.
-    $running = @(Get-Process -Name 'TheReachScreensaver', 'THEREA~*' -ErrorAction SilentlyContinue |
-        Where-Object { -not $LocalDataRoot -or $_.Path -like "$localData\*" })
-    if ($running.Count -gt 0) {
-        throw 'Close all Reach playback, preview, and Settings processes before continuing.'
-    }
-}
-
-$localData = if ($LocalDataRoot) { [IO.Path]::GetFullPath($LocalDataRoot) }
-    else { [Environment]::GetFolderPath('LocalApplicationData') }
-if ($localData -notmatch '\A[A-Za-z]:[\\/]') { throw 'LocalAppData must be on a local drive.' }
-$programs = Join-Path $localData 'Programs'
-$target = Join-Path $programs 'TheReachScreensaver'
-$stage = Join-Path $programs 'TheReachScreensaver.pending-v1.0.0'
-$dataRoot = Join-Path $localData 'TheReachScreensaver'
-$backupRoot = Join-Path $dataRoot 'DeploymentBackups'
-$recordPath = Join-Path $backupRoot 'pending-upgrade.json'
-Assert-NoReachProcesses
-if (Test-Path -LiteralPath $programs) { Assert-ReachDirectory $programs }
-if (Test-Path -LiteralPath $dataRoot) { Assert-ReachDirectory $dataRoot }
-if (Test-Path -LiteralPath $backupRoot) { Assert-ReachDirectory $backupRoot }
-
-if ($Commit) {
-    Assert-ReachFiles $stage (Join-Path $stage 'PAYLOAD-SHA256.json') $true
+function Install-ReachStage($paths) {
+    Assert-ReachFiles $paths.Stage (Join-Path $paths.Stage 'PAYLOAD-SHA256.json') $true
     $record = $null
-    if (Test-Path -LiteralPath $recordPath) {
-        $record = Read-ReachRecord $recordPath $target $stage $backupRoot
-        if ($record.State -ne 'prepared' -or -not (Test-Path -LiteralPath $target -PathType Container) -or
+    if (Test-Path -LiteralPath $paths.Record) {
+        $record = Read-ReachRecord $paths
+        if ($record.State -cne 'prepared' -or -not (Test-Path -LiteralPath $paths.Target -PathType Container) -or
             (Test-Path -LiteralPath $record.MovedOriginal)) { throw 'Upgrade state changed after backup.' }
         Assert-ReachFiles $record.Backup $record.Manifest $false
-        Assert-ReachFiles $target $record.Manifest $false
+        Assert-ReachFiles $paths.Target $record.Manifest $false
     }
-    elseif (Test-Path -LiteralPath $target) {
-        Assert-ReachTree $target
-        if (@(Get-ChildItem -LiteralPath $target -Force).Count -ne 0) {
+    elseif (Test-Path -LiteralPath $paths.Target) {
+        # Setup creates the program folder before the first installation. It must be empty.
+        if (@(Get-ChildItem -LiteralPath $paths.Target -Force).Count -ne 0) {
             throw 'Existing installation has no verified recovery record.'
         }
+        Remove-Item -LiteralPath $paths.Target
     }
+    $moved = $false
     try {
         if ($record) {
             $record.State = 'swapping'
-            Write-ReachRecord $recordPath $record
-            Move-Item -LiteralPath $target -Destination $record.MovedOriginal
+            Write-ReachRecord $paths.Record $record
+            Move-Item -LiteralPath $paths.Target -Destination $record.MovedOriginal
         }
-        elseif (Test-Path -LiteralPath $target) {
-            Remove-Item -LiteralPath $target
-        }
-        Move-Item -LiteralPath $stage -Destination $target
-        Assert-ReachFiles $target (Join-Path $target 'PAYLOAD-SHA256.json') $true
+        Move-Item -LiteralPath $paths.Stage -Destination $paths.Target
+        $moved = $true
+        Assert-ReachFiles $paths.Target (Join-Path $paths.Target 'PAYLOAD-SHA256.json') $true
         if ($record) {
             $record.State = 'completed'
-            Write-ReachRecord $recordPath $record
-            $history = Join-Path $backupRoot ('completed-' + [Guid]::NewGuid().ToString('N') + '.json')
-            Move-Item -LiteralPath $recordPath -Destination $history
+            Write-ReachRecord $paths.Record $record
+            Close-ReachRecord $paths 'completed'
         }
-        Write-Output "Verified Reach payload installed: $target"
     }
     catch {
         $cause = $_.Exception.Message
-        if ($record -and (Test-Path -LiteralPath $record.MovedOriginal -PathType Container)) {
-            try {
-                if (Test-Path -LiteralPath $target) {
-                    $failed = Join-Path $backupRoot ('failed-payload-' + [Guid]::NewGuid().ToString('N'))
-                    Move-Item -LiteralPath $target -Destination $failed
-                }
-                Move-Item -LiteralPath $record.MovedOriginal -Destination $target
-                Assert-ReachFiles $target $record.Manifest $false
-            }
-            catch { throw "Upgrade failed: $cause. Automatic restoration also failed: $($_.Exception.Message). Use -Recover." }
+        try {
+            if ($moved -and -not $record) { Move-Item -LiteralPath $paths.Target -Destination $paths.Stage }
+            $result = @(Repair-ReachInstallation $paths) -join ' '
         }
-        throw "Upgrade failed: $cause. Previous files remain or were restored; use -Recover if needed."
+        catch { throw "Upgrade failed: $cause. Automatic restoration also failed: $($_.Exception.Message). Run Setup again or use -Recover." }
+        throw "Upgrade failed: $cause. $result"
     }
-    return
+    Write-Output "Verified Reach payload installed: $($paths.Target)"
 }
 
-if (-not (Test-Path -LiteralPath $backupRoot -PathType Container)) {
-    throw 'No rollback backups exist.'
-}
-$record = $null
-$unreadableRecord = $false
-if (Test-Path -LiteralPath $recordPath) {
+function Restore-ReachBackup($paths, [string]$backup) {
+    if (-not (Test-Path -LiteralPath $paths.BackupRoot -PathType Container)) { throw 'No rollback backups exist.' }
+    $relative = Get-ReachRelativePath $paths.BackupRoot $backup
+    if ($relative -match '[\\/]' -or $relative -notlike 'pre-inno-v1.0.0-*') {
+        throw 'Backup path must name a direct child of DeploymentBackups.'
+    }
+    $backup = Join-Path $paths.BackupRoot $relative
+    $copy = Copy-ReachBackup $paths $backup
+    $replaced = Join-Path $paths.BackupRoot ('replaced-install-' + [Guid]::NewGuid().ToString('N'))
     try {
-        $record = Read-ReachRecord $recordPath $target $stage $backupRoot
-        $BackupPath = [string]$record.Backup
+        if (Test-Path -LiteralPath $paths.Target) {
+            Assert-ReachTree $paths.Target
+            Move-Item -LiteralPath $paths.Target -Destination $replaced
+        }
+        Move-Item -LiteralPath $copy -Destination $paths.Target
+        Assert-ReachFiles $paths.Target ($backup + '.manifest.json') $false
     }
     catch {
-        if (-not $BackupPath -or
-            (Get-Item -LiteralPath $recordPath -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) {
-            throw
+        if (-not (Test-Path -LiteralPath $paths.Target) -and (Test-Path -LiteralPath $replaced)) {
+            Move-Item -LiteralPath $replaced -Destination $paths.Target
         }
-        $unreadableRecord = $true
+        throw
     }
-}
-if (-not $BackupPath) { throw 'Specify -BackupPath for a completed upgrade.' }
-$backupRelative = Get-ReachRelativePath $backupRoot $BackupPath
-if ($backupRelative -match '[\\/]' -or $backupRelative -notlike 'pre-inno-v1.0.0-*') {
-    throw 'Backup path must name a direct child of DeploymentBackups.'
-}
-$manifestPath = $BackupPath + '.manifest.json'
-Assert-ReachFiles $BackupPath $manifestPath $false
-$restoreStage = Join-Path $programs ('TheReachScreensaver.recovery-' + [Guid]::NewGuid().ToString('N'))
-Copy-Item -LiteralPath $BackupPath -Destination $restoreStage -Recurse
-Assert-ReachFiles $restoreStage $manifestPath $false
-$failedPath = Join-Path $backupRoot ('replaced-install-' + [Guid]::NewGuid().ToString('N'))
-try {
-    if (Test-Path -LiteralPath $target) {
-        Assert-ReachTree $target
-        Move-Item -LiteralPath $target -Destination $failedPath
+    if (Test-Path -LiteralPath $paths.Record) {
+        # The chosen backup replaces whatever the interrupted upgrade was doing.
+        if ((Get-Item -LiteralPath $paths.Record -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) {
+            throw 'Upgrade recovery record is a reparse point.'
+        }
+        $readable = $true
+        try { Read-ReachRecord $paths | Out-Null } catch { $readable = $false }
+        Close-ReachRecord $paths $(if ($readable) { 'recovered' } else { 'unreadable-record' })
     }
-    Move-Item -LiteralPath $restoreStage -Destination $target
-    Assert-ReachFiles $target $manifestPath $false
+    Repair-ReachInstallation $paths | Out-Null
+    Update-ReachRegistration $paths
+    Write-Output "Verified prior Reach files restored: $($paths.Target)"
 }
-catch {
-    if (-not (Test-Path -LiteralPath $target) -and (Test-Path -LiteralPath $failedPath)) {
-        Move-Item -LiteralPath $failedPath -Destination $target
+
+$paths = Get-ReachUpgradePaths $LocalDataRoot $RegistrationKey
+Invoke-ReachUpgradeStep $paths $FromSetup $DiagnosticFile {
+    if ($Commit) { Install-ReachStage $paths; return }
+    if ($BackupPath) { Restore-ReachBackup $paths $BackupPath; return }
+    $done = @(Repair-ReachInstallation $paths)
+    if ($done.Count -eq 0) {
+        throw 'There is no unfinished installation. To go back to an earlier version, specify -BackupPath.'
     }
-    throw
+    $done
 }
-if (Test-Path -LiteralPath $stage) {
-    Assert-ReachTree $stage
-    Move-Item -LiteralPath $stage -Destination (Join-Path $backupRoot ('abandoned-stage-' + [Guid]::NewGuid().ToString('N')))
-}
-if ($record) {
-    $record.State = 'recovered'
-    Write-ReachRecord $recordPath $record
-    Move-Item -LiteralPath $recordPath -Destination (Join-Path $backupRoot ('recovered-' + [Guid]::NewGuid().ToString('N') + '.json'))
-}
-elseif ($unreadableRecord) {
-    Move-Item -LiteralPath $recordPath -Destination (Join-Path $backupRoot ('unreadable-record-' + [Guid]::NewGuid().ToString('N') + '.json'))
-}
-Write-Output "Verified prior Reach files restored: $target"

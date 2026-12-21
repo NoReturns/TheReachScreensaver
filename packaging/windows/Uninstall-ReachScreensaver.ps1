@@ -1,6 +1,7 @@
 param([switch]$Apply)
 
 . (Join-Path $PSScriptRoot 'ReachInstall.Common.ps1')
+. (Join-Path $PSScriptRoot 'ReachUpgrade.Common.ps1')
 $paths = Get-ReachInstallPaths
 if (-not (Test-Path -LiteralPath $paths.Target)) {
     if (-not $Apply) { Write-Output "No installed package at $($paths.Target). No uninstall action is available."; return }
@@ -42,6 +43,7 @@ Write-Output $(if ($reachSelected) { 'Will restore the previous selection and se
 Write-Output 'reach.ini, visual assets, WebView2 profiles, saved journey, and logs will be kept.'
 if (-not $Apply) { Write-Output 'Plan only. Run again with -Apply after owner approval.'; return }
 
+Assert-NoReachProcesses (Get-ReachUpgradePaths)
 if ($reachSelected) { Restore-ReachSelection $snapshot.Values }
 if (Test-ReachFileEqual (Get-ReachSelectedPath) $paths.Scr) {
     throw 'Reach remains selected; refusing to remove its executable.'

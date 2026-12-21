@@ -59,34 +59,35 @@ package into place. The original directory and verified copy backup are kept.
 User settings, journey progress, downloaded imagery, WebView2 profiles, and
 logs are stored separately and are not part of the replacement.
 
-If staging verification fails, the existing install stays in place. If the
-directory swap fails, Setup attempts to restore the original directory. A
-power interruption can stop that attempt; the verified backup and a recovery
-record remain. Do not retry Setup while a pending upgrade record or staging
-directory exists. Close Reach, inspect the backup, and run:
+If you cancel Setup, or if verification fails, the existing install stays in
+place. **Run Setup again at any time.** It first ends whatever was interrupted,
+including by a power failure: a new version that was completely in place is kept,
+otherwise the previous one is put back, and an unfinished copy is removed. A
+cancelled first installation leaves nothing behind. Repeated attempts reuse the
+same verified backup. Setup asks you to close Reach if it is running, under any
+name that Windows gives it.
+
+To end an interrupted installation without Setup, close Reach and run this from
+the extracted package:
 
 ```powershell
 & .\windows\Complete-ReachUpgrade.ps1 -Recover
 ```
 
-Run this from the extracted package. For a completed upgrade that must
-be rolled back, pass `-BackupPath` with the exact verified `pre-inno-v1.0.0-*`
-directory reported by Setup under `DeploymentBackups`. Recovery copies and
-hash-verifies that backup before moving the current install aside; it keeps
-both the source backup and the displaced install for inspection. If recovery
-fails or the pending record is missing or unreadable after an interruption, use the exact
-backup path with `-BackupPath` and inspect the retained directories. This
-process is not fully transactional across power loss or Windows failure.
+To go back to the earlier version after a completed upgrade, add `-BackupPath` with
+the exact `pre-inno-v1.0.0-*` directory under `DeploymentBackups` (not the one
+that ends in `.original`). The script copies and hash-verifies that backup before
+it moves the current install aside, and keeps both the source backup and the
+displaced install. Windows' list of installed apps then shows the restored
+version. If an upgrade record is unreadable and the installed files are
+incomplete, Setup changes nothing and asks for this same command.
 
 The installer uninstall leaves user settings, saved journeys, downloaded imagery,
 WebView2 profiles, and logs in place. It offers an unchecked option to remove
 retained upgrade backups after the application is removed. The uninstall prompt
 shows the detected folder and size and can open the folder. Removing backups
-prevents restoring earlier installations. If backup inspection is unsafe or an
-upgrade recovery record is pending, the option is unavailable. In owner testing,
-an unrecognized historical `pending-upgrade.json.*.previous` artifact also
-disabled cleanup and preserved the backups. Actual deletion was verified in
-synthetic tests, not in the owner's Windows VM. Silent uninstall
+prevents restoring earlier installations. If the folder holds anything that Setup
+did not put there, the option is unavailable and everything in it stays. Silent uninstall
 keeps backups. If Reach is selected as the Windows screen saver, uninstall asks you to
 select another saver first. An inaccessible or malformed selected path also
 stops uninstall, with a separate diagnostic. Ribbons, Bubbles, and no selected

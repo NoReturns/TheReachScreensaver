@@ -1,9 +1,9 @@
 #define AppVersion "2.0.0"
 #ifndef PackageRoot
-  #define PackageRoot "..\..\artifacts\v2.0.0-rc4\TheReachScreensaver-2.0.0-win-x64"
+  #define PackageRoot "..\..\artifacts\v2.0.0-rc5\TheReachScreensaver-2.0.0-win-x64"
 #endif
 #ifndef CandidateOutput
-  #define CandidateOutput "..\..\artifacts\v2.0.0-rc4"
+  #define CandidateOutput "..\..\artifacts\v2.0.0-rc5"
 #endif
 #ifndef CandidateName
   #define CandidateName "TheReachScreensaver-2.0.0-Setup"
@@ -36,11 +36,16 @@ CloseApplications=no
 RestartApplications=no
 ChangesEnvironment=no
 WizardStyle=modern
+; The upgrade scripts look for this name too, so that no other step works on the files while Setup does.
+SetupMutex=TheReachScreensaverSetup
 
 [Files]
-Source: "{#PackageRoot}\*"; DestDir: "{localappdata}\Programs\TheReachScreensaver.pending-v1.0.0"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#PackageRoot}\windows\ReachUpgrade.Common.ps1"; Flags: dontcopy
 Source: "{#PackageRoot}\windows\Prepare-ReachUpgrade.ps1"; Flags: dontcopy
 Source: "{#PackageRoot}\windows\Complete-ReachUpgrade.ps1"; Flags: dontcopy
+Source: "{#PackageRoot}\*"; Excludes: "\PAYLOAD-SHA256.json"; DestDir: "{localappdata}\Programs\TheReachScreensaver.pending-v1.0.0"; Flags: ignoreversion recursesubdirs createallsubdirs
+; Copied last. The complete staging folder is then verified and moved into place, before Setup writes Windows' uninstall entry.
+Source: "{#PackageRoot}\PAYLOAD-SHA256.json"; DestDir: "{localappdata}\Programs\TheReachScreensaver.pending-v1.0.0"; Flags: ignoreversion; AfterInstall: CommitPayload
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}"
@@ -57,6 +62,7 @@ var
   BackupCleanupRequested: Boolean;
   BackupCleanupScript: String;
   BackupCleanupRoot: String;
+  UpgradePrepared, PayloadCommitted, CommitFailed: Boolean;
 
 function ReadBackupCleanupReport(const ReportPath: String; var Status, Path, SizeMB, Detail: String): Boolean;
 var
@@ -254,51 +260,96 @@ begin
   end;
 end;
 
-function CheckReachProcesses(const DoBackup: Boolean): Boolean;
+function RunUpgradeScript(const Folder, Name, Arguments: String; var Detail: String): Boolean;
 var
   ResultCode: Integer;
-  ScriptPath: String;
-  Parameters: String;
+  DiagnosticFile: String;
+  Lines: TStringList;
 begin
-  Result := False;
-  if DoBackup then
-  begin
-    ExtractTemporaryFile('Prepare-ReachUpgrade.ps1');
-    ScriptPath := ExpandConstant('{tmp}\Prepare-ReachUpgrade.ps1');
-    Parameters := '-NoProfile -ExecutionPolicy Bypass -File "' + ScriptPath + '" -Backup';
-  end
-  else
-  begin
-    ScriptPath := ExpandConstant('{app}\windows\Prepare-ReachUpgrade.ps1');
-    if not FileExists(ScriptPath) then
-      Exit;
-    Parameters := '-NoProfile -ExecutionPolicy Bypass -File "' + ScriptPath + '"';
-  end;
+  Detail := '';
+  DiagnosticFile := ExpandConstant('{tmp}\ReachUpgradeDiagnostic.txt');
+  if FileExists(DiagnosticFile) then
+    DeleteFile(DiagnosticFile);
   Result := Exec(ExpandConstant('{sys}\WindowsPowerShell\v1.0\powershell.exe'),
-    Parameters, '', SW_HIDE, ewWaitUntilTerminated, ResultCode) and (ResultCode = 0);
+    '-NoProfile -ExecutionPolicy Bypass -File "' + Folder + '\' + Name + '" ' + Arguments +
+    ' -DiagnosticFile "' + DiagnosticFile + '"', '', SW_HIDE, ewWaitUntilTerminated, ResultCode) and (ResultCode = 0);
+  if Result then
+    Exit;
+  Detail := 'Windows PowerShell ended with code ' + IntToStr(ResultCode) + '.';
+  if FileExists(DiagnosticFile) then
+  begin
+    Lines := TStringList.Create;
+    try
+      try
+        Lines.LoadFromFile(DiagnosticFile);
+        Detail := Trim(Lines.Text);
+      except
+      end;
+    finally
+      Lines.Free;
+    end;
+  end;
 end;
 
-procedure CurStepChanged(CurStep: TSetupStep);
-var
-  ResultCode: Integer;
-  ScriptPath: String;
-  Parameters: String;
+function IsReachRunning(const Detail: String): Boolean;
 begin
-  if CurStep <> ssPostInstall then
-    Exit;
-  ExtractTemporaryFile('Complete-ReachUpgrade.ps1');
-  ScriptPath := ExpandConstant('{tmp}\Complete-ReachUpgrade.ps1');
-  Parameters := '-NoProfile -ExecutionPolicy Bypass -File "' + ScriptPath + '" -Commit';
-  if not Exec(ExpandConstant('{sys}\WindowsPowerShell\v1.0\powershell.exe'),
-    Parameters, '', SW_HIDE, ewWaitUntilTerminated, ResultCode) or (ResultCode <> 0) then
-    RaiseException('The staged Reach payload could not be verified and installed. Previous files and recovery backups were preserved. Inspect DeploymentBackups before retrying.');
+  Result := Pos('Close all Reach', Detail) = 1;
 end;
 
 function PrepareToInstall(var NeedsRestart: Boolean): String;
+var
+  Detail: String;
 begin
   Result := '';
-  if not CheckReachProcesses(True) then
-    Result := 'Reach is running, or the existing per-user installation could not be backed up and verified. Close Reach and inspect the installation before retrying. No files were installed.';
+  ExtractTemporaryFile('ReachUpgrade.Common.ps1');
+  ExtractTemporaryFile('Prepare-ReachUpgrade.ps1');
+  ExtractTemporaryFile('Complete-ReachUpgrade.ps1');
+  UpgradePrepared := True;
+  if RunUpgradeScript(ExpandConstant('{tmp}'), 'Prepare-ReachUpgrade.ps1', '-Backup -FromSetup', Detail) then
+    Exit;
+  if IsReachRunning(Detail) then
+    Result := 'Reach is running. Close its playback and Settings, and Windows'' Screen Saver Settings if it shows Reach. Then run Setup again.'
+  else
+    Result := 'The existing installation could not be checked and backed up.' + #13#10 + Detail;
+  Result := Result + #13#10 + #13#10 + 'No files were installed.';
+end;
+
+procedure CancelButtonClick(CurPageID: Integer; var Cancel, Confirm: Boolean);
+begin
+  if CommitFailed then
+    Confirm := False;
+end;
+
+procedure CommitPayload;
+var
+  Detail: String;
+begin
+  WizardForm.CancelButton.Enabled := False;
+  WizardForm.StatusLabel.Caption := 'Verifying the new files and putting them in place...';
+  WizardForm.FilenameLabel.Caption := '';
+  while not RunUpgradeScript(ExpandConstant('{tmp}'), 'Complete-ReachUpgrade.ps1', '-Commit -FromSetup', Detail) do
+  begin
+    if IsReachRunning(Detail) then
+      if SuppressibleMsgBox('Reach has started. Close it, then choose Retry.', mbError, MB_RETRYCANCEL, IDCANCEL) = IDRETRY then
+        Continue;
+    { Setup does not pass on an exception from here, so end it the way its Cancel button does. }
+    CommitFailed := True;
+    SuppressibleMsgBox('The Reach could not be installed. Setup will end; you can run it again.' + #13#10 + #13#10 + Detail,
+      mbCriticalError, MB_OK, IDOK);
+    WizardForm.CancelButton.Enabled := True;
+    WizardForm.CancelButton.OnClick(WizardForm.CancelButton);
+    Exit;
+  end;
+  PayloadCommitted := True;
+end;
+
+procedure DeinitializeSetup;
+var
+  Detail: String;
+begin
+  { After a cancel or a failure: file the upgrade record, so that Setup and the old version's uninstaller both work. }
+  if UpgradePrepared and not PayloadCommitted then
+    RunUpgradeScript(ExpandConstant('{tmp}'), 'Prepare-ReachUpgrade.ps1', '-FromSetup', Detail);
 end;
 
 function InitializeUninstall: Boolean;
@@ -308,6 +359,7 @@ var
   Parameters: String;
   Diagnostic: String;
   MessageText: String;
+  Detail: String;
   DiagnosticText: AnsiString;
 begin
   Result := False;
@@ -330,9 +382,9 @@ begin
     MsgBox(MessageText, mbError, MB_OK);
     Exit;
   end;
-  if not CheckReachProcesses(False) then
+  if not RunUpgradeScript(ExpandConstant('{app}\windows'), 'Prepare-ReachUpgrade.ps1', '', Detail) then
   begin
-    MsgBox('Close all Reach playback, preview, and Settings processes before uninstalling. No files were removed.', mbError, MB_OK);
+    MsgBox(Detail + #13#10 + #13#10 + 'No files were removed.', mbError, MB_OK);
     Exit;
   end;
   try

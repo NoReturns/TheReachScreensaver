@@ -4,6 +4,10 @@ python DeveloperTools/release/package-public.py <root> --version 2.0.0 [--instal
 
 <root> holds web-dist (build-public-web.mjs) and publish (dotnet publish). An existing package is never replaced:
 with --installer or --zip alone it is checked against its manifest and used as it is. Publishes nothing.
+
+A candidate that changes only installer scripts and documents can carry the program of an earlier one: copy web-dist,
+web-dist-build.json and publish from that candidate and name its commit with --program-commit. Every source file that
+has changed since then, outside the documents and packaging, must be named with --unbuilt.
 """
 import argparse
 import csv
@@ -20,6 +24,8 @@ from shutil import copyfile, copytree
 parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 parser.add_argument('root', type=Path)
 parser.add_argument('--version', required=True)
+parser.add_argument('--program-commit', help='the earlier commit that the program in publish was built from')
+parser.add_argument('--unbuilt', action='append', default=[], help='a source file changed since --program-commit that this program leaves out')
 parser.add_argument('--installer', action='store_true')
 parser.add_argument('--zip', action='store_true')
 options = parser.parse_args()
@@ -56,8 +62,13 @@ def assemble():
         sys.exit('web-dist was not built for this version from the current Universe commit')
     executable = root / 'publish/TheReachScreensaver.exe'
     product = run('powershell', '-NoProfile', '-Command', f"(Get-Item -LiteralPath '{executable}').VersionInfo.ProductVersion")
-    if product != f'{version}+{heads[host]}':
-        sys.exit(f'The host is {product}. Publish it from the current commit, {heads[host]}')
+    program = run('git', 'rev-parse', options.program_commit + '^{commit}', cwd=host) if options.program_commit else heads[host]
+    if product != f'{version}+{program}':
+        sys.exit(f'The host is {product}. Publish it from commit {program}')
+    changed = run('git', 'diff', '--name-only', program, heads[host], '--', '.', cwd=host).splitlines()
+    changed = [path for path in changed if not re.match(r'(development|DeveloperTools|Docs|packaging)/|(README|BUILD_FROM_SOURCE|AGENTS|Astra|Cursor)\.md$|\.git', path)]
+    if sorted(changed) != sorted(options.unbuilt):
+        sys.exit('Sources changed since the program was built; name exactly these with --unbuilt: ' + ', '.join(changed))
 
     nuget = Path.home() / '.nuget/packages'
     webview = nuget / 'microsoft.web.webview2/1.0.4258.31'
@@ -95,7 +106,8 @@ def assemble():
         {'version': 17, 'mode': 'v18-production-successor', 'stops': jumps['stops']}, indent=2), encoding='utf-8')
     npm = run('npm.cmd' if os.name == 'nt' else 'npm', '--version')
     (stage / 'RELEASE-METADATA.txt').write_text(f"""The Reach Screensaver v{version} release build
-Native Screensaver: {heads[host]}
+Native Screensaver: {program}
+Packaging: {heads[host]}
 Universe: {heads[web]}
 BUILD_ID: {build['buildId']}
 Node: {build['node']}
