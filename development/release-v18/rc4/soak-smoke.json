@@ -1,0 +1,75 @@
+{
+ "package": {
+  "build": "reach-v2.0.0",
+  "manifest": "20E10145BDAA10B10DB1E187C0A87F7689598C77BB5FF1D8C694A0A8A210E787"
+ },
+ "scheduled": {
+  "name": "scheduled-end",
+  "clientSeconds": 60.203,
+  "creditedSeconds": 56.102,
+  "runs": 1,
+  "ending": "observation ended on schedule, screensaver still running",
+  "exitCode": null,
+  "build": "BUILD_ID: reach-v2.0.0",
+  "beats": 12,
+  "frames": 1567,
+  "fps": 30.018,
+  "saves": 2,
+  "failedSaves": 0,
+  "destination": "earth",
+  "stops": 259,
+  "errors": 0,
+  "renderers": 1,
+  "failures": [],
+  "missing": [
+   "No initial saved state",
+   "Incomplete frame evidence",
+   "Missing production identity or fixture",
+   "No uninterrupted 9.5-hour run",
+   "Insufficient restoration, save or arrival evidence",
+   "Three-display topology mismatch",
+   "Incomplete renderer mapping or coverage",
+   "Insufficient hostCPU data",
+   "Insufficient rendererCPU data"
+  ],
+  "warnings": [
+   "Windows secure-resume flag was not set at activation"
+  ],
+  "verdict": "INCONCLUSIVE"
+ },
+ "normal": {
+  "name": "normal-exit",
+  "clientSeconds": 40.121,
+  "creditedSeconds": 40.127,
+  "runs": 1,
+  "ending": "screensaver exited on input",
+  "exitCode": 0,
+  "build": "BUILD_ID: reach-v2.0.0",
+  "beats": 8,
+  "frames": 966,
+  "fps": 30.005,
+  "saves": 2,
+  "failedSaves": 0,
+  "destination": "earth",
+  "stops": 259,
+  "errors": 0,
+  "renderers": 1,
+  "failures": [],
+  "missing": [
+   "No initial saved state",
+   "Incomplete frame evidence",
+   "Missing production identity or fixture",
+   "No uninterrupted 9.5-hour run",
+   "Insufficient restoration, save or arrival evidence",
+   "Three-display topology mismatch",
+   "Incomplete renderer mapping or coverage",
+   "Missing frame statistics",
+   "Insufficient hostCPU data",
+   "Insufficient rendererCPU data"
+  ],
+  "warnings": [
+   "Windows secure-resume flag was not set at activation"
+  ],
+  "verdict": "INCONCLUSIVE"
+ }
+}

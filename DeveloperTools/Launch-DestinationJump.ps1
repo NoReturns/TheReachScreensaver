@@ -4,6 +4,8 @@ param(
     [switch]$ReviewPlanSelfTest,
     [switch]$Diagnose,
     [string]$UniverseRepo,
+    # Checks this unpacked V18 package in place of the installed one. Self-tests only; the installed planner host is not touched.
+    [string]$PackageRoot,
     [string]$RecipeHostRoot,
     [switch]$NearEarthCandidate,
     [switch]$V18Integration,
@@ -364,6 +366,9 @@ if ($AstronomicalPilotRoot -or $Inbound -or ($Fullscreen -and !$CmbJourney) -or 
 if (!($V18Integration -or $V171 -or $NearEarthCandidate -or $RecipeHostRoot)) { $V18ProductionSuccessor = $true }
 if (!$V18ProductionSuccessor -and $PSBoundParameters.ContainsKey('ImageryMode')) { throw '-ImageryMode applies to the V18 planner only. Other planners use prebuilt hosts with fixed imagery.' }
 $ImageryMode = $ImageryMode.ToLowerInvariant()
+if ($PackageRoot -and !($V18ProductionSuccessor -and ($ValidateOnly -or $UiSelfTest -or $ReviewPlanSelfTest))) {
+    throw '-PackageRoot applies to the V18 planner with -ValidateOnly, -UiSelfTest or -ReviewPlanSelfTest.'
+}
 $releaseName = if ($V18Integration -or $V18ProductionSuccessor) { 'V18' } else { 'V17.1' }
 $plannerTitle = "The Reach $releaseName - Destination Planner"
 if ($V18Integration) { $plannerTitle += ' [INTEGRATION]' } elseif ($NearEarthCandidate) { $plannerTitle += ' [NEAR-EARTH CANDIDATE]' }
@@ -479,7 +484,7 @@ try {
         throw "Universe itinerary source is missing: $itineraryScript"
     }
     $localData = [Environment]::GetFolderPath('LocalApplicationData')
-    $installed = Join-Path $localData 'Programs\TheReachScreensaver'
+    $installed = if ($PackageRoot) { (Resolve-Path -LiteralPath $PackageRoot).Path } else { Join-Path $localData 'Programs\TheReachScreensaver' }
     $manifestPath = Join-Path $installed 'PAYLOAD-SHA256.json'
     $manifestHash = (Get-FileHash -LiteralPath $manifestPath).Hash
     # Pin each installed release by its payload manifest. Add the new hash here after installing another package.
@@ -490,6 +495,7 @@ try {
         'C0D45463BE96AB15EE0732D19C713027402D72EC8DA8E2967D1610C8998AED07' = 'V18 Local RC2'
         'EB784F109BCA582BB385A93950FC394E65A715FED30AEC93B691C26B677BF162' = 'V18 Local RC2 SOAK-02'
         'F1D4E9A21AF884619B1AC9C22A01F766F72BE573D35BDB0FB649605D5920A4B4' = 'V18 Local RC3'
+        '20E10145BDAA10B10DB1E187C0A87F7689598C77BB5FF1D8C694A0A8A210E787' = 'V18 RC4 (2.0.0)'
     }
     $installedRelease = $releases[$manifestHash]
     if (!$installedRelease) {
@@ -498,9 +504,11 @@ try {
     if ($V18ProductionSuccessor -and $installedRelease -notlike 'V18*') { throw "The V18 planner needs an installed V18 package. Found $installedRelease." }
     if ($releaseName -ceq 'V17.1' -and $installedRelease -cne 'V17.1 Local RC3') { throw "The legacy planner needs V17.1 Local RC3. Found $installedRelease." }
     $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
-    foreach ($name in 'TheReachScreensaver.exe','DESTINATION-JUMPS.json','docs/route.json',
-        'docs/owner-testing-endpoints.json','docs/timing-v17.1.example.json','dist/index.html',
-        'dist/reach-kernel/index.json','dist/reach-kernel/positions.bin') {
+    $required = @('TheReachScreensaver.exe','DESTINATION-JUMPS.json','docs/route.json','docs/timing-v17.1.example.json',
+        'dist/index.html','dist/reach-kernel/index.json','dist/reach-kernel/positions.bin')
+    # Public packages leave out the preferred-revision notes. Only the legacy planner reads them.
+    if (!($V18Integration -or $V18ProductionSuccessor)) { $required += 'docs/owner-testing-endpoints.json' }
+    foreach ($name in $required) {
         $entry = @($manifest.Files | Where-Object Path -CEQ $name)
         if ($entry.Count -ne 1 -or (Get-FileHash -LiteralPath (Join-Path $installed $name)).Hash -cne $entry[0].SHA256) {
             throw "The installed $installedRelease file does not match its manifest: $name"
@@ -676,7 +684,7 @@ try {
         $integrationEnsurer = Join-Path $PSScriptRoot 'ensure-integration-planner.mjs'
     } elseif ($V18ProductionSuccessor) {
         $jumpBuild = 'V18 planner'
-        $plannerRoot = Join-Path $hostRepo 'artifacts\v18-planner'
+        $plannerRoot = Join-Path $hostRepo $(if ($PackageRoot) { 'artifacts\v18-planner-package-check' } else { 'artifacts\v18-planner' })
         $jumpPackage = Join-Path $plannerRoot 'host'
         $productionEnsurer = Join-Path $PSScriptRoot 'ensure-production-planner.mjs'
     } elseif ($NearEarthCandidate) {
@@ -753,7 +761,7 @@ function Initialize-PlannerPackage {
             [System.Windows.Forms.Application]::DoEvents()
         }
         # Compares the host with the current Universe files on every launch and rebuilds it when they differ. No fallback to an older build.
-        $null = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList @($productionEnsurer, $universeRepo)
+        $null = Invoke-Utf8Process -FileName $node -WorkingDirectory $universeRepo -ArgumentList @($productionEnsurer, $universeRepo, $installed, $plannerRoot)
         if ($LASTEXITCODE) { throw "Could not build the V18 planner from Universe.`r`n$script:processError" }
         $hostManifest = Get-Content -LiteralPath (Join-Path $jumpPackage 'PRODUCTION-PLANNER-MANIFEST.json') -Raw | ConvertFrom-Json
         if (!$hostManifest.hostExeHash -or (Get-FileHash -LiteralPath $jumpExecutable).Hash -ne $hostManifest.hostExeHash) {
@@ -967,7 +975,7 @@ if ($ValidateOnly) {
     if ($V18Integration) {
         Write-Output "Loaded $($stops.Count) integration destinations (jump registry $($itinerary.jumpStopCount)). Verified $jumpBuild."
     } elseif ($V18ProductionSuccessor) {
-        Write-Output "Loaded $($stops.Count) V18 destinations. Verified installed $installedRelease and the planner host built from Universe."
+        Write-Output "Loaded $($stops.Count) V18 destinations. Verified $(if ($PackageRoot) { 'package' } else { 'installed' }) $installedRelease and the planner host built from Universe."
     } else {
         Write-Output "Loaded $($stops.Count) route destinations and $($devStops.Count) DEV-only destinations. Verified installed $jumpBuild and $($pins.Count) preferred revisions."
     }

@@ -8,6 +8,6 @@
     <NuGetAudit>false</NuGetAudit>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Remove="bridge\**\*.cs" />
+    <Compile Remove="bridge\**\*.cs;smoke\**\*.cs" />
   </ItemGroup>
 </Project>

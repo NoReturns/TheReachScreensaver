@@ -103,7 +103,7 @@ internal static class Program
             log.Write("disconnected",pid);
         } while (!token.IsCancellationRequested);
     }
-    static Process SpawnFixture(string arguments) => Process.Start(new ProcessStartInfo(Environment.ProcessPath!)
+    static Process SpawnFixture(string arguments) => Process.Start(new ProcessStartInfo(arguments.EndsWith(" /s") ? target : Environment.ProcessPath!)
     {
         UseShellExecute=false, CreateNoWindow=true, Arguments=$"\"{root}\" {arguments}"
     })!;
@@ -223,11 +223,12 @@ internal static class Program
         root=args[0];
         if (args[1]=="dummy") { await Task.Delay(7500); return 0; }
         if (args[1]=="fixture-client") { await Simulate(); return 7; }
-        fixture=args.Length==3 && args[2]=="fixture";
-        target=fixture ? Environment.ProcessPath! : SystemProbe.Installed;
+        // "fixture" replays events.txt through this program. "fixture <exe>" records a live test client, as smoke/ does.
+        fixture=args.Length is 3 or 4 && args[2]=="fixture";
+        target=!fixture ? SystemProbe.Installed : args.Length==4 ? SystemProbe.LongPath(Path.GetFullPath(args[3])) : Environment.ProcessPath!;
         try
         {
-            using var log=new Journal(root,long.Parse(args[1]),fixture ? 32768 : 50_000_000);
+            using var log=new Journal(root,long.Parse(args[1]),fixture && args.Length==3 ? 32768 : 50_000_000);
             await Run(log);
             return 0;
         }

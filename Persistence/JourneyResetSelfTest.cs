@@ -17,6 +17,28 @@ internal static class JourneyResetSelfTest
         "camera":{"position":[1000000,2000000,3000000],"orientation":[0,0,0,1],
         "referenceId":"mars","targetId":"mars","autoOrbit":0.012,"flight":null}}
         """;
+#if REACH_LOCAL_171
+    // A mid-journey save written by the V18 bundle: Mars, 538,556,655 km, 152.5 s into its stay.
+    private const string PopulatedJourney = """
+        {"schema":2,"timing":{"contract":2,"configSchemaVersion":1,"profileId":"screensaver-power",
+        "configRevision":"audit03-defaults-1","seed":"061551ef-f509-4254-8957-30cf56577b33"},
+        "itinerary":{"id":"local:v17-1","version":10},"metric":"reach-comoving-chord-v1",
+        "destinationId":"mars","routeIndex":9,"direction":"outbound","cycleItineraryVersion":10,
+        "phase":{"kind":"dwell","completedDemonstration":0,"elapsed":152.5,"duration":380.63798820599914},
+        "simulation":{"jd":2461378.039162243,"rate":1},"frame":{"starId":"c0"},
+        "odometer":{"completedKm":538556655.1175239,"roundTrips":0,"completedDistanceParts":[0,0,538556655.1175239],
+        "completedEstimatedLegs":7,"leg":null},"cosmicFinale":{"latchRoundTrip":0},
+        "camera":{"position":[-105106440.57853082,7183307.157892984,-219221900.13548908],
+        "orientation":[-0.35681802675668156,0.6884848578651205,0.5885321464787431,0.22869064002061532],
+        "referenceId":"mars","targetId":"mars","autoOrbit":0.012,"flight":null,"rollQuarterTurns":3}}
+        """;
+    private const string MarkerFile = "pending-journey-reset-local171.txt";
+    private const int CurrentItinerary = JourneyReset.TimingItineraryVersion;
+#else
+    private const string PopulatedJourney = PopulatedCheckpoint;
+    private const string MarkerFile = "pending-journey-reset-v17.txt";
+    private const int CurrentItinerary = JourneyReset.ItineraryVersion;
+#endif
     // Captured from the isolated Universe timing bundle by DeveloperTools/test-reach-timing-headless.mjs.
     private const string WebTimingCheckpoint = """
         {"schema":2,"timing":{"contract":2,"configSchemaVersion":1,"profileId":"screensaver-power","configRevision":"audit03-defaults-1","seed":"199c6bed-39c9-4e94-91f1-d5fabcd8ce6d"},"itinerary":{"id":"development:v17-timing","version":10},"metric":"reach-comoving-chord-v1","destinationId":"earth","routeIndex":0,"direction":"outbound","cycleItineraryVersion":10,"phase":{"kind":"dwell","completedDemonstration":0,"elapsed":0,"duration":549.7799138585106},"simulation":{"jd":2461384.4783324767,"rate":1},"frame":{"starId":"c0"},"odometer":{"completedKm":0,"roundTrips":0,"completedDistanceParts":[0,0,0],"completedEstimatedLegs":0,"leg":null},"camera":{"position":[31809328.679807726,-2521.0337564800348,-143835915.15336457],"orientation":[-0.12316129142634849,-0.11949143692396966,-0.014940024627012011,0.9850532414342807],"referenceId":"earth","targetId":"earth","autoOrbit":0.012,"flight":null,"rollQuarterTurns":0}}
@@ -193,13 +215,21 @@ internal static class JourneyResetSelfTest
         Check(File.Exists(Path.Combine(dist, "index.html")), "Universe dist is required for the reset fixture");
 
         Directory.CreateDirectory(root);
-        var settings = Path.Combine(root, "settings.json");
-        var asset = Path.Combine(root, "Assets", "earth", "image.jpg");
-        Directory.CreateDirectory(Path.GetDirectoryName(asset)!);
-        File.WriteAllText(settings, "{\"Mode\":\"Enhanced\",\"CountdownEnabled\":false}");
-        File.WriteAllText(asset, "verified-fixture-asset");
-        var settingsHash = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(settings)));
-        var assetHash = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(asset)));
+        // Files that share the data folder with the reset marker. A reset must not change, add or remove any of them.
+        foreach (var (name, text) in new[]
+        {
+            ("settings.json", "{\"Mode\":\"Enhanced\",\"CountdownEnabled\":false}"), ("reach.ini", "Mode=Enhanced"),
+            ("timing-v17.1.json", "retained timing"), ("state.json", "retained legacy state"),
+            (@"Assets\earth\image.jpg", "verified-fixture-asset"), (@"WebView2Prototype\journey", "retained v1.2.0 profile"),
+#if REACH_LOCAL_171
+            ("pending-journey-reset-v17.txt", Guid.NewGuid().ToString("N")),
+#endif
+        })
+        {
+            var file = Path.Combine(root, name);
+            Directory.CreateDirectory(Path.GetDirectoryName(file)!);
+            File.WriteAllText(file, text);
+        }
 
         var v9Marker = Path.Combine(root, "pending-journey-reset-v9.txt");
         var v9Token = Guid.NewGuid().ToString("N");
@@ -225,7 +255,8 @@ internal static class JourneyResetSelfTest
         var v16Marker = Path.Combine(root, "pending-journey-reset-v16.txt");
         var v16Token = Guid.NewGuid().ToString("N");
         File.WriteAllText(v16Marker, v16Token);
-        var marker = Path.Combine(root, "pending-journey-reset-v17.txt");
+        var marker = Path.Combine(root, MarkerFile);
+        var ownerData = OwnerData(root);
         var declined = TheReachScreensaver.Application.ConfigurationDialog.TryScheduleTripReset(
             () => DialogResult.No, () => JourneyReset.Schedule(root, "Local\\ReachResetCancelledFixture"));
         Check(!declined && JourneyReset.PendingToken(root) is null && !File.Exists(marker), "cancelled reset leaves no marker");
@@ -289,7 +320,10 @@ internal static class JourneyResetSelfTest
             + "localStorage.setItem('the-reach:journey:v15'," + JsonSerializer.Serialize(v15Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v16'," + JsonSerializer.Serialize(v16Checkpoint) + "); "
             + "localStorage.setItem('the-reach:journey:v1','retained V8 fixture history'); localStorage.setItem('" + JourneyReset.CheckpointKey + "', "
-            + JsonSerializer.Serialize(PopulatedCheckpoint) + "); "
+            + JsonSerializer.Serialize(PopulatedJourney) + "); "
+#if REACH_LOCAL_171
+            + "localStorage.setItem('the-reach:journey:v17'," + JsonSerializer.Serialize(PopulatedCheckpoint) + "); "
+#endif
             + "localStorage.setItem('" + developmentKey + "'," + JsonSerializer.Serialize(developmentCheckpoint) + "); "
             + "localStorage.setItem('" + astronomicalKey + "'," + JsonSerializer.Serialize(astronomicalCheckpoint) + "); "
             + "localStorage.setItem('reach:test:preference', 'keep'); "
@@ -300,13 +334,20 @@ internal static class JourneyResetSelfTest
         var oldVoyage = await NewView(form, environment, dist);
         await Navigate(oldVoyage.CoreWebView2, Url);
         await WaitForReady(oldVoyage.CoreWebView2);
-        var old = await ReadCheckpoint(oldVoyage.CoreWebView2);
-        Check(old.GetProperty("itinerary").GetProperty("version").GetInt32() == JourneyReset.ItineraryVersion
-            && old.GetProperty("cycleItineraryVersion").GetInt32() == JourneyReset.ItineraryVersion
-            && old.GetProperty("destinationId").GetString() == "mars"
-            && old.GetProperty("odometer").GetProperty("completedKm").GetDouble() == 123456789
-            && old.GetProperty("odometer").GetProperty("roundTrips").GetInt32() == 3,
-            "Universe restores populated voyage, distance, and round trips");
+        using (var saved = JsonDocument.Parse(PopulatedJourney))
+        {
+            // A rejected save would stay in place unchanged, so wait until the program has advanced it.
+            var before = saved.RootElement;
+            var old = await ReadCheckpoint(oldVoyage.CoreWebView2);
+            for (var attempt = 0; attempt < 160 && Elapsed(old) <= Elapsed(before); attempt++)
+            {
+                await Task.Delay(250);
+                old = await ReadCheckpoint(oldVoyage.CoreWebView2);
+            }
+            Check(Elapsed(old) > Elapsed(before) && Same(old, before, "itinerary", "version") && Same(old, before, "destinationId")
+                && Same(old, before, "odometer", "completedKm") && Same(old, before, "odometer", "roundTrips"),
+                "Universe restores and continues the populated voyage, distance, and round trips");
+        }
         RemoveView(form, oldVoyage);
 
         var mutexName = "Local\\ReachJourneyResetFixture-" + Guid.NewGuid().ToString("N");
@@ -320,7 +361,8 @@ internal static class JourneyResetSelfTest
         var fresh = false;
         for (var attempt = 0; attempt < 80; attempt++)
         {
-            if (JourneyReset.IsFreshCheckpoint(await resetVoyage.CoreWebView2.ExecuteScriptAsync(JourneyReset.ProbeScript)))
+            if (JourneyReset.IsFreshCheckpoint(await resetVoyage.CoreWebView2.ExecuteScriptAsync(JourneyReset.ProbeScript),
+                JourneyReset.ProductionTimingMode))
             {
                 fresh = true;
                 break;
@@ -329,9 +371,9 @@ internal static class JourneyResetSelfTest
         }
         Check(fresh, "reset starts a fresh Earth voyage with zero odometer and round trips");
         var freshCheckpoint = await ReadCheckpoint(resetVoyage.CoreWebView2);
-        Check(freshCheckpoint.GetProperty("itinerary").GetProperty("version").GetInt32() == JourneyReset.ItineraryVersion
-            && freshCheckpoint.GetProperty("cycleItineraryVersion").GetInt32() == JourneyReset.ItineraryVersion,
-            "reset confirms a fresh V17 itinerary");
+        Check(freshCheckpoint.GetProperty("itinerary").GetProperty("version").GetInt32() == CurrentItinerary
+            && freshCheckpoint.GetProperty("cycleItineraryVersion").GetInt32() == CurrentItinerary,
+            "reset confirms a fresh journey on the current itinerary");
         Check(JourneyReset.PendingToken(root) == token, "marker remains until fresh checkpoint confirmation");
         Check(JourneyReset.Complete(token!, root) && JourneyReset.PendingToken(root) is null,
             "marker cleared only after fresh checkpoint");
@@ -340,6 +382,10 @@ internal static class JourneyResetSelfTest
             + "localStorage.getItem('the-reach:journey:pilot-proxima:v4'), localStorage.getItem('the-reach:journey:v1')])");
         Check(JsonSerializer.Deserialize<string>(otherKeys) == "[\"keep\",\"pilot-keep\",\"retained V8 fixture history\"]",
             "unrelated localStorage keys remain unchanged");
+#if REACH_LOCAL_171
+        var retainedV17 = await resetVoyage.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v17')");
+        Check(JsonSerializer.Deserialize<string>(retainedV17) == PopulatedCheckpoint, "V17 checkpoint remains byte-identical");
+#endif
         var retainedV9 = await resetVoyage.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v9')");
         Check(JsonSerializer.Deserialize<string>(retainedV9) == v9Checkpoint, "V9 checkpoint remains byte-identical");
         Check(File.ReadAllText(v9Marker) == v9Token, "V9 reset marker remains unchanged");
@@ -413,7 +459,7 @@ internal static class JourneyResetSelfTest
                     await view.CoreWebView2.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png, capture);
                 File.WriteAllText(Path.Combine(captures, name + ".json"), JsonSerializer.Serialize(new
                     { checkpoint = actual, card, url = view.CoreWebView2.Source, performance }));
-                Check(actual.GetProperty("itinerary").GetProperty("version").GetInt32() == JourneyReset.ItineraryVersion,
+                Check(actual.GetProperty("itinerary").GetProperty("version").GetInt32() == CurrentItinerary,
                     name + " production itinerary, normal-speed dwell and native render");
                 var legacy = await view.CoreWebView2.ExecuteScriptAsync("localStorage.getItem('the-reach:journey:v1')");
                 Check(JsonSerializer.Deserialize<string>(legacy) == "retained V8 fixture history", name + " V8 key unchanged");
@@ -421,9 +467,23 @@ internal static class JourneyResetSelfTest
             }
         }
 
-        Check(settingsHash == Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(settings)))
-            && assetHash == Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(asset))),
-            "imagery and preferences remain unchanged");
+        Check(OwnerData(root) == ownerData, "imagery, preferences, legacy profile and older reset markers remain unchanged");
+    }
+
+    /// <summary>Path and hash of each file that the fixture did not create for its own browser and log.</summary>
+    private static string OwnerData(string root) => string.Join('\n', Directory.EnumerateFiles(root, "*", SearchOption.AllDirectories)
+        .Select(file => Path.GetRelativePath(root, file))
+        .Where(name => name.Split(Path.DirectorySeparatorChar)[0] is not ("WebView2Fixture" or "logs" or "seed-site" or "captures"))
+        .Order(StringComparer.Ordinal)
+        .Select(name => name + ' ' + Convert.ToHexString(
+            System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(Path.Combine(root, name))))));
+
+    private static double Elapsed(JsonElement state) => state.GetProperty("phase").GetProperty("elapsed").GetDouble();
+
+    private static bool Same(JsonElement a, JsonElement b, params string[] path)
+    {
+        foreach (var name in path) (a, b) = (a.GetProperty(name), b.GetProperty(name));
+        return a.GetRawText() == b.GetRawText();
     }
 
     private static async Task<JsonElement> MeasureFrameCadence(CoreWebView2 core)

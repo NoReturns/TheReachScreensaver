@@ -1,7 +1,8 @@
 # V18 public release readiness
 
 December 21, 2026. Candidate: **V18 RC4, public version 2.0.0**, in `artifacts/v2.0.0-rc4`. Built, checked automatically and ready for the
-owner's tests. **Not ready to publish.** What was checked and how: [RC4.md](RC4.md).
+owner's tests. **Approved for isolated VM testing. Not ready to publish.** What was checked and how: [RC4.md](RC4.md). The RC4 files
+and hashes are unchanged since they were built; nothing found since needs a new candidate.
 
 ## What still blocks publication
 
@@ -11,9 +12,40 @@ owner's tests. **Not ready to publish.** What was checked and how: [RC4.md](RC4.
 | **Installer on a real Windows** | Setup.exe has never been run. Its scripts and contents were tested in sandbox folders | Owner | [VM test guide](VM-TEST-GUIDE.md) |
 | **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC4 |
 | **Endurance of RC4** | SOAK-03 measured RC3. RC4 draws moving scenes where RC3 drew still ones | Owner overnight | One soak on the same package |
-| **Source publication** | The public branch would carry about 2,100 `development/` and 340 `DeveloperTools/` files that v1.2.0 did not have; ten contain a local user path | Owner | Decide before pushing |
+| **Source publication** | How to publish the source is not decided. No secret was found; much of the development history has been public since December 16 | Owner | Choose, on the [audit's recommendation](PUBLICATION-AUDIT.md#recommended-publication). Then a fresh-clone build must match RC4 |
 
 NATIVE-01 and the soak need RC4 installed on the main computer, which needs its own approval.
+
+## Failed tests: one decision each
+
+| Test | Why it fails | Decision | Blocks the release? |
+|---|---|---|---|
+| **TEST-08**, `--reach-journey-reset-self-test` in the program | It looked for the V17 request file and a V17 journey. The reset itself is right | **Repaired** in source and passing against RC4's web files. RC4's own program still contains the old test. It is a developer command with no button, so RC4 stays the candidate | No |
+| **TEST-07**, `test-reach-cinematic` (Universe) | In a 900 s cruise to Neptune the sky turns 0.26 degrees in one 30 s window; the test wants 0.5. Caused by the camera alignment the owner accepted | **Keep it failing, on purpose.** It describes a real change. After the release: either restore some drift, or accept the figure in writing and change the test | No, accepted limitation |
+| `test-reach-cosmic-scale-lifecycle` (Universe) | Runs the older finale flow, which production never enters | **Retire it together with that flow**, after the release. The shipped finale has its own test, which passes | No |
+| `test-reach-lens-pilot` (Universe) | Needs recordings from a finished V17 stage that no longer exist | **Retire after the release.** It cannot run, so it says nothing about RC4 | No |
+| `audit-package-rights.py --public` | Three ephemeris files are not cleared | **Must pass.** RIGHTS-02 | **Yes** |
+
+The three Universe tests were run again after the review and fail for exactly these reasons.
+
+## Windows 10
+
+The owner's main computer runs **Windows 10 Home 22H2 (build 19045)**; the virtual machine runs Windows 11.
+
+- **Already shown on Windows 10:** RC3 installed with the package scripts, activated by Windows, on three displays, and the
+  ten-hour soak. The RC4 program and web files also passed their automatic checks there.
+- **Will be shown by RC4 on that computer:** Setup as an upgrade, selection, idle activation, NATIVE-01 and the soak.
+- **Not covered:** a first installation and an uninstall on a clean Windows 10, and Windows 10 without WebView2.
+
+**Decision for 2.0.0:** list Windows 11 as supported once the VM test passes. Keep the README's present wording for Windows 10,
+"intended", which is true and is already inside RC4. After NATIVE-01 and the soak, the release notes on GitHub may add "upgrade and
+playback tested on Windows 10 22H2; clean installation not tested". Full Windows 10 certification needs a clean Windows 10 virtual
+machine and parts A, C and D of the [VM guide](VM-TEST-GUIDE.md). It is not required for this release unless the owner wants to
+claim it.
+
+One detail for the main computer: it holds RC3's files while Windows still lists version 1.2.0, because RC3 was put in place by
+script. RC4's Setup corrects the entry to 2.0.0. A rollback to RC3 would leave it at 2.0.0. The files, not that entry, say what is
+installed.
 
 ## Accepted or documented limitations (release notes)
 
@@ -33,10 +65,11 @@ NATIVE-01 and the soak need RC4 installed on the main computer, which needs its 
 
 Star surfaces (STAR-11A and B), New Horizons model, label translations, preparing the Moon ahead of time, launcher without
 self-extraction, removal of the older finale flow, cruise camera drift (TEST-07), finale refinement and pacing. Also retiring the
-obsolete tests named in [TEST-02](../test-02/README.md).
+obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-02.
 
 ## Closed since RC3
 
+- **TEST-08, PLANNER-01**, and the recorder check: see [RC4.md](RC4.md#checks-after-the-owners-review).
 - **RECIPE-01:** repaired in Universe `98678d3`. All 139 encounters use the accepted revisions; saved RC3 journeys continue.
 - **RIGHTS-01, Mercury:** owner confirmed the free, non-commercial use.
 - **PUBLIC-BUILD-01:** the v1.2.0 process, extended. See `BUILD_FROM_SOURCE.md`.
@@ -123,14 +156,17 @@ Images: at most one per scene, and one short clip of the finale's turn-around.
 - [x] The six TEST-02 tests, timing, migration, persistence, finale lifecycle and asset recovery
 - [x] `audit-public-package-journeys.mjs --package <RC4>`
 - [x] Universe suite; only the documented failures remain
-- [ ] Destination Planner: it knows installed packages by manifest. Add RC4 (`20E10145...`) when it is installed; it also expects `docs/owner-testing-endpoints.json`, which the public package leaves out
+- [x] Destination Planner accepts RC4 and the public package layout
+- [x] Soak recorder: live test with RC4's web files, not fullscreen; credited time matches an independent clock
 - [x] Offline run: no network request during playback
 - [x] Package manifest written and checked; EXE and SCR identical
 
 **Installer**
 
 - [x] Installer version, file name and package folder updated from 1.2.0
-- [ ] Clean install, selection, preview, uninstall on Windows 11 and Windows 10
+- [ ] Clean install, selection, preview, idle activation, restart, uninstall on Windows 11
+- [ ] Portable install and uninstall; missing WebView2
+- [ ] Windows 10: upgrade and playback on the owner's computer (clean installation is not claimed)
 - [ ] Upgrade from v1.2.0: old journey files untouched, new voyage starts at Earth
 - [x] Upgrade from RC3 and rollback, in a sandbox
 - [x] Failed-upgrade recovery and backup clean-up scripts

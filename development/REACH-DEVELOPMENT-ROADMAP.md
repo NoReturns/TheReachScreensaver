@@ -436,10 +436,13 @@ Status on December 21, 2026. Full record, NATIVE-01 plan and checklist: [release
 - **RIGHTS-01, Mercury.** Closed. Kept for the free, non-commercial release; a paid edition needs another map or permission.
 - **PUBLIC-BUILD-01.** Closed. The v1.2.0 process, extended.
 - **INSTALL-01.** Closed. Setup did not notice a screensaver or preview that Windows had started under its short name.
-- **TEST-08, `--reach-journey-reset-self-test` is out of date.** Fails the same way on RC3 and RC4: it looks for the V17 marker file,
-  but V17.1 and later name theirs `pending-journey-reset-local171.txt`. The browser test covers the reset itself.
-- **PLANNER-01.** After RC4 is installed, the Destination Planner needs its manifest and must not require a private file that
-  the public package leaves out.
+- **TEST-08.** Closed in source December 21, 2026. The self-test now uses the current request file and a real V18 save, and passes
+  on RC4's web files. RC3's and RC4's programs still contain the old test. [Record](release-v18/RC4.md#checks-after-the-owners-review).
+- **PLANNER-01.** Closed December 21, 2026. The Destination Planner accepts RC4 and the public package layout.
+- **PLANNER-02, open, development only.** "Preview recipe" cannot read `timing-profiles.json`: WebView2 answers
+  `/__reach_timing/config.json` from the bundle folder ("file not found") before the host's own handler. Seen in the session logs
+  of December 14 and 15, and again on December 21. Bundled timing is used instead, so a chosen observation time is probably ignored.
+- **Source publication.** [Audit and recommendation](release-v18/PUBLICATION-AUDIT.md). The owner decides.
 - **Finale assets.** Cleared (LIC-WMAP, and our own simulation). Earlier notes calling the clearance outstanding are out of date.
 
 ### Production stabilization backlog

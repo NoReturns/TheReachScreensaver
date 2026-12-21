@@ -15,11 +15,12 @@ import {
 
 const repo = resolve(import.meta.dirname, '..');
 const web = resolve(process.argv[2] ?? resolve(repo, '../Universe'));
-const root = plannerRoot(repo);
+// Optional: another unpacked package and planner folder, for checking a package that is not installed.
+const root = resolve(process.argv[4] ?? plannerRoot(repo));
 const host = resolve(root, 'host');
-const installed = resolve(process.env.LOCALAPPDATA, 'Programs/TheReachScreensaver');
+const installed = resolve(process.argv[3] ?? resolve(process.env.LOCALAPPDATA, 'Programs/TheReachScreensaver'));
 for (const pack of plannerPacks) {
-  if (!existsSync(resolve(installed, 'dist', pack))) throw new Error('The installed package is missing dist/' + pack + '. Install a V18 package.');
+  if (!existsSync(resolve(installed, 'dist', pack))) throw new Error('The package is missing dist/' + pack + '. Install a V18 package.');
 }
 
 const plannerJson = execFileSync(process.execPath,

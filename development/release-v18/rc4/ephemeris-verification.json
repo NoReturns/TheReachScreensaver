@@ -1,0 +1,343 @@
+{
+ "package": "6ee0ad65fcf49edd5f45f0751d62983bf7c45f9f18e3c03b324c78945fe7b108",
+ "bodies": 52,
+ "kernels": {
+  "de440s": {
+   "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+   "bytes": 32726016,
+   "bodies": {
+    "1": {
+     "type": 2,
+     "records": "1370 of 13700",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "2": {
+     "type": 2,
+     "records": "685 of 6850",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "3": {
+     "type": 2,
+     "records": "685 of 6850",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "4": {
+     "type": 2,
+     "records": "343 of 3425",
+     "beyondStartDays": 17.0,
+     "beyondEndDays": 1.0
+    },
+    "5": {
+     "type": 2,
+     "records": "343 of 3425",
+     "beyondStartDays": 17.0,
+     "beyondEndDays": 1.0
+    },
+    "6": {
+     "type": 2,
+     "records": "343 of 3425",
+     "beyondStartDays": 17.0,
+     "beyondEndDays": 1.0
+    },
+    "7": {
+     "type": 2,
+     "records": "343 of 3425",
+     "beyondStartDays": 17.0,
+     "beyondEndDays": 1.0
+    },
+    "8": {
+     "type": 2,
+     "records": "343 of 3425",
+     "beyondStartDays": 17.0,
+     "beyondEndDays": 1.0
+    },
+    "9": {
+     "type": 2,
+     "records": "343 of 3425",
+     "beyondStartDays": 17.0,
+     "beyondEndDays": 1.0
+    },
+    "10": {
+     "type": 2,
+     "records": "685 of 6850",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "199": {
+     "type": 2,
+     "records": "1 of 1",
+     "beyondStartDays": 62097.0,
+     "beyondEndDays": 36545.0
+    },
+    "299": {
+     "type": 2,
+     "records": "1 of 1",
+     "beyondStartDays": 62097.0,
+     "beyondEndDays": 36545.0
+    },
+    "301": {
+     "type": 2,
+     "records": "2740 of 27400",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "399": {
+     "type": 2,
+     "records": "2740 of 27400",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    }
+   }
+  },
+  "mar099s": {
+   "sha256": "997dc93ba640e476da7a494d2237dcdeb145e528db37be8ccee588c615e4e1ff",
+   "bytes": 67594240,
+   "bodies": {
+    "401": {
+     "type": 2,
+     "records": "43833 of 80357",
+     "beyondStartDays": 0.0,
+     "beyondEndDays": 0.25
+    },
+    "402": {
+     "type": 2,
+     "records": "21917 of 40179",
+     "beyondStartDays": 0.0,
+     "beyondEndDays": 0.5
+    },
+    "499": {
+     "type": 2,
+     "records": "43833 of 80357",
+     "beyondStartDays": 0.0,
+     "beyondEndDays": 0.25
+    }
+   }
+  },
+  "jup365": {
+   "sha256": "dbf016c01ba4d022154838000cf3f06962cf958ddc503a366f7fe8f81495c5cb",
+   "bytes": 1136581632,
+   "bodies": {
+    "501": {
+     "type": 2,
+     "records": "9741 of 65901",
+     "beyondStartDays": 0.375,
+     "beyondEndDays": 0.25
+    },
+    "502": {
+     "type": 2,
+     "records": "9741 of 65901",
+     "beyondStartDays": 0.375,
+     "beyondEndDays": 0.25
+    },
+    "503": {
+     "type": 2,
+     "records": "9741 of 65901",
+     "beyondStartDays": 0.375,
+     "beyondEndDays": 0.25
+    },
+    "504": {
+     "type": 2,
+     "records": "4871 of 32951",
+     "beyondStartDays": 1.5,
+     "beyondEndDays": 0.25
+    },
+    "599": {
+     "type": 2,
+     "records": "4871 of 32951",
+     "beyondStartDays": 1.5,
+     "beyondEndDays": 0.25
+    }
+   }
+  },
+  "sat441": {
+   "sha256": "d7e444a9ba7a52b8f448ff0747030789524d2f0c1212e4e2bd7f5fc3c96444d5",
+   "bytes": 661592064,
+   "bodies": {
+    "601": {
+     "type": 2,
+     "records": "14612 of 114576",
+     "beyondStartDays": 0.25,
+     "beyondEndDays": 0.75
+    },
+    "602": {
+     "type": 2,
+     "records": "14612 of 114576",
+     "beyondStartDays": 0.25,
+     "beyondEndDays": 0.75
+    },
+    "603": {
+     "type": 2,
+     "records": "7307 of 57288",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.5
+    },
+    "604": {
+     "type": 2,
+     "records": "7307 of 57288",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.5
+    },
+    "605": {
+     "type": 2,
+     "records": "4872 of 38192",
+     "beyondStartDays": 1.75,
+     "beyondEndDays": 2.25
+    },
+    "606": {
+     "type": 2,
+     "records": "3654 of 28644",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 3.0
+    },
+    "607": {
+     "type": 2,
+     "records": "3654 of 28644",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 3.0
+    },
+    "608": {
+     "type": 2,
+     "records": "1219 of 9548",
+     "beyondStartDays": 4.0,
+     "beyondEndDays": 9.0
+    },
+    "699": {
+     "type": 2,
+     "records": "7307 of 57288",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.5
+    }
+   }
+  },
+  "ura111l": {
+   "sha256": "ecae8ea2a1a0b591537369a8092a9de531137bcc1757a502d5f535c43a4cae7e",
+   "bytes": 230649856,
+   "bodies": {
+    "701": {
+     "type": 2,
+     "records": "5480 of 75682",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "702": {
+     "type": 2,
+     "records": "2741 of 37841",
+     "beyondStartDays": 3.0,
+     "beyondEndDays": 3.0
+    },
+    "703": {
+     "type": 2,
+     "records": "1371 of 18921",
+     "beyondStartDays": 3.0,
+     "beyondEndDays": 7.0
+    },
+    "704": {
+     "type": 2,
+     "records": "1371 of 18921",
+     "beyondStartDays": 3.0,
+     "beyondEndDays": 7.0
+    },
+    "705": {
+     "type": 2,
+     "records": "5480 of 75682",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "799": {
+     "type": 2,
+     "records": "2741 of 37841",
+     "beyondStartDays": 3.0,
+     "beyondEndDays": 3.0
+    }
+   }
+  },
+  "nep097": {
+   "sha256": "5c1132fdc48c54e5d2e4eb663e1ed1a876911eae9433c203f29a5a1b5e1fa9b1",
+   "bytes": 105262080,
+   "bodies": {
+    "801": {
+     "type": 2,
+     "records": "5480 of 74906",
+     "beyondStartDays": 1.0,
+     "beyondEndDays": 1.0
+    },
+    "899": {
+     "type": 2,
+     "records": "1371 of 18727",
+     "beyondStartDays": 3.0,
+     "beyondEndDays": 7.0
+    }
+   }
+  },
+  "plu060": {
+   "sha256": "dfbb102491a26ed41ae08ca3f8963f22f0219df1d8f265ab87b9ad825a826fc6",
+   "bytes": 135207936,
+   "bodies": {
+    "901": {
+     "type": 2,
+     "records": "3653 of 22766",
+     "beyondStartDays": 0.0,
+     "beyondEndDays": 1.0
+    },
+    "999": {
+     "type": 2,
+     "records": "3653 of 22766",
+     "beyondStartDays": 0.0,
+     "beyondEndDays": 1.0
+    }
+   }
+  }
+ },
+ "small": {
+  "vesta": {
+   "sha256": "32a5bf3854fe97c3169b24779c2bfd3f5daa284fa998941fc3fc87c5cead54ce",
+   "worstKm": 2.0030730396254478e-05
+  },
+  "ceres": {
+   "sha256": "68e752442c4364fa9ae6e41a4c4a0a97f178474bad9c70093a6d682c97830752",
+   "worstKm": 1.1105717075579097e-05
+  },
+  "halley": {
+   "sha256": "0290e3e6e2788d909448ce31426ba447db7febf2004db25e21a5dfe0e33b4e32",
+   "worstKm": 7.000945501339924e-06
+  },
+  "comet-67p": {
+   "sha256": "7ddc08ffd3b8428bc967cca3bb83cbd1b2a75f87d8a34743c18d30422d16fe36",
+   "worstKm": 9.991603602661275e-06
+  },
+  "haumea": {
+   "sha256": "2da994d649080ab8eb87a6fb7fd7af6d82f429aa9094759ee9393053d04e4694",
+   "worstKm": 7.721965189314673e-06
+  },
+  "makemake": {
+   "sha256": "7ccf617e71d01ee6b7f9ef4c2c9fb07141fbf61a26988020f8ec078660bde57f",
+   "worstKm": 3.3067204375430696e-05
+  },
+  "arrokoth": {
+   "sha256": "1866319523abecbbb1852040cab3e93ae9788cc7f23946cb41e15db92b64406b",
+   "worstKm": 2.1706568105926778e-05
+  },
+  "eris": {
+   "sha256": "e582e56c251eb1ec9b63343b82fbd5ef24e4a68651721b6ee33ed7c2f1420a28",
+   "worstKm": 3.927041515450785e-05
+  },
+  "didymos": {
+   "sha256": "8f62a9100fc0fd75a8f419d68a8a12480da828e201df0916e5ce361b5e0d6417",
+   "worstKm": 1.8497006821827285e-05
+  },
+  "chariklo": {
+   "sha256": "a1191eb2d57d4238761a91b1c1284adcf7417bcf2f3ed00f4aa04ba9f62612e2",
+   "worstKm": 1.9452676920064215e-05
+  },
+  "atlas3i": {
+   "sha256": "aa355d8093c687549a618cea232a7840e0a9fb31f8f00dbb75c1b4de166b20f5",
+   "worstKm": 0.0023060508126007363
+  }
+ },
+ "bytes": 85339512,
+ "bytesFromKernels": 82988592,
+ "coefficients": "every kernel coefficient is bit-identical to its source"
+}
