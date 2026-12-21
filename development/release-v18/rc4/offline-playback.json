@@ -1,0 +1,45 @@
+{
+  "package": "artifacts/v2.0.0-rc4/TheReachScreensaver-2.0.0-win-x64",
+  "method": "headless Edge, software rendering, all other hosts blocked",
+  "cases": [
+    {
+      "case": "fresh beside a v1.2.0 journey",
+      "destination": "earth",
+      "phase": "dwell",
+      "elapsed": 24,
+      "recipe": null
+    },
+    {
+      "case": "restart",
+      "destination": "earth",
+      "phase": "dwell",
+      "elapsed": 24,
+      "recipe": null
+    },
+    {
+      "case": "saved during an encounter",
+      "destination": "mars",
+      "phase": "dwell",
+      "elapsed": 177,
+      "recipe": null
+    },
+    {
+      "case": "saved in the finale",
+      "destination": "earth",
+      "phase": "cosmicScale",
+      "elapsed": 2170,
+      "recipe": null
+    },
+    {
+      "case": "Reset Trip during an encounter",
+      "destination": "earth",
+      "phase": "dwell",
+      "elapsed": 27,
+      "recipe": null
+    }
+  ],
+  "foreignRequests": 0,
+  "notFound": [
+    "/favicon.ico"
+  ]
+}

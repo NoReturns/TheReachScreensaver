@@ -2,6 +2,9 @@
 
 December 21, 2026. The installed private RC3 build is untouched and stays as it is.
 
+**Update, same day:** the owner chose option A, provisionally. The build work at the end is done; see [RC4.md](RC4.md). The text below is the
+analysis that led there.
+
 ## Conclusion
 
 **Licensing does not appear to require removing any accepted feature.** The finale assets are cleared. The ephemeris needs one

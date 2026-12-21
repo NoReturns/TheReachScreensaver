@@ -1,23 +1,19 @@
 # V18 public release readiness
 
-December 21, 2026. Baseline: V18 Local RC3, manifest `F1D4E9A2...`, installed and accepted for endurance (SOAK-03, 9.96 h).
+December 21, 2026. Candidate: **V18 RC4, public version 2.0.0**, in `artifacts/v2.0.0-rc4`. Built, checked automatically and ready for the
+owner's tests. **Not ready to publish.** What was checked and how: [RC4.md](RC4.md).
 
-**Not ready.** RC3 itself should not be published: it is a private build. The public release needs a new candidate, called RC4
-here, that carries the decisions below.
-
-## Genuine blockers
+## What still blocks publication
 
 | ID | Why it blocks | Who | Next step |
 |---|---|---|---|
-| **RECIPE-01** | In 138 of 139 encounters V18 shows the older, still version: after the opening, nothing moves for a median of 7.3 minutes. V17.1 kept moving. It contradicts the recorded policy ([TEST-02](../test-02/README.md#recipe-01-v18-shows-the-older-recipe-revisions)) | Owner | Repair (recommended), or accept the still version in writing |
-| **RIGHTS-02**, ephemeris | The pack cannot ship until someone accepts a reading of NAIF's rules or it is rebuilt ([options](PUBLIC-PACKAGE.md#ephemeris-options)) | Owner | Option A recommended |
-| **PUBLIC-BUILD-01** | No script can build a public V18 package ([work needed](PUBLIC-PACKAGE.md#public-build-work-needed)) | Agent, after approval | Build path, identity, packaging script, documents |
-| **NATIVE-01** | V18 production has never been checked by eye in fullscreen on the owner's displays | Owner session | Run once, on RC4 (plan below) |
-| **Endurance of RC4** | SOAK-03 measured RC3. If RECIPE-01 is repaired, RC4 draws moving scenes where RC3 drew still ones | Owner overnight | One soak on the final package |
-| **Clean install and v1.2.0 upgrade** | Rehearsed only for private builds, in sandbox folders | Owner, on a second computer or virtual machine | After RC4 |
+| **RIGHTS-02**, ephemeris | Redistribution is not cleared | Owner | Send the [NAIF request](NAIF-REQUEST.md). `audit-package-rights.py --public` fails until this is settled |
+| **Installer on a real Windows** | Setup.exe has never been run. Its scripts and contents were tested in sandbox folders | Owner | [VM test guide](VM-TEST-GUIDE.md) |
+| **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC4 |
+| **Endurance of RC4** | SOAK-03 measured RC3. RC4 draws moving scenes where RC3 drew still ones | Owner overnight | One soak on the same package |
+| **Source publication** | The public branch would carry about 2,100 `development/` and 340 `DeveloperTools/` files that v1.2.0 did not have; ten contain a local user path | Owner | Decide before pushing |
 
-RIGHTS-01 (Mercury) is **answered**: the map may ship in a free release with its credit. It needs only the owner's confirmation. It
-would block a paid or commercial edition.
+NATIVE-01 and the soak need RC4 installed on the main computer, which needs its own approval.
 
 ## Accepted or documented limitations (release notes)
 
@@ -31,7 +27,7 @@ would block a paid or commercial edition.
 - Fourteen single stars, Vega among them, keep the earlier star surface (STAR-11, deferred by the owner).
 - The ephemeris covers 2020 to 2050.
 - The installer is not digitally signed, so Windows may warn about it.
-- A v1.2.0 journey is not carried over, unless the owner asks for a migration.
+- A v1.2.0 journey is not carried over. The old data stay in place (owner decision).
 
 ## After the release
 
@@ -41,6 +37,10 @@ obsolete tests named in [TEST-02](../test-02/README.md).
 
 ## Closed since RC3
 
+- **RECIPE-01:** repaired in Universe `98678d3`. All 139 encounters use the accepted revisions; saved RC3 journeys continue.
+- **RIGHTS-01, Mercury:** owner confirmed the free, non-commercial use.
+- **PUBLIC-BUILD-01:** the v1.2.0 process, extended. See `BUILD_FROM_SOURCE.md`.
+- **INSTALL-01:** Setup did not notice a running screensaver, because Windows starts it as `THEREA~1.SCR`. Fixed (`c6b7602`).
 - **SOAK-03:** PASS. Limits: 39 of 259 stops, no finale, no exit observed.
 - **TEST-02:** all six tests pass on V18, with nothing loosened (`4ae24e0`).
 - **STAR-11:** audit only. No defect; nothing was changed.
@@ -49,16 +49,11 @@ obsolete tests named in [TEST-02](../test-02/README.md).
 
 ## Order of work
 
-1. Owner decisions (below).
-2. RECIPE-01 repair, if approved, with its audit turned into a passing test.
-3. Public build path and identity; public documents. Build RC4.
-4. Automated checks: the first two sections of the checklist.
-5. NATIVE-01 on RC4, one session.
-6. Overnight soak on RC4.
-7. Clean install and upgrade on another computer.
-8. Owner publishes. Agents never push, tag or upload.
-
-Running NATIVE-01 on RC3 first would mean doing it twice.
+1. Send the NAIF request, and run the VM test. They do not depend on each other.
+2. If the VM test passes and the owner approves: install RC4 on the main computer, with RC3 kept as the way back.
+3. NATIVE-01, then an overnight soak, on that same package.
+4. When the ephemeris is cleared, record it and rerun the rights check. The package does not change.
+5. The owner publishes. Agents never push, tag or upload.
 
 ## NATIVE-01: one consolidated session
 
@@ -104,57 +99,55 @@ Images: at most one per scene, and one short clip of the finale's turn-around.
 
 **Source and build**
 
-- [ ] Owner decisions recorded
-- [ ] RECIPE-01 repaired and its audit passes, or accepted in writing
-- [ ] Both repositories clean; exact commits written in the metadata
-- [ ] Public build path uses only the approved ephemeris; the guard still refuses any other
-- [ ] Public version, build ID, profile name and route name chosen once
-- [ ] Ephemeris relabelled or rebuilt; hash recorded
+- [x] Owner decisions recorded
+- [x] RECIPE-01 repaired and its audit passes, or accepted in writing
+- [x] Both repositories clean; exact commits written in the metadata
+- [x] Public build path uses only the approved ephemeris; the guard still refuses any other
+- [x] Public version, build ID, profile name and route name chosen once
+- [x] Ephemeris relabelled or rebuilt; hash recorded
 
 **Rights and contents**
 
 - [ ] `audit-package-rights.py --public` passes on the staged package
-- [ ] All licence texts and `provenance.json` present; GLFW notice added
-- [ ] Universe `NOTICE.md`: Mercury and ephemeris paragraphs updated; 13 photographs added
-- [ ] Map manifest: Mercury terms name the usage statement
-- [ ] Private `docs/` files left out; no personal path, name or journey in any file
-- [ ] README, INSTALL, BUILD_FROM_SOURCE, PRIVACY and release notes describe V18 (they describe v1.2.0)
-- [ ] Limitations above in the release notes
+- [x] All licence texts and `provenance.json` present; GLFW notice added
+- [x] Universe `NOTICE.md`: Mercury and ephemeris paragraphs updated; 13 photographs added
+- [x] Map manifest: Mercury terms name the usage statement
+- [x] Private `docs/` files left out; no journey or personal data in any file
+- [x] README, INSTALL, BUILD_FROM_SOURCE, PRIVACY and release notes describe 2.0.0
+- [x] Limitations above in the release notes
 - [ ] No upstream name, logo or content beyond the licence notice
 
 **Automated**
 
-- [ ] 259-stop production cycle on the RC4 package
-- [ ] The six TEST-02 tests, timing, migration, persistence, finale lifecycle and asset recovery
-- [ ] `audit-public-package-journeys.mjs --package <RC4>`
-- [ ] Universe suite; only the documented failures remain
-- [ ] Destination Planner validation
-- [ ] Offline run: no network request during playback
-- [ ] Package manifest written and checked; EXE and SCR identical
+- [x] 259-stop production cycle on the RC4 package
+- [x] The six TEST-02 tests, timing, migration, persistence, finale lifecycle and asset recovery
+- [x] `audit-public-package-journeys.mjs --package <RC4>`
+- [x] Universe suite; only the documented failures remain
+- [ ] Destination Planner: it knows installed packages by manifest. Add RC4 (`20E10145...`) when it is installed; it also expects `docs/owner-testing-endpoints.json`, which the public package leaves out
+- [x] Offline run: no network request during playback
+- [x] Package manifest written and checked; EXE and SCR identical
 
 **Installer**
 
-- [ ] Installer version, file name and package folder updated from 1.2.0
+- [x] Installer version, file name and package folder updated from 1.2.0
 - [ ] Clean install, selection, preview, uninstall on Windows 11 and Windows 10
 - [ ] Upgrade from v1.2.0: old journey files untouched, new voyage starts at Earth
-- [ ] Upgrade from RC3 and rollback, in a sandbox
-- [ ] Failed-upgrade recovery and backup clean-up scripts
+- [x] Upgrade from RC3 and rollback, in a sandbox
+- [x] Failed-upgrade recovery and backup clean-up scripts
 
 **Owner**
 
 - [ ] NATIVE-01 passed on RC4
 - [ ] Overnight soak passed on the same package, byte for byte
-- [ ] Installer and portable ZIP hashed, `SHA256SUMS.txt` written
+- [x] Installer and portable ZIP hashed, `SHA256SUMS.txt` written
 - [ ] Both repositories published with matching tags, and the source guide tested from a fresh clone
 - [ ] Release created by the owner
 
-## Decisions for the owner
+## Owner decisions, December 21, 2026
 
-1. **RECIPE-01:** repair before release? Recommended: yes.
-2. **Ephemeris:** accept the rules as covering it and relabel (recommended), or rebuild from JPL's public-domain copies?
-3. **Mercury:** keep the accepted map for a free release (recommended), or replace it with the USGS public-domain mosaic?
-4. **Finale:** include it in the public package? Recommended: yes. Its rights are clear.
-5. **Public build:** approve the work and choose the version number. Earlier records call this release 2.0.
-6. **v1.2.0 users:** start a new voyage with a note in the release notes (recommended), or build a migration?
-
-Decisions 1 to 6 allow RC4 to be built. They do not authorize a fullscreen session, an installation or a publication.
+1. **RECIPE-01:** repair all affected encounters; no further artistic change.
+2. **Ephemeris:** keep it provisionally, relabelled; ask NAIF; do not publish while clearance is unresolved.
+3. **Mercury:** keep the map for the free release, under its non-commercial terms.
+4. **Finale:** included in full.
+5. **Version:** 2.0.0 in public, V18 for development.
+6. **v1.2.0 users:** a fresh expedition; their old data are preserved and this is documented.

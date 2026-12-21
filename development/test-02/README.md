@@ -67,6 +67,11 @@ Universe `test-reach-cinematic.mjs` (TEST-07) should stay: it records a real cha
 
 ## RECIPE-01: V18 shows the older recipe revisions
 
+**Repaired on December 21, 2026 (owner decision), Universe `98678d3`; first shipped in RC4.** New visits now use the V17.1 revisions
+in all 138 encounters; Boötes keeps @3. The audit passes and [recipe-selection.json](recipe-selection.json) shows the repaired state.
+`test-recipe-01-journeys.mjs`: 15 synthetic RC3 saves continue on the repaired code at the revision they began with, and 15 saves from
+the repaired code continue on RC3. The record of the defect follows.
+
 **Defect against the recorded policy. Present in RC1, RC2 and RC3. Not repaired: it changes what is on screen, so it is the
 owner's decision.**
 

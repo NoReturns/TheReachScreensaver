@@ -1,6 +1,6 @@
 // What happens to a saved V18 journey if a public package replaces or omits the private ephemeris or finale assets.
 // Synthetic journeys only, in memory; reads the package, never writes to it, never reads an owner journey.
-// Usage: node DeveloperTools/release/audit-public-package-journeys.mjs [--package <dir>] [--out <file>]
+// Usage: node DeveloperTools/release/audit-public-package-journeys.mjs [--package <dir>] [--out <file>] [--saves <file for the test journeys>]
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -8,9 +8,9 @@ import { parseArgs } from 'node:util';
 import { directorFixture, read, web } from '../reach-timing-fixture.mjs';
 
 const host = resolve(import.meta.dirname, '../..');
-const { values: options } = parseArgs({ options: { package: { type: 'string' }, out: { type: 'string' } } });
+const { values: options } = parseArgs({ options: { package: { type: 'string' }, out: { type: 'string' }, saves: { type: 'string' } } });
 const packageDir = resolve(options.package ?? join(host, 'artifacts/v18-local-rc3/package'));
-const out = options.out && resolve(options.out); // the fixture changes the working folder
+const out = options.out && resolve(options.out), savesOut = options.saves && resolve(options.saves); // the fixture changes the working folder
 const { make, step, modules } = await directorFixture(true);
 const { timing, journey, pilot, solar, kernel, nav, batch2, director } = modules;
 const wall = Date.parse('2026-12-21T03:00:00Z');
@@ -89,4 +89,5 @@ const receipt = { package: packageDir.replaceAll('\\', '/').split('/').slice(-3)
   kernelSha256: index.sha256, revisionsDiffer: new Set(Object.values(packs).map(p => p.revision)).size === 3,
   saves: Object.keys(saves), results, seconds: Math.round((Date.now() - started) / 1000) };
 if (out) writeFileSync(out, JSON.stringify(receipt, null, 2) + '\n');
+if (savesOut) writeFileSync(savesOut, JSON.stringify(saves));
 console.log(JSON.stringify(receipt, null, 2));

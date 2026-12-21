@@ -170,7 +170,7 @@ const outwardKm = legs.slice(0, ids.length - 1).reduce((sum, leg) => sum + leg.d
 const result = {
   task: 'REACH-V18-LOCAL-RC3 validation gap: 259-stop production cycle',
   universeHead: execFileSync('git', ['-C', web, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(),
-  package: packageDir, flags: buildFlags,
+  package: packageDir, flags: [...V18_PRODUCTION_FLAGS].sort(),
   destinations: ids.length, addedDestinations: added, terminal,
   routeSha256: createHash('sha256').update(JSON.stringify(ids)).digest('hex'),
   legs: { outward: ids.length - 1, earthReturn: 1, nextExpedition: 1, total: legs.length },

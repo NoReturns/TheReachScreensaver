@@ -427,17 +427,19 @@ Carry these into the release notes of the first production release that contains
 
 Status on December 21, 2026. Full record, NATIVE-01 plan and checklist: [release-v18](release-v18/README.md).
 
-- **Blockers:** RECIPE-01, RIGHTS-02, PUBLIC-BUILD-01, NATIVE-01, an overnight soak of the final package, and a clean install and
-  v1.2.0 upgrade on another computer. RC3 is not publishable; the release needs a new candidate.
-- **RECIPE-01, V18 shows the older recipe revisions.** Open, owner decision. New visits to 138 encounters use revision 1, so camera
-  and subject stay still after the opening sequence. V17.1 kept moving. Found by TEST-02; present in RC1 to RC3.
-  [Record](test-02/README.md#recipe-01-v18-shows-the-older-recipe-revisions).
-- **RIGHTS-01, Mercury map terms.** Answered. The MESSENGER usage statement allows non-commercial educational and public
-  information use, with credit and without a fee or written permission. That covers a free release if the owner agrees; it would
-  not cover a paid one. A USGS mosaic marked public domain is identified as a replacement, not applied. The audit now covers
-  every packaged file. It found 13 uncredited photographs, corrected in the sources for the next package.
-- **RIGHTS-02, ephemeris pack.** Open, owner decision. NAIF's rules appear to allow it but do not mention our format.
-- **PUBLIC-BUILD-01.** No script can produce a public V18 package. Needs owner approval.
+- **Candidate:** V18 RC4, public version 2.0.0, built December 21, 2026. [Checks and results](release-v18/RC4.md). RC3 stays installed.
+- **Blockers:** RIGHTS-02, the owner's VM test of the installer, NATIVE-01, an overnight soak of RC4, and a decision on whether the
+  development records go public with the source.
+- **RIGHTS-02, ephemeris pack.** Kept provisionally and relabelled (owner decision). [Request to NAIF](release-v18/NAIF-REQUEST.md)
+  drafted, not sent. No publication until it is answered or the pack is rebuilt.
+- **RECIPE-01.** Closed by Universe `98678d3`. [Record](test-02/README.md#recipe-01-v18-shows-the-older-recipe-revisions).
+- **RIGHTS-01, Mercury.** Closed. Kept for the free, non-commercial release; a paid edition needs another map or permission.
+- **PUBLIC-BUILD-01.** Closed. The v1.2.0 process, extended.
+- **INSTALL-01.** Closed. Setup did not notice a screensaver or preview that Windows had started under its short name.
+- **TEST-08, `--reach-journey-reset-self-test` is out of date.** Fails the same way on RC3 and RC4: it looks for the V17 marker file,
+  but V17.1 and later name theirs `pending-journey-reset-local171.txt`. The browser test covers the reset itself.
+- **PLANNER-01.** After RC4 is installed, the Destination Planner needs its manifest and must not require a private file that
+  the public package leaves out.
 - **Finale assets.** Cleared (LIC-WMAP, and our own simulation). Earlier notes calling the clearance outstanding are out of date.
 
 ### Production stabilization backlog

@@ -1,0 +1,89 @@
+{
+  "task": "V18 RC4 (2.0.0): 259-stop production cycle",
+  "universeHead": "981492914c2ec72d1e451bf7587191a8a8bec0de",
+  "package": "artifacts/v2.0.0-rc4/TheReachScreensaver-2.0.0-win-x64",
+  "flags": [
+    "COSMIC_SCALE_FINALE",
+    "V18_BATCH1",
+    "V18_BATCH2",
+    "V18_BATCH3",
+    "V18_INTEGRATION_COMA",
+    "V18_INTEGRATION_SATURN",
+    "V18_PRODUCTION_SUCCESSOR"
+  ],
+  "destinations": 259,
+  "addedDestinations": [
+    "didymos",
+    "saturn-rings",
+    "hyperion",
+    "atlas3i",
+    "chariklo",
+    "l-v18-trappist1",
+    "l-v18-wd1856",
+    "l-v18-kepler16",
+    "l-v18-coma"
+  ],
+  "terminal": "l-v14-herculesa",
+  "routeSha256": "c00210c5521b0966bf44e1b4f055e22cdb8f55954b2115517c89beea4db31e17",
+  "legs": {
+    "outward": 258,
+    "earthReturn": 1,
+    "nextExpedition": 1,
+    "total": 260
+  },
+  "restores": {
+    "total": 937,
+    "onAddedDestinations": 105,
+    "finale": 6
+  },
+  "outwardKm": 1.4243634742073423e+24,
+  "steps": 170711,
+  "seconds": 561,
+  "addedPhases": {
+    "didymos": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "saturn-rings": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "hyperion": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "atlas3i": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "chariklo": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "l-v18-trappist1": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "l-v18-wd1856": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "l-v18-kepler16": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ],
+    "l-v18-coma": [
+      "cruise",
+      "demonstration",
+      "departure"
+    ]
+  }
+}
