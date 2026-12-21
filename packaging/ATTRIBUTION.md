@@ -21,6 +21,23 @@ The NGC 604 local photograph was matched to ESA/Hubble opo9627c; use Hui Yang
 (University of Illinois) and NASA/ESA, not the conflicting Commons NGC 3132
 credit. See development/REACH-V9-LIVE-INTEGRATION-RESULTS.md for verification.
 
+Every other photograph in `dist/nebulae/` is credited one by one in CREDITS.txt.
+Most are CC BY 4.0 from ESO or ESA/Hubble, so those lines must stay complete,
+with their links and the note about cropping and resizing.
+
+The bundled Mercury map (PIA15063) may be used for non-commercial educational
+and public information purposes, with credit and without implied endorsement
+([MESSENGER usage statement](https://messenger.jhuapl.edu/Explore/Usage-Statement.html)).
+A paid or commercial edition needs another map or written permission.
+
+Bootes Void and Coma Cluster galaxy positions come from the Dark Energy
+Spectroscopic Instrument (DESI) Data Release 1,
+[CC BY 4.0](https://data.desi.lbl.gov/doc/acknowledgments/). Keep the two
+manifests in `dist/reach-survey/`. Didymos and Dimorphos are fitted to the DART
+shape models of the NASA Planetary Data System.
+
+Check a staged package with `DeveloperTools/release/audit-package-rights.py`.
+
 The production package includes NGC 1850, M64, the Cartwheel Galaxy, Stephan's Quintet
 and the Cosmic Horseshoe. Keep their full credits, CC BY 4.0 links and derivative
 notes in licenses/Universe-NOTICE.md and retain the image records in

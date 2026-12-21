@@ -30,7 +30,9 @@ below), Mimas from NASA/JPL-Caltech/Space Science Institute PIA17214, and Triton
 from NASA/JPL-Caltech/USGS PIA18668, https://science.nasa.gov/photojournal/map-of-triton .
 Mercury derives from PIA15063, credit NASA/Johns Hopkins University Applied
 Physics Laboratory/Carnegie Institution of Washington,
-https://science.nasa.gov/photojournal/a-global-view-from-orbit/ . Callisto and
+https://science.nasa.gov/photojournal/a-global-view-from-orbit/ . MESSENGER images
+are available without fee or permission for non-commercial educational and
+public information purposes: https://messenger.jhuapl.edu/Explore/Usage-Statement.html . Callisto and
 Ganymede derive from public domain mosaics of Voyager and Galileo images by the
 USGS Astrogeology Science Center. Credit: U.S. Geological Survey, NASA/JPL.
 Triton's enhanced colour is reduced, and the third of its surface that Voyager 2
@@ -77,10 +79,54 @@ https://science.nasa.gov/photojournal/mimas-global-map-june-2017/
 Source files, export details, and image limitations are recorded in
 VisualAssets/REACH_IMAGERY_V1.md. These credits do not imply endorsement.
 
+Deep-sky photographs (dist/nebulae/)
+Cropped, resized to 512 px and JPEG-encoded. The clouds built from them are
+visual approximations. Not MIT assets.
+
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ , from the European
+Southern Observatory, https://www.eso.org/public/outreach/copyright/ :
+- Carina Nebula: ESO. https://www.eso.org/public/images/eso0905a/
+- Eagle Nebula: ESO. https://www.eso.org/public/images/eso0926a/
+- Dumbbell Nebula: ESO. https://www.eso.org/public/images/eso9846a/
+- Omega Centauri: ESO. https://www.eso.org/public/images/eso0844a/
+- Tarantula Nebula: TRAPPIST/E. Jehin/ESO.
+  https://www.eso.org/public/images/eso1023a/
+- Lagoon Nebula: ESO. https://www.eso.org/public/images/eso0936a/
+CC BY 4.0, from ESA/Hubble, https://esahubble.org/copyright/ :
+- SN 1987A: ESA/Hubble & NASA. https://esahubble.org/images/potw1142a/
+- Orion Nebula: NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA)
+  and the Hubble Space Telescope Orion Treasury Project Team.
+  https://esahubble.org/images/heic0601a/
+- Crab Nebula: NASA, ESA and Allison Loll/Jeff Hester (Arizona State
+  University). Acknowledgement: Davide De Martin (ESA/Hubble).
+  https://esahubble.org/images/heic0515a/
+- Ring Nebula: Hubble Heritage Team (AURA/STScI/NASA/ESA).
+  https://esahubble.org/images/opo9901a/
+- Helix Nebula: NASA, ESA, C.R. O'Dell (Vanderbilt University), and M. Meixner,
+  P. McCullough, and G. Bacon (Space Telescope Science Institute).
+  https://esahubble.org/images/opo0432d/
+- Pleiades: NASA, ESA and AURA/Caltech. https://esahubble.org/images/opo0420b/
+JPL image use policy, https://www.jpl.nasa.gov/jpl-image-use-policy/ :
+- Cassiopeia A: NASA/JPL-Caltech/STScI/CXC/SAO, PIA03519.
+  https://science.nasa.gov/photojournal/cassiopeia-a-death-becomes-her/
+NGC 346, NGC 604 and NGC 1850 are credited below and in
+licenses/Universe-NOTICE.md. No endorsement by any contributor is implied.
+
+Survey, shape and catalogue data
+- Galaxy positions around the Bootes Void and in the Coma Cluster:
+  Dark Energy Spectroscopic Instrument (DESI) Data Release 1, CC BY 4.0,
+  https://data.desi.lbl.gov/doc/acknowledgments/ . Selected and converted;
+  Coma depth is reconstructed statistically.
+- Didymos and Dimorphos: fitted to the DART shape models in the NASA Planetary
+  Data System, then sculpted.
+- Sky positions of 26 galaxies: OpenNGC by Mattia Verga, CC BY-SA 4.0,
+  https://github.com/mattiaverga/OpenNGC .
+
 Software shipped with the package:
 - three.js: MIT; licenses/Three-LICENSE.txt; https://threejs.org/
 - OpenTK 4.9.4: MIT; licenses/OpenTK-LICENSE.txt;
   https://github.com/opentk/opentk
+- GLFW 3.4 (in OpenTK): zlib/libpng license; https://www.glfw.org/license.html
 - StbImageSharp 2.30.15: public domain;
   https://github.com/StbSharp/StbImageSharp
 - Microsoft WebView2 SDK loader: Microsoft license and notice;
