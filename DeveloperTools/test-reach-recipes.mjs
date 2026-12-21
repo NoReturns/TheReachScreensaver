@@ -740,7 +740,7 @@ report.dwell = dwellReport;
 
 // --------------------------------------------------------------------- I. Timing profiles and contracts
 {
-  const accepted = JSON.parse(execFileSync('git', ['-C', web, 'show', '3b946ea:src/reach/ReachTimingDefaults.json'], { encoding: 'utf8' }));
+  const accepted = JSON.parse(readFileSync(resolve(host, 'development/test-02/baseline/ReachTimingDefaults-3b946ea.json'), 'utf8'));
   // Accepted additions since the baseline: the expedition finale and direct Earth return (FINALE-04, Universe 753cc19) and
   // the coincident-leg default (SOAK-02, 68665fc). Any other difference, including a changed old value, fails.
   const expected = structuredClone(accepted);
@@ -750,7 +750,7 @@ report.dwell = dwellReport;
     reason: 'Direct Earth return after the terminal expedition stop; uses ordinary cruise presentation.' };
   assert.deepEqual(JSON.parse(readFileSync(resolve(web, 'src/reach/ReachTimingDefaults.json'), 'utf8')), expected,
     'packaged timing defaults: baseline plus the accepted additions');
-  const acceptedCatalogue = JSON.parse(execFileSync('git', ['-C', web, 'show', '3b946ea:src/reach/ReachTimingCatalogue.json'], { encoding: 'utf8' }));
+  const acceptedCatalogue = JSON.parse(readFileSync(resolve(host, 'development/test-02/baseline/ReachTimingCatalogue-3b946ea.json'), 'utf8'));
   Object.assign(acceptedCatalogue.legs, { 'l-v14-herculesa|earth': ['local', [90, 600], [90, 600], [90, 600], [90, 600]],
     'earth|l-v14-herculesa': ['ordinary', [40, 600], [40, 600], [40, 600], [40, 600]] });
   assert.deepEqual(catalogue, acceptedCatalogue, 'timing catalogue: baseline plus the accepted Earth return');

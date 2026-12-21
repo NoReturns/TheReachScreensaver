@@ -6,7 +6,6 @@
 // inside this process only and removed afterwards; the production approved-endpoint registry stays empty and no
 // historical definition is modified. Extended durations are reached by deterministic seeks of the voyage clock.
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -206,7 +205,7 @@ for (const e of ENCOUNTERS) {
 
 // ------------------------------------------- C. Historical shader equivalence of the 3C 75 accepted-layer edit
 {
-  const base = execFileSync('git', ['-C', web, 'show', 'f6963b2d7e4c6161d8a8aa8f7e38708603409459:src/reach/ReachV17Stage4Layers.ts'], { encoding: 'utf8' }).replace(/\r\n/g, '\n');
+  const base = readFileSync(resolve(host, 'development/test-02/baseline/ReachV17Stage4Layers-f6963b2.txt'), 'utf8').replace(/\r\n/g, '\n');
   const now = readFileSync(resolve(web, 'src/reach/ReachV17Stage4Layers.ts'), 'utf8').replace(/\r\n/g, '\n');
   const start = now.indexOf('  // Stage 04B-2: a second flow phase');
   const end = now.indexOf('  float edge = max(0.0, m + 1.5 * lump + 0.9 * fine);');
