@@ -12,7 +12,7 @@ and hashes are unchanged since they were built; nothing found since needs a new 
 | **Installer on a real Windows** | Setup.exe has never been run. Its scripts and contents were tested in sandbox folders | Owner | [VM test guide](VM-TEST-GUIDE.md) |
 | **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC4 |
 | **Endurance of RC4** | SOAK-03 measured RC3. RC4 draws moving scenes where RC3 drew still ones | Owner overnight | One soak on the same package |
-| **Source publication** | How to publish the source is not decided. No secret was found; much of the development history has been public since December 16 | Owner | Choose, on the [audit's recommendation](PUBLICATION-AUDIT.md#recommended-publication). Then a fresh-clone build must match RC4 |
+| **Source publication** | Local branches `release/2.0.0` are ready and [reproduce RC4](RELEASE-BRANCHES.md). Not pushed | Owner | Inspect them. Publish only by the [procedure](PUBLICATION-PROCEDURE.md), after NAIF's answer |
 
 NATIVE-01 and the soak need RC4 installed on the main computer, which needs its own approval.
 
@@ -46,6 +46,10 @@ claim it.
 One detail for the main computer: it holds RC3's files while Windows still lists version 1.2.0, because RC3 was put in place by
 script. RC4's Setup corrects the entry to 2.0.0. A rollback to RC3 would leave it at 2.0.0. The files, not that entry, say what is
 installed.
+
+## Known and not blocking
+
+- **INSTALL-02:** after a rollback Windows still shows the newer version number. In the [backlog](../REACH-DEVELOPMENT-ROADMAP.md).
 
 ## Accepted or documented limitations (release notes)
 
@@ -176,7 +180,8 @@ Images: at most one per scene, and one short clip of the finale's turn-around.
 - [ ] NATIVE-01 passed on RC4
 - [ ] Overnight soak passed on the same package, byte for byte
 - [x] Installer and portable ZIP hashed, `SHA256SUMS.txt` written
-- [ ] Both repositories published with matching tags, and the source guide tested from a fresh clone
+- [x] Source guide tested from fresh clones of both release branches; same payload as RC4
+- [ ] Both repositories published with matching tags
 - [ ] Release created by the owner
 
 ## Owner decisions, December 21, 2026

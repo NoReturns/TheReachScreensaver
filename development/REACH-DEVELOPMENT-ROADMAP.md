@@ -442,7 +442,8 @@ Status on December 21, 2026. Full record, NATIVE-01 plan and checklist: [release
 - **PLANNER-02, open, development only.** "Preview recipe" cannot read `timing-profiles.json`: WebView2 answers
   `/__reach_timing/config.json` from the bundle folder ("file not found") before the host's own handler. Seen in the session logs
   of December 14 and 15, and again on December 21. Bundled timing is used instead, so a chosen observation time is probably ignored.
-- **Source publication.** [Audit and recommendation](release-v18/PUBLICATION-AUDIT.md). The owner decides.
+- **Source publication.** `release/2.0.0` prepared locally in both repositories and shown to reproduce RC4
+  ([record](release-v18/RELEASE-BRANCHES.md), [owner procedure](release-v18/PUBLICATION-PROCEDURE.md)). Waits for RIGHTS-02 and the owner.
 - **Finale assets.** Cleared (LIC-WMAP, and our own simulation). Earlier notes calling the clearance outstanding are out of date.
 
 ### Production stabilization backlog
@@ -459,6 +460,16 @@ Recorded on December 20, 2026. Status after PRODUCTION-READINESS-01 (same day), 
 
 The entries below are the original findings.
 
+- **INSTALL-02, open, not blocking: a rollback leaves the wrong version number in Windows.** Recorded December 21, 2026.
+  - Setup writes the version to Windows' uninstall entry. `Complete-ReachUpgrade.ps1 -Recover` restores the files only, so after going
+    back from 2.0.0 to v1.2.0, Windows Settings should still show 2.0.0. An installation by script has the same gap: the owner's
+    computer runs V18 RC3 while Windows lists 1.2.0.
+  - Effect: a misleading number. By code review the same uninstaller removes either version. The VM guide, part B, steps 9 and 10,
+    checks both statements; neither has been observed after a real Setup yet.
+  - Possible repair: save the entry's `DisplayName` and `DisplayVersion` with the backup and write them back on recovery. That
+    changes a packaged script, so it needs a new candidate or 2.0.1. Until then the release number is read from the files.
+- **DEPS-01, open, after 2.0.0:** `npm audit` reports faults in Vite 8.3.0 to 8.3.6 and `source-map-js`. Development server and build only;
+  neither is in the package. An update may change the web files, so compare them with `compare-package.py`.
 - **HOST-01, host reliability defect: crash on a forward-slash extraction folder.** With
   `DOTNET_BUNDLE_EXTRACT_BASE_DIR` set to a path such as `C:/folder/new`, `TheReachScreensaver.exe`
   ends with a stack overflow (`0xC00000FD`). If the folder already exists it ends with `0x80008089`

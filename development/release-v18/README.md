@@ -7,6 +7,8 @@ December 21, 2026. RC4 (public version 2.0.0) is built and waits for the owner's
 | [RC4.md](RC4.md) | What RC4 is, and every check with its result |
 | [VM-TEST-GUIDE.md](VM-TEST-GUIDE.md) | Owner: how to test the installer |
 | [NAIF-REQUEST.md](NAIF-REQUEST.md) | Owner: the letter to send |
+| [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md) | What the two local release branches hold, and the proof that they give RC4 |
+| [PUBLICATION-PROCEDURE.md](PUBLICATION-PROCEDURE.md) | Owner: every step of publishing, with commands |
 | [PUBLICATION-AUDIT.md](PUBLICATION-AUDIT.md) | What GitHub shows, what both histories contain, how to publish safely |
 | [RIGHTS-AUDIT.md](RIGHTS-AUDIT.md) | May every packaged file be given to the public? |
 | [PUBLIC-PACKAGE.md](PUBLIC-PACKAGE.md) | Must anything private be removed, and what happens to the voyage if it is? |
