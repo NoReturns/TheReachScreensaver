@@ -112,6 +112,28 @@ JPL image use policy, https://www.jpl.nasa.gov/jpl-image-use-policy/ :
 NGC 346, NGC 604 and NGC 1850 are credited below and in
 licenses/Universe-NOTICE.md. No endorsement by any contributor is implied.
 
+Solar System positions (dist/reach-kernel/)
+Produced by The Reach Screensaver from NASA/JPL data. This is a modified
+derivative, not an official NASA, JPL or NAIF product. Planets, Sun and moons:
+coefficients clipped from JPL DE440s, MAR099s, JUP365, SAT441, URA111L, NEP097
+and PLU060, distributed by the Navigation and Ancillary Information Facility
+(NAIF), https://naif.jpl.nasa.gov/naif/rules.html . Small bodies: refitted from
+JPL Horizons, https://ssd.jpl.nasa.gov/faq.html . Changes and source hashes are
+in PROVENANCE.txt in that folder. Credit: NASA/JPL-Caltech.
+
+Finale (dist/cmb-journey/)
+The microwave sky is derived from the WMAP nine-year Internal Linear
+Combination map, WMAP Data Release 5, wmap_ilc_9yr_v5.fits. We acknowledge the
+use of the Legacy Archive for Microwave Background Data Analysis (LAMBDA), part
+of the High Energy Astrophysics Science Archive Research Center (HEASARC),
+Astrophysics Science Division, NASA Goddard Space Flight Center.
+https://lambda.gsfc.nasa.gov/ . Science: Bennett, C. L., et al., ApJS 208, 20
+(2013), https://arxiv.org/abs/1212.5225 . Terms:
+https://registry.opendata.aws/nasa-lambda/ . The monopole and dipole were
+removed and the map resampled; its colours are illustrative. NASA and the WMAP
+Science Team do not endorse The Reach.
+The cosmic web is The Reach's own simulation.
+
 Survey, shape and catalogue data
 - Galaxy positions around the Bootes Void and in the Coma Cluster:
   Dark Energy Spectroscopic Instrument (DESI) Data Release 1, CC BY 4.0,

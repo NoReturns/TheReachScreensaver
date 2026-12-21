@@ -9,9 +9,10 @@
     <InvariantGlobalization>true</InvariantGlobalization>
     <RootNamespace>TheReachScreensaver</RootNamespace>
     <AssemblyName>TheReachScreensaver</AssemblyName>
-    <Version>1.2.0</Version>
+    <Version>2.0.0</Version>
+    <!-- The journey profile and keys of the V17.1 and V18 web bundle. Every ordinary build needs them; the developer viewer does not. -->
+    <ReachLocal171 Condition="'$(ReachLocal171)' == '' and '$(ReachDeveloperBuild)' != 'true'">true</ReachLocal171>
     <DefineConstants Condition="'$(ReachLocal171)' == 'true'">$(DefineConstants);REACH_LOCAL_171</DefineConstants>
-    <Version Condition="'$(ReachLocal171)' == 'true'">17.1.0-local.1</Version>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <DebugType>embedded</DebugType>
     <DefaultItemExcludes>$(DefaultItemExcludes);development\**;artifacts\**;DeveloperTools\soak\**</DefaultItemExcludes>

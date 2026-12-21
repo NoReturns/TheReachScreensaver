@@ -34,7 +34,7 @@ if ($Action -eq 'Arm') {
     $meta=[IO.File]::ReadAllText("$installed\RELEASE-METADATA.txt")
     # RC2 soak builds say so in their metadata. From V18 Local RC3 the committed host and web bundle carry the
     # same dormant diagnostics, which connect only while this recorder is listening.
-    if ($meta -notmatch 'REACH-SOAK-01 opt-in' -and $meta -notmatch 'Build ID reach-v18-local-rc3\.') {
+    if ($meta -notmatch 'REACH-SOAK-01 opt-in' -and $meta -notmatch 'Build ID reach-v18-local-rc3\.|BUILD_ID: reach-v2\.0\.0\b') {
         throw 'Instrumented installation required. Nothing armed.'
     }
     $desktop=Get-Item 'HKCU:\Control Panel\Desktop'

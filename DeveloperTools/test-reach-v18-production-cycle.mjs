@@ -17,11 +17,13 @@ const packageDir = resolve(options.package ?? join(host, 'artifacts/v18-local-rc
 const out = resolve(options.out ?? join(host, 'development/v18-local-rc3'));
 const started = Date.now();
 
-// 1. The same build switches as the RC3 production build.
-const buildScript = readFileSync(join(host, 'DeveloperTools/v18-integration/build-local-v18-rc3.mjs'), 'utf8');
-const buildFlags = [...buildScript.matchAll(/__REACH_(\w+)__: 'true'/g)].map(match => match[1]).sort();
-assert.deepEqual(buildFlags, [...V18_PRODUCTION_FLAGS].sort(), 'fixture switches equal the RC3 build switches');
-assert.match(buildScript, /VITE_REACH_LOCAL_171: '1'/, 'RC3 is a local 17.1 build');
+// 1. The same build switches as the RC3 production build and the public build.
+for (const script of ['v18-integration/build-local-v18-rc3.mjs', 'release/build-public-web.mjs']) {
+  const source = readFileSync(join(host, 'DeveloperTools', script), 'utf8');
+  const buildFlags = [...source.matchAll(/__REACH_(\w+)__: 'true'/g)].map(match => match[1]).sort();
+  assert.deepEqual(buildFlags, [...V18_PRODUCTION_FLAGS].sort(), 'fixture switches equal those of ' + script);
+  assert.match(source, /VITE_REACH_LOCAL_171: '1'/, script + ' builds the V17.1 journey');
+}
 
 const v17 = await directorFixture(false);
 const { make, step, modules } = await directorFixture(true);

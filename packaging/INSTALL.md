@@ -6,6 +6,19 @@ directory, and the complete `dist` directory together. No .NET
 SDK, Node.js, npm, source checkout, web server, or network connection is needed
 for playback.
 
+## Upgrading from v1.2.0 or earlier
+
+Version 2.0.0 starts a new expedition at Earth. Its route has 259 stops and cannot continue an older
+journey. The older journey stays where it was, under
+`%LOCALAPPDATA%\TheReachScreensaver\WebView2Prototype`, and is neither changed nor
+deleted. The new journey is kept in `WebView2Local171` beside it. Settings,
+downloaded imagery and the screensaver selection carry over. If you go back to the older
+version, it continues the older journey. **Reset Trip** in version 2.0.0 affects
+only the new journey.
+
+Allow about 1.5 GB of free disk space for an upgrade: the new package and the
+retained backup of the old one.
+
 ## Windows installer
 
 The installer for the selected release installs this complete package to

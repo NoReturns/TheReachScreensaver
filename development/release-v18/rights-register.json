@@ -337,9 +337,10 @@
         "https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_global_mosaic_250m"
       ],
       "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
-      "notes": "Free, non-commercial educational or public-information use only. See MERCURY in the report.",
+      "notes": "Owner decision, December 21, 2026: keep for the free release. Non-commercial educational or public-information use only.",
       "noticeText": [
-        "Mercury derives from PIA15063"
+        "Mercury derives from PIA15063",
+        "non-commercial educational and public information purposes"
       ]
     },
     {
@@ -646,10 +647,11 @@
         "https://naif.jpl.nasa.gov/naif/rules.html",
         "https://ssd.jpl.nasa.gov/faq.html"
       ],
-      "credit": "NASA/JPL NAIF and Solar System Dynamics; coefficients extracted by The Reach",
-      "notes": "The rules allow modified kernels to be distributed under a new name and producer. Whether they cover our own container format is the open question; every alternative is in the report.",
+      "credit": "Produced by The Reach from NASA/JPL data: NAIF and Solar System Dynamics",
+      "notes": "Owner decision, December 21, 2026: keep provisionally, relabelled with The Reach as producer. NAIF is being asked whether its rules cover our own container format. Do not publish until that is answered or the pack is rebuilt.",
       "noticeText": [
-        "NAIF"
+        "a modified derivative, not an official NASA, JPL or NAIF product",
+        "DE440s, MAR099s, JUP365, SAT441, URA111L, NEP097"
       ]
     },
     {

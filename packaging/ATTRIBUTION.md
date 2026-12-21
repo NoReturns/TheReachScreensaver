@@ -190,6 +190,13 @@ the evidence and distance conventions.
 - Slug Nebula. [arXiv:1401.4469](https://arxiv.org/abs/1401.4469), [arXiv:1811.11783](https://arxiv.org/abs/1811.11783).
 - Orbits of Arrokoth and 67P. JPL Horizons osculating elements, epoch 2026-12-04.
 
+## Solar System positions
+
+`dist/reach-kernel/` is produced by The Reach from NASA/JPL data: position coefficients
+clipped from DE440s, MAR099s, JUP365, SAT441, URA111L, NEP097 and PLU060 (NAIF), and small bodies
+refitted from JPL Horizons. Keep `PROVENANCE.txt` with the pack. It names the producer, the changes and
+the source hashes, as the [NAIF rules](https://naif.jpl.nasa.gov/naif/rules.html) ask of a modified kernel.
+
 ## Cosmic microwave background — WMAP-derived texture
 
 Packages that include the cosmic-scale finale sky texture `cmb-512.f16` must retain the

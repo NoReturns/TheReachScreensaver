@@ -2,11 +2,11 @@
 
 **A free, open-source cinematic space screensaver for Windows 11, with Windows 10 support intended.**
 
-Let your idle desktop take you from Earth through the Solar System, nearby stars and galaxies to Hercules A. The current source follows a persistent **250-stop V17 voyage** over 498 travel legs, with 249 in each direction. It resumes from V17 checkpoints when it starts again. V17 begins a separate journey at Earth. Earlier checkpoints retain their original storage keys. [Development roadmap and voyage history](development/REACH-DEVELOPMENT-ROADMAP.md).
+Let your idle desktop take you from Earth through the Solar System, past nearby stars and out among the galaxies to Hercules A. The voyage visits **259 destinations**, flies straight home, and ends with a finale at the scale of the observable universe before the next expedition begins. It remembers where it was when it starts again.
 
 Created by **NoReturns**, The Reach Screensaver is an independent project based on *Your Eyes In Space* by **Berk Comba / BigBrains**. The original author is credited for the engine, but this fork is not presented as endorsed by him or BigBrains.
 
-This README describes the **v1.2.0 feature set**. Get the latest published installer or portable ZIP from [GitHub Releases](https://github.com/NoReturns/TheReachScreensaver/releases).
+This README describes **version 2.0.0**. Get the latest published installer or portable ZIP from [GitHub Releases](https://github.com/NoReturns/TheReachScreensaver/releases).
 
 ## Why does this exist?
 
@@ -34,14 +34,16 @@ Just a stubborn monitor, a Windows sleep/wake handshake problem I couldn't solve
 
 Hopefully others enjoy it as much as I do.
 
-**41 destinations shipped in v1.0. The v1.2.0 route has 71 stops.**
+**41 destinations shipped in v1.0. Version 1.2.0 had 71. Version 2.0.0 has 259.**
 
 Enjoy the journey.
 
 ## Features
 
-- **71 destinations.** The route starts at Earth, visits Solar System bodies and spacecraft, then nearby and distant stars and photographic landmarks including Alpha Centauri, the Pleiades, Orion Nebula, Tarantula Nebula, and WOH G64. It reverses at WOH G64 and returns to Earth before repeating.
-- **Cinematic travel and observation.** Automated departures, travel, planetary observation, and moon flybys make the voyage a passive experience.
+- **259 destinations.** Planets, moons, dwarf planets, asteroids, comets and spacecraft of the Solar System come first, then stars, exoplanets, nebulae, black holes, galaxies and clusters. The last stop is Hercules A.
+- **One expedition at a time.** Each voyage goes one way, flies directly home from Hercules A, and closes with a 90-minute finale: out to the cosmic web and the cosmic microwave background, and back to Earth. A whole expedition takes about five days of playback, spread over as many sessions as you like.
+- **Positions for today.** Solar System distances come from JPL ephemerides for the current date, from 2020 to 2050.
+- **Cinematic travel and observation.** Automated departures, travel, observation and moon flybys make the voyage a passive experience. Encounter motion is based on observations, models or reconstructions, and the information card says which.
 - **One screen or a panorama.** The screensaver detects active monitors at launch. A primary display leads one shared camera view; secondary displays show adjoining panorama slices, including a three-monitor layout. Composition shifts toward the primary display to keep destinations there.
 - **Windows screensaver integration.** Fullscreen playback, a native Settings window, and an embedded preview in Windows Screen Saver Settings. Preview uses a separate profile and leaves your fullscreen journey untouched.
 - **Persistent journey progress.** Saved checkpoints let subsequent sessions resume the voyage instead of starting over. Secondary monitors follow the primary journey.
@@ -86,10 +88,11 @@ To build your own package, follow [Build from source](BUILD_FROM_SOURCE.md).
 
 ## Requirements
 
-- **Windows 11 x64 tested for the prior release.** Windows 10 x64 is an intended supported platform but has not been installation certified for this release.
+- **Windows 11 x64**, with Windows 10 x64 as an intended platform. See the [release notes](https://github.com/NoReturns/TheReachScreensaver/releases) for what was tested.
 - **Microsoft Edge WebView2 Evergreen Runtime**, installed separately.
 - **WebGL-capable graphics hardware** for playback and preview.
 - One monitor; additional monitors are optional. Rendering on multiple monitors uses more graphics resources.
+- About 530 MB of disk space for the installed package, plus room for the backup that an upgrade keeps.
 - An internet connection only if you choose to download optional high-resolution imagery. Playback works offline with the complete local package and installed runtime.
 
 Packaged builds include the .NET runtime and require **no .NET SDK, Node.js, npm, or web server**. Developer prerequisites belong in [BUILD_FROM_SOURCE.md](BUILD_FROM_SOURCE.md).
@@ -108,7 +111,7 @@ Open Reach's **Settings** from Windows Screen Saver Settings. The native window 
 
 The public enhanced imagery offer contains **26 files across 14 destinations**. Available maps include 2K and 4K versions where supplied; the renderer chooses an available verified resolution for the display. The Moon's enhanced map is 4K only.
 
-**Ceres and Mercury enhanced downloads are excluded** while Ceres redistribution terms and the exact Mercury JPEG provenance remain unresolved. Both destinations remain in the voyage with fallback imagery. Separate enhanced maps for **Phobos, Deimos, and Mimas** exist, but are not offered through the application.
+**Ceres and Mercury enhanced downloads are excluded** while Ceres redistribution terms and the exact Mercury JPEG provenance remain unresolved. Mercury uses its bundled map, and Ceres a generated surface.
 
 ### Optional downloads
 
@@ -146,23 +149,25 @@ The [source-build guide](BUILD_FROM_SOURCE.md) explains how to build both compon
 
 ## Known limitations
 
-- The v1.2.0 route contains 71 stops and 140 legs per round trip. The final destination is WOH G64 in the Large Magellanic Cloud. This is an authored itinerary, not a complete astronomy catalogue.
+- The 259-stop route is an authored itinerary, not a complete astronomy catalogue. A journey from v1.2.0 or earlier cannot be continued on it: version 2.0.0 starts a new expedition at Earth and leaves the old journey data in place.
 - Astronomical imagery has uneven coverage and resolution. Some maps contain seams or missing polar regions; others use processed colour, grayscale, near-infrared, or radar-derived data rather than natural visible colour. See [image sources and limitations](VisualAssets/REACH_IMAGERY_V1.md).
 - Multi-monitor rendering is **not hardware frame-locked**. Displays render independently, so moving seams may differ between frames. Bloom is clipped at window edges, and physical bezel compensation is not applied.
 - Journey progress is checkpointed rather than saved every frame. A crash or forced termination can resume from an older checkpoint.
-- The 71-stop route has focused deterministic journey coverage. The owner accepted the one-monitor and three-monitor V7 presentation. Uninterrupted full-route real-time playback and prolonged WebGL endurance remain unverified.
-- Prior Windows 11 VM checks passed clean installation, v1.0.0-to-v1.1.0 upgrade, playback, uninstall, and portable execution. Backup-based rollback has not been independently certified.
+- New Horizons is drawn with the Pioneer model, and 28 card labels appear in English in every language. The [release notes](https://github.com/NoReturns/TheReachScreensaver/releases) list all known limitations.
+- The installer is not digitally signed.
 - Historical v1.0.0 owner testing found an unrecognized `pending-upgrade.json.*.previous` backup artifact; uninstall preserved backups. Backup deletion was verified only in synthetic tests.
 
 ## Credits and licensing
 
 The Reach Screensaver is developed by **NoReturns**, building on **Your Eyes In Space by Berk Comba / BigBrains**.
 
-Astronomical imagery and maps draw on **NASA, JPL, USGS**, and contributing mission and processing teams, including LROC/Arizona State University, LOLA, the Space Science Institute, and Philip Stooke's NASA Planetary Data System maps. Individual credits and usage limits are recorded with the imagery. These credits do not imply endorsement.
+Astronomical imagery and maps draw on **NASA, JPL, ESA, ESO, USGS**, and contributing mission and processing teams, including LROC/Arizona State University, LOLA, MESSENGER, New Horizons, the Space Science Institute, and Philip Stooke's NASA Planetary Data System maps. Solar System positions derive from NASA/JPL ephemerides, galaxy positions from the Dark Energy Spectroscopic Instrument survey and OpenNGC, and the finale's microwave sky from WMAP data. Individual credits and usage limits are recorded in [CREDITS.txt](CREDITS.txt). These credits do not imply endorsement.
+
+The bundled Mercury map may be used for **non-commercial** educational and public information purposes. The Reach is free, and a paid edition would need another map or permission.
 
 The star catalogue is derived from the **HYG Database by David Nash / Astronexus**, using the Hipparcos, Yale Bright Star, and Gliese catalogues. The derived data retains its **CC BY-SA 4.0** license.
 
-Third-party software includes **three.js**, **OpenTK**, **StbImageSharp**, the **Microsoft WebView2 SDK loader**, and the **.NET runtime**. Their respective licenses and notices accompany the package.
+Third-party software includes **three.js**, the **Basis Universal** and **Draco** decoders, **OpenTK** with **GLFW**, **StbImageSharp**, the **Microsoft WebView2 SDK loader**, and the **.NET runtime**. Their respective licenses and notices accompany the package.
 
 The original native host code is **MIT licensed**; the Universe source retains its **BigBrains MIT license**. **Those source-code licenses do not relicense third-party imagery, astronomical data, trademarks, or dependencies.** Each retains its own terms and attribution requirements.
 
