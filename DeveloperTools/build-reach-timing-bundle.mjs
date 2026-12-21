@@ -1,5 +1,6 @@
 // Build the uninstrumented, isolated D-H timing bundle beside a development host.
-// Usage: node DeveloperTools/build-reach-timing-bundle.mjs <host build folder>
+// Usage: node DeveloperTools/build-reach-timing-bundle.mjs <host build folder> [--web-only]
+// --web-only skips the check for a development host, for tests that serve the bundle themselves.
 // The bundle carries the packaged timing defaults and reads external timing data only through the
 // isolated development host. It never writes the installed V17 checkpoint key.
 import assert from 'node:assert/strict';
@@ -11,7 +12,7 @@ import { pathToFileURL } from 'node:url';
 const root = resolve(import.meta.dirname, '..');
 const web = resolve(root, '../Universe');
 const hostFolder = process.argv[2] ? resolve(process.argv[2]) : resolve(root, 'artifacts/v17-timing-implementation/host');
-assert.ok(existsSync(resolve(hostFolder, 'TheReachScreensaver.dll')), 'Build the development host into this folder first');
+assert.ok(process.argv.includes('--web-only') || existsSync(resolve(hostFolder, 'TheReachScreensaver.dll')), 'Build the development host into this folder first');
 assert.ok(!hostFolder.toLowerCase().includes('\\publish\\'), 'Never build the timing bundle into a release folder');
 const kernel = resolve(root, 'artifacts/v17-audit01-consolidation/final-rebuilt-kernel');
 assert.ok(existsSync(resolve(kernel, 'index.json')), 'Accepted local kernel is missing');

@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
+import { directorFixture, host, laterCandidateKeys, read, web } from './reach-timing-fixture.mjs';
 
 const outPath = resolve(process.argv[2] || resolve(host, 'artifacts/v17-remediation04-stage04b-1/stage04b-1-report.json'));
 const quick = process.argv.includes('--quick');
@@ -54,9 +54,12 @@ for (const [i, id] of IDS.entries()) {
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, 'candidate-04b-1').revision), [3, 3, 2], 'channel carries the 04A-R pilots');
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, 'candidate-04a-r').revision), [3, 3, 2], '04A-R channel unchanged');
 // Stage 04B-2 later registers five more revision 2 candidates (its own test covers them).
-assert.equal([...registry.values()].reduce((n, m) => n + m.size, 0),
-  139 + 3 + 1 + 1 + 6 + (modules.subjectMotion04B2 ? 5 : 0) + Object.keys(modules.transient04B3?.TRANSIENT_OBSERVATIONS ?? {}).length,
-  'registry includes the executable revisions from each present batch');
+assert.deepEqual([...registry.values()].flatMap(m => [...m.values()]).filter(def => def.revision !== 1).map(recipes.recipeKey).sort(),
+  ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'comet-67p@3', 'sagittarius-a@2',
+    ...['luhman16', 'gworionis', 'wasp121', 'hh211', 'epsaur', 'ss433', 'hr8799', 'wr140', 'radcliffe', 'threec75', 'africa']
+      .map(e => 'l-v17-' + e + '@2'), ...laterCandidateKeys(modules)].sort(),
+  'registry holds exactly the revisions of the registered batches');
+assert.equal(registry.size, 139, 'one recipe identity per authored destination');
 
 // ------------------------------------------------------------- B. Clock, camera and layer profiles (pure)
 report.profiles = {};
@@ -143,7 +146,8 @@ const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/Rea
   await kernel.ReachKernelEphemeris.open(read(resolve(kernelDir, 'index.json')),
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
 const wall = Date.parse('2026-12-03T12:00:00Z');
-const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: timing.REACH_TIMING_ROUTE_ID });
+// Accepted endpoints hold only on the local production route since V17.1 Local RC1 (Universe 65128e6).
+const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: modules.nav.REACH_LOCAL_ROUTE_ID });
 const capture = r => JSON.parse(JSON.stringify(r.director.capture()));
 const parse = (state, r) => journey.parseReachJourney(JSON.stringify(state), select(r.world), hasTarget(r));
 const angle = (a, b) => {
@@ -352,13 +356,18 @@ for (const [i, id] of IDS.entries()) {
     assert.ok(absent, 'absent held clock parses (legacy departure)');
     const x = make(absent, select, T());
     assert.equal(subject(x), null, 'and applies no subject motion');
-    // Forged onto a departure from a source without encounter motion.
-    const other = make(null, select, timer('accepted'));
-    other.director.startAstronomicalApproach('l-v13-boomerang', 'outbound');
-    toPhase(other, ['demonstration']); toPhase(other, ['departure']);
-    const od = capture(other);
-    od.phase.encounterMotion = { revision: 2, seconds: 10 };
-    assert.equal(parse(od, other), null, 'forged onto another source rejected');
+    // Forged onto a departure from a source without encounter motion. Sagittarius A* revision 2 orbits the camera; the
+    // Boomerang gained a motion revision 2 in Stage 04C-20, so only its accepted still revision 1 is a forgery there.
+    for (const [source, revision] of [['sgra', 2], ['sgra', 1], ['l-v13-boomerang', 1]]) {
+      const other = make(null, select, timer('accepted'));
+      other.director.startAstronomicalApproach(source, 'outbound');
+      toPhase(other, ['demonstration']); toPhase(other, ['departure']);
+      const od = capture(other);
+      assert.ok(parse(od, other), source + ' unforged departure parses');
+      assert.notEqual(registry.get(recipes.recipeIdFor(source)).get(revision).observation.kind, 'encounter-motion');
+      od.phase.encounterMotion = { revision, seconds: 10 };
+      assert.equal(parse(od, other), null, 'forged onto ' + source + '@' + revision + ' rejected');
+    }
     // Schema 1 (production) checkpoints can never carry it.
     const s1 = structuredClone(dep); s1.schema = 1; delete s1.timing;
     assert.equal(parse(s1, r), null, 'schema 1 rejected');

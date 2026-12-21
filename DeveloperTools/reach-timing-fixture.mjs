@@ -44,6 +44,21 @@ export async function resolverModules() {
   } finally { await build.close(); }
 }
 
+/**
+ * Every recipe revision that a batch after Stage 04B-2 registered, by exact key. Batch modules list their own
+ * destinations; Stage 04C-25 has no module. A revision outside these lists is unexpected and must fail.
+ */
+export function laterCandidateKeys(modules) {
+  const keys = ['arrokoth@2', 'l-v16-ar-scorpii@2', 'l-v13-ngc300ulx1@2'];
+  for (const [name, module] of Object.entries(modules)) {
+    if (!/^(transient04B3|periodic04B4|specialized04B5|camera04C\d+)$/.test(name)) continue;
+    const table = Object.entries(module).filter(([key]) => /^(TRANSIENT|PERIODIC|SPECIALIZED|CAMERA)_OBSERVATIONS(_04C\d+)?$/.test(key));
+    if (table.length !== 1) throw new Error(name + ' observation table not found');
+    keys.push(...Object.keys(table[0][1]).map(id => id + '@2'));
+  }
+  return keys;
+}
+
 export function legContext(leg) {
   return { destinationId: leg.to, direction: leg.direction, pair: leg.from + '|' + leg.to,
     scientificKm: leg.frozenChordKm, scientificBasis: leg.scientificBasis,

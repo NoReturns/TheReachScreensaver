@@ -114,7 +114,7 @@ const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/Rea
   await kernel.ReachKernelEphemeris.open(read(resolve(kernelDir, 'index.json')),
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
 const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => Date.parse('2026-12-11T12:00:00Z')),
-  id: timing.REACH_TIMING_ROUTE_ID });
+  id: modules.nav.REACH_LOCAL_ROUTE_ID }); // the only route that holds accepted endpoints since V17.1 Local RC1 (65128e6)
 const defaults = read(resolve(web, 'src/reach/ReachTimingDefaults.json'));
 const snap = run => JSON.parse(JSON.stringify(run.director.capture()));
 const phase = run => snap(run).phase;
@@ -356,7 +356,9 @@ for (const id of ids) {
       if (id === 'l-v14-herculesa') {
         for (const visit of [r, incoming]) {
           const arrival = snap(visit);
-          assert.equal(arrival.direction, 'inbound');
+          // Expeditions are one-way since FINALE-04 (Universe 753cc19): Hercules A is the terminal outward stop. The older
+          // turnaround survives only for journeys already heading home (test-reach-legacy-inbound-journey.mjs).
+          assert.equal(arrival.direction, 'outbound');
           assert.equal(arrival.routeIndex, 249);
           assert.equal(arrival.destinationId, id);
           assert.deepEqual(arrival.timing.recipe, { recipeId: id, revision: 2 });
@@ -556,31 +558,31 @@ for (const id of ids) {
         const departure = pin(r);
         assert.deepEqual(pin(outbound), departure);
         for (const visit of [r, outbound]) to(visit, 'cruise');
-        const reverse = pin(r);
+        const homeward = pin(r);
         const leg = snap(r).odometer.leg;
         assert.equal(leg.fromId, id);
-        assert.equal(leg.toId, 'l-hoag');
+        assert.equal(leg.toId, 'earth');
         const resumed = restore(r, timer('accepted'));
-        for (const visit of [outbound, resumed]) assert.deepEqual(pin(visit), reverse);
-        const recipe = { recipeId: 'l-hoag', revision: 1 };
-        assert.deepEqual(departure, { destinationId: id, routeIndex: 249, direction: 'inbound',
-          recipe, kind: 'departure', source: id, next: 'l-hoag' });
-        assert.deepEqual(reverse, { destinationId: 'l-hoag', routeIndex: 248, direction: 'inbound',
-          recipe, kind: 'cruise', source: undefined, next: undefined });
+        for (const visit of [outbound, resumed]) assert.deepEqual(pin(visit), homeward);
+        assert.deepEqual(departure, { destinationId: id, routeIndex: 249, direction: 'outbound',
+          recipe: undefined, kind: 'departure', source: id, next: 'earth' });
+        assert.deepEqual(homeward, { destinationId: 'earth', routeIndex: 0, direction: 'outbound',
+          recipe: undefined, kind: 'cruise', source: undefined, next: undefined });
         for (const visit of [r, outbound, resumed]) advance(visit, 1);
         for (const visit of [outbound, resumed]) {
-          assert.deepEqual(pin(visit), reverse);
+          assert.deepEqual(pin(visit), homeward);
           assert.deepEqual(snap(visit).odometer.leg, leg);
-          near(pose(r), pose(visit), key + ' restored reverse leg');
+          near(pose(r), pose(visit), key + ' restored Earth return');
         }
-        row.turnaround = { approach: direction, atDemonstration: snap(incoming).direction, departure, reverse, sourceRevision: 2, restoredCruiseSeconds: 1 };
+        row.turnaround = { approach: direction, atDemonstration: snap(incoming).direction, departure, homeward, sourceRevision: 2, restoredCruiseSeconds: 1 };
       }
       if (galaxyBatch && id === 'l-hoag' && direction === 'outbound' && budget === 360) {
         row.turnaround = [];
-        for (const [from, next, index, inbound] of [
-          [id, 'l-v14-herculesa', 249, false], ['l-v14-herculesa', id, 248, true],
+        // One-way expedition (FINALE-04): on to Hercules A, then straight home. Earth has no recipe to pin.
+        for (const [from, next, index, home] of [
+          [id, 'l-v14-herculesa', 249, false], ['l-v14-herculesa', 'earth', 0, true],
         ]) {
-          const pin = { recipeId: next, revision: 2 };
+          const pin = home ? undefined : { recipeId: next, revision: 2 };
           const check = visit => assert.deepEqual(snap(visit).timing.recipe, pin);
           const dep = restore(r, timer('accepted'));
           for (const visit of [r, dep]) {
@@ -593,27 +595,29 @@ for (const id of ids) {
           for (const visit of [r, dep, cruise]) {
             const state = snap(visit);
             assert.equal(state.routeIndex, index);
-            assert.equal(state.direction, inbound ? 'inbound' : 'outbound');
+            assert.equal(state.direction, 'outbound');
             assert.equal(state.odometer.leg.fromId, from);
             assert.equal(state.odometer.leg.toId, next);
             check(visit);
             advance(visit, 1);
           }
           for (const visit of [dep, cruise]) near(pose(r), pose(visit), 'restored turnaround cruise');
+          if (home) {
+            row.turnaround.push({ from, next, index, pin: null, arrivalDirection: null });
+            continue;
+          }
           for (const visit of [r, cruise]) {
             to(visit, 'demonstration');
             check(visit);
-            assert.equal(snap(visit).direction, 'inbound');
+            assert.equal(snap(visit).direction, 'outbound');
           }
           near(pose(r), pose(cruise), 'restored turnaround arrival');
           const arrival = restore(r, timer(previous));
           check(arrival);
           near(pose(r), pose(arrival), 'restored arrival pin');
           row.turnaround.push({ from, next, index, pin, arrivalDirection: snap(r).direction });
-          if (!inbound) {
-            to(r, 'departure');
-            advance(r, .25);
-          }
+          to(r, 'departure');
+          advance(r, .25);
         }
       }
       rows.push(row);

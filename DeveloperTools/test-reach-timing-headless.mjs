@@ -1,13 +1,19 @@
+// Usage: node DeveloperTools/test-reach-timing-headless.mjs [output folder holding host/dist]
+// Without a folder it builds the current timing bundle into a temporary one, so that it never tests an old bundle.
 import assert from 'node:assert/strict';
-import { spawn } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
-import { mkdir, mkdtemp, readFile, stat, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
 import { extname, resolve, sep } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { connect, evaluate, poll } from './native/cdp.mjs';
 
-const output = resolve(process.argv[2] ?? 'artifacts/v17-timing-implementation');
+const temporary = process.argv[2] ? null : await mkdtemp(resolve(tmpdir(), 'reach-timing-headless-'));
+const output = temporary ?? resolve(process.argv[2]);
+if (temporary) execFileSync(process.execPath, [resolve(import.meta.dirname, 'build-reach-timing-bundle.mjs'),
+  resolve(output, 'host'), '--web-only'], { stdio: ['ignore', 'ignore', 'inherit'] });
 const dist = resolve(output, 'host/dist');
 const edge = process.env.REACH_TIMING_EDGE ?? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const packaged = JSON.parse(await readFile(resolve(import.meta.dirname,
@@ -158,4 +164,5 @@ try {
   await delay(100);
   if (!browserError && browser.exitCode === null) browser.kill();
   server.close();
+  if (temporary) await rm(temporary, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 }).catch(() => {});
 }

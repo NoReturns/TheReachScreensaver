@@ -199,6 +199,17 @@ report.registry = { recipes: registry.size, revisions: [...registry.values()].re
 
 // ---------------------------------------------------------------------- B. Historical output is unchanged
 const golden = JSON.parse(readFileSync(goldenPath, 'utf8'));
+// The accepted V17.1 camera alignment (Universe a02384d) turns the camera while leaving, and nothing else. Its reference
+// holds only the departure orientations; every earlier sample, and every departure position, body turn and clock, is still
+// compared with the original golden. Evidence: development/test-02/README.md.
+const alignment = JSON.parse(readFileSync(resolve(host, 'development/test-02/recipe-golden-departure-a02384d.json'), 'utf8'));
+assert.deepEqual(Object.keys(alignment.director), Object.keys(golden.director));
+const aligned = Object.fromEntries(Object.entries(golden.director).map(([key, entry]) => {
+  const turns = new Map(alignment.director[key].departure.map(s => [s.t, s.quaternion]));
+  const leaving = entry.samples.filter(s => s.kind === 'departure');
+  assert.ok(leaving.length === 3 && turns.size === 3 && leaving.every(s => turns.has(s.t)), key + ' departure reference');
+  return [key, entry.samples.map(s => s.kind === 'departure' ? { ...s, quaternion: turns.get(s.t) } : s)];
+}));
 const generate = channel => {
   const out = resolve(host, 'artifacts/v17-remediation04-stage03/golden-' + channel + '.json');
   mkdirSync(dirname(out), { recursive: true });
@@ -206,23 +217,27 @@ const generate = channel => {
     { env: { ...process.env, REACH_WEB_ROOT: web, REACH_RECIPE_CHANNEL: channel }, stdio: 'ignore' });
   return JSON.parse(readFileSync(out, 'utf8'));
 };
+const strip = samples => samples.map(({ recipe, ...rest }) => rest);
 const accepted = generate('accepted');
 assert.equal(accepted.spatialRecipes, 137);
 for (const [id, entry] of Object.entries(golden.spatial)) assert.equal(accepted.spatial[id].sha256, entry.sha256, id + ' historical pose path');
 assert.deepEqual(accepted.executable, golden.executable, 'Alpha and Sgr A* executable output');
 for (const [key, entry] of Object.entries(golden.director))
-  assert.equal(accepted.director[key].sha256, entry.sha256, key + ' accepted-channel director output');
+{
+  assert.equal(accepted.director[key].samples.length, entry.samples.length, key + ' sample count');
+  assert.deepEqual(strip(accepted.director[key].samples), strip(aligned[key]), key + ' accepted-channel director output');
+  assert.equal(accepted.director[key].sha256, alignment.director[key].sha256, key + ' accepted-channel digest');
+}
 // Candidate channel: identical demonstration (same poses, cues and body turn), different revision record.
 const candidate = generate('candidate');
-const strip = samples => samples.map(({ recipe, ...rest }) => rest);
 for (const [key, entry] of Object.entries(golden.director)) {
-  assert.deepEqual(strip(candidate.director[key].samples), strip(entry.samples), key + ' revision 2 demonstration equals revision 1');
+  assert.deepEqual(strip(candidate.director[key].samples), strip(aligned[key]), key + ' revision 2 demonstration equals revision 1');
   // Stage 04A-R: a departure sample's recipe is the pinned recipe of the incoming visit, not of this one.
   const saved = candidate.director[key].samples.filter(s => s.recipe && s.kind !== 'departure').map(s => s.recipe.revision);
   assert.ok(saved.length && saved.every(r => r === 2), key + ' candidate visits save revision 2');
 }
 report.historicalOutput = { baseline: golden.web, spatial: 137, executable: golden.executable,
-  director: Object.fromEntries(Object.entries(golden.director).map(([k, v]) => [k, v.sha256])) };
+  director: Object.fromEntries(Object.entries(alignment.director).map(([k, v]) => [k, v.sha256])) };
 
 // --------------------------------------------------------------------------------------- Route helpers
 const kernelDir = resolve(host, 'artifacts/v17-audit01-consolidation/final-rebuilt-kernel');
@@ -231,7 +246,10 @@ const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/Rea
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
 const wall = Date.parse('2026-12-03T12:00:00Z');
 const routeFor = id => world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id });
-const select = routeFor(timing.REACH_TIMING_ROUTE_ID);
+// Accepted endpoints hold only on the local production route since V17.1 Local RC1 (Universe 65128e6). Section G checks
+// that the development timing route refuses them.
+const select = routeFor(nav.REACH_LOCAL_ROUTE_ID);
+const selectTiming = routeFor(timing.REACH_TIMING_ROUTE_ID);
 const selectReview = routeFor(timing.REACH_TIMING_REVIEW_ROUTE_ID);
 const timer = (channel = 'accepted', profile) => new timing.ReachExpeditionTiming('screensaver', profile, channel);
 const capture = r => JSON.parse(JSON.stringify(r.director.capture()));
@@ -651,8 +669,17 @@ report.dwell = dwellReport;
   assert.equal(timing.canHoldTimingEndpoint(rev2), false, 'not without a route');
   assert.equal(timing.canHoldTimingEndpoint({ recipeId: 'comet-67p', revision: 1 }, timing.REACH_TIMING_REVIEW_ROUTE_ID), false);
   assert.equal(approvals.size, 0, 'synthetic review never enters the production registry');
+  // Since V17.1 Local RC1 an approved endpoint of the local release holds only on the local production route.
+  const local = { recipeId: 'alpha-binary', revision: 3 };
+  approvals.add('alpha-binary@3');
+  try {
+    assert.equal(timing.canHoldTimingEndpoint(local, nav.REACH_LOCAL_ROUTE_ID), true, 'approved endpoint holds on the local route');
+    assert.equal(timing.canHoldTimingEndpoint(local, timing.REACH_TIMING_ROUTE_ID), false, 'and not on the development timing route');
+    assert.equal(timing.canHoldTimingEndpoint(local), false, 'nor without a route');
+  } finally { approvals.delete('alpha-binary@3'); }
+  assert.equal(timing.canHoldTimingEndpoint(local, nav.REACH_LOCAL_ROUTE_ID), false, 'nor without approval');
   const review = make(null, selectReview, timer('candidate'));
-  const ordinaryKey = nav.reachDevelopmentJourneyKey(select(review.world));
+  const ordinaryKey = nav.reachDevelopmentJourneyKey(selectTiming(review.world));
   const reviewKey = nav.reachDevelopmentJourneyKey(selectReview(review.world));
   assert.notEqual(ordinaryKey, reviewKey, 'review checkpoints use their own key');
   review.director.startAstronomicalApproach('comet-67p', 'outbound');
@@ -661,10 +688,11 @@ report.dwell = dwellReport;
   const dwell = capture(review);
   assert.equal(dwell.phase.kind, 'dwell', 'review route holds the synthetic endpoint');
   assert.ok(parse(dwell, review, selectReview), 'review checkpoint restores on the review route');
-  assert.equal(parse(dwell, review, select), null, 'review checkpoint rejected on the ordinary timing route');
+  assert.equal(parse(dwell, review, selectTiming), null, 'review checkpoint rejected on the ordinary timing route');
+  assert.equal(parse(dwell, review, select), null, 'review checkpoint rejected on the production route');
   const relabeled = { ...structuredClone(dwell), itinerary: { ...dwell.itinerary, id: timing.REACH_TIMING_ROUTE_ID } };
-  assert.equal(parse(relabeled, review, select), null, 'a dwell without a production approval cannot enter ordinary development');
-  const ordinary = make(null, select, timer('candidate'));
+  assert.equal(parse(relabeled, review, selectTiming), null, 'a dwell without a production approval cannot enter ordinary development');
+  const ordinary = make(null, selectTiming, timer('candidate'));
   ordinary.director.startAstronomicalApproach('comet-67p', 'outbound');
   toPhase(ordinary, ['demonstration']);
   advance(ordinary, 52 + 1e-3, 30);
@@ -713,9 +741,19 @@ report.dwell = dwellReport;
 // --------------------------------------------------------------------- I. Timing profiles and contracts
 {
   const accepted = JSON.parse(execFileSync('git', ['-C', web, 'show', '3b946ea:src/reach/ReachTimingDefaults.json'], { encoding: 'utf8' }));
-  assert.deepEqual(JSON.parse(readFileSync(resolve(web, 'src/reach/ReachTimingDefaults.json'), 'utf8')), accepted, 'packaged timing defaults unchanged');
+  // Accepted additions since the baseline: the expedition finale and direct Earth return (FINALE-04, Universe 753cc19) and
+  // the coincident-leg default (SOAK-02, 68665fc). Any other difference, including a changed old value, fails.
+  const expected = structuredClone(accepted);
+  Object.assign(expected.ruleSets.expedition, { coincidentDefaultSeconds: 12, cosmicScaleFinale: { enabled: true,
+    outwardSeconds: 2700, horizonSeconds: 20, returnSeconds: 2700, allowSkipOnError: true, expeditionFinaleLifecycle: true } });
+  expected.ruleSets.expedition.directedLegOverrides['l-v14-herculesa|earth'] = { kind: 'local', travelSeconds: 90,
+    reason: 'Direct Earth return after the terminal expedition stop; uses ordinary cruise presentation.' };
+  assert.deepEqual(JSON.parse(readFileSync(resolve(web, 'src/reach/ReachTimingDefaults.json'), 'utf8')), expected,
+    'packaged timing defaults: baseline plus the accepted additions');
   const acceptedCatalogue = JSON.parse(execFileSync('git', ['-C', web, 'show', '3b946ea:src/reach/ReachTimingCatalogue.json'], { encoding: 'utf8' }));
-  assert.deepEqual(catalogue, acceptedCatalogue, 'timing catalogue unchanged');
+  Object.assign(acceptedCatalogue.legs, { 'l-v14-herculesa|earth': ['local', [90, 600], [90, 600], [90, 600], [90, 600]],
+    'earth|l-v14-herculesa': ['ordinary', [40, 600], [40, 600], [40, 600], [40, 600]] });
+  assert.deepEqual(catalogue, acceptedCatalogue, 'timing catalogue: baseline plus the accepted Earth return');
   assert.deepEqual(accepted.profiles['screensaver-power'].travel,
     { curve: 'power', referenceKm: accepted.profiles['screensaver-power'].travel.referenceKm,
       boundsSeconds: [600, 2700], powerExponent: accepted.profiles['screensaver-power'].travel.powerExponent, variationFraction: 0 });
@@ -739,7 +777,7 @@ report.dwell = dwellReport;
       byProfile[profile] = t.profileId;
     }
   }
-  report.timing = { packagedDefaultsUnchanged: true, catalogueUnchanged: true, profiles: Object.keys(byProfile),
+  report.timing = { packagedDefaults: 'baseline plus accepted additions', catalogue: 'baseline plus accepted additions', profiles: Object.keys(byProfile),
     powerTravel: accepted.profiles['screensaver-power'].travel };
 }
 assert.equal(approvals.size, 0, 'production approved-endpoint registry is empty at exit');

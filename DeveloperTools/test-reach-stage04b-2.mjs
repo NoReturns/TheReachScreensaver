@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { directorFixture, host, read, web } from './reach-timing-fixture.mjs';
+import { directorFixture, host, laterCandidateKeys, read, web } from './reach-timing-fixture.mjs';
 
 const outPath = resolve(process.argv.slice(2).find(a => !a.startsWith('--'))
   ?? resolve(host, 'artifacts/v17-remediation04-stage04b-2/stage04b-2-report.json'));
@@ -65,9 +65,12 @@ for (const e of STAGE04B1) {
 }
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, CHANNEL).revision), [3, 3, 2], 'channel carries the 04A-R pilots');
 assert.deepEqual(OTHER.map(id => recipes.selectRecipe(id, 'candidate-04b-1').revision), [3, 3, 2], '04B-1 channel unchanged');
-assert.equal([...registry.values()].reduce((n, m) => n + m.size, 0),
-  139 + 3 + 1 + 1 + 6 + 5 + Object.keys(modules.transient04B3?.TRANSIENT_OBSERVATIONS ?? {}).length,
-  'registry includes the executable revisions from each present batch');
+assert.deepEqual([...registry.values()].flatMap(m => [...m.values()]).filter(def => def.revision !== 1).map(recipes.recipeKey).sort(),
+  ['alpha-binary@2', 'alpha-binary@3', 'comet-67p@2', 'comet-67p@3', 'sagittarius-a@2',
+    ...['luhman16', 'gworionis', 'wasp121', 'hh211', 'epsaur', 'ss433', 'hr8799', 'wr140', 'radcliffe', 'threec75', 'africa']
+      .map(e => 'l-v17-' + e + '@2'), ...laterCandidateKeys(modules)].sort(),
+  'registry holds exactly the revisions of the registered batches');
+assert.equal(registry.size, 139, 'one recipe identity per authored destination');
 assert.equal(recipes.RECIPE_CHANNELS[recipes.RECIPE_CHANNELS.indexOf('candidate-04b-1') + 1], CHANNEL);
 
 // ------------------------------------------------ B. Layer equivalence and scientific horizon / accumulation
@@ -227,7 +230,8 @@ const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/Rea
   await kernel.ReachKernelEphemeris.open(read(resolve(kernelDir, 'index.json')),
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
 const wall = Date.parse('2026-12-11T12:00:00Z');
-const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: timing.REACH_TIMING_ROUTE_ID });
+// Accepted endpoints hold only on the local production route since V17.1 Local RC1 (Universe 65128e6).
+const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: modules.nav.REACH_LOCAL_ROUTE_ID });
 const capture = r => JSON.parse(JSON.stringify(r.director.capture()));
 const parse = (state, r) => journey.parseReachJourney(JSON.stringify(state), select(r.world), hasTarget(r));
 const angle = (a, b) => {

@@ -52,7 +52,8 @@ const ephemeris = new solar.ReachSolarEphemeris(read(resolve(web, 'src/reach/Rea
   await kernel.ReachKernelEphemeris.open(read(resolve(kernelDir, 'index.json')),
     new Uint8Array(readFileSync(resolve(kernelDir, 'positions.bin'))).buffer));
 const wall = Date.parse('2026-12-03T12:00:00Z');
-const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: timing.REACH_TIMING_ROUTE_ID });
+// Accepted endpoints hold only on the local production route since V17.1 Local RC1 (Universe 65128e6).
+const select = world => ({ ...pilot.reachAstronomicalPilotRoute(world, 'D-H', ephemeris, () => wall), id: modules.nav.REACH_LOCAL_ROUTE_ID });
 const capture = r => JSON.parse(JSON.stringify(r.director.capture()));
 const parse = (state, r) => journey.parseReachJourney(JSON.stringify(state), select(r.world), hasTarget(r));
 const route0 = select(make(null, select, new timing.ReachExpeditionTiming('screensaver')).world);
