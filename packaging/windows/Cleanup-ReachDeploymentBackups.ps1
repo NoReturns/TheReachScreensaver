@@ -75,7 +75,9 @@ function Assert-ReachBackupNames([System.IO.FileSystemInfo[]]$items, [string]$ro
         }
         $snapshot = $name -match '^pre-inno-v1\.0\.0-\d{8}T\d{6}Z-[0-9a-f]{32}(\.original|\.manifest\.json)?$'
         $otherDirectory = $name -match '^(failed-payload|replaced-install|abandoned-stage)-[0-9a-f]{32}$'
-        $record = $name -match '^(completed|recovered|unreadable-record)-[0-9a-f]{32}\.json$'
+        # Earlier versions left the .previous files after every upgrade; a power loss can leave a .tmp file.
+        $record = $name -match '^(completed|recovered|unreadable-record)-[0-9a-f]{32}\.json$' -or
+            $name -match '^pending-upgrade\.json\.[0-9a-f]{32}\.(previous|tmp)$'
         if (-not ($snapshot -or $otherDirectory -or $record)) {
             throw "Unrecognized item in DeploymentBackups; leaving all backups untouched: $name"
         }
@@ -85,7 +87,10 @@ function Assert-ReachBackupNames([System.IO.FileSystemInfo[]]$items, [string]$ro
         if (-not $item.PSIsContainer -and -not ($record -or ($snapshot -and $name -match '\.manifest\.json$'))) {
             throw "Unexpected backup file: $name"
         }
-        if ($item.PSIsContainer -and -not (Test-Path -LiteralPath (Join-Path $item.FullName 'TheReachScreensaver.scr') -PathType Leaf)) {
+        # An interrupted copy may lack the program: a staged payload, or a backup without its manifest.
+        $incomplete = $name -match '^(failed-payload|abandoned-stage)-' -or
+            ($snapshot -and $name -notmatch '\.original$' -and -not (Test-Path -LiteralPath ($item.FullName + '.manifest.json') -PathType Leaf))
+        if ($item.PSIsContainer -and -not $incomplete -and -not (Test-Path -LiteralPath (Join-Path $item.FullName 'TheReachScreensaver.scr') -PathType Leaf)) {
             throw "Backup directory has no Reach screensaver file: $name"
         }
     }

@@ -38,7 +38,7 @@ def hashes(root):
 
 def metadata(root):
     text = (root / 'RELEASE-METADATA.txt').read_bytes()
-    return text, re.sub(rb'(?m)^((?:Native Screensaver|Universe): )[0-9a-f]{40}', rb'\1', text)
+    return text, re.sub(rb'(?m)^((?:Native Screensaver|Packaging|Universe): )[0-9a-f]{40}', rb'\1', text)
 
 
 rebuilt, published = options.rebuilt.resolve(strict=True), options.published.resolve(strict=True)

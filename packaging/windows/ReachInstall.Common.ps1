@@ -39,7 +39,8 @@ function Get-ReachPackageFiles([string]$path) {
             'windows\Install-ReachScreensaver.ps1', 'windows\Select-ReachScreensaver.ps1',
             'windows\Select-ReachFromSetup.ps1',
             'windows\Uninstall-ReachScreensaver.ps1', 'windows\Prepare-ReachUpgrade.ps1',
-            'windows\Complete-ReachUpgrade.ps1', 'windows\Check-ReachUninstallSelection.ps1',
+            'windows\Complete-ReachUpgrade.ps1', 'windows\ReachUpgrade.Common.ps1',
+            'windows\Check-ReachUninstallSelection.ps1',
             'windows\Cleanup-ReachDeploymentBackups.ps1',
             'PAYLOAD-SHA256.json')) {
         if (-not (Test-Path -LiteralPath (Join-Path $root $required) -PathType Leaf)) {
