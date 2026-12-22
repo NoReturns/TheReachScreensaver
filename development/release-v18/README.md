@@ -11,7 +11,7 @@ on two installer defects and is kept as history. Nothing was published.
 | [VM-TEST-GUIDE.md](VM-TEST-GUIDE.md) | Owner: how to test the installer |
 | [VM-CERTIFICATION.md](VM-CERTIFICATION.md) | History: results of that test on RC4, defects and verdict |
 | [NAIF-REQUEST.md](NAIF-REQUEST.md) | Technical draft of the question to NAIF. [Answered December 22: cleared](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md) |
-| [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md) | What the two local release branches hold, and the proof that they give RC4. Not yet updated to RC5 |
+| [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md) | What the two local release branches hold, and the proof that they match RC5 |
 | [PUBLICATION-PROCEDURE.md](PUBLICATION-PROCEDURE.md) | Owner: every step of publishing, with commands |
 | [PUBLICATION-AUDIT.md](PUBLICATION-AUDIT.md) | What GitHub shows, what both histories contain, how to publish safely |
 | [RIGHTS-AUDIT.md](RIGHTS-AUDIT.md) | May every packaged file be given to the public? |

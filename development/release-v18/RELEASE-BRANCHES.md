@@ -1,8 +1,23 @@
 # Release branches for 2.0.0
 
-**Behind the candidate since December 21, 2026.** The branches below reproduce RC4. The candidate is now [RC5](RC5.md), whose installer repair
-(`21c0bc0`, `291689e`) is not in Screensaver's `release/2.0.0` yet. Universe's branch needs no change. Before publication the repair must be added
-there as a local commit and the comparison repeated against RC5. The text below describes the RC4 state.
+**Matches RC5 since December 22, 2026.** Local commits only; nothing was pushed.
+
+| | Screensaver | Universe |
+|---|---|---|
+| Tip | `c269e89`, four commits | `2a2aa9a`, two commits |
+| Added | `426bc49`: RC5's installer repair (`21c0bc0`, `291689e`). `c269e89`: [NAIF's clearance](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md) | `2a2aa9a`: NAIF's clearance |
+| Public `main` is an ancestor, no merges | Yes, checked against GitHub | Yes, checked against GitHub |
+
+Checked in fresh clones of both tips, **without building anything**:
+
+- All 24 packaged files that come straight from Screensaver, among them every installer script, and the 4 from Universe are identical to
+  RC5's, byte for byte.
+- No source of the program or the web files changed since the commits below, which were shown to reproduce RC4. RC5 has the same program
+  and web files as RC4. So the full rebuild was not repeated; step 3 of the [procedure](PUBLICATION-PROCEDURE.md) does it before publication.
+- `audit-package-rights.py --public` passes on RC5, and all 4 installer script tests pass. The Universe tests were not repeated.
+- The NAIF email and the owner's private name and address are in neither branch.
+
+**The rest of this page describes the RC4 state of December 21**, before those commits.
 
 December 21, 2026. `release/2.0.0` exists in both repositories, **locally only**: directly on the public `main` of each. Nothing was
 pushed, merged, tagged or published. The development branches, their history and the RC4 files are unchanged. How to
@@ -73,6 +88,6 @@ branch says so in `development/README.md`. Links to left-out records and screens
   RC4 as tested, with [v2.0.0-source.md](../../artifacts/release-2.0.0/Screensaver/Docs/Releases/v2.0.0-source.md) explaining it. The
   alternative, a new build from the release commits, changes the hashes and needs the tests again.
 - **Pushing Universe publishes the Hyperion table** made from a NAIF file. It is public already on the development branch, and NAIF
-  [cleared it on December 22](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md). Both release branches still say `unresolved` and need that record.
+  [cleared it on December 22](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md).
 - **DEPS-01:** `npm audit` reports known faults in Vite 8.3 and one helper. They concern Vite's development server and build machine, not the
   screensaver, which contains neither. Updating may change the web files, so it belongs after 2.0.0. GitHub may show an alert.

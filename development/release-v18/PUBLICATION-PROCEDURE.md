@@ -3,16 +3,13 @@
 For the owner. Agents never push, tag, merge or upload. **Do not start step 4 before every gate below is met.** Nothing here
 rewrites history or needs a forced push. If a command reports something other than what is written, stop there.
 
-**Not usable yet:** Screensaver's `release/2.0.0` still holds RC4's installer scripts, so step 3 cannot pass for RC5. An agent must first add the
-installer repair there as a local commit; the tip and commit count below then change. [Details](RELEASE-BRANCHES.md).
-
 ## What is ready
 
 | | Screensaver | Universe |
 |---|---|---|
 | Local branch | `release/2.0.0` | `release/2.0.0` |
 | Based on | public `main`, `4596b71` | public `main`, `04897ea` |
-| Tip | `c87752c`, two commits | `df0ebdf`, one commit |
+| Tip | `c269e89`, four commits | `2a2aa9a`, two commits |
 | Checkout to look at | `artifacts/release-2.0.0/Screensaver` | `artifacts/release-2.0.0/Universe` |
 | Tag to create | `v2.0.0` | `reach-v2.0.0` |
 
@@ -22,7 +19,7 @@ What was put in, left out and tested: [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md)
 
 - [x] **NAIF has cleared the ephemeris** (RIGHTS-02), December 22, 2026 ([record](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md)). This also covers the source: Universe holds a
   small table made from a NAIF file.
-- [ ] Screensaver's `release/2.0.0` updated to RC5 and compared with it.
+- [x] Screensaver's `release/2.0.0` updated to RC5; every packaged source file compared ([record](RELEASE-BRANCHES.md)). Step 3 adds the full rebuild.
 - [x] VM test passed on RC5 ([record](RC5-CERTIFICATION.md)).
 - [ ] NATIVE-01 passed and overnight soak passed, both on RC5 (`b1428881...` for Setup, `26774be3...` for the ZIP).
 - [ ] You have looked through both release branches.
@@ -42,20 +39,15 @@ git bundle verify E:\ReachBackup\Universe.bundle
 Copy-Item C:\Storage\Screensaver\artifacts\v2.0.0-rc5 E:\ReachBackup\v2.0.0-rc5 -Recurse
 ```
 
-## 2. Record the clearance
+## 2. Check the clearance
 
-**Done on the development branches. Still to do on `release/2.0.0`**, in both repositories: Universe has the same field in
-`scripts/reach-ephemeris/public-pack.json`. Copy both entries from the development branches, with the closeout record that the first one cites. **Never the `.eml` file.**
-
-In `development/release-v18/rights-register.json`, on **both** the development branch and `release/2.0.0`, change the `ephemeris`
-entry from `unresolved` to `cleared`, and put NAIF's answer and its date in the notes. An agent can prepare this as one more local commit.
-The file is not packaged, so RC5 does not change. Then, in `artifacts/release-2.0.0/Screensaver`:
+NAIF's clearance is recorded on both release branches and both development branches. In `artifacts/release-2.0.0/Screensaver`:
 
 ```powershell
 python DeveloperTools\release\audit-package-rights.py C:\Storage\Screensaver\artifacts\v2.0.0-rc5\TheReachScreensaver-2.0.0-win-x64 --public
 ```
 
-It must end with `PASS`. Until this is done it fails, on purpose. Never edit the script to get past it.
+It must end with `PASS`, as it did on December 22. Never edit the script to get past it.
 
 ## 3. Prove the final commits
 

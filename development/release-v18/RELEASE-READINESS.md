@@ -10,7 +10,7 @@ RC4, so the checks in [RC4.md](RC4.md) still apply. Next: the overnight soak.
 |---|---|---|---|
 | **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC5 |
 | **Endurance of RC5** | SOAK-03 measured RC3. RC5 draws moving scenes where RC3 drew still ones | Owner overnight | One soak. [Ready, with commands](RC5.md#overnight-soak-ready-not-armed) |
-| **Source publication** | Local branches `release/2.0.0` [reproduce RC4](RELEASE-BRANCHES.md), not RC5. Not pushed | Agent, once approved; then owner | Add the installer repair to Screensaver's branch and compare with RC5. Record the ephemeris clearance on both release branches. Publish only by the [procedure](PUBLICATION-PROCEDURE.md) |
+| **Source publication** | Local branches `release/2.0.0` [match RC5](RELEASE-BRANCHES.md). Not pushed | Owner | After the two tests: the [procedure](PUBLICATION-PROCEDURE.md), whose step 3 rebuilds and compares once more |
 
 NATIVE-01 and the soak use the installed RC5.
 
@@ -88,8 +88,8 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 
 1. Done December 22: NAIF cleared the ephemeris.
 2. Done December 22: RC5 certified and installed on the main computer, with RC3 kept as the way back.
-3. The overnight soak and NATIVE-01, on that same package. Then bring Screensaver's release branch up to RC5.
-4. Done December 22 on the development branches: clearance recorded, rights check passes, package unchanged. Repeat on `release/2.0.0`.
+3. The overnight soak and NATIVE-01, on that same package. The release branches were brought up to RC5 on December 22.
+4. Done December 22 on the development and release branches: clearance recorded, rights check passes, package unchanged.
 5. The owner publishes. Agents never push, tag or upload.
 
 ## NATIVE-01: one consolidated session

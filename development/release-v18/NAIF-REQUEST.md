@@ -68,7 +68,7 @@ case that did not occur, and the Hyperion table is not mentioned.
 - The pack also holds small-body positions refitted from JPL Horizons. JPL's Solar System Dynamics site declares its data public
   domain, so the letter does not ask about them.
 - The exact wording that ships is in `dist/reach-kernel/PROVENANCE.txt`.
-- Done December 22, 2026 on the development branches; `release/2.0.0` still needs it. After a yes: record the reply here, set `clearance` in Universe `scripts/reach-ephemeris/public-pack.json` and the `ephemeris`
+- Done December 22, 2026 on the development and release branches. After a yes: record the reply here, set `clearance` in Universe `scripts/reach-ephemeris/public-pack.json` and the `ephemeris`
   status in `rights-register.json`, and run `audit-package-rights.py --public` again. The package itself need not change, so a
   soak of it stays valid.
 - After a no: rebuild from the JPL Solar System Dynamics copies ([option B](PUBLIC-PACKAGE.md#ephemeris-options)). Saved journeys survive that.

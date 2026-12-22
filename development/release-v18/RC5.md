@@ -1,7 +1,7 @@
 # V18 RC5: The Reach Screensaver 2.0.0
 
 Built December 21, 2026. Installer [certified on Windows 11](RC5-CERTIFICATION.md) and installed on the owner's computer on December 22, 2026.
-**Do not publish:** the ephemeris is not cleared for redistribution.
+**Do not publish yet:** the overnight soak and NATIVE-01 are open. The ephemeris was cleared on December 22.
 
 ## Files
 
@@ -99,4 +99,4 @@ report, `.\DeveloperTools\soak\Soak.ps1 Stop` ends it. Results go to `artifacts/
 
 - The overnight soak and NATIVE-01: see [readiness](RELEASE-READINESS.md). NAIF [cleared the ephemeris](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md) on December 22.
 - **PLANNER-03:** the Destination Planner does not know RC5's list yet and refuses to start with it installed. Development tool only.
-- The local `release/2.0.0` branch of Screensaver still holds RC4's installer scripts. See [release branches](RELEASE-BRANCHES.md).
+- The local `release/2.0.0` branches match RC5 since December 22. See [release branches](RELEASE-BRANCHES.md).
