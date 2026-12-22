@@ -194,6 +194,7 @@ function Update-ReachRegistration($paths) {
         $version = ([string][Diagnostics.FileVersionInfo]::GetVersionInfo($program).ProductVersion -replace '\+.*\z', '').Trim()
         if ($version -notmatch '\A(\d+)\.(\d+)') { throw "The restored program has no readable version: '$version'" }
         $major = [int]$Matches[1]; $minor = [int]$Matches[2]
+        if ([string]$key.GetValue('DisplayVersion') -ceq $version) { return }
         $key.SetValue('DisplayName', "The Reach Screensaver $version", [Microsoft.Win32.RegistryValueKind]::String)
         $key.SetValue('DisplayVersion', $version, [Microsoft.Win32.RegistryValueKind]::String)
         $size = [int]((Get-ChildItem -LiteralPath $paths.Target -Recurse -File -Force | Measure-Object Length -Sum).Sum / 1KB)

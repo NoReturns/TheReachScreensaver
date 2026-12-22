@@ -270,6 +270,8 @@ for ($i = 0; $i -lt $rest.Count; $i++) {
                 if ($attempt -ne 2) { Invoke-Script $machine Prepare-ReachUpgrade.ps1 '-FromSetup'; Assert ($script:code -eq 0) 'the cancelled Setup files its record' }
                 else { continue } # as RC4 and earlier left it
                 Assert-Installed $machine $oldTree '1.2.0' "cancel $attempt"
+                $key = [Microsoft.Win32.Registry]::CurrentUser.OpenSubKey($machine.Key)
+                try { Assert ($key.GetValueNames() -notcontains 'EstimatedSize') 'an entry that is already right is left alone' } finally { $key.Dispose() }
             }
             Assert (@(Get-ChildItem -LiteralPath $machine.Backups -Directory).Count -eq 1) 'repeated attempts use one backup'
             Invoke-Setup $machine 'retry after three cancelled upgrades'
