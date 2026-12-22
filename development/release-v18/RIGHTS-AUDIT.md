@@ -3,6 +3,8 @@
 December 21, 2026. Sources were read directly unless marked otherwise. This is a careful reading of published terms, not legal
 advice.
 
+**Update, December 22, 2026:** NAIF has cleared the ephemeris in writing ([record](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md)). The findings below are those of December 21.
+
 ## Result
 
 All 138 files in the RC3 package (137 plus the manifest) are assigned to one entry of the

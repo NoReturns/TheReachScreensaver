@@ -20,14 +20,14 @@ What was put in, left out and tested: [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md)
 
 ## Gates
 
-- [ ] **NAIF has cleared the ephemeris** (RIGHTS-02). This also covers the source: Universe holds a small table made from a NAIF file.
+- [x] **NAIF has cleared the ephemeris** (RIGHTS-02), December 22, 2026 ([record](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md)). This also covers the source: Universe holds a
+  small table made from a NAIF file.
 - [ ] Screensaver's `release/2.0.0` updated to RC5 and compared with it.
 - [x] VM test passed on RC5 ([record](RC5-CERTIFICATION.md)).
 - [ ] NATIVE-01 passed and overnight soak passed, both on RC5 (`b1428881...` for Setup, `26774be3...` for the ZIP).
 - [ ] You have looked through both release branches.
 
-**If NAIF asks for different wording, credit or data inside the package, RC5 cannot be published.** A new candidate with new
-hashes is needed, and the tests that its changes touch must be repeated.
+NAIF asked for no change to wording, credit or data, so RC5 needs no new build for this.
 
 ## 1. Back up
 
@@ -43,6 +43,9 @@ Copy-Item C:\Storage\Screensaver\artifacts\v2.0.0-rc5 E:\ReachBackup\v2.0.0-rc5 
 ```
 
 ## 2. Record the clearance
+
+**Done on the development branches. Still to do on `release/2.0.0`**, in both repositories: Universe has the same field in
+`scripts/reach-ephemeris/public-pack.json`. Copy both entries from the development branches, with the closeout record that the first one cites. **Never the `.eml` file.**
 
 In `development/release-v18/rights-register.json`, on **both** the development branch and `release/2.0.0`, change the `ephemeris`
 entry from `unresolved` to `cleared`, and put NAIF's answer and its date in the notes. An agent can prepare this as one more local commit.

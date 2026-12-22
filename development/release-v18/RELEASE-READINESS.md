@@ -8,10 +8,9 @@ RC4, so the checks in [RC4.md](RC4.md) still apply. Next: the overnight soak.
 
 | ID | Why it blocks | Who | Next step |
 |---|---|---|---|
-| **RIGHTS-02**, ephemeris | Redistribution is not cleared | Owner | Send the [NAIF request](NAIF-REQUEST.md). `audit-package-rights.py --public` fails until this is settled |
 | **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC5 |
 | **Endurance of RC5** | SOAK-03 measured RC3. RC5 draws moving scenes where RC3 drew still ones | Owner overnight | One soak. [Ready, with commands](RC5.md#overnight-soak-ready-not-armed) |
-| **Source publication** | Local branches `release/2.0.0` [reproduce RC4](RELEASE-BRANCHES.md), not RC5. Not pushed | Agent, once approved; then owner | Add the installer repair to Screensaver's branch and compare with RC5. Publish only by the [procedure](PUBLICATION-PROCEDURE.md), after NAIF's answer |
+| **Source publication** | Local branches `release/2.0.0` [reproduce RC4](RELEASE-BRANCHES.md), not RC5. Not pushed | Agent, once approved; then owner | Add the installer repair to Screensaver's branch and compare with RC5. Record the ephemeris clearance on both release branches. Publish only by the [procedure](PUBLICATION-PROCEDURE.md) |
 
 NATIVE-01 and the soak use the installed RC5.
 
@@ -23,7 +22,7 @@ NATIVE-01 and the soak use the installed RC5.
 | **TEST-07**, `test-reach-cinematic` (Universe) | In a 900 s cruise to Neptune the sky turns 0.26 degrees in one 30 s window; the test wants 0.5. Caused by the camera alignment the owner accepted | **Keep it failing, on purpose.** It describes a real change. After the release: either restore some drift, or accept the figure in writing and change the test | No, accepted limitation |
 | `test-reach-cosmic-scale-lifecycle` (Universe) | Runs the older finale flow, which production never enters | **Retire it together with that flow**, after the release. The shipped finale has its own test, which passes | No |
 | `test-reach-lens-pilot` (Universe) | Needs recordings from a finished V17 stage that no longer exist | **Retire after the release.** It cannot run, so it says nothing about RC4 | No |
-| `audit-package-rights.py --public` | Three ephemeris files are not cleared | **Must pass.** RIGHTS-02 | **Yes** |
+| `audit-package-rights.py --public` | It failed while three ephemeris files were not cleared | **Passes** on RC5 since December 22 (RIGHTS-02 closed) | No |
 
 The three Universe tests were run again after the review and fail for exactly these reasons.
 
@@ -73,6 +72,7 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 
 ## Closed since RC3
 
+- **RIGHTS-02, ephemeris:** cleared in writing by NAIF on December 22, 2026, for the described use. [Record](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md).
 - **INSTALL-01 to INSTALL-05:** repaired in RC5 (`21c0bc0`, `291689e`) and tested on Windows 11. [Record](RC5-CERTIFICATION.md).
 - **TEST-08, PLANNER-01**, and the recorder check: see [RC4.md](RC4.md#checks-after-the-owners-review).
 - **RECIPE-01:** repaired in Universe `98678d3`. All 139 encounters use the accepted revisions; saved RC3 journeys continue.
@@ -86,10 +86,10 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 
 ## Order of work
 
-1. Send the NAIF request. It depends on nothing else.
+1. Done December 22: NAIF cleared the ephemeris.
 2. Done December 22: RC5 certified and installed on the main computer, with RC3 kept as the way back.
 3. The overnight soak and NATIVE-01, on that same package. Then bring Screensaver's release branch up to RC5.
-4. When the ephemeris is cleared, record it and rerun the rights check. The package does not change.
+4. Done December 22 on the development branches: clearance recorded, rights check passes, package unchanged. Repeat on `release/2.0.0`.
 5. The owner publishes. Agents never push, tag or upload.
 
 ## NATIVE-01: one consolidated session
@@ -145,7 +145,7 @@ Images: at most one per scene, and one short clip of the finale's turn-around.
 
 **Rights and contents**
 
-- [ ] `audit-package-rights.py --public` passes on the staged package
+- [x] `audit-package-rights.py --public` passes on the staged package
 - [x] All licence texts and `provenance.json` present; GLFW notice added
 - [x] Universe `NOTICE.md`: Mercury and ephemeris paragraphs updated; 13 photographs added
 - [x] Map manifest: Mercury terms name the usage statement
@@ -189,7 +189,7 @@ Images: at most one per scene, and one short clip of the finale's turn-around.
 ## Owner decisions, December 21, 2026
 
 1. **RECIPE-01:** repair all affected encounters; no further artistic change.
-2. **Ephemeris:** keep it provisionally, relabelled; ask NAIF; do not publish while clearance is unresolved.
+2. **Ephemeris:** keep it provisionally, relabelled; ask NAIF; do not publish while clearance is unresolved. (Cleared December 22.)
 3. **Mercury:** keep the map for the free release, under its non-commercial terms.
 4. **Finale:** included in full.
 5. **Version:** 2.0.0 in public, V18 for development.

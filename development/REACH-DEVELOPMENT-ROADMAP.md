@@ -429,10 +429,10 @@ Status on December 22, 2026. Full record, NATIVE-01 plan and checklist: [release
 
 - **Candidate:** V18 RC5, public version 2.0.0, built December 21, 2026. [Record](release-v18/RC5.md). Installed on the owner's computer on December 22.
 - **Windows 11 certification of RC5: accepted** ([results and limits](release-v18/RC5-CERTIFICATION.md)). RC4 had [failed](release-v18/VM-CERTIFICATION.md).
-- **Blockers:** RIGHTS-02, NATIVE-01, an overnight soak, Screensaver's release branch brought up to RC5, and a decision on whether the
+- **Blockers:** NATIVE-01, an overnight soak, Screensaver's release branch brought up to RC5, and a decision on whether the
   development records go public with the source.
-- **RIGHTS-02, ephemeris pack.** Kept provisionally and relabelled (owner decision). [Request to NAIF](release-v18/NAIF-REQUEST.md)
-  drafted, not sent. No publication until it is answered or the pack is rebuilt.
+- **RIGHTS-02, ephemeris pack.** Closed December 22, 2026. NAIF cleared the described use in writing, with no restrictions or additional
+  conditions. [Record](v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md). Attribution and provenance stay. `release/2.0.0` still needs the record.
 - **RECIPE-01.** Closed by Universe `98678d3`. [Record](test-02/README.md#recipe-01-v18-shows-the-older-recipe-revisions).
 - **RIGHTS-01, Mercury.** Closed. Kept for the free, non-commercial release; a paid edition needs another map or permission.
 - **PUBLIC-BUILD-01.** Closed. The v1.2.0 process, extended.
@@ -447,7 +447,7 @@ Status on December 22, 2026. Full record, NATIVE-01 plan and checklist: [release
   `/__reach_timing/config.json` from the bundle folder ("file not found") before the host's own handler. Seen in the session logs
   of December 14 and 15, and again on December 21. Bundled timing is used instead, so a chosen observation time is probably ignored.
 - **Source publication.** `release/2.0.0` prepared locally in both repositories and shown to reproduce RC4
-  ([record](release-v18/RELEASE-BRANCHES.md), [owner procedure](release-v18/PUBLICATION-PROCEDURE.md)). Waits for RIGHTS-02 and the owner.
+  ([record](release-v18/RELEASE-BRANCHES.md), [owner procedure](release-v18/PUBLICATION-PROCEDURE.md)). Waits for the update to RC5, the remaining tests and the owner.
 - **Finale assets.** Cleared (LIC-WMAP, and our own simulation). Earlier notes calling the clearance outstanding are out of date.
 
 ### Production stabilization backlog

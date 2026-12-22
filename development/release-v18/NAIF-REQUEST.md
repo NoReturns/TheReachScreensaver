@@ -1,7 +1,9 @@
-# Clarification request to NAIF (draft, not sent)
+# Clarification request to NAIF (answered: cleared)
 
-For the owner to send, from an address of the owner's choice, through the contact given on https://naif.jpl.nasa.gov/ .
-Until it is answered, or the pack is rebuilt from other sources, version 2.0.0 must not be published.
+**Answered on December 22, 2026. No restrictions or additional conditions.** [Answer, evidence and scope](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md).
+
+The owner sent a shorter letter on December 21, 2026. The text below is the earlier draft, kept for its technical detail. It is not what
+NAIF received; the closeout lists what was asked and the differences.
 
 ---
 
@@ -66,7 +68,7 @@ case that did not occur, and the Hyperion table is not mentioned.
 - The pack also holds small-body positions refitted from JPL Horizons. JPL's Solar System Dynamics site declares its data public
   domain, so the letter does not ask about them.
 - The exact wording that ships is in `dist/reach-kernel/PROVENANCE.txt`.
-- After a yes: record the reply here, set `clearance` in Universe `scripts/reach-ephemeris/public-pack.json` and the `ephemeris`
+- Done December 22, 2026 on the development branches; `release/2.0.0` still needs it. After a yes: record the reply here, set `clearance` in Universe `scripts/reach-ephemeris/public-pack.json` and the `ephemeris`
   status in `rights-register.json`, and run `audit-package-rights.py --public` again. The package itself need not change, so a
   soak of it stays valid.
 - After a no: rebuild from the JPL Solar System Dynamics copies ([option B](PUBLIC-PACKAGE.md#ephemeris-options)). Saved journeys survive that.

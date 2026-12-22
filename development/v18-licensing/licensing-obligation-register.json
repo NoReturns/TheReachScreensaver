@@ -1,6 +1,6 @@
 {
   "registerId": "REACH-LICENSING-OBLIGATIONS",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "notes": "Dataset-scoped licensing obligations distinct from REACH-V18-CONSOLIDATION-AUDIT-01 OBL-* integration register. Closure here does not imply whole-package clearance.",
   "obligations": [
     {
@@ -56,6 +56,54 @@
         "Sloan / SDSS-derived populations (OBL-002)",
         "Coma mixed-source packs (OBL-003)",
         "Other Reach assets without their own licensing closeout"
+      ]
+    },
+    {
+      "id": "LIC-SPICE",
+      "title": "Converted NAIF SPICE ephemeris data: redistribution",
+      "assets": [
+        {
+          "role": "runtime_derived",
+          "name": "dist/reach-kernel/positions.bin",
+          "bytes": 85339512,
+          "sha256": "6ee0ad65fcf49edd5f45f0751d62983bf7c45f9f18e3c03b324c78945fe7b108",
+          "note": "The parts made from seven NAIF generic kernels. Small bodies come from JPL Horizons and are outside this obligation."
+        },
+        {
+          "role": "source_derived",
+          "name": "Universe src/reach/ReachV18Batch2Ephemeris.json",
+          "note": "Hyperion states derived from SAT441"
+        }
+      ],
+      "classification": "closed",
+      "verdict": "A",
+      "verdictLabel": "Redistribution cleared in writing by NAIF for the described use",
+      "blocksFreeInformationalPublicDistribution": false,
+      "closed": "2026-12-22",
+      "closeoutTask": "REACH-LICENSING-SPICE-01",
+      "closeout": "development/v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md",
+      "writtenClearance": {
+        "from": "Boris Semenov",
+        "position": "PDS NAIF Node Manager",
+        "organization": "NASA Jet Propulsion Laboratory",
+        "dateUtc": "2026-12-22T13:22:40Z",
+        "messageId": "<E97E1DD6-F553-46A8-B9E9-67761B8F0F19@jpl.nasa.gov>",
+        "exactResponse": "There are no restrictions or additional conditions on the described usage of SPICE and currently publicly available kernels.",
+        "evidenceFile": "development/v18-licensing/[EXTERNAL] Permission clarification - Redistribution of converted SPICE ephemeris data.eml",
+        "bytes": 35072,
+        "sha256": "c6ba2eeefdcea8fcfe7fa8c267a9dddc969b2e77ea28c5d217141faa9988af7d",
+        "storage": "Local disk only; not in Git because it contains private contact details"
+      },
+      "primaryLicenseUrls": [
+        "https://naif.jpl.nasa.gov/naif/rules.html"
+      ],
+      "attribution": "packaging/ATTRIBUTION.md",
+      "reassessIfContradictedBy": "Later NAIF correspondence, or a use that differs from the one described",
+      "explicitlyNotCleared": [
+        "JPL Horizons small bodies (separate basis: JPL SSD public domain statement)",
+        "Mercury map (free, non-commercial use only)",
+        "Other NASA datasets, images or maps",
+        "Kernels that are not publicly available"
       ]
     }
   ]

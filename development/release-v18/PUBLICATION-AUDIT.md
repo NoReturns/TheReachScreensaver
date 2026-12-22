@@ -84,4 +84,5 @@ releases.
 | Rewrite history to remove files | Breaks tags, commit numbers and every record that cites them, and does not recall what is already public |
 | Start new repositories | Loses the public v1.x history and the attribution chain that the licence notices rely on |
 
-Everything in steps 2 to 4 except the push can be prepared locally on your word. Publication itself stays blocked by RIGHTS-02.
+Everything in steps 2 to 4 except the push can be prepared locally on your word. RIGHTS-02 no longer blocks publication
+([cleared December 22](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md)); the other gates in [readiness](RELEASE-READINESS.md) do.

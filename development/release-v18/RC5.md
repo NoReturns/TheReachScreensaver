@@ -97,6 +97,6 @@ report, `.\DeveloperTools\soak\Soak.ps1 Stop` ends it. Results go to `artifacts/
 
 ## Open
 
-- The overnight soak, NATIVE-01 and NAIF's answer: see [readiness](RELEASE-READINESS.md).
+- The overnight soak and NATIVE-01: see [readiness](RELEASE-READINESS.md). NAIF [cleared the ephemeris](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md) on December 22.
 - **PLANNER-03:** the Destination Planner does not know RC5's list yet and refuses to start with it installed. Development tool only.
 - The local `release/2.0.0` branch of Screensaver still holds RC4's installer scripts. See [release branches](RELEASE-BRANCHES.md).

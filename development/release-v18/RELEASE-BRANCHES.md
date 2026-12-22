@@ -72,6 +72,7 @@ branch says so in `development/README.md`. Links to left-out records and screens
 - **RC4 names two commits the public will not have.** The program and its metadata say `c6b7602` and `9814929`. I recommend publishing
   RC4 as tested, with [v2.0.0-source.md](../../artifacts/release-2.0.0/Screensaver/Docs/Releases/v2.0.0-source.md) explaining it. The
   alternative, a new build from the release commits, changes the hashes and needs the tests again.
-- **Pushing Universe publishes the Hyperion table** made from a NAIF file. It is public already on the development branch, but wait for NAIF.
+- **Pushing Universe publishes the Hyperion table** made from a NAIF file. It is public already on the development branch, and NAIF
+  [cleared it on December 22](../v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md). Both release branches still say `unresolved` and need that record.
 - **DEPS-01:** `npm audit` reports known faults in Vite 8.3 and one helper. They concern Vite's development server and build machine, not the
   screensaver, which contains neither. Updating may change the web files, so it belongs after 2.0.0. GitHub may show an alert.
