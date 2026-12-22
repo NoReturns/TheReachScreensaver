@@ -641,14 +641,15 @@
       "files": [
         "dist/reach-kernel/*"
       ],
-      "status": "unresolved",
+      "status": "cleared",
       "licence": "NAIF SPICE rules (seven kernels); JPL SSD public domain (eleven small bodies)",
       "evidence": [
         "https://naif.jpl.nasa.gov/naif/rules.html",
+        "development/v18-licensing/REACH-LICENSING-SPICE-01-CLOSEOUT.md",
         "https://ssd.jpl.nasa.gov/faq.html"
       ],
       "credit": "Produced by The Reach from NASA/JPL data: NAIF and Solar System Dynamics",
-      "notes": "Owner decision, December 21, 2026: keep provisionally, relabelled with The Reach as producer. NAIF is being asked whether its rules cover our own container format. Do not publish until that is answered or the pack is rebuilt.",
+      "notes": "Owner decision, December 21, 2026: keep provisionally, relabelled with The Reach as producer. NAIF (Boris Semenov, PDS NAIF Node Manager) answered on December 22, 2026: \"There are no restrictions or additional conditions on the described usage of SPICE and currently publicly available kernels.\" This covers the seven kernels; the small bodies rest on the JPL SSD public domain statement. Keep the attribution and PROVENANCE.txt.",
       "noticeText": [
         "a modified derivative, not an official NASA, JPL or NAIF product",
         "DE440s, MAR099s, JUP365, SAT441, URA111L, NEP097"

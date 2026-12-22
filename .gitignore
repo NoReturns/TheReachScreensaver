@@ -14,3 +14,6 @@ agent-tools/
 __pycache__/
 # Written by a Universe regression test.
 /development/v9-live-evidence/
+
+# Original NAIF email (LIC-SPICE evidence). It holds private contact details and stays on the owner's disk only.
+/development/v18-licensing/\[EXTERNAL\] Permission clarification - Redistribution of converted SPICE ephemeris data.eml
