@@ -1,5 +1,7 @@
 # RC4 certification on Windows 11
 
+**History.** The repaired candidate passed: [RC5 certification](RC5-CERTIFICATION.md). This record is unchanged below.
+
 December 21, 2026. **Verdict: not certified.** The program passed; the installer has two release-blocking defects. A new candidate is
 needed. All faults found are in the installer scripts, so the program and the web files can stay as they are.
 

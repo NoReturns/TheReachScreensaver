@@ -1,5 +1,9 @@
 # Release branches for 2.0.0
 
+**Behind the candidate since December 21, 2026.** The branches below reproduce RC4. The candidate is now [RC5](RC5.md), whose installer repair
+(`21c0bc0`, `291689e`) is not in Screensaver's `release/2.0.0` yet. Universe's branch needs no change. Before publication the repair must be added
+there as a local commit and the comparison repeated against RC5. The text below describes the RC4 state.
+
 December 21, 2026. `release/2.0.0` exists in both repositories, **locally only**: directly on the public `main` of each. Nothing was
 pushed, merged, tagged or published. The development branches, their history and the RC4 files are unchanged. How to
 publish: [PUBLICATION-PROCEDURE.md](PUBLICATION-PROCEDURE.md).

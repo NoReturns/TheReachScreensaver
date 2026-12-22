@@ -1,7 +1,8 @@
-# RC4 test on the virtual machine
+# 2.0.0 test on the virtual machine
 
 For the owner. About two and a half hours, a third of it waiting. The parts are independent after "Prepare", so they can be done on
-different days. Run on RC4 on December 21, 2026: [results](VM-CERTIFICATION.md), which also describe four recovery tests to repeat.
+different days. Run on RC4 on December 21, 2026 ([results](VM-CERTIFICATION.md), with four more recovery tests) and in part on RC5
+([results](RC5-CERTIFICATION.md)). The hashes and file counts below are RC5's.
 
 **Machine:** `TheReach-v1.1-Cert`. Its first snapshot is a clean Windows 11 without Reach, and it has no network card, so every step
 is also the offline test. 3D acceleration is off, so expect slow, uneven pictures: **judge installation and behaviour here, not
@@ -13,13 +14,13 @@ smoothness or beauty.**
    offers to snapshot the current state first, accept.
 2. Settings, Shared Folders, edit `ReachCert`: set the path to `C:\Storage\Screensaver\artifacts`. Keep Read-only and Auto-mount.
 3. Start it. The files are under `\\VBOXSVR\ReachCert`. Copy these to the machine's desktop:
-   `v2.0.0-rc4\TheReachScreensaver-2.0.0-Setup.exe`, `v2.0.0-rc4\TheReachScreensaver-2.0.0-win-x64.zip` and
+   `v2.0.0-rc5\TheReachScreensaver-2.0.0-Setup.exe`, `v2.0.0-rc5\TheReachScreensaver-2.0.0-win-x64.zip` and
    `v1.2.0\TheReachScreensaver-1.2.0-Setup.exe`.
 4. In PowerShell there: `Get-FileHash $HOME\Desktop\TheReach*`. Expected for 2.0.0:
 
    ```text
-   Setup  41718bea5bf603acd1073a3df14a7d599f6fb94cbd4cf46b8424563dea7d4158
-   ZIP    33c785e8bb2feace8757a96f03f2c4c0460181355f4b7eea4deaf3e19f6cef13
+   Setup  b14288817024a9ddd2a2bf77ebfbeeaeba892ee54f6eef1e24431027d5298315
+   ZIP    26774be361465c22d78c6fd26d090c6d90c73a27922d1c970f4f7eca8b39128e
    ```
 5. Save this as `check.ps1` on the machine's desktop. It compares the installed files with the package's own list:
 
@@ -46,7 +47,7 @@ smoothness or beauty.**
 |---|---|---|
 | A1 | Run Setup. Windows may warn that it is unsigned: More info, Run anyway | Version 2.0.0, no administrator prompt |
 | A2 | On the last page leave the box unticked and finish | The Windows screensaver choice has not changed |
-| A2a | Run `check.ps1` | Release list `20E10145BDAA10B10DB1E187C0A87F7689598C77BB5FF1D8C694A0A8A210E787`; 136 listed, 0 wrong, 0 extra; DisplayVersion 2.0.0 |
+| A2a | Run `check.ps1` | Release list `E80A789F9C5F8273CA4EA04A51E5CFD9825599E45AE071E373FEB3045673F116`; 137 listed, 0 wrong, 0 extra; DisplayVersion 2.0.0 |
 | A3 | Start menu, **Select The Reach Screensaver** | A message says it is selected; the waiting time is unchanged |
 | A4 | Windows Screen Saver Settings: look at the small preview, then **leave the window open** and run Setup again | Setup refuses because Reach is running. This was not detected before 2.0.0 |
 | A5 | Close it, open Screen Saver Settings, press **Preview** | Earth appears. The countdown and card are readable |
@@ -73,7 +74,7 @@ Restore **2.0.0 files ready** first.
    ```powershell
    Get-ChildItem "$env:LOCALAPPDATA\TheReachScreensaver\WebView2Prototype" -Recurse -File | Get-FileHash | Export-Csv $HOME\Desktop\before.csv
    ```
-4. Run the 2.0.0 Setup. Expect: it completes, Reach is still selected, your setting is kept. `check.ps1`: 136 listed, 0 wrong,
+4. Run the 2.0.0 Setup. Expect: it completes, Reach is still selected, your setting is kept. `check.ps1`: 137 listed, 0 wrong,
    DisplayVersion 2.0.0. Windows Settings lists Reach **once**.
 5. Preview. Expect: **a new expedition at Earth, distance zero.** Close it.
 6. Compare the old journey. Expect no output:
@@ -89,15 +90,14 @@ Restore **2.0.0 files ready** first.
    powershell -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\Programs\TheReachScreensaver\windows\Complete-ReachUpgrade.ps1" -Recover -BackupPath $backup.FullName
    ```
 8. Preview. Expect: v1.2.0 continues the old journey near the place you noted.
-9. Which version is there now? Two answers, and they are expected to differ:
+9. Which version is there now? All three must agree:
 
    | Look at | Expect |
    |---|---|
-   | `check.ps1`, first lines | 0 wrong; the release list is not `20E10145...`: the files are v1.2.0 |
+   | `check.ps1`, first lines | 0 wrong; the release list is not `E80A789F...`: the files are v1.2.0 |
    | Settings window of Reach, About | 1.2.0 |
-   | `check.ps1`, DisplayVersion, and Windows Settings | **Still 2.0.0.** The rollback restores files; it does not rewrite Windows' uninstall record |
+   | `check.ps1`, DisplayVersion, and Windows Settings | 1.2.0. RC4 still showed 2.0.0 here (INSTALL-02) |
 
-   Write down what you see. This is a cosmetic leftover, not a failure, as long as step 10 works.
 10. Choose another screensaver, then uninstall Reach in Windows Settings. Expect: the v1.2.0 files and the record are both gone,
     and `%LOCALAPPDATA%\TheReachScreensaver` stays. Do not tick the box that removes backups.
 
@@ -112,8 +112,8 @@ Restore **2.0.0 files ready** first. Extract the ZIP on the desktop and open Pow
    powershell -ExecutionPolicy Bypass -File windows\Install-ReachScreensaver.ps1 -PackagePath . -Apply
    ```
 
-   Expect "Package files: 137" and "Plan only" from the first; the second copies the files and does **not** select Reach.
-   `check.ps1`: 136 listed, 0 wrong, 0 extra, **no DisplayVersion**. This way of installing makes no entry in Windows Settings and
+   Expect "Package files: 138" and "Plan only" from the first; the second copies the files and does **not** select Reach.
+   `check.ps1`: 137 listed, 0 wrong, 0 extra, **no DisplayVersion**. This way of installing makes no entry in Windows Settings and
    no Start menu shortcut.
 2. Note the screensaver and waiting time Windows shows now. Then select Reach:
 

@@ -1,21 +1,19 @@
 # V18 public release readiness
 
-December 21, 2026. Candidate: **V18 RC4, public version 2.0.0**, in `artifacts/v2.0.0-rc4`. **Not certified: the
-Windows 11 test found two blocking installer defects, so a new candidate is needed** ([record](VM-CERTIFICATION.md)). The program itself
-passed. What was checked before: [RC4.md](RC4.md). The RC4 files and hashes are unchanged since they were built.
+December 22, 2026. Candidate: **V18 RC5, public version 2.0.0**, in `artifacts/v2.0.0-rc5` ([record](RC5.md)). **Its installer is certified on
+Windows 11** ([results and limits](RC5-CERTIFICATION.md)), and it is installed on the owner's computer. Its program and web files are those of
+RC4, so the checks in [RC4.md](RC4.md) still apply. Next: the overnight soak.
 
 ## What still blocks publication
 
 | ID | Why it blocks | Who | Next step |
 |---|---|---|---|
 | **RIGHTS-02**, ephemeris | Redistribution is not cleared | Owner | Send the [NAIF request](NAIF-REQUEST.md). `audit-package-rights.py --public` fails until this is settled |
-| **INSTALL-03** | After a cancelled upgrade, Setup refuses to run again | Agent, once approved | Repair in a new candidate, then repeat the [VM test](VM-CERTIFICATION.md#next) |
-| **INSTALL-01**, reopened | Setup can install over a running Reach | Agent, once approved | Same candidate |
-| **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC4 |
-| **Endurance of RC4** | SOAK-03 measured RC3. RC4 draws moving scenes where RC3 drew still ones | Owner overnight | One soak on the same package |
-| **Source publication** | Local branches `release/2.0.0` are ready and [reproduce RC4](RELEASE-BRANCHES.md). Not pushed | Owner | Inspect them. Publish only by the [procedure](PUBLICATION-PROCEDURE.md), after NAIF's answer |
+| **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC5 |
+| **Endurance of RC5** | SOAK-03 measured RC3. RC5 draws moving scenes where RC3 drew still ones | Owner overnight | One soak. [Ready, with commands](RC5.md#overnight-soak-ready-not-armed) |
+| **Source publication** | Local branches `release/2.0.0` [reproduce RC4](RELEASE-BRANCHES.md), not RC5. Not pushed | Agent, once approved; then owner | Add the installer repair to Screensaver's branch and compare with RC5. Publish only by the [procedure](PUBLICATION-PROCEDURE.md), after NAIF's answer |
 
-NATIVE-01 and the soak should use the new candidate. They need it installed on the main computer, which needs its own approval.
+NATIVE-01 and the soak use the installed RC5.
 
 ## Failed tests: one decision each
 
@@ -35,22 +33,23 @@ The owner's main computer runs **Windows 10 Home 22H2 (build 19045)**; the virtu
 
 - **Already shown on Windows 10:** RC3 installed with the package scripts, activated by Windows, on three displays, and the
   ten-hour soak. The RC4 program and web files also passed their automatic checks there.
-- **Will be shown by RC4 on that computer:** Setup as an upgrade, selection, idle activation, NATIVE-01 and the soak.
+- **Shown by RC5 on that computer:** Setup as an upgrade over RC3, with data, selection and waiting time unchanged.
+- **Still to be shown there:** idle activation, NATIVE-01 and the soak.
 - **Not covered:** a first installation and an uninstall on a clean Windows 10, and Windows 10 without WebView2.
 
-**Decision for 2.0.0:** list Windows 11 as supported once the VM test passes. Keep the README's present wording for Windows 10,
-"intended", which is true and is already inside RC4. After NATIVE-01 and the soak, the release notes on GitHub may add "upgrade and
+**Decision for 2.0.0:** list Windows 11 as supported; the VM test has passed. Keep the README's present wording for Windows 10,
+"intended", which is true and is already inside RC5. After NATIVE-01 and the soak, the release notes on GitHub may add "upgrade and
 playback tested on Windows 10 22H2; clean installation not tested". Full Windows 10 certification needs a clean Windows 10 virtual
 machine and parts A, C and D of the [VM guide](VM-TEST-GUIDE.md). It is not required for this release unless the owner wants to
 claim it.
 
-One detail for the main computer: it holds RC3's files while Windows still lists version 1.2.0, because RC3 was put in place by
-script. RC4's Setup corrects the entry to 2.0.0. A rollback to RC3 would leave it at 2.0.0. The files, not that entry, say what is
-installed.
+One detail for the main computer: Windows listed 1.2.0 while RC3 was installed, because RC3 was put in place by script. RC5's Setup
+corrected the entry to 2.0.0, and a rollback would set it to RC3's own version.
 
 ## Known and not blocking
 
-- **INSTALL-02:** after a rollback Windows still shows the newer version number. In the [backlog](../REACH-DEVELOPMENT-ROADMAP.md).
+- **INSTALL-06:** Setup started from a PowerShell 7 window refuses with "'Get-FileHash' is not recognized" and changes nothing. Starting it from
+  Explorer works. [Details](RC5-CERTIFICATION.md#limitations). For the release notes; whether to repair it is the owner's decision.
 
 ## Accepted or documented limitations (release notes)
 
@@ -74,11 +73,11 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 
 ## Closed since RC3
 
+- **INSTALL-01 to INSTALL-05:** repaired in RC5 (`21c0bc0`, `291689e`) and tested on Windows 11. [Record](RC5-CERTIFICATION.md).
 - **TEST-08, PLANNER-01**, and the recorder check: see [RC4.md](RC4.md#checks-after-the-owners-review).
 - **RECIPE-01:** repaired in Universe `98678d3`. All 139 encounters use the accepted revisions; saved RC3 journeys continue.
 - **RIGHTS-01, Mercury:** owner confirmed the free, non-commercial use.
 - **PUBLIC-BUILD-01:** the v1.2.0 process, extended. See `BUILD_FROM_SOURCE.md`.
-- **INSTALL-01:** Setup did not notice a running screensaver, because Windows starts it as `THEREA~1.SCR`. Fixed for that name only (`c6b7602`); reopened by the VM test.
 - **SOAK-03:** PASS. Limits: 39 of 259 stops, no finale, no exit observed.
 - **TEST-02:** all six tests pass on V18, with nothing loosened (`4ae24e0`).
 - **STAR-11:** audit only. No defect; nothing was changed.
@@ -87,9 +86,9 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 
 ## Order of work
 
-1. Send the NAIF request, and build the repaired candidate. They do not depend on each other.
-2. If its VM test passes and the owner approves: install it on the main computer, with RC3 kept as the way back.
-3. NATIVE-01, then an overnight soak, on that same package.
+1. Send the NAIF request. It depends on nothing else.
+2. Done December 22: RC5 certified and installed on the main computer, with RC3 kept as the way back.
+3. The overnight soak and NATIVE-01, on that same package. Then bring Screensaver's release branch up to RC5.
 4. When the ephemeris is cleared, record it and rerun the rights check. The package does not change.
 5. The owner publishes. Agents never push, tag or upload.
 
@@ -99,17 +98,17 @@ obsolete tests named above and in [TEST-02](../test-02/README.md), and PLANNER-0
 authorization. One attempt; no automatic retry; stop at the owner's first input. Nothing is launched over a game or another
 fullscreen program, no Windows setting is changed and no owner program is closed.
 
-**Preparation, without fullscreen:** verify the RC4 manifest; run `fullscreen-check.ps1 -SelfTest` and `-Preflight`; prepare
+**Preparation, without fullscreen:** verify the RC5 manifest; run `fullscreen-check.ps1 -SelfTest` and `-Preflight`; prepare
 synthetic journeys just before each scene in isolated profiles. The planner cannot show the integrated finale, so
-`launch-finale-04-owner-demo.mjs` must first be pointed at the RC4 package, which it cannot yet do.
+`launch-finale-04-owner-demo.mjs` must first be pointed at the RC5 package, which it cannot yet do.
 
 | Part | Minutes | What runs | What is judged |
 |---|---|---|---|
 | 0. Baseline | 5 | Nothing. System and process inventory | Starting point for memory |
 | 1. RC3, all displays | 10 | Start, playback, one arrival, exit | Control for part 2 |
-| 2. RC4, all displays | 30 | The same scenes, then JWST, Juno, Parker, the first Moon flyby with an empty shader cache, Hyperion, a Uranian moon with its card, Pluto from behind if reached | Framing and size of the craft, brightness of Juno, same camera on every display, card position, long frames |
+| 2. RC5, all displays | 30 | The same scenes, then JWST, Juno, Parker, the first Moon flyby with an empty shader cache, Hyperion, a Uranian moon with its card, Pluto from behind if reached | Framing and size of the craft, brightness of Juno, same camera on every display, card position, long frames |
 | 3. Encounter motion | 25 | Alpha Centauri, Sagittarius A*, SS 433, Comet 67P | Only if RECIPE-01 is repaired: motion continues to departure |
-| 4. RC4, one display | 10 | Start, one arrival, card, exit by key | The owner chooses how to use one display |
+| 4. RC5, one display | 10 | Start, one arrival, card, exit by key | The owner chooses how to use one display |
 | 5. Finale at full length | 95 | From just before the last stop, through the finale, to the next departure. May run unattended | Never yet seen in production at its real length: blank screens, displays in step, the return to Earth |
 | 6. Windows itself | 10 | Real activation, preview in Settings, exit by mouse, sign-in after exit | Uses the owner's own journey, by the owner's hand |
 | 7. After closing | 5 | Nothing | Memory given back, no process left |
@@ -169,20 +168,21 @@ Images: at most one per scene, and one short clip of the finale's turn-around.
 **Installer**
 
 - [x] Installer version, file name and package folder updated from 1.2.0
-- [ ] Clean install, selection, preview, idle activation, restart, uninstall on Windows 11: passed on RC4 except A4; repeat on the new candidate
-- [ ] Setup can be repeated after a cancelled or interrupted run: failed on RC4 (INSTALL-03, INSTALL-04)
-- [x] Portable install and uninstall; missing WebView2 (RC4)
-- [ ] Windows 10: upgrade and playback on the owner's computer (clean installation is not claimed)
+- [x] Clean install, selection, preview, idle activation, restart, uninstall on Windows 11: installer steps passed on RC5; idle activation and restart on RC4 with the same program
+- [x] Setup can be repeated after a cancelled or interrupted run (RC5; a cancelled first installation was tested on RC4 only)
+- [x] Portable install and uninstall (RC5); missing WebView2 (RC4)
+- [x] Windows 10: upgrade on the owner's computer (RC5)
+- [ ] Windows 10: playback of RC5 there (clean installation is not claimed)
 - [x] Upgrade from v1.2.0 (RC4): old journey files untouched, new voyage starts at Earth
 - [x] Upgrade from RC3 and rollback, in a sandbox
 - [x] Failed-upgrade recovery and backup clean-up scripts
 
 **Owner**
 
-- [ ] NATIVE-01 passed on RC4
+- [ ] NATIVE-01 passed on RC5
 - [ ] Overnight soak passed on the same package, byte for byte
 - [x] Installer and portable ZIP hashed, `SHA256SUMS.txt` written
-- [x] Source guide tested from fresh clones of both release branches; same payload as RC4
+- [ ] Source guide tested from fresh clones of both release branches; same payload as RC4. To be repeated for RC5
 - [ ] Both repositories published with matching tags
 - [ ] Release created by the owner
 

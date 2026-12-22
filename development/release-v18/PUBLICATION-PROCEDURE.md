@@ -3,6 +3,9 @@
 For the owner. Agents never push, tag, merge or upload. **Do not start step 4 before every gate below is met.** Nothing here
 rewrites history or needs a forced push. If a command reports something other than what is written, stop there.
 
+**Not usable yet:** Screensaver's `release/2.0.0` still holds RC4's installer scripts, so step 3 cannot pass for RC5. An agent must first add the
+installer repair there as a local commit; the tip and commit count below then change. [Details](RELEASE-BRANCHES.md).
+
 ## What is ready
 
 | | Screensaver | Universe |
@@ -18,10 +21,12 @@ What was put in, left out and tested: [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md)
 ## Gates
 
 - [ ] **NAIF has cleared the ephemeris** (RIGHTS-02). This also covers the source: Universe holds a small table made from a NAIF file.
-- [ ] VM test passed, NATIVE-01 passed, overnight soak passed, all on RC4 (`41718bea...` for Setup, `33c785e8...` for the ZIP).
+- [ ] Screensaver's `release/2.0.0` updated to RC5 and compared with it.
+- [x] VM test passed on RC5 ([record](RC5-CERTIFICATION.md)).
+- [ ] NATIVE-01 passed and overnight soak passed, both on RC5 (`b1428881...` for Setup, `26774be3...` for the ZIP).
 - [ ] You have looked through both release branches.
 
-**If NAIF asks for different wording, credit or data inside the package, RC4 cannot be published.** A new candidate with new
+**If NAIF asks for different wording, credit or data inside the package, RC5 cannot be published.** A new candidate with new
 hashes is needed, and the tests that its changes touch must be repeated.
 
 ## 1. Back up
@@ -34,17 +39,17 @@ git -C C:\Storage\Screensaver bundle create E:\ReachBackup\Screensaver.bundle --
 git -C C:\Storage\Universe bundle create E:\ReachBackup\Universe.bundle --branches --tags --remotes
 git bundle verify E:\ReachBackup\Screensaver.bundle
 git bundle verify E:\ReachBackup\Universe.bundle
-Copy-Item C:\Storage\Screensaver\artifacts\v2.0.0-rc4 E:\ReachBackup\v2.0.0-rc4 -Recurse
+Copy-Item C:\Storage\Screensaver\artifacts\v2.0.0-rc5 E:\ReachBackup\v2.0.0-rc5 -Recurse
 ```
 
 ## 2. Record the clearance
 
 In `development/release-v18/rights-register.json`, on **both** the development branch and `release/2.0.0`, change the `ephemeris`
 entry from `unresolved` to `cleared`, and put NAIF's answer and its date in the notes. An agent can prepare this as one more local commit.
-The file is not packaged, so RC4 does not change. Then, in `artifacts/release-2.0.0/Screensaver`:
+The file is not packaged, so RC5 does not change. Then, in `artifacts/release-2.0.0/Screensaver`:
 
 ```powershell
-python DeveloperTools\release\audit-package-rights.py C:\Storage\Screensaver\artifacts\v2.0.0-rc4\TheReachScreensaver-2.0.0-win-x64 --public
+python DeveloperTools\release\audit-package-rights.py C:\Storage\Screensaver\artifacts\v2.0.0-rc5\TheReachScreensaver-2.0.0-win-x64 --public
 ```
 
 It must end with `PASS`. Until this is done it fails, on purpose. Never edit the script to get past it.
@@ -59,17 +64,17 @@ New-Item -ItemType Directory C:\ReachBuild | Out-Null
 git clone --no-local --single-branch --branch release/2.0.0 C:\Storage\Screensaver C:\ReachBuild\Screensaver
 git clone --no-local --single-branch --branch release/2.0.0 C:\Storage\Universe C:\ReachBuild\Universe
 Set-Location C:\ReachBuild\Screensaver
-$rc4 = 'C:\Storage\Screensaver\artifacts\v2.0.0-rc4\TheReachScreensaver-2.0.0-win-x64'
+$rc5 = 'C:\Storage\Screensaver\artifacts\v2.0.0-rc5\TheReachScreensaver-2.0.0-win-x64'
 npm ci --prefix ..\Universe
-node DeveloperTools\release\build-public-web.mjs --version 2.0.0 --data $rc4\dist --out artifacts\v2.0.0\web-dist
+node DeveloperTools\release\build-public-web.mjs --version 2.0.0 --data $rc5\dist --out artifacts\v2.0.0\web-dist
 dotnet publish .\TheReachScreensaver.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o artifacts\v2.0.0\publish
 python DeveloperTools\release\package-public.py artifacts\v2.0.0 --version 2.0.0
-python DeveloperTools\release\compare-package.py artifacts\v2.0.0\TheReachScreensaver-2.0.0-win-x64 $rc4 --program
-node DeveloperTools\release\test-release.mjs --package $rc4
+python DeveloperTools\release\compare-package.py artifacts\v2.0.0\TheReachScreensaver-2.0.0-win-x64 $rc5 --program
+node DeveloperTools\release\test-release.mjs --package $rc5
 ```
 
-Expect from the comparison: program `199850CE...`, manifest `20E10145...`, `PASS`. Expect from the tests: 0 unexpected failures.
-**The package made here is only for comparison. Publish the RC4 files, not these.**
+Expect from the comparison: program `199850CE...`, manifest `E80A789F...`, `PASS`. Expect from the tests: 0 unexpected failures.
+**The package made here is only for comparison. Publish the RC5 files, not these.**
 
 ## 4. Push the source: Universe first
 
@@ -112,9 +117,9 @@ git -C C:\Storage\Screensaver push origin v2.0.0
 1. Check the three files once more. Both lines must say `True`:
 
    ```powershell
-   Set-Location C:\Storage\Screensaver\artifacts\v2.0.0-rc4
-   (Get-FileHash TheReachScreensaver-2.0.0-Setup.exe).Hash -eq '41718bea5bf603acd1073a3df14a7d599f6fb94cbd4cf46b8424563dea7d4158'
-   (Get-FileHash TheReachScreensaver-2.0.0-win-x64.zip).Hash -eq '33c785e8bb2feace8757a96f03f2c4c0460181355f4b7eea4deaf3e19f6cef13'
+   Set-Location C:\Storage\Screensaver\artifacts\v2.0.0-rc5
+   (Get-FileHash TheReachScreensaver-2.0.0-Setup.exe).Hash -eq 'b14288817024a9ddd2a2bf77ebfbeeaeba892ee54f6eef1e24431027d5298315'
+   (Get-FileHash TheReachScreensaver-2.0.0-win-x64.zip).Hash -eq '26774be361465c22d78c6fd26d090c6d90c73a27922d1c970f4f7eca8b39128e'
    ```
 
 2. On GitHub, TheReachScreensaver, **Releases**, **Draft a new release**. Choose the existing tag `v2.0.0`. Title: *The Reach
@@ -130,7 +135,7 @@ git -C C:\Storage\Screensaver push origin v2.0.0
 
 - Download Setup and the ZIP in a private browser window and compare their hashes with `SHA256SUMS.txt`.
 - Look at both repositories' front pages: README, licence, no `development/` captures.
-- Do step 3 once more from the two GitHub addresses and tags, using the downloaded ZIP as `$rc4`. That is the path other people will take.
+- Do step 3 once more from the two GitHub addresses and tags, using the downloaded ZIP as `$rc5`. That is the path other people will take.
 
 ## If something is wrong
 

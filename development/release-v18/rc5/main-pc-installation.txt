@@ -1,0 +1,43 @@
+# First start, from PowerShell 7: refused, nothing changed (INSTALL-06)
+05:58:38 START install=True
+05:58:39 installed before: F1D4E9A2 137 listed, 0 wrong, 0 extra; Windows lists The Reach Screensaver 1.2.0 | 1.2.0 | 284214 KB
+05:58:39 journey backed up and compared: C:\Storage\Screensaver\artifacts\rc5-main-install\journey-backup-20261222T105839Z
+05:58:41 baseline: 14185 entries
+06:00:12 Setup ended with code 7
+06:00:13 installed after: F1D4E9A21AF884619B1AC9C22A01F766F72BE573D35BDB0FB649605D5920A4B4 137 listed, 0 wrong, 0 extra
+06:00:13 program: 18.0.0-local.3+5d33c322675ed227f016c4c2b494fc3a0e4924c3 B4FD784DD7921C2C407C44CFB3B2A69D1E175E583CEB994CB92BCF55E6700B4C
+06:00:13 Windows lists: The Reach Screensaver 1.2.0 | 1.2.0 | 284214 KB
+06:00:13 Screensaver 5d33c322675ed227f016c4c2b494fc3a0e4924c3. Universe bd1f0205d0c61054d542f3df2fe854e5174e2cb2. Both built from committed source.
+06:00:15 existing data, settings and selection entries changed or missing: 0
+06:00:15 added: 0, of them outside DeploymentBackups: 0
+06:00:15 pending record: False, staging folder: False
+06:00:15 Windows' selection opens the installed program: True
+06:00:16 way back: %LOCALAPPDATA%\TheReachScreensaver\DeploymentBackups\pre-inno-v1.0.0-20261220T222522Z-5edf838963904f48820482d81609961c EB784F10 0 wrong
+06:00:16 RESULT REVIEW NEEDED
+06:00:16 END
+
+2026-12-22 05:58:46.459   PrepareToInstall failed: The existing installation could not be checked and backed up.
+                          The term 'Get-FileHash' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+                          
+                          No files were installed.
+2026-12-22 05:58:46.459   Need to restart Windows? No
+
+# Second start, normal Windows module path
+06:00:50 START install=True
+06:00:51 installed before: F1D4E9A2 137 listed, 0 wrong, 0 extra; Windows lists The Reach Screensaver 1.2.0 | 1.2.0 | 284214 KB
+06:00:51 journey backed up and compared: C:\Storage\Screensaver\artifacts\rc5-main-install\journey-backup-20261222T110051Z
+06:00:53 baseline: 14185 entries
+06:01:34 Setup ended with code 0
+06:01:34 installed after: E80A789F9C5F8273CA4EA04A51E5CFD9825599E45AE071E373FEB3045673F116 137 listed, 0 wrong, 0 extra
+06:01:34 program: 2.0.0+c6b76026412dccee7e9ab252a8e67a5ca0547fbf 199850CE8055543340332F2D834509B0E61F0DF990F0AF554CB4472DB4A6D61E
+06:01:34 Windows lists: The Reach Screensaver 2.0.0 | 2.0.0 | 523088 KB
+06:01:34 Native Screensaver: c6b76026412dccee7e9ab252a8e67a5ca0547fbf; Packaging: 291689ea8222feade17abcc840be5e829ae75bb6; Universe: 981492914c2ec72d1e451bf7587191a8a8bec0de; BUILD_ID: reach-v2.0.0
+06:01:36 existing data, settings and selection entries changed or missing: 0
+06:01:36 added: 278, of them outside DeploymentBackups: 0
+06:01:36   record data|DeploymentBackups\completed-15b20dd8286f4e4d957f073d53713e98.json
+06:01:37   record data|DeploymentBackups\pre-inno-v1.0.0-20261222T110055Z-37ad954c4b014584b0f1cbf8960d3800.manifest.json
+06:01:37 pending record: False, staging folder: False
+06:01:37 Windows' selection opens the installed program: True
+06:01:37 way back: %LOCALAPPDATA%\TheReachScreensaver\DeploymentBackups\pre-inno-v1.0.0-20261222T110055Z-37ad954c4b014584b0f1cbf8960d3800 F1D4E9A2 0 wrong
+06:01:37 RESULT PASS
+06:01:37 END

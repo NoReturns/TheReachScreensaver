@@ -1,5 +1,7 @@
 # V18 RC4: The Reach Screensaver 2.0.0
 
+**Superseded by [RC5](RC5.md) on December 21, 2026.** RC5 has the same program and web files and a repaired installer. This record is unchanged below.
+
 December 21, 2026. Built for the owner's tests. **Do not publish:** the ephemeris is not cleared for redistribution. Nothing was
 installed, pushed, tagged or launched in fullscreen. The installed RC3 matched its manifest after the work.
 
