@@ -22,6 +22,7 @@ What was put in, left out and tested: [RELEASE-BRANCHES.md](RELEASE-BRANCHES.md)
 - [x] Screensaver's `release/2.0.0` updated to RC5; every packaged source file compared ([record](RELEASE-BRANCHES.md)). Step 3 adds the full rebuild.
 - [x] VM test passed on RC5 ([record](RC5-CERTIFICATION.md)).
 - [ ] NATIVE-01 passed and overnight soak passed, both on RC5 (`b1428881...` for Setup, `26774be3...` for the ZIP).
+  The owner [accepted RC5 operational stability on December 23](RC5.md#overnight-soak). Formal endurance certification remains pending.
 - [ ] You have looked through both release branches.
 
 NAIF asked for no change to wording, credit or data, so RC5 needs no new build for this.

@@ -2,14 +2,17 @@
 
 December 22, 2026. Candidate: **V18 RC5, public version 2.0.0**, in `artifacts/v2.0.0-rc5` ([record](RC5.md)). **Its installer is certified on
 Windows 11** ([results and limits](RC5-CERTIFICATION.md)), and it is installed on the owner's computer. Its program and web files are those of
-RC4, so the checks in [RC4.md](RC4.md) still apply. Next: the overnight soak.
+RC4, so the checks in [RC4.md](RC4.md) still apply.
+
+**December 23 update.** The owner [accepted RC5 operational stability](RC5.md#overnight-soak).
+Memory and performance remediation remain closed. No engineering action is required.
 
 ## What still blocks publication
 
 | ID | Why it blocks | Who | Next step |
 |---|---|---|---|
 | **NATIVE-01** | V18 has never been checked by eye in fullscreen on the owner's displays | Owner session | Plan below, on RC5 |
-| **Endurance of RC5** | SOAK-03 measured RC3. RC5 draws moving scenes where RC3 drew still ones | Owner overnight | One soak. [Ready, with commands](RC5.md#overnight-soak-ready-not-armed) |
+| **Endurance of RC5** | The 6h 42m 23s run fell short of the 9.5 uninterrupted hours required for certification | Owner overnight | [Repeat on RC5](RC5.md#overnight-soak) when convenient |
 | **Source publication** | Local branches `release/2.0.0` [match RC5](RELEASE-BRANCHES.md). Not pushed | Owner | After the two tests: the [procedure](PUBLICATION-PROCEDURE.md), whose step 3 rebuilds and compares once more |
 
 NATIVE-01 and the soak use the installed RC5.

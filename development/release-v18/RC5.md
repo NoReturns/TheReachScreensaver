@@ -60,7 +60,20 @@ powershell -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\Programs\TheReachScr
 
 Run it from Windows PowerShell, not from PowerShell 7, for the same reason.
 
-## Overnight soak: ready, not armed
+## Overnight soak
+
+**Owner decision, December 23, 2026.** RC5 operational stability is accepted. Memory and performance remediation remain
+closed. No engineering action is required. Keep RC5. No RC6, additional instrumentation or investigation of the
+5.8 MiB rise in dedicated GPU memory between the first and sixth hourly medians.
+
+The December 22-23 run lasted 6h 42m 23s without interruption on three displays in Enhanced mode. It completed
+18 legs with 836 successful checkpoint acknowledgements, no recorded failures and a normal exit on input.
+Local evidence is in `artifacts/soak-sessions/a60fb24796e9412096e89c4764766870/report.md`.
+
+**Formal endurance certification remains pending.** The recorder returned INCONCLUSIVE solely because the run
+fell short of 9.5 uninterrupted hours. Repeat the overnight soak on the same RC5 when convenient.
+
+### Repeating the soak: checks made December 22, before the run
 
 | Condition that `Soak.ps1 Arm` checks | December 22 |
 |---|---|
