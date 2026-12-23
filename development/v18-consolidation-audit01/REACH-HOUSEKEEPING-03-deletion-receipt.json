@@ -1,0 +1,571 @@
+{
+ "task": "REACH-HOUSEKEEPING-03",
+ "authorization": "Owner, December 23, 2026: the 92 inventoried paths only",
+ "inventory": "development/v18-consolidation-audit01/REACH-HOUSEKEEPING-03-deletion-inventory.json",
+ "inventoryCommit": "bfcc9c2",
+ "startedUtc": "2026-12-23T22:58:37+00:00",
+ "finishedUtc": "2026-12-23T22:58:44+00:00",
+ "removedPaths": 92,
+ "failedPaths": 0,
+ "removedFiles": 48469,
+ "removedBytes": 15743181404,
+ "freeBytesBefore": 457526063104,
+ "freeBytesAfter": 473329303552,
+ "freeBytesGained": 15803240448,
+ "keptLogsPresent": 15,
+ "keptLogsExpected": 15,
+ "paths": [
+  {
+   "path": "C:\\Storage\\Screensaver\\DeveloperTools\\release\\__pycache__",
+   "files": 1,
+   "bytes": 14201,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-consolidation-audit01\\diag-profile-kvqOq0",
+   "files": 372,
+   "bytes": 22219973,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-consolidation-audit01\\diag-profile-q1k7Sl",
+   "files": 817,
+   "bytes": 54992938,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-consolidation-audit01\\probe-t3BkaV",
+   "files": 831,
+   "bytes": 58182901,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-L4DKiq",
+   "files": 874,
+   "bytes": 89573354,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-OXa3do",
+   "files": 878,
+   "bytes": 89418574,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-VFNSJD",
+   "files": 271,
+   "bytes": 60628770,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-0PHOn4",
+   "files": 1372,
+   "bytes": 690191727,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-BFFjYM",
+   "files": 360,
+   "bytes": 256355690,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-OiKgn3",
+   "files": 1369,
+   "bytes": 687641269,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-UeTlHu",
+   "files": 1371,
+   "bytes": 690033609,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-aPcqob",
+   "files": 368,
+   "bytes": 259149546,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-i3Jayf",
+   "files": 368,
+   "bytes": 258657927,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-nTN9QP",
+   "files": 368,
+   "bytes": 255483856,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-nV0FaV",
+   "files": 368,
+   "bytes": 257238983,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-nZzq7g",
+   "files": 1369,
+   "bytes": 687780702,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-ssDpwG",
+   "files": 368,
+   "bytes": 256015929,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-t94iyz",
+   "files": 368,
+   "bytes": 256117175,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-uiA7s8",
+   "files": 368,
+   "bytes": 255328031,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-xkh6ek",
+   "files": 1375,
+   "bytes": 688603581,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-xrN5oJ",
+   "files": 368,
+   "bytes": 256036884,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-wiMoNF",
+   "files": 878,
+   "bytes": 89607560,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\dbg-mvQfvQ",
+   "files": 225,
+   "bytes": 11251287,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\dbg-oefmaX",
+   "files": 1249,
+   "bytes": 460459575,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-0cMxtZ",
+   "files": 286,
+   "bytes": 70303392,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-3YYCZP",
+   "files": 286,
+   "bytes": 70312808,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-4EfYCI",
+   "files": 286,
+   "bytes": 70337059,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-8L5iPA",
+   "files": 750,
+   "bytes": 92050607,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-IWyE9N",
+   "files": 286,
+   "bytes": 70162814,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-Ih85ko",
+   "files": 1189,
+   "bytes": 494436711,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-Mq1jBY",
+   "files": 1197,
+   "bytes": 498439596,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-TQBQsI",
+   "files": 286,
+   "bytes": 70311598,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-UAJ735",
+   "files": 286,
+   "bytes": 70246907,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-Y4p5nT",
+   "files": 1197,
+   "bytes": 498448674,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-a3Y4Jf",
+   "files": 1197,
+   "bytes": 498283849,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-bG5MH4",
+   "files": 1191,
+   "bytes": 497587610,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-c9bL7x",
+   "files": 286,
+   "bytes": 70242205,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-dEbPRd",
+   "files": 284,
+   "bytes": 67583153,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-fkyIcS",
+   "files": 1191,
+   "bytes": 494349280,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-yd2X7F",
+   "files": 283,
+   "bytes": 45749379,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-zl5yTN",
+   "files": 286,
+   "bytes": 70168829,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\scratch-asset-debug.mjs",
+   "files": 1,
+   "bytes": 3190,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\deliverable-last.json",
+   "files": 1,
+   "bytes": 2734,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-50VyIo",
+   "files": 1153,
+   "bytes": 454643544,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-6QO5l0",
+   "files": 828,
+   "bytes": 61278022,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-6kA5Q0",
+   "files": 1250,
+   "bytes": 457415529,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-DE5A76",
+   "files": 1250,
+   "bytes": 457401092,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-JzChgG",
+   "files": 1154,
+   "bytes": 454671349,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-UyEHCj",
+   "files": 888,
+   "bytes": 56836902,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-V1e0fB",
+   "files": 821,
+   "bytes": 61180194,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-W4MNPY",
+   "files": 1156,
+   "bytes": 457216490,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-eo4KHx",
+   "files": 1001,
+   "bytes": 80591317,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-gLdyBG",
+   "files": 1250,
+   "bytes": 457294386,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-jr0imc",
+   "files": 391,
+   "bytes": 23528193,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-l0EhcQ",
+   "files": 1249,
+   "bytes": 457167637,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-qOfpzv",
+   "files": 1150,
+   "bytes": 456687430,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-rXciEX",
+   "files": 1155,
+   "bytes": 457009218,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-wuwwyq",
+   "files": 1250,
+   "bytes": 457387625,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-0LiAUk",
+   "files": 148,
+   "bytes": 10339789,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-5nEt3Z",
+   "files": 185,
+   "bytes": 15537039,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-7OSznX",
+   "files": 0,
+   "bytes": 0,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-BBcPDJ",
+   "files": 190,
+   "bytes": 15596145,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-JZmzxm",
+   "files": 0,
+   "bytes": 0,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-KQKL98",
+   "files": 186,
+   "bytes": 15549477,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-a5PE0E",
+   "files": 0,
+   "bytes": 0,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-jDJh4W",
+   "files": 290,
+   "bytes": 37591791,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-rhseRe",
+   "files": 0,
+   "bytes": 0,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-yQomzW",
+   "files": 289,
+   "bytes": 37597079,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-z2b7Ye",
+   "files": 190,
+   "bytes": 15588255,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-256-atlas3i\\native-OaNcaM\\WebView2",
+   "files": 296,
+   "bytes": 38073915,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-52-star_c29786\\native-FqbEiG\\WebView2",
+   "files": 294,
+   "bytes": 37799958,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-6-sun\\native-F65qjF\\WebView2",
+   "files": 294,
+   "bytes": 38094060,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\isolation-preview\\native-nEQnF6\\WebView2",
+   "files": 150,
+   "bytes": 10393026,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\prod-exit\\native-c0ROzf",
+   "files": 150,
+   "bytes": 5499261,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\prod-keys\\native-zjMa5h",
+   "files": 150,
+   "bytes": 10530081,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\saturn-queue\\native-NKyvvb\\WebView2",
+   "files": 149,
+   "bytes": 5183864,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\native-work-05r\\native-NApLlJ",
+   "files": 0,
+   "bytes": 0,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\native-work-05r\\native-azfl9r",
+   "files": 155,
+   "bytes": 15325430,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\native-work-05r\\native-fEDMo4",
+   "files": 188,
+   "bytes": 15596717,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-52-sirius_a\\native-eLxh39\\WebView2",
+   "files": 171,
+   "bytes": 11593196,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-atlas3i\\native-aZNt7p\\WebView2",
+   "files": 172,
+   "bytes": 11626328,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-halley\\native-kMiLLY\\WebView2",
+   "files": 171,
+   "bytes": 11889712,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v14-bootes\\native-7JiKsT\\WebView2",
+   "files": 172,
+   "bytes": 11614178,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-coma\\native-fYv9Qp\\WebView2",
+   "files": 174,
+   "bytes": 12168866,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-kepler16\\native-wBmj32\\WebView2",
+   "files": 174,
+   "bytes": 11697532,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-trappist1\\native-V7W53p\\WebView2",
+   "files": 174,
+   "bytes": 11697553,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-saturn-rings\\native-g2rIDR\\WebView2",
+   "files": 172,
+   "bytes": 11559808,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-saturn\\native-eNklJo\\WebView2",
+   "files": 172,
+   "bytes": 11827355,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-sun\\native-xo3C0U\\WebView2",
+   "files": 171,
+   "bytes": 11284019,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\native-Gu9JC9",
+   "files": 169,
+   "bytes": 11407153,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\sampler.stop",
+   "files": 1,
+   "bytes": 0,
+   "removed": true
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\planner-production-successor.json",
+   "files": 1,
+   "bytes": 206452,
+   "removed": true
+  }
+ ]
+}

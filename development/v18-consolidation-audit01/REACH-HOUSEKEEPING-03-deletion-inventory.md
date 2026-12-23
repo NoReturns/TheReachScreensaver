@@ -1,6 +1,6 @@
 # REACH-HOUSEKEEPING-03: deletion inventory
 
-**Proposed December 23, 2026. Nothing has been deleted.** Deletion needs the owner's approval of the paths below.
+**Deleted December 23, 2026, on the owner's approval.** All 92 paths removed, none failed; 15.80 GB of disk space gained. [Receipt](REACH-HOUSEKEEPING-03-deletion-receipt.json).
 
 **92 paths, 48,469 files, 15.74 GB.** Literal paths, no wildcards. Machine-readable copy:
 [REACH-HOUSEKEEPING-03-deletion-inventory.json](REACH-HOUSEKEEPING-03-deletion-inventory.json).
