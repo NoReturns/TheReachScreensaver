@@ -1,0 +1,673 @@
+{
+ "task": "REACH-HOUSEKEEPING-03",
+ "status": "PROPOSED - nothing deleted",
+ "measured": "2026-12-23",
+ "total": {
+  "paths": 92,
+  "files": 48469,
+  "bytes": 15743181404
+ },
+ "keep": [
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-256-atlas3i\\native-OaNcaM\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-52-star_c29786\\native-FqbEiG\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-6-sun\\native-F65qjF\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\isolation-preview\\native-nEQnF6\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\saturn-queue\\native-NKyvvb\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-52-sirius_a\\native-eLxh39\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-atlas3i\\native-aZNt7p\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-halley\\native-kMiLLY\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v14-bootes\\native-7JiKsT\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-coma\\native-fYv9Qp\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-kepler16\\native-wBmj32\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-trappist1\\native-V7W53p\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-saturn-rings\\native-g2rIDR\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-saturn\\native-eNklJo\\logs\\reach-20261218.log",
+  "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-sun\\native-xo3C0U\\logs\\reach-20261218.log"
+ ],
+ "remove": [
+  {
+   "path": "C:\\Storage\\Screensaver\\DeveloperTools\\release\\__pycache__",
+   "kind": "directory",
+   "files": 1,
+   "bytes": 14201,
+   "reason": "Python cache"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-consolidation-audit01\\diag-profile-kvqOq0",
+   "kind": "directory",
+   "files": 372,
+   "bytes": 22219973,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-consolidation-audit01\\diag-profile-q1k7Sl",
+   "kind": "directory",
+   "files": 817,
+   "bytes": 54992938,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-consolidation-audit01\\probe-t3BkaV",
+   "kind": "directory",
+   "files": 831,
+   "bytes": 58182901,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-L4DKiq",
+   "kind": "directory",
+   "files": 874,
+   "bytes": 89573354,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-OXa3do",
+   "kind": "directory",
+   "files": 878,
+   "bytes": 89418574,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-VFNSJD",
+   "kind": "directory",
+   "files": 271,
+   "bytes": 60628770,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-0PHOn4",
+   "kind": "directory",
+   "files": 1372,
+   "bytes": 690191727,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-BFFjYM",
+   "kind": "directory",
+   "files": 360,
+   "bytes": 256355690,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-OiKgn3",
+   "kind": "directory",
+   "files": 1369,
+   "bytes": 687641269,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-UeTlHu",
+   "kind": "directory",
+   "files": 1371,
+   "bytes": 690033609,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-aPcqob",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 259149546,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-i3Jayf",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 258657927,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-nTN9QP",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 255483856,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-nV0FaV",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 257238983,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-nZzq7g",
+   "kind": "directory",
+   "files": 1369,
+   "bytes": 687780702,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-ssDpwG",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 256015929,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-t94iyz",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 256117175,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-uiA7s8",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 255328031,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-xkh6ek",
+   "kind": "directory",
+   "files": 1375,
+   "bytes": 688603581,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-serve-xrN5oJ",
+   "kind": "directory",
+   "files": 368,
+   "bytes": 256036884,
+   "reason": "copied build + test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\asset-wiMoNF",
+   "kind": "directory",
+   "files": 878,
+   "bytes": 89607560,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\dbg-mvQfvQ",
+   "kind": "directory",
+   "files": 225,
+   "bytes": 11251287,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\dbg-oefmaX",
+   "kind": "directory",
+   "files": 1249,
+   "bytes": 460459575,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-0cMxtZ",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70303392,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-3YYCZP",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70312808,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-4EfYCI",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70337059,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-8L5iPA",
+   "kind": "directory",
+   "files": 750,
+   "bytes": 92050607,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-IWyE9N",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70162814,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-Ih85ko",
+   "kind": "directory",
+   "files": 1189,
+   "bytes": 494436711,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-Mq1jBY",
+   "kind": "directory",
+   "files": 1197,
+   "bytes": 498439596,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-TQBQsI",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70311598,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-UAJ735",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70246907,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-Y4p5nT",
+   "kind": "directory",
+   "files": 1197,
+   "bytes": 498448674,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-a3Y4Jf",
+   "kind": "directory",
+   "files": 1197,
+   "bytes": 498283849,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-bG5MH4",
+   "kind": "directory",
+   "files": 1191,
+   "bytes": 497587610,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-c9bL7x",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70242205,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-dEbPRd",
+   "kind": "directory",
+   "files": 284,
+   "bytes": 67583153,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-fkyIcS",
+   "kind": "directory",
+   "files": 1191,
+   "bytes": 494349280,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-yd2X7F",
+   "kind": "directory",
+   "files": 283,
+   "bytes": 45749379,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\evidence\\headless-zl5yTN",
+   "kind": "directory",
+   "files": 286,
+   "bytes": 70168829,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-finale-03\\scratch-asset-debug.mjs",
+   "kind": "file",
+   "files": 1,
+   "bytes": 3190,
+   "reason": "debug scratch script"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\deliverable-last.json",
+   "kind": "file",
+   "files": 1,
+   "bytes": 2734,
+   "reason": "superseded report"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-50VyIo",
+   "kind": "directory",
+   "files": 1153,
+   "bytes": 454643544,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-6QO5l0",
+   "kind": "directory",
+   "files": 828,
+   "bytes": 61278022,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-6kA5Q0",
+   "kind": "directory",
+   "files": 1250,
+   "bytes": 457415529,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-DE5A76",
+   "kind": "directory",
+   "files": 1250,
+   "bytes": 457401092,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-JzChgG",
+   "kind": "directory",
+   "files": 1154,
+   "bytes": 454671349,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-UyEHCj",
+   "kind": "directory",
+   "files": 888,
+   "bytes": 56836902,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-V1e0fB",
+   "kind": "directory",
+   "files": 821,
+   "bytes": 61180194,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-W4MNPY",
+   "kind": "directory",
+   "files": 1156,
+   "bytes": 457216490,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-eo4KHx",
+   "kind": "directory",
+   "files": 1001,
+   "bytes": 80591317,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-gLdyBG",
+   "kind": "directory",
+   "files": 1250,
+   "bytes": 457294386,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-jr0imc",
+   "kind": "directory",
+   "files": 391,
+   "bytes": 23528193,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-l0EhcQ",
+   "kind": "directory",
+   "files": 1249,
+   "bytes": 457167637,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-qOfpzv",
+   "kind": "directory",
+   "files": 1150,
+   "bytes": 456687430,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-rXciEX",
+   "kind": "directory",
+   "files": 1155,
+   "bytes": 457009218,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-integration\\native-run-wuwwyq",
+   "kind": "directory",
+   "files": 1250,
+   "bytes": 457387625,
+   "reason": "test Edge profile"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-0LiAUk",
+   "kind": "directory",
+   "files": 148,
+   "bytes": 10339789,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-5nEt3Z",
+   "kind": "directory",
+   "files": 185,
+   "bytes": 15537039,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-7OSznX",
+   "kind": "directory",
+   "files": 0,
+   "bytes": 0,
+   "reason": "empty test folder"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-BBcPDJ",
+   "kind": "directory",
+   "files": 190,
+   "bytes": 15596145,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-JZmzxm",
+   "kind": "directory",
+   "files": 0,
+   "bytes": 0,
+   "reason": "empty test folder"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-KQKL98",
+   "kind": "directory",
+   "files": 186,
+   "bytes": 15549477,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-a5PE0E",
+   "kind": "directory",
+   "files": 0,
+   "bytes": 0,
+   "reason": "empty test folder"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-jDJh4W",
+   "kind": "directory",
+   "files": 290,
+   "bytes": 37591791,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-rhseRe",
+   "kind": "directory",
+   "files": 0,
+   "bytes": 0,
+   "reason": "empty test folder"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-yQomzW",
+   "kind": "directory",
+   "files": 289,
+   "bytes": 37597079,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-04\\native-work\\native-z2b7Ye",
+   "kind": "directory",
+   "files": 190,
+   "bytes": 15588255,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-256-atlas3i\\native-OaNcaM\\WebView2",
+   "kind": "directory",
+   "files": 296,
+   "bytes": 38073915,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-52-star_c29786\\native-FqbEiG\\WebView2",
+   "kind": "directory",
+   "files": 294,
+   "bytes": 37799958,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\encounter-6-sun\\native-F65qjF\\WebView2",
+   "kind": "directory",
+   "files": 294,
+   "bytes": 38094060,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\isolation-preview\\native-nEQnF6\\WebView2",
+   "kind": "directory",
+   "files": 150,
+   "bytes": 10393026,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\prod-exit\\native-c0ROzf",
+   "kind": "directory",
+   "files": 150,
+   "bytes": 5499261,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\prod-keys\\native-zjMa5h",
+   "kind": "directory",
+   "files": 150,
+   "bytes": 10530081,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\functional-fullscreen\\saturn-queue\\native-NKyvvb\\WebView2",
+   "kind": "directory",
+   "files": 149,
+   "bytes": 5183864,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\native-work-05r\\native-NApLlJ",
+   "kind": "directory",
+   "files": 0,
+   "bytes": 0,
+   "reason": "empty test folder"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\native-work-05r\\native-azfl9r",
+   "kind": "directory",
+   "files": 155,
+   "bytes": 15325430,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\native-work-05r\\native-fEDMo4",
+   "kind": "directory",
+   "files": 188,
+   "bytes": 15596717,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-52-sirius_a\\native-eLxh39\\WebView2",
+   "kind": "directory",
+   "files": 171,
+   "bytes": 11593196,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-atlas3i\\native-aZNt7p\\WebView2",
+   "kind": "directory",
+   "files": 172,
+   "bytes": 11626328,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-halley\\native-kMiLLY\\WebView2",
+   "kind": "directory",
+   "files": 171,
+   "bytes": 11889712,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v14-bootes\\native-7JiKsT\\WebView2",
+   "kind": "directory",
+   "files": 172,
+   "bytes": 11614178,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-coma\\native-fYv9Qp\\WebView2",
+   "kind": "directory",
+   "files": 174,
+   "bytes": 12168866,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-kepler16\\native-wBmj32\\WebView2",
+   "kind": "directory",
+   "files": 174,
+   "bytes": 11697532,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-l-v18-trappist1\\native-V7W53p\\WebView2",
+   "kind": "directory",
+   "files": 174,
+   "bytes": 11697553,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-saturn-rings\\native-g2rIDR\\WebView2",
+   "kind": "directory",
+   "files": 172,
+   "bytes": 11559808,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-saturn\\native-eNklJo\\WebView2",
+   "kind": "directory",
+   "files": 172,
+   "bytes": 11827355,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\jump-sun\\native-xo3C0U\\WebView2",
+   "kind": "directory",
+   "files": 171,
+   "bytes": 11284019,
+   "reason": "test WebView2 profile; sibling logs kept"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\native-Gu9JC9",
+   "kind": "directory",
+   "files": 169,
+   "bytes": 11407153,
+   "reason": "test WebView2 profile only"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\panorama-session\\sampler.stop",
+   "kind": "file",
+   "files": 1,
+   "bytes": 0,
+   "reason": "empty marker"
+  },
+  {
+   "path": "C:\\Storage\\Screensaver\\development\\v18-stabilization-05\\planner-production-successor.json",
+   "kind": "file",
+   "files": 1,
+   "bytes": 206452,
+   "reason": "identical to the committed stabilization-04 copy"
+  }
+ ]
+}
