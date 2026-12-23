@@ -1,0 +1,67 @@
+{
+  "last": {
+    "integration": {
+      "routeId": "local:v17-1",
+      "itineraryStopCount": 259,
+      "productionSuccessor": true,
+      "cosmicScaleFinaleEnabled": true,
+      "simulationPaused": false,
+      "cosmicSkipOnAssetFailure": true,
+      "cosmicPresentationLinked": true,
+      "phase": {
+        "kind": "cosmicScale",
+        "elapsed": 0.006966000000000008,
+        "duration": 12,
+        "simulationEpoch": 2461380.590681818
+      },
+      "cosmic": {
+        "error": "Error: cmb-512.f16 404",
+        "ready": false,
+        "covers": false,
+        "seconds": 0.40009999999999984
+      },
+      "applyCosmicAssetFailureSkip": {}
+    },
+    "cosmic": {
+      "ready": false,
+      "error": "Error: cmb-512.f16 404",
+      "clock": 0.40009999999999984,
+      "begun": true,
+      "time": {
+        "outward": 120,
+        "observation": 20,
+        "back": 120,
+        "speed": 1,
+        "start": 0
+      },
+      "total": 260,
+      "x": 0.0033341666666666654,
+      "log": -14.991880531750699,
+      "phase": "outward",
+      "angle": 0,
+      "D": 9.722337868331111e-16,
+      "l": -15.012229290502564,
+      "layers": {
+        "galaxies": 0,
+        "web": 0,
+        "cmb": 0,
+        "horizon": 0,
+        "fog": 0,
+        "keep": 1
+      },
+      "end": 4.616661520305852,
+      "frames": 1,
+      "drawn": null,
+      "disposed": 0,
+      "lost": false,
+      "memory": {
+        "geometries": 17,
+        "textures": 12
+      },
+      "programs": []
+    },
+    "cosmicError": "Error: cmb-512.f16 404",
+    "fetchStatus": 404
+  },
+  "sawError": true
+}

@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-21T14:01:25.370Z",
+  "sample": {
+    "routeId": "local:v17-1",
+    "itineraryStopCount": 259,
+    "productionSuccessor": true,
+    "cosmicScaleFinaleEnabled": true,
+    "simulationPaused": false,
+    "cosmicSkipOnAssetFailure": true,
+    "cosmicPresentationLinked": true,
+    "phase": {
+      "kind": "departure",
+      "sourceId": "earth",
+      "nextId": "iss",
+      "offset": [
+        -18804.097872771323,
+        17082.517151990163,
+        15955.986680328846
+      ],
+      "orientation": [
+        -0.3322704054693726,
+        -0.3516578824798072,
+        0.017149187350882465,
+        0.8750080095131937
+      ],
+      "up": [
+        0.2036796618188041,
+        0.7786045660448463,
+        -0.5935398260399167
+      ],
+      "orbitRate": 0,
+      "radialSpeed": 0,
+      "endRadius": 179999.99999996327,
+      "elapsed": 1.6613000000000002,
+      "duration": 10
+    },
+    "cosmic": {
+      "ready": false,
+      "error": "Error: cmb-512.f16 404",
+      "clock": 0,
+      "begun": false,
+      "time": {
+        "outward": 120,
+        "observation": 20,
+        "back": 120,
+        "speed": 1,
+        "start": 0
+      },
+      "total": 260,
+      "x": 0,
+      "log": -15.012229290502477,
+      "phase": "outward",
+      "angle": 0,
+      "D": 9.722337868331111e-16,
+      "l": -15.012229290502564,
+      "layers": {
+        "galaxies": 0,
+        "web": 0,
+        "cmb": 0,
+        "horizon": 0,
+        "fog": 0,
+        "keep": 1
+      },
+      "end": 4.616661520305852,
+      "frames": 1,
+      "drawn": null,
+      "disposed": 0,
+      "lost": false,
+      "memory": {
+        "geometries": 42,
+        "textures": 15
+      },
+      "programs": []
+    }
+  },
+  "sawError": true
+}

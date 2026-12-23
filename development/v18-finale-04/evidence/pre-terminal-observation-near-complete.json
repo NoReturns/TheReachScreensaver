@@ -1,0 +1,67 @@
+{
+  "schema": 2,
+  "timing": {
+    "contract": 2,
+    "configSchemaVersion": 1,
+    "profileId": "screensaver-power",
+    "configRevision": "audit03-defaults-1",
+    "seed": "1d5b4fb9-be33-491d-9fc5-f4eb3313f05d",
+    "recipe": {
+      "recipeId": "l-v14-herculesa",
+      "revision": 1
+    }
+  },
+  "itinerary": {
+    "id": "local:v17-1",
+    "version": 10
+  },
+  "metric": "reach-comoving-chord-v1",
+  "destinationId": "l-v14-herculesa",
+  "routeIndex": 249,
+  "direction": "outbound",
+  "cycleItineraryVersion": 10,
+  "phase": {
+    "kind": "demonstration",
+    "elapsed": 41.4,
+    "duration": 45
+  },
+  "simulation": {
+    "jd": 2461378.9482403663,
+    "rate": 1
+  },
+  "frame": {
+    "starId": "c0"
+  },
+  "odometer": {
+    "completedKm": 1.4194552306428624e+24,
+    "roundTrips": 0,
+    "completedDistanceParts": [
+      300,
+      39949165976,
+      58594951697.84946
+    ],
+    "completedEstimatedLegs": 141,
+    "leg": null
+  },
+  "cosmicFinale": {
+    "latchRoundTrip": 0
+  },
+  "camera": {
+    "position": [
+      -5.589103975629345e+21,
+      8.686100815370775e+21,
+      1.588548648065921e+22
+    ],
+    "orientation": [
+      -0.01386751195229196,
+      0.9606806977012907,
+      -0.25347275083641396,
+      0.11248045945779002
+    ],
+    "referenceId": "sun",
+    "targetId": "l-v14-herculesa",
+    "autoOrbit": 0,
+    "flight": null,
+    "rollQuarterTurns": 0
+  }
+}

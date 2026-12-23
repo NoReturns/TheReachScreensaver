@@ -1,0 +1,134 @@
+{
+  "schema": 2,
+  "timing": {
+    "contract": 2,
+    "configSchemaVersion": 1,
+    "profileId": "screensaver-power",
+    "configRevision": "audit03-defaults-1",
+    "seed": "839ecb42-6d18-4d0a-9663-abc271860575"
+  },
+  "itinerary": {
+    "id": "local:v17-1",
+    "version": 10
+  },
+  "metric": "reach-comoving-chord-v1",
+  "destinationId": "earth",
+  "routeIndex": 0,
+  "direction": "inbound",
+  "cycleItineraryVersion": 10,
+  "phase": {
+    "kind": "cruise",
+    "elapsed": 66.7,
+    "duration": 72.5
+  },
+  "simulation": {
+    "jd": 2461380.579728179,
+    "rate": 1
+  },
+  "frame": {
+    "starId": "c0"
+  },
+  "nearEarthPlacements": [
+    {
+      "version": 1,
+      "bodyId": "iss",
+      "offsetKm": [
+        6617.326535947364,
+        1042.582695528884,
+        1118.02580374494
+      ]
+    }
+  ],
+  "odometer": {
+    "completedKm": 2.838910461285725e+24,
+    "roundTrips": 0,
+    "completedDistanceParts": [
+      601,
+      11178855217,
+      48470419855.73568
+    ],
+    "completedEstimatedLegs": 281,
+    "leg": {
+      "fromId": "iss",
+      "toId": "earth",
+      "departureJd": 2461380.5796124386,
+      "astronomicalEpochJdTdb": 2461393.0008007353,
+      "snapshot": {
+        "revision": "f87e7e789d6fee44b26636a16d6c3bc3eac9b8e5f6736262c00ce149ed99138c:1",
+        "basis": "compatibility",
+        "from": {
+          "originKm": [
+            48128584.92000328,
+            -8681.054879367352,
+            -139400373.95758766
+          ],
+          "offsetKm": [
+            3835.046303469875,
+            -5405.635719186805,
+            -1537.9980556909227
+          ]
+        },
+        "to": {
+          "originKm": [
+            0,
+            0,
+            0
+          ],
+          "offsetKm": [
+            48128584.92000328,
+            -8681.054879367352,
+            -139400373.95758766
+          ]
+        }
+      },
+      "distanceKm": 6803.96323458727
+    }
+  },
+  "cosmicFinale": {
+    "latchRoundTrip": 0
+  },
+  "camera": {
+    "position": [
+      41699849.74504633,
+      -7597.917259459024,
+      -141393135.14792588
+    ],
+    "orientation": [
+      0.31053231515821844,
+      0.24967689028383802,
+      0.8049177954860547,
+      -0.43970271117033105
+    ],
+    "referenceId": "earth",
+    "targetId": "earth",
+    "autoOrbit": 0,
+    "flight": {
+      "targetId": "earth",
+      "elapsed": 0,
+      "duration": 72.5,
+      "startOffset": [
+        6617.12319072336,
+        1043.4066751358096,
+        1119.244382083416
+      ],
+      "endDirection": [
+        0.5884116036866004,
+        0.12380061941623405,
+        0.7990276536385459
+      ],
+      "endDistance": 22935.600000000002,
+      "startOrientation": [
+        0.31053231515821844,
+        0.24967689028383802,
+        0.8049177954860547,
+        -0.43970271117033105
+      ],
+      "up": null,
+      "gentleStart": true,
+      "cinematicCruise": true,
+      "rollDelta": 0
+    },
+    "alignmentVersion": 1,
+    "rollQuarterTurns": 1
+  }
+}

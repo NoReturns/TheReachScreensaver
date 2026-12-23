@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-12-20T21:39:17.990Z",
+  "results": [
+    {
+      "id": "production_successor_stop_count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "synthetic_seed_schema",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "synthetic_seed_terminal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_reverse_itinerary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "terminal_triggers_earth_return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "direct_earth_finale_no_dwell",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "exactly_one_expedition_increment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "finale_starts_next_expedition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "failed_assets_resume_next_expedition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "restore_synthetic_seed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "restore_finale_complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rc1_timing_without_expedition_lifecycle_flag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "route_stop_count_stable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "destination_reconciliation",
+      "pass": true,
+      "detail": "cycleItineraryVersion ← route.version at finale close; metric successor remap in JourneyState.parseReachJourney — no new stops added in this task"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "taskId": "REACH-V18-BATCH11-STAGE-02",
+  "rosterFrozen": 259,
+  "navigationAnchor": "l-v14-herculesa",
+  "finaleLandmarks": {
+    "cmb": { "kind": "presentation_phase", "notAStop": true },
+    "particleHorizon": { "kind": "presentation_phase", "notAStop": true }
+  },
+  "identityModel": "option_a_honest_crossfade",
+  "cosmologyEducation": {
+    "convention": "planck_like_flat_lcdm",
+    "h0KmPerMpc": 67.4,
+    "note": "Labels and band-5 placeholder only; navigation metric unchanged (reach-comoving-chord-v1, H0=70 catalogue)"
+  },
+  "clocks": {
+    "voyage": {
+      "id": "s_nav",
+      "source": "navigation_derived",
+      "domain": [0, 1],
+      "semantics": "0 = Earth outbound departure; 1 = Hercules anchor reached on outbound leg"
+    },
+    "finalePresentation": {
+      "id": "s_pres",
+      "source": "authored_presentation_clock",
+      "domain": [0, 1],
+      "semantics": "Active only during authorized finale segment after Hercules dwell; drives band-5 placeholder and deep-field handoff"
+    }
+  },
+  "bands": [
+    {
+      "id": 0,
+      "name": "solar_neighbourhood",
+      "log10SunDistanceMpc": [-4, 0],
+      "productionAnalogue": "system_renderer"
+    },
+    {
+      "id": 1,
+      "name": "local_galaxy_index",
+      "log10SunDistanceMpc": [-1, 2.85],
+      "productionAnalogue": "GalaxySprites + localFade 300-700 Mpc"
+    },
+    {
+      "id": 2,
+      "name": "regional_survey_proxy",
+      "log10SunDistanceMpc": [1.7, 2.9],
+      "productionAnalogue": "SurveyMemberSprites / Stage01 aggregate cells (encounter or cruise medium)"
+    },
+    {
+      "id": 3,
+      "name": "far_web_tier",
+      "log10SunDistanceMpc": [2.08, 3.81],
+      "productionAnalogue": "FarTier web 5-2600 Mpc fade 120-350 in / 3200-6500 out"
+    },
+    {
+      "id": 4,
+      "name": "far_deep_noise",
+      "log10SunDistanceMpc": [3.18, 4.14],
+      "productionAnalogue": "FarTier noise 1.5-13.8 Gpc"
+    },
+    {
+      "id": 5,
+      "name": "cosmology_placeholder",
+      "log10SunDistanceMpc": [3.9, 4.2],
+      "productionAnalogue": "CosmologySkyLayer future; temperature anisotropy only when authorized"
+    }
+  ],
+  "navigationDistanceMap": {
+    "dSunMinMpc": 0.001,
+    "dSunHerculesMpc": 480,
+    "dSunFinaleMaxMpc": 13800,
+    "voyageToLog10": "log10(dSunMpc) = mix(log10(dSunMinMpc), log10(dSunHerculesMpc), s_nav); finale deepens toward log10(dSunFinaleMaxMpc) with s_pres"
+  },
+  "educationLabels": {
+    "cmbLastScatteringGpc": 13.86,
+    "particleHorizonGpc": 14.14,
+    "cmbLookbackGyr": 13.79
+  }
+}

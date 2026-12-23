@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-18T22:19:21.882Z",
+  "results": [
+    {
+      "id": "production_successor_stop_count",
+      "pass": true,
+      "detail": "259 stops"
+    },
+    {
+      "id": "compiled_production_route_available",
+      "pass": true,
+      "detail": "250 stops in default bundle"
+    },
+    {
+      "id": "initial_earth_departure_no_finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "earth_observation_before_finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "finale_outward_phase",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "finale_horizon_phase",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "finale_return_phase",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "finale_completion_latch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "finale_resumes_departure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_finale_on_post_departure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disabled_finale_ordinary_departure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rc1_absent_latch_no_retroactive_finale",
+      "pass": true,
+      "detail": "latch defaults to current roundTrips"
+    },
+    {
+      "id": "restore_pre_finale",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "restore_outward",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "restore_horizon",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "restore_return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "restore_finale_complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "restore_post_departure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "failed_assets_resume_voyage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "second_homecoming_finale_entry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "second_finale_latch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "r3_profile_contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "seed_inbound_earth_cruise",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "finaleDuration": 45,
+  "sha256": {
+    "preFinale": "021a010ae15fba682acd5efad52cb85d64a484840097204f4fe361cea21c9138",
+    "finaleDone": "38202f2242b04d9f74847f4e721fdf3950f504e8a19700375c093cde3cd1c65a"
+  }
+}
