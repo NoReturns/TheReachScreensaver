@@ -1,0 +1,90 @@
+{
+  "taskId": "REACH-HOUSEKEEPING-01",
+  "basisAuditId": "REACH-V18-CONSOLIDATION-AUDIT-01R",
+  "measuredAt": "2026-12-16",
+  "correctsFile": "retention-manifest-01R.json",
+  "summaryByClassificationCorrected": {
+    "REMOVE_CANDIDATE": {
+      "entryCount": 5,
+      "logicalGibEnumeratedRows": 89.763,
+      "note": "Replaces erroneous 172.524 (double-count: run-* plus full runs/ plus r*-runs). Do not delete REVIEW trees under runs/."
+    },
+    "REVIEW": {
+      "entryCount": 9,
+      "logicalGibEnumeratedRows": 32.881
+    },
+    "KEEP": {
+      "entryCount": 11,
+      "logicalGibKnownRows": 16.478,
+      "logicalGibNullRowCount": 8
+    },
+    "PROTECTED": {
+      "entryCount": 7,
+      "logicalGibKnownRows": 6.788,
+      "logicalGibNullRowCount": 5
+    }
+  },
+  "discrepancyRootCause": {
+    "REMOVE_CANDIDATE_logicalGib": "172.524 approx equals 63.917 (run-*) + 83.253 (entire development/runs/) + 25.354 (r*-runs aggregate), overlapping run-* inside runs/"
+  },
+  "verifiedInventory2026_12_16": {
+    "all_rNN_runs_aggregate_gib": 25.354,
+    "all_rNN_runs_aggregate_files": 37108,
+    "runs_run_star_gib": 63.917,
+    "runs_run_star_files": 143643,
+    "runs_run_star_dir_count": 202,
+    "development_runs_total_gib": 83.253
+  },
+  "cleanupScenariosReconciled": {
+    "balanced_categoryTableSumGib": 80.3,
+    "balanced_statedHeadlineGib": 85,
+    "balanced_fullRemoveCandidateRowsGib": 89.763,
+    "conservative_three_runs_gib": 10.039,
+    "conservative_statedHeadlineGib": 12,
+    "aggressive_categoryTableSumGib": 103.3,
+    "aggressive_statedHeadlineGib": 98
+  },
+  "firstBatchExecutionAllowlist": {
+    "authorization": "Owner explicit approval required; no wildcards",
+    "approvedPaths": [
+      {
+        "path": "C:\\Storage\\Screensaver\\development\\b1-fixture-build-r2",
+        "logicalGib": 0.164,
+        "fileCount": 519
+      },
+      {
+        "path": "C:\\Storage\\Screensaver\\development\\b1-fixture-build-r3b",
+        "logicalGib": 0.164,
+        "fileCount": 519
+      }
+    ],
+    "approvedCombinedLogicalGib": 0.328,
+    "approvedCombinedFileCount": 1038,
+    "canonicalAcceptedBuild": {
+      "path": "C:\\Storage\\Screensaver\\artifacts\\v18-batch01\\host",
+      "theReachScreensaverExeSha256": "D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF",
+      "closeoutAuthority": "development/v18-batch01/CLOSEOUT-01R-FINAL.md",
+      "rebuildCommand": "node DeveloperTools/v18-batch01/build.mjs host"
+    }
+  },
+  "firstBatchExcluded": [
+    {
+      "path": "C:\\Storage\\Screensaver\\development\\r15-runs",
+      "logicalGib": 3.494,
+      "fileCount": 5324,
+      "reason": "Tracked R15 report and metrics/montages not fully reproduced elsewhere"
+    },
+    {
+      "path": "C:\\Storage\\Screensaver\\development\\r16-runs",
+      "logicalGib": 3.494,
+      "fileCount": 5324,
+      "reason": "Tracked R16 report; r18_visual_review.py depends on summary.json and control runs"
+    },
+    {
+      "path": "C:\\Storage\\Screensaver\\development\\r34-runs",
+      "logicalGib": 3.051,
+      "fileCount": 1034,
+      "reason": "Tracked B1 R34 frame-rate report binds to analysis and media under this tree"
+    }
+  ]
+}

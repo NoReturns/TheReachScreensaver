@@ -1,0 +1,37 @@
+{
+  "taskId": "REACH-HOUSEKEEPING-02",
+  "authorization": "Planning only; no deletion authorized in this task",
+  "classification": "B",
+  "directoryCount": 16,
+  "combinedLogicalGib": 6.549,
+  "note": "Directories cited by git-tracked STAGE_B1 reports under development/runs/run-<guid>. Whole-directory delete would break reports until evidence is trimmed in place or reports are updated.",
+  "disposableSubtreesPerDirectory": ["dist", "host", "profile", "temp"],
+  "estimatedTrimmableGiB_dist_host_profile_temp": 4.789,
+  "keepSubtreesPerDirectory": ["captures", "metrics", "logs"],
+  "keepFilePatterns": [
+    "**/captures/**",
+    "**/metrics/**",
+    "**/logs/**",
+    "**/*manifest*.json",
+    "**/*analysis*.json",
+    "**/*receipt*.json"
+  ],
+  "directories": [
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-044b8acc3e9e4576a9ff587c3d190d6f", "citingTrackedFiles": ["development/STAGE_B1_R2_INSTRUMENTED_PILOT.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-059c4fdea4d64ea3b733324ef5b897a1", "citingTrackedFiles": ["development/STAGE_B1_R8_SOURCE_PATH_PARITY.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-256c1931f6ea4d50a9f8166cd82edb8a", "citingTrackedFiles": ["development/STAGE_B1_R11_NEGATIVE_YAW_ROOT_CAUSE.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-29c5dcb6fdd9401b93f9937a5b5ee45f", "citingTrackedFiles": ["development/STAGE_B1_CONTINUOUS_MOTION_EVALUATION.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-2d337d51a14948cc80fcd9f5a5c9059e", "citingTrackedFiles": ["development/STAGE_B1_R7_SECTOR_SOURCE_VERIFICATION.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-2f7c546d25e14ed68fbeba1aa816607c", "citingTrackedFiles": ["development/STAGE_B1_R12_ZERO_TARGET_FEASIBILITY.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-43c3283b930f4fab9f17be704ba419cc", "citingTrackedFiles": ["development/STAGE_B1_CONTINUOUS_MOTION_EVALUATION.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-5906d81cd0c0473eaa7d1ee0fe8f3148", "citingTrackedFiles": ["development/STAGE_B1_R2_INSTRUMENTED_PILOT.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-5d24967dceda45779d70d33adbd2e6d8", "citingTrackedFiles": ["development/STAGE_B1_R2_INSTRUMENTED_PILOT.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-67a13889e71249fd9f9d797341a0bbb5", "citingTrackedFiles": ["development/STAGE_B1_R9_FULL_FRAME_SECTOR_PARITY_PILOT.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-799b5156367140f5aa3ea074eb739603", "citingTrackedFiles": ["development/STAGE_B1_R5_SEAM_CONTINUITY_ANALYSIS.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-84078c1fed174b2bbd8383efff8876e5", "citingTrackedFiles": ["development/STAGE_B1_R2_INSTRUMENTED_PILOT.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-8e997118d7f5434ab523480d66cd400c", "citingTrackedFiles": ["development/STAGE_B1_R5_SEAM_CONTINUITY_ANALYSIS.md", "development/STAGE_B1_R6_ROOT_CAUSE_ISOLATION.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-97e2728dcd2f4e8f8666f2bf44a4ab12", "citingTrackedFiles": ["development/STAGE_B1_R2_INSTRUMENTED_PILOT.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-98efc64b8cfb4ac88e7ddd00a432d6ad", "citingTrackedFiles": ["development/STAGE_B1_R10_MOTION_SECTOR_COVERAGE.md", "development/STAGE_B1_R12_ZERO_TARGET_FEASIBILITY.md"] },
+    { "path": "C:\\Storage\\Screensaver\\development\\runs\\run-cd2f2784d3ea46a6bddade97a4d3133c", "citingTrackedFiles": ["development/STAGE_B1_R5_SEAM_CONTINUITY_ANALYSIS.md"] }
+  ]
+}

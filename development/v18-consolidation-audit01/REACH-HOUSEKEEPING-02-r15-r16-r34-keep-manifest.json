@@ -1,0 +1,78 @@
+{
+  "r15-runs": {
+    "rootKeepFiles": [
+      "C:/Storage/Screensaver/development/r15-runs/R15_CROP_MONTAGE.png",
+      "C:/Storage/Screensaver/development/r15-runs/R15_MOTION_CROP_MONTAGE.png",
+      "C:/Storage/Screensaver/development/r15-runs/motion-review-frames.json",
+      "C:/Storage/Screensaver/development/r15-runs/summary.json"
+    ],
+    "runRootsFromSummary": [
+      "C:/Storage/Screensaver/development/r15-runs/run-00e0d97ffa4f4eb281b2bfc31eb8f140",
+      "C:/Storage/Screensaver/development/r15-runs/run-1a037730bb794ee0a8b1ce26eb19aeeb",
+      "C:/Storage/Screensaver/development/r15-runs/run-28b085e53c3246928b6e177cca6c4742",
+      "C:/Storage/Screensaver/development/r15-runs/run-3280a165e17d47a9a4d0700e428d099f",
+      "C:/Storage/Screensaver/development/r15-runs/run-32facc607a8b49a9b81b6011ed57d35d",
+      "C:/Storage/Screensaver/development/r15-runs/run-47ab7651016145bf8b98133a50c60d0a",
+      "C:/Storage/Screensaver/development/r15-runs/run-501b2070257b4c90909163d11575763f",
+      "C:/Storage/Screensaver/development/r15-runs/run-5d4bf4c1380945208546886b9384a4f2",
+      "C:/Storage/Screensaver/development/r15-runs/run-66247537f80f42dfa30da41477fe3be2",
+      "C:/Storage/Screensaver/development/r15-runs/run-843ee8dcc1064bf1bfeae55e5bdf2abc",
+      "C:/Storage/Screensaver/development/r15-runs/run-938d828408474cd1811ed012d2046397",
+      "C:/Storage/Screensaver/development/r15-runs/run-9ee1400941a34a13abed1df1ad51ea39",
+      "C:/Storage/Screensaver/development/r15-runs/run-b3f4f00355fc4b019a7a6651d022d782",
+      "C:/Storage/Screensaver/development/r15-runs/run-b40698806d4a4b7f8fca8f11778cd3ce",
+      "C:/Storage/Screensaver/development/r15-runs/run-b6ee38606a31450c8006ecd2eb8722f6",
+      "C:/Storage/Screensaver/development/r15-runs/run-c5ebea6d786340549488e7c99b601f38",
+      "C:/Storage/Screensaver/development/r15-runs/run-dbc58cdd717a4c73b7c5b7630d7a1229",
+      "C:/Storage/Screensaver/development/r15-runs/run-f258776702344effbdad01f6cfd4ff9d"
+    ],
+    "runRootCount": 18
+  },
+  "r16-runs": {
+    "rootKeepFiles": [
+      "C:/Storage/Screensaver/development/r16-runs/R16_CROP_MONTAGE.png",
+      "C:/Storage/Screensaver/development/r16-runs/R16_DETAIL_ZOOM.png",
+      "C:/Storage/Screensaver/development/r16-runs/R16_MOTION_CROP_MONTAGE.png",
+      "C:/Storage/Screensaver/development/r16-runs/motion-review-frames.json",
+      "C:/Storage/Screensaver/development/r16-runs/summary.json"
+    ],
+    "runRootsFromSummary": [
+      "C:/Storage/Screensaver/development/r16-runs/run-07212135f6ec426698cba0c534949228",
+      "C:/Storage/Screensaver/development/r16-runs/run-0d15c91811334b74b889fe53b2d9ad3f",
+      "C:/Storage/Screensaver/development/r16-runs/run-0e8069e4cc5841f499ab9667d4401cfc",
+      "C:/Storage/Screensaver/development/r16-runs/run-17e29854201d4622918e8139439f8cec",
+      "C:/Storage/Screensaver/development/r16-runs/run-3345b63305bb4e98867b66449f7e4d51",
+      "C:/Storage/Screensaver/development/r16-runs/run-35fd7f21f5724540bc94d71c04cd0dca",
+      "C:/Storage/Screensaver/development/r16-runs/run-3eb9274cad5c41fcb04f1a86709d8973",
+      "C:/Storage/Screensaver/development/r16-runs/run-3f009985ef1742d48529677c0a657954",
+      "C:/Storage/Screensaver/development/r16-runs/run-588246bf267f4e9882f45b9a1abc52a6",
+      "C:/Storage/Screensaver/development/r16-runs/run-7a62a7b1df1a430e8000a062cfd863aa",
+      "C:/Storage/Screensaver/development/r16-runs/run-80f646f684804f19809a13e9874e5de8",
+      "C:/Storage/Screensaver/development/r16-runs/run-85eb709b97db49a98102df6eaf03f0cf",
+      "C:/Storage/Screensaver/development/r16-runs/run-8c33bdf1b9e0463db808fb9c8b5840d9",
+      "C:/Storage/Screensaver/development/r16-runs/run-a277b759a57342578f6500281b302545",
+      "C:/Storage/Screensaver/development/r16-runs/run-b5b768f960ff4998bd7d87b4605df7db",
+      "C:/Storage/Screensaver/development/r16-runs/run-c38c08ea5cab4366b0cea6e2dbcd273d",
+      "C:/Storage/Screensaver/development/r16-runs/run-c74ab84185d2492886b460e3c5566599",
+      "C:/Storage/Screensaver/development/r16-runs/run-ce9e4cb6a4094a2cb83a8a6e6b64ca49",
+      "C:/Storage/Screensaver/development/r16-runs/run-d8574575018d4c71a16d3f0584f322c3",
+      "C:/Storage/Screensaver/development/r16-runs/run-e84fdae2b4f941fbabe9d7954775514f",
+      "C:/Storage/Screensaver/development/r16-runs/run-efaabf2f94ec4f6dac71e0dc53f1543d"
+    ],
+    "runRootCount": 21
+  },
+  "r34-runs": {
+    "canonicalValidRun": "C:/Storage/Screensaver/development/r34-runs/run-5ac3bcff775a42259b2211a8b0df5421",
+    "invalidatedAttemptRun": "C:/Storage/Screensaver/development/r34-runs/run-f28e870b68c840f7833c7786c30e44a1",
+    "reportCitedArtifacts": [
+      "run-5ac3bcff775a42259b2211a8b0df5421/r34-analysis.json",
+      "run-5ac3bcff775a42259b2211a8b0df5421/lp-matched-motion.webm",
+      "run-5ac3bcff775a42259b2211a8b0df5421/pr-matched-motion.webm",
+      "run-5ac3bcff775a42259b2211a8b0df5421/right-crop-timing.png",
+      "run-5ac3bcff775a42259b2211a8b0df5421/60/run-ebb31a34d1ac448ca269d908edf3eb01/r34-gpu-load.png",
+      "run-5ac3bcff775a42259b2211a8b0df5421/30/run-1c1f63cb2b1b4f6586570e9b9e6b355f/r34-gpu-load.png",
+      "run-f28e870b68c840f7833c7786c30e44a1/r34-initial-60-analysis.json",
+      "run-f28e870b68c840f7833c7786c30e44a1/concurrent-installed-screensaver.json"
+    ]
+  }
+}

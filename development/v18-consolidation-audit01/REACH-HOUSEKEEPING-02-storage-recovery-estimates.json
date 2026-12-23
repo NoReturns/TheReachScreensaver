@@ -1,0 +1,55 @@
+{
+  "taskId": "REACH-HOUSEKEEPING-02",
+  "measuredAt": "2026-12-16",
+  "authorization": "Estimates for owner-approved future batches only",
+  "tiers": [
+    {
+      "confidence": "high",
+      "description": "186 development/runs/run-* directories with zero git-tracked citations (class A)",
+      "logicalGib": 57.369,
+      "fileCount": 137461,
+      "manifestFile": "REACH-HOUSEKEEPING-02-second-batch-proposed-removal.json",
+      "survivingEquivalent": "Regenerate via existing development run_stage_b1_*.ps1 and DeveloperTools launchers into new runs/run-<guid> folders"
+    },
+    {
+      "confidence": "high",
+      "description": "development/r9-fixture-dist superseded static fixture (retention-manifest REMOVE_CANDIDATE)",
+      "logicalGib": 0.164,
+      "fileCount": 519,
+      "requiresVerification": "Confirm no closeout cites r9-fixture-dist; rebuild path documented in stage tooling"
+    },
+    {
+      "confidence": "medium",
+      "description": "Trim dist/host/profile/temp inside 16 class-B run-* directories (keep captures/metrics/logs)",
+      "logicalGib": 4.789,
+      "fileCount": null,
+      "manifestFile": "REACH-HOUSEKEEPING-02-mixed-evidence-manifest.json",
+      "note": "Partial delete inside directory; not whole-tree removal"
+    },
+    {
+      "confidence": "medium",
+      "description": "Remaining rNN-runs scratch excluding r15/r16/r34 after consolidation plan",
+      "logicalGib": 15.315,
+      "fileCount": 24824,
+      "note": "25.354 aggregate minus 10.039 for r15+r16+r34; per-pack dependency grep still required"
+    },
+    {
+      "confidence": "low",
+      "description": "In-place trim inside r15-runs, r16-runs, r34-runs cited run roots",
+      "logicalGib": "2-4",
+      "manifestFile": "REACH-HOUSEKEEPING-02-r15-r16-r34-consolidation-plan.md"
+    },
+    {
+      "confidence": "deferred",
+      "description": "Whole removal of 16 class-B run-* directories",
+      "logicalGib": 6.549,
+      "blockedBy": "Git-tracked STAGE_B1 reports; requires report rewrite or evidence archival first"
+    }
+  ],
+  "batch01CompletedGiB": {
+    "logicalBytesRemoved": 352305817,
+    "logicalGib": 0.328,
+    "volumeCFreedBytes": 354471936,
+    "volumeCFreedGib": 0.33
+  }
+}

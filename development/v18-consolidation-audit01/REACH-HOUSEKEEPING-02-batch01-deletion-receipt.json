@@ -1,0 +1,30 @@
+{
+    "measuredAt":  "2026-12-16T14:10:59.6239581Z",
+    "preflight":  [
+                      {
+                          "Path":  "C:\\Storage\\Screensaver\\development\\b1-fixture-build-r2",
+                          "LogicalBytes":  176151398,
+                          "FileCount":  519,
+                          "TrackedCount":  0
+                      },
+                      {
+                          "Path":  "C:\\Storage\\Screensaver\\development\\b1-fixture-build-r3b",
+                          "LogicalBytes":  176154419,
+                          "FileCount":  519,
+                          "TrackedCount":  0
+                      }
+                  ],
+    "hostExeSha256Before":  "D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF",
+    "hostDistFileCountBefore":  542,
+    "volumeCBytesFreeBefore":  437114859520,
+    "logicalBytesRemoved":  352305817,
+    "filesRemoved":  1038,
+    "volumeCBytesFreeAfter":  437469331456,
+    "volumeCBytesFreed":  354471936,
+    "hostExeSha256After":  "D724EFE7293E12ABA977B86A0178136068C9A6DC6E1BD638277364814489EEAF",
+    "hostDistFileCountAfter":  542,
+    "targetsExistAfter":  [
+                              false,
+                              false
+                          ]
+}
