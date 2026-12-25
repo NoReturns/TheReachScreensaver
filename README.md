@@ -36,7 +36,8 @@ With more than one monitor, each shows its own part of a single wide view. The d
 ## Watch the voyage
 
 [![Play the silent video of the voyage](Docs/media/saturn-rings.jpg)](https://youtu.be/GNPyw1xTkrw)
-**▶ [Watch the 75-second video on YouTube](https://youtu.be/GNPyw1xTkrw)**.
+
+**▶ [Watch the 75-second video on YouTube](https://youtu.be/GNPyw1xTkrw)**
 
 *75 seconds, no sound. Recorded from version 2.0.0 and sped up between 4 and 20 times. Earth uses the optional Enhanced imagery.*
 
