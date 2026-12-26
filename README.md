@@ -152,6 +152,9 @@ Just a stubborn monitor, a Windows sleep/wake handshake problem I couldn't solve
 
 Hopefully others enjoy it as much as I do.
 
+If you appreciate it, id appreciate you appreciating it:
+[Buy Me a Coffee!](https://buymeacoffee.com/noreturns)
+
 **41 destinations shipped in v1.0. Version 1.2.0 had 71. Version 2.0.0 has 259.**
 
 Enjoy the journey.
